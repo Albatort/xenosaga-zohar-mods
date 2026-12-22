@@ -21,7 +21,7 @@ Fournies par l'utilisateur :
 ## État
 
 - [x] ISO NTSC-U, patchs xdelta et ISO européenne reçus
-- [x] Zohar 0.4.1 installé dans `bin/` (21/12/2026 ; mods revérifiés : `zmod check` à 0 erreur pour les quatre, x1, x2 et x3 vus en jeu), dépôt cloné dans `vendor/`, arborescence créée
+- [x] Zohar 0.4.2 installé dans `bin/` (22/12/2026 ; `zmod check` à 0 erreur pour les sept `.zpk`, x1, x2 et x3 vus en jeu en 1440p avec les polices HD), dépôt cloné dans `vendor/`, arborescence créée
 - [x] Tous les disques convertis (NTSC-U, européens, ISO patchées)
 - [x] Textes anglais des trois jeux extraits
 - [x] Patchs xdelta appliqués ; textes français de x1 extraits
@@ -33,7 +33,7 @@ Fournies par l'utilisateur :
 - [ ] x1-fr : faire relire nos traductions
 - [x] Glossaire appliqué (règles de l'utilisateur, 18/12/2026) : x2 l'emporte sur Noug, les noms que Noug a laissés en anglais dans x3 sont traduits, tous les textes suivent (Noug compris). x3 : combat et menu des éthers vus en jeu
 - [x] x3 : `BOOST` redessiné en `TURBO` (planches `window0-2`, deux versions), « R1 Turbo » ajouté (`njBtlText:0:41`), vus en jeu ; x1 vu en jeu après harmonisation (combat, menu)
-- [x] Polices HD 1.0 pour x1, x2 et x3 (`x*-polices-hd`), vues en jeu et archivées (21/12/2026) ; `zmod check` : 1 erreur attendue pour x3
+- [x] Polices HD pour x1 (1.1), x2 (1.0) et x3 (1.1) (`x*-polices-hd`), vues en jeu et archivées ; 1.1 (22/12/2026) : contournements de la 0.4.1 retirés, Zohar 0.4.2 demandé
 - [ ] Glossaire : termes de dialogue (`statut` divergent, catégorie `dialogue`) à trancher à la main
 - [x] x1 : menu de l'écran titre (Nouvelle partie, Continuer) redessiné, vu en jeu
 - [x] x1 : logo « Boost » du combat redessiné en « Turbo », commandes ITEM/MOVE/GUARD en OBJET/BOUGER/GARDE, bandeau `L1◀CHANGER` / `TURBO▶R1`, messages `CRIT`, `INV`, `RATE` et `HI-CRITIQUE` (`x1_images.py`), vus en jeu sauf `INV` (il faut un état qui change les dégâts en soins, sans action de debug pour le poser)
@@ -158,7 +158,7 @@ python tools/x1_soustitres.py cap      # tools/x1_trad/sous-titres/*.txt -> work
 - Noug code un accent `dd XX`, glyphe `XX + 5` (`tools/x1_texte.py`).
 - Son patch traduit les scènes, les objets d'événement, le guide du terminal et environ 115 textes de menu dans l'exécutable (sans accents, tronqués ; repris au propre à la main dans `text/menus.csv`). Les overlays sont intacts : `battle.csv`, `title-and-terminal.csv`, jeu de cartes, casino et jeu A.G.W.S. sont en anglais, comme les courriels et pages du terminal.
 - 37 vidéos ont des sous-titres incrustés par Noug. On ne reprend pas ses vidéos (3 Go) : leurs sous-titres sont dans x1-fr sous forme de `.cap` (ci-dessous). Ses tutoriels de combat (`think*.bin`, membres de `cf*.a`) sont des fichiers du jeu : `tools/x1_tutoriels.py` (lancé par `x1_construit.py`) les reprend de `work/fr/x1` dans `traductions/x1-fr/files/`, hors git. x1-fr en contient donc, à signaler avant toute diffusion.
-- Sous-titres des vidéos en texte : `tools/x1_trad/sous-titres/<film>.txt` (lignes `début fin texte`, en images à 30 par seconde, `\` pour un retour à la ligne). Zohar sait déjà afficher `data/movie/mpeg2/<film>.cap` à côté du `.pss` (`x1_GameMpeg2Play`, `game_movie.c` : `m:s:i texte`, une entrée sans texte efface, accents en `#xx` comme dans `translations.md`), absent du disque NTSC-U ; `zmod check` l'accepte et le contrôle depuis la 0.4.0. Chaîne de `tools/x1_soustitres.py` :
+- Sous-titres des vidéos en texte : `tools/x1_trad/sous-titres/<film>.txt` (lignes `début fin texte`, en images à 30 par seconde, `\` pour un retour à la ligne). Zohar sait déjà afficher `data/movie/mpeg2/<film>.cap` à côté du `.pss` (`x1_GameMpeg2Play`, `game_movie.c` : `m:s:i texte`, une entrée sans texte efface, accents en `#xx` comme dans `translations.md`, mais dessinés avec font0 : `cap` applique l'échange é/è, í/ì, ó/ò, ú/ù, corrigé le 22/12/2026), absent du disque NTSC-U ; `zmod check` l'accepte et le contrôle depuis la 0.4.0. Chaîne de `tools/x1_soustitres.py` :
   - `detecte` compare les vidéos de Noug (`FR` du script : l'ancien `mods/x1-fr-complement`, supprimé ; à ressortir de `iso/fr/x1-fr.iso` pour relancer la détection) aux anglaises (`extract/en/x1vid`, par `zmod extract ... "data/movie/mpeg2/<film>.pss"`, 3 Go, PyAV) : lettres blanches absentes de l'original dans la bande 300-420, découpées quand le recouvrement de deux images tombe sous 0,5 ; `work/x1-st/<film>/` (masques, vues en couleur, `horaires.json`).
   - `ocr` passe l'OCR de Windows (`tools/ocr.ps1`, fr-FR) sur les masques et les vues ; `ecrit` garde la meilleure lecture (pyspellchecker) dans les `.txt` sans les écraser.
   - `corrige` applique `corrections.txt` (`film début | texte`, `-` supprime), relu à l'œil sur les images : à relancer seulement après `ecrit` (il écrase les retouches faites depuis : coquilles, glossaire). `planche <film>` montre images et textes ; `cap` écrit les `.cap` (ASCII, CRLF ; `°` devient `o`, `’` `'`, `« »` `"` ; retour à la ligne `\n` : le jeu saute le signe qui suit `\`).
@@ -180,10 +180,10 @@ python tools/polices_hd.py [montre]      # x2-polices-hd et x3-polices-hd ; tool
 
 - Mods à part, 1.0, vus en jeu en 1440p, avec et sans les mods de langue. Seules les polices : les images redessinées ne sont pas agrandies (choix de l'utilisateur). Lisez-moi en anglais et en français (`README.txt`).
 - Chaque glyphe est redessiné en ×4 dans les colonnes encrées de l'original, seules dessinées par le jeu, sur la même ligne de base, étiré de 12 % au plus. Pixels presque transparents supprimés : le jeu les dessine opaques.
-- x1 : 256 glyphes proportionnels de la planche 3 (rangée `p >> 5` à y = 672 + 24 r, r = 0, 1, -1 ... -6). font0 : Arial gras (ses É Ê Ë È reçoivent l'accent), font1 : Bahnschrift SemiLight Condensed. Ombre et contour dessinés dans la planche (`font_shadow = false`, `font_margin = 3`) : Zohar 0.4.1 dessine l'ombre des dialogues par-dessus les lettres.
+- x1 : 256 glyphes proportionnels de la planche 3 (rangée `p >> 5` à y = 672 + 24 r, r = 0, 1, -1 ... -6). font0 : Arial gras (ses É Ê Ë È reçoivent l'accent), font1 : Bahnschrift SemiLight Condensed. Lettres blanches seules : ombre et contour dessinés par Zohar, derrière les lettres depuis la 0.4.2 (la 1.0 les peignait dans la planche, la 0.4.1 dessinant l'ombre des dialogues par-dessus). `font_margin = 2` : les lettres occupent aussi les colonnes de l'ombre de l'original. Le l de Bahnschrift paraît fin au terrain : dessin de la police, déjà en 1.0.
 - x2 et x3 : même planche 00, police Jost ; indices décrits dans `polices_hd.py`. Les cases d'accents de nos mods x2 (`text/glyphs`, même ordre que `LETTERS`) y sont dessinées : **si `LETTERS` change, relancer `polices_hd.py`**.
-- x3 : le jeu veut une planche de 704 x 832 (un pixel de marge par case), `zmod check` une de 640 x 768 : 1 erreur attendue. Un refus du jeu ne se voit que dans son journal (`is refused`).
-- Ces deux défauts : `work/proposition-zohar-polices-hd-0.4.1.md`.
+- x3 : planche de 640 x 768 (×4) comme `zmod extract` ; depuis la 0.4.2 le jeu ajoute lui-même le pixel de marge de chaque case (la 0.4.1 voulait 704 x 832, la 1.0 l'ajoutait). Un refus du jeu ne se voit que dans son journal (`is refused`).
+- Résolution interne pour les voir : `--resolution 1440p`.
 
 ### x3 : construire le mod
 
@@ -342,7 +342,7 @@ Dans `vendor/project-zohar/docs/` (ou sur GitHub) :
 - Par jeu : `x1/translations.md`, `x1/data-tables.md`, `x2/text.md`, `x2/tables.md`, `x3/text.md`, `x3/tables.md`
 - Exemple complet : `tests/data/x1_translation_sample/` (dépôt, hors `docs/`)
 
-Ce fichier a été rédigé d'après la version 0.3.0 (commit `24faf3f`, 17/12/2026), revu pour la 0.3.1 (18/12/2026 : rendu, menus cliquables, export glTF, option `font_shadow` de `mod.toml` pour couper l'ombre et le contour des polices ; rien sur les accents de x2 ni sur les noms `@` de x3), puis pour la 0.4.1 (21/12/2026, commit `edad942e` : `.cap` contrôlés, `caption_background`, `font_margin`, noms `#n` de x3, menu de triche F1). Le projet évolue vite : en cas d'écart, la doc du dépôt fait foi.
+Ce fichier a été rédigé d'après la version 0.3.0 (commit `24faf3f`, 17/12/2026), revu pour la 0.3.1 (18/12/2026 : rendu, menus cliquables, export glTF, option `font_shadow` de `mod.toml` pour couper l'ombre et le contour des polices ; rien sur les accents de x2 ni sur les noms `@` de x3), puis pour la 0.4.1 (21/12/2026, commit `edad942e` : `.cap` contrôlés, `caption_background`, `font_margin`, noms `#n` de x3, menu de triche F1), et pour la 0.4.2 (22/12/2026, commit `b9614546` : ombre des polices HD de x1 derrière les lettres, marges des cases de la police de x3 ajoutées par le jeu). Le projet évolue vite : en cas d'écart, la doc du dépôt fait foi.
 
 ## À vérifier
 

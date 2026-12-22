@@ -1,4 +1,4 @@
-Xenosaga Episode I - HD Fonts (version 1.0)
+Xenosaga Episode I - HD Fonts (version 1.1)
 Mod for Project Zohar: https://github.com/OpokXeno/project-zohar
 
 
@@ -7,7 +7,7 @@ ENGLISH
 Sharper letters for the dialogue, subtitles and menus of Episode I.
 Only the font changes: words drawn inside pictures stay as they are.
 
-- For the US version of the game, with Zohar 0.4.0 or later.
+- For the US version of the game, with Zohar 0.4.2 or later.
 - Choose a high internal resolution (1440p, for example) in the
   Graphics settings. At the original resolution you will see little
   difference.
@@ -26,7 +26,7 @@ Des lettres plus nettes pour les dialogues, les sous-titres et les menus
 d'Episode I. Seule la police change : les mots dessinés dans les images
 restent tels quels.
 
-- Pour la version américaine du jeu, avec Zohar 0.4.0 ou plus récent.
+- Pour la version américaine du jeu, avec Zohar 0.4.2 ou plus récent.
 - Choisissez une résolution interne élevée (1440p, par exemple) dans les
   réglages graphiques. À la résolution d'origine, la différence se voit
   peu.

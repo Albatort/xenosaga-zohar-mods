@@ -16,9 +16,9 @@ et dans la largeur de l'original (bords estimés d'après les gris). Un symbole 
 MS Gothic, ajusté à la boîte de l'original. La petite police du bas et les autres planches (kanji, inutiles
 en version américaine) ne changent pas.
 
-Episode III : le jeu ne dessine qu'avec font1.bin, et refuse la planche aux dimensions de zmod extract
-(640 x 768) : il attend 704 x 832 (cases avec un pixel de marge). zmod check 0.4.1 refuse à l'inverse
-celle-ci : son erreur « not 640 x 768 » est attendue.
+Episode III : le jeu ne dessine qu'avec font1.bin. Depuis Zohar 0.4.2, la planche a les dimensions de
+zmod extract (640 x 768) et le jeu ajoute lui-même le pixel de marge de chaque case (la 0.4.1 voulait
+704 x 832 : le mod 1.0 ajoutait ces marges).
 """
 import re
 import shutil
@@ -40,12 +40,12 @@ SECOURS = "C:/Windows/Fonts/msgothic.ttc"
 FACTEUR = 4
 W, H, RANGEE = 20, 24, 18
 JEUX = {
-    "x2": dict(src="extract/en/x2font/textures", fichiers=["font0.us", "font1.us"], nom="II"),
-    "x3": dict(src="extract/en/x3font/textures", fichiers=["mnu/us/font1.bin"], nom="III"),
+    "x2": dict(src="extract/en/x2font/textures", fichiers=["font0.us", "font1.us"], nom="II", version="1.0"),
+    "x3": dict(src="extract/en/x3font/textures", fichiers=["mnu/us/font1.bin"], nom="III", version="1.1"),
 }
 MOD_TOML = '''id = "{jeu}-polices-hd"
 name = "Xenosaga Episode {nom} - HD Fonts"
-version = "1.0"
+version = "{version}"
 game = "{jeu}"
 author = "Adaptation for Zohar; letters drawn from the Jost typeface (SIL Open Font License)"
 description = "Sharper letters for the dialogue, subtitle and menu fonts (4x). Needs a higher internal resolution. Works with any Latin-alphabet text mod."
@@ -185,19 +185,6 @@ def planche(src):
     return Image.fromarray(grand, "RGBA")
 
 
-def avec_marges(im):
-    """La planche telle que l'Episode III la monte (x3_font.c) : cases de 22 x 26, le bord répété d'un pixel."""
-    a, f = np.array(im), FACTEUR
-    ch, cw = H * f, W * f
-    lig, col = a.shape[0] // ch, a.shape[1] // cw
-    out = np.zeros((lig * (ch + 2 * f), col * (cw + 2 * f), 4), np.uint8)
-    for i in range(lig):
-        for j in range(col):
-            case = np.pad(a[i * ch:(i + 1) * ch, j * cw:(j + 1) * cw], ((f, f), (f, f), (0, 0)), "edge")
-            out[i * (ch + 2 * f):(i + 1) * (ch + 2 * f), j * (cw + 2 * f):(j + 1) * (cw + 2 * f)] = case
-    return Image.fromarray(out, "RGBA")
-
-
 def main():
     for jeu, j in JEUX.items():
         source, mod = ROOT / f"traductions/{jeu}-polices-hd", ROOT / f"mods/{jeu}-polices-hd"
@@ -206,7 +193,7 @@ def main():
         for nom in j["fichiers"]:
             out = source / "textures" / nom / "00.png"
             out.parent.mkdir(parents=True, exist_ok=True)
-            (avec_marges(ap) if jeu == "x3" else ap).save(out, optimize=True)
+            ap.save(out, optimize=True)
         (source / "mod.toml").write_text(MOD_TOML.format(jeu=jeu, **j), encoding="utf-8")
         if "montre" in sys.argv[1:]:
             y0, y1 = RANGEE * H, (RANGEE + 12) * H

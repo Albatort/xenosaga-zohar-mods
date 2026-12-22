@@ -15,7 +15,7 @@ Ce dépôt contient les scripts et les sources éditables des mods, mais aucun f
 
 Ce que nous avons traduit nous-mêmes l'a été avec l'aide d'une IA. Les corrections sont bienvenues.
 
-Il faut Zohar 0.4.0 ou plus récent.
+Il faut Zohar 0.4.0 ou plus récent, et 0.4.2 pour les polices HD d'Episode I et III.
 
 ## Télécharger
 
@@ -82,7 +82,7 @@ python tools/releases.py --publie      # Releases publiques
 python tools/releases.py --brouillon   # repassées en brouillon
 ```
 
-Chaque script de construction lance `zmod check` à la fin. Seul `x3-polices-hd` doit afficher une erreur : la taille de sa planche est celle que le jeu demande, pas celle que `zmod` attend.
+Chaque script de construction lance `zmod check` à la fin : il ne doit signaler aucune erreur.
 
 ### Le détail
 

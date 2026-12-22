@@ -259,6 +259,8 @@ def planche(film):
 UPPER, LOWER = "ÆÀÂÄÁÅÃÇÉÊËÈÍÎÏÌÐÑŒÓÔÖÒÕØÚÛÜÙÝŸ", "æàâäáåãçéêëèﬁﬂíîïìñœóôöòõøúûüùýÿ"
 CODES = {c: f"#{i:02x}" for i, c in enumerate(UPPER)} | {c: f"#{0x20 + i:02x}" for i, c in enumerate(LOWER)}
 CODES |= {"’": "'", "«": '"', "»": '"', "…": "...", "—": "#86", "\u00a0": " ", "°": "o"}
+# le lecteur de vidéos dessine avec font0, qui échange aigu et grave par rapport à font1 (SWAP de x1_texte)
+SWAP_FONT0 = str.maketrans("éèíìóòúùÍÌÓÒÚÙ", "èéìíòóùúÌÍÒÓÙÚ")
 
 
 def horodate(n):
@@ -277,7 +279,7 @@ def cap(dossier):
         for d, f, t in lit(film):
             if fin_prec is not None and d > fin_prec:
                 lignes.append(f"{horodate(fin_prec)} ".encode("ascii"))   # efface entre deux répliques
-            texte = "".join(CODES.get(c, c) for c in t).replace("\\", "\\n")   # le jeu saute le signe après « \\ »
+            texte = "".join(CODES.get(c, c) for c in t.translate(SWAP_FONT0)).replace("\\", "\\n")   # le jeu saute le signe après « \\ »
             assert all(ord(c) < 128 for c in texte), (film, t)
             lignes.append(f"{horodate(d)} {texte}".encode("ascii"))
             fin_prec = f

@@ -15,9 +15,11 @@ font0 (cinématiques) : Arial gras ; ses cases échangent aigu et grave par rapp
 x1_texte), le script dessine ce que la case montre. Ses É Ê Ë È, dessinés sans accent par l'original,
 reçoivent ici leur accent. font1 (terrain, menus) : Bahnschrift étroite.
 
-Ombre (font1) et contour (font0) sont dessinés dans la planche (`habille`), avec font_shadow = false et
-font_margin = 3 dans mod.toml : avec une planche agrandie, Zohar 0.4.1 dessine l'ombre des fenêtres de
-dialogue par-dessus les lettres (proposition : work/proposition-zohar-polices-hd-0.4.1.md).
+Lettres blanches seules : l'ombre (font1) et le contour (font0) sont dessinés par Zohar, derrière les
+lettres depuis la 0.4.2 (la 0.4.1 dessinait l'ombre des fenêtres de dialogue par-dessus : le mod 1.0
+la peignait dans la planche, avec font_shadow = false et font_margin = 3). font_margin = 2 reste : les
+lettres occupent aussi les colonnes de l'ombre de l'original (2 px à droite), que la table des largeurs
+du jeu ne couvre pas (sans lui, un l étroit est coupé).
 
 Sortie : traductions/x1-polices-hd/textures/data/font{0,1}.tex/03.png, puis mods/x1-polices-hd.
 """
@@ -48,10 +50,9 @@ POLICES = {
 
 MOD_TOML = '''id = "x1-polices-hd"
 name = "Xenosaga Episode I - HD Fonts"
-version = "1.0"
+version = "1.1"
 game = "x1"
-font_shadow = false
-font_margin = 3
+font_margin = 2
 author = "Adaptation for Zohar"
 description = "Sharper letters for the dialogue, cutscene and menu fonts (4x). Needs a higher internal resolution. Works with any Latin-alphabet text mod."
 '''
@@ -93,30 +94,6 @@ def encre(a):
     """Colonnes et rangées encrées d'une case (alpha > 0)."""
     cols, rows = np.nonzero(a.any(axis=0))[0], np.nonzero(a.any(axis=1))[0]
     return (cols[0], cols[-1], rows[0], rows[-1]) if len(cols) else None
-
-
-SOMBRE = 0x18 * 255 // 0x80  # la couleur que le jeu donne à l'ombre et au contour
-
-
-def habille(zone, effet):
-    """Ombre (2 px à droite, 3 en bas) ou contour (2 px) du jeu, dessinés sous la lettre blanche."""
-    lettre = zone[..., 3].astype(np.float32) / 255
-    lettre[lettre < 0.4] = 0  # dessinés opaques par le jeu (mélange coupé), ces pixels feraient des franges
-    h, w = lettre.shape
-    grand = np.pad(lettre, 4 * FACTEUR)
-    fond = np.zeros_like(lettre)
-    if effet == "ombre":
-        decalages = [(2 * FACTEUR, 3 * FACTEUR)]
-    else:
-        decalages = [(round(np.cos(t) * r), round(np.sin(t) * r)) for r in range(1, 2 * FACTEUR + 1)
-                     for t in np.linspace(0, 2 * np.pi, 32, endpoint=False)]
-    o = 4 * FACTEUR
-    for dx, dy in set(decalages):
-        fond = np.maximum(fond, grand[o - dy:o - dy + h, o - dx:o - dx + w])
-    alpha = lettre + fond * (1 - lettre)
-    gris = np.where(alpha > 0, (lettre * 255 + fond * (1 - lettre) * SOMBRE) / np.maximum(alpha, 1e-6), 255)
-    zone[..., :3] = np.rint(gris)[..., None]
-    zone[..., 3] = np.rint(alpha * 255)
 
 
 LIGATURES = {"ﬁ": "fi", "ﬂ": "fl"}
@@ -185,7 +162,8 @@ def planche(nom, spec):
         zone[:] = 0
         zone[y0:y1, x0:x0 + largeur, :3] = 255
         zone[y0:y1, x0:x0 + largeur, 3] = m
-        habille(zone, spec["effet"])
+        # dessinés opaques par le jeu (mélange coupé), les pixels presque transparents feraient des franges
+        zone[..., 3][zone[..., 3] < 102] = 0
         faits += 1
     out = SOURCE / "textures/data" / nom / "03.png"
     out.parent.mkdir(parents=True, exist_ok=True)
