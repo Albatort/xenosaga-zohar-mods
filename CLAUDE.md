@@ -255,10 +255,12 @@ Extraire la version traduite à part, puis **fusionner par `id`** dans les table
 
 ```sh
 python tools/archives.py [mod...]   # mods/<mod>.zpk et dist/<mod>-<version>.zip
+python tools/releases.py [--essai|--publie] [--remplace] [mod...]   # une Release GitHub par mod
 ```
 
 - Un `.zpk` ne garde que les dossiers d'un mod (`textures`, `text`, `files`...) : `zmod pack` écarte un lisez-moi, à la racine comme dans un sous-dossier, et `zmod check` le refuse. Les lisez-moi vont donc dans le `.zip` : `LISEZ-MOI.txt` (le nôtre, `traductions/lisez-moi/<mod>.txt`) (`LIESMICH.txt` pour x2-de, rédigé en allemand) et, pour x1 et x3, celui de Noug, copié de `patches/` sans changement (souhait de l'utilisateur, par respect). Captures d'écran prises avec le `.zpk` : `traductions/captures/<mod>/*.png`, rangées dans `captures/` du `.zip`.
 - Crédits dans `mod.toml` (`author`, 127 octets au plus) : x1 : Noug, programmation Bahabulle et RyleFury (d'après son lisez-moi) ; x3 : Noug. Changer `version` à chaque diffusion.
+- Releases (`releases.py`) : étiquette `<mod>-v<version>`, titre `name` + version, notes = lisez-moi mis en Markdown, archive du `.zip`. Brouillons par défaut, `--publie` pour les rendre publiques ; relançable (met à jour au lieu de dupliquer, laisse une archive déjà jointe sauf `--remplace`). Jeton : `GITHUB_TOKEN`, sinon celui de Git (`git credential fill`). Le commit courant doit être poussé. Diffusion décidée par l'utilisateur le 22/12/2026 (les sept).
 
 ### Coquilles
 

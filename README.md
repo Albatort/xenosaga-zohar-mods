@@ -58,6 +58,11 @@ python tools/polices_hd.py
 
 # 5. Produire les archives : mods/<mod>.zpk et dist/<mod>-<version>.zip
 python tools/archives.py
+
+# 6. Publier une Release GitHub par mod (commit poussé d'abord)
+python tools/releases.py --essai    # ce qui serait fait
+python tools/releases.py            # brouillons, à relire sur GitHub
+python tools/releases.py --publie   # Releases publiques
 ```
 
 Chaque script de construction lance `zmod check` à la fin. Seul `x3-polices-hd` doit afficher une erreur : la taille de sa planche est celle que le jeu demande, pas celle que `zmod` attend.
