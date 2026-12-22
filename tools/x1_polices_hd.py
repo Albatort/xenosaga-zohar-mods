@@ -11,9 +11,10 @@ FACTEUR fois plus grand avec une police vectorielle, chacun dans les colonnes en
 (le jeu ne dessine que celles-là, d'après la table du fichier) et sur la même ligne de base. Le reste
 de la planche (kana, kanji, petite police) est agrandi tel quel.
 
-font0 (cinématiques) : Arial gras ; ses cases échangent aigu et grave par rapport à font1 (SWAP de
+Police : Jost (tools/polices/Jost.ttf, libre, licence OFL), comme pour x2 et x3. font0 (cinématiques) : Jost 700 ; ses cases échangent aigu et grave par rapport à font1 (SWAP de
 x1_texte), le script dessine ce que la case montre. Ses É Ê Ë È, dessinés sans accent par l'original,
-reçoivent ici leur accent. font1 (terrain, menus) : Bahnschrift étroite.
+reçoivent ici leur accent. font1 (terrain, menus) : Jost 400.
+(Jusqu'à la 1.1 : Arial gras et Bahnschrift étroite, polices de Windows.)
 
 Lettres blanches seules : l'ombre (font1) et le contour (font0) sont dessinés par Zohar, derrière les
 lettres depuis la 0.4.2 (la 0.4.1 dessinait l'ombre des fenêtres de dialogue par-dessus : le mod 1.0
@@ -36,6 +37,7 @@ from x1_largeur import euc, glyph  # noqa: E402
 from x1_texte import FONT1, SWAP  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
+JOST = ROOT / "tools/polices/Jost.ttf"  # libre, licence OFL, comme x2-polices-hd et x3-polices-hd
 SRC = ROOT / "extract/en/x1font/textures/data"
 SOURCE = ROOT / "traductions/x1-polices-hd"
 MOD = ROOT / "mods/x1-polices-hd"
@@ -44,16 +46,16 @@ ETIRE = 0.12
 W, H = 20, 24
 
 POLICES = {
-    "font0.tex": dict(fichier="C:/Windows/Fonts/arialbd.ttf", variation=None, echange=True, effet="contour"),
-    "font1.tex": dict(fichier="C:/Windows/Fonts/bahnschrift.ttf", variation=b"SemiLight Condensed", echange=False, effet="ombre"),
+    "font0.tex": dict(graisse=700, echange=True),   # cinématiques
+    "font1.tex": dict(graisse=400, echange=False),  # terrain, menus
 }
 
 MOD_TOML = '''id = "x1-polices-hd"
 name = "Xenosaga Episode I - HD Fonts"
-version = "1.1"
+version = "1.2"
 game = "x1"
 font_margin = 2
-author = "Adaptation for Zohar"
+author = "Adaptation for Zohar; letters drawn from the Jost typeface (SIL Open Font License)"
 description = "Sharper letters for the dialogue, cutscene and menu fonts (4x). Needs a higher internal resolution. Works with any Latin-alphabet text mod."
 '''
 
@@ -78,9 +80,8 @@ def caracteres(echange):
 
 
 def police(spec, taille):
-    f = ImageFont.truetype(spec["fichier"], taille)
-    if spec["variation"]:
-        f.set_variation_by_name(spec["variation"])
+    f = ImageFont.truetype(str(JOST), taille)
+    f.set_variation_by_axes([spec["graisse"]])
     return f
 
 
@@ -153,6 +154,9 @@ def planche(nom, spec):
         m = np.array(Image.fromarray(masque).resize((largeur, hauteur), Image.LANCZOS))
         y0 = (base + 1) * FACTEUR + dy
         y1 = y0 + hauteur
+        if c == "J":  # Jost le fait descendre sous la ligne, pas la police du jeu : tassé jusqu'à elle
+            y1 = (base + 1) * FACTEUR
+            m = np.array(Image.fromarray(m).resize((largeur, y1 - y0), Image.LANCZOS))
         # ce qui dépasse de la case (jambages, accents des capitales) est tassé, pas coupé
         if y0 < 0 or y1 > H * FACTEUR:
             y0, y1 = max(y0, 0), min(y1, H * FACTEUR)

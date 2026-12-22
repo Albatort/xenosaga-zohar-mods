@@ -1,4 +1,4 @@
-Xenosaga Episode I - HD Fonts (version 1.1)
+Xenosaga Episode I - HD Fonts (version 1.2)
 Mod for Project Zohar: https://github.com/OpokXeno/project-zohar
 
 
@@ -17,7 +17,7 @@ Only the font changes: words drawn inside pictures stay as they are.
 To install: in the launcher, open the Mods screen of Episode I, click
 "Add a mod", choose x1-polices-hd.zpk, then enable it.
 
-The letters were drawn from Arial Bold and Bahnschrift.
+The letters were drawn from Jost (free typeface, SIL Open Font License).
 
 
 FRANÇAIS
@@ -36,4 +36,4 @@ restent tels quels.
 Installation : dans le lanceur, ouvrez l'écran Mods d'Episode I, cliquez
 sur « Add a mod », choisissez x1-polices-hd.zpk, puis activez-le.
 
-Les lettres ont été dessinées avec Arial gras et Bahnschrift.
+Les lettres ont été dessinées avec Jost (police libre, licence SIL Open Font).
