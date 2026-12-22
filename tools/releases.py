@@ -1,19 +1,23 @@
-"""Une Release GitHub par mod, avec son archive dist/<mod>-<version>.zip et son lisez-moi comme notes.
+"""Une Release GitHub par mod, mise à jour à chaque version : ses liens ne changent jamais.
 
 Usage :
-  python tools/releases.py --essai [mod...]      ce qui serait fait, sans rien envoyer
-  python tools/releases.py [mod...]              crée ou met à jour des brouillons (invisibles du public)
-  python tools/releases.py --publie [mod...]     les rend publiques
-  --remplace : remplace une archive déjà jointe sous le même nom (sinon elle est laissée)
+  python tools/releases.py --essai [mod...]       ce qui serait fait, sans rien envoyer
+  python tools/releases.py [mod...]               met à jour (nouvelle Release : en brouillon)
+  python tools/releases.py --publie [mod...]      les rend publiques
+  python tools/releases.py --brouillon [mod...]   les repasse en brouillon (invisibles du public)
+  --remplace : renvoie l'archive même si sa taille n'a pas changé
 
 Par défaut : les sept mods de tools/archives.py. Lancer archives.py avant, et pousser le commit
-(GitHub Desktop) : la Release est attachée au commit courant, qui doit être sur GitHub.
+(GitHub Desktop) : l'étiquette est posée sur le commit courant, qui doit être sur GitHub.
 
-Étiquette : <mod>-v<version> (x1-fr-v0.3), titre : name et version de mods/<mod>/mod.toml.
-Notes : traductions/lisez-moi/<mod>.txt, mis en Markdown (titres en capitales -> ###, lignes recollées).
-Dépôt : remote origin. Jeton : variable GITHUB_TOKEN, sinon celui que Git garde pour github.com
-(git credential fill, le gestionnaire installé avec Git ; il ouvre une connexion s'il n'en a pas).
-Relançable : une Release qui existe déjà est mise à jour, pas dupliquée.
+Étiquette : <mod>, sans version, déplacée sur le dernier commit à chaque passage. Archive jointe :
+dist/<mod>-<version>.zip sous le nom fixe <mod>.zip. Liens stables, à donner sur les forums :
+  https://github.com/<dépôt>/releases/tag/<mod>                    page de la Release
+  https://github.com/<dépôt>/releases/download/<mod>/<mod>.zip     téléchargement direct
+Titre : name et version de mods/<mod>/mod.toml. Notes : traductions/lisez-moi/<mod>.txt mis en
+Markdown (titres en capitales -> ###, lignes recollées). Aucune n'est marquée « Latest ».
+Dépôt : remote origin. Jeton : variable GITHUB_TOKEN (fine-grained, Contents : Read and write),
+sinon celui que Git garde pour github.com (git credential fill).
 """
 import json
 import os
@@ -125,7 +129,10 @@ def nom_du_mod(mod):
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     args = sys.argv[1:]
-    essai, publie, remplace = "--essai" in args, "--publie" in args, "--remplace" in args
+    essai, publie, brouillon, remplace = ("--essai" in args, "--publie" in args, "--brouillon" in args,
+                                          "--remplace" in args)
+    if publie and brouillon:
+        sys.exit("--publie ou --brouillon, pas les deux")
     mods = [a for a in args if not a.startswith("--")] or MODS
     for mod in mods:
         if mod not in MODS:
@@ -137,11 +144,12 @@ def main():
     commit = git("rev-parse", "HEAD")
     if git("status", "--porcelain"):
         print("attention : des changements ne sont pas commités ; la Release porte sur le dernier commit")
+    etat_voulu = "publique" if publie else "brouillon" if brouillon else "état inchangé (brouillon si nouvelle)"
     if essai:
         for mod in mods:
             v = version(mod)
-            print(f"{mod}-v{v} : « {nom_du_mod(mod)} {v} », dist/{mod}-{v}.zip, commit {commit[:7]}, "
-                  f"{'publique' if publie else 'brouillon'}")
+            print(f"{mod} : « {nom_du_mod(mod)} {v} », dist/{mod}-{v}.zip -> {mod}.zip, commit {commit[:7]}, "
+                  f"{etat_voulu}")
         print("\n--- notes de", mods[0], "---\n" + notes(mods[0]))
         return
 
@@ -152,34 +160,49 @@ def main():
 
     for mod in mods:
         v = version(mod)
-        etiquette, archive = f"{mod}-v{v}", ROOT / "dist" / f"{mod}-{v}.zip"
-        # un brouillon mis à jour sans tag_name perd son étiquette (untagged-...) : la renvoyer
-        # toujours, et reconnaître aussi un brouillon à son titre
-        champs = {"tag_name": etiquette, "name": f"{nom_du_mod(mod)} {v}", "body": notes(mod), "draft": not publie}
-        release = next((r for r in toutes if r["tag_name"] == etiquette), None) or \
-            next((r for r in toutes if r["draft"] and r["name"] == champs["name"]), None)
+        titre, archive = f"{nom_du_mod(mod)} {v}", ROOT / "dist" / f"{mod}-{v}.zip"
+        nom_joint = f"{mod}.zip"
+        # la Release du mod : étiquette <mod>, ou l'ancien schéma <mod>-v<version>, ou un brouillon
+        # qui a perdu son étiquette (untagged-...) reconnu à son titre
+        release = next((r for r in toutes if r["tag_name"] == mod), None) or \
+            next((r for r in toutes if r["tag_name"].startswith(f"{mod}-v")), None) or \
+            next((r for r in toutes if r["draft"] and r["name"].startswith(nom_du_mod(mod) + " ")), None)
+        etait_brouillon = release["draft"] if release else True
+        draft = True if brouillon else False if publie else etait_brouillon
+        ancienne = release["tag_name"] if release else None
+
+        # l'étiquette suit le dernier commit : la supprimer si elle est ailleurs (GitHub passe alors la
+        # Release en brouillon : le PATCH qui suit la recrée et rétablit l'état voulu)
+        ref = gh.appel("GET", f"/git/ref/tags/{mod}")
+        if ref and ref["object"]["sha"] != commit:
+            gh.appel("DELETE", f"/git/refs/tags/{mod}")
+        # un brouillon mis à jour sans tag_name perd son étiquette : toujours la renvoyer
+        champs = {"tag_name": mod, "target_commitish": commit, "name": titre, "body": notes(mod),
+                  "draft": draft, "make_latest": "false"}
         if release:
-            if release["draft"] is False and not publie:
-                champs["draft"] = False  # ne jamais repasser une Release publique en brouillon
-            if release["draft"]:
-                champs["target_commitish"] = commit  # un brouillon suit le dernier commit poussé
             release = gh.appel("PATCH", f"/releases/{release['id']}", champs)
             etat = "mise à jour"
         else:
-            release = gh.appel("POST", "/releases", {"tag_name": etiquette, "target_commitish": commit, **champs})
+            release = gh.appel("POST", "/releases", champs)
             etat = "créée"
+        if ancienne and ancienne != mod and not ancienne.startswith("untagged-") and \
+                gh.appel("GET", f"/git/ref/tags/{ancienne}"):
+            gh.appel("DELETE", f"/git/refs/tags/{ancienne}")
 
-        jointe = next((a for a in release["assets"] if a["name"] == archive.name), None)
-        if jointe and remplace:
-            gh.appel("DELETE", f"/releases/assets/{jointe['id']}")
-            jointe = None
-        if jointe:
-            envoi = "archive déjà jointe"
-        else:
-            url = release["upload_url"].split("{")[0] + "?name=" + urllib.parse.quote(archive.name)
+        # une seule archive, au nom fixe <mod>.zip : remplacée si elle a changé
+        envoi = "archive déjà jointe"
+        for a in release["assets"]:
+            if a["name"] != nom_joint or remplace or a["size"] != archive.stat().st_size:
+                gh.appel("DELETE", f"/releases/assets/{a['id']}")
+        if not any(a["name"] == nom_joint and not remplace and a["size"] == archive.stat().st_size
+                   for a in release["assets"]):
+            url = release["upload_url"].split("{")[0] + "?name=" + urllib.parse.quote(nom_joint)
             gh.appel("POST", url, corps=archive.read_bytes(), type_corps="application/zip")
             envoi = f"archive envoyée ({archive.stat().st_size // 1024} Ko)"
-        print(f"{etiquette} : {etat}, {'brouillon' if release['draft'] else 'publique'}, {envoi}\n  {release['html_url']}")
+        print(f"{mod} {v} : {etat}, {'brouillon' if release['draft'] else 'publique'}, {envoi}")
+        if not release["draft"]:
+            print(f"  https://github.com/{proprio}/{nom}/releases/tag/{mod}\n"
+                  f"  https://github.com/{proprio}/{nom}/releases/download/{mod}/{nom_joint}")
 
 
 if __name__ == "__main__":

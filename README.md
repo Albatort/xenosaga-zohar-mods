@@ -9,13 +9,29 @@ Ce dépôt contient les scripts et les sources éditables des mods, mais aucun f
 | Mod | Contenu |
 | --- | --- |
 | `x1-fr` | Episode I : la traduction de Noug (patch v1.30), complétée (combat, menus, mini-jeux, terminal), images du combat et du titre redessinées, sous-titres des vidéos |
-| `x2-fr`, `x2-de` | Episode II : les textes et images de la version européenne officielle, en français ou en allemand, plus environ 150 textes d'interface absents du disque |
+| `x2-fr`, `x2-de` | Episode II : les textes et images de la version européenne officielle, en français ou en allemand, plus environ 160 textes d'interface absents du disque |
 | `x3-fr` | Episode III : la traduction de Noug (patch v1.00), complétée (menus, narrations, base de données, puzzle), images redessinées |
 | `x1-polices-hd`, `x2-polices-hd`, `x3-polices-hd` | Polices 4 fois plus nettes, pour toutes les langues en alphabet latin |
 
 Ce que nous avons traduit nous-mêmes l'a été avec l'aide d'une IA. Les corrections sont bienvenues.
 
 Il faut Zohar 0.4.0 ou plus récent.
+
+## Télécharger
+
+Chaque mod a une page de téléchargement, mise à jour à chaque version : ces liens ne changent pas.
+
+| Mod | Page | Archive |
+| --- | --- | --- |
+| `x2-fr` | [x2-fr](https://github.com/Albatort/xenosaga-zohar-mods/releases/tag/x2-fr) | [x2-fr.zip](https://github.com/Albatort/xenosaga-zohar-mods/releases/download/x2-fr/x2-fr.zip) |
+| `x2-de` | [x2-de](https://github.com/Albatort/xenosaga-zohar-mods/releases/tag/x2-de) | [x2-de.zip](https://github.com/Albatort/xenosaga-zohar-mods/releases/download/x2-de/x2-de.zip) |
+| `x1-polices-hd` | [x1-polices-hd](https://github.com/Albatort/xenosaga-zohar-mods/releases/tag/x1-polices-hd) | [x1-polices-hd.zip](https://github.com/Albatort/xenosaga-zohar-mods/releases/download/x1-polices-hd/x1-polices-hd.zip) |
+| `x2-polices-hd` | [x2-polices-hd](https://github.com/Albatort/xenosaga-zohar-mods/releases/tag/x2-polices-hd) | [x2-polices-hd.zip](https://github.com/Albatort/xenosaga-zohar-mods/releases/download/x2-polices-hd/x2-polices-hd.zip) |
+| `x3-polices-hd` | [x3-polices-hd](https://github.com/Albatort/xenosaga-zohar-mods/releases/tag/x3-polices-hd) | [x3-polices-hd.zip](https://github.com/Albatort/xenosaga-zohar-mods/releases/download/x3-polices-hd/x3-polices-hd.zip) |
+
+`x1-fr` et `x3-fr` ne sont pas encore diffusés : ils attendent l'accord de Noug.
+
+Chaque archive contient le mod (`.zpk`), son lisez-moi et des captures. Dans le lanceur de Zohar, ouvrez l'écran Mods du jeu, cliquez sur « Add a mod » et choisissez le `.zpk`.
 
 ## Reconstruire les mods
 
@@ -60,9 +76,10 @@ python tools/polices_hd.py
 python tools/archives.py
 
 # 6. Publier une Release GitHub par mod (commit poussé d'abord)
-python tools/releases.py --essai    # ce qui serait fait
-python tools/releases.py            # brouillons, à relire sur GitHub
-python tools/releases.py --publie   # Releases publiques
+python tools/releases.py --essai       # ce qui serait fait
+python tools/releases.py               # met à jour (une nouvelle Release reste en brouillon)
+python tools/releases.py --publie      # Releases publiques
+python tools/releases.py --brouillon   # repassées en brouillon
 ```
 
 Chaque script de construction lance `zmod check` à la fin. Seul `x3-polices-hd` doit afficher une erreur : la taille de sa planche est celle que le jeu demande, pas celle que `zmod` attend.
