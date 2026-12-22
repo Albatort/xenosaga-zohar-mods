@@ -148,13 +148,16 @@ def main():
     gh = GitHub(proprio, nom, jeton())
     if gh.appel("GET", f"/commits/{commit}") is None:
         sys.exit(f"le commit {commit[:7]} n'est pas sur GitHub ({proprio}/{nom}) : le pousser d'abord")
-    existantes = {r["tag_name"]: r for r in gh.releases()}
+    toutes = gh.releases()
 
     for mod in mods:
         v = version(mod)
         etiquette, archive = f"{mod}-v{v}", ROOT / "dist" / f"{mod}-{v}.zip"
-        champs = {"name": f"{nom_du_mod(mod)} {v}", "body": notes(mod), "draft": not publie}
-        release = existantes.get(etiquette)
+        # un brouillon mis à jour sans tag_name perd son étiquette (untagged-...) : la renvoyer
+        # toujours, et reconnaître aussi un brouillon à son titre
+        champs = {"tag_name": etiquette, "name": f"{nom_du_mod(mod)} {v}", "body": notes(mod), "draft": not publie}
+        release = next((r for r in toutes if r["tag_name"] == etiquette), None) or \
+            next((r for r in toutes if r["draft"] and r["name"] == champs["name"]), None)
         if release:
             if release["draft"] is False and not publie:
                 champs["draft"] = False  # ne jamais repasser une Release publique en brouillon
