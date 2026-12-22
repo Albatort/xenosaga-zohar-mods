@@ -121,9 +121,17 @@ MainMenu:192,entry 192,Equip Accessories,Extras ausrüsten
 MainMenu:193,entry 193,Skills,Fähigkeiten
 MainMenu:195,entry 195,Character Select,Charakterauswahl
 MainMenu:196,entry 196,Ether,Äther
+MainMenu:200,entry 200,Clear data check,Prüfung der Abschlussdaten
+MainMenu:206,entry 206,Unlock special features for Xenosaga EPISODE II!,Spezielle Inhalte für Xenosaga EPISODE II freischalten!
+MainMenu:207,entry 207,Check for Xenosaga EPISODE I clear data?,Nach Abschlussdaten von Xenosaga EPISODE I suchen?
+MainMenu:208,entry 208,No memory card (8MB) (for PlayStation®2) inserted.,Keine Memory Card (8MB) (für PlayStation®2) eingesteckt.
+MainMenu:209,entry 209,$rx116;$ry30;No clear data found.,$rx87;$ry30;Keine Abschlussdaten gefunden.
+MainMenu:210,entry 210,Clear data check complete.,Prüfung der Abschlussdaten abgeschlossen.
+MainMenu:211,entry 211,$rx126;Feature unlocked!,$rx112;Inhalt freigeschaltet!
 MainMenu:212,entry 212,$rx60;Earned Swimsuit for Ziggy and KOS-MOS.,$rx60;Badeanzug für Ziggy und KOS-MOS erhalten.
 MainMenu:213,entry 213,$rx100;Earned Geriatric Swimsuit.,$rx100;Geriatrischen Badeanzug erhalten.
 MainMenu:214,entry 214,End setup?,Konfiguration beenden?
+MainMenu:216,entry 216,Xenocomi (unavailable in the US),Xenocomi (in den USA nicht erhältlich)
 MainMenu:218,entry 218,Checking memory card (8MB) (for PlayStation®2) in\nMEMORY CARD slot ０.,Überprüft Memory Card (8MB) (für PlayStation®2) in\nMEMORY CARD-Steckplatz ０.
 MainMenu:219,entry 219,Please do not remove memory card (8MB) (for PlayStation®2)\nor switch off the console.,Bitte die Memory Card (8MB) (für PlayStation®2)\nnicht entfernen und die Konsole nicht neu starten oder ausschalten.
 MainMenu:220,entry 220,No memory card (8MB) (for PlayStation®2) found in\nMEMORY CARD slot 1.,Keine Memory Card (8MB) (für PlayStation®2) in\nMEMORY CARD-Steckplatz 1 gefunden.

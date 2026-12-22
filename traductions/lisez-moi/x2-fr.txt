@@ -1,4 +1,4 @@
-Xenosaga Episode II - Français (version 0.1)
+Xenosaga Episode II - Français (version 0.2)
 Mod pour Project Zohar : https://github.com/OpokXeno/project-zohar
 
 Xenosaga Episode II en français. Le mod se joue avec la version

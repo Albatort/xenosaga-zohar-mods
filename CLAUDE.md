@@ -29,7 +29,7 @@ Fournies par l'utilisateur :
 - [x] x2-fr et x2-de 0.1 : construits (textes et images), vus en jeu (scène, vidéo, menus, combat, titre)
 - [x] x1-fr 0.1 : construit, vu en jeu (terrain et cinématique)
 - [x] x1-fr : ce que Noug a laissé en anglais traduit par nous (combat, menus, mini-jeux, terminal, ~900 répliques), vu en jeu
-- [x] Archives produites (`tools/archives.py`, 18/12/2026 : `mods/<mod>.zpk`, et `dist/<mod>-<version>.zip` pour les quatre, avec lisez-moi et captures) : x1-fr 0.3, x2-fr 0.1, x2-de 0.1, x3-fr 0.3 (x1 et x3 demandent Zohar 0.4.0). `zmod check` : 0 erreur partout. Chacune chargée en jeu. Non diffusées : accords de Noug et tutoriels de x1 (fichiers du jeu) à régler avant
+- [x] Archives produites (`tools/archives.py`, 18/12/2026 : `mods/<mod>.zpk`, et `dist/<mod>-<version>.zip` pour les quatre, avec lisez-moi et captures) : x1-fr 0.3, x2-fr 0.2, x2-de 0.2 (22/12/2026 : contrôle des données de fin de l'Episode I, vide sur le disque européen), x3-fr 0.3 (x1 et x3 demandent Zohar 0.4.0). `zmod check` : 0 erreur partout. Chacune chargée en jeu. Non diffusées : accords de Noug et tutoriels de x1 (fichiers du jeu) à régler avant
 - [ ] x1-fr : faire relire nos traductions
 - [x] Glossaire appliqué (règles de l'utilisateur, 18/12/2026) : x2 l'emporte sur Noug, les noms que Noug a laissés en anglais dans x3 sont traduits, tous les textes suivent (Noug compris). x3 : combat et menu des éthers vus en jeu
 - [x] x3 : `BOOST` redessiné en `TURBO` (planches `window0-2`, deux versions), « R1 Turbo » ajouté (`njBtlText:0:41`), vus en jeu ; x1 vu en jeu après harmonisation (combat, menu)

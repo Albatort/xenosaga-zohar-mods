@@ -138,21 +138,17 @@ MainMenu:192,entry 192,Equip Accessories,Sélection des auxiliaires
 MainMenu:193,entry 193,Skills,Compétences
 MainMenu:194,entry 194,Tutorial,Didacticiel
 MainMenu:195,entry 195,Character Select,Choix du personnage
-MainMenu:200,entry 200,Clear data check,-
-MainMenu:201,entry 201,Xenosaga EPISODE I,-
-MainMenu:202,entry 202,Xenosaga EPISODE I Reloaded,-
-MainMenu:203,entry 203,Xenosaga Freaks,-
-MainMenu:206,entry 206,Unlock special features for Xenosaga EPISODE II!,-
-MainMenu:207,entry 207,Check for Xenosaga EPISODE I clear data?,-
-MainMenu:208,entry 208,No memory card (8MB) (for PlayStation®2) inserted.,-
-MainMenu:209,entry 209,$rx116;$ry30;No clear data found.,-
-MainMenu:210,entry 210,Clear data check complete.,-
-MainMenu:211,entry 211,$rx126;Feature unlocked!,-
+MainMenu:200,entry 200,Clear data check,Contrôle des données de fin
+MainMenu:206,entry 206,Unlock special features for Xenosaga EPISODE II!,Débloquer des bonus dans Xenosaga EPISODE II !
+MainMenu:207,entry 207,Check for Xenosaga EPISODE I clear data?,Rechercher des données de fin de Xenosaga EPISODE I ?
+MainMenu:208,entry 208,No memory card (8MB) (for PlayStation®2) inserted.,Pas de memory card (8MB) (pour PlayStation®2).
+MainMenu:209,entry 209,$rx116;$ry30;No clear data found.,$rx90;$ry30;Aucune donnée de fin trouvée.
+MainMenu:210,entry 210,Clear data check complete.,Contrôle des données de fin terminé.
+MainMenu:211,entry 211,$rx126;Feature unlocked!,$rx129;Bonus débloqué !
 MainMenu:212,entry 212,$rx60;Earned Swimsuit for Ziggy and KOS-MOS.,$rx60;Gagné : tenue de plongée pour Ziggy et KOS-MOS.
 MainMenu:213,entry 213,$rx100;Earned Geriatric Swimsuit.,$rx100;Gagné : tenue de plongée du vieil homme.
 MainMenu:214,entry 214,End setup?,Terminer réglages ?
-MainMenu:215,entry 215,$rx152;EPISODE I,-
-MainMenu:216,entry 216,Xenocomi (unavailable in the US),-
+MainMenu:216,entry 216,Xenocomi (unavailable in the US),Xenocomi (indisponible aux États-Unis)
 MainMenu:218,entry 218,Checking memory card (8MB) (for PlayStation®2) in\nMEMORY CARD slot ０.,Vérification de la memory card (8MB) (pour PlayStation®2) \ndans la fente pour MEMORY CARD N° ０.
 MainMenu:219,entry 219,Please do not remove memory card (8MB) (for PlayStation®2)\nor switch off the console.,Ne pas retirer la memory card (8MB) (pour PlayStation®2) \nni éteindre la console.
 MainMenu:220,entry 220,No memory card (8MB) (for PlayStation®2) found in\nMEMORY CARD slot 1.,Pas de memory card (8MB) (pour PlayStation®2) dans la \nfente pour MEMORY CARD N° 1.
