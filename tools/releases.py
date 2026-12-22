@@ -171,11 +171,11 @@ def main():
         draft = True if brouillon else False if publie else etait_brouillon
         ancienne = release["tag_name"] if release else None
 
-        # l'étiquette suit le dernier commit : la supprimer si elle est ailleurs (GitHub passe alors la
-        # Release en brouillon : le PATCH qui suit la recrée et rétablit l'état voulu)
+        # l'étiquette suit le dernier commit : déplacée, jamais supprimée (GitHub repasse en brouillon, avec
+        # retard, une Release dont l'étiquette a disparu, même recréée entre-temps)
         ref = gh.appel("GET", f"/git/ref/tags/{mod}")
         if ref and ref["object"]["sha"] != commit:
-            gh.appel("DELETE", f"/git/refs/tags/{mod}")
+            gh.appel("PATCH", f"/git/refs/tags/{mod}", {"sha": commit, "force": True})
         # un brouillon mis à jour sans tag_name perd son étiquette : toujours la renvoyer
         champs = {"tag_name": mod, "target_commitish": commit, "name": titre, "body": notes(mod),
                   "draft": draft, "make_latest": "false"}
