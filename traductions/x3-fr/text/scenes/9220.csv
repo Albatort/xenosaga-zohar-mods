@@ -1,0 +1,8 @@
+id,context,original,text
+9220:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9220:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9220:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9220:114,Ziggy,[Ziggy]I guess the Zohar isn't here.,[Ziggy]J'ai l'impression que le Zohar n'est pas ici.
+9220:115,Shion,"[Shion]No, it's here. It's located deeper\nbeneath the ground.<f>","[Shion]Oui, il est ici. Il est seulement enfoui plus\nprofondément.<f>"
+9220:116,Shion,[Shion]It's calling me...it's this way.,[Shion]Il m'appelle... c'est par là.
+9220:117,Jr.,"[Jr.]All right, let's go where Shion is taking us.\nZohar and Abel may actually be there.","[Jr.]D'accord, allons là où Shion nous emmène.\nLe Zohar et Abel y seront peut-être."

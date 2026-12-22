@@ -1,0 +1,12 @@
+id,context,original,text
+1060:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1060:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1060:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1060:112,"talk.Msg, talk window",Move?<f>,Se téléporter ?<f>
+1060:130,Shion,[Shion]I'll have to go through Sector 4\nto get to the main server room. \nThere's no turning back! ,[Shion]Je dois passer par le Secteur 4\npour rejoindre la salle du serveur principal.\nNous ne pouvons plus faire marche arrière !
+1060:131,Shion,[Shion]It's a guard system again.<f>,[Shion]Encore un robot de surveillance.<f>
+1060:132,Shion,[Shion]Might as well use the trap that\nI just got.<f>,[Shion]Autant me servir des pièges que\nje viens de récupérer.<f>
+1060:133,Shion,"[Shion]This trap is long-range control type,\nso I'll need to first set it and then\ndetonate it.<f>","[Shion]Ce piège possède un détonateur à distance,\nalors je dois d'abord le lancer puis\nle faire exploser.<f>"
+1060:134,Shion,[Shion]I'll need to set the trap with <R2> + <□>\nand then press <□> to detonate it.,[Shion]Je dois poser le piège avec <R2> + <□>\net appuyer sur <□> pour le déclencher.
+1060:135,Shion,"[Shion]I'll know how many traps I have in\nstock by the icons on the bottom of \nthe screen, so that should make my\nbattle strategy easier.",[Shion]Je peux savoir combien il me reste\nde pièges grâce aux icônes en bas à\ndroite de l'écran. Ce sera plus facile\nd'un point de vue stratégique.
+1060:137,"talk.Msg, talk window",No response.,Rien ne s'affiche.

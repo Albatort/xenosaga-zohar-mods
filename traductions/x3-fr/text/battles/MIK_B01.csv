@@ -1,0 +1,5 @@
+id,context,original,text
+MIK_B01:4,"robo.msgOpen, battle message",Stop the enemy's special attack with ambush!,Arrête l'attaque spéciale de\nl'ennemi avec une embuscade !
+MIK_B01:5,"robo.msgOpen, battle message",Unable to execute special attacks!,Incapable d'effectuer une attaque spéciale !
+MIK_B01:13,"robo.dispSkillName, skill name",Anima Awakening,Eveil de l'Anima
+MIK_B01:25,"robo.dispSkillName, skill name",Defense increased.,Défense augmentée.

@@ -1,0 +1,6 @@
+id,context,original,text
+1950:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1950:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1950:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1950:124,"talk.Msg, talk window",Move?<f>,Utiliser l'ascenseur ?<f>
+1950:125,"talk.Msg, talk window","Due to special nighttime security measures,\nmovement within Sections 7 and 9 is restricted.","En raison des mesures de sécurité nocturnes,\nles déplacements dans les Sections 7 et 9\nsont limités."

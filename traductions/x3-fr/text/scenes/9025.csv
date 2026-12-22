@@ -1,0 +1,12 @@
+id,context,original,text
+9025:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9025:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9025:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9025:113,Jr.,[Jr.]Is this it?<f>,[Jr.]C'est ici ?<f>
+9025:115,Ziggy,[Ziggy]Yes.<f>,[Ziggy]Oui.<f>
+9025:117,Jin,[Jin]It looks like a religious facility of\nsome kind.<f>,[Jin]On dirait un bâtiment religieux.<f>
+9025:119,Canaan,[Canaan]It's a cathedral built by Ormus to\nworship the Zohar.<f>,[Canaan]C'est une cathédrale construite\npar Ormus pour vénérer le Zohar.<f>
+9025:121,Canaan,[Canaan]Pilgrimage Meetings with the\nFederation and other such\nactivities took place here.<f>,[Canaan]Des réunions de pèlerinage avec la\nFédération et d'autres activités\nde ce genre ont eu lieu ici.<f>
+9025:123,Ziggy,"[Ziggy]Yes, but that's only the official\nstory.<f>","[Ziggy]Oui, mais ce n'est que la partie\nofficielle.<f>"
+9025:125,Ziggy,"[Ziggy]In reality, the research of the Zohar\ntook place underneath.<f>","[Ziggy]En réalité, les recherches sur\nle Zohar ont eu lieu en dessous.<f>"
+9025:127,Jr.,"[Jr.]No wonder this place looks\nshady. All right, let's go inside.<f>","[Jr.]Pas étonnant que cet endroit\nparaît louche.\nTrès bien, entrons.<f>"

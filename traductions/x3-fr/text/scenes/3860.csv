@@ -1,0 +1,8 @@
+id,context,original,text
+3860:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3860:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3860:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3860:123,Durandal Loop Line,[Durandal Loop Line]Please enter your destination.<f>,[Ligne du Durandal]Veuillez entrer votre destination.<f>
+3860:124,"talk.Sel, choices",Dock\nIsolation Area\nPark\nBridge\nCancel entry,Quai\nZone de Confinement\nParc\nPont\nAnnuler
+3860:125,Durandal Loop Line,[Durandal Loop Line]Destination entry canceled.,[Ligne du Durandal]Destination annulée.
+3860:126,Third Residential Area Station,[Third Residential Area Station]Third Residential Area is currently\nin first order emergency alert.,[Station du Troisième Quartier Résidentiel]Le Troisième Quartier Résidentiel est actuellement\nen état d'alerte de premier ordre.

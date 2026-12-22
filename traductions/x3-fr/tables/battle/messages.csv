@@ -1,0 +1,92 @@
+id,text
+1,Attaque
+2,Attaquer un adversaire.
+3,Technique
+4,Utiliser une technique.
+6,Utiliser un ether.
+7,Objets
+8,Utiliser un objet.
+9,Att. Sp{e9}ciale
+10,Utiliser une attaque sp{e9}ciale.
+11,Changer
+12,Changer le personnage.
+13,S'enfuir
+14,Tenter de fuir le combat.
+15,Attaque
+16,Attaquer un adversaire.
+17,Objets
+18,Utiliser un objet.
+20,Utiliser le R{e9}ceptacle d'Anima.
+21,Att. Sp{e9}ciale
+22,Utiliser une attaque sp{e9}ciale.
+23,Strat{e9}gie
+24,Open the Strategy menu.
+25,Anima NV 1
+26,Enclencher l'Anima de niveau 1.
+27,Anima NV 2
+28,Enclencher l'Anima de niveau 2.
+29,Anima NV 3
+30,Enclencher l'Anima de niveau 3.
+31,Le r{e9}ceptacle d'Anima est manquant.
+32,S'enfuir
+33,Tenter de fuir le combat.
+35,Redonne une petite quantit{e9} de PV. Se met en position de d{e9}fense jusqu'au prochain tour.
+36,Vol r{e9}ussi 
+38,Vol r{e2}t{e9}.
+39,Rien {e0} voler.
+40,Fuite
+41,Valider
+42,Annuler
+43,Garde
+44,Attaque
+45,D{e9}fense
+46,Ordres
+47,Souple : alterne attaque et soins selon la situation.
+48,Attaque : se concentre sur l'attaque. Pas de soins.
+49,D{e9}fense : priorit{e9} aux soins. Pas d'Anima.
+50,Contr{f4}l{e9} par le joueur.
+51,Explosion de Mine F
+52,Un tour avant explosion.
+53,Deux tours avant explosion.
+54,Trois tours avant explosion.
+55,Quatre tours avant explosion.
+56,Cinq tours avant explosion.
+57,Six tours avant explosion.
+58,ATTAQUE PREVENTIVE
+59,ATTAQUE DE DOS
+60,ATTAQUE PAR DERRIERE
+62,EMBUSCADE
+63,Ether scell{e9}.
+64,Pas assez de PE.
+65,Aucun changement.
+69,Impossible de changer un personnage sp{e9}cial.
+70,Al{e9}atoire
+73,PV Killer
+74,Bonus Turbo
+75,Bonus Anima
+76,Objets
+77,Objets
+78,Objets
+79,Objets E.S.
+80,Objets E.S.
+81,Objets
+82,Objets
+83,Arme
+84,Armure
+85,Pendentif
+87,Anneau
+88,Arme E.S.
+89,Blindage E.S.
+90,G{e9}n{e9}rateur E.S.
+91,CPU E.S.
+92,Disque E.S.
+93,Cr{e9}dits
+94,Objet Sp{e9}cial
+95,Objet Sp{e9}cial
+96,Objets
+97,Objet Sp{e9}cial
+105,D{e9}fense
+106,Se mettre en position de d{e9}fense jusqu'au prochain tour.
+108,Un tour avant cristallisation.
+109,Deux tours avant cristallisation.
+110,Trois tours avant cristallisation.

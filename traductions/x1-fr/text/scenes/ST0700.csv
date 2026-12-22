@@ -1,0 +1,4 @@
+id,context,original,text
+ST0700:124,ST0700.<init>,Discovered Segment Address No. 14.,Vous avez découvert l'Adresse Fragmentaire No. 14.
+ST0700:125,ST0700.<init>,It is marked as Segment Address No. 14.,Il est inscrit Adresse Fragmentaire No. 14.
+ST0700:126,ST0700.<init>,"Segment Address No. 14, decoding complete.","Adresse Fragmentaire No. 14, décodage effectué."

@@ -1,0 +1,57 @@
+id,context,original,text
+8475:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8475:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8475:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8475:113,Mary,[Mary]How about on your side? Found\nanything?<f>,[Mary]Ca donne quoi de votre côté ?\nVous avez trouvé quelque chose ?<f>
+8475:115,100-Series,[100-Series]Nothing yet. There are no signs\nof the Elsa or any E.S.s in the\nU.M.N. region.<f>,[Série-100]Toujours rien. Aucun signe de\nl'Elsa ou d'un E.S. dans l'espace\nU.M.N..<f>
+8475:117,Mary,[Mary]There ain't even a log?<f>,[Mary]Il n'y a vraiment aucune trace ?<f>
+8475:119,100-Series,[100-Series]None.<f>,[Série-100]Rien.<f>
+8475:121,Shelley,[Shelley]How is that possible?<f>,[Shelley]Comment est-ce possible ?<f>
+8475:123,Shelley,"[Shelley]If they were transferred in some\nsort of accident, a log should\nexist.<f>","[Shelley]S'ils ont été transférés par\naccident, il devrait y avoir\nune trace.<f>"
+8475:125,100-Series,[100-Series]They may have been reduced to\nPlanck-scale along with the\nhypersphere.<f>,[Série-100]Ils ont peut-être été réduits à\nl'échelle de Planck en même temps\nque l'hypersphère.<f>
+8475:127,Mary,[Mary]No way!<f>,[Mary]Je ne peux pas y croire !<f>
+8475:129,Mary,"[Mary]Oh, where've you gone, Little\nMaster? And Master Gaignun is\naway, too.<f>","[Mary]Oh, où es-tu, Petit Maître ?\nEt Maître Gaignun qui n'est pas\nlà.<f>"
+8475:131,Mary,[Mary]Little Master?!<f>,[Mary]Petit Maître ?<f>
+8475:133,Mary,[Mary]Huh!<f>,[Mary]Huh !<f>
+8475:135,Shelley,[Shelley]Committee Member Juli Mizrahi.<f>,[Shelley]Madame Juli Mizrahi.<f>
+8475:137,Juli,[Juli]I assume from the tone of your\nvoice that something's gone\nwrong.<f>,"[Juli]A vous entendre, je devine que\nquelque chose ne va pas.<f>"
+8475:139,Shelley,[Shelley]The Little Master vanished along with\nthe research target. We're searching\nfor them now.<f>,[Shelley]Le Petit Maître a disparu en même\ntemps que la cible. Nous sommes\nà leur recherche.<f>
+8475:141,Juli,[Juli]What? You still don't know where\nthey are?<f>,[Juli]Quoi ? Vous ne savez toujours pas\noù ils sont passés ?<f>
+8475:143,Shelley,"[Shelley]Unfortunately, no.<f>","[Shelley]Malheureusement, non.<f>"
+8475:145,Juli,[Juli]I see.<f>,[Juli]Je vois.<f>
+8475:147,Shelley,"[Shelley]Committee Member Mizrahi, I presume\nyou did not contact us to check on the\nsituation.<f>","[Shelley]Madame Mizrahi, je présume que\nvous ne nous contactez pas pour\navoir un rapport sur la situation.<f>"
+8475:149,Juli,"[Juli]Yes, there's been a new\ndevelopment in the Federation\ngovernment.<f>","[Juli]Oui, il y a du nouveau concernant\nle gouvernement de la Fédération.<f>"
+8475:151,Juli,[Juli]I wanted to inform you\nat once.<f>,[Juli]Je voulais vous avertir au plus\nvite.<f>
+8475:153,Shelley,[Shelley]You sound serious. What is this new\ndevelopment?<f>,[Shelley]Ca a l'air sérieux.\nDe quoi s'agit-il ?<f>
+8475:155,Juli,[Juli]The Federation government is\nmoving forward with plans for a\nfull-scale invasion.<f>,[Juli]Ils se préparent à orchestrer\nune invasion à grande échelle.<f>
+8475:157,Mary,[Mary]What!?! Where!?!<f>,[Mary]Quoi ? Où ça ?<f>
+8475:159,Juli,[Juli]The birthplace of the Ormus\nOrganization. Planet Michtam.<f>,[Juli]Dans le berceau de l'Organisation\nOrmus. La planète Michtam.<f>
+8475:161,Juli,[Juli]The Federation fleet has already\nset course and is employing the\nnewly-completed Merkabah.<f>,[Juli]La flotte de la Fédération s'est\ndéjà mise en route et est en\ntrain de déployer le tout nouveau\nMerkabah.<f>
+8475:163,Mary,[Mary]The Merkabah?! So Dmitri Yuriev is\nbehind this?<f>,[Mary]Le Merkabah ? Alors Dmitri Yuriev\nest derrière tout ça ?<f>
+8475:165,Juli,"[Juli]Yes. If something isn't done, the\nchaotic wars of the past may\ndescend upon us again.<f>","[Juli]Oui. Si nous ne faisons rien, les\nguerres chaotiques du passé\npourraient refaire surface.<f>"
+8475:167,Juli,[Juli]Or perhaps something even worse.<f>,[Juli]Ou pire.<f>
+8475:169,Mary,[Mary]Are they planning to wipe out\nOrmus?!<f>,[Mary]Ils ont l'intention de détruire\nOrmus ?<f>
+8475:171,Shelley,[Shelley]What should we do?<f>,[Shelley]Que devons-nous faire ?<f>
+8475:173,Juli,[Juli]We'll wait and see. Depending on\nthe situation--<f>,[Juli]Nous allons attendre. Selon ce\nqui va se passer...<f>
+8475:175,Shelley,[Shelley]The Federation military may become\nour enemy?<f>,[Shelley]L'armée de la Fédération pourrait\ndevenir notre ennemi ?<f>
+8475:177,Juli,[Juli]Dmitri must have a reason for\nheading to Michtam.<f>,[Juli]Dmitri doit avoir une bonne\nraison de se diriger vers\nMichtam.<f>
+8475:179,Juli,[Juli]That man wouldn't move the entire\nfleet just to suppress them.<f>,[Juli]Cet homme ne monopoliserait pas\ntoute une flotte juste pour aller\nles éliminer.<f>
+8475:181,Mary,"[Mary]So, there's something there, huh?<f>","[Mary]Il y a quelque chose là-bas,\nhein ?<f>"
+8475:183,Juli,[Juli]There was a record of an object\nin the remaining fragments of\nthe Y-Data inside MOMO.<f>,[Juli]Un objet était enregistré dans\nles fragments restants des\nDonnées Y de MOMO.<f>
+8475:185,Juli,[Juli]That object was taken by a faction\nof the Immigrant Fleet when they\nleft Lost Jerusalem.<f>,[Juli]Cet objet fut emporté par une\nfaction de la Flotte des Immigrants\nlorsqu'ils ont quitté la Jerusalem\nPerdue.<f>
+8475:187,Shelley,[Shelley]An object?<f>,[Shelley]Un objet ?<f>
+8475:189,Juli,[Juli]The Eternal Circle -- Zarathustra.<f>,[Juli]Le Cercle Eternel...\nZarathoustra.<f>
+8475:191,Mary,[Mary]Zarathustra?<f>,[Mary]Zarathoustra ?<f>
+8475:193,Juli,[Juli]We're still investigating exactly\nwhat it is.<f>,[Juli]Nous cherchons encore à savoir\nce que c'est.<f>
+8475:195,Juli,"[Juli]But Dmitri has the Y-Data as well,\nand his is in a more complete\nform than ours.<f>","[Juli]Mais Dmitri est aussi en possession\ndes Données Y, et elles sont en\nmeilleures états que les nôtres.<f>"
+8475:197,Juli,[Juli]I have a feeling his actions may be\nrelated to that object.<f>,[Juli]J'ai le sentiment que ses actions\nont quelque chose à voir avec\ncet objet.<f>
+8475:201,Juli,[Juli]You have the E.S.s and the\nemulators. So you may be able to\nstop Dmitri.<f>,[Juli]Vous avez les E.S. et les\némulateurs. Alors vous devez être\nen mesure de stopper Dmitri.<f>
+8475:203,Juli,"[Juli]You would receive full support\nfrom Representative Helmer, in\nsuch a case.<f>","[Juli]Dans ce cas de figure, le\nReprésentant Helmer vous\nsoutiendra pleinement.<f>"
+8475:205,Mary,[Mary]Helmer!?! Things are that bad?<f>,[Mary]Helmer ?\nC'est si grave que ça ?<f>
+8475:207,Juli,[Juli]But we can't do anything if the\nElsa is missing.<f>,[Juli]Mais nous ne pouvons rien faire\nsans l'Elsa.<f>
+8475:209,Mary,[Mary]Leave it to us! We'll find them no\nmatter what!<f>,[Mary]On s'en occupe ! Nous allons\nles retrouver coûte que coûte !<f>
+8475:211,Mary,"[Mary]And then, if that old man is doing\nsomething stupid,<f>","[Mary]Et si jamais ce vieil homme fait\nquoi que ce soit de stupide,<f>"
+8475:213,Mary,[Mary]we'll go out there and slap him\nupside the head!<f>,[Mary]on ira lui mettre sa raclée !<f>
+8475:215,Shelley,"[Shelley]Yes. I'm sure Little Master would like\nto be a part of that, too.<f>","[Shelley]Oui. Je suis sûre que Petit\nMaître aimerait en être,\nlui aussi.<f>"
+8475:217,Juli,[Juli]I'm sorry for always asking the\nimpossible from you. I'll head\nthere myself as soon as I can.<f>,[Juli]Je suis navrée de toujours vous\ndemander l'impossible. Je m'y\nrendrai moi-même dès que je le\npourrai.<f>
+8475:218,Shelley,[Shelley]Zarathustra?<f>,[Shelley]Zarathoustra ?<f>

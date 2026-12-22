@@ -1,0 +1,499 @@
+id,context,original,text
+menutext:0,system message 0,Items,Objets
+menutext:2,system message 2,Skill Line,Compétences
+menutext:3,system message 3,Equip,Équipement
+menutext:4,system message 4,Status,État
+menutext:6,system message 6,Segment File,Fragment F
+menutext:7,system message 7,Database,BDD
+menutext:20,system message 20,Acquired ,Obtenu 
+menutext:22,system message 22,Acquired %s x %d!,Obtenu %s x %d!
+menutext:23,system message 23,Acquired ,Obtenu 
+menutext:25,system message 25,$rx-32;Normal Mode,$rx-32;Mode normal
+menutext:26,system message 26,$rx-32;Auto Mode,$rx-32;Mode auto
+menutext:27,system message 27,TRAPS,PIÈGES
+menutext:31,system message 31,Back,Retour
+menutext:32,system message 32,Close,Fermer
+menutext:33,system message 33,Details,Détails
+menutext:34,system message 34,Next Character,Personnage suiv
+menutext:35,system message 35,Next Menu,Menu suiv
+menutext:36,system message 36,Next Info,Info suiv
+menutext:37,system message 37,Set Leader,Changer de Leader
+menutext:38,system message 38,All,Zoom -
+menutext:39,system message 39,Move Cursor,Déplacer le curseur
+menutext:40,system message 40,Next Page,Page suiv
+menutext:41,system message 41,Special Function,Fonction spéciale
+menutext:42,system message 42,Special Item,Objet Spécial
+menutext:43,system message 43,Finish Settings,Terminer
+menutext:44,system message 44,Current Objective,Objectif en cours
+menutext:45,system message 45,Expand,Zoom +
+menutext:50,system message 50,ITEMS,OBJETS
+menutext:52,system message 52,SKILL LINE,COMPÉTENCES
+menutext:53,system message 53,EQUIP,ÉQUIPEMENT
+menutext:54,system message 54,STATUS,ÉTAT
+menutext:55,system message 55,PARTY,GROUPE
+menutext:56,system message 56,SEGMENT FILE,FRAGMENT F
+menutext:57,system message 57,DATABASE,BDD
+menutext:60,system message 60,LV,NV
+menutext:61,system message 61,HP,PV
+menutext:62,system message 62,EP,PE
+menutext:63,system message 63,SP,PC
+menutext:65,system message 65,STR,FOR
+menutext:68,system message 68,EVA,ESQ
+menutext:70,system message 70,EATK,EATQ
+menutext:72,system message 72,LUCK,CHAN
+menutext:73,system message 73,RESIST G,RÉSIST G
+menutext:74,system message 74,BREAK LIMIT,LIMITE DE RUPTURE
+menutext:77,system message 77,PILOT,PILOTE
+menutext:78,system message 78,POW,PUIS
+menutext:79,system message 79,ARM,BLIN
+menutext:80,system message 80,DETAILS,DÉTAILS
+menutext:81,system message 81,Character,Personnage
+menutext:83,system message 83,NUM,NBR
+menutext:84,system message 84,LIST,LISTE
+menutext:85,system message 85,PRICE,PRIX
+menutext:86,system message 86,COUNT,QUANTITÉ
+menutext:87,system message 87,CREDIT,CRÉDITS
+menutext:89,system message 89,RESULTS,TOTAL
+menutext:90,system message 90,CAUTION,ATTENTION
+menutext:91,system message 91,GUEST,INVITÉ
+menutext:93,system message 93,NEXT LV,NIV SUIV
+menutext:95,system message 95,HELP,AIDE
+menutext:100,system message 100,Buy Items,Acheter des Objets
+menutext:101,system message 101,Buy Equipment,Acheter Équipement
+menutext:102,system message 102,Buy E.S. Equipment,Acheter Équipement E.S.
+menutext:103,system message 103,Sell Items,Vendre des Objets
+menutext:104,system message 104,Sell Equipment,Vendre Équipement
+menutext:105,system message 105,Sell E.S. Equipment,Vendre Équipement E.S.
+menutext:106,system message 106,To Equip Screen,Menu Équipement
+menutext:107,system message 107,Quit,Quitter
+menutext:108,system message 108,Select the transaction.,Sélectionnez le type de transaction.
+menutext:109,system message 109,Select item to buy.,Sélectionnez l'objet à acheter.
+menutext:110,system message 110,Select quantity.,Indiquez la quantité.
+menutext:111,system message 111,Select item to sell.,Sélectionnez l'objet à vendre.
+menutext:112,system message 112,Select quantity.,Indiquez la quantité.
+menutext:113,system message 113,"Select ""Yes"" to accept..","Choisissez ""Oui"" pour accepter."
+menutext:114,system message 114,Buy item(s)?,Acheter ?
+menutext:115,system message 115,Sell item(s)?,Vendre ?
+menutext:116,system message 116,Yes,Oui
+menutext:117,system message 117,No,Non
+menutext:118,system message 118,To E.S. Equip Screen,Menu Équipement E.S.
+menutext:119,system message 119,Select the %s to buy.,Sélectionnez le/l'%s à acheter.
+menutext:120,system message 120,Shop,Magasin
+menutext:121,system message 121,Select the %s to sell.,Sélectionnez le/l'%s à vendre.
+menutext:122,system message 122,NEW,NOUVEAU
+menutext:123,system message 123,Weapon,Arme
+menutext:124,system message 124,Armor,Armure
+menutext:125,system message 125,Necklace,Pendentif
+menutext:127,system message 127,Ring,Anneau
+menutext:128,system message 128,Right-Hand/Two-Handed Weapon,Arme Main Droite/Deux Mains
+menutext:129,system message 129,Left-Hand Weapon,Arme Main Gauche
+menutext:130,system message 130,Armor Frame,Blindage
+menutext:131,system message 131,Generator,Générateur
+menutext:133,system message 133,DISK,DISQUE
+menutext:150,system message 150,Acquired %s.,Obtenu %s.
+menutext:151,system message 151,Level Up!,Niv plus 1!
+menutext:152,system message 152,Credits,Crédits
+menutext:153,system message 153,Acquired Item(s),Objet(s) Acquis
+menutext:155,system message 155,Unable to acquire item.,Vous n'avez rien obtenu.
+menutext:156,system message 156,Results,Résultats
+menutext:157,system message 157,Clear Time,Temps
+menutext:158,system message 158,Skip,Passer
+menutext:159,system message 159,Next,Suivant
+menutext:160,system message 160,Quit,Quitter
+menutext:161,system message 161,FS Bonus,Bonus CF
+menutext:170,system message 170,Guard,Garde
+menutext:171,system message 171,Attack,Attaque
+menutext:172,system message 172,Defense,Défense
+menutext:173,system message 173,Order,Ordres
+menutext:178,system message 178,Switch between attack and recovery depending on the situation.,Alterner attaque et soins selon la situation.
+menutext:179,system message 179,Focus on attack. Do not recover.,Se concentrer sur l'attaque. Pas de soins.
+menutext:180,system message 180,Priority on recovery. Do not use Anima.,Priorité aux soins. Pas d'Anima.
+menutext:181,system message 181,Player controlled.,Contrôlé par le joueur.
+menutext:200,system message 200,View and use items.,Voir et utiliser des objets.
+menutext:201,system message 201,Use recovery ether skills.,Utiliser un Ether.
+menutext:202,system message 202,Acquire skills for characters from two different skill lines.,Apprendre des compétences.
+menutext:203,system message 203,Switch equipment.,Changer d'équipement.
+menutext:204,system message 204,View status.,Voir l'état des personnages.
+menutext:205,system message 205,Change battle party and leader.,Changer la formation de combat ainsi que le leader.
+menutext:206,system message 206,View Segment File.,Voir les Fichiers fragmentaires.
+menutext:207,system message 207,View database.,Voir la Base De Données (BDD).
+menutext:208,system message 208,Change settings.,Changer les réglages.
+menutext:209,system message 209,Quit environment simulator.,Quitter le simulateur d'environnement.
+menutext:210,system message 210,Equipment,Équipement
+menutext:211,system message 211,E.S. Equipment,Équipement E.S.
+menutext:212,system message 212,"All disks will be unequipped
+when the CPU is removed.","Tous les disques seront
+retirés si le CPU est enlevé."
+menutext:213,system message 213,Change character's equipment.,Changer l'équipement des personnages.
+menutext:214,system message 214,Change E.S.'s equipment.,Changer l'équipement des E.S.
+menutext:215,system message 215,Extra character's equipment cannot be changed.,Les personnages spéciaux ne peuvent être modifiés.
+menutext:216,system message 216,WEAPON,ARME
+menutext:217,system message 217,ARMOR,ARMURE
+menutext:218,system message 218,NECKLACE,PENDENTIF
+menutext:220,system message 220,RING,ANNEAU
+menutext:221,system message 221,R-WEAPON,ARME-D
+menutext:222,system message 222,L-WEAPON,ARME-G
+menutext:223,system message 223,ARMOR FRAME,BLINDAGE
+menutext:224,system message 224,GENERATOR,GÉNÉRATEUR
+menutext:226,system message 226,DISK,DISQUE
+menutext:227,system message 227,SLOT,EMPL
+menutext:228,system message 228,NOTICE,NOTIFICATION
+menutext:229,system message 229,All disks set on the CPU have been unequipped.,Tous les disques du CPU sont déséquipés.
+menutext:230,system message 230,Select the DISK to equip. ,Sélectionnez le DISQUE à équiper. 
+menutext:231,system message 231,Left-hand weapon has been disengaged.,L'arme de la main gauche a été retirée.
+menutext:232,system message 232,Equip a left-hand weapon or a two-handed weapon.,Équipez une arme main gauche ou une arme à deux mains.
+menutext:233,system message 233,Unable to launch!,Lancement impossible !
+menutext:239,system message 239,COST,COÛT
+menutext:240,system message 240,-Remove-,-Enlever-
+menutext:241,system message 241,%%% already set.,%%% actuellement installé.
+menutext:242,system message 242,Select the equipment you would like to change.,Sélectionnez l'équipement à changer.
+menutext:243,system message 243,Select the %s to equip.,Sélectionnez l'%s à équiper.
+menutext:244,system message 244,Please select the character.,Sélectionnez le personnage.
+menutext:245,system message 245,Please select the E.S.,Sélectionnez l'E.S.
+menutext:247,system message 247,EXTENSION EFFECT,EFFET D'EXTENSION
+menutext:250,system message 250,View character's status.,Voir l'état d'un personnage.
+menutext:251,system message 251,View E.S.'s status.,Voir l'état d'un E.S..
+menutext:253,system message 253,"View current equipment, tech, and various status.","Voir l'équipement, les techniques et l'état."
+menutext:254,system message 254,View equipped skill.,Voir les compétences équipées.
+menutext:255,system message 255,LV,NIV
+menutext:257,system message 257,TECH,TECHNIQUE
+menutext:258,system message 258,ABILITY,CAPACITÉ
+menutext:259,system message 259,SPECIAL ATTACK,ATT. SPÉCIALE
+menutext:260,system message 260,View equipment and status (switch information with left and right directional buttons).,Voir l'équipement et l'état (utilisez les touches directionnelles pour changer de catégorie).
+menutext:261,system message 261,View learned ether skills (switch information with left and right directional buttons).,Voir les Ether (utilisez les touches directionnelles pour changer de catégorie).
+menutext:262,system message 262,View learned tech skills (switch information with left and right directional buttons).,Voir les techniques (utilisez les touches directionnelles pour changer de catégorie).
+menutext:263,system message 263,View learned abilities (switch information with left and right directional buttons).,Voir les aptitudes (utilisez les touches directionnelles pour changer de catégorie).
+menutext:264,system message 264,View learned special attacks (switch information with left and right directional buttons).,Voir les attaques spéciales (utilisez les touches directionnelles pour changer de catégorie).
+menutext:265,system message 265,View equipment and status (switch information with left and right directional buttons).,Voir l'équipement et l'état (utilisez les touches directionnelles pour changer de catégorie).
+menutext:299,system message 299,SOUL COUNT,NOMBRE D'AMES
+menutext:300,system message 300,Battle Formation,Formation de combat
+menutext:301,system message 301,Set Leader,Changer de Leader
+menutext:302,system message 302,Ally Strategy,Stratégie alliée
+menutext:303,system message 303,Change battle formation.,Changer la formation de combat.
+menutext:304,system message 304,Change leader.,Changer de Leader.
+menutext:305,system message 305,Set ally strategy during battle.,Choisir la stratégie des alliés en combat.
+menutext:306,system message 306,The three at the top are the attackers in battle.,Les trois du haut sont les attaquants.
+menutext:307,system message 307,The three craft at the top are the attackers in battle.,Les trois appareils du haut sont les attaquants.
+menutext:308,system message 308,Select the party leader from within the attackers.,Choisissez le leader parmi les attaquants.
+menutext:309,system message 309,Select the party leader from within the attackers.,Choisissez le leader parmi les attaquants.
+menutext:310,system message 310,Set the strategy for ally craft.,Choisir la stratégie des appareils alliés.
+menutext:311,system message 311,Select the strategy for ally craft.,Choisissez la stratégie des appareils alliés.
+menutext:312,system message 312,"Press %button7 to set as party
+leader. Only attackers can
+be set as party leader.","Appuyez sur %button7 pour changer
+le leader. Seuls les attaquants
+peuvent être leader."
+menutext:313,system message 313,Extra character cannot be set as party leader.,Les personnages spéciaux ne peuvent être leader.
+menutext:320,system message 320,$han1;$prop1;Screen Adjustment,$han1;$prop1;Déplacer l'écran
+menutext:321,system message 321,$han1;$prop1;Brightness Adjustment,$han1;$prop1;Réglage de la luminosité
+menutext:322,system message 322,$han1;$prop1;Cancel,$han1;$prop1;Annuler
+menutext:323,system message 323,$han1;$prop1;Default,$han1;$prop1;Réglages par défaut
+menutext:324,system message 324,"$han1;$prop1;Set the brightness of the screen
+so that the gray scale left of the
+▲ icon is not visible.","$han1;$prop1;Réglez la luminosité de l'écran
+jusqu'à ce que les rectangles à
+gauche du ▲ ne soient plus visibles."
+menutext:340,system message 340,You found Segment Address %d.,Vous avez découvert l'Adresse Fragmentaire N°%d.
+menutext:341,system message 341,Segment Address %d.,Adresse Fragmentaire N°%d.
+menutext:342,system message 342,Decoded Segment Address %d.,Adresse Fragmentaire N°%d décodée.
+menutext:343,system message 343,PAUSE,PAUSE
+menutext:344,system message 344,"
+
+PAUSE
+
+<△> button: skip and proceed
+START button: cancel pause","
+
+PAUSE
+
+Touche <△> : passer et continuer
+Touche START : annuler la pause"
+menutext:350,system message 350,Items,Objets
+menutext:351,system message 351,Special Items,Objets Spéciaux
+menutext:352,system message 352,Use item.,Utiliser l'Objet.
+menutext:353,system message 353,View special items in possession.,Voir les objets spéciaux en votre possession.
+menutext:354,system message 354,Select the item to use.,Sélectionnez l'objet à utiliser.
+menutext:355,system message 355,You have no items.,Vous n'avez aucun objet.
+menutext:356,system message 356,Select target.,Sélectionnez une cible.
+menutext:358,system message 358,EX Skill added to Skill line.,Compétence EX ajoutée aux compétences.
+menutext:359,system message 359,Segment File has been added.,Fragment F a été ajouté.
+menutext:370,system message 370,L1 button,Touche L1
+menutext:371,system message 371,L2 button,Touche L2
+menutext:372,system message 372,R1 button,Touche R1
+menutext:373,system message 373,R2 button,Touche R2
+menutext:374,system message 374,directional buttons,Touches directionnelles
+menutext:375,system message 375,left analog stick,Stick analogique gauche
+menutext:376,system message 376,right analog stick,Stick analogique droit
+menutext:377,system message 377,button,touche
+menutext:400,system message 400,Select character.,Sélectionnez un personnage.
+menutext:401,system message 401,Select ether skill.,Sélectionnez un Ether.
+menutext:402,system message 402,Select target.,Sélectionnez une cible.
+menutext:410,system message 410,Audio Output,Sortie Audio
+menutext:411,system message 411,Subtitles,Sous-titres
+menutext:412,system message 412,Vibration Function,Vibrations
+menutext:413,system message 413,Cursor Memory,Mémoire curseur
+menutext:414,system message 414,Display Adjustment,Affichage
+menutext:415,system message 415,Language Select,Langue
+menutext:416,system message 416,Default,Défaut
+menutext:417,system message 417,Game Controls,Commandes
+menutext:418,system message 418,Message Skip,Passer les messages
+menutext:420,system message 420,Set audio output to stereo or mono.,Mettre la sortie audio en stéréo ou en mono.
+menutext:421,system message 421,Set subtitle display for the event movies.,Afficher les sous-titres lors des séquences vidéos.
+menutext:423,system message 423,Set cursor position memory.,Réglage mémoire de la position du curseur.
+menutext:424,system message 424,Adjust display brightness and position.,Ajuster la luminosité et la position de l'écran.
+menutext:426,system message 426,Press %button5 to return to default settings.,Appuyer sur %button5 pour réinitialiser les réglages.
+menutext:427,system message 427,Press %button5 to display game controls.,Appuyez sur %button5 pour afficher les commandes.
+menutext:428,system message 428,Set message skip function.,Régler la fonction pour passer les messages.
+menutext:433,system message 433,Stereo,Stéréo
+menutext:435,system message 435,English,Anglais
+menutext:436,system message 436,English,Anglais
+menutext:437,system message 437,German,Allemand
+menutext:438,system message 438,French,Français
+menutext:439,system message 439,Italian,Italien
+menutext:440,system message 440,Spanish,Espagnol
+menutext:449,system message 449,Game Controls,Commandes
+menutext:451,system message 451,Select character.,Sélectionnez un personnage.
+menutext:452,system message 452,Class,Classe
+menutext:454,system message 454,View skill learned after reaching a specific level.,Voir les compétences apprises à un certain niveau.
+menutext:455,system message 455,Learn a new skill by using skill points.,Apprendre une compétence avec des PC.
+menutext:456,system message 456,Select a style to learn.,Sélectionnez un style.
+menutext:457,system message 457,Select a skill to learn.,Sélectionnez une compétence à apprendre.
+menutext:458,system message 458,You do not have enough skill points.,Vous n'avez pas assez de PC.
+menutext:459,system message 459,You have not reached the required level.,Vous n'avez pas le niveau adéquat.
+menutext:460,system message 460,Learn the skill?,Apprendre cette compétence ?
+menutext:461,system message 461,"Select ""Yes"" to learn the skill by using skill points.","Choisissez ""Oui"" pour apprendre la compétence avec des PC."
+menutext:462,system message 462,STYLE %s COMPLETE,STYLE %s COMPLET
+menutext:463,system message 463,Learned Style A's master skill.,Maîtrise du style A acquis.
+menutext:464,system message 464,Learned Style B's master skill.,Maîtrise du style B acquis.
+menutext:465,system message 465,Extra character cannot learn skills.,Les personnages spéciaux ne peuvent rien apprendre.
+menutext:500,system message 500,Skill,Comp.
+menutext:502,system message 502,MASTER SKILL,SUPER TALENT
+menutext:503,system message 503,MASTER,ACQUIS
+menutext:504,system message 504,Tech,Technique
+menutext:506,system message 506,Ability,Aptitude
+menutext:520,system message 520,"Support ally with status effect and
+attack ethers.","Aider vos alliés en augmentant leurs
+aptitudes."
+menutext:521,system message 521,Learn various tech attacks and throws.,Apprendre des techniques.
+menutext:522,system message 522,"Increase STR and AGI values, as well as
+powerful range attacks and double attacks.","Augmenter FOR, AGI et apprendre des
+attaques doubles ou puissantes."
+menutext:523,system message 523,"Increase EVA value and
+learn counterattack abilities.","Augmenter EVA et apprendre des
+compétences de contre-attaque."
+menutext:524,system message 524,Learn attack ethers for all attributes.,Apprendre des ethers.
+menutext:525,system message 525,Learn various tech attacks.,Apprendre divers techniques.
+menutext:526,system message 526,"Increase HP value and
+protect allies from harm.","Augmenter les PV et
+protéger ses alliés."
+menutext:527,system message 527,"Learn various single and
+range break tech attacks.","Apprendre divers attaques et
+des techniques de rupture."
+menutext:528,system message 528,"Learn fire attribute and
+powerful range tech attacks.","Apprendre des attaques de feu et
+de puissantes techniques."
+menutext:529,system message 529,"Increase HP and VIT values, and protect
+allies by standing on the frontline.","Augmenter PV et VIT, et protéger
+ses alliés en étant en première ligne."
+menutext:530,system message 530,"Emphasis on ally break recovery and
+break tech attacks.","Guérir des ruptures et
+techniques de rupture."
+menutext:531,system message 531,Learn HP absorption and Curse ether skill.,Absorber les PV et ethers de malus.
+menutext:532,system message 532,Learn physical attack and ether attacks.,Apprendre des attaques et des ethers.
+menutext:533,system message 533,"Learn status effect and
+recovery ether skills.","Apprendre des ethers de malus
+et de soin."
+menutext:534,system message 534,Support,Soutien
+menutext:535,system message 535,Attacker,Attaquant
+menutext:536,system message 536,Attacker,Attaquant
+menutext:537,system message 537,Counter,Contreur
+menutext:538,system message 538,Spell Attacker,Magicienne
+menutext:539,system message 539,Attacker,Attaquant
+menutext:540,system message 540,Blocker,Défenseur
+menutext:541,system message 541,Breaker,Briseur
+menutext:542,system message 542,Attacker,Attaquant
+menutext:543,system message 543,Blocker,Défenseur
+menutext:544,system message 544,Breaker,Briseur
+menutext:545,system message 545,Spell Attacker,Magicien
+menutext:546,system message 546,Hybrid,Hybride
+menutext:547,system message 547,Supporter,Soutien
+menutext:600,system message 600,Save,Sauvegarder
+menutext:601,system message 601,Load,Charger
+menutext:604,system message 604,Cancel,Annuler
+menutext:607,system message 607,SELECT,SÉLECTIONNER
+menutext:609,system message 609,No. %d,N°. %d
+menutext:610,system message 610,TIME,TEMPS
+menutext:611,system message 611,NO DATA,AUCUNE DONNÉE
+menutext:612,system message 612,NOW,CHARGEMENT
+menutext:613,system message 613,LOADING,EN COURS
+menutext:614,system message 614,NOT,DONNÉES
+menutext:615,system message 615,USABLE,INUTILISABLES
+menutext:616,system message 616,CORRUPTED,DONNÉES
+menutext:617,system message 617,DATA,CORROMPUES
+menutext:618,system message 618,NEW SAVE,NOUV SAUV
+menutext:619,system message 619,Unable to load.,Impossible de charger.
+menutext:620,system message 620,Unable to save.,Impossible de sauv.
+menutext:621,system message 621,Unable to load.,Impossible de charger.
+menutext:622,system message 622,Corrupted data.,Données corrompues.
+menutext:623,system message 623,Save the game?,Sauvegarder la partie ?
+menutext:624,system message 624,Load the game?,Charger la partie ?
+menutext:625,system message 625,Saving...,Enregistrement...
+menutext:626,system message 626,Loading...,Chargement...
+menutext:630,system message 630,%s LV %s%s%s,%s NIV %s%s%s
+menutext:642,system message 642,Cleared Data,Jeu terminé
+menutext:658,system message 658,Select file to save.,Sélectionnez un fichier pour sauvegarder.
+menutext:659,system message 659,Select file to load.,Sélectionnez un fichier à charger.
+menutext:661,system message 661,Overwriting selected data.,Modification du fichier sélectionné.
+menutext:667,system message 667,Save completed.,Sauvegarde effectuée.
+menutext:668,system message 668,Load completed.,Chargement effectué.
+menutext:669,system message 669,Unable to overwrite corrupted save data.,Impossible de modifier cette sauvegarde corrompue.
+menutext:670,system message 670,"Cannot load from selected save data.
+The save data is corrupt.","Impossible de charger cette sauvegarde.
+Le fichier est corrompu."
+menutext:671,system message 671,There is no save data. Unable to load.,Il n'y a pas de sauvegarde. Fichier impossible à charger.
+menutext:700,system message 700,Vector S-Line Division,Division S-Line Vector
+menutext:701,system message 701,Pedea Island,Île Pedea
+menutext:702,system message 702,Fifth Jerusalem,Cinquième Jérusalem
+menutext:703,system message 703,CAT Testing Ground,Bâtiment des TP
+menutext:705,system message 705,Floating Landmass,Morceau Terrestre
+menutext:706,system message 706,Forest,Forêt
+menutext:707,system message 707,Dabrye Mine,Mine Dabrye
+menutext:709,system message 709,ANT Facility,Bâtiment ANT
+menutext:711,system message 711,Tactical Warship Merkabah,Vaisseau de Guerre Merkabah
+menutext:713,system message 713,Abel's Ark,Arche d'Abel
+menutext:715,system message 715,Archon Cathedral,Cathédrale d'Archon
+menutext:716,system message 716,Isolated Research Facility,Centre de Recherche Isolé
+menutext:717,system message 717,Chasm,Gouffre
+menutext:718,system message 718,Michtam Underground Ruins,Ruines Souterraines de Michtam
+menutext:720,system message 720,Sector 1,Secteur 1
+menutext:721,system message 721,Sector 2,Secteur 2
+menutext:722,system message 722,Sector 5,Secteur 5
+menutext:723,system message 723,Beach,Plage
+menutext:724,system message 724,First Business District,Premier Quartier Commercial
+menutext:725,system message 725,First Business District,Premier Quartier Commercial
+menutext:726,system message 726,Möbius Hotel - Room 701,Hôtel Möbius - Chambre 701
+menutext:727,system message 727,Möbius Hotel - Room 701,Hôtel Möbius - Chambre 701
+menutext:728,system message 728,Demonstration Site,Site de Démonstration
+menutext:729,system message 729,Vector Research Wing,Aile de Recherche Vector
+menutext:730,system message 730,Connecting Bridge,Pont
+menutext:731,system message 731,Demonstration Site,Site de Démonstration
+menutext:732,system message 732,Gnosis Storage Section,Section de Stockage des Gnosis
+menutext:733,system message 733,Vector Research Wing,Aile de Recherche Vector
+menutext:734,system message 734,Maneuvering Ground,Terrain d'essai
+menutext:736,system message 736,Bedrock Layer,Couche Rocheuse
+menutext:737,system message 737,Ancient Temple - Entrance,Temple Ancien - Entrée
+menutext:738,system message 738,Ancient Temple Altar Remains,Vestiges d'un Autel
+menutext:739,system message 739,Old Transportation Gate,Ancienne Porte de Transit
+menutext:740,system message 740,Old Church,Vieille Église
+menutext:741,system message 741,Lodging House,Maison
+menutext:742,system message 742,Great Mining Location,Grand Site d'Exploitation
+menutext:743,system message 743,Urban District A - South Area,Quartier A - Zone Sud
+menutext:744,system message 744,Entrance,Entrée
+menutext:745,system message 745,Central Hall,Hall Central
+menutext:746,system message 746,Zohar Room,Salle du Zohar
+menutext:747,system message 747,A.M.W.S. Catapult,Catapulte A.M.W.S.
+menutext:749,system message 749,Urban A District,Quartier A
+menutext:750,system message 750,Emergency Stairs,Escaliers de Secours
+menutext:751,system message 751,Entrance,Entrée
+menutext:752,system message 752,Central Shaft Elevator,Ascenseur Central
+menutext:753,system message 753,Third Residential Area,Troisième Secteur Résidentiel
+menutext:754,system message 754,Core,Cœur
+menutext:755,system message 755,Space Port,Spatioport
+menutext:756,system message 756,Approach,Accès
+menutext:758,system message 758,Rope Line,Cordon
+menutext:759,system message 759,Outer Shell,Coque Extérieure
+menutext:760,system message 760,Inner Shell,Coque Intérieure
+menutext:761,system message 761,Awaken from Ice,Éveillé des glaces
+menutext:762,system message 762,Emerging from Light,Issu de la lumière
+menutext:763,system message 763,Arising from the Earth,Surgi de la terre
+menutext:764,system message 764,Born from Fire,Né du feu
+menutext:765,system message 765,Core,Cœur
+menutext:770,system message 770,End of Prologue,Fin du Prologue
+menutext:771,system message 771,End of Chapter 1,Fin du Chapitre 1
+menutext:772,system message 772,End of Chapter 2,Fin du Chapitre 2
+menutext:773,system message 773,End of Chapter 3,Fin du Chapitre 3
+menutext:774,system message 774,End of Chapter 4,Fin du Chapitre 4
+menutext:775,system message 775,End of Chapter 5,Fin du Chapitre 5
+menutext:776,system message 776,End of Chapter 6,Fin du Chapitre 6
+menutext:777,system message 777,End of Chapter 7,Fin du Chapitre 7
+menutext:778,system message 778,End of Chapter 8,Fin du Chapitre 8
+menutext:779,system message 779,Game Cleared,Jeu terminé
+menutext:780,system message 780,LOCATION,LIEU
+menutext:781,system message 781,Dive?,Plonger ?
+menutext:782,system message 782,Please select location.,Sélectionnez un lieu.
+menutext:783,system message 783,"Select ""Yes"" to execute.","Sélectionnez ""Oui"" pour exécuter."
+menutext:784,system message 784,Quit U.M.N.?,Quitter l'U.M.N.?
+menutext:785,system message 785,"Select ""Yes"" to return to access point.","Sélectionnez ""Oui"" pour retourner au point d'accès."
+menutext:786,system message 786,At least three party members are required.,Au moins trois membres sont nécessaires.
+menutext:787,system message 787,Cannot be used right now.,Ne peut être utilisé.
+menutext:788,system message 788,E.S. is unusable since the Vessel of Anima is missing.,L'E.S. est inutilisable sans le Réceptacle d'Anima.
+menutext:800,system message 800,Vector S-Line Division,Division S-Line Vector
+menutext:801,system message 801,Sector One,Secteur Un
+menutext:802,system message 802,Pedea Island,Île Pedea
+menutext:803,system message 803,Cove,Baie
+menutext:804,system message 804,CAT Testing Ground,Bâtiment des TP
+menutext:805,system message 805,Connecting Bridge,Pont
+menutext:806,system message 806,Floating Landmass,Morceau Terrestre
+menutext:807,system message 807,Starting Point,Point de Départ
+menutext:809,system message 809,Old Church,Vieille Église
+menutext:810,system message 810,Tactical Warship Merkabah,Vaisseau de Guerre Merkabah
+menutext:811,system message 811,Outer Shell,Coque Externe
+menutext:813,system message 813,Dock Area,Zone des Docks
+menutext:814,system message 814,Abel's Ark,Arche d'Abel
+menutext:815,system message 815,Starting Point,Point de Départ
+menutext:820,system message 820,Unlock a special feature for ,Débloque un bonus pour Xenosaga
+menutext:821,system message 821,Xenosaga EPISODE III by loading,EPISODE III en chargeant une sauvegarde
+menutext:822,system message 822,Xenosaga EPISODE II clear data!,du jeu fini de XENOSAGA EPISODE II !
+menutext:824,system message 824,Check for clear data?,Vérifier une sauvegarde ?
+menutext:825,system message 825,Check for clear data.,Vérifier une sauvegarde.
+menutext:827,system message 827,Data Check,Vérification des données
+menutext:828,system message 828,Unable to locate Xenosaga EPISODE II clear data.,Impossible de trouver une sauvegarde de XENOSAGA EPISODE II.
+menutext:829,system message 829,NOTICE,NOTIFICATION
+menutext:830,system message 830,"EPISODE II feature unlocked!
+Earned Shion's Vector uniform.","Bonus EPISODE II débloqué !
+Vous obtenez l'uniforme Vector de Shion."
+menutext:831,system message 831,Quit settings?,Terminer les réglages ?
+menutext:832,system message 832,Begin game with these settings?,Commencer le jeu avec ces réglages ?
+menutext:833,system message 833,Settings,Réglages
+menutext:834,system message 834,Finished checking for clear data.,Vérification de la sauvegarde terminée.
+menutext:850,system message 850,[Learning Skills],[Apprendre des Compétences]
+menutext:851,system message 851,"There are two ways to learn skills.
+
+1: Automatically learned when leveling up.
+2: Learning by using the skill points acquired in battle.","Il existe deux façons d'apprendre des compétences.
+
+1: En augmentant de niveau.
+2: En utilisant les pc acquis pendant un combat."
+menutext:852,system message 852,[Learning Skills],[Apprendre des Compétences]
+menutext:853,system message 853,"This menu lists the skills you can learn
+and the skill points necessary to learn them.
+Please check to make sure that you have 
+sufficient skill points to learn the skill.","Ce menu répertorie les compétences ainsi que le nombre
+de points dont vous avez besoin pour les apprendre.
+Vérifiez bien à avoir assez de points pour pouvoir
+apprendre la compétence voulue."
+menutext:854,system message 854,[Learning Higher Group Skills],[Compétences d'un Groupe Supérieur]
+menutext:855,system message 855,"Four skills are in a group. 
+Higher skills (in the same line) can be learned 
+once all four skills in the current group are learned.","Un groupe comprend quatre compétences.
+Pour déverrouiller un groupe, il faut que toutes
+les compétences du groupe inférieur soient acquises."
+menutext:856,system message 856,[Branch],[Embranchement]
+menutext:857,system message 857,"You can select either Style A-2 or Style B-2 in the first
+branch. The skills that can be learned in Style A are
+different from Style B. The character's abilities will change
+depending on the style you have selected.","Vous pouvez sélectionner le Style A-2 ou le Style B-2 au
+premier embranchement. Les compétences du Style A
+sont différentes de celles du Style B. Les capacités du
+personnage dépendront du style que vous aurez choisi."
+menutext:858,system message 858,[Adding Skill Groups],[Ajouter des Groupes de Compétences]
+menutext:859,system message 859,"Skill Groups are added upon finding Skill Keys. Cultivate 
+the character to your taste by acquiring extra skills.","Des groupes de compétences peuvent être ajoutés en
+trouvant des Clés de Compétences."
+menutext:900,system message 900,All Equipment,Tout voir
+menutext:901,system message 901,Newly Acquired,Nouveaux
+menutext:902,system message 902,Display all equipment in possession.,Afficher tout l'équipement.
+menutext:903,system message 903,Display recently acquired equipment (maximum 50).,Afficher l'équipement récent (50 maximum).
+menutext:904,system message 904,Equipment,Équipement
+menutext:905,system message 905,E.S. Equipment,Équipement E.S.
+menutext:906,system message 906,Press %button5 to switch to equipment screen.,Appuyez sur %button5 pour aller au menu équipement.

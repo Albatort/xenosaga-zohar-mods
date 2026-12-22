@@ -1,0 +1,10 @@
+# 1001_1 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+219 363 Allen, il semble y avoir un problème visuel\avec la connexion du terrain.
+432 531 Ah... je vois une disjonction\au niveau du domaine MT, chemin K12.
+539 655 On dirait aussi que... le lien bi-directionnel\dans le champ V4 a du retard.
+698 780 Attendez une minute...\Je le répare tout de suite.
+842 862 Ca donne quoi maintenant, Chef ?
+900 981 Okay, ça a l'air d'aller.
+998 1032 Continuons.
+1047 1071 Bien reçu.
+1098 1162 Séparation\de l'hôte KOS-MOS.

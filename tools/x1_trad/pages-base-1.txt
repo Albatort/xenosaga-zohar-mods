@@ -1,0 +1,444 @@
+@@ 9000 Chiffrement de classe AAA
+ Se lit "triple A".
+
+ Classe attribuée aux zones dont l'accès est le plus strictement réglementé.
+
+ KOS-MOS, l'un des éléments les plus secrets du Projet Zohar, en relève.
+
+ Son importance pour le projet ressort d'une remarque de Jr. : selon lui, seuls "la trame-mère du gouvernement fédéral ou le système d'exploitation de l'U.M.N." bénéficient d'une telle protection.
+@@ 9001 Coordonnées absolues
+ Coordonnées spatiales fondées sur la structure en supersphère de l'univers.
+@@ 9002 Abyss
+ Littéralement, "gouffre profond".
+
+ Le mot peut désigner un "trou profond", mais aussi l'Enfer.
+
+ Dans le jeu, il s'agit du double trou noir apparu dans l'espace de l'Ancienne Miltia.
+@@ 9003 Centre de soins des névroses aiguës
+ Établissement médical de l'Ancienne Miltia où la mère de Shion était soignée.
+
+ On ignore quelles maladies ou quels troubles y étaient traités.
+@@ 9004 A.G.W.S.
+ Abréviation de "Anti-Gnosis Weapon System", système d'armement anti-Gnosis.
+
+ Ce nom recouvre tous les systèmes d'armes conçus pour combattre les Gnosis ; tous n'ont pas forme humaine. Les A.G.W.S. ont été nettement réduits pour mieux répondre aux attaques soudaines des Gnosis : ils pèsent à peu près le poids d'une grosse automobile.
+
+ Leur source d'énergie principale, le générateur par transmission, ne contient ni carburant ni convertisseur : toute l'énergie lui est envoyée par le vaisseau-mère ou la base. Le terme de "générateur" est donc impropre. De même, les propergols qui servent à leurs déplacements sont fournis en continu par le vaisseau ou la base. Un A.G.W.S. peut ainsi fonctionner indéfiniment tant qu'il reste dans la zone couverte.
+@@ 9005 A.G.W.S. (2)
+ La forme des A.G.W.S. varie selon leur fonction. Ceux de l'armée fédérale partagent tous un cockpit standard et interchangeable. En changeant leurs membres, leurs armes et leur blindage, on les adapte à toutes sortes de situations et d'environnements.
+
+ Les A.G.W.S. de Vector Industries ne sont pas produits en série : ce sont des modèles d'essai, destinés à terme au marché civil. Seules les forces spéciales du gouvernement et certaines divisions de l'armée y ont donc accès.
+
+ Les A.G.W.S. utilisés à bord du Durandal sont eux aussi des modèles Vector, obtenus par les mêmes voies.
+@@ 9006 Albedo
+ NAISSANCE : T.C. 4741
+ ÂGE : 26 ans
+
+ Albedo Piasora
+
+ Dans {15 02 05 07}Psychologie et alchimie{15 02 05 00} (1944), C. G. Jung évoque l'albedo, ou "blanchiment", l'une des étapes de l'individuation de l'homme, symbolisée en termes alchimiques.
+
+ C'est le surnom de l'U.R.T.V. numéro 667, allusion à ses cheveux d'un blanc laiteux.
+@@ 9007 La machine d'Albedo
+ On ignore tout des détails de cette machine. Mais par sa taille énorme (plus de 10 m de haut), l'absence d'équipements tels que le D.S.S.S. et sa capacité à détruire d'un seul coup des Gnosis longs de plusieurs kilomètres, elle surclasse les A.G.W.S.
+
+ Sa source d'énergie principale semble aussi différer d'un générateur normal ou d'un générateur à transfert.
+@@ 9008 Allen Ridgeley
+ NAISSANCE : T.C. 4743
+ ÂGE : 24 ans
+
+ Ingénieur en chef adjoint du projet KOS-MOS, au Centre de recherche sur les systèmes d'exploitation généraux de la Première Division R&D de Vector Industries.
+
+ Diplômé de l'université de Bormeo, il est entré à la Première Division R&D. Bien qu'il ait deux ans de plus que Shion, il a un an d'ancienneté de moins qu'elle chez Vector.
+
+ Il viendrait d'une famille aisée, mais il ne parle à personne de ses origines.
+
+ Passe-temps : la pêche
+@@ 9009 ...depuis le début, tout était prévu
+ Ziggy soupçonne que, même s'il avait réussi à sauver MOMO, tout était déjà en place pour contrer son action.
+
+ Le plan prévoyait de diffuser les images du Woglinde dès que MOMO serait remise au gouvernement de l'État de Miltia ou à l'une de ses organisations, puis de la faire reprendre par ses anciens ravisseurs.
+
+ L'affaire MOMO est en effet étroitement liée aux événements qui entourent l'Émulateur de Zohar.
+
+ Les "Plan 31" et "Plan 401" de Margulis étant imbriqués, les suppositions de Ziggy semblent dans l'ensemble assez justes.
+@@ 9010 Amplificateur
+ Dispositif des navires de guerre qui amplifie l'Effet Hilbert produit par les unités d'observation de Série 100.
+
+ Il sert aussi d'émetteur omnidirectionnel. Mais sa portée est limitée (un rayon de 100 km), si bien que plusieurs vaisseaux doivent combiner leurs systèmes pendant les combats.
+
+ L'appareil pèse de dix à plusieurs centaines de tonnes : seuls les grands bâtiments et les villes en possèdent.
+
+ Tous les navires de guerre de la flotte fédérale construits après T.C. 4766 en sont équipés de série.
+
+ Le Woglinde en avait un aussi, mais sans l'unité d'observation de Série 100 qui devait aller avec, il a subi d'énormes dégâts au combat.
+@@ 9011 Androïde
+ Forme de vie artificielle d'apparence humaine.
+
+ Le premier emploi reconnu du terme se trouve dans {15 02 05 07}L'Ève future{15 02 05 00}, roman de Villiers de L'Isle-Adam (1838-1889), à propos d'Hadaly, la femme artificielle.
+
+ Dans le jeu, un personnage s'étonne que l'on fabrique encore un androïde de nos jours. Il oublie que les Realians, dont la structure biologique est presque identique à celle des humains, peuvent eux aussi être rangés parmi les androïdes.
+
+ La scène illustre en fait les prouesses techniques de Vector. À une époque où les I.A. "simulées", nées de la croissance spontanée de réseaux, sont devenues la norme, Vector poursuit un but insaisissable : créer une I.A. entièrement faite de main d'homme.
+@@ 9012 Archétype
+ Dans la psychologie de Jung, image de l'inconscient collectif : un souvenir hérité, représenté dans l'esprit par un symbole universel et présent dans les rêves et les mythes.
+
+ Dans le jeu, il s'agit du prototype de KOS-MOS conçu par Kevin.
+@@ 9013 Atalya
+ Planète membre de la Fédération Galactique.
+
+ Proche de la zone où s'est produite la catastrophe du Woglinde, elle sert de relais pour la colonne de transfert vers Senir.
+@@ 9014 Inhibiteur d'attraction
+ Dispositif qui inhibe les fonctions de l'Émulateur de Zohar.
+
+ En biochimie, un "inhibiteur" est une substance qui bloque l'action d'une enzyme.
+@@ 9015 Mode automatique
+ Mode de fonctionnement fondé sur la prise de décision autonome.
+
+ Il s'agit ici de la capacité de KOS-MOS à traiter les données de ses capteurs, à en tirer ses propres conclusions et à agir en conséquence.
+@@ 9016 État autonome
+ La Fédération Galactique réunit environ un demi-million d'États autonomes.
+
+ Chacun correspond à un système planétaire et possède son administration et sa police, mais les lois du gouvernement fédéral priment sur toutes les autres.
+@@ 9017 Terminal Auto-Tech
+ Engin de combat sans équipage de l'Organisation U-TIC.
+
+ Chaque terminal peut effectuer des sauts et transporte dans son compartiment arrière une dizaine de petites armes téléguidées.
+@@ 9018 Combat dans l'hyperespace
+ Un objet qui touche la paroi interne de l'hyperespace (le mur de la colonne) se désagrège en particules subatomiques.
+
+ C'est à ce danger que Matthews pensait en livrant combat dans un milieu aussi risqué.
+@@ 9019 Betty
+ Spécimen de Gnosis transformé, détenu par la Fondation Kukai.
+
+ Elle doit son nom à la lettre "B" brodée sur ses effets personnels.
+@@ 9020 Entrave
+ Mécanisme de verrouillage qui immobilise physiquement KOS-MOS dans l'unité de maintenance.
+@@ 9021 Boîte noire
+ Se dit d'un objet dont on ignore le contenu.
+
+ Dans le jeu, il s'agit des composants centraux de KOS-MOS et de leurs logiciels.
+@@ 9022 Livre
+ Un livre imprimé sur papier : une antiquité, à cette époque.
+@@ 9023 Rat de bibliothèque
+ Se dit, pour s'en moquer, des gens qui passent leur temps à lire. Le frère de Shion n'a pourtant rien d'un rat de bibliothèque ordinaire...
+@@ 9024 Université de Bormeo
+ L'un des meilleurs établissements d'enseignement de la Fédération Galactique.
+
+ C'est une école d'ingénieurs dont sont issus beaucoup d'employés de Vector, Allen compris.
+@@ 9025 Partition-cage
+ Les données qui forment l'essence même de KOS-MOS sont conservées dans ces zones cloisonnées de sa base de données principale.
+@@ 9026 Capitaine Lapis Roman
+ NAISSANCE : T.C. 4738
+ ÂGE : 29 ans
+
+ Capitaine de l'unité de renseignement du Commandement des opérations spéciales de l'armée fédérale.
+
+ Elle travaille pour Helmer, le Représentant du gouvernement de la Seconde Miltia.
+@@ 9027 Capitaine Moriyama
+ NAISSANCE : T.C. 4727
+ ÂGE : 40 ans
+
+ Capitaine du croiseur spatial Woglinde.
+
+ Fidèle à sa mission, il est aussi généreux et compréhensif envers ses subordonnés, qui lui font tous confiance.
+@@ 9028 Poids de la cargaison
+ Le péage d'une porte de transfert de l'U.M.N. dépend du poids total déplacé et de la distance à parcourir.
+
+ Chaque classe de cargo ou de navire de passagers a une limite de poids. Si l'Elsa dépassait la sienne, ce n'est certainement pas dû à la seule présence de Shion et de ses compagnons.
+
+ On peut supposer que l'Elsa transportait des épaves récupérées et embarquées en fraude à un moment ou à un autre.
+@@ 9029 chaos
+ NAISSANCE : inconnue
+ ÂGE : inconnu
+
+ Un jeune garçon élancé. Son expression toujours mélancolique et la profondeur de ses propos donnent l'impression qu'il vient d'un plan d'existence supérieur.
+
+ Il ne dit rien de son passé, hormis son nom. Tout le concernant reste inconnu, y compris s'il se souvient seulement de son passé.
+
+ Il semble connaître Matthews et son équipage depuis longtemps, et tous le respectent beaucoup.
+
+ On remarque surtout ses yeux d'un bleu translucide et ses cheveux argentés.
+@@ 9030 Vol affrété
+ Quand Hammer lui a demandé où il allait, Cherenkov a répondu qu'il en cherchait un à la colonie portuaire.
+
+ Il cherchait sans doute un vaisseau qui l'emmène directement à destination (en l'occurrence, un site lié à l'Organisation U-TIC).
+@@ 9031 Commandant Andrew Cherenkov
+ NAISSANCE : T.C. 4731
+ ÂGE : 36 ans
+
+ Commandant dans le corps des Marines de la Fédération et second du croiseur de combat Woglinde.
+
+ Cet homme cache bien son jeu.
+@@ 9032 Modèle commercial
+ Produit de série destiné au grand public, par opposition à ceux de l'armée ou de la police.
+
+ Cette distinction est courante pour les armes à feu : les modèles militaires et policiers diffèrent peu des autres, si ce n'est que ces derniers ne tirent pas en rafale ou que leur chargeur est limité.
+
+ Dans l'histoire, une opératrice remarque que même les modèles commerciaux changent beaucoup selon qu'ils ont connu le feu ou non. Autrement dit, Vector chercherait à rendre le modèle commercial de KOS-MOS plus attrayant en bâtissant d'abord sa réputation de modèle militaire.
+@@ 9033 Condenseur
+ Dans le jeu, dispositif où KOS-MOS stocke l'énergie dont elle a besoin. Comme elle était alors réglée pour des combats simulés, son condenseur est lui aussi une version d'essai.
+
+ La Seconde Division, sur Seconde Miltia, en préparerait un modèle opérationnel.
+@@ 9034 Congestion
+ État de lignes de communication saturées par un trafic excessif.
+@@ 9035 PDA (Connection Gear)
+ Assistant numérique qu'utilisent souvent Shion et les autres.
+
+ Une fois activé, il affiche un écran et un clavier holographiques. On étend ses capacités en téléchargeant divers plug-ins.
+
+ Le plus simple est d'y voir un PC ou un téléphone portable très perfectionné.
+@@ 9036 ...toujours faire attention à ce que je pense
+ Quand des télépathes conversent par l'esprit, ils doivent garder une barrière pour ne pas se livrer sans le vouloir leurs pensées inconscientes.
+@@ 9037 Conseiller
+ Médecin spécialisé, chargé de la santé physique et mentale des Realians.
+
+ Les qualifications exigées sont plus élevées que dans les autres métiers de la médecine : c'est l'une des professions les plus ardues.
+
+ Or la demande de conseillers ne faiblit pas, ce qui a multiplié les postes de maintenance provisoires pour Realians.
+
+ La plupart des conseillers travaillent chez les fabricants de Realians.
+@@ 9038 Contre-terrorisme
+ La lutte contre le terrorisme.
+
+ Il y a cent ans, Ziggy appartenait au 1875e détachement des opérations spéciales de la police fédérale, une unité spécialisée dans ce domaine.
+@@ 9039 Créateur et créature
+ Le créateur et toute vie créée par lui.
+
+ Dieu et l'homme.
+ L'homme et le Realian.
+@@ 9040 Curry
+ L'une des spécialités culinaires de Shion.
+
+ Réaction d'un fan américain qui découvrait cette scène dans un récent salon du jeu vidéo : "Mais qu'est-ce qu'ils mangent ?!"
+
+ Ah, les différences de culture culinaire...
+@@ 9041 Cyborg
+ Être vivant doté d'organes artificiels.
+
+ Une technologie dépassée, en vogue avant l'arrivée des nanotechnologies et des Realians.
+@@ 9042 Dämmerung
+ Colonie en orbite libre qui abrite aussi le siège de Vector. Avec ses 1000 km, c'est toutefois une planète artificielle plus qu'une colonie.
+
+ Toutes les branches principales de Vector et ses filiales y sont installées, dont la Première Division R&D et le logement de Shion.
+@@ 9043 DIG-{#91}
+ Abréviation de "Digitalis bêta".
+ Se lit "digi-bêta".
+
+ La digitale est une plante originaire du sud de l'Europe. Séchées, ses feuilles donnent un puissant tonique cardiaque, mais elle est aussi extrêmement toxique : au-delà de la dose sûre, elle peut plonger dans le coma.
+
+ On ignore si le Dig-{#91} est un extrait de digitale ou une tout autre substance du même nom.
+@@ 9044 Approche directe
+ Procédé consistant à débrancher le VR-2000, qui relie les points de vue de deux personnes, pour transférer sa conscience directement dans l'Encephalon de l'autre.
+
+ En entrant ainsi dans le domaine de conscience d'autrui, on risque de perdre le sentiment de son propre moi.
+
+ On parle aussi de "plongée".
+@@ 9045 Directeur
+ NAISSANCE : T.C. 4726
+ ÂGE : 41 ans
+
+ Directeur de la Première Division R&D de Vector et supérieur direct de Shion.
+
+ Sous ses airs d'homme simple et accommodant, ce chef de division serait en fait très fin et compétent.
+@@ 9046 Dépendance au DME
+ Dépendance due à la consommation de tissus de Realian.
+
+ Les tissus ingérés (surtout du système nerveux central) gagnent le cerveau par les vaisseaux sanguins et y modifient la structure des neurones. L'état physique et mental du sujet change ; une réaction allergique peut parfois entraîner la mort.
+
+ Une fois le cerveau modifié, le sujet doit continuer à consommer des tissus frais pour échapper au manque, d'où la nécessité d'un traitement.
+
+ Il n'existe encore aucun remède complet, car les tissus ingérés croissent et mutent avec les réseaux neuronaux de l'hôte.
+
+ Dans certains recoins de la galaxie qui échappent à la Fédération, il existe un marché noir actif des tissus de Realian, devenus une nouvelle drogue.
+
+ Parmi les symptômes visibles : le durcissement et la kératinisation de la peau.
+@@ 9047 N'oublie pas tes médicaments...
+ Phrase de l'épouse de Cherenkov.
+
+ Elle parle du traitement qu'il doit prendre pour que sa procédure de correction de la personnalité garde ses effets.
+
+ Ceux qui ont subi cette procédure doivent, semble-t-il, être surveillés, comme le suggère sa remarque : "C'est moi qui en serai tenue pour responsable..."
+@@ 9048 Dragon Skull
+ Canon électrique polyvalent, capable de tirer divers types de munitions.
+
+ KOS-MOS s'en est servie pour tirer un émetteur et transmettre au siège de Vector les coordonnées de transfert des Gnosis.
+@@ 9049 D.S.S.S.
+ Abréviation de "Double Slot Sensory System".
+ Se lit "D triple S".
+
+ Dispositif mis au point par Vector Industries pour détecter les Gnosis dans le domaine imaginaire.
+
+ C'est un objectif à double fente, monté sur la zone sensorielle d'un A.G.W.S. ou d'un autre engin de combat (sur la poitrine pour les A.G.W.S. militaires, à la taille pour les modèles de Vector).
+
+ Le principe rappelle l'expérience des fentes d'Young, sur les interférences de la lumière, souvent citée en physique quantique.
+@@ 9050 Protection à deux niveaux
+ En rapport avec le système nerveux central des Realians ; on n'en sait pas plus.
+@@ 9051 Protocole factice
+ Protocole réseau qui relie le point de vue de KOS-MOS à celui de l'opérateur, par le VR-2000.
+
+ KOS-MOS étant une unité autonome qui n'a besoin d'aucune liaison extérieure, il ne sert que lorsqu'elle est à l'arrêt.
+@@ 9052 Durandal
+ Croiseur de combat lourdement blindé, long de 4000 m, propriété de la Fondation Kukai.
+
+ Il est conçu pour s'arrimer au siège de la Fondation, une colonie en orbite libre, dont il devient alors le système de propulsion principal.
+@@ 9053 ECM
+ Abréviation de "Electronic Countermeasure", contre-mesure électronique.
+
+ Système ou dispositif qui perturbe les équipements électroniques par des ondes électromagnétiques.
+
+ Dans le jeu, l'ECM est employé contre les Gnosis, ce qui laisse penser qu'il va au-delà d'un simple brouillage électromagnétique.
+@@ 9054 Elsa
+ Longueur : 166 m
+ Masse : 8400 t
+
+ Croiseur interstellaire rapide de classe Lohengrin.
+
+ Ancien navire de luxe d'une organisation criminelle, il a été transformé en cargo par le Capitaine Matthews et intégré à la flotte de la Fondation Kukai.
+
+ Cela ne se voit pas de l'extérieur, mais Matthews l'a beaucoup modifié, avec entre autres des compartiments secrets pour ses armes sans licence. Il l'a aussi doté du tout dernier Logic Drive (propulsion logique), ce qui en fait le vaisseau le plus rapide de la galaxie (selon Tony).
+
+ Son nom vient de l'héroïne de l'opéra de Wagner {15 02 05 07}Lohengrin{15 02 05 00} (1850).
+@@ 9055 Charte fédérale d'urgence
+ En temps normal, nul ne peut mener d'opérations militaires sur le territoire d'un État autonome sans en avertir son gouvernement et obtenir son accord, pas même la flotte fédérale.
+
+ Cette charte permet toutefois d'y déroger dans certains états d'urgence définis à l'avance.
+
+ Dans l'histoire, l'annonce d'un déploiement "conforme à la loi fédérale sur les pouvoirs d'urgence" renvoie à cette même charte.
+@@ 9056 Urgence de niveau 3
+ Troisième niveau du système d'alerte.
+
+ Toutes les lignes de communication ayant alors été réservées au CIC (Centre d'information de combat), ce niveau semble être déclenché lors des rencontres avec les Gnosis.
+@@ 9057 Code de contrôle d'urgence
+ Codes secrets permettant de maîtriser les émotions d'un Realian, ou les actes qui en découlent.
+
+ Un PDA suffit pour les exécuter. Mais comme ils donnent un grand pouvoir sur les Realians, dont les droits fondamentaux sont reconnus par la loi, leur emploi est réservé aux urgences. Seuls les membres de la Troisième Division R&D de Vector et quelques autres employés en connaissent l'existence.
+@@ 9058 Émulateur
+ Matériel ou logiciel qui imite le comportement d'un autre système informatique.
+
+ Dans le jeu, il s'agit des Émulateurs de Zohar.
+
+ On ignore encore ce que signifie au juste "émuler" un Zohar, et à quoi servent ces émulateurs.
+@@ 9059 Encephalon
+ "Cerveau", en grec.
+
+ Dans le jeu, c'est l'environnement simulé construit dans le réseau principal de KOS-MOS.
+@@ 9060 Nano-agents d'environnement
+ Autre legs technologique de feu Joachim Mizrahi : ces nanomachines entretiennent la qualité du milieu dans un espace clos.
+@@ 9061 EPR (paradoxe EPR)
+ Paradoxe présenté en 1935 par Albert Einstein, Boris Podolsky et Nathan Rosen, pour soutenir que la mécanique quantique n'explique pas encore complètement la réalité.
+
+ Une expérience de pensée simple l'illustre : une particule se désintègre en deux particules identiques. Le moment cinétique interne, ou spin, devant être conservé, ces deux particules ont des spins opposés.
+
+ Elles partent dans des directions contraires. Quand elles sont très éloignées l'une de l'autre, disons de plusieurs années-lumière, on mesure le spin de l'une d'elles.
+
+ À l'instant précis où ce spin est déterminé, on connaît aussi celui de l'autre : il est opposé, puisque la somme des deux doit être nulle.
+
+ C'est là le paradoxe. Selon la mécanique quantique, une propriété n'est pas déterminée tant qu'elle n'a pas été mesurée. Or on détermine ici le spin de la seconde particule, à plusieurs années-lumière, sans le mesurer. Il faudrait donc une force étrange, capable de transmettre le spin de la première à la seconde plus vite que la lumière, et que la mécanique quantique n'explique pas.
+@@ 9062 Radar EPR
+ Radar qui exploite le paradoxe EPR pour s'affranchir de la limite de la vitesse de la lumière. Il porte à des milliers d'années-lumière.
+@@ 9063 Éther
+ Abréviation de "Especial Theory of Rudimentary".
+
+ Terme générique pour divers types de pouvoirs spéciaux : des facultés paranormales aux soins par nanomachines, en passant par la maîtrise des dimensions de l'espace grâce à la technologie de transfert.
+
+ Les éthers de Shion, KOS-MOS, Ziggy et MOMO sont de deux sortes : application de la technologie de transfert, ou techniques spéciales à base de nanomachines.
+
+ Dans la réalité, l'éther est un milieu hypothétique, censé emplir l'air et l'espace et transmettre la lumière.
+@@ 9064 Si le grain de blé tombé en terre...
+ {15 02 05 07}En vérité, en vérité, je vous le dis, si le grain de blé qui est tombé en terre ne meurt, il reste seul ; mais, s'il meurt, il porte beaucoup de fruit.
+ (Jean 12, 24){15 02 05 00}
+@@ 9065 Comité Exécutif
+ L'organe central du gouvernement de la Fédération Galactique réunit des Représentants de tous les systèmes membres.
+
+ Sa plus haute instance, qui fixe le cap de la Fédération, est appelée Comité Exécutif, ou assemblée du Comité Exécutif.
+
+ Les 24 membres du conseil supérieur y jouent le premier rôle.
+@@ 9066 Directeur du Comité Exécutif
+ Titre du chef du Comité Exécutif.
+
+ La loi fédérale lui donne une énorme influence sur toute la politique de la Fédération ; il doit donc être élu à la majorité par l'ensemble du gouvernement fédéral.
+
+ Wilhelm, le PDG de Vector Industries, occupait ce poste il y a quelques années encore.
+@@ 9067 Réglage d'usine
+ Se dit des fonctions présentes d'origine dans un produit livré par l'usine.
+
+ Les Realians quittent l'usine avec des sécurités intégrées : seuls des sites bien équipés ou des personnes qualifiées peuvent ensuite assurer leur maintenance. Cela évite qu'on les utilise pour des crimes.
+@@ 9068 FAE (bombe à effet de souffle)
+ Une bombe classique de ce type disperse un nuage de carburant, puis l'enflamme quand il couvre la zone visée, d'où une puissante explosion. À proximité, on est écrasé par l'énorme onde de pression, brûlé par la chaleur extrême ou victime de la dépression que crée l'air surchauffé en s'élevant (surtout asphyxie et hémorragies internes).
+
+ La plus grosse arme de ce type a un rayon d'action de plusieurs kilomètres.
+
+ Celle des Gnosis, plus petite, semble avoir les mêmes effets. On ignore quelle substance lui sert de carburant.
+
+ Au passage, un autre mystère :
+ Virgil était dans un A.G.W.S., ce qui explique sa survie. Mais comment Shion, sans aucune protection, a-t-elle pu s'en sortir indemne ? Elle est décidément bien plus solide qu'elle n'en a l'air.
+@@ 9069 Febronia
+ La Realian de l'église, dans l'Encephalon.
+
+ Elle est liée à un événement de l'enfance de Shion, ainsi qu'à Nephilim.
+
+ Elle a peut-être aussi un lien avec Virgil, comme le suggère la vision qu'il a eue juste après que KOS-MOS lui a tiré dessus.
+@@ 9070 Assemblée de la Fédération
+ Assemblée de la Fédération Galactique, où siègent les Représentants de près d'un demi-million d'États autonomes. Elle se tient sur la planète-capitale, Cinquième Jérusalem ; beaucoup de Représentants y participent toutefois par la liaison supraluminique de l'U.M.N.
+
+ Il existe plusieurs assemblées selon les sujets. Celle qui traite de la situation de Miltia se réunit régulièrement, avec les Représentants de tous les États autonomes.
+
+ L'assemblée du Comité Exécutif arrête les politiques essentielles à l'échelle de la Fédération.
+@@ 9071 Flotte fédérale
+ La flotte armée de la Fédération Galactique.
+
+ La Marine et les Marines de l'espace ont été réunis dans la force spatiale fédérale, et les distinctions entre les deux armes réduites au minimum (certaines traditions subsistent dans quelques unités).
+
+ Les flottes envoyées en mission dans l'espace se composent de Marines et de la Marine, parfois accompagnés de la flotte des opérations spéciales.
+@@ 9072 Commandant de la flotte fédérale
+ Le commandant de la flotte de Gedalya. Il a rang de contre-amiral.
+
+ Il s'emporte vite, mais il est fidèle à sa mission et très à cheval sur le règlement et la ponctualité.
+
+ Il a un frère cadet, dont il a été séparé à la naissance.
+@@ 9073 Police fédérale
+ La police de la Fédération Galactique.
+
+ Son rôle et son organisation sont à peu près ceux de la police d'aujourd'hui, mais une unité spécialisée a été créée quand l'humanité s'est établie dans l'espace.
+
+ Le détachement des opérations spéciales, où servait jadis Ziggy, s'occupait de lutte antiterroriste ainsi que de la protection et du sauvetage de personnalités.
+@@ 9074 Cinquième Jérusalem
+ Planète-capitale de la Fédération Galactique et siège de ses institutions législatives, judiciaires et administratives. Le S.O.C.E. y a aussi son siège.
+
+ Elle doit son nom au fait d'être la cinquième planète-capitale de la Fédération.
+@@ 9075 Fragilité, ton nom...
+ Tiré de {15 02 05 07}Hamlet{15 02 05 00}, de Shakespeare.
+@@ 9076 Gaignun Kukai
+ NAISSANCE : T.C. 4741
+ ÂGE : 26 ans
+
+ Président de la Fondation Kukai, une fondation spéciale établie à Miltia (État autonome membre de la Fédération Galactique).
+
+ Cheveux noirs, yeux d'un vert profond : il a un air de famille avec Jr. D'un caractère doux, il est très respecté au sein de la Fondation comme au-dehors.
+
+ Officiellement, il est le fils aîné et l'héritier de l'industriel Soze Kukai.
+@@ 9077 Gaignun Kukai (2)
+ L'U.R.T.V. numéro 669.
+
+ Arme biologique dont l'onde vitale annule celle d'U-DO. Les 669 U.R.T.V. viennent tous de la même culture embryonnaire, mais ont subi une mutation provoquée pour développer chacun un don unique. D'où leurs différences de cheveux ou d'yeux malgré cette origine commune.
+
+ Jr. maîtrise la croissance (le temps) ; Albedo peut régénérer son corps. Gaignun communique avec Jr. par télépathie, mais c'est par la voix qu'il hypnotise et manipule les gens.
+
+ "Kukai" était un personnage fictif créé par le gouvernement de la Seconde Miltia pour réunir les fonds de ses opérations spéciales. Après le Conflit Miltian, une fois secourus par Helmer, Gaignun et Jr. ont pris ce nom pour justifier et établir la Fondation Kukai.
+@@ 9078 Saut de porte
+ Entrée dans l'hyperespace.
+
+ On passe alors de l'espace normal à l'espace de distorsion.
+
+ On parle aussi de "warp-in".
+@@ 9079 Sortie de porte
+ Sortie de l'hyperespace.
+
+ On quitte alors l'espace de distorsion pour revenir dans l'espace normal.
+
+ On parle aussi de "warp-out".
+@@ 9080 Gedalya
+ État autonome de la Fédération Galactique.
+
+ C'est le port d'attache de la flotte qui a encerclé la Fondation Kukai. Une personne liée à l'Organisation U-TIC y occupe un poste de pouvoir.

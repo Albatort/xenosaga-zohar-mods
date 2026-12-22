@@ -1,0 +1,9 @@
+id,context,original,text
+ST1871:36,ST1871.<init>,Get some rest?,Se reposer ?
+ST1871:37,ST1871.<init>,HP & EP restored!!,HP & EP récupérés!!
+ST1871:49,ST1871.<init>,you look like you're in a binD.,vous avez l'air d'être dans le pétriN.
+ST1871:46,ST1871.<init>,"if you want, i can help yoU.",je peux vous aider si vous vouleZ.
+ST1871:47,ST1871.<init>,"ooh, scarY! i hate soldiers with gunS!","ooh, effrayanT ! je hais les soldats qui ont des armeS !"
+ST1871:42,ST1871.KickEvent,"Yes
+No","Oui
+Non"

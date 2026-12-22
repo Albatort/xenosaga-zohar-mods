@@ -1,0 +1,25 @@
+id,context,original,text
+8210:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8210:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8210:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8210:113,Margulis,[Margulis]What did you say?<f>,[Margulis]Qu'avez-vous dit ?<f>
+8210:115,Heinlein,[Heinlein]I said to abandon it. Did you not hear my words?<f>,[Heinlein]N'en faites rien.\nDois-je me répéter ?<f>
+8210:117,Margulis,"[Margulis]Pardon my words, but Omega\nwas originally ours. How can we\nabandon it?<f>","[Margulis]Veuillez m'excuser, mais Omega\nnous appartenait. Comment\npouvons-nous y renoncer ?<f>"
+8210:119,Margulis,"[Margulis]Your Eminence, please, order its\nrecovery.<f>","[Margulis]Votre Eminence, s'il vous plait,\nordonnez sa récupération.<f>"
+8210:121,Heinlein,[Heinlein]There is no need.<f>,[Heinlein]C'est inutile.<f>
+8210:123,Margulis,"[Margulis]Then, please, tell me why.<f>","[Margulis]Alors, veuillez me\ndire pourquoi.<f>"
+8210:125,Margulis,[Margulis]I did not understand our retreat\nat Rennes-le-Château. And now\nthis.<f>,[Margulis]Je n'ai pas compris notre retraite\nde Rennes-le-Château.\nEt maintenant ça.<f>
+8210:127,Margulis,"[Margulis]Please, tell me your thoughts,\nyour Eminence.<f>","[Margulis]S'il vous plait, parlez-moi de\nvos projets, votre Eminence.<f>"
+8210:129,Heinlein,[Heinlein]Omega has returned to its rightful master.<f>,[Heinlein]Omega est retourné à\nson maître légitime.<f>
+8210:131,Heinlein,[Heinlein]And I have already taken measures to deal with\nthe Zohar Project.<f>,[Heinlein]Et j'ai déjà pris des mesures\npour faire face au Projet Zohar.<f>
+8210:133,Heinlein,"[Heinlein]There is no need for you to interject, Chief\nInquisitor.<f>","[Heinlein]Il n'est pas nécessaire que vous\ninterveniez, Inquisiteur en Chef.<f>"
+8210:135,Margulis,[Margulis]Its rightful master? Are you\nsaying that it did not belong\nto us?<f>,[Margulis]Son maître légitime ? Vous voulez\ndire qu'il ne nous appartenait\npas ?<f>
+8210:137,Margulis,[Margulis]That's the first I've heard of it.<f>,[Margulis]Je l'ignorais.<f>
+8210:139,Margulis,"[Margulis]In fact, fifteen years ago, on\nMiltia, I--<f>","[Margulis]En fait, il y a quinze ans, je...<f>"
+8210:141,Heinlein,"[Heinlein]Know your place, Margulis.<f>","[Heinlein]Taisez-vous, Margulis.<f>"
+8210:143,Heinlein,"[Heinlein]Do you intend to let your desire overcome you and\ndestroy your faith, like Sergius?<f>","[Heinlein]Avez-vous l'intention de laisser\nvos désirs vous dominer et détruire\nvotre foi, comme Sergius ?<f>"
+8210:145,Margulis,"[Margulis]N-no, of course not, Your\nEminence. My apologies.<f>","[Margulis]N... non, bien sûr que non,\nVotre Eminence. Mes excuses.<f>"
+8210:147,Heinlein,"[Heinlein]You sound tired, Margulis. Rest for a while.\nYou are dismissed.<f>","[Heinlein]Vous avez l'air fatigué, Margulis.\nAllez vous reposer. Vous pouvez\ndisposer.<f>"
+8210:149,Margulis,"[Margulis]Yes, Your Eminence.<f>","[Margulis]Oui, Votre Eminence.<f>"
+8210:151,Heinlein,"[Heinlein]Margulis, everything is God's will. There is no need\nfor concern.<f>","[Heinlein]Margulis, c'est la volonté de Dieu.\nNe vous inquiétez pas.<f>"
+8210:153,Heinlein,"[Heinlein]Do not question. Do as I say, and all will be well.<f>","[Heinlein]Ne doutez pas. Faites ce que\nje dis, et tout ira bien.<f>"

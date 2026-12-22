@@ -1,0 +1,398 @@
+id,context,original,text
+njDataText:0:0.1,"block 0, TOP record 0, entry name",Memory Code,Memory Code
+njDataText:0:0.2,"block 0, TOP record 0, help",View events in Xenosaga Episode III.,Revoir les scènes de Xenosaga Episode III.
+njDataText:0:0.3,"block 0, TOP record 0, text while locked, shared by 5 places",Play the game to view.,Progressez dans le jeu pour y accéder.
+njDataText:0:1.1,"block 0, TOP record 1, entry name",Character Viewer,Visionneuse
+njDataText:0:1.2,"block 0, TOP record 1, help",View character models in Xenosaga Episode III.,Voir les modèles des personnages de Xenosaga Episode III.
+njDataText:0:2.2,"block 0, TOP record 2, help",View summary of Xenosaga Episode I.,Voir le résumé de Xenosaga Episode I.
+njDataText:0:3.2,"block 0, TOP record 3, help",View summary of Xenosaga Episode II.,Voir le résumé de Xenosaga Episode II.
+njDataText:0:4.2,"block 0, TOP record 4, help",View summary of Pied Piper.,Voir le résumé de Pied Piper.
+njDataText:0:5.1,"block 0, TOP record 5, entry name",Bonus Data,Données bonus
+njDataText:0:5.2,"block 0, TOP record 5, help",Acquire bonus data by loading special save data.,Obtenir des données bonus en chargeant une sauvegarde spéciale.
+njDataText:0:5.3,"block 0, TOP record 5, text while locked",You already have the bonus data.,Vous avez déjà les données bonus.
+njDataText:1:0.1,"block 1, CHA record 0, chapter name",Chapter 1,Chapitre 1
+njDataText:1:0.3,"block 1, CHA record 0, help",View events in Chapter 1. You will need Xenosaga Episode III DISC 1.,Revoir les scènes du chapitre 1. Le DISQUE 1 de Xenosaga Episode III est nécessaire.
+njDataText:1:1.1,"block 1, CHA record 1, chapter name",Chapter 2,Chapitre 2
+njDataText:1:1.3,"block 1, CHA record 1, help",View events in Chapter 2. You will need Xenosaga Episode III DISC 1.,Revoir les scènes du chapitre 2. Le DISQUE 1 de Xenosaga Episode III est nécessaire.
+njDataText:1:2.1,"block 1, CHA record 2, chapter name",Chapter 3,Chapitre 3
+njDataText:1:2.3,"block 1, CHA record 2, help",View events in Chapter 3. You will need Xenosaga Episode III DISC 1.,Revoir les scènes du chapitre 3. Le DISQUE 1 de Xenosaga Episode III est nécessaire.
+njDataText:1:3.1,"block 1, CHA record 3, chapter name",Chapter 4,Chapitre 4
+njDataText:1:3.3,"block 1, CHA record 3, help",View events in Chapter 4. You will need Xenosaga Episode III DISC 1.,Revoir les scènes du chapitre 4. Le DISQUE 1 de Xenosaga Episode III est nécessaire.
+njDataText:1:4.1,"block 1, CHA record 4, chapter name",Chapter 5,Chapitre 5
+njDataText:1:4.3,"block 1, CHA record 4, help",View events in Chapter 5. You will need Xenosaga Episode III DISC 1.,Revoir les scènes du chapitre 5. Le DISQUE 1 de Xenosaga Episode III est nécessaire.
+njDataText:1:5.1,"block 1, CHA record 5, chapter name",Chapter 6,Chapitre 6
+njDataText:1:5.3,"block 1, CHA record 5, help",View events in Chapter 6. You will need Xenosaga Episode III DISC 1.,Revoir les scènes du chapitre 6. Le DISQUE 1 de Xenosaga Episode III est nécessaire.
+njDataText:1:6.1,"block 1, CHA record 6, chapter name",Chapter 7,Chapitre 7
+njDataText:1:6.3,"block 1, CHA record 6, help",View events in Chapter 7. You will need Xenosaga Episode III DISC 1.,Revoir les scènes du chapitre 7. Le DISQUE 1 de Xenosaga Episode III est nécessaire.
+njDataText:1:7.1,"block 1, CHA record 7, chapter name",Chapter 8,Chapitre 8
+njDataText:1:7.3,"block 1, CHA record 7, help",View events in Chapter 8. You will need Xenosaga Episode III DISC 2.,Revoir les scènes du chapitre 8. Le DISQUE 2 de Xenosaga Episode III est nécessaire.
+njDataText:1:8.1,"block 1, CHA record 8, chapter name",Chapter 9,Chapitre 9
+njDataText:1:8.3,"block 1, CHA record 8, help",View events in Chapter 9. You will need Xenosaga Episode III DISC 2.,Revoir les scènes du chapitre 9. Le DISQUE 2 de Xenosaga Episode III est nécessaire.
+njDataText:1:9.1,"block 1, CHA record 9, chapter name",Chapter 10,Chapitre 10
+njDataText:1:9.3,"block 1, CHA record 9, help",View events in Chapter 10. You will need Xenosaga Episode III DISC 2.,Revoir les scènes du chapitre 10. Le DISQUE 2 de Xenosaga Episode III est nécessaire.
+njDataText:2:0.1,"block 2, EVE record 0, event name",Memory of Michtam,Souvenir de Michtam
+njDataText:2:0.2,"block 2, EVE record 0, scene name",Kevin's Memory,Le souvenir de Kevin
+njDataText:2:1.1,"block 2, EVE record 1, event name",Land Where Saint Sleeps,La terre où dort la sainte
+njDataText:2:2.1,"block 2, EVE record 2, event name",S-Line Division,Division S-Line
+njDataText:2:2.2,"block 2, EVE record 2, scene name",Dogfight,Combat aérien
+njDataText:2:3.2,"block 2, EVE record 3, scene name",Infiltrating the U.M.N.,Infiltration de l'U.M.N.
+njDataText:2:4.2,"block 2, EVE record 4, scene name",Vector's Trap,Le piège de Vector
+njDataText:2:6.2,"block 2, EVE record 6, scene name",Escape,Évasion
+njDataText:2:7.2,"block 2, EVE record 7, scene name",Mission Complete,Mission accomplie
+njDataText:2:8.2,"block 2, EVE record 8, scene name",A Conversation,Une conversation
+njDataText:2:9.1,"block 2, EVE record 9, event name",Pedea Island,Île Pedea
+njDataText:2:9.2,"block 2, EVE record 9, scene name",Mail from Allen,Un courriel d'Allen
+njDataText:2:10.2,"block 2, EVE record 10, scene name",Day She Left Vector,Le jour où elle a quitté Vector
+njDataText:2:11.2,"block 2, EVE record 11, scene name",Memories of Days Past,Souvenirs d'autrefois
+njDataText:2:12.2,"block 2, EVE record 12, scene name",Resolve,Résolution
+njDataText:2:14.1,"block 2, EVE record 14, event name",Gedalya Space,Espace Gedalya
+njDataText:2:14.2,"block 2, EVE record 14, scene name",Juli and Canaan,Juli et Canaan
+njDataText:2:15.2,"block 2, EVE record 15, scene name",Durandal in Flight,Le Durandal en vol
+njDataText:2:16.2,"block 2, EVE record 16, scene name",Dispatch Onboard the Durandal,Départ à bord du Durandal
+njDataText:2:17.2,"block 2, EVE record 17, scene name",Inquisitors,Inquisiteurs
+njDataText:2:18.2,"block 2, EVE record 18, scene name",Unknown Floating Landmass,Un Morceau Terrestre inconnu
+njDataText:2:19.2,"block 2, EVE record 19, scene name",Margulis's Assault,L'assaut de Margulis
+njDataText:2:20.2,"block 2, EVE record 20, scene name",Elsa Vanishes,L'Elsa disparaît
+njDataText:2:21.2,"block 2, EVE record 21, scene name",Elsa Bridge,Le pont de l'Elsa
+njDataText:2:22.2,"block 2, EVE record 22, scene name",Search for the Elsa,À la recherche de l'Elsa
+njDataText:3:0.1,"block 3, EVE record 0, event name",Opening,Ouverture
+njDataText:3:0.2,"block 3, EVE record 0, scene name",Dinah Takes Flight,Dinah prend son envol
+njDataText:3:1.2,"block 3, EVE record 1, scene name",Flashback,Retour en arrière
+njDataText:3:2.2,"block 3, EVE record 2, scene name",Dinah's Arrival,L'arrivée de Dinah
+njDataText:3:3.2,"block 3, EVE record 3, scene name",Orbital Elevator,L'ascenseur orbital
+njDataText:3:4.2,"block 3, EVE record 4, scene name",Dmitri's Memory,Le souvenir de Dmitri
+njDataText:3:5.2,"block 3, EVE record 5, scene name",Dmitri and Citrine,Dmitri et Citrine
+njDataText:3:6.2,"block 3, EVE record 6, scene name",Sellers's Intention,Les intentions de Sellers
+njDataText:3:7.1,"block 3, EVE record 7, event name",Fifth Jerusalem,Cinquième Jérusalem
+njDataText:3:7.2,"block 3, EVE record 7, scene name",Grumbling Togashi,Togashi râle
+njDataText:3:8.2,"block 3, EVE record 8, scene name",Reunited with Allen,Retrouvailles avec Allen
+njDataText:3:9.2,"block 3, EVE record 9, scene name","Shion, Miyuki, and Allen","Shion, Miyuki et Allen"
+njDataText:3:10.2,"block 3, EVE record 10, scene name",Transmission from chaos,Un message de chaos
+njDataText:3:11.2,"block 3, EVE record 11, scene name",Shion Collapses,Shion s'effondre
+njDataText:3:12.2,"block 3, EVE record 12, scene name",A Mysterious Consciousness,Une mystérieuse conscience
+njDataText:3:13.2,"block 3, EVE record 13, scene name",A Promise with Allen,Une promesse à Allen
+njDataText:3:14.2,"block 3, EVE record 14, scene name",Meeting in the Lobby,Rencontre dans le hall
+njDataText:3:15.1,"block 3, EVE record 15, event name, shared by 2 places",CAT Testing Ground,Bâtiment des TP
+njDataText:3:16.2,"block 3, EVE record 16, scene name",Allen's Explanations,Les explications d'Allen
+njDataText:3:17.2,"block 3, EVE record 17, scene name",T-elos's Demonstration,La démonstration de T-elos
+njDataText:3:19.2,"block 3, EVE record 19, scene name",Dmitri's Suspicions,Les soupçons de Dmitri
+njDataText:3:21.2,"block 3, EVE record 21, scene name",KOS-MOS's Final Check,Dernière vérification de KOS-MOS
+njDataText:3:22.2,"block 3, EVE record 22, scene name",Juli Monitors,Juli observe
+njDataText:3:23.2,"block 3, EVE record 23, scene name",KOS-MOS vs. Omega,KOS-MOS contre Omega
+njDataText:3:24.2,"block 3, EVE record 24, scene name",Omega Malfunctions,Défaillance d'Omega
+njDataText:3:25.2,"block 3, EVE record 25, scene name",Omega Out of Control,Omega devient incontrôlable
+njDataText:3:26.2,"block 3, EVE record 26, scene name",Experiment Halted,L'expérience est interrompue
+njDataText:3:27.2,"block 3, EVE record 27, scene name",Roth Mantel and Shion,Roth Mantel et Shion
+njDataText:3:28.1,"block 3, EVE record 28, event name",Reunited with KOS-MOS,Retrouvailles avec KOS-MOS
+njDataText:3:28.2,"block 3, EVE record 28, scene name",Reunited with Juli,Retrouvailles avec Juli
+njDataText:3:29.2,"block 3, EVE record 29, scene name",Catching up on Events,Le point sur les événements
+njDataText:3:30.2,"block 3, EVE record 30, scene name","Mysterious Boy, Abel","Abel, le mystérieux garçon"
+njDataText:3:31.2,"block 3, EVE record 31, scene name",Nephilim's Portrait,Le portrait de Nephilim
+njDataText:3:33.2,"block 3, EVE record 33, scene name",Decision to Dispose,La décision de s'en débarrasser
+njDataText:3:34.1,"block 3, EVE record 34, event name",Phenomena Begin to Stir,Les phénomènes s'agitent
+njDataText:3:34.2,"block 3, EVE record 34, scene name",Nephilim's Warning,L'avertissement de Nephilim
+njDataText:3:35.2,"block 3, EVE record 35, scene name",Nephilim and chaos,Nephilim et chaos
+njDataText:3:36.2,"block 3, EVE record 36, scene name",Program Canaan,Programme Canaan
+njDataText:3:37.2,"block 3, EVE record 37, scene name",Heinlein's Words,Les paroles de Heinlein
+njDataText:3:38.2,"block 3, EVE record 38, scene name",Wilhelm and Kevin,Wilhelm et Kevin
+njDataText:3:39.2,"block 3, EVE record 39, scene name",Juli's Proposal,La proposition de Juli
+njDataText:3:40.2,"block 3, EVE record 40, scene name",Information from Doctus,Les informations de Doctus
+njDataText:3:41.2,"block 3, EVE record 41, scene name",Night in the Park,Une nuit au parc
+njDataText:3:42.2,"block 3, EVE record 42, scene name",Canaan and Doctus,Canaan et Doctus
+njDataText:3:43.2,"block 3, EVE record 43, scene name",Next Day,Le lendemain
+njDataText:3:44.1,"block 3, EVE record 44, event name, shared by 2 places",KOS-MOS Recovery Mission,Mission de récupération de KOS-MOS
+njDataText:3:44.2,"block 3, EVE record 44, scene name",Old Friends,De vieux amis
+njDataText:3:46.2,"block 3, EVE record 46, scene name",Shion's Condition,L'état de Shion
+njDataText:3:47.2,"block 3, EVE record 47, scene name",Jin's Kindness,La gentillesse de Jin
+njDataText:3:48.2,"block 3, EVE record 48, scene name",A Creator's Duty,Le devoir d'une créatrice
+njDataText:3:49.1,"block 3, EVE record 49, event name",The Infiltration,L'infiltration
+njDataText:3:49.2,"block 3, EVE record 49, scene name",Group Assembles,Le groupe se rassemble
+njDataText:3:50.2,"block 3, EVE record 50, scene name",Rendezvous with Miyuki,Rendez-vous avec Miyuki
+njDataText:3:51.2,"block 3, EVE record 51, scene name",Unresponsive Elevator,L'ascenseur ne répond pas
+njDataText:3:52.2,"block 3, EVE record 52, scene name",Elevator in motion,L'ascenseur démarre
+njDataText:3:54.2,"block 3, EVE record 54, scene name",Abel's Guide,Abel montre la voie
+njDataText:3:56.2,"block 3, EVE record 56, scene name",Escape from the Facility,Fuite du bâtiment
+njDataText:3:57.2,"block 3, EVE record 57, scene name",Shion Collapses Again,Shion s'effondre à nouveau
+njDataText:3:58.2,"block 3, EVE record 58, scene name",U-DO's Inquiry,La question d'U-DO
+njDataText:3:59.2,"block 3, EVE record 59, scene name",Shion Awakes,Shion se réveille
+njDataText:3:60.2,"block 3, EVE record 60, scene name",Gnosis Attack,Attaque des Gnosis
+njDataText:3:61.2,"block 3, EVE record 61, scene name",To Gedalya Space,Vers l'espace Gedalya
+njDataText:3:62.1,"block 3, EVE record 62, event name",Hypersphere,Hypersphère
+njDataText:3:62.2,"block 3, EVE record 62, scene name",Durandal Launch,Le Durandal décolle
+njDataText:3:63.2,"block 3, EVE record 63, scene name",Roth Watches the Durandal,Roth observe le Durandal
+njDataText:4:0.2,"block 4, EVE record 0, scene name",Penetrating the Hypersphere,Dans l'hypersphère
+njDataText:4:1.2,"block 4, EVE record 1, scene name",Durandal Crew Rejoices,Joie à bord du Durandal
+njDataText:4:2.2,"block 4, EVE record 2, scene name",Roth Mantel and Virgil,Roth Mantel et Virgil
+njDataText:4:3.2,"block 4, EVE record 3, scene name",Communication with the Elsa,Contact avec l'Elsa
+njDataText:4:4.2,"block 4, EVE record 4, scene name",Exploring the Floating Landmass,Exploration du Morceau Terrestre
+njDataText:4:5.2,"block 4, EVE record 5, scene name",Blue Testament,Testament bleu
+njDataText:4:6.2,"block 4, EVE record 6, scene name",White Testament,Testament blanc
+njDataText:4:7.2,"block 4, EVE record 7, scene name",Exploring Deeper,Plus loin dans l'exploration
+njDataText:4:9.2,"block 4, EVE record 9, scene name",Tomb with E.S. Names,La tombe aux noms d'E.S.
+njDataText:4:10.2,"block 4, EVE record 10, scene name",Recognition,Reconnaissance
+njDataText:4:11.1,"block 4, EVE record 11, event name",KOS-MOS vs. T-Elos,KOS-MOS contre T-elos
+njDataText:4:11.2,"block 4, EVE record 11, scene name",Sudden Attack,Attaque soudaine
+njDataText:4:12.2,"block 4, EVE record 12, scene name",KOS-MOS vs. T-elos,KOS-MOS contre T-elos
+njDataText:5:0.1,"block 5, EVE record 0, event name",Shion's Feelings,Les sentiments de Shion
+njDataText:5:0.2,"block 5, EVE record 0, scene name",On the Terrace at Night,"La nuit, sur la terrasse"
+njDataText:5:1.2,"block 5, EVE record 1, scene name",Two Together,Tous les deux
+njDataText:5:2.2,"block 5, EVE record 2, scene name",U-DO and Shion,U-DO et Shion
+njDataText:5:3.1,"block 5, EVE record 3, event name",An Unknown Forest,Une forêt inconnue
+njDataText:5:3.2,"block 5, EVE record 3, scene name",Unknown Place,Un lieu inconnu
+njDataText:5:4.2,"block 5, EVE record 4, scene name",Joining Up with Jr.,Jr. rejoint le groupe
+njDataText:5:5.2,"block 5, EVE record 5, scene name",Unbelievable Sight,Un spectacle incroyable
+njDataText:5:6.2,"block 5, EVE record 6, scene name",Gunshot,Un coup de feu
+njDataText:5:7.2,"block 5, EVE record 7, scene name",Federation Soldier Under Attack,Un soldat de la Fédération attaqué
+njDataText:5:10.1,"block 5, EVE record 10, event name",Chapel of Memories,La chapelle des souvenirs
+njDataText:5:10.2,"block 5, EVE record 10, scene name",Church of Memories,L'église des souvenirs
+njDataText:5:11.2,"block 5, EVE record 11, scene name",Young Shion,La jeune Shion
+njDataText:5:12.2,"block 5, EVE record 12, scene name",Virgil's Operation,L'opération de Virgil
+njDataText:5:13.2,"block 5, EVE record 13, scene name",Shion and Feb,Shion et Feb
+njDataText:5:14.1,"block 5, EVE record 14, event name",Dabrye Mine,Mine Dabrye
+njDataText:5:17.2,"block 5, EVE record 17, scene name",A Father's Regret,Les regrets d'un père
+njDataText:5:18.2,"block 5, EVE record 18, scene name",Mai's Feelings,Les sentiments de Mai
+njDataText:5:19.2,"block 5, EVE record 19, scene name",Reunite with the Elsa,Retour sur l'Elsa
+njDataText:5:20.2,"block 5, EVE record 20, scene name",KOS-MOS's Eternal Sleep,Le sommeil éternel de KOS-MOS
+njDataText:6:0.2,"block 6, EVE record 0, scene name",Yuriev's Activity,Les agissements de Yuriev
+njDataText:6:1.2,"block 6, EVE record 1, scene name",Taking a Break,Une pause
+njDataText:6:2.2,"block 6, EVE record 2, scene name",Shion's Dream,Le rêve de Shion
+njDataText:6:3.2,"block 6, EVE record 3, scene name",Awakening from the Dream,Le réveil
+njDataText:6:4.2,"block 6, EVE record 4, scene name",Time Travel,Voyage dans le temps
+njDataText:6:5.2,"block 6, EVE record 5, scene name",Shion Depressed,Shion déprimée
+njDataText:6:6.2,"block 6, EVE record 6, scene name",Head Out into the City,En ville
+njDataText:6:7.2,"block 6, EVE record 7, scene name",Shion's Father,Le père de Shion
+njDataText:6:8.2,"block 6, EVE record 8, scene name",Miltian Cityscape,Les rues de Miltia
+njDataText:6:9.1,"block 6, EVE record 9, event name",ANT Facility,Bâtiment ANT
+njDataText:6:9.2,"block 6, EVE record 9, scene name",Conversation with a Guard,Conversation avec un garde
+njDataText:6:10.2,"block 6, EVE record 10, scene name",Purpose of the Facility,Le but du bâtiment
+njDataText:6:12.2,"block 6, EVE record 12, scene name",Kevin's Room,La chambre de Kevin
+njDataText:6:13.2,"block 6, EVE record 13, scene name",Young Kevin,Le jeune Kevin
+njDataText:6:14.2,"block 6, EVE record 14, scene name",Isolated Research Ward,Le service de recherche isolé
+njDataText:6:15.2,"block 6, EVE record 15, scene name",Animosity,Animosité
+njDataText:6:16.2,"block 6, EVE record 16, scene name",Shion and Shion,Shion et Shion
+njDataText:6:17.2,"block 6, EVE record 17, scene name",Injured Soldier,Un soldat blessé
+njDataText:6:18.2,"block 6, EVE record 18, scene name",Two Shions,Deux Shion
+njDataText:6:19.2,"block 6, EVE record 19, scene name",Shortcut to the Church,Raccourci vers l'église
+njDataText:6:20.2,"block 6, EVE record 20, scene name",Visiting Virgil,Visite à Virgil
+njDataText:6:21.2,"block 6, EVE record 21, scene name",Young Shion's Prayer,La prière de la jeune Shion
+njDataText:6:22.2,"block 6, EVE record 22, scene name",U-TIC Organization,Organisation U-TIC
+njDataText:7:0.2,"block 7, EVE record 0, scene name",Feb and Virgil,Feb et Virgil
+njDataText:7:1.2,"block 7, EVE record 1, scene name",Shion's Flowers and Kevin,Les fleurs de Shion et Kevin
+njDataText:7:2.2,"block 7, EVE record 2, scene name",Repairing KOS-MOS,Réparation de KOS-MOS
+njDataText:7:3.2,"block 7, EVE record 3, scene name",Shion Returns to Her Room,Shion regagne sa chambre
+njDataText:7:4.2,"block 7, EVE record 4, scene name",Encroaching Shadow,Une ombre approche
+njDataText:7:5.2,"block 7, EVE record 5, scene name",Shower Room,La salle de douche
+njDataText:7:6.2,"block 7, EVE record 6, scene name",Black Testament,Testament noir
+njDataText:7:7.2,"block 7, EVE record 7, scene name",KOS-MOS vs. Voyager,KOS-MOS contre Voyager
+njDataText:7:9.1,"block 7, EVE record 9, event name",Shore,Le rivage
+njDataText:7:9.2,"block 7, EVE record 9, scene name",Joachim Stands on the Shore,Joachim sur le rivage
+njDataText:7:10.2,"block 7, EVE record 10, scene name",Girl Surrounded by Cosmos,La fille parmi les cosmos
+njDataText:7:11.2,"block 7, EVE record 11, scene name",Jin Worries about Shion,Jin s'inquiète pour Shion
+njDataText:7:12.2,"block 7, EVE record 12, scene name",Stealing the Vessels of Anima,Le vol des Réceptacles d'Anima
+njDataText:7:13.2,"block 7, EVE record 13, scene name",Forcing Their Way Through,Le passage en force
+njDataText:7:14.2,"block 7, EVE record 14, scene name",13th Gate,La 13e porte
+njDataText:7:15.2,"block 7, EVE record 15, scene name",Joachim and Sellers,Joachim et Sellers
+njDataText:7:16.2,"block 7, EVE record 16, scene name",Joachim and MOMO.,Joachim et MOMO.
+njDataText:7:17.2,"block 7, EVE record 17, scene name",Shion's Father and Kevin,Le père de Shion et Kevin
+njDataText:7:18.2,"block 7, EVE record 18, scene name",Shion in Shock,Shion sous le choc
+njDataText:7:19.2,"block 7, EVE record 19, scene name",Her Father's True Nature,La vraie nature de son père
+njDataText:7:20.2,"block 7, EVE record 20, scene name",Vessels of Anima,Les Réceptacles d'Anima
+njDataText:7:22.2,"block 7, EVE record 22, scene name",Escape from Labyrinthos,Fuite de Labyrinthos
+njDataText:7:23.2,"block 7, EVE record 23, scene name",First Awakening,Premier éveil
+njDataText:7:24.2,"block 7, EVE record 24, scene name",Emergency Alert Status,Alerte générale
+njDataText:7:25.2,"block 7, EVE record 25, scene name",Shion's Mother,La mère de Shion
+njDataText:7:26.2,"block 7, EVE record 26, scene name",Retreat,Retraite
+njDataText:7:27.2,"block 7, EVE record 27, scene name",Beyond the 13th Gate,Au-delà de la 13e porte
+njDataText:7:28.2,"block 7, EVE record 28, scene name",Red Testament,Testament rouge
+njDataText:8:0.1,"block 8, EVE record 0, event name",Father,Père
+njDataText:8:0.2,"block 8, EVE record 0, scene name",Shion Captured,Shion capturée
+njDataText:8:1.2,"block 8, EVE record 1, scene name",Kevin and Suou,Kevin et Suou
+njDataText:8:2.2,"block 8, EVE record 2, scene name",Interrogating Shion,L'interrogatoire de Shion
+njDataText:8:3.1,"block 8, EVE record 3, event name",Shion's Rescue,Le sauvetage de Shion
+njDataText:8:3.2,"block 8, EVE record 3, scene name",Feb Runs to the Elsa,Feb court vers l'Elsa
+njDataText:8:4.2,"block 8, EVE record 4, scene name",Shion in Danger,Shion en danger
+njDataText:8:5.2,"block 8, EVE record 5, scene name",Rescuing Shion,Shion secourue
+njDataText:8:6.2,"block 8, EVE record 6, scene name",URTVs Descend,Les URTV descendent
+njDataText:8:7.2,"block 8, EVE record 7, scene name",Federation Soldier Escapes,Un soldat de la Fédération s'enfuit
+njDataText:8:8.2,"block 8, EVE record 8, scene name",Crushed Flowerbed,Le parterre écrasé
+njDataText:8:9.2,"block 8, EVE record 9, scene name",Kevin's Resolve,La résolution de Kevin
+njDataText:8:10.2,"block 8, EVE record 10, scene name",Suou Tries to Stop Margulis,Suou tente d'arrêter Margulis
+njDataText:8:11.2,"block 8, EVE record 11, scene name",Group Infiltrates the Facility,Le groupe s'infiltre dans le bâtiment
+njDataText:8:12.2,"block 8, EVE record 12, scene name",Suou Releases Shion,Suou libère Shion
+njDataText:8:14.2,"block 8, EVE record 14, scene name",Jin and Pellegri,Jin et Pellegri
+njDataText:8:15.2,"block 8, EVE record 15, scene name",Following Young Shion,À la suite de la jeune Shion
+njDataText:8:16.1,"block 8, EVE record 16, event name",Third Descent Operation,Troisième opération de descente
+njDataText:8:16.2,"block 8, EVE record 16, scene name",E.S. Asher Descends,L'E.S. Asher descend
+njDataText:8:17.2,"block 8, EVE record 17, scene name",Song of Nephilim,La Chanson de Nephilim
+njDataText:8:18.2,"block 8, EVE record 18, scene name",A Moment of Peace,Un moment de paix
+njDataText:8:19.2,"block 8, EVE record 19, scene name",Tragedy at the Church,Drame à l'église
+njDataText:8:20.2,"block 8, EVE record 20, scene name",Arriving at the Church,Arrivée à l'église
+njDataText:8:21.2,"block 8, EVE record 21, scene name",Virgil and Shion,Virgil et Shion
+njDataText:8:22.2,"block 8, EVE record 22, scene name",Testament Virgil,Testament Virgil
+njDataText:8:23.2,"block 8, EVE record 23, scene name",Virgil Reproves Shion,Virgil réprimande Shion
+njDataText:8:24.2,"block 8, EVE record 24, scene name",Fight with Virgil,Combat contre Virgil
+njDataText:8:25.2,"block 8, EVE record 25, scene name",A Man and a Realian,Un homme et une Realian
+njDataText:8:26.1,"block 8, EVE record 26, event name",To Mother's Side,Auprès de sa mère
+njDataText:8:26.2,"block 8, EVE record 26, scene name",Shion Rises to her Feet,Shion se relève
+njDataText:8:27.2,"block 8, EVE record 27, scene name",Young Shion's Scream,Le cri de la jeune Shion
+njDataText:8:28.2,"block 8, EVE record 28, scene name",To Her Mother's Side,Auprès de sa mère
+njDataText:8:29.2,"block 8, EVE record 29, scene name",Young Shion's Feelings,Les sentiments de la jeune Shion
+njDataText:8:30.2,"block 8, EVE record 30, scene name",Sellers Out of Control,Sellers perd le contrôle
+njDataText:8:31.1,"block 8, EVE record 31, event name",Inescapable Reality,Une réalité inéluctable
+njDataText:8:31.2,"block 8, EVE record 31, scene name",Unalterable Past,Un passé immuable
+njDataText:8:32.2,"block 8, EVE record 32, scene name",Her Mother's Room,La chambre de sa mère
+njDataText:8:33.2,"block 8, EVE record 33, scene name",Shion's Anger,La colère de Shion
+njDataText:8:34.2,"block 8, EVE record 34, scene name",Zohar Resonates with Both Shions,Le Zohar résonne avec les deux Shion
+njDataText:8:35.2,"block 8, EVE record 35, scene name",An Unthinkable Past,Un passé impensable
+njDataText:8:37.2,"block 8, EVE record 37, scene name",Kevin Speaks the Truth,Kevin dit la vérité
+njDataText:8:38.2,"block 8, EVE record 38, scene name",KOS-MOS Escapes,KOS-MOS s'échappe
+njDataText:8:39.2,"block 8, EVE record 39, scene name",Rendezvous with the Elsa,Rendez-vous avec l'Elsa
+njDataText:8:40.2,"block 8, EVE record 40, scene name",Truth About Miltia,La vérité sur Miltia
+njDataText:8:41.2,"block 8, EVE record 41, scene name",Joachim's True Intent,Les vraies intentions de Joachim
+njDataText:8:42.2,"block 8, EVE record 42, scene name",Elsa Escapes Miltia,L'Elsa quitte Miltia
+njDataText:8:43.2,"block 8, EVE record 43, scene name",Vessels of Anima,Les Réceptacles d'Anima
+njDataText:9:0.1,"block 9, EVE record 0, event name",Tactical Warship Merkabah,Vaisseau de Guerre Merkabah
+njDataText:9:0.2,"block 9, EVE record 0, scene name",Elsa Drifts through Space,L'Elsa dérive dans l'espace
+njDataText:9:1.2,"block 9, EVE record 1, scene name",Appearance of Abel's Ark,L'apparition de l'Arche d'Abel
+njDataText:9:2.2,"block 9, EVE record 2, scene name, shared by 2 places",Abel's Ark,Arche d'Abel
+njDataText:9:3.2,"block 9, EVE record 3, scene name",Past and Present,Passé et présent
+njDataText:9:4.2,"block 9, EVE record 4, scene name",Abel's Ark Transports,L'Arche d'Abel se téléporte
+njDataText:9:5.2,"block 9, EVE record 5, scene name",Rendezvous with the Durandal,Rendez-vous avec le Durandal
+njDataText:9:6.2,"block 9, EVE record 6, scene name",Situation Analysis,Analyse de la situation
+njDataText:9:7.2,"block 9, EVE record 7, scene name",Galaxy Federation Fleet,La flotte de la Fédération Galactique
+njDataText:9:8.2,"block 9, EVE record 8, scene name",Yuriev Speaks of Abel,Yuriev parle d'Abel
+njDataText:9:9.2,"block 9, EVE record 9, scene name",Ormus Fleet,La flotte d'Ormus
+njDataText:9:10.2,"block 9, EVE record 10, scene name",Margulis Heads for Michtam,Margulis part pour Michtam
+njDataText:9:11.2,"block 9, EVE record 11, scene name",Shion's Self-Doubt,Shion doute d'elle-même
+njDataText:9:12.2,"block 9, EVE record 12, scene name",Depressed Shion,Shion abattue
+njDataText:9:13.2,"block 9, EVE record 13, scene name",KOS-MOS and Shion,KOS-MOS et Shion
+njDataText:9:14.2,"block 9, EVE record 14, scene name",Shion and Nephilim,Shion et Nephilim
+njDataText:9:15.2,"block 9, EVE record 15, scene name",Hyperspace,Hyperespace
+njDataText:9:16.2,"block 9, EVE record 16, scene name",Destination of the Ark,La destination de l'Arche
+njDataText:9:17.2,"block 9, EVE record 17, scene name",Plan to Infiltrate Merkabah,Plan d'infiltration du Merkabah
+njDataText:9:18.2,"block 9, EVE record 18, scene name",Gating Out into Miltian Space,Sortie de saut dans l'espace miltien
+njDataText:9:19.2,"block 9, EVE record 19, scene name",Canaan's Warning,L'avertissement de Canaan
+njDataText:9:20.2,"block 9, EVE record 20, scene name",Breaking through the Front Line,Percée de la ligne de front
+njDataText:9:21.2,"block 9, EVE record 21, scene name",Storming the Merkabah,L'assaut du Merkabah
+njDataText:9:22.2,"block 9, EVE record 22, scene name",Truth Spoken by Sellers,La vérité selon Sellers
+njDataText:9:23.2,"block 9, EVE record 23, scene name",Occupation of the Durandal,L'occupation du Durandal
+njDataText:9:24.2,"block 9, EVE record 24, scene name",Arbiter Code,Code Arbiter
+njDataText:9:25.2,"block 9, EVE record 25, scene name",Canaan vs. Citrine,Canaan contre Citrine
+njDataText:9:26.2,"block 9, EVE record 26, scene name",Durandal Recovery Mission,Mission de reprise du Durandal
+njDataText:9:27.2,"block 9, EVE record 27, scene name",Boarding the Durandal,À bord du Durandal
+njDataText:9:28.2,"block 9, EVE record 28, scene name",Tragedy,Drame
+njDataText:9:29.2,"block 9, EVE record 29, scene name",Mary and Juli's Rescue,Mary et Juli à la rescousse
+njDataText:9:30.2,"block 9, EVE record 30, scene name",Shelley and Canaan's Rescue,Shelley et Canaan à la rescousse
+njDataText:9:31.2,"block 9, EVE record 31, scene name",No. 668,N° 668
+njDataText:9:32.2,"block 9, EVE record 32, scene name",Rubedo and Citrine,Rubedo et Citrine
+njDataText:9:34.2,"block 9, EVE record 34, scene name",Unable to Escape,Impossible de fuir
+njDataText:9:35.2,"block 9, EVE record 35, scene name",chaos and KOS-MOS,chaos et KOS-MOS
+njDataText:9:36.2,"block 9, EVE record 36, scene name",True Form of the Ark,La vraie forme de l'Arche
+njDataText:9:37.2,"block 9, EVE record 37, scene name",Man Consuming God,L'homme qui dévore Dieu
+njDataText:9:38.2,"block 9, EVE record 38, scene name",Margulis in Doubt,Margulis doute
+njDataText:9:39.2,"block 9, EVE record 39, scene name",Proposal from Doctus,La proposition de Doctus
+njDataText:9:40.2,"block 9, EVE record 40, scene name",Canaan and chaos,Canaan et chaos
+njDataText:9:41.2,"block 9, EVE record 41, scene name",Boarding Abel's Ark,À bord de l'Arche d'Abel
+njDataText:9:42.1,"block 9, EVE record 42, event name",Zohar Emulators,Les émulateurs Zohar
+njDataText:9:42.2,"block 9, EVE record 42, scene name",Four Spheres,Quatre sphères
+njDataText:9:44.2,"block 9, EVE record 44, scene name",Defeating the First Sphere,La première sphère vaincue
+njDataText:9:46.2,"block 9, EVE record 46, scene name",Defeating the Second Sphere,La deuxième sphère vaincue
+njDataText:9:48.2,"block 9, EVE record 48, scene name",Defeating the Third Sphere,La troisième sphère vaincue
+njDataText:9:50.2,"block 9, EVE record 50, scene name",Defeating the Fourth Sphere,La quatrième sphère vaincue
+njDataText:9:51.2,"block 9, EVE record 51, scene name",Dmitri's True Intent,Les vraies intentions de Dmitri
+njDataText:9:52.2,"block 9, EVE record 52, scene name",Omega Awakened,L'éveil d'Omega
+njDataText:9:53.2,"block 9, EVE record 53, scene name",Dmitri Infected,Dmitri contaminé
+njDataText:9:54.2,"block 9, EVE record 54, scene name",Dmitri Fuses with Omega,Dmitri fusionne avec Omega
+njDataText:9:57.2,"block 9, EVE record 57, scene name",Three URTVs,Trois URTV
+njDataText:9:59.2,"block 9, EVE record 59, scene name",Gaignun's Death,La mort de Gaignun
+njDataText:9:60.2,"block 9, EVE record 60, scene name",All Preparations Complete,Tout est prêt
+njDataText:9:61.2,"block 9, EVE record 61, scene name",Joshua Starts Up,Joshua s'active
+njDataText:9:62.2,"block 9, EVE record 62, scene name",Dämmerung in Panic,Panique sur le Dämmerung
+njDataText:10:0.1,"block 10, EVE record 0, event name",Planet Michtam,Planète Michtam
+njDataText:10:0.2,"block 10, EVE record 0, scene name",Escape from the Ark,Fuite de l'Arche
+njDataText:10:1.2,"block 10, EVE record 1, scene name",Descent to Planet Michtam,Descente vers la planète Michtam
+njDataText:10:2.2,"block 10, EVE record 2, scene name",Elsa Attacked,L'Elsa attaqué
+njDataText:10:3.2,"block 10, EVE record 3, scene name",Truth Behind Ormus,La vérité sur Ormus
+njDataText:10:4.2,"block 10, EVE record 4, scene name",Elsa Lands,L'Elsa se pose
+njDataText:10:5.2,"block 10, EVE record 5, scene name",Noise,Bruit
+njDataText:10:6.2,"block 10, EVE record 6, scene name",Richard and Hermann,Richard et Hermann
+njDataText:10:7.2,"block 10, EVE record 7, scene name",Recovery of the Vessels of Anima,Récupération des Réceptacles d'Anima
+njDataText:10:8.1,"block 10, EVE record 8, event name",Archon Spaceport,Spatioport d'Archon
+njDataText:10:8.2,"block 10, EVE record 8, scene name",Ziggy's Memory,Le souvenir de Ziggy
+njDataText:10:9.2,"block 10, EVE record 9, scene name",Pendant's Light,La lumière du pendentif
+njDataText:10:10.2,"block 10, EVE record 10, scene name",A Planet's Memory,La mémoire d'une planète
+njDataText:10:11.2,"block 10, EVE record 11, scene name",E.S. Issachar Attacks,L'E.S. Issachar attaque
+njDataText:10:12.2,"block 10, EVE record 12, scene name",People of the Zohar,Le peuple du Zohar
+njDataText:10:13.2,"block 10, EVE record 13, scene name",Pellegri's Feelings,Les sentiments de Pellegri
+njDataText:10:14.2,"block 10, EVE record 14, scene name",Never to be Together,Jamais ensemble
+njDataText:10:15.2,"block 10, EVE record 15, scene name",Ziggy's Past,Le passé de Ziggy
+njDataText:10:16.2,"block 10, EVE record 16, scene name",A Terrible Place,Un endroit terrible
+njDataText:10:18.2,"block 10, EVE record 18, scene name",Showdown with the Past,Face au passé
+njDataText:10:19.2,"block 10, EVE record 19, scene name",Ziggy vs. Voyager,Ziggy contre Voyager
+njDataText:10:20.2,"block 10, EVE record 20, scene name",Canaan's Betrayal,La trahison de Canaan
+njDataText:10:21.2,"block 10, EVE record 21, scene name",Canaan's Feelings,Les sentiments de Canaan
+njDataText:10:22.2,"block 10, EVE record 22, scene name",Farewell to Canaan,"Adieu, Canaan"
+njDataText:10:23.2,"block 10, EVE record 23, scene name",Man Who Awaits,L'homme qui attend
+njDataText:10:24.2,"block 10, EVE record 24, scene name",Margulis' Obstinacy,L'obstination de Margulis
+njDataText:10:25.2,"block 10, EVE record 25, scene name",A Warrior's Pride,La fierté d'un guerrier
+njDataText:10:26.2,"block 10, EVE record 26, scene name",Pendant's Guidance,Le pendentif montre la voie
+njDataText:10:27.2,"block 10, EVE record 27, scene name",A Seal Undone,Un sceau brisé
+njDataText:10:28.2,"block 10, EVE record 28, scene name",A Voice Calling Shion,Une voix appelle Shion
+njDataText:10:29.2,"block 10, EVE record 29, scene name",Crystal Room,La salle de cristal
+njDataText:10:31.2,"block 10, EVE record 31, scene name",Conversation with Abel,Conversation avec Abel
+njDataText:10:32.2,"block 10, EVE record 32, scene name",Nephilim's Guidance,Nephilim montre la voie
+njDataText:10:33.2,"block 10, EVE record 33, scene name",Allen Tries to Stop Shion,Allen tente d'arrêter Shion
+njDataText:10:34.2,"block 10, EVE record 34, scene name",Lost Jerusalem,Jérusalem Perdue
+njDataText:10:35.2,"block 10, EVE record 35, scene name",She Who Resembles KOS-MOS,Celle qui ressemble à KOS-MOS
+njDataText:10:36.2,"block 10, EVE record 36, scene name",KOS-MOS Awakens,KOS-MOS s'éveille
+njDataText:10:37.2,"block 10, EVE record 37, scene name",Mary Magdalene and T-elos,Marie-Madeleine et T-elos
+njDataText:10:38.2,"block 10, EVE record 38, scene name",KOS-MOS vs. T-elos,KOS-MOS contre T-elos
+njDataText:10:39.2,"block 10, EVE record 39, scene name",Wilhelm's Plan,Le plan de Wilhelm
+njDataText:10:40.2,"block 10, EVE record 40, scene name",Zarathustra in Motion,Zarathustra s'active
+njDataText:10:41.2,"block 10, EVE record 41, scene name",Elsa Crew in Panic,Panique sur l'Elsa
+njDataText:10:42.2,"block 10, EVE record 42, scene name",To Kevin's Side,Auprès de Kevin
+njDataText:10:43.2,"block 10, EVE record 43, scene name",Kevin Awaits Shion,Kevin attend Shion
+njDataText:10:44.2,"block 10, EVE record 44, scene name",Kevin's Kindness,La gentillesse de Kevin
+njDataText:10:45.2,"block 10, EVE record 45, scene name",Eternal Circle,Le cercle éternel
+njDataText:10:46.2,"block 10, EVE record 46, scene name",Kevin's Objective,Le but de Kevin
+njDataText:10:47.2,"block 10, EVE record 47, scene name",Parting from her Friends,Séparée de ses amis
+njDataText:10:48.2,"block 10, EVE record 48, scene name",Jin Draws his Blade,Jin dégaine son sabre
+njDataText:10:50.2,"block 10, EVE record 50, scene name",Shion Leaves Kevin,Shion quitte Kevin
+njDataText:10:51.2,"block 10, EVE record 51, scene name",Wilhelm's Voice,La voix de Wilhelm
+njDataText:10:52.2,"block 10, EVE record 52, scene name",Vessels of Anima,Les Réceptacles d'Anima
+njDataText:10:53.2,"block 10, EVE record 53, scene name",Wilhelm Tells All,Wilhelm dit tout
+njDataText:10:54.2,"block 10, EVE record 54, scene name",Resonating Zarathustra,Zarathustra résonne
+njDataText:10:55.2,"block 10, EVE record 55, scene name",Maiden of Mary,Vierge de Marie
+njDataText:10:56.2,"block 10, EVE record 56, scene name",Feelings for Kevin,Des sentiments pour Kevin
+njDataText:10:57.2,"block 10, EVE record 57, scene name",Love for Shion,De l'amour pour Shion
+njDataText:10:58.2,"block 10, EVE record 58, scene name",KOS-MOS's Rejection,Le refus de KOS-MOS
+njDataText:10:59.2,"block 10, EVE record 59, scene name",chaos and Wilhelm,chaos et Wilhelm
+njDataText:10:60.2,"block 10, EVE record 60, scene name",Zarathustra Out of Control,Zarathustra devient incontrôlable
+njDataText:11:0.1,"block 11, EVE record 0, event name",Parting,La séparation
+njDataText:11:0.2,"block 11, EVE record 0, scene name",Shion and Kevin's Hearts,Les cœurs de Shion et Kevin
+njDataText:11:1.2,"block 11, EVE record 1, scene name",chaos's Will,La volonté de chaos
+njDataText:11:2.2,"block 11, EVE record 2, scene name",Farewell,Adieu
+njDataText:11:3.2,"block 11, EVE record 3, scene name",For Each Their Own Journey,À chacun son voyage
+njDataText:12:0,"block 12, text 0",Data,Données
+njDataText:12:1,"block 12, text 1",Execute,Valider
+njDataText:12:2,"block 12, text 2",Back,Retour
+njDataText:12:3,"block 12, text 3",Close,Fermer
+njDataText:12:4,"block 12, text 4",Switch Chapter,Changer de chapitre
+njDataText:12:5,"block 12, text 5",Switch Outfit,Changer de tenue
+njDataText:12:6,"block 12, text 6",NOTICE,NOTIFICATION
+njDataText:12:7,"block 12, text 7",EVENT LIST,ÉVÉNEMENTS
+njDataText:12:8,"block 12, text 8",SCENE LIST,SCÈNES
+njDataText:12:9,"block 12, text 9",NOW LOADING,CHARGEMENT
+njDataText:12:10,"block 12, text 10",Play Sequentially,Lecture à la suite
+njDataText:12:11,"block 12, text 11",Controls,Commandes
+njDataText:12:12,"block 12, text 12",Switch Action,Changer d'action
+njDataText:12:13,"block 12, text 13",Switch Character,Changer de personnage
+njDataText:12:14,"block 12, text 14",Swimsuit Mode,Mode maillot de bain
+njDataText:12:15,"block 12, text 15",Regular Mode,Mode normal
+njDataText:12:16,"block 12, text 16",Switch Event List,Changer de liste
+njDataText:12:17,"block 12, text 17",DISC CHANGE,CHANGEMENT DE DISQUE
+njDataText:12:18,"block 12, text 18",Checking Disc...,Vérification du disque...
+njDataText:12:19,"block 12, text 19",Disc tray is open.,Le plateau du lecteur est ouvert.
+njDataText:12:20,"block 12, text 20, shared by 3 places",Please insert Xenosaga Episode III DISC 1.,Insérez le DISQUE 1 de Xenosaga Episode III.
+njDataText:12:21,"block 12, text 21, shared by 3 places",Please insert Xenosaga Episode III DISC 2.,Insérez le DISQUE 2 de Xenosaga Episode III.
+njDataText:12:26,"block 12, text 26",Switch Category,Changer de catégorie

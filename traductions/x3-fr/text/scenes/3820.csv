@@ -1,0 +1,18 @@
+id,context,original,text
+3820:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3820:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3820:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3820:112,Mira,[Mira]<l2>Both Mary and Shelley\nwere <kcaptured>.<w45>,[Mira]<l2>Mary et Shelley\nont été <kcapturées>.<w45>
+3820:113,"extalk.KeyWait, keyword of a <k...> tag",captured,capturées
+3820:114,Mira,[Mira]<l3>I heard them saying they\nwere going to take them to\nthe Third Residential Area.<w45>,[Mira]<l3>Je les ai entendu dire qu'ils\nles emmenaient au Troisième\nQuartier Résidentiel.<w45>
+3820:128,Durandal Loop Line,[Durandal Loop Line]Please enter your destination.<f>,[Ligne du Durandal]Veuillez entrer votre destination.<f>
+3820:129,"talk.Sel, choices",Third Residential Area\nDock\nIsolation Area\nPark\nCancel entry,Troisième Quartier Résidentiel\nQuai\nZone de Confinement\nParc\nAnnuler
+3820:130,Durandal Loop Line,[Durandal Loop Line]Destination entry canceled.,[Ligne du Durandal]Destination annulée.
+3820:131,Jr.,"[Jr.]Damn, the bridge is sealed.\nThat bastard...he's gonna pay\nfor this!<w60>","[Jr.]Merde, le pont est isolé.\nCette ordure...\nIl va le payer !<w60>"
+3820:132,Shion,[Shion]The bridge is sealed.\nWe have to search for\nsurvivors.<w60>,[Shion]Le pont a été isolé.\nNous devons chercher des survivants.<w60>
+3820:133,KOS-MOS,[KOS-MOS]It would be advisable to go\nrescue the survivors.<w45>,[KOS-MOS]Il serait souhaitable d'aller\nsecourir les survivants.<w45>
+3820:134,Jin,[Jin]Dmitri Yuriev...I did not think he\nwould do something this drastic.<w60>,[Jin]Dmitri Yuriev... Je ne pensais pas qu'il\nferait quelque chose d'aussi radical.<w60>
+3820:135,MOMO,[MOMO]This is horrible. We have to\nrescue the others.<w60>,[MOMO]C'est horrible. Nous devons aider\nles autres.<w60>
+3820:136,chaos,[chaos]We need to hurry and\nlocate the survivors.<w60>,[chaos]Nous devons nous dépêcher de localiser\nles survivants.<w60>
+3820:137,Ziggy,[Ziggy]The bridge is sealed.\nWhere did Dmitri go?<w60>,[Ziggy]Le pont est inaccessible.\nOù est parti Dmitri ?<w60>
+3820:138,Bride Area Station,[Bride Area Station]The bridge is sealed due to state of emergency.,[Station du Pont]Le pont est inaccessible en raison de l'alerte.

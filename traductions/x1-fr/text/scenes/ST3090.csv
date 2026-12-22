@@ -1,0 +1,16 @@
+id,context,original,text
+ST3090:104,ST3090.<init>,Press the switch?,Appuyer sur le bouton ?
+ST3090:96,ST3090.<init>,Discovered Segment Address No. 17.,Vous avez découvert l'Adresse Fragmentaire No. 17.
+ST3090:97,ST3090.<init>,It is marked as Segment Address No. 17.,Il est inscrit Adresse Fragmentaire No. 17.
+ST3090:105,ST3090.<init>,"Segment Address No. 17, decoding complete.","Adresse Fragmentaire No. 17, décodage effectué."
+ST3090:94,Jr.,A monitoring room for all of Proto Merkabah.,Une salle de contrôle sur tout Proto Merkabah.
+ST3090:99,Ziggy,It seems all the controls are centralized here.,Toutes les commandes ont l'air d'être centralisées ici.
+ST3090:95,Ziggy,Can you locate the reactor core?,Peux-tu localiser le cœur du réacteur ?
+ST3090:100,Shion,It seems to be far below where we are.,Il se trouve quelque part loin en-dessous de nous.
+ST3090:98,Shion,It looks like we'll have to take several elevator shafts down to get there.,Il va nous falloir descendre pas mal d'étages avec plusieurs ascenseurs pour y arriver.
+ST3090:102,Jr.,"Looks like we still have a ways to go. Let's hurry, Shion.","On sait où nous devons aller. Dépêchons-nous, Shion."
+ST3090:107,Shion,Yes.,Oui.
+ST3090:101,ST3090.<init>,"It's a holographic image of the Proto Merkabah. The structure consists of multiple layers, any of which can be purged.",C'est une image holographique de Proto Merkabah. La structure du bâtiment consiste en un assemblage de couches où chaque couche peut être purgée indépendamment des autres.
+ST3090:106,ST3090.KickEvent,"Yes
+No","Oui
+Non"

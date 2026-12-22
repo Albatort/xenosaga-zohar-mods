@@ -1,0 +1,62 @@
+# 2017 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+11 90 Tu te moques de moi !\C'est ridicule !
+90 263 M-mais je n'y peux rien !\Je... je ne fais que transmettre les ordres.
+272 371 Et je dis que ces ordres sont\inacceptables !
+398 431 Oh, laisse tomber !
+440 575 Ca ne sert à rien de parler\avec toi. Mets-moi en contact\avec le directeur, maintenant !
+575 662 O-oui madame !\Un instant s'il vous plaît.
+713 855 Chef, vous avez vu comment\elle était terrorisée ? Vous\me faites peur à moi aussi.
+888 944 Vous n'avez pas besoin d'hurler, vous savez.
+983 1101 Tu t'attendais à quoi ? Comment\ne pourrais-tu pas t'attendre\à me voir hurler à ce sujet ?
+1137 1236 Directeur !\Qu'est-ce que ça veut dire ?!
+1246 1312 Ca veut dire ce que ça veut dire.
+1366 1403 Je vois.
+1415 1544 A moins que ce ne soit une partie de mon\imagination, on dirait qu'il est écrit
+1544 1670 qu'aussitôt que KOS-MOS aura reçu\son équipement secondaire,
+1670 1808 nous devrons la donner à la\Seconde Division R&D sur la Seconde Miltia
+1808 1890 et rentrer immédiatement au quartier\général.
+1908 1993 Comme je le disais, ça veut dire\ce que ça veut dire.
+2007 2120 C'est ce qui était prévu depuis le début, je\ne vois pas en quoi cela pose un problème.
+2126 2155 Directeur !!
+2221 2274 Shion,
+2274 2410 ne rends pas les choses plus difficiles, je\t'en prie. Je comprends ce que tu ressens.
+2464 2537 Mais j'ai lu ton rapport,\et je ne pense pas qu'il y ait
+2537 2606 de problèmes majeurs\concernant KOS-MOS.
+2651 2795 Non, Monsieur, vous ne comprenez pas !\Vous m'avez écoutée ?
+2795 2873 Elle est en train d'agir de son propre chef !
+2882 3028 Je ne pourrai pas la remettre à la\Seconde Division tant que je n'en\aurai pas déterminé la cause !
+3034 3147 C'est beaucoup trop dangereux de l'utiliser\à pleine capacité en combat !
+3171 3210 Et puis...
+3224 3360 Vous savez très bien que\je la connais mieux que quiconque !
+3464 3553 Togashi m'a expliqué ce qui s'était\passé sur le Woglinde.
+3574 3661 Heureusement,\il n'y a pas eu de victimes humaines,
+3661 3739 mais j'ai l'impression\que ça aurait pu être catastrophique.
+3778 3892 Tu penses vraiment que je vais vous\abandonner dans de telles circonstances ?
+3928 3970 Je suis consciente des risques.
+3988 4031 Quand bien même...
+4039 4073 Directeur !
+4201 4293 Très bien,\comme tu voudras.
+4320 4385 Je vais arranger les choses avec\les responsables.
+4414 4475 Miyuki s'occupera de la paperasse.
+4500 4534 Merci, monsieur.
+4573 4671 A une condition...\Ne fais rien de stupide.
+4671 4788 Si tu sens le moindre danger,\je veux que tu décampes immédiatement.
+4808 4921 Je ne veux pas qu'il se passe\la même chose qu'il y a deux ans. Compris ?
+4959 4995 C'est compris, monsieur.
+5111 5159 Hé, bien joué, Chef !
+5210 5261 J'ai fait ce que j'avais à faire, c'est tout.
+5272 5360 Je suis si contente que\tu sois saine et sauve !
+5368 5468 Oh, tu aurais dû nous prévenir plus tôt\que tu allais bien !
+5504 5625 Les militaires nous ont dit que tu\avais été tuée lors de l'escarmouche.
+5640 5786 Ca a fait un tollé dans tout le département.\Tu as beaucoup d'admirateurs.
+5801 5879 Oh, allez. Arrête\un peu, je t'en prie.
+5900 5944 C'est la vérité !
+5984 6059 Donc, et pour moi ?
+6097 6173 Salut, Allen.\Je ne t'avais pas vu.
+6202 6323 Tu ne m'avais pas vu ?\Je te signale que moi aussi, j'avais disparu !
+6335 6428 Tu rigoles !\Je ne l'avais même pas remarqué !
+6454 6524 Vraiment ?!\Bon, et les autres n'ont rien dit ?
+6552 6679 Je pense qu'ils ont dû t'oublier.
+6679 6760 Tu ne laisses pas une grosse\impression aux gens.
+6784 6874 Mais hé, c'est bien que tu sois\sain et sauf.
+6909 7038 Ouais, merci... je me sens\beaucoup mieux tout à coup...

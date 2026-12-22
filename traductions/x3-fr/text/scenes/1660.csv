@@ -1,0 +1,8 @@
+id,context,original,text
+1660:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1660:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1660:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1660:112,Juli,[Juli]<l2>You may find some old friends\nif you go to Vector's <kresearch ward>.<w45>,[Juli]<l4>Tu pourras retrouver de vieilles\nconnaissances en te rendant\ndans la <ksection de recherche>de\nVector.<w45>
+1660:113,"extalk.KeyWait, keyword of a <k...> tag",research ward,section de recherche
+1660:114,Juli,[Juli]<l2>You can change transporters\npast the guest block up ahead.<w45>,[Juli]<l3>Il faut que tu prennes\nune navette située après\nla salle d'observation.<w45>
+1660:115,Juli,"[Juli]<l4>Keep going once you pass the\nA.G.W.S. gate, and you'll come out\ninto the passage that leads to\nVector's research ward.<w45>",[Juli]<l4>Ensuite tu continues jusqu'à\npasser au dessus de l'accès des\nA.G.W.S. et tu arriveras à la\nsection de recherche de Vector.<w45>

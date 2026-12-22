@@ -1,0 +1,5 @@
+id,context,original,text
+sc1050:2,talk.smsg,You obtained the Memory Locket!,Du hast das Medaillon gefunden!
+sc1050:3,talk.msgDtl,Push the button?,Den Knopf drücken?
+sc1050:4,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc1050:5,talk.smsg,It won't open from this side.,Es lässt sich von dieser Seite aus nicht öffnen.

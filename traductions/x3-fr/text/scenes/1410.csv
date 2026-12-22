@@ -1,0 +1,135 @@
+id,context,original,text
+1410:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1410:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1410:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1410:112,Matthews,[Matthews]<l3>There's an <kunidentified pulse>\ncoming from that floating\nlandmass.<w45>,[Matthews]<l2>Un <ksignal inconnu>provient\nde ce morceau terrestre.<w45>
+1410:113,"extalk.KeyWait, keyword of a <k...> tag",unidentified pulse,signal inconnu
+1410:114,Matthews,"[Matthews]<l3>Apparently, that's causing\nproblems with the Elsa's\nlogical drive.<w45>",[Matthews]<l3>C'est ce signal qui causerait\ndes problèmes au disque logique\nde l'Elsa.<w45>
+1410:115,Matthews,[Matthews]<l3>The only way to find the\nsource is to go out there\nand look for it.<w45>,[Matthews]<l3>Le seul moyen de trouver\nsa source est d'entreprendre\nune sortie.<w45>
+1410:116,Matthews,[Matthews]<l2>This is <kMiltia fifteen years ago>?\nGive me a break! That's ridiculous!<w45>,[Matthews]<l2>C'est la <kMiltia d'il y a quinze ans>?\nC'est pas sérieux ! C'est ridicule !<w45>
+1410:117,"extalk.KeyWait, keyword of a <k...> tag",Miltia fifteen years ago,Miltia d'il y a quinze ans
+1410:118,Matthews,"[Matthews]<l2>This is a joke, right?<w15> Someone\ntell me this is a joke!<w45>","[Matthews]<l2>C'est une blague, c'est ça ?<w15>\nDis-moi que c'est une plaisanterie !<w45>"
+1410:119,Matthews,[Matthews]<l2>Yo! I heard the <kProfessor> is\nhandling KOS-MOS's repairs!<w30>,[Matthews]<l3>Yo ! Il paraît que c'est le\n<kProfesseur>qui s'occupe des\nréparations de KOS-MOS !<w30>
+1410:120,"extalk.KeyWait, keyword of a <k...> tag",Professor,Professeur
+1410:121,Matthews,[Matthews]<l3>Don't blame me if he\nturns one of her hands into\na drill or something!<w45>,[Matthews]<l3>Il ne faudra pas m'en vouloir\ns'il transforme une de ses mains\nen foreuse !<w45>
+1410:122,Matthews,"[Matthews]<l5>So, we're going to take advantage of\nour knowledge of the situation, huh.<w15>\nWait a minute! We'll be \n<kinterfering with this world> like\ncrazy!<w45>","[Matthews]<l4>Donc nous allons profiter de nos\nconnaissances sur la situation, hein.<w15>\nAttends une minute ! Mais nous allons\n<kinterférer à tout va>avec ce monde !<w45>"
+1410:123,"extalk.KeyWait, keyword of a <k...> tag",interfering with this world,interférer à tout va
+1410:124,Matthews,[Matthews]<l3>But we can't just abandon Shion.<w15>\nScrew it! I'm just not going to worry\nabout it!<w45>,[Matthews]<l3>Mais nous ne pouvons pas abandonner\nShion.<w15> Et puis merde ! Je vais faire\ncomme si de rien n'était !<w45>
+1410:125,Matthews,"[Matthews]<l4>Time to take on the Merkabah,\nhuh?<w15> You're sure as hell\ngoing to need the E.S.s to make\nit through there.<w45>","[Matthews]<l4>Le temps est venu de s'attaquer\nau Merkabah, hein ?<w15> Vous allez\navoir besoin des E.S. pour y\narriver.<w45>"
+1410:126,Matthews,"[Matthews]<l2>Make sure you get your E.S.s\n<kready>, too!<w45>",[Matthews]<l2>Assurez-vous d'avoir bien\n<kpréparé>vos E.S. !<w45>
+1410:127,"extalk.KeyWait, keyword of a <k...> tag",ready,préparé
+1410:128,Matthews,[Matthews]<l2>What's up?<w15> Are you\nready to head out?<f>,[Matthews]<l2>Quoi de neuf ?<w15> Prêt à prendre\nle large ?<f>
+1410:129,Matthews,"[Matthews]<l3>All right!<w15> Let's head\nfor that giant thing!<w15>\nFloor it, Tony!<w45>","[Matthews]<l2>Bien !<w15> Attaquons-nous à ce colosse !<w15>\nAppuie sur le champignon, Tony !<w45>"
+1410:130,Matthews,[Matthews]<l2>Got it.<w15> Come talk\nto me when you're ready.<w45>,[Matthews]<l2>D'accord.<w15> Viens me parler quand\ntu seras prêt.<w45>
+1410:131,Matthews,"[Matthews]<l2>Hey, it's gonna be <ktough> to\nget back here, once you go in.<w45>","[Matthews]<l2>Hé, ça va être <kcompliqué>de\nrevenir ici une fois à l'intérieur.<w45>"
+1410:132,"extalk.KeyWait, keyword of a <k...> tag",tough,compliqué
+1410:133,Matthews,[Matthews]<l2>Make sure you got the E.S.\nready before you go!<w45>,[Matthews]<l2>Assurez-vous que vos E.S. soient\nprêts avant de partir !<w45>
+1410:134,Matthews,[Matthews]<l2>What's up? Are you\n<kready to go>?<f>,[Matthews]<l2>Quoi de neuf ? Vous êtes\n<kprêts à partir>?<f>
+1410:135,"extalk.KeyWait, keyword of a <k...> tag",ready to go,prêts à partir
+1410:136,Matthews,[Matthews]<l2>All right! Let's get\nmoving!<f>,[Matthews]<l2>D'accord !\nC'est parti !<f>
+1410:137,Matthews,[Matthews]<l3>All right! We're gonna show\nthem what happens to people who\ntouch the Durandal!<w45>,[Matthews]<l3>Allez ! On va leur montrer ce\nqui arrive à ceux qui touchent\nau Durandal !<w45>
+1410:138,Matthews,"[Matthews]<l2>Okay, just let me know\nwhen you're ready!<w45>","[Matthews]<l2>Ok, faites-moi savoir quand\nvous serez prêts !<w45>"
+1410:139,Matthews,"[Matthews]<l3>You still haven't cleaned everything\nup on the Durandal, have you?<w15>\nWhat are you waiting for, get to it!<w30>","[Matthews]<l3>Vous n'avez pas terminé de faire le\nménage sur le Durandal, n'est-ce pas ?<w15>\nAlors qu'attendez-vous ? Allez-y !<w30>"
+1410:140,Matthews,[Matthews]<l4>We overwrote the gate jump\nprogram with the one that chick\ngave us.<w15> We can <khead out>\nany time!<w15>,[Matthews]<l4>Nous avons modifié le programme\nde saut de porte avec celui que\nla nana nous a donné.<w15> Nous\npouvons <kpartir>n'importe quand !<w15>
+1410:141,"extalk.KeyWait, keyword of a <k...> tag",head out,partir
+1410:142,Matthews,[Matthews]<l1>All right.<w15> You ready?<f>,[Matthews]<l1>Parfait.<w15> Vous êtes prêts ?<f>
+1410:143,Matthews,"[Matthews]<l2>Good, then we'll just charge\nright into that thing!<w15>","[Matthews]<l2>Bien, alors on va foncer\ndirectement sur ce truc !<w15>"
+1410:144,Matthews,[Matthews]<l3>What? You're not ready yet?<w15>\nHurry up and get what you need\nby shopping online!<w45>,[Matthews]<l3>Quoi ? Vous n'êtes pas encore\nprêts ?<w15> Dépêchez-vous et prenez ce\nque vous avez besoin au magasin !<w45>
+1410:145,Matthews,[Matthews]<l3>Guess we gotta stop the\nLittle Master's old man from\ngoing <kout of control>.<w45>,[Matthews]<l3>Nous devons empêcher que\nle vieux du Petit Maître\ndevienne <kincontrôlable>.<w45>
+1410:146,"extalk.KeyWait, keyword of a <k...> tag",out of control,incontrôlable
+1410:147,Matthews,[Matthews]<l2>Guess you got your E.S. ready.<w15>\nWe're counting on you!<w45>,[Matthews]<l2>Vos E.S. doivent être prêts.<w15>\nNous comptons sur vous !<w45>
+1410:148,Matthews,[Matthews]<l3>You're sounding like we'll \n<knever see each other again>\nor something!<w15> Come back safely.<w45>,[Matthews]<l3>Vous parlez comme si on allait\n<kjamais se revoir>!<w15> Revenez sains\net saufs.<w45>
+1410:149,"extalk.KeyWait, keyword of a <k...> tag",never see each other again,jamais se revoir
+1410:150,Matthews,"[Matthews]<l3>I may complain sometimes, but this ship\njust wouldn't be the same without\nhearing your voice, Little Master!<w45>","[Matthews]<l3>Je me plains parfois, mais ce vaisseau\nne serait pas le même sans le son\nde votre voix, Petit Maître !<w45>"
+1410:151,Matthews,"[Matthews]<l4>We've come this far, so we're\ngonna finish this!<w15> Anyway,\nthere's gonna be <kGnosis> no\nmatter where we go!<w45>","[Matthews]<l4>Nous sommes arrivés jusque là,\ndonc nous allons en finir !<w15>\nDe toute façon, il y aura des\n<kGnosis>où que nous allions !<w45>"
+1410:153,Matthews,[Matthews]<l3>The scale's on a whole different\nlevel this time!<w15> They're appearing\neverywhere in the star cluster!<w45>,"[Matthews]<l3>Cette fois, c'est passé à un tout\nautre niveau !<w15> Ils apparaissent\npartout dans la galaxie !<w45>"
+1410:154,Tony,[Tony]<l2>There's a <kblue plate> right\noutside the bridge.<w45>,[Tony]<l2>Une <kplaque bleue>se trouve juste\nà la sortie de la passerelle.<w45>
+1410:155,"extalk.KeyWait, keyword of a <k...> tag",blue plate,plaque bleue
+1410:156,Tony,"[Tony]<l4>You can use it to shop online.<w15>\nIf you're headed out onto the floating\nlandmass, you should get whatever\nyou need there first.<w45>","[Tony]<l4>Tu peux l'utiliser pour faire des achats\nen ligne.<w15> Si tu dois faire une sortie sur\nce morceau terrestre, tu ferais bien d'aller\ny faire un tour avant.<w45>"
+1410:157,Tony,[Tony]<l3>Yo!<w15> Everyone else is\ngathered in the <kgunroom>\nlooking all depressed.<w45>,[Tony]<l3>Yo !<w15> Tous les autres se sont rassemblés\ndans <kla salle des opérations>.\nIls ont tous l'air abattu.<w45>
+1410:158,"extalk.KeyWait, keyword of a <k...> tag",gunroom,la salle des opérations
+1410:159,Tony,[Tony]<l2>The gunroom?<w15> It's a special\nroom for strategic planning!<w45>,[Tony]<l3>La salle des opérations ?<w15>\nC'est une salle spéciale où\nnous préparons nos stratégies !<w45>
+1410:160,Tony,[Tony]<l1>The Professor built it for us!<w45>,[Tony]<l2>C'est le Professeur qui\nnous l'a construite !<w45>
+1410:161,Tony,[Tony]<l2>I heard that <kcrazy duo> is\nstarting something again.<w45>,[Tony]<l2>Notre <kduo de dingues>va s'occuper\nde quelque chose ?<w45>
+1410:162,"extalk.KeyWait, keyword of a <k...> tag",crazy duo,duo de dingues
+1410:163,Tony,[Tony]<l1>They're going to reactivate KOS-MOS?<w45>,[Tony]<l2>Ils s'occupent de la réactivation\nde KOS-MOS ?<w45>
+1410:164,Tony,[Tony]<l2>Trust me. You're probably\nbetter off stopping them now.<w45>,[Tony]<l2>Fais-moi confiance. Vous feriez\nmieux de les arrêter maintenant.<w45>
+1410:165,Tony,[Tony]<l3>I heard U-TIC captured\nShion! Sounds like we got \n<kno time to lose>!<w30>,[Tony]<l2>L'U-TIC a capturé Shion ?\nIl n'y a <kpas de temps à perdre>!<w30>
+1410:166,"extalk.KeyWait, keyword of a <k...> tag",no time to lose,pas de temps à perdre
+1410:167,Tony,"[Tony]<l4>I wish I could lend a hand with\nthe rescue, but we can't abandon\nthe Elsa at a time like this.<w15>\nGo give 'em hell for me!<w45>","[Tony]<l5>J'aimerais pouvoir prêter main\nforte pour le sauvetage, mais\nnous ne pouvons pas abandonner\nl'Elsa dans un moment pareil.<w15>\nAllez leur mettre la pâté !<w45>"
+1410:168,Tony,"[Tony]<l2>We've <klost contact> with\nHelmer, too.<w15>",[Tony]<l2>On a aussi <kperdu le contact>\navec Helmer.<w15>
+1410:169,"extalk.KeyWait, keyword of a <k...> tag",lost contact,perdu le contact
+1410:170,Tony,"[Tony]<l5>I want to go over there to help him,\nbut first we have to do something about\nthe Merkabah.<w15> If you're heading\nout, make sure your E.S.s are in\nshape!<w45>","[Tony]<l4>J'aimerais aller l'aider, mais d'abord\nnous devons faire quelque chose pour le\nMerkabah.<w15> Si vous sortez, assurez-vous\nque vos E.S. soient en état !<w45>"
+1410:171,Tony,"[Tony]<l2>Damn, the Little Master's old man\ndoesn't show any mercy, does he?<w45>","[Tony]<l2>Bon sang, le vieux du Petit\nMaître est sans pitié.<w45>"
+1410:172,Tony,[Tony]<l2>Little Master could've been\non the <kDurandal>!<w45>,[Tony]<l2>Petit Maître aurait pu être\nsur le <kDurandal>!<w45>
+1410:174,Tony,"[Tony]<l2>Or was he trying to kill him, too?<w15>\nEither way, that guy's messed up.<w45>","[Tony]<l2>Ou essayait-il de le tuer aussi ?<w15>\nDe toute manière, ce type est tordu.<w45>"
+1410:175,Tony,[Tony]<l3>Hahaha.<w15> That idiot Hammer\ngot all excited like a little kid after seeing\nScientia's <kprogram>.<45>,[Tony]<l3>Ha ha ha.<w15> Cet idiot d'Hammer était\nexcité comme un gosse après avoir\nvu le <kprogramme>de Scientia.<45>
+1410:176,"extalk.KeyWait, keyword of a <k...> tag",program,programme
+1410:177,Tony,"[Tony]<l3>He may be an idiot, but there's\nno one better than him when\nit comes to this sort of thing.<w45>","[Tony]<l3>C'est peut-être un idiot, mais\nil n'y a pas meilleur que lui\npour ce genre de choses.<w45>"
+1410:178,Tony,"[Tony]<l3>Anyway, what's up with Canaan?<w15>\nHe disappeared looking\nstressed.<w45>","[Tony]<l3>Au fait, qu'est-ce qui se passe\navec Canaan ?<w15> Il est parti l'air\nstressé.<w45>"
+1410:179,Tony,[Tony]<l3>Dammit! If only the <kElsa>\nwas just a little more\nmaneuverable...<w45>,[Tony]<l3>Bon sang ! Si seulement\n<kl'Elsa> était un peu plus\nmaniable...<w45>
+1410:180,"extalk.KeyWait, keyword of a <k...> tag",Elsa,l'Elsa
+1410:181,Tony,"[Tony]<l3>Sorry, even with my skills,\nwe're not going to be able to\nmake it any further than this!<w45>","[Tony]<l3>Désolé, même avec mon talent,\nnous ne pourrons pas aller plus\nloin que ça !<w45>"
+1410:182,Tony,[Tony]<l3>We'll get the ship into top\nshape. Come back when you\nare finished so we can party!<w45>,[Tony]<l4>Nous allons remettre le vaisseau\nen parfait état. Revenez quand\nvous aurez terminé pour que nous\npuissions faire la fête !<w45>
+1410:183,Tony,[Tony]<l2>Guess we're all like a \n<kfamily> now.<w45>,[Tony]<l2>On est un peu comme une \n<kfamille>maintenant.<w45>
+1410:184,"extalk.KeyWait, keyword of a <k...> tag",family,famille
+1410:185,Tony,[Tony]<l3>It seems like it's been ages since\nthe day when KOS-MOS grabbed\non to the Elsa's cockpit!<w45>,[Tony]<l3>J'ai l'impression que ça fait une\néternité que KOS-MOS s'est accrochée\nau cockpit de l'Elsa !<w45>
+1410:186,Hammer,"[Hammer]<l2>We don't know what's going to happen\nout there, so you'd better <kgo out in your E.S.s>!<w45>","[Hammer]<l2>On ne sait pas trop ce qui peut se passer là-dehors,\nalors vous feriez mieux de <ksortir en E.S.>!<w45>"
+1410:187,"extalk.KeyWait, keyword of a <k...> tag",go out in your E.S.s,sortir en E.S.
+1410:188,Hammer,[Hammer]<l3>Either take the mobile weapon\nboarding elevator or go to the\nhangar on B1 to board the E.S.!<w45>,[Hammer]<l3>Prenez l'ascenseur ou passez\npar le hangar au niveau B1\npour monter à bord des E.S. !<w45>
+1410:189,Hammer,"[Hammer]<l5>Talk about getting shocked! We\nmanaged to hide the Elsa, but\nwhat are we supposed to do now?<w45>\nThe <kProfessor>is thinking up\na plan!<w45>","[Hammer]<l5>Tu parles d'un choque ! Nous\navons réussi à cacher l'Elsa,\nmais que devons-nous faire\nmaintenant ?<w45>\nLe <kProfesseur>réfléchit à un plan !<w45>"
+1410:190,Hammer,[Hammer]<l1>He's in the gunroom.<w45>,[Hammer]<l1>Il est dans la salle des opérations.<w45>
+1410:191,Hammer,"[Hammer]<l3>Oh, hey! There's a new\nversion of the <kgame>\nin the lounge!<45>","[Hammer]<l2>Oh, hé ! Il y a une nouvelle\nversion du <kjeu>dans le salon !<45>"
+1410:192,"extalk.KeyWait, keyword of a <k...> tag",game,jeu
+1410:193,Hammer,[Hammer]<l2>It's supposed to be really fun!\nYou should give it a try!<w45>,[Hammer]<l2>Il paraît qu'il est super !\nTu devrais aller l'essayer !<w45>
+1410:194,Hammer,"[Hammer]<l3>Infiltrating <kLabyrinthos>...<w15>\nListen, if you get in trouble, don't\npush your luck and come back!<w45>","[Hammer]<l4>Infiltrater <kLabyrinthos>...<w15>\nEcoute, si tu as des ennuis, ne\ntente pas le diable et fais\ndemi-tour !<w45>"
+1410:196,Hammer,[Hammer]<l2>What? Tony and the Captain?<w15>\nThey both went off somewhere!<w45>,[Hammer]<l2>Quoi ? Tony et le Capitaine ?<w15>\nIls sont tous les deux partis !<w45>
+1410:197,Hammer,"[Hammer]<l2>So, the <kthird descent operation>\nis about to start.<w45>","[Hammer]<l2>Alors, la <ktroisième opération d'invasion>\nva commencer.<w45>"
+1410:198,"extalk.KeyWait, keyword of a <k...> tag",third descent operation,troisième opération d'invasion
+1410:199,Hammer,[Hammer]<l4>Miltia was such a nice planet.<w15>\nThen that operation triggered the\nMiltian Conflict.<w15> Now there's\nnothing left but bad memories.<w45>,[Hammer]<l4>Miltia était une si belle planète.<w15>\nPuis cette opération a déclenché\nle Conflit Miltian.<w15> Il n'en reste\nplus que de mauvais souvenirs.<w45>
+1410:200,Hammer,[Hammer]<l2>It's no good!<w15> We still\ncan't make contact with <kMiltia>!<w45>,[Hammer]<l2>C'est la cata !<w15> Nous ne pouvons\ntoujours pas contacter <kMiltia>!<w45>
+1410:202,Hammer,"[Hammer]<l3>First Old Miltia, now Second Miltia.<w15>\nNo! Right now, I've got to concentrate\non what I'm doing!<w45>","[Hammer]<l4>D'abord l'Ancienne Miltia, maintenant\nla Seconde Miltia.<w15> Non ! Je dois me\nconcentrer sur ce que je dois faire\nen priorité !<w45>"
+1410:203,Hammer,[Hammer]<l2>There's no response from\nthe Durandal at all!<w45>,[Hammer]<l2>Il n'y a aucune réponse\nprovenant du Durandal !<w45>
+1410:204,Hammer,[Hammer]<l3>But I have faith! I know\n<kShelley and Mary> are\nstill ok!<w45>,[Hammer]<l2>Mais j'y crois ! Je sais que\n<kShelley et Mary>vont bien !<w45>
+1410:205,"extalk.KeyWait, keyword of a <k...> tag",Shelley and Mary,Shelley et Mary
+1410:206,Hammer,[Hammer]<l3>It's just not right!<w15> They were\nso kind to us.<w15> And now our\nDurandal has come to this.<w45>,[Hammer]<l3>Ce n'est pas juste !<w15> Ils étaient\nsi gentils avec nous.<w15> Et voilà\nce qu'est devenu le Durandal.<w45>
+1410:207,Hammer,[Hammer]<l4>Those <kScientia> guys\nare incredible!<w15>\nI've never seen a program\nlike that before!<w45>,[Hammer]<l3>Ces types de <kScientia>sont\nincroyables !<w15> Je n'ai jamais vu\nun tel programme avant !<w45>
+1410:209,Hammer,[Hammer]<l4>I've had contact with them a\nfew times in the past.<w15> Their\ntechnology surpasses that of any\nweird government organization!<w45>,[Hammer]<l5>J'ai eu quelques contacts avec eux\npar le passé.<w15> Leur technologie\nsurpasse celle de toutes les\norganisations gouvernementales\nbizarres !<w45>
+1410:210,Hammer,"[Hammer]<l4>We'll be standing by for\n<kemergency takeoff> at any\ntime. Don't do anything\ntoo dangerous, ok?<w45>","[Hammer]<l4>Nous serons prêts pour\nun <kdécollage en urgence>.\nNe faites rien de trop\ndangereux, ok ?<w45>"
+1410:211,"extalk.KeyWait, keyword of a <k...> tag",emergency takeoff,décollage en urgence
+1410:212,Hammer,"[Hammer]<l3>We're not scared of any Gnosis!<w15>\nSo...<w15>so...<w15>you'd better all come\nback ok, you hear me?!<w45>","[Hammer]<l3>Les Gnosis ne nous font pas peur !<w15>\nAlors...<w15> Alors...<w15> Vous feriez mieux\nde tous revenir, vous m'entendez !<w45>"
+1410:213,Hammer,"[Hammer]<l3>We're all counting on you!<w15> At this\nrate, the <kwhole universe> is going to\nbe swallowed by the Gnosis!<w45>","[Hammer]<l3>On compte sur vous !<w15> Si ça continue,\n<kl'univers tout entier>sera\nenglouti par les Gnosis !<w45>"
+1410:214,"extalk.KeyWait, keyword of a <k...> tag",whole universe,l'univers tout entier
+1410:215,Hammer,[Hammer]<l3>But it's strange the way the Gnosis\nare being drawn to Michtam.<w15>\nWhat are they after?<w45>,[Hammer]<l3>Mais c'est étrange la façon dont\nles Gnosis sont attirés sur Michtam.<w15>\nQu'est-ce qu'ils veulent ?<w45>
+1410:216,chaos,"[chaos]<l3>The Professor <kforbade> the Captain and\ncompany from leaving the ship, so they're\nin a really bad mood.<w45>","[chaos]<l4>Le Professeur a <kinterdit>au Capitaine\net aux autres de quitter le navire,\nalors ils sont plutôt de mauvaise\nhumeur.<w45>"
+1410:217,"extalk.KeyWait, keyword of a <k...> tag",forbade,interdit
+1410:218,chaos,[chaos]<l2>They're probably in the lounge\ncomplaining.<w45>,[chaos]<l2>Ils sont probablement dans le\nsalon en train de se plaindre.<w45>
+1410:219,Febronia,"[Febronia]<l4>There's <ksomeone who's helping>\nto rescue Shion.<w15> She should be\nsafe for a while, but I don't know for\nhow long.<w45>","[Febronia]<l4><kQuelqu'un nous aide>à sauver Shion.<w15>\nElle est en sécurité pour le moment,\nmais je ne sais pas pour combien\nde temps.<w45>"
+1410:220,"extalk.KeyWait, keyword of a <k...> tag",someone who's helping,Quelqu'un nous aide
+1410:221,Febronia,"[Febronia]<l4>The person who's helping her?\nI can't give any details, but there's\nno question it's someone we\ncan trust.<w45>","[Febronia]<l4>Qui est cette personne ? Je ne\npeux pas donner de détails, mais\nil ne fait aucun doute que nous\npouvons lui faire confiance.<w45>"
+1410:222,Juli,[Juli]<l2>I'm truly <kgrateful> for everything\nyou're doing.<w45>,[Juli]<l3>Je vous suis vraiment\n<kreconnaissante> pour\ntout ce que vous faites.<w45>
+1410:223,"extalk.KeyWait, keyword of a <k...> tag",grateful,reconnaissante
+1410:224,Juli,[Juli]<l2>Promise me you'll come\nback safely.<w45>,[Juli]<l2>Promettez-moi de revenir\nsains et saufs.<w45>
+1410:225,Juli,[Juli]<l3>It seems there are <ksecrets> inside\nyou and KOS-MOS that Joachim was\nunable to tell me.<w45>,[Juli]<l3>Il semblerait qu'il y ait des\n<ksecrets>en toi et KOS-MOS que\nJoachim n'a pas pu me dire.<w45>
+1410:227,Juli,[Juli]<l2>You make your own fate.\nDon't lose to them.<w45>,[Juli]<l2>Vous êtes maître de votre destin.\nNe les laissez pas gagner.<w45>
+1410:228,Shelley,"[Shelley]<l2>Please, don't worry about me.<w15>\nI'm more worried about <kMary>.<w45>",[Shelley]<l2>Ne vous en faites pas pour moi.<w15>\nJe m'inquiète plus pour <kMary>.<w45>
+1410:230,Shelley,"[Shelley]<l5>Mary?<w15> I think she's probably\nin the gunroom.<w15> Thanks to\nnano-treatment, her wound\nhas closed, but the mental\nshock was hard on her.<w45>","[Shelley]<l4>Mary ?<w15> Elle doit être dans l'armurerie.<w15>\nGrâce au nano-traitement, sa blessure\ns'est refermée, mais le choc\npsychologique a été dur pour elle.<w45>"
+1410:231,Shelley,[Shelley]<l3>Don't worry. Leave things here\nto me.<w15> I'll <kreport> the\nsituation as best I can.<w45>,[Shelley]<l3>Ne vous en faites pas. Laissez-moi\nfaire.<w15> Je vais <krendre compte>de\nla situation du mieux que je peux.<w45>
+1410:232,"extalk.KeyWait, keyword of a <k...> tag",report,rendre compte
+1410:233,Shelley,[Shelley]<l4>The impact of landing caused some\nproblems with the communications\nsystem.<w15> I don't know if I'll be able to\nback you up fully.<w45>,[Shelley]<l4>L'impact du crash a endommagé\nle système de communication.<w15>\nJe ne sais pas si je pourrai\nvous aider.<w45>
+1410:234,Shelley,[Shelley]<l4>The Gnosis phenomenon has\nspread throughout the <kentire star cluster>.<w15>\nI hope we can make contact with locations\nthat haven't been affected yet.<w45>,[Shelley]<l5>Le phénomène Gnosis s'est répandu\ndans <ktoute la galaxie>.<w15> J'espère\nque nous pourrons entrer en\ncontact avec des endroits qui ont\nété épargnés.<w45>
+1410:235,"extalk.KeyWait, keyword of a <k...> tag",entire star cluster,toute la galaxie
+1410:236,Shelley,"[Shelley]<l3>Gedalya, Miltia...<w15> It appears that all\nthe primary star systems have\nundergone Gnosis transformation.<w45>","[Shelley]<l3>Gedalya, Miltia...<w15> Tous les systèmes\nprincipaux ont subi une\ntransformation Gnosis.<w45>"
+1410:237,Jr.,"[Jr.]<l3>There's no time to waste!<w15>\nAs soon as we're ready, we'll\nhead for Labyrinthos!<w45>","[Jr.]<l3>Pas de temps à perdre !<w15>\nDès que nous serons prêts, nous\npartirons pour Labyrinthos !<w45>"
+1410:239,KOS-MOS,"[KOS-MOS]<l3>We must rescue Shion.<w15> As soon\nas preparations are complete, we\nwill head for Labyrinthos.<w45>","[KOS-MOS]<l4>Nous devons délivrer Shion.<w15>\nDès que les préparatifs seront\nterminés, nous partirons pour\nLabyrinthos.<w45>"
+1410:240,Jin,"[Jin]<l3>There's no time.<w15>\nAs soon as we're ready,\nwe'll head for Labyrinthos.<w45>","[Jin]<l3>Le temps presse.<w15>\nDès que nous sommes prêts, nous\npartons pour Labyrinthos.<w45>"
+1410:241,MOMO,"[MOMO]<l2>As soon as we're ready to go,\nlet's hurry to Labyrinthos!<w45>",[MOMO]<l3>Dépêchons-nous d'aller\nà Labyrinthos dès que\nnous serons prêts !<w45>
+1410:242,chaos,[chaos]<l2>We must prepare quickly\nand go rescue her!<w45>,[chaos]<l2>On doit se préparer rapidement\npour aller la secourir !<w45>
+1410:243,Ziggy,"[Ziggy]<l3>Shion is in danger.<w15> As soon\nas we' are ready, we'll head for\nLabyrinthos.<w45>","[Ziggy]<l3>Shion est en danger.<w15> Dès que\nnous serons prêts, nous irons\nà Labyrinthos.<w45>"
+1410:244,Jr.,"[Jr.]<l7>We'll head to the section of the city\nwhere the Gnosis are gathering.<w15>\nThe Zohar is probably there.<w15> It'll\nbe hard to find its exact location,\nbut we won't get anywhere if we\nstay here. Let's head toward downtown\nin the E.S.s!<w45>","[Jr.]<l7>Nous allons partir vers la section de\nla ville où se rassemblent les Gnosis.<w15>\nLe Zohar y est probablement.<w15>\nIl sera difficile de trouver son\nemplacement exact, mais nous\nn'obtiendrons rien en restant ici.\nPartons vers le centre-ville en E.S. !<w45>"
+1410:245,Shion,"[Shion]<l4>This is the city in Michtam.<w15> We\ndon't know exactly where it is, but\nwe have to find the original Zohar.<w15>\nLet's head out in the E.S.s.<w45>","[Shion]<l4>C'est la ville de Michtam.<w15> Nous\nne savons pas exactement où il est,\nmais nous devons trouver le Zohar\noriginal.<w15> Allons-y en E.S. !<w45>"
+1410:246,KOS-MOS,[KOS-MOS]<l5>I detect a large-scale Gnosis\nphenomenon centered in\nMichtam's old Archon Zone.<w15>\nI advise travel by E.S. at this\ntime.<w45>,[KOS-MOS]<l5>Je détecte un phénomène Gnosis à\ngrande échelle dans la vieille\nZone Archon de Michtam.<w15>\nJe conseille de voyager en E.S.\npour s'y rendre.<w45>
+1410:247,Jin,"[Jin]<l4>It's almost certain the Zohar will \nbe found where the Gnosis are\ngathering.<w15> At any rate, it looks\nlike we'll head out in E.S.s.<w45>","[Jin]<l4>Il est presque certain que le Zohar\nse trouvera là où se rassemblent\nles Gnosis.<w15> En tout cas, on dirait\nbien qu'il faudra y aller en E.S..<w45>"
+1410:248,MOMO,[MOMO]<l3>The Gnosis are gathering inside the city.<w15> \nIt would be best to set out in\nthe E.S.s for safety reasons.<w45>,"[MOMO]<l4>Les Gnosis s'agglutinent dans la\nville.<w15> Pour des raisons de\nsécurité, il serait préférable de\npartir en E.S..<w45>"
+1410:249,chaos,[chaos]<l3>The Gnosis are being drawn to\nthe center of the city.<w15> I guess\nwe should head out in the E.S.<w45>,[chaos]<l3>Les Gnosis sont attirés vers le\ncentre de la ville.<w15> Nous devrions\ny aller en E.S..<w45>
+1410:250,Ziggy,[Ziggy]<l3>Downtown Michtam.<w15>\nIt would be a good idea\nto use the E.S.<w45>,[Ziggy]<l3>Le centre-ville de Michtam.<w15>\nCe serait une bonne idée\nd'utiliser les E.S..<w45>

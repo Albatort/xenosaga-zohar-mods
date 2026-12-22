@@ -1,0 +1,7 @@
+id,context,original,text
+8145:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8145:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8145:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8145:114,Juli,[Juli]What's wrong?<f>,[Juli]Que se passe-t-il ?<f>
+8145:116,Zohar Researcher,[Zohar Researcher]I don't know. The brainwave\nvalues are unstable.<f>,[Scientifique]Je ne sais pas. Ses ondes\ncérébrales sont instables.<f>
+8145:118,Zohar Researcher,[Zohar Researcher]Pilot's mental state is abnormal.<f>,[Scientifique]L'état mental du pilote est\nanormal.<f>

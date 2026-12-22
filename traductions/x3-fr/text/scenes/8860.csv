@@ -1,0 +1,12 @@
+id,context,original,text
+8860:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8860:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8860:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8860:113,Citrine,[Citrine]Why were we born?<f>,[Citrine]Pourquoi sommes-nous nés ?<f>
+8860:115,Citrine,[Citrine]For what reason do we exist?<f>,[Citrine]Pour quelle raison\nexistons-nous ?<f>
+8860:117,Citrine,"[Citrine]Answer me, Rubedo.<f>","[Citrine]Réponds-moi, Rubedo.<f>"
+8860:119,Citrine,"[Citrine]You betrayed your comrades,\nyou killed your brother. Why\nare you still alive?<f>","[Citrine]Tu as trahi tes camarades, tu as\ntué tes frères. Pourquoi es-tu\ntoujours en vie ?<f>"
+8860:121,Jr.,[Jr.]To keep my promise.<f>,[Jr.]Pour tenir une promesse.<f>
+8860:123,Citrine,[Citrine]Your promise?<f>,[Citrine]Une promesse ?<f>
+8860:125,Jr.,[Jr.]Yes. The reason I exist is to keep the\npromise I made.<f>,[Jr.]Oui. J'existe pour tenir la\npromesse que j'ai faite.<f>
+8860:127,Citrine,[Citrine]You're still haunted by that\nwoman's shadow. I pity you.<f>,[Citrine]Tu es toujours hanté par l'ombre\nde cette femme. J'ai pitié de toi.<f>

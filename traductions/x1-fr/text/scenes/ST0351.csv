@@ -1,0 +1,10 @@
+id,context,original,text
+ST0351:94,ST0351.<init>,He's dead.,Il est mort.
+ST0351:98,ST0351.<init>,There is a key to the crew man's quarters. Would you like to take it?,Il y a la clé de sa cabine dans sa veste. Voulez-vous la prendre ?
+ST0351:96,ST0351.<init>,The door is locked.,La porte est verrouillée.
+ST0351:97,ST0351.<init>,The door is now unlocked.,La porte est maintenant déverrouillée.
+ST0351:101,Virgil,You! Quit dawdling and get your worthless ass out of here!,Toi ! Arrête de glander et vire ton cul d'ici !
+ST0351:99,Virgil,"When civilians like you run around like idiots, you end up getting us into the mess!","Quand des civils tels que toi trainent dans nos pattes comme des idiots, vous nous mettez dans la merde !"
+ST0351:100,ST0351.TalkNPC1,"Yes
+No","Oui
+Non"

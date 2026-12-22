@@ -1,0 +1,12 @@
+id,context,original,text
+8070:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8070:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8070:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8070:113,Citrine,[Citrine]...Yuriev. Dr. Yuriev?<f>,[Citrine]... Yuriev. Dr. Yuriev ?<f>
+8070:115,Dmitri,[Dmitri]Hmm?<f>,[Dmitri]Hum ?<f>
+8070:117,Citrine,[Citrine]Is something wrong? Are you not\nfeeling well?<f>,[Citrine]Quelque chose ne va pas ?\nVous vous sentez bien ?<f>
+8070:119,Dmitri,[Dmitri]I'm just having some trouble\ngetting along with my son.\nI'm fine. Please continue.<f>,[Dmitri]J'ai juste quelques petits\nproblèmes avec mon fils.\nJe vais bien. Continue.<f>
+8070:121,Citrine,"[Citrine]Yes, sir. Currently, the operational\nexperiments are underway in the\nresearch ward.<f>","[Citrine]Oui, monsieur. Les expériences\nsont en cours dans la salle de\nrecherche.<f>"
+8070:123,Citrine,[Citrine]And the Doctor wishes to give you\na report.<f>,[Citrine]Et le Docteur souhaite vous faire\nson rapport.<f>
+8070:125,Dmitri,"[Dmitri]I see. Accompany me, Citrine.<f>","[Dmitri]Je vois. Viens avec moi, Citrine.<f>"
+8070:127,Citrine,"[Citrine]Yes, sir.<f>","[Citrine]Oui, monsieur.<f>"

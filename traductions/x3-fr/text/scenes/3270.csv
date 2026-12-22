@@ -1,0 +1,29 @@
+id,context,original,text
+3270:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3270:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3270:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3270:112,Morgan,[Morgan]<l4>What is it? You should hurry to\nthe fourth floor.<w45> You don't\nwant to be late for today's\n<kconnection experiment>.<w45>,[Morgan]<l4>C'est pour quoi ? Vous devriez vous dépêcher\nd'aller au quatrième étage.<w45> Sinon vous allez\nêtre en retard pour <kl'expérience de connexion>\nd'aujourd'hui.<w45>
+3270:113,"extalk.KeyWait, keyword of a <k...> tag",connection experiment,l'expérience de connexion
+3270:114,Morgan,[Morgan]<l2>Professor Mizrahi's directing it himself.<w15>\nI doubt he'll tolerate tardiness.<w45>,[Morgan]<l2>C'est le professeur Mizrahi lui-même qui la\ndirige.<w15> Je doute qu'il tolère les retards.<w45>
+3270:115,Morgan,[Morgan]<l3>I just heard that the connection\nexperiment was <kaborted>\nmidway through.<w45>,[Morgan]<l3>Je viens d'apprendre que\nl'expérience de connexion\na été <kinterrompue>.<w45>
+3270:116,"extalk.KeyWait, keyword of a <k...> tag",aborted,interrompue
+3270:117,Morgan,[Morgan]<l4>I don't think it was a good idea to\nchoose Febronia as the Realian for\nthe link.<w15> She seems to be very\nunstable mentally.<w45>,[Morgan]<l4>Je ne pense que c'était une bonne\nidée de choisir Febronia en tant\nque Realian de liaison.<w15> Elle a\nl'air très instablementalement.<w45>
+3270:118,Anfisa,[Anfisa]<l3>A <kgirl> who comes by here\nsometimes takes care of this\nflowerbed.<w45>,[Anfisa]<l2>Une <kfille>qui vient parfois ici\ns'occupe de ce massif de fleurs.<w45>
+3270:119,"extalk.KeyWait, keyword of a <k...> tag",girl,fille
+3270:120,Anfisa,"[Anfisa]<l4>Hmm, I can't remember her\nname.<w15> I think she's the\ndaughter of one of the head\nresearchers here.<w45>","[Anfisa]<l4>Hmm, je ne me souviens plus de\nson nom.<w15> Il me semble qu'elle\nsoit la fille d'un des chercheurs\nen chef.<w45>"
+3270:121,Anfisa,[Anfisa]<l3>I guess that girl was \n<kSupervisor Uzuki>'s\ndaughter.<w45>,[Anfisa]<l2>J'imagine que cette fille est\nla fille du <kSuperviseur Uzuki>.<w45>
+3270:122,"extalk.KeyWait, keyword of a <k...> tag",Supervisor Uzuki,Superviseur Uzuki
+3270:123,Anfisa,"[Anfisa]<l2>Supervisor Uzuki's wife is...<w15>\nIt must be hard on that girl, too.<w45>",[Anfisa]<l2>La femme du Superviseur Uzuki est... <w15>\nCa doit être dur pour elle aussi.<w45>
+3270:124,Tyler,[Tyler]<l4>The situation here has been disintegrating\nrapidly with the Federation <kdescent operation>.\n<w15>The number of cars passing through\nhas dropped drastically as well.<w45>,[Tyler]<l4>La situation s'est rapidement détériorée avec\n<kl'opération d'invasion>de la Fédération.<w15>\nLe nombre de voitures qui passent a aussi chuté\nde façon draconienne.<w45>
+3270:125,"extalk.KeyWait, keyword of a <k...> tag",descent operation,l'opération d'invasion
+3270:126,Tyler,[Tyler]<l4>I heard that there's going to be\nanother large-scale descent\noperation soon.<w15> I sure wish\nthey'd leave us out of it.<w45>,[Tyler]<l4>J'ai entendu dire qu'il y aura bientôt\nune autre opération d'invasion à\ngrande échelle.<w15> J'aurais aimé qu'ils\nnous laissent en dehors de ça.<w45>
+3270:127,Ioan,[Ioan]<l3>This is a <kspecial research facility> under\nthe direct management of the U-TIC\nOrganization. Entry is restricted.<w45>,[Ioan]<l5>Vous êtes devant une\n<kinstallation de recherche spéciale>\nsous la supervision directe de\nl'Organisation U-TIC. Les entrées\ny sont restreintes.<w45>
+3270:128,"extalk.KeyWait, keyword of a <k...> tag",special research facility,installation de recherche spéciale
+3270:129,Ioan,"[Ioan]<l2>Oh, wait, you're employees.<w15> You\nshould get back to your posts.<w45>","[Ioan]<l2>Mais... attendez, vous êtes des employés.<w15>\nVous devriez retourner à vos postes.<w45>"
+3270:130,Ioan,[Ioan]<l4>We're currently on alert for terrorist\nactivities led by forces opposing the\nconnection experiment.<w15> Don't\nwander around too much.<w45>,[Ioan]<l3>Nous sommes en état d'alerte pour terrorisme mené\npar des opposants à l'expérience de connexion.<w15>\nNe traînez pas trop par ici.<w45>
+3270:131,Kevin,[Kevin]<l3>Heh.<w15> Do you understand\nwhat's going on?<w15> We're in a\n<kstate of war> right now.<w45>,[Kevin]<l2>Hé.<w15> Vous savez ce qui se passe ?<w15>\nNous sommes en <kguerre> là.<w45>
+3270:132,"extalk.KeyWait, keyword of a <k...> tag",state of war,guerre
+3270:133,Kevin,"[Kevin]<l3>And yet here you are, leisurely\ntending flowers.<w15> You should\nget back to your post.<w45>","[Kevin]<l3>Et vous, vous êtes là à vous\noccuper des fleurs ?<w15> Vous devriez\nretourner à votre poste.<w45>"
+3270:147,Shion,[Shion]We should hurry to the church.,[Shion]Dépêchons-nous d'aller à l'église.
+3270:148,Security Management,"[Security Management]As a precaution to terrorist activities, \nunidentified personnel are prohibited\nto enter at this time.","[Sécurité]Par mesure de précaution à l'égard des activités\nterroristes, le personnel non identifié n'est pas\nautorisé à entrer."
+3270:150,Security Management,[Security Management]You are blocking the path of emergency vehicles.\nPlease step back for your own safety.,[Sécurité]Vous bloquez le passage des véhicules d'urgence.\nVeuillez vous écarter pour votre sécurité.

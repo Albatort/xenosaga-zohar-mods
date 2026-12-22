@@ -1,0 +1,29 @@
+id,context,original,text
+sc5770:2,Roy's Memory Console,[Roy's Memory Console]My memories are stored back here! Don't enter without permission! Me? I'm always waiting on the Foundation!,[Console mémorielle de Roy]C'est ici qu'est stocké ma mémoire ! N'entrez pas sans autorisation ! Moi ? Je suis toujours au service de la Fondation ! 
+sc5770:3,talk.smsg,Please select a mode.,Choisir un mode de jeu.
+sc5770:4,talk.menuAddItem,Challenge Mode\nExplanation Mode\nCancel Mode selection,Mode défi\nMode apprentissage\nAnnuler le choix du mode
+sc5770:5,talk.smsg,"Approach the containers and press <□> to shoot them. Shooting a container supplies or cuts power to a specific number of lights on the central barrier door. When all the lights are activated, the door will open. Please use the following list for information about the containers.","Approche-toi des conteneurs et appuie sur <□> pour tirer dessus. Tirer sur un conteneur prive d'énergie ou fournit de l'énergie à un certain nombre de lumières sur la barrière centrale. Quand toutes les lumières sont allumées, la porte s'ouvre. Reporte-toi à la liste suivante pour plus d'informations au sujet des conteneurs. "
+sc5770:6,talk.menuAddItem,Light Blue Container\nYellow Container\nBlue Container\nRed Container\nOrange Container\nGray Container\nPurple Container\nGreen Container\nBasics of Container Shooting Part 1\nBasics of Container Shooting Part 2\nI don't need any explanations.,Conteneur bleu clair\nConteneur jaune\nConteneur bleu\nConteneur rouge\nConteneur orange\nConteneur gris\nConteneur pourpre\nConteneur vert\nInitiation aux tirs sur conteneurs Partie 1\nInitiation aux tirs sur conteneurs Partie 2\nJe n'ai besoin d'aucune explication.
+sc5770:7,Light Blue Container,"[Light Blue Container]What place did the Foundation's tomboy, Monique, score in the foot race at the sports meet?","[Conteneur bleu clair]Quel résultat a obtenu Monique, le garçon manqué de la Fondation, au cours de la course à pied des rencontres sportives ?"
+sc5770:8,Yellow Container,[Yellow Container]What was the answer to the arithmetic problem given by Roy on the Foundation?,[Conteneur jaune]Quelle était la réponse du problème d'arithmétique posé par Roy sur la Fondation ? 
+sc5770:9,Blue Container,"[Blue Container]At what age did Stella, the ex-prima ballerina of Second Miltia, begin dancing?","[Conteneur bleu]A quel âge est-ce que Stella, l'ex-première ballerine de Seconde Miltia, a commencé la danse ?"
+sc5770:10,Red Container,[Red Container]There is a theme park called Beat Shower on the Foundation. How many attractions does it have?,"[Conteneur rouge]Sur Seconde Miltia, il y a un parc d'attraction appelé Beat Shower. Combien d'attractions peut-on y trouver ?"
+sc5770:11,Orange Container,"[Orange Container]Sheila, the owner of the Lavare cleaners, is about to have another child. What will this make her total number of children?","[Conteneur orange]Sheila, la propriétaire de la teinturerie Lavare est sur le point d'avoir un autre enfant. Combien aura-t-elle d'enfants ?"
+sc5770:12,Grey Container,[Grey Container]How many different kinds of fortune flower seeds are there?,[Conteneur gris]Combien d'espèces différentes de graines de fleurs du destin existe-t-il ?  
+sc5770:13,Purple Container,"[Purple Container]How many times did the marine, Magnus, on Second Miltia propose to his fiancée before she accepted?",[Conteneur pourpre]Combien de fois le marine Magnus de Seconde Miltia a-t-il proposé à sa femme de se fiancer avant qu'elle n'accepte ? 
+sc5770:14,Green Container,"[Green Container]Until what age did Butch, on the Foundation, wet his bed?","[Conteneur vert]Jusqu'à quel âge Butch, sur la Fondation, a-t-il fait pipi au lit ?"
+sc5770:15,talk.smsg,A container cannot be shot if it will supply power to more lights than available slots or cut power from more lights than are currently lit.,On ne peut tirer sur un conteneur s'il fournit de l'énergie à plus de lumières qu'il n'y a de d'emplacements disponibles ou si cela prive d'énergie plus de lumières qu'il n'y en a d'allumés.
+sc5770:16,talk.smsg,"You must use exactly five shots to turn on all the lights. If you use any fewer than five shots, the door will not open even if all the lights are on.","Tu as exactement cinq tirs pour allumer toutes les lumières. Si tu tires moins de cinq fois, la porte ne s'ouvrira pas même si toutes les lumières sont allumées."
+sc5770:17,talk.smsg,Please choose Challenge Mode to begin.,Choisir un mode défi pour commencer.
+sc5770:18,talk.smsg,Canceling mode selection.,Annulation du choix du mode de jeu.
+sc5770:19,talk.smsg,The lock is already open.,La serrure est déjà déverrouillée.
+sc5770:20,talk.msgDtl,Forbidden Device initialization complete. Dive out and return to MOMO's Subconscious Domain?,Initialisation de la machine interdite terminée. Plonger et retourner dans le Subconscient de MOMO ?
+sc5770:21,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc5770:22,talk.smsg,Canceling dive-out.,Annulation de la plongée virtuelle.
+sc5770:24,Roy,[Roy]Ahh...I spent my entire youth here! See those treasure boxes over there? My memories are stored inside one of them!,[Roy]Ahh.....J'ai passé toute la jeunesse ici ! Vous voyez ces boîtes à trésors là-bas ? Ma mémoire est stockée dans l'une d'entre elles !
+sc5770:25,Roy,"[Roy]I asked you to bring back my memories, didn't I? Are you sure you want to leave without them?","[Roy]Je vous ai demandé de me rapporter ma mémoire, n'est-ce pas ? Voulez-vous vraiment partir sans elle ?"
+sc5770:26,talk.smsg,Shots remaining = 4,Tirs restants = 4
+sc5770:27,talk.smsg,Shots remaining = 3,Tirs restants = 3
+sc5770:28,talk.smsg,Shots remaining = 2,Tirs restants = 2
+sc5770:29,talk.smsg,Shots remaining = 1,Tir restant = 1
+sc5770:31,talk.smsg,Lock released!!,Porte déverrouillée !!

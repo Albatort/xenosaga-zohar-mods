@@ -1,0 +1,10 @@
+id,context,original,text
+2720:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2720:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2720:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2720:112,Cisco,[Cisco]<l2>Ouch.<w15> Who the hell\nwere they?<w45>,[Cisco]<l1>Aïe.<w15> C'étaient qui eux ?<w45>
+2720:113,Roth,[Roth]<l3>That hurts.<w15> They attacked\nwithout any warning. We were\nonly here to patrol.<w45>,[Roth]<l3>Ca fait mal.<w15> Ils nous ont attaqués\nsans prévenir. Nous ne faisons\nque patrouiller nous.<w45>
+2720:114,Vegas,"[Vegas]<l4>I heard there was a <ktomboy>\nin this Dabrye Mine, but I\ndidn't think she was this\nbad.<w45>","[Vegas]<l4>On m'avait dit qu'il y avait un\n<kgarçon manqué>qui trainait dans la\nmine de Dabrye, mais je ne pensais\npas qu'elle serait si méchante.<w45>"
+2720:115,"extalk.KeyWait, keyword of a <k...> tag",tomboy,garçon manqué
+2720:116,Vegas,[Vegas]<l3>That auto-tech she had...<w15>\nthat thing is not a civilian\nmodel.<w45>,[Vegas]<l2>Son auto-tech...<w15>\nCe n'est pas un modèle civil.<w45>
+2720:117,Vegas,"[Vegas]<l2>Man, she's crazy, using\nmining dynamite here.<w45>",[Vegas]<l2>Cette fille est dingue pour\nutiliser de la dynamite ici.<w45>

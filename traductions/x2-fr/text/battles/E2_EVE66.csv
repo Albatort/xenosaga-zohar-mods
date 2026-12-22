@@ -1,0 +1,20 @@
+id,context,original,text
+E2_EVE66:0,bat.msgPut,$zoom15;Level 4's cerebral functions offline.,$zoom15;Fonctions cérébrales de niveau 4 déconnectées.
+E2_EVE66:1,bat.namePut,$zoom13;Armed Bug Now (Strike),$zoom13;Insecte Armé (Impact)
+E2_EVE66:2,bat.msgPut,$zoom15;$colc0c0c0;Absorbing body fluid.$colc0c0c0;,$zoom15;$colc0c0c0;Absorption du fluide vital.$colc0c0c0;
+E2_EVE66:3,bat.namePut,$zoom13;Alchemy,$zoom13;Alchimie
+E2_EVE66:4,bat.msgPut,$zoom15;$colc0c0c0;Level 4's ultrasonic waves reverberate!,$zoom15;$colc0c0c0;Ondes ultra-soniques de niveau 4 renvoyées !
+E2_EVE66:5,bat.msgPut,$zoom15;$colc0c0c0;System 40% recovered.\n$col7AF9FB;Cellular program activated.$colc0c0c0;,$zoom15;$colc0c0c0;Récupération du système à 40%.\n$col7AF9FB;Programme cellulaire activé.$colc0c0c0;
+E2_EVE66:6,bat.msgPut,$zoom15;$colc0c0c0;System 70% recovered.\n$col7AF9FB;Neural program activated.$colc0c0c0;,$zoom15;$colc0c0c0;Récupération du système à 70%.\n$col7AF9FB;Programme neural activé.$colc0c0c0;
+E2_EVE66:7,bat.msgPut,$zoom15;$colc0c0c0;System 100% recovered.\n$col7AF9FB;Regained full strength.$colc0c0c0;,$zoom15;$colc0c0c0;Récupération du système à 100%.\n$col7AF9FB;Puissance nominale.$colc0c0c0;
+E2_EVE66:8,bat.msgPut,$zoom15;$colc0c0c0;Activating unlimited program.\n$col7AF9FB;All powers surpassing maximum limit!$colc0c0c0;,$zoom15;$colc0c0c0;Activation du programme illimité.\n$col7AF9FB;Tous les paramètres au-delà de la limite maximum !$colc0c0c0;
+E2_EVE66:9,bat.namePut,$zoom13;Armed Bug Now (Strike),$zoom13;Insecte Armé (Impact)
+E2_EVE66:10,bat.namePut,$zoom13;ESW Output 20% (Strike/L Heavy),$zoom13;ESW Cadence 20% (Impact/Masse L)
+E2_EVE66:11,bat.namePut,$zoom13;ESW Output 50% (Strike/L Poison),$zoom13;ESW Cadence 50% (Impact/Poison L)
+E2_EVE66:12,bat.namePut,$zoom13;ESW Output 100% (Strike),$zoom13;ESW Cadence 100% (Impact)
+E2_EVE66:13,bat.namePut,$zoom13;Cannibalism (Strike/Drain HP),$zoom13;Cannibalisme (Impact/Absorption PV)
+E2_EVE66:14,bat.namePut,$zoom13;Central Dogma Repair Program,$zoom13;Programme de réparation du dogme central
+E2_EVE66:15,bat.msgPut,$zoom15;$col7AF9FB;Level 4's cerebral functions stimulated!,$zoom15;$col7AF9FB;Fonctions cérébrales de niveau 4 stimulées !
+E2_EVE66:16,bat.namePut,$zoom13;Unlimited Program,$zoom13;Programme illimité
+E2_EVE66:17,bat.namePut,$zoom13;Leap Attack (Slash),$zoom13;Attaque sautée (Tranchant)
+E2_EVE66:18,bat.namePut,$zoom13;Charge (Strike),$zoom13;Charge (Impact)

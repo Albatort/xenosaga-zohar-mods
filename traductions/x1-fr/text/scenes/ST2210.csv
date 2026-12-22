@@ -1,0 +1,32 @@
+id,context,original,text
+ST2210:242,ST2210.<init>,Press the switch?,Appuyer sur le bouton ?
+ST2210:235,ST2210.<init>,Ho ho ho. You saved me.,Ho ho ho. Vous m'avez sauvé.
+ST2210:236,ST2210.<init>,I was about to get turned into a bronze statue too.,J'allais devenir une statue de bronze moi aussi.
+ST2210:250,ST2210.<init>,Thanks a bunch!,Un gros merci !
+ST2210:240,ST2210.<init>,Meow!,Miaou !
+ST2210:237,ST2210.<init>,"I was so scared! I was hiding here when the monsters came, and then I couldn't get out!","J'ai eu tellement peur ! Je me suis caché ici quand les monstres sont arrivés, et je ne pouvais plus sortir !"
+ST2210:238,ST2210.<init>,I'll never run away from home again! I promise I'll listen to what Mom says from now on! ,Je ne fuguerai plus jamais ! Je promets d'écouter ce que ma Maman me dira à partir de maintenant ! 
+ST2210:251,ST2210.<init>,Waaaah!,Waaaah !
+ST2210:233,ST2210.<init>,"Hiss!
+","Ksss !
+"
+ST2210:234,ST2210.<init>,Hissssss!!,Ssshhhh !!
+ST2210:215,ST2210.<init>,13 more people left to go!,Encore 13 personnes à secourir !
+ST2210:214,ST2210.<init>,12 more people left to go!,Encore 12 personnes à secourir !
+ST2210:213,ST2210.<init>,11 more people left to go!,Encore 11 personnes à secourir !
+ST2210:212,ST2210.<init>,10 more people left to go!,Encore 10 personnes à secourir !
+ST2210:223,ST2210.<init>,9 more people left to go!,Encore 9 personnes à secourir !
+ST2210:222,ST2210.<init>,8 more people left to go!,Encore 8 personnes à secourir !
+ST2210:221,ST2210.<init>,7 more people left to go!,Encore 7 personnes à secourir !
+ST2210:220,ST2210.<init>,6 more people left to go!,Encore 6 personnes à secourir !
+ST2210:219,ST2210.<init>,5 more people left to go!,Encore 5 personnes à secourir !
+ST2210:218,ST2210.<init>,4 more people left to go!,Encore 4 personnes à secourir !
+ST2210:217,ST2210.<init>,3 more people left to go!,Encore 3 personnes à secourir !
+ST2210:216,ST2210.<init>,2 more people left to go!,Encore 2 personnes à secourir !
+ST2210:211,ST2210.<init>,1 more person left to go!,Encore 1 personne à secourir !
+ST2210:229,ST2210.<init>,Everyone has been rescued!,Tout le monde a été secouru !
+ST2210:241,ST2210.KickEvent,"Press
+Don't press
+","Appuyer
+Ne pas appuyer
+"

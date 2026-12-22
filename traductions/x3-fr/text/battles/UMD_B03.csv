@@ -1,0 +1,6 @@
+id,context,original,text
+UMD_B03:3,"bat.msgOpen, battle message",<col208080>Battle Tutorial\nExplanation of:\n<col848952>Traps\n<col848952>Initiative■,<col208080>Tutoriel de Combat\nExplication sur :\n<col848952>Les pièges\n<col848952>L'initiative■
+UMD_B03:4,"bat.msgOpen, battle message","    <col848952>Traps\nIf you enter battle while a trap is in effect,\nyou will receive a boost bonus, increasing\nyour boost count by up to three.■","    <col848952>Les pièges\nSi vous commencez un combat sous l'effet d'un piège,\nvous recevez un bonus de turbo, augmentant\ncelui-ci jusqu'à trois.■"
+UMD_B03:5,"bat.msgOpen, battle message","    <col848952>Initiative\nIf you touch an enemy while they are \ncaught in a trap, you will have the\ninitiative at the start of battle.■","    <col848952>L'initiative\nSi vous touchez des ennemis lorsqu'ils\nsont pris au piège, vous aurez l'initiative\nau début ce combat.■"
+UMD_B03:6,"bat.msgOpen, battle message","When you have the initiative, the PCs'\nactions will have priority.■","Quand vous avez l'initiative, les actions\ndes PC sont prioritaires.■"
+UMD_B03:7,"bat.msgOpen, battle message","For a more detailed explanation, please view\nthe tutorial in the database.■","Pour davantage d'explications, veuillez consulter\nle tutoriel dans la Base De Données (BDD).■"

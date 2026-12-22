@@ -1,0 +1,22 @@
+id,context,original,text
+sc1570:0,Shion,"[Shion]...Oh, all right. I'm really not in the mood for it, but I'll go home for a visit anyway. It's a little ways from the city, but not that far.\n...\n...\n*Sigh*","[Shion]Bon, d'accord. Je ne suis pas vraiment d'humeur, mais je vais tout de même passer à la maison. Ce n'est pas trop loin de la ville.\n...\n...\n*Soupir*"
+sc1570:1,talk.msgDtl,This looks like a good open space. Would you like to put up a poster?,Cet endroit a l'air bien dégagé. Veux-tu y mettre un poster ?
+sc1570:2,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc1570:3,talk.msgDtl,Transporting and projecting a poster.,Transport et projection de poster.
+sc1570:4,talk.smsg,Canceling poster.,Annulation du poster.
+sc1570:5,Boss,"[Boss]Shion, don't worry your brother so much! You are all the family he has!","[Patron]Ne cause pas tant de tracas à ton frère, Shion. Tu es sa seule famille, tu sais."
+sc1570:6,Boss,"[Boss]I should go back to my home sometime, too.","[Patron]Moi aussi, je ferais bien de retourner chez moi, de temps en temps..."
+sc1570:7,Boss,"[Boss]Oh, by the way, you probably didn't know, but I hired a new cook named Chop. He's kind of a strange guy, though. Would you mind going to the kitchen and talking to him?","[Patron]Au fait, tu n'es probablement pas au courant, mais j'ai engagé un nouveau cuistot du nom de Chop. Mais c'est quelqu'un d'étrange. Ça t'embêterait d'aller lui parler en cuisine ?"
+sc1570:8,Boss,[Boss]I feel for you. Shion's at a difficult age. You have to approach her carefully.,[Patron]Je comprends. Shion est à un âge difficile. Il faut la prendre avec des pincettes.
+sc1570:9,Boss,"[Boss]Oh, by the way, you know that new cook, Chop? Something seems to be bugging him. Would you mind going to the kitchen and talking to him?","[Patron]Oh, au fait, tu connais Chop, mon nouveau cuistot ? J'ai l'impression que quelque chose le préoccupe. Tu veux bien aller lui parler en cuisine ?"
+sc1570:10,Boss,"[Boss]What do you think of my curry? Pretty good, huh? My dream is to spread this recipe throughout the universe!","[Patron]Qu'est-ce que tu penses de mon curry ? Il est bon, hein ? Je rêve d'en voir la recette se généraliser dans tout l'univers !"
+sc1570:11,Boss,"[Boss]What? Shion is making this dish, too? Hahaha! If I were twenty years younger, I would've asked her to marry me.","[Patron]Quoi ? Shion prépare ce plat, elle aussi ? Ha, ha, ha ! Si j'avais vingt ans de moins, je l'aurais demandée en mariage !"
+sc1570:12,Boss,"[Boss]By the way, I have a special favor to ask you. I got this new cook named Chop, but there seems to be something bugging him. Would you mind going to the kitchen and talking to him?","[Patron]Au fait, j'aurais un service à te demander. J'ai engagé un nouveau cuistot appelé Chop, mais j'ai l'impression que quelque chose le préoccupe. Tu veux bien aller lui parler en cuisine ?"
+sc1570:13,Valentino,[Valentino]I'm looking for a cool partner who's perfect for someone as cool as me! I wonder where I can find someone like that.,[Valentino]Je cherche un partenaire qui soit aussi cool que moi. Je me demande où je pourrais le trouver...
+sc1570:14,Valentino,"[Valentino]I've been thinking, as long as the dude gets the groove, my partner doesn't have to be human.","[Valentino]Du moment que ça colle tout à fait entre nous deux, mon partenaire n'a pas besoin d'être humain."
+sc1570:15,Valentino,[Valentino]I'm looking for a cool partner who's perfect for someone as cool as me! I wonder where I can find someone like that.,[Valentino]Je cherche un partenaire qui collerait avec quelqu'un d'aussi cool que moi. Je me demande où je pourrais le trouver...
+sc1570:16,Valentino,"[Valentino]What?! My new partner? A cat? And he gets my groove? Okay then, he's my partner!","[Valentino]Quoi ? Tu me proposes un chat comme nouveau partenaire ? Et pourquoi pas, après tout, si ça colle entre nous ? OK, je marche !"
+sc1570:17,talk.smsg,You found an owner for Loop!,Tu as trouvé un maître pour Loop !
+sc1570:18,Valentino,"[Valentino]Yeah, this guy is great! He's one of the few cats who gets what it means to be hip!",[Valentino]Il est vraiment génial ! Ça doit être le seul chat qui me comprenne vraiment !
+sc1570:19,Valentino,[Valentino]Thanks for finding me such a great partner!,[Valentino]Merci de m'avoir trouvé ce partenaire qui me correspond si bien !
+sc1570:20,Loop,[Loop]Meow meow meow. ♪,[Loop]Miaou ! Miaou ! Miaou ! ♪

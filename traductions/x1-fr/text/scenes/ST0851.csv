@@ -1,0 +1,14 @@
+id,context,original,text
+ST0851:96,ST0851.<init>,Operate terminal?,Activer le terminal ?
+ST0851:92,ST0851.<init>,Cannot be operated.,Impossible à utiliser.
+ST0851:95,ST0851.<init>,"It won't open. It seems to be locked.
+","Ca ne s'ouvre pas. C'est verrouillé.
+"
+ST0851:89,speaker's name,/[label(Soldier)],/[label(Soldat)]
+ST0851:94,Soldier,I think the intruders went that way! Find them!,Les intrus sont passés par là ! Trouvez-les !
+ST0851:97,ST0851.<init>,"This must be the monitoring room. I can see every detail of the base's layout.
+","Ce sont les écrans de surveillance. Je peux voir chaque endroit de la base.
+"
+ST0851:98,ST0851.KickEvent,"Yes
+No","Oui
+Non"

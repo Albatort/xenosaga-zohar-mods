@@ -1,0 +1,20 @@
+id,context,original,text
+ST0810:110,ST0810.<init>,'→Command Room','→Salle de Commandement'
+ST0810:119,speaker's name,/[label(Soldier C)],/[label(Soldat C)]
+ST0810:115,Soldier C,...I wish my shift would end so I can get relieved.,... J'aimerais que ma garde se termine pour être relevé.
+ST0810:131,Soldier C,"Man, I'm sleepy.",Je suis fatigué.
+ST0810:120,speaker's name,/[label(Soldier D)],/[label(Soldat D)]
+ST0810:129,Soldier D,Hm?,Hein ?
+ST0810:116,Soldier D,...Was that a fly?,... C'était une mouche ?
+ST0810:114,Soldier D,*Smack*,*BOUM*
+ST0810:126,Soldier D,"Damn, it got away.","Merde, elle s'est enfuie."
+ST0810:117,speaker's name,/[label(Soldier A)],/[label(Soldat A)]
+ST0810:136,Soldier A,The Realian that Commander Margulis acquired supposedly possesses incredible powers.,Le Realian récupéré par le Commandant Margulis est censé posséder des pouvoirs incroyables.
+ST0810:118,speaker's name,/[label(Soldier B)],/[label(Soldat B)]
+ST0810:135,Soldier B,That artificial humanoid that looks like a kid? It's gotta be just a rumor.,L'humanoïde artificiel qui ressemble à un enfant ? Ce n'est qu'une rumeur.
+ST0810:125,Soldier A,But Commander Margulis seems to be quite attached to it.,Mais le Commandant Margulis semble y tenir.
+ST0810:130,Soldier A,It's supposedly locked up in solitary confinement in the area past the shrine.,Il serait retenu en secret dans la zone située après le mausolée.
+ST0810:127,ST0810.<init>,Exit the EVS (Environmental Simulator)?,Sortir de l'EVS (Simulateur Environnemental) ?
+ST0810:137,ST0810.evsExit,"Yes
+No","Oui
+Non"

@@ -1,0 +1,34 @@
+id,context,original,text
+8200:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8200:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8200:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8200:113,Canaan,[Canaan]There's nothing suspicious in the\ndata concerning this man called\nRoth Mantel.<f>,[Canaan]Il n'y a rien de suspect\nconcernant l'homme qui s'appelle\nRoth Mantel.<f>
+8200:115,Canaan,"[Canaan]I checked Vector as well to be sure,\nbut there was no information on him\nat all.<f>","[Canaan]J'ai aussi vérifié les données\nde Vector, mais ils n'ont rien\nsur lui.<f>"
+8200:117,Juli,[Juli]I'm sure Dmitri's done that as\nwell. But why has he placed him\nat the core of the project now?<f>,[Juli]Dmitri a dû vérifier lui aussi.\nMais pourquoi l'a-t-il placé\nmaintenant au cœur du projet ?<f>
+8200:119,Canaan,[Canaan]Perhaps that's just how attractive\nthe T-weapon system is.<f>,[Canaan]Peut-être à cause de son\nattirance pour l'arme-T.<f>
+8200:121,Canaan,[Canaan]It's also possible he wanted to\neliminate Vector's influence.<f>,[Canaan]Ou alors il cherche à éliminer\nl'influence de Vector.<f>
+8200:123,Juli,"[Juli]Yes, but I bet there's more to\nit than just that.<f>","[Juli]Oui, mais je parierais\nqu'il y a autre chose.<f>"
+8200:125,Canaan,[Canaan]I also have information regarding\nthe Elsa.<f>,[Canaan]J'ai également des informations\nconcernant l'Elsa.<f>
+8200:127,Canaan,"[Canaan]In order to break through that\nhypersphere,<f>","[Canaan]Pour pouvoir passer\ncette hypersphère,<f>"
+8200:129,Canaan,[Canaan]we will need output on the level of\nthe phase transfer cannon equipped\non Omega.<f>,[Canaan]nous aurons besoin de la puissance\ndu canon de transfert de phase\néquipé sur l'Omega.<f>
+8200:131,Juli,[Juli]That's not going to happen. We\ncan't use it considering how\nunstable its systems are.<f>,[Juli]Ce ne sera pas possible. Nous ne\npourrons pas l'utiliser vu\nl'instabilité de ses systèmes.<f>
+8200:133,Juli,"[Juli]And besides, Dmitri would never\nauthorize it.<f>","[Juli]De plus, Dmitri ne\nl'autorisera jamais.<f>"
+8200:135,Canaan,[Canaan]Then breaking through that\nhypersphere is impossible with current\nFederation technology.<f>,[Canaan]Alors il est impossible de passer\nà travers l'hypersphère avec la\ntechnologie actuelle de la\nFédération.<f>
+8200:137,Juli,[Juli]You mean we'll have to give up\non rescuing the Elsa?<f>,[Juli]Ca veut dire que nous devons\nnous résoudre à secourir l'Elsa ?<f>
+8200:139,Canaan,"[Canaan]No, I just said it can't be done with\nFederation technology.<f>","[Canaan]Non, Je dis juste que nous ne le\npouvons pas avec la technologie\nde la Fédération.<f>"
+8200:141,Canaan,"[Canaan]According to my database, there is\nanother weapon capable of breaking\nthrough it.<f>","[Canaan]Selon ma base de données, une\nautre arme a la capacité de\npasser à travers.<f>"
+8200:143,Juli,[Juli]Another weapon?<f>,[Juli]Laquelle ?<f>
+8200:145,Canaan,[Canaan]KOS-MOS's Tertiary Weapons\nSystem.<f>,[Canaan]Le Système d'Armement Tertiaire\nde KOS-MOS.<f>
+8200:147,Canaan,[Canaan]She is capable of the same output as\nan E.S. So she may be able to break\nthrough.<f>,[Canaan]Elle est aussi puissante qu'un\nE.S.. Alors elle peut peut-être\ny arriver.<f>
+8200:149,Juli,"[Juli]KOS-MOS is already slated for\ndisposal, so it's just as unlikely as\nyour first suggestion.<f>","[Juli]KOS-MOS a déjà été mise à l'écart,\ndonc c'est aussi peu probable que\nta première suggestion.<f>"
+8200:151,Juli,[Juli]Is your situational analysis\ncapability defective?<f>,[Juli]Est-ce que ta capacité d'analyse\nsituationnelle est défectueuse ?<f>
+8200:153,Juli,[Juli]How are we supposed to equip her\nwith her Tertiary Weapons\nSystem...<f>,[Juli]Comment pourrions-nous faire\npour l'équiper de son Système\nd'Armement Tertiaire...<f>
+8200:155,Juli,[Juli]and send her to that region of\nspace?<f>,[Juli]et l'envoyer dans cette région\nde l'espace ?<f>
+8200:157,Canaan,"[Canaan]With all due respect, you are the\none who is unable to analyze the\nsituation, Dr. Mizrahi.<f>","[Canaan]Avec tout le respect que je vous\ndois, c'est vous qui n'êtes pas\ncapable d'analyser la situation,\nDr. Mizrahi.<f>"
+8200:159,Canaan,[Canaan]That freighter infiltrated a region of\nspace under martial law for an illegal\nexpedition.<f>,[Canaan]Ce cargo a infiltré une région\nde l'espace sous loi martiale\npour une expédition illégale.<f>
+8200:161,Canaan,"[Canaan]Officially, it doesn't even exist.<f>","[Canaan]Officiellement, ça n'a\njamais existé.<f>"
+8200:163,Canaan,"[Canaan]If you want to rescue something that\ndoesn't exist, you'll have to take a\ncertain amount of risk.<f>","[Canaan]Si vous voulez secourir quelque\nchose qui n'a jamais existé,\nvous devez prendre un certain\nnombre de risques.<f>"
+8200:165,Juli,[Juli]You mean--<f>,[Juli]Tu veux dire que...<f>
+8200:167,Canaan,[Canaan]Yes. KOS-MOS has already been\nthrown out. That doesn't mean we\ncan't reuse her.<f>,[Canaan]Oui. KOS-MOS a déjà été jetée.\nMais ça ne veut pas dire que nous\nne pouvons pas la réutiliser.<f>
+8200:169,Juli,"[Juli]You certainly don't think small,\ndo you.<f>",[Juli]Tu vois les choses\nen grand.<f>
+8200:171,Canaan,[Canaan]I was designed specifically for\nsuch objectives.<f>,[Canaan]J'ai été conçu spécifiquement\ndans ce but.<f>

@@ -1,0 +1,16 @@
+id,context,original,text
+8165:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8165:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8165:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8165:113,Shion,"[Shion]I didn't realize you were here,\ntoo.<f>",[Shion]Je ne pensais pas\nque tu étais ici.<f>
+8165:115,Juli,"[Juli]Yes, the Subcommittee is involved\nin the project as well.<f>","[Juli]Oui, le Sous-comité participe\négalement au projet.<f>"
+8165:117,Juli,"[Juli]Of course, all I'm actually doing is\nmeasuring values and babysitting.<f>","[Juli]Evidemment, je ne fais que\ndu babysitting et relever\ndes valeurs.<f>"
+8165:119,Juli,[Juli]I heard from your brother what\nhappened. You've had a tough time.<f>,[Juli]Ton frère m'a appris\nce qu'il t'était arrivé.\nTu as dû en baver.<f>
+8165:121,Shion,[Shion]You've seen Jin?<f>,[Shion]Tu as vu Jin ?<f>
+8165:123,Juli,"[Juli]Yes, he's been doing jobs for me\nfrequently.<f>","[Juli]Oui, il travaille régulièrement\npour moi.<f>"
+8165:125,Juli,[Juli]You haven't seen him lately?<f>,[Juli]Tu ne l'as pas vu\ndernièrement ?<f>
+8165:127,Juli,[Juli]I heard the Durandal is in port. Jin\nshould be with them.<f>,[Juli]J'ai entendu dire que le Durandal\navait accosté. Jin doit être\navec eux.<f>
+8165:129,Shion,"[Shion]Oh, uh it's just--<f>",[Shion]Oh... euh... c'est que...<f>
+8165:131,Shion,"[Shion]since that incident, we've been\nhaving a hard time talking with\neach other.<f>","[Shion]Depuis l'incident, on\na du mal à se parler.<f>"
+8165:133,Juli,[Juli]I get it. I'm sure he's worried about you.\nYou should at least say hello.<f>,[Juli]Je comprend. Mais je suis certaine\nqu'il s'inquiète pour toi.\nTu devrais aller le saluer.<f>
+8165:135,Shion,[Shion]I'll try.<f>,[Shion]Certainement.<f>

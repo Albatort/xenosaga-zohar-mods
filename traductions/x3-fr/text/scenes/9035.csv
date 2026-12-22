@@ -1,0 +1,32 @@
+id,context,original,text
+9035:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9035:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9035:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9035:114,Ziggy,[Ziggy]Lactis?!<f>,[Ziggy]Lactis ?<f>
+9035:116,Canaan,"[Canaan]Please stop, Captain. You can't\nwin against Erich.<f>","[Canaan]Arrêtez, Capitaine. Vous ne\npouvez pas gagner contre Erich.<f>"
+9035:118,Voyager,"[Voyager]So your subordinate has to\nsave you, Jan. What a fine\ncaptain you make.<f>","[Voyager]Alors ton subalterne doit te\nsauver, Jan. Quel bon capitaine\ntu fais.<f>"
+9035:120,Canaan,"[Canaan]Erich, I want to make a deal with you.<f>","[Canaan]Erich, Je vous propose un marché.<f>"
+9035:122,Voyager,[Voyager]A deal?<f>,[Voyager]Un marché ?<f>
+9035:124,Canaan,"[Canaan]You became a Testament to conquer\nthe fear of death, right?<f>","[Canaan]Vous êtes devenu un Testament\npour vaincre votre peur de la\nmort, c'est bien ça ?<f>"
+9035:126,Voyager,"[Voyager]And what of it? Thanks to his\npower, I've already conquered it.<f>","[Voyager]Et alors ? Grâce à son pouvoir,\nje l'ai déjà surmontée.<f>"
+9035:128,Canaan,"[Canaan]No, you haven't.<f>","[Canaan]Non, pas du tout.<f>"
+9035:130,Canaan,"[Canaan]If the one who gave you the power\nperished, you would face the fear\nof death again.<f>","[Canaan]Si celui qui vous a donné ce\npouvoir périssait, vous devriez\nde nouveau faire face à la peur\nde mourir.<f>"
+9035:132,Canaan,[Canaan]You yourself haven't changed at all.\nDon't you see?<f>,[Canaan]Vous n'avez pas changé du tout.\nNe le voyez-vous pas ?<f>
+9035:134,Voyager,[Voyager]Nonsense. He will never disappear.\nMy life is eternal.<f>,[Voyager]C'est absurde. Il ne disparaîtra\njamais. Ma vie est éternelle.<f>
+9035:136,Canaan,[Canaan]Do you really think so? Can you be\ncertain you will not be betrayed by\nthe one you trust?<f>,[Canaan]Le pensez-vous vraiment ?\nPouvez-vous être certain que\nvous ne serez pas trahi par celui\nen qui vous avez confiance ?<f>
+9035:138,Canaan,[Canaan]You're the one who sneered that\nthere was no meaning in such\nthings.<f>,[Canaan]C'est vous qui avez nié le fait\nque ces choses n'avaient pas de\nsens.<f>
+9035:141,Canaan,[Canaan]Use Program Canaan.<f>,[Canaan]Utilisez le programme Canaan.<f>
+9035:143,Canaan,[Canaan]My subconscious domain is linked\nto a specified location to send and\nreceive information.<f>,[Canaan]Mon domaine subconscient est lié\nà un emplacement spécifique pour\nenvoyer et recevoir des\ninformations.<f>
+9035:145,Canaan,[Canaan]I presume you know where that is.<f>,[Canaan]Je suppose que vous savez où\nc'est.<f>
+9035:147,Voyager,[Voyager]The Compass of Order.<f>,[Voyager]La Boussole de l'Ordre.<f>
+9035:149,Canaan,"[Canaan]Yes. By linking with me, you can\ndirectly absorb the power of the\nCompass.<f>","[Canaan]Oui. En vous connectant à moi,\nvous pourrez absorber directement\nla puissance de la Boussole.<f>"
+9035:151,Canaan,[Canaan]You'll obtain the power of God.\nHow does that sound?<f>,[Canaan]Vous bénéficierez de la puissance\nDivine. Vous en dites quoi ?<f>
+9035:153,Voyager,[Voyager]What is it you want?<f>,[Voyager]Et que désires-tu ?<f>
+9035:155,Canaan,[Canaan]Make me one of you.<f>,[Canaan]Faites de moi l'un des vôtres.<f>
+9035:157,Jr.,[Jr.]Canaan?!<f>,[Jr.]Canaan ?<f>
+9035:159,Ziggy,"[Ziggy]Lactis, what are you saying?!<f>","[Ziggy]Lactis, qu'est-ce que tu dis ?<f>"
+9035:161,Canaan,"[Canaan]No matter what happens, even if I\nsurvive here, I am a traitor.<f>","[Canaan]Quoi qu'il arrive, même si je\nsurvis ici, je serai un traître.<f>"
+9035:163,Canaan,[Canaan]I don't want to live on with that\nsullied label.<f>,[Canaan]Je ne veux pas vivre avec ce\nfardeau.<f>
+9035:165,Voyager,[Voyager]I see. No wonder you are a \nspecially-designed Realian.<f>,[Voyager]Je vois. Pas étonnant que tu sois\nun Realian spécial.<f>
+9035:167,Voyager,[Voyager]I accept your offer. I'll take that\npower from you!<f>,[Voyager]J'accepte ton offre. Je vais te\nprendre ce pouvoir !<f>
+9035:169,Ziggy,[Ziggy]Lactis!<f>,[Ziggy]Lactis !<f>

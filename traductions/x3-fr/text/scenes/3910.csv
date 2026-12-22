@@ -1,0 +1,15 @@
+id,context,original,text
+3910:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3910:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3910:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3910:125,Durandal Loop Line,[Durandal Loop Line]Please enter your destination.<f>,[Ligne du Durandal]Veuillez entrer votre destination.<f>
+3910:126,"talk.Sel, choices",Park\nBridge\nThird Residential Area\nDock\nCancel entry,Parc\nPont\nTroisième Quartier Résidentiel\nQuai\nAnnuler
+3910:127,Durandal Loop Line,[Durandal Loop Line]Destination entry canceled.,[Ligne du Durandal]Destination annulée.
+3910:128,Jr.,"[Jr.]The barrier is sealed. Was it\nto keep my old man out? Thanks,\nShelley!<w60>","[Jr.]La cloison est scellée. Etait-ce pour empêcher\nmon vieux d'entrer ? Merci, Shelley !<w60>"
+3910:129,Shion,[Shion]The Zohar emulators should\nbe in there. I'm worried about\nShelley and Mary.<w60>,[Shion]Les émulateurs Zohar doivent être\nà l'intérieur. Je suis inquiète\npour Shelley et Mary.<w60>
+3910:130,KOS-MOS,[KOS-MOS]It appears that the barrier wall has been locked\nto prevent external contact.<w60>,[KOS-MOS]Il semblerait que la cloison ait été verrouillée\npour éviter tout contact externe.<w60>
+3910:131,Jin,[Jin]Hmm. It's an emergency lock to\nprevent intrusion. A wise move.<w60>,[Jin]Hmm. C'est un verrouillage d'urgence pour bloquer\nles intrusions. C'est judicieux.<w60>
+3910:132,MOMO,"[MOMO]An emergency lock? Anyway, we need\nto find Shelley and the others!<w60>","[MOMO]Un verrouillage d'urgence ? Quoi qu'il en soit,\nnous devons trouver Shelley et les autres !<w60>"
+3910:133,chaos,"[chaos]Shelley must have locked it to block\nYuriev from his objective, the Zohar\nemulators.<w60>",[chaos]Shelley a dû la verrouiller pour empêcher Yuriev\nd'atteindre ses objectifs :\nLes émulateurs Zohar.<w60>
+3910:134,Ziggy,[Ziggy]Dmitri's objective lies through here.\nShelley must have locked it to stop\nhim.<w60>,[Ziggy]Ce que recherche Dmitri se trouve à l'intérieur.\nShelley a dû la verrouiller pour l'arrêter.<w60>
+3910:135,Isolation Area Station,[Isolation Area Station]Isolation Area ahead. Currently it\nis under first order alert.,[Station de la Zone de Confinement]Entrée de la Zone de Confinement.\nCe lieu est actuellement en état d'alerte\nde premier ordre.

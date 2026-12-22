@@ -1,0 +1,24 @@
+id,context,original,text
+8575:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8575:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8575:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8575:113,Scott,"[Scott]Professor, I've finished attaching the\nexterior.<f>","[Scott]Professeur, j'ai fini d'assembler\nle châssis.<f>"
+8575:115,Professor,"[Professor]Okay, we're going to try rebooting her.\nAssistant #2!<f>","[Professeur]Ok, nous allons tenter de la\nredémarrer. Assistant n°2 !<f>"
+8575:117,Allen,"[Allen]Yeah, yeah. Come on, KOS-MOS.\nIt's time to wake up.<f>","[Allen]Ouais, ouais. Allez, KOS-MOS.\nC'est l'heure de te réveiller.<f>"
+8575:119,Allen,[Allen]It didn't work!<f>,[Allen]Ca n'a pas marché !<f>
+8575:121,Professor,"[Professor]That's strange. With the data\nshe brought back, the core repair\nshould be flawless.<f>","[Professeur]C'est étrange. Avec les données\nqu'elle a ramenées, la réparation\ndu noyau devrait être impeccable.<f>"
+8575:123,Professor,[Professor]Where could the problem be?<f>,[Professeur]Où le problème se situerait-il ?<f>
+8575:125,Scott,"[Scott]Professor, it's gotta be ""that!""<f>","[Scott]Professeur, ça doit être ""ça"" !<f>"
+8575:127,Professor,"[Professor]Oh, yeah. ""That!""<f>","[Professeur]Oh, oui. ""Ca"" !<f>"
+8575:129,Professor,[Professor]Love and courage!<f>,[Professeur]Amour et courage !<f>
+8575:131,Scott,"[Scott]Yeah, love and courage!<f>","[Scott]Oui, amour et courage !<f>"
+8575:133,Allen,"[Allen]No, I'm pretty sure the problem\nlies with you two.<f>","[Allen]Non, je suis sûr que le problème\nvient de vous deux.<f>"
+8575:135,Professor,"[Professor]Hey, Assistant #2!<f>","[Professeur]Hé, Assistant n°2 !<f>"
+8575:137,Allen,[Allen]Y-yes?<f>,[Allen]O... oui ?<f>
+8575:139,Professor,[Professor]What are you standing around for?!\nHurry up and bring your lady friend!<f>,[Professeur]Qu'est-ce que tu attends ?\nDépêche-toi d'aller chercher\nta copine !<f>
+8575:141,Professor,[Professor]I want to hear the opinion of a\nspecialist.<f>,[Professeur]J'aimerais entendre l'avis\nd'une spécialiste.<f>
+8575:143,Allen,"[Allen]Hey, I'm a specialist in the same\nfield.<f>","[Allen]Hé, je suis aussi un spécialiste\ndans ce domaine.<f>"
+8575:145,Professor,[Professor]Do you expect me to rely on your\nopinions?! Hurry up and call her!<f>,[Professeur]Tu crois que je vais me fier à\ntoi ? Dépêche-toi de l'appeler !<f>
+8575:147,Allen,"[Allen]Fine, fine.<f>","[Allen]D'accord, d'accord.<f>"
+8575:149,Scott,"[Scott]Professor, the reactor output is\nunstable. Maybe we needed those\nparts you had left over.<f>","[Scott]Professeur, la puissance du\nréacteur est instable. Peut-être\navons-nous besoin de ces morceaux\nqu'on a laissé de côté.<f>"
+8575:151,Professor,[Professor]Don't worry about little things\nlike that. It's probably just the\ngauge malfunctioning. Just hit it.<f>,[Professeur]Ne t'en fais pas pour ça.\nCa doit être un défaut de calage.\nFrappe-dedans.<f>

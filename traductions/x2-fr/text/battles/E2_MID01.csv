@@ -1,0 +1,4 @@
+id,context,original,text
+E2_MID01:0,bat.msgPut,$zoom15;$col7AF9FB;Increased laser output.,$zoom15;$col7AF9FB;Laser à rendement accru.
+E2_MID01:1,bat.namePut,$zoom13;Penetrating Laser (Beam),$zoom13;Laser perforant (Rayon)
+E2_MID01:2,bat.namePut,$zoom13;Head Hunt (Strike/Beam),$zoom13;Chasse-tête (Impact/Rayon)

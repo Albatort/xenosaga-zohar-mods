@@ -1,0 +1,26 @@
+id,context,original,text
+8415:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8415:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8415:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8415:113,Federation Soldier,[Federation Soldier]Who the hell are you?<f>,[Soldat de la Fédération]Vous êtes qui vous ?<f>
+8415:115,Federation Soldier,[Federation Soldier]Drop your weapons.<f>,[Soldat de la Fédération]Lâchez vos armes.<f>
+8415:117,Federation Soldier,[Federation Soldier]I'll shoot you if you don't follow--<f>,[Soldat de la Fédération]Je vais tirer si vous ne suivez\npas...<f>
+8415:119,Federation Soldier,[Federation Soldier]Nghaa...<f>,[Soldat de la Fédération]Nghaa...<f>
+8415:121,Shion,[Shion]Huh?! It can't be. Lieutenant\nVirgil?!<f>,[Shion]Hein ? C'est pas vrai.\nLieutenant Virgil ?<f>
+8415:123,Jr.,[Jr.]Virgil? The Testament?!<f>,[Jr.]Virgil ? Le Testament ?<f>
+8415:125,Shion,"[Shion]Yes, he looks a little different,\nbut there's no doubt it's him.<f>","[Shion]Oui, il est légèrement différent,\nmais c'est bien lui.<f>"
+8415:127,Shion,[Shion]But how?<f>,[Shion]Mais comment ?<f>
+8415:129,Virgil,[Virgil]How do you know my--<f>,[Virgil]Comment connaissez-vous mon...<f>
+8415:131,Shion,[Shion]He's hurt.<f>,[Shion]Il est blessé.<f>
+8415:133,Virgil,[Virgil]Don't touch me!<f>,[Virgil]Ne me touchez pas !<f>
+8415:135,Shion,[Shion]Don't move and let me treat\nyour wound!<f>,[Shion]Ne bougez pas et laissez-moi\nvous soigner !<f>
+8415:139,Ziggy,[Ziggy]What should we do?<f>,[Ziggy]Que fais-t-on ?<f>
+8415:141,Shion,[Shion]We help him! What else?<f>,[Shion]Nous allons l'aider !\nQuoi d'autre ?<f>
+8415:143,Jr.,"[Jr.]But he's a Testament, right?<f>","[Jr.]Mais c'est un Testament, non ?<f>"
+8415:145,Shion,[Shion]Don't ask me. I don't know.<f>,[Shion]Je n'en sais rien moi.<f>
+8415:147,chaos,[chaos]His wounds are serious. If we don't do\nsomething soon--<f>,[chaos]Il est sérieusement blessé. Si\nnous ne faisons rien rapidement...<f>
+8415:149,Ziggy,[Ziggy]We can't leave him here.<f>,[Ziggy]Nous ne pouvons pas le laisser\nici.<f>
+8415:151,Jin,"[Jin]Yes. At any rate, let's find a\nsafe location.<f>","[Jin]Oui. Quoi qu'il en soit, nous\ndevons trouver un endroit sûr.<f>"
+8415:153,Jin,"[Jin]MOMO, please lend me a hand.\nI'm going to stop the bleeding.<f>","[Jin]MOMO, donne-moi un coup de main.\nJe vais arrêter l'hémorragie.<f>"
+8415:155,MOMO,[MOMO]Okay!<f>,[MOMO]Ok !<f>
+8415:157,Jin,[Jin]That should do it. Let's hurry\nand get him somewhere he\ncan rest.<f>,[Jin]Ca devrait aller. Dépêchons-nous\nde trouver un endroit où il pourra\nse reposer.<f>

@@ -1,0 +1,15 @@
+id,context,original,text
+1890:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1890:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1890:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1890:125,"talk.Msg, talk window",Move?<f>,Utiliser l'ascenseur ?<f>
+1890:126,"talk.Msg, talk window",Call the elevator?<f>,Appeler l'ascenseur ?<f>
+1890:127,Shion,[Shion]It looks like the parts link with\neach other and rotate.<w15>\nI wonder if we can use this\nto cross to the other side.,[Shion]On dirait que les différentes sections tournent\net sont liées entre elles.<w15> Je me demande si\non ne pourrait pas s'en servir pour passer de\nl'autre côté.
+1890:128,Ziggy,"[Ziggy]I see.<w15> It's designed so that each\npart links with the adjacent parts as\nit rotates. If we use it correctly, we\ncan cross to the other side.","[Ziggy]Je vois.<w15> Ca a été conçu pour que, lors\nd'une rotation, chaque section soit liée aux\nsections adjacentes. Si nous nous y prenons bien,\nnous pourrons passer de l'autre côté."
+1890:129,MOMO,"[MOMO]It seems it's built so that one part\nlinks and rotates along with the\nparts next to it.\nIf we rotate them correctly, we\ncan cross to the other side.","[MOMO]On dirait que ca a été conçu pour que chaque\nsection tourne en même temps que celles qui sont\nà côté. Si on les fait tourner correctement,\non pourra rejoindre l'autre côté."
+1890:130,chaos,[chaos]It looks like the parts link with\neach other and rotate.<w15>\nI think we can use this to\ncross to the other side.,[chaos]Il semblerait que les sections tournent et\nsont liées entre elles d'une certaine façon.<w15>\nOn devrait pouvoir s'en servir pour traverser.
+1890:131,Jr.,"[Jr.]So, the parts link with the ones\nnext to them and rotate.<w15>\nIf we use them right, we can\nget to the other side.","[Jr.]Alors, une section tourne en même temps\nque celles qui se trouvent à côté.<w15>\nSi on les utilise bien, nous pourrons nous\nrendre de l'autre côté."
+1890:132,Jin,"[Jin]Ah. The parts link with adjacent parts\nand rotate together. If we use this\ncorrectly, we can move to the other side.","[Jin]Ah. Une section est liée aux sections adjacentes.\nElles tournent donc ensemble. Si nous nous y\nprenons correctement, nous pourrons aller de\nl'autre côté."
+1890:133,Power Distribution Crank,[Power Distribution Crank]Reset?<f>,[Levier de Distribution de l'Energie]Réinitialiser ?<f>
+1890:134,"talk.Msg, talk window",Currently not in use.,Ca ne fonctionne pas.
+1890:136,"extalk.Msg, balloon",Press <○>!<f>,Appuyer sur <○> !<f>

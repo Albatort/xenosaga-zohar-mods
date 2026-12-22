@@ -1,0 +1,12 @@
+id,context,original,text
+2640:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2640:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2640:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2640:123,Jr.,[Jr.]<l2>What were those gunshots?<w15>\nThis isn't the time to head back!<w45>,[Jr.]<l3>C'était quoi ces coups de feu ?<w15>\nCe n'est pas le moment de\nrebrousser chemin !<w45>
+2640:124,Shion,[Shion]<l2>The gunshots weren't from this\ndirection!<w15> We have to hurry!<w45>,[Shion]<l3>Les coups de feu ne venaient pas\nde cette direction !<w15> Nous devons\nfaire vite !<w45>
+2640:125,KOS-MOS,[KOS-MOS]<l3>The gunshots originated from the\ndirection of the church. We are\nheaded in the opposite direction.<w45>,[KOS-MOS]<l3>Les coups de feu provenaient de\nl'église. Nous allons dans la\ndirection opposée.<w45>
+2640:126,Jin,[Jin]<l3>The gunshots came from the\nchurch.<w15> We are in the\nopposite direction.<w45>,[Jin]<l3>Les coups de feu provenaient de\nl'église.<w15> Nous n'allons pas dans\nla bonne direction.<w45>
+2640:127,MOMO,[MOMO]<l2>Gunshots from the church?<w15>\nI hope nothing bad happened!<w45>,[MOMO]<l3>Des coups de feu dans l'église ?<w15>\nJ'espère que rien de grave n'est\narrivé !<w45>
+2640:128,chaos,[chaos]<l2>The gunshots were fired from the\nchurch.<w15> We should hurry.<w45>,[chaos]<l2>Les coups de feu viennent de\nl'église.<w15> Nous devrions faire vite.<w45>
+2640:129,Ziggy,[Ziggy]<l2>Gunshots?<w15> They came from the\ndirection of the church.<w45>,[Ziggy]<l2>Des coups de feu ?<w15>\nCa vient de l'église.<w45>
+2640:130,"talk.Msg, talk window",Gunshots?!,Des coups de feu ?

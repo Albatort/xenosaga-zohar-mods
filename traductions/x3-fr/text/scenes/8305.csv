@@ -1,0 +1,14 @@
+id,context,original,text
+8305:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8305:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8305:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8305:113,Jr.,[Jr.]All right then.<f>,[Jr.]Bon.<f>
+8305:115,Jr.,[Jr.]We shouldn't stay here long.\nLet's hurry up and get out.<f>,[Jr.]On devrait pas rester ici.\nDépêchons-nous de sortir d'ici.<f>
+8305:117,Allen,[Allen]Yes. I agree.<f>,[Allen]Oui. Je suis d'accord.<f>
+8305:119,Shion,"[Shion]Yeah. KOS-MOS, can you enter battle\nmode?<f>","[Shion]Oui. KOS-MOS, peux-tu activer\nton mode combat ?<f>"
+8305:121,KOS-MOS,"[KOS-MOS]Yes, any time.<f>","[KOS-MOS]Oui, quand tu veux.<f>"
+8305:123,Shion,"[Shion]Miyuki, move to backup and support\nKOS-MOS during combat.<f>","[Shion]Miyuki, reste en retrait et\naide KOS-MOS pendant les combats.<f>"
+8305:125,Miyuki,[Miyuki]Why? Why do I have to be\nbackup?<f>,[Miyuki]Pourquoi ? Pourquoi dois-je\nrester derrière ?<f>
+8305:127,Miyuki,[Miyuki]I barely got to fight!<f>,[Miyuki]Je n'ai quasiment pas combattu !<f>
+8305:129,Shion,"[Shion]Your job isn't to fight, so stop\nwhining.<f>","[Shion]Tu n'es pas là pour te battre,\nalors arrête de geindre.<f>"
+8305:131,Miyuki,[Miyuki]Yes ma'am.<f>,"[Miyuki]Oui, madame.<f>"

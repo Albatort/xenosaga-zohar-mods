@@ -1,0 +1,18 @@
+id,context,original,text
+8835:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8835:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8835:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8835:113,Jr.,[Jr.]What's the status of the Durandal?<f>,[Jr.]Qu'est-ce que ça donne pour\nle Durandal ?<f>
+8835:115,Matthews,[Matthews]Not good.<f>,[Matthews]Rien de bien.<f>
+8835:117,Matthews,[Matthews]It's probably been captured by\nOmega and the Federation fleet.<f>,[Matthews]Il a probablement été capturé\npar Omega et la flotte de la\nFédération.<f>
+8835:119,Hammer,[Hammer]They were caught totally\noff-guard. They didn't have a\nchance to counterattack.<f>,[Hammer]Ils ont été pris au dépourvu.\nIls n'ont pas eu l'occasion de\ncontre-attaquer.<f>
+8835:121,Ziggy,[Ziggy]Their ally attacked them without\nwarning. It is not surprising.<f>,[Ziggy]Leur allié s'en est pris à eux\npar surprise. Ce n'est pas\nétonnant.<f>
+8835:123,Jr.,[Jr.]Have there been any calls from the\nDurandal?<f>,[Jr.]Avons-nous pu communiquer avec\nle Durandal ?<f>
+8835:125,Hammer,"[Hammer]We're calling them, but there's\nno response.<f>","[Hammer]Nous les appelons, mais ça ne\nrépond pas.<f>"
+8835:127,Hammer,[Hammer]It'd be best to assume the bridge\nhas already been occupied.<f>,[Hammer]Il vaudrait mieux supposer\nqu'ils ont déjà pris possession\ndu pont.<f>
+8835:129,Jr.,[Jr.]That bastard wouldn't take action\nfor no reason.<f>,[Jr.]Ce fumier n'a rien fait sans\nraison.<f>
+8835:131,Jr.,[Jr.]He must be after the Zohar emulators.<f>,[Jr.]Il doit vouloir les émulateurs\nZohar.<f>
+8835:133,Jr.,"[Jr.]Captain, turn us back toward the\nDurandal.<f>","[Jr.]Capitaine, rapprochez-nous du\nDurandal.<f>"
+8835:135,Matthews,"[Matthews]Wait a minute, Little Master!\nOmega's right there!<f>","[Matthews]Attendez une minute, Petit\nMaître ! Omega est là-bas !<f>"
+8835:137,Jr.,"[Jr.]I know, but we have to go.<f>","[Jr.]Je sais, mais nous devons y\naller.<f>"
+8835:139,Jr.,[Jr.]I can't abandon them!<f>,[Jr.]Je ne peux pas les abandonner !<f>

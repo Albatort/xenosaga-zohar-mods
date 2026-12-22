@@ -1,0 +1,5 @@
+id,context,original,text
+4350:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans les E.S. ?<f>
+4350:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+4350:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre des E.S. ?<f>
+4350:124,"talk.Msg, talk window",It seems to be locked.,Ca a l'air d'être fermé.

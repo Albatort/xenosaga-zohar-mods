@@ -1,0 +1,11 @@
+id,context,original,text
+3880:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3880:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3880:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3880:123,Shion,"[Shion]<l2>All right, let's hurry to the\nIsolation Area!<w45>","[Shion]<l2>Bien, dépêchons-nous d'aller\nà la Zone de Confinement !<w45>"
+3880:124,KOS-MOS,[KOS-MOS]<l2>Changing target location to\nIsolation Area.<w45>,[KOS-MOS]<l2>Changement de l'emplacement de la\ncible sur la Zone de Confinement.<w45>
+3880:125,Ziggy,[Ziggy]<l1>Let's hurry to the Isolation Area!<w45>,[Ziggy]<l2>Allons vite à la Zone\nde Confinement !<w45>
+3880:126,MOMO,[MOMO]<l2>We need to go to the Isolation Area.<w15>\nLet's hurry!<w45>,[MOMO]<l2>Nous devons nous rendre à la Zone\nde Confinement.<w15>\nVite !<w45>
+3880:127,chaos,[chaos]<l2>We should hurry to the\nIsolation Area.<w45>,[chaos]<l2>Nous devrions nous dépêcher\nd'aller à la Zone de Confinement.<w45>
+3880:128,Jr.,[Jr.]<l3>Damn!<w15> He's at the\nIsolation Area.<w15>\nLet's go!<w45>,[Jr.]<l3>Merde !<w15> Il est dans la\nZone de Confinement !<w15>\nAllons-y !<w45>
+3880:129,Jin,[Jin]<l2>Our objective is at the Isolation Area.<w15>\nLet's hurry.<w45>,[Jin]<l2>Notre objectif est à la Zone de\nConfinement.<w15> Dépêchons-nous.<w45>

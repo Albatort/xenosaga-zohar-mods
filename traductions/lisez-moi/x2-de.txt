@@ -1,0 +1,30 @@
+Xenosaga Episode II - Deutsch (Version 0.1)
+Mod für Project Zohar: https://github.com/OpokXeno/project-zohar
+
+Xenosaga Episode II auf Deutsch. Der Mod ist für die amerikanische
+Version des Spiels (SLUS-20892 und SLUS-21133).
+
+
+CREDITS
+
+Texte und Bilder stammen aus der offiziellen europäischen Version
+(Namco, Monolith Soft).
+
+Neu in diesem Mod: Umlaute in der Schrift und die Übersetzung von etwa
+150 Menütexten, die auf der europäischen Disc fehlen (Kampfbilanz,
+Menüs, Titelbildschirm), erstellt mit Hilfe einer KI.
+
+
+INSTALLATION
+
+Im Launcher den Mods-Bildschirm von Episode II öffnen, auf „Add a mod“
+klicken, x2-de.zpk auswählen und den Mod aktivieren.
+
+Immer nur einen Sprach-Mod aktivieren (x2-de oder x2-fr).
+
+
+GUT ZU WISSEN
+
+- HP, EP und Next Lv bleiben auf den Charakterseiten englisch, wie auf
+  der europäischen Disc.
+- Überschriften in Großbuchstaben erscheinen ohne Umlaute.

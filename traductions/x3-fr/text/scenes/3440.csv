@@ -1,0 +1,13 @@
+id,context,original,text
+3440:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3440:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3440:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3440:131,Jr.,"[Jr.]<l3>This isn't the way to the isolated\nresearch wing.<w15> We have to recover\nthe Vessels of Anima, and fast!<w45>","[Jr.]<l4>Ce n'est pas le chemin pour aller\ndans l'aile de recherche.<w15> Nous\ndevons récupérer les Réceptacles\nd'Anima, et vite !<w45>"
+3440:132,Shion,"[Shion]<l3>This isn't the way.<w15> Right now,\nwe need to recover the Vessels of\nAnima.<w45>",[Shion]<l3>Ce n'est pas par là.<w15> Nous devons\nd'abord récupérer les Réceptacles\nd'Anima.<w45>
+3440:133,KOS-MOS,[KOS-MOS]<l3>This does not appear to be the way.<w15>\nWe must recover the Vessels of Anima\nas quickly as possible.<w45>,[KOS-MOS]<l3>Ca ne doit pas être par là.<w15> Nous\ndevons récupérer les Réceptacles\nd'Anima aussi vite que possible.<w45>
+3440:134,Jin,[Jin]<l3>We don't have any business this way.<w15>\nWe should hurry to the isolated research\nwing where the Vessels of Anima are.<w45>,[Jin]<l4>Nous n'avons rien à faire par là.<w15>\nNous devrions nous dépêcher d'aller\ndans l'aile de recherche où se\ntrouve les Réceptacles d'Anima.<w45>
+3440:135,MOMO,[MOMO]<l2>This isn't the right way.<w15> We have\nto recover the Vessels of Anima!<w45>,[MOMO]<l2>Ce n'est pas par là<w15> Nous devons\nrécupérer les Réceptacles d'Anima !<w45>
+3440:136,chaos,[chaos]<l3>We don't need to go this way right now.<w15>\nOur first priority is to recover the Vessels\nof Anima!<w45>,[chaos]<l4>Nous n'avons pas besoin d'aller\npar là tout de suite.<w15> Notre\npriorité est de récupérer les\nRéceptacles d'Anima !<w45>
+3440:137,Ziggy,[Ziggy]<l3>There is no point in going this direction.<w15>\nRecovering the Vessels of Anima is our\nfirst concern.<w45>,[Ziggy]<l3>Il est inutile d'aller dans cette\ndirection.<w15> Récupérer les Réceptacles\nd'Anima est notre priorité.<w45>
+3440:138,Jin,[Jin]This is it. The test subject transport area\nis past this number 13 door.<f>,[Jin]C'est là. La zone de transport des sujets test\nest derrière cette porte numéro 13.<f>
+3440:139,Jin,[Jin]There's no time. Let's hurry!,[Jin]Pas de temps à perdre. Allons-y !

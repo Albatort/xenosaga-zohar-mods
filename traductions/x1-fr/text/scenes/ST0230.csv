@@ -1,0 +1,20 @@
+id,context,original,text
+ST0230$Mapunits:3,ST0230$Mapunits.Msg,"Yes, understood
+Please explain destroyable objects","C'est compris.
+Comment détruire les objets ?"
+ST0230:181,Shion,"KOS-MOS, I'll explain a bit about this place.
+","KOS-MOS, je vais te parler un peu de cet endroit.
+"
+ST0230:190,Shion,"This place is an imaginary space constructed within the network. It's modeled off of some ruins from early 2000 A.D. Your mission is to fight the main target within
+the dilapidated building. The target is marked with the red Vector box.","Nous sommes dans un espace virtuel modélisé dans le réseau à partir d'anciennes ruines datées du début de 2000 A.D. Tu dois éliminer la cible principale dans
+ce bâtiment délabré. La cible est indiquée par la boîte rouge de Vector."
+ST0230:189,Shion,There are objects in here that can be detonated. Some are effective if you set them off near the enemy. Use them to your advantage.,Il y a des objets qui peuvent être détruits. Certains causent des effets aux ennemis si tu les détruis à proximité d'eux. Utilise-les à ton avantage.
+ST0230:184,Shion,"Now then, let's start the mission.
+","Alors, commençons la mission.
+"
+ST0230:178,Shion,"All right then, let's start the mission!
+","Très bien, commençons la mission !
+"
+ST0230:185,Shion,"Oh, also, if there are two or more objects you can select from, use the L1 and R1 Buttons to choose and shoot.","Ah, et si vous pouvez sélectionner plusieurs objets, vous pouvez utiliser les touches L1 et R1 pour choisir votre cible et la détruire."
+ST0230:188,Shion,"There are many destroyable objects on the map. When you're in range, a blue target cursor will appear. Shoot at them using the □ Button.","Il existe un certain nombre d'objets destructibles. Lorsqu'ils sont à portée, une cible bleue apparaît dessus. Tire sur cette cible avec la touche □ ."
+ST0230:180,Shion,"If there are several destroyable objects grouped together, use the L1/R1 Buttons to highlight in blue the one to destroy, then shoot it.","Si plusieurs objets destructibles sont groupés, utilise les touches L1/R1 pour mettre en surbrillance bleu celui à détruire, et tire dessus."

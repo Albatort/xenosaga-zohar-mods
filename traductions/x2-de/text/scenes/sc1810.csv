@@ -1,0 +1,34 @@
+id,context,original,text
+sc1810:0,Jun,"[Jun]Oh, Master Uzuki! D...don't worry! I ain't done nothing.","[Jun]Oh, Meister Uzuki! Keine Sorge, ich habe überhaupt nichts gemacht!"
+sc1810:1,Jun,"[Jun]Some day, I wanna know even more stuff than you, Master!","[Jun]Eines Tages werde ich sogar noch mehr wissen als Sie, Meister!"
+sc1810:2,Jun,"[Jun]You ready? Then lemme tell you about the bookshelves! These bookshelves got both vertical and horizontal patterns! Use the left analog stick or the directional buttons to move the bookshelves and line up the vertical and horizontal patterns! If you wanna give up, press <{a1 df}>! Anyway, just give it a go! The time limit's three minutes. Ready, go!","[Jun]Seid ihr bereit? Dann werde ich euch etwas über die Bücherregale erzählen! Die Regale haben sowohl vertikale als auch horizontale Muster! Mit dem linken Analog-Stick oder den Richtungstasten könnt ihr die Regale bewegen und die vertikalen und horizontalen Muster ausrichten! Drückt <×>, wenn ihr aufgeben wollt! Aber versucht es erst einmal! Ihr habt drei Minuten! Und los geht's!"
+sc1810:3,Jun,[Jun]There's still lots of bookshelves I done screwed up! Will you put them back for me?,[Jun]Da stehen immer noch viele Bücherregale nicht richtig. Würdet ihr sie für mich in Ordnung bringen?
+sc1810:4,talk.menuAddItem,"Fine, fine.\nNo!","Ja, o. k.\nNein!"
+sc1810:5,Jun,"[Jun]Okay, which one you wanna do?","[Jun]O. K., welche Schwierigkeitsstufe soll es sein?"
+sc1810:6,talk.menuAddItem,Level 1\nLevel 2\nI changed my mind.,Stufe 1\nStufe 2\nIch habe meine Meinung geändert.
+sc1810:7,Jun,"[Jun]Okay, you got three minutes. Ready, go!","[Jun]O. K., ihr habt drei Minuten. Los geht's!"
+sc1810:8,Jun,"[Jun]It's kinda hard, so you got five minutes. Ready, go!","[Jun]Das ist ziemlich schwer, also habt ihr fünf Minuten Zeit. Los geht's!"
+sc1810:9,Jun,"[Jun]Aw, shucks. That's too bad.","[Jun]Ach, das ist aber schade."
+sc1810:10,Jun,[Jun]There's still lots of bookshelves I done screwed up! Will you put them back for me?,[Jun]Bei den Bücherregalen herrscht immer noch viel Unordnung. Würdet ihr sie für mich in Ordnung bringen?
+sc1810:11,Jun,"[Jun]Okay, which one you wanna do?","[Jun]O. K., welche Schwierigkeitsstufe soll es sein?"
+sc1810:12,talk.menuAddItem,Level 1\nLevel 2\nLevel 3\nI changed my mind.,Stufe 1\nStufe 2\nStufe 3\nIch habe meine Meinung geändert.
+sc1810:13,Jun,"[Jun]This one's even harder, so you got eight minutes. Ready, go!","[Jun]Die ist sogar noch schwerer, daher habt ihr acht Minuten Zeit. Los geht's!"
+sc1810:14,Jun,[Jun]There's still lots of bookshelves I done screwed up! Will you put them back for me?,[Jun]Da sind immer noch viele Bücherregale unordentlich. Würdet ihr sie für mich in Ordnung bringen?
+sc1810:15,talk.menuAddItem,Level 1\nLevel 2\nLevel 3\nLevel 4\nI changed my mind.,Stufe 1\nStufe 2\nStufe 3\nStufe 4\nIch habe meine Meinung geändert.
+sc1810:16,Jun,"[Jun]Now this one's real tough, so you got ten minutes. Ready, go!","[Jun]Jetzt wird es richtig schwer, daher bekommt ihr zehn Minuten Zeit. Los geht's!"
+sc1810:17,Jun,[Jun]Game over!,[Jun]Das war's!
+sc1810:18,Jun,"[Jun]Hey now, did you give up?","[Jun]Was ist los, gebt ihr auf?"
+sc1810:19,Jun,[Jun]Yee haw! Master ain't gonna yell at me now! I'm gonna give you a reward! It's some sort of key. Take it!,[Jun]Hurra! Jetzt wird mich mein Meister nicht anschreien! Ich gebe euch auch eine Belohnung! Hier habt ihr einen Schlüssel. Nehmt ihn!
+sc1810:21,talk.msgDtl,You obtained Decoder 01!,Du hast Decoder 01 erhalten!
+sc1810:22,Jun,[Jun]And here's a little extra!,[Jun]Und hier ist noch ein kleiner Bonus!
+sc1810:23,talk.msgDtl,"You can now use the Double Attack ""Archangel's Requiem""! Archangel's Requiem is a Double Attack for Jr. and Shion.","Du kannst jetzt den Doppelangriff ""Erzengelrequiem"" einsetzen! Erzengelrequiem ist ein Doppelangriff für Jr. und Shion!"
+sc1810:24,Jun,"[Jun]I'm in hot water now! I done messed up the Master's bookshelves. I wanna put them back proper, but I don't get how they go together! Could you do it for me?","[Jun]Jetzt sitze ich aber in der Klemme! Ich habe die Bücherregale des Meisters durcheinander gebracht und muss sie wieder in Ordnung bringen, aber ich weiß nicht wie! Könnt ihr das vielleicht für mich tun?"
+sc1810:25,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc1810:26,Jun,[Jun]Really? Thanks a bunch!,[Jun]Wirklich? Tausend Dank!
+sc1810:28,Jun,"[Jun]Lemme tell you about the bookshelves! These bookshelves got both vertical and horizontal patterns! Use the left analog stick or the directional buttons to move the bookshelves and line up the vertical and horizontal patterns! If you wanna give up, press <{a1 df}>! Well, tell me when you're ready!","[Jun]Ich werde euch mal was über die Bücherregale erzählen! Die Regale haben sowohl vertikale als auch horizontale Muster! Mit dem linken Analog-Stick oder den Richtungstasten könnt ihr die Regale bewegen und die vertikalen und horizontalen Muster ausrichten! Drückt <×>, wenn ihr aufgeben wollt! Sagt mir Bescheid, wenn ihr bereit seid!"
+sc1810:29,Jun,"[Jun]Aw, shucks. Now Master's gonna yell at me 'til my ears fall off!","[Jun]Ach, verdammt. Jetzt wird mich mein Meister anschreien, bis mir die Ohren abfallen!"
+sc1810:34,Jun,"[Jun]Yee haw! You've fixed this bookshelf, too? You're good. Here, take this as a token of my appreciation!","[Jun]Hurra! Ihr habt dieses Regal auch in Ordnung gebracht? Ihr seid wirklich gut. Hier, nehmt dies als kleines Dankeschön!"
+sc1810:35,talk.msgDtl,You obtained Skill Upgrade D x10!,Du hast Fähigkeitsaufwertung D x10 erhalten!
+sc1810:36,talk.smsg,You obtained Class Upgrade C x10!,Du hast Klassenaufwertung C x10 erhalten!
+sc1810:37,Jun,[Jun]Yee haw! You're amazing! I really owe you one!,[Jun]Hurra! Ihr seid wirklich fantastisch! Ich schulde euch was!
+sc1810:38,Jun,[Jun]Yee haw! You're amazing! I really owe you one!,[Jun]Hurra! Ihr seid wirklich fantastisch! Ich schulde euch was!

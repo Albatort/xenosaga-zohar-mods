@@ -1,0 +1,10 @@
+id,context,original,text
+8320:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8320:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8320:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8320:116,Allen,[Allen]Chief!<f>,[Allen]Chef !<f>
+8320:118,MOMO,[MOMO]Shion! Thank goodness.<f>,[MOMO]Shion ! Dieu merci.<f>
+8320:120,Allen,[Allen]Chief?<f>,[Allen]Chef ?<f>
+8320:122,Shion,[Shion]What? Why am I... What\nhappened?<f>,[Shion]Quoi ? Pourquoi suis-je...\nQue s'est-il passé ?<f>
+8320:124,Jr.,[Jr.]Are you really okay?<f>,[Jr.]Tu es sûre que tu vas bien ?<f>
+8320:126,Shion,[Shion]Yeah sorry. I'm-I'm okay now.<f>,"[Shion]Oui, désolée. Je...\nJe vais bien maintenant.<f>"

@@ -1,0 +1,42 @@
+id,context,original,text
+SCE03009B:314,SCE03009B.MotionPack_srv1,"Hey, MOMO!","Hé, MOMO !"
+SCE03009B:366,SCE03009B.MotionPack_srv1,Yes? What is it?,Oui ? Qu'y a-t-il ?
+SCE03009B:359,SCE03009B.MotionPack_srv1,"We'll be going our separate ways
+once we get to Second Miltia, right?","Une fois sur la Seconde Miltia,
+on va aller chacun de notre côté,
+n'est-ce pas ?"
+SCE03009B:365,SCE03009B.MotionPack_srv1,Yes...,Oui...
+SCE03009B:315,SCE03009B.MotionPack_srv1,"I don't know if Realians believe
+in carrying charms or not, but...","Je ne sais pas si les Realians
+croient aux porte-bonheur, mais bon..."
+SCE03009B:313,SCE03009B.MotionPack_srv1,"Here, take this.
+It's for luck.","Tiens, prends ça.
+Ca te portera chance."
+SCE03009B:318,SCE03009B.MotionPack_srv1,It's so pretty! What is it?,Que c'est joli ! C'est quoi ?
+SCE03009B:317,SCE03009B.MotionPack_srv1,It's a bullet from a looong time ago.,C'est une balle trèèès ancienne.
+SCE03009B:326,SCE03009B.MotionPack_srv1,"Look, it's got a
+good luck phrase on it:","Regarde, il y a quelque chose
+d'inscrit dessus :"
+SCE03009B:210,SCE03009B.MotionPack_srv1,"""Sayonara, baby!""","""Sayonara, Baby !""."
+SCE03009B:351,SCE03009B.MotionPack_srv1,"Thank you!
+I'll keep it safe!","Merci !
+Je vais la garder précieusement !"
+SCE03009B:271,SCE03009B.MotionPack_srv1,"Ah, wait, hold on a sec.","Ah, attends, juste une seconde."
+SCE03009B:352,SCE03009B.MotionPack_srv10,There we go.,Voilà.
+SCE03009B:356,SCE03009B.MotionPack_srv10,Try it on.,Essaie-le.
+SCE03009B:360,SCE03009B.MotionPack_srv10,"Wow! You can do things like that, too?
+That's wonderful!","Waouh ! Tu peux faire des choses
+comme ça, toi aussi ?
+C'est merveilleux !"
+SCE03009B:316,SCE03009B.MotionPack_srv10,"It kinda tires me out a bit, though.","Ca me fatigue un peu, cependant."
+SCE03009B:358,SCE03009B.play,"We will soon be entering the
+Miltian star system.","Nous allons bientôt pénétrer dans
+le système solaire de Miltia."
+SCE03009B:357,SCE03009B.play,"We will be entering orbit at
+1400 hours local time.","Nous entrerons en orbite à
+14h00, heure locale."
+SCE03009B:350,SCE03009B.play,"Second Miltia spaceport flight
+control...Transmitting flight plan,
+requesting permission to dock.","Commande de vol de l'Astroport de la
+Seconde Miltia... Transmission du plan
+de vol, demande permission d'atterrir."

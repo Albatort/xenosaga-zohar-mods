@@ -1,0 +1,31 @@
+id,context,original,text
+8565:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8565:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8565:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8565:113,Febronia,"[Febronia]Oh, good, you ate it.<f>","[Febronia]Oh, bien, vous avez mangé.<f>"
+8565:115,Febronia,[Febronia]Did you like it?<f>,[Febronia]Vous avez aimé ?<f>
+8565:118,Febronia,[Febronia]You look like you'll be well\nenough to go outside soon.<f>,"[Febronia]Vous allez mieux, vous serez\nbientôt remis sur pied.<f>"
+8565:120,Virgil,[Virgil]That kid's not here today?<f>,[Virgil]La gamine n'est pas là\naujourd'hui ?<f>
+8565:122,Febronia,[Febronia]Shion? She went to pick flowers.<f>,[Febronia]Shion ? Elle est partie cueillir\ndes fleurs.<f>
+8565:126,Virgil,[Virgil]You mind if I ask you something?<f>,[Virgil]Je peux te poser une question ?<f>
+8565:128,Febronia,[Febronia]I'll do my best to answer.<f>,[Febronia]Je ferais de mon mieux pour\ny répondre.<f>
+8565:130,Virgil,[Virgil]Why did you save me?<f>,[Virgil]Pourquoi m'as-tu sauvé ?<f>
+8565:132,Virgil,[Virgil]I'm your enemy.<f>,[Virgil]Je suis ton ennemi.<f>
+8565:134,Febronia,"[Febronia]I guess you are, but that has\nnothing to do with me.<f>","[Febronia]C'est vrai, mais ça ne me\nregarde pas.<f>"
+8565:136,Febronia,[Febronia]I just wanted to save you.\nI didn't care about anything else.<f>,[Febronia]Je voulais vous sauver.\nJe me fiche du reste.<f>
+8565:138,Virgil,[Virgil]That doesn't make sense.<f>,[Virgil]Ca n'a pas de sens.<f>
+8565:140,Virgil,[Virgil]I came to this planet to dispose of\nyou Realians.<f>,[Virgil]Je suis venu sur cette planète\npour me débarrasser des Realians.<f>
+8565:142,Virgil,[Virgil]You could be executed for saving me.<f>,[Virgil]Tu pourrais être exécutée pour\nm'avoir sauvé.<f>
+8565:144,Febronia,[Febronia]All that mattered to me was\nsaving you.<f>,[Febronia]Tout ce qui comptais pour moi\nétait de vous sauver.<f>
+8565:146,Virgil,[Virgil]I don't understand that at all.<f>,[Virgil]Je ne te comprends pas du tout.<f>
+8565:148,Febronia,[Febronia]Is it really that strange to want\nto save someone's life?<f>,[Febronia]C'est si étrange que ça de\nvouloir sauver la vie de\nquelqu'un ?<f>
+8565:150,Virgil,"[Virgil]I've been ordered to kill Realians.\nTo a soldier, orders are absolute.<f>","[Virgil]J'ai reçu l'ordre de tuer les\nRealians. Pour un soldat, les\nordres sont indiscutables.<f>"
+8565:152,Febronia,[Febronia]There's nothing more important\nthan life.<f>,[Febronia]Rien n'est plus important que\nla vie.<f>
+8565:154,Febronia,[Febronia]Isn't that true for both soldiers\nand Realians?<f>,[Febronia]N'est-ce pas le cas autant pour\nles soldats que pour le Realians ?<f>
+8565:156,Febronia,"[Febronia]I want you to live. And because\nof it, we are here, together.<f>","[Febronia]Je veux que vous viviez.\nEt grâce à ça, nous sommes là,\nensemble.<f>"
+8565:158,Febronia,[Febronia]Why don't you get some sleep?<f>,[Febronia]Pourquoi ne pas vous reposez ?<f>
+8565:160,Febronia,[Febronia]You need to regain your\nstrength.<f>,[Febronia]Vous devez retrouver des forces.<f>
+8565:162,Virgil,[Virgil]Don't tell me what to do.<f>,[Virgil]Ne me dis pas ce que j'ai à\nfaire.<f>
+8565:164,Febronia,[Febronia]Okay.<f>,[Febronia]Ok.<f>
+8565:166,Virgil,[Virgil]The food was delicious.<f>,[Virgil]La nourriture était délicieuse.<f>
+8565:168,Febronia,[Febronia]I'm glad you liked it.<f>,[Febronia]Je suis contente que vous l'ayez\nappréciée.<f>

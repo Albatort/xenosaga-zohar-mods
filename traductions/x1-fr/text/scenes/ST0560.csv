@@ -1,0 +1,39 @@
+id,context,original,text
+ST0560:81,Hammer,Huh? What are you doing?,Hein ? Que faites-vous ici ?
+ST0560:92,Shion,"Oh, nothing. I'm just looking for the Commander.","Oh, rien. Je cherche le Commandant."
+ST0560:78,Shion,"Hey, what happened to the pod we were in?","Hé, où est passée la navette dans la laquelle nous étions ?"
+ST0560:90,Hammer,"Oh, if you mean the escape pod, we cleared it out already.","Oh, la capsule de secours ? On s'en est déjà débarrassé."
+ST0560:73,Hammer,"After all, it may be small, but military escape pods use cutting edge technology. They sell for quite a lot to the right people.","Après tout, ces navettes de l'armée sont petites mais elles sont à la pointe de la technologie. Elles se vendent très bien quand on sait à qui les vendre."
+ST0560:84,Shion,"I see, so you put the pod up for sale?","Je vois, donc vous l'avez mise en vente ?"
+ST0560:94,Hammer,"Oh, shoot...",Et mince...
+ST0560:85,Hammer,I'm really sorry! Please pretend that you didn't hear that! It was all the Captain's idea.,Je suis désolé ! Faites comme si vous n'aviez pas entendu ! C'était l'idée du Capitaine.
+ST0560:91,Shion,"Oh, it's completely all right. It's not like it belonged to me, and I'm sure to the military, it's just another piece of equipment.","Oh, pas de problème. Elle ne m'appartenait pas et je suis sûre que les militaires n'en ont que faire."
+ST0560:74,Shion,"But Hammer, aren't you awfully quick to point a finger at the Captain?","Mais Hammer, ne dénonces-tu pas un peu vite ton Capitaine ?"
+ST0560:89,Hammer,"Oh, don't worry about it. After all, you're the only one who can protect yourself.","Oh, ne t'en fais pas. Après tout, tu es bien la seule qui ne risque rien."
+ST0560:104,Shion,This is the catapult deck. This is where we took in the two of you earlier.,"
+Voici le pont de catapultage. C'est par ici que vous êtes arrivés."
+ST0560:110,MOMO,You saved us with the fork arm. Thank you so much.,Tu nous as sauvés avec ce bras mécanique. Merci beaucoup.
+ST0560:88,Shion,Not at all. We have to help each other out in times of need. I'm really sorry about your ship though. We had to throw it out because it was badly damaged.,"De rien. Nous devons aider ceux qui en ont besoin en temps de crise. Mais je suis désolé pour votre vaisseau. Nous avons dû le larguer, il était trop endommagé."
+ST0560:102,Ziggy,That's not a problem. It wasn't ours to begin with.,Pas de problème. Il ne nous appartenait pas.
+ST0560:93,Shion,"Oh, really?","Oh, vraiment ?"
+ST0560:108,Ziggy,"Yes, we borrowed it in order to escape.","Oui, nous l'avons emprunté pour nous enfuir."
+ST0560:109,MOMO,You are amazing! I can't believe you actually caught our small ship using that arm.,Tu es incroyable ! Je n'arrive pas à croire que tu as attrapé notre petit vaisseau avec ce bras mécanique.
+ST0560:83,Shion,I just happened to have some practice operating a crane on the previous ship I was on. ,J'ai eu l'occasion de m'entrainer avec une grue sur mon ancien vaisseau.
+ST0560:101,Shion,That really helped out. But it was mostly luck.,Ca m'a aidé. Mais j'ai plutôt eu de la chance.
+ST0560:100,MOMO,Tee hee...,Hi hi...
+ST0560:75,Allen,Chief! Are you all right?! Are you hurt anywhere?! Thank goodness! You're always so reckless. What in the world happened?,Chef ! Vous allez bien ?! Vous êtes blessée ?! Dieu merci ! Vous êtes toujours si imprudente. Que s'est-il passé ?
+ST0560:82,Shion,"I don't know. When I came to, I'd been swallowed by a Gnosis.","Je ne sais pas. Quand j'ai repris connaissance, un Gnosis m'avait avalée."
+ST0560:106,Allen,What?! You were eaten by a Gnosis?!,Quoi ?! Un Gnosis vous a mangée ?!
+ST0560:107,Shion,"Yes, and I found Commander Cherenkov at its center. But I wasn't able to save him. I don't know. I just don't understand how that all happened.","Oui, et au centre, j'ai trouvé le Commandant Cherenkov. Mais je n'ai pas pu le sauver. Je ne sais pas. Je ne comprends pas comment tout ça a pu arriver."
+ST0560:76,Allen,Chief...,Chef...
+ST0560:105,Allen,Umm...Let's get you upstairs for now. The Captain and the others are waiting for you on the bridge!,"Euh... Remontons, pour commencer. Le Capitaine et les autres vous attendent sur le pont !"
+ST0560:79,Shion,Hmm...everything checks out normal.,Hmm... Tout a l'air normal.
+ST0560:80,Shion,"Hmmm, nothing seems to be wrong.","Hum, il me semble que rien ne cloche."
+ST0560:86,ST0560.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"
+ST0560:77,ST0560.<init>,Discovered Segment Address No. 14.,Vous avez découvert l'Adresse Fragmentaire No. 14.
+ST0560:87,ST0560.<init>,It is marked as Segment Address No. 14.,Il est inscrit Adresse Fragmentaire No. 14.
+ST0560:96,ST0560.<init>,"Segment Address No. 14, decoding complete.","Adresse Fragmentaire No. 14, décodage effectué."
+ST0560:103,ST0560.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST0560:95,ST0560.KickEvent,"Read email
+Don't read email","Lire l'email
+Ne pas lire l'email"

@@ -1,0 +1,41 @@
+id,context,original,text
+ST1845$Mapunits:13,ST1845$Mapunits.Evt,Residential Area,Zone Résidentielle
+ST1845:134,ST1845.<init>,This line is currently postponing all travel except to the Dock in order to secure an evacuation route.,Cette ligne reporte actuellement tous les transports exceptés ceux vers le Quai dans le but de sécurisé un chemin d'évacuation.
+ST1845:136,ST1845.<init>,Would you like to go to the Dock?,Voulez-vous aller vers le quai ?
+ST1845:93,ST1845.<init>,Cancelled destination input.,Annulation de la destination.
+ST1845:85,ST1845.<init>,"...Uhh, Mary! Hurry, run!!","... Euh, Mary ! Dépêche-toi, cours !!"
+ST1845:115,ST1845.<init>,"No, stop! Don't you lay a hand on her!!","Non, arrête ! Ne la touche pas !!"
+ST1845:100,ST1845.<init>,Have you seen this guy's kid?,Avez-vous vu l'enfant de cet homme ?
+ST1845:108,ST1845.<init>,It seems they got separated at the Foundation launch area.,Il semblerait qu'ils aient été séparés à la zone de décollage de la Fondation.
+ST1845:106,ST1845.<init>,Is anyone here hurt?!,Est-ce que quelqu'un est blessé ?!
+ST1845:101,ST1845.<init>,How could this happen?! Gnosis attacking the Foundation...,Comment ça a pu arriver ?! Les Gnosis qui attaquent la Fondation...
+ST1845:133,ST1845.<init>,This has never happened before!,Ca n'était jamais arrivé avant !
+ST1845:131,ST1845.<init>,The people of the Foundation are evacuating to the Residential Area up ahead.,Les gens de la Fondation sont dirigés vers la Zone Résidentielle.
+ST1845:105,ST1845.<init>,"If you're looking for someone, you might want to look over there.","Si vous cherchez quelqu'un, vous devriez allez voir."
+ST1845:129,ST1845.<init>,"The Durandal may have the functionalities of a city, but we can't accommodate all the people of the Foundation...","Le Durandal offre peut-être les mêmes services qu'une ville, mais nous ne pouvons pas accueillir toute la population de la Fondation..."
+ST1845:132,ST1845.<init>,"Then again, there's no way we could abandon the people in the city either...",Mais nous ne pouvons pas non plus les abandonner...
+ST1845:114,ST1845.<init>,"No! What's the point of being pessimistic now?!
+","Non ! A quoi bon être pessimiste dans un moment pareil ?!
+"
+ST1845:107,ST1845.<init>,Is anyone hurt?!,Quelqu'un est blessé ?!
+ST1845:119,ST1845.<init>,"Sorry...would you please leave me alone for a while?
+","Désolé... voulez-vous bien me laisser seul un moment ?
+"
+ST1845:130,ST1845.<init>,The fortune I worked so hard to get is now all gone because of those damn monsters!!,La fortune que j'ai amassée en travaillant dur est partie en fumée à cause de ces satanés monstres !!
+ST1845:95,ST1845.<init>,"Currently, they're doing everything they can to analyze the situation at the bridge.","Sur le pont, ils sont en train de faire tout ce qu'ils peuvent pour analyser la situation."
+ST1845:102,ST1845.<init>,I wanted to make a more direct impact on people rather than just analyzing data.,Je voulais me rendre utile plus directement auprès des gens plutôt que d'analyser des données.
+ST1845:104,Shion,I've been worried about MOMO since we left her on the Foundation.,Je suis inquiète pour MOMO depuis que nous sommes partis de la Fondation.
+ST1845:113,Shion,Maybe it'd be better if we went to get her.,Il serait préférable d'aller la chercher.
+ST1845:112,Ziggy,MOMO...should we really have left her alone?,MOMO... devons-nous vraiment la laisser toute seule ?
+ST1845:118,Ziggy,Perhaps we should see how she's doing.,Nous devrions aller voir comment elle va.
+ST1845:111,chaos,MOMO...,MOMO...
+ST1845:103,chaos,I wonder if she's okay on her own? We should go get her!,Je me demande si elle s'en sort toute seule ? Nous devrions la rejoindre !
+ST1845:110,KOS-MOS,MOMO is still on the Foundation.,MOMO est toujours à la Fondation.
+ST1845:120,KOS-MOS,"Strategically, it would be best to go rescue MOMO before the situation deteriorates.","Stratégiquement, il serait préférable de secourir MOMO avant que la situation ne se détériore."
+ST1845:97,Jr.,Damn!!,Merde !!
+ST1845:109,Jr.,It was probably a bad call to leave MOMO on Foundation.,C'était une mauvaise idée de laisser MOMO sur la Fondation.
+ST1845:135,ST1845.<init>,We should go get her!,Allons la chercher !
+ST1845:83,ST1845.<init>,'Residential Area Station','Station de la Zone Résidentielle'
+ST1845:137,ST1845.KickEvent,"Yes
+No","Oui
+Non"

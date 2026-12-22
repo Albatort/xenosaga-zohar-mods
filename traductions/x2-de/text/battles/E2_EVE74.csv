@@ -1,0 +1,14 @@
+id,context,original,text
+E2_EVE74:0,bat.msgPut,$col7AF9FB;$zoom15;Kaiser Shield cracked!,$col7AF9FB;$zoom15;Der Kaiserschild ist beschädigt!
+E2_EVE74:1,bat.msgPut,$col7AF9FB;$zoom15;Fools! Your impatience will be your doom!,$col7AF9FB;$zoom15;Ihr Narren! Eure Ungeduld wird euer Untergang sein!
+E2_EVE74:2,bat.msgPut,$col7AF9FB;$zoom15;Kaiser Shield is destroyed!,$col7AF9FB;$zoom15;Der Kaiserschild ist zerstört!
+E2_EVE74:3,bat.namePut,$zoom13;Dark Knuckle (Strike),$zoom13;Dunkler Prügel (Schlag)
+E2_EVE74:4,bat.namePut,$zoom13;Dark Cyclone (Slash),$zoom13;Dunkler Zyklon (Hieb)
+E2_EVE74:5,bat.namePut,$zoom13;Dark Chaos Flame (Fire),$zoom13;Dunkle Chaosflamme (Feuer)
+E2_EVE74:6,bat.namePut,$zoom13;Lost Mist (H Lost),$zoom13;Verlorener Nebel (H verloren)
+E2_EVE74:7,bat.namePut,$zoom13;Quick,$zoom13;Schnell
+E2_EVE74:8,bat.namePut,$zoom13;Shadow Bind (H Bind),$zoom13;Schattenbinde (H Binden)
+E2_EVE74:9,bat.namePut,$zoom13;Kaiser Shield,$zoom13;Kaiserschild
+E2_EVE74:10,bat.namePut,$zoom13;Flame Veil,$zoom13;Flammenschleier
+E2_EVE74:11,bat.namePut,$zoom13;Aura Veil,$zoom13;Auraschleier
+E2_EVE74:12,bat.namePut,$zoom13;Dark Wave (L Ether DD),$zoom13;Dunkle Welle (L Äther VR)

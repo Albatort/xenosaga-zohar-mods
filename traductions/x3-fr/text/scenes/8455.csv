@@ -1,0 +1,22 @@
+id,context,original,text
+8455:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8455:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8455:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8455:113,Mai,[Mai]Stop right there!<f>,[Mai]Stop !<f>
+8455:115,Shion,[Shion]Are you Mai? Your grandfather's\nworried about you.<f>,[Shion]C'est toi Mai ? Ton grand-père\ns'inquiète pour toi.<f>
+8455:117,Shion,[Shion]Why don't you stop fighting and go\nback to him?<f>,[Shion]Pourquoi n'arrêterais-tu pas de te\nbattre pour aller le retrouver ?<f>
+8455:119,Mai,[Mai]Grandfather is worried about\nme?<f>,[Mai]Mon grand-père s'inquiète ?<f>
+8455:121,Mai,"[Mai]You're lying! You won't fool me,\nU-TIC!<f>",[Mai] Vous mentez ! Je ne me laisserai\npas berner par l'U-TIC !<f>
+8455:123,Jr.,[Jr.]Hey! We're not lying!<f>,[Jr.]Hé ! Nous ne mentons pas !<f>
+8455:125,Jr.,[Jr.]He really said that!<f>,[Jr.]Il s'inquiète vraiment !<f>
+8455:127,Mai,[Mai]I can't believe you'd use a\nchild to try to convince me!\nYou're despicable!<f>,[Mai]Vous allez même jusqu'à utiliser\nun enfant pour me convaincre !\nVous êtes ignobles !<f>
+8455:129,Mai,[Mai]Huh! Don't tell me you already\ngot Grandfather!<f>,[Mai]Huh ! Ne me dites pas que vous\navez malmené mon grand-père !<f>
+8455:131,Jr.,[Jr.]Listen to us!<f>,[Jr.]Ecoute-nous !<f>
+8455:133,chaos,[chaos]Relax. We just need to get to\nthe ship that's up ahead.<f>,[chaos]Relax. Nous cherchons seulement\nà rejoindre le vaisseau.<f>
+8455:135,chaos,[chaos]We met your grandfather on the\nway--<f>,[chaos]Nous avons croisé ton grand-père\nen venant...<f>
+8455:137,Mai,"[Mai]The ship ahead? So, you're U-TIC\nsoldiers, just like I thought.<f>",[Mai]Le vaisseau ? Je savais bien que\nvous êtiez des soldats de\nl'U-TIC.<f>
+8455:139,Mai,[Mai]You're planning on using that ship\nto destroy this mine!<f>,[Mai]Vous voulez utiliser ce vaisseau\npour détruire la mine !<f>
+8455:141,Jr.,"[Jr.]We're not going to do anything!\nLook, we're not related to U-TIC.<f>","[Jr.]On ne va rien faire du tout !\nRegarde, nous n'avons rien à voir\navec l'U-TIC.<f>"
+8455:143,Mai,"[Mai]Kid, stay quiet!<f>",[Mai]Tais-toi le môme !<f>
+8455:145,Jr.,[Jr.]I'm not a kid!<f>,[Jr.]Je ne suis pas un gamin !<f>
+8455:147,Jr.,"[Jr.]Dammit, this is a waste of time.\nJust get out of our way!<f>","[Jr.]Merde, quelle perte de temps.\nFiche-nous la paix !<f>"

@@ -1,0 +1,386 @@
+id,context,original,text
+ST0160:155,ST0160.<init>,Ending Driller Game.,Fin du Jeu du Forage.
+ST0160:300,Holgar,"Welcome to the Driller Game!! It's your first time, right? Let me check your /[color(0x329bbe)]Drill Passport/[color(0x808080)].","Bienvenue au Jeu du Forage !! C'est votre première fois, hein ? Montrez-moi votre /[color(0x329bbe)]Passeport de Forage/[color(0x808080)]."
+ST0160:238,Holgar,"Okay! Everything checks out. Now, you're our customers. Go talk to Hollyanna over there for instructions on the Driller Game. Come talk to me whenever you want to
+play the game.","Parfait ! Tout est en règle. Vous voilà clients. Allez voir Hollyanna, là-bas, elle vous expliquera le Jeu du Forage. Et venez me parler quand vous voudrez jouer."
+ST0160:295,Holgar,Want me to explain Free Mode?,Voulez-vous que j'explique le Mode libre ?
+ST0160:296,Holgar,Want me to explain this mission?,Voulez-vous que j'explique cette mission ?
+ST0160:332,Holgar,"You've already cleared this mission. You still want to retry it?
+","Vous avez déjà réussi cette mission. La refaire quand même ?
+"
+ST0160:308,Holgar,"What's this? Just wandering around, huh? You can't win prizes just by watching.","Alors, on se promène ? On ne gagne rien en regardant, vous savez."
+ST0160:275,Holgar,There's no time limit. You can move the drill 5 times.,Pas de limite de temps. Vous pouvez déplacer la foreuse 5 fois.
+ST0160:140,Holgar,An item will appear when you break a box. Pick them up as you wish after you finish the game.,Un objet apparaît quand vous brisez une caisse. Ramassez-les à votre guise une fois la partie finie.
+ST0160:330,Holgar,"You won't always find an item inside, but once in a while, you'll find a /[color(0x329bbe)]Drill Key/[color(0x808080)].","Il n'y a pas toujours d'objet dedans, mais de temps en temps, vous trouverez une /[color(0x329bbe)]Clé de Forage/[color(0x808080)]."
+ST0160:287,Holgar,"Time limit is 80 seconds, but you can move the drill as many times as you want. The mission is to destroy all the boxes in that time.","Vous avez 80 secondes, mais vous déplacez la foreuse autant de fois que vous voulez. La mission : détruire toutes les caisses dans ce délai."
+ST0160:156,Holgar,"Even if you destroy all the boxes, you won't clear the mission until the drill's strut is back at its starting position, so be careful. A true driller will make sure to completely finish the task.","Même toutes les caisses détruites, la mission n'est réussie qu'une fois le bras de la foreuse revenu à son point de départ : attention. Un vrai foreur finit toujours son travail."
+ST0160:208,Holgar,"If you succeed, you'll get a special present! The mission's not too difficult if you use your noggin.","Si vous réussissez, vous aurez un cadeau spécial ! La mission n'est pas trop dure, si vous faites marcher vos méninges."
+ST0160:285,Holgar,"Time limit is 120 seconds, but you can move the drill as many times as you want.","Vous avez 120 secondes, mais vous déplacez la foreuse autant de fois que vous voulez."
+ST0160:271,Holgar,"The mission is to destroy all the boxes in that time. Even if you destroy all the boxes, you won't clear the mission until the drill's strut is back at its starting position,
+so be careful. A true driller will make sure to completely finish the task.","La mission : détruire toutes les caisses dans ce délai. Même alors, elle n'est réussie qu'une fois le bras de la foreuse revenu à son point de départ : attention. Un vrai foreur finit toujours son travail."
+ST0160:209,Holgar,"If you succeed, you'll get a special present. Accuracy is essential -- misses are detrimental. Errors will cost you.","Si vous réussissez, vous aurez un cadeau spécial. La précision est essentielle : chaque erreur vous coûtera cher."
+ST0160:288,Holgar,"Time limit is 90 seconds, but you can move the drill as many times as you want. During that time, get the moving white demons...","Vous avez 90 secondes, mais vous déplacez la foreuse autant de fois que vous voulez. Pendant ce temps, attrapez les démons blancs qui bougent..."
+ST0160:216,Hollyanna,Its name is Bunnie!!,Ils s'appellent Bunnie !!
+ST0160:292,Holgar,"Uh...umm...yeah...I like to call them white demons, but anyway, destroy them all to clear the mission.","Euh... hum... oui... Moi, je les appelle démons blancs. Bref, détruisez-les tous pour réussir la mission."
+ST0160:157,Holgar,"Even if you destroy all the white demons, you won't clear the mission until the drill's strut is back at its starting position, so be careful. A true driller will make sure to completely finish the task.","Même tous les démons blancs détruits, la mission n'est réussie qu'une fois le bras de la foreuse revenu à son point de départ : attention. Un vrai foreur finit toujours son travail."
+ST0160:277,Holgar,These white demons are our state-of-the-art mechanical dolls. I highly doubt anyone will be able to destroy all of them.,Ces démons blancs sont nos poupées mécaniques dernier cri. Je doute que quiconque puisse les détruire toutes.
+ST0160:286,Holgar,"Time limit is 50 seconds, but you can move the drill as many times as you want. During that time, get the moving white demon...","Vous avez 50 secondes, mais vous déplacez la foreuse autant de fois que vous voulez. Pendant ce temps, attrapez le démon blanc qui bouge..."
+ST0160:213,Hollyanna,It's name is Bunnie!!,Il s'appelle Bunnie !!
+ST0160:211,Holgar,"It is three times better than the ones in Mission 3, so only those with true passion for drillin' will be able to take it down.",Il est trois fois plus fort que ceux de la Mission 3 : seuls les vrais passionnés du forage pourront l'abattre.
+ST0160:237,Holgar,"Oh, right, even if you destroy the white demon, you won't clear the mission until the drill's strut is back at its starting position, so be careful. Basically, the meal ain't over 'til you put down the fork.","Ah oui, même le démon blanc détruit, la mission n'est réussie qu'une fois le bras de la foreuse revenu à son point de départ : attention. En gros, le repas n'est fini que quand on pose la fourchette."
+ST0160:302,Holgar,Welcome! One game costs 200G. How about it?,Bienvenue ! Une partie coûte 200G. Ça vous dit ?
+ST0160:243,Holgar,Really?! You will?! What mode do you want to play?,C'est vrai ?! Vous jouez ?! Quel mode voulez-vous ?
+ST0160:331,Holgar,"You're not playing?! And here I thought you had a passion for drillin'. Well, come back whenever you feel like playing!","Vous ne jouez pas ?! Moi qui vous croyais passionnés de forage. Enfin, revenez quand vous voudrez !"
+ST0160:291,Holgar,"Uh-oh, looks like you don't have enough money. Man! If only you had 200G, you might have gotten incredibly rare items up the wazoo!","Oh oh, on dirait que vous n'avez pas assez d'argent. Dommage ! Avec 200G, vous auriez pu avoir des objets rarissimes à la pelle !"
+ST0160:143,Holgar,"Awww, it's a real shame. Come back again when you have some more money, will ya?","Oh, c'est vraiment dommage. Revenez quand vous aurez plus d'argent, d'accord ?"
+ST0160:301,Hollyanna,"Welcome to the Driller Game!! You're a first time customer, correct? Please have your /[color(0x329bbe)]Drill Passport/[color(0x808080)] verified at the counter to your left.","Bienvenue au Jeu du Forage !! C'est votre première visite, n'est-ce pas ? Veuillez faire vérifier votre /[color(0x329bbe)]Passeport de Forage/[color(0x808080)] au comptoir sur votre gauche."
+ST0160:299,Hollyanna,Welcome to the Driller Game!!,Bienvenue au Jeu du Forage !!
+ST0160:307,Hollyanna,What would you like me to explain?,Que souhaitez-vous que j'explique ?
+ST0160:282,Hollyanna,"This is a sophisticated, intense, and exhilarating game. The object is to move a drill and destroy various objects.","C'est un jeu raffiné, intense et grisant. Le but est de déplacer une foreuse et de détruire divers objets."
+ST0160:233,Hollyanna,"Of course, this game isn't simply about destroying things. We have various items and rare prizes waiting for you! We eagerly await people with a serious passion
+for drilling to give this game a try! One game costs 200G.","Bien sûr, il ne s'agit pas seulement de détruire. Toutes sortes d'objets et de lots rares vous attendent ! Nous invitons tous les passionnés de forage à tenter leur chance ! Une partie coûte 200G."
+ST0160:278,Hollyanna,This concludes the explanation of the Driller Game. Would you like me to explain it again?,Voilà pour la présentation du Jeu du Forage. Voulez-vous la réentendre ?
+ST0160:314,Hollyanna,"When the Driller Game starts, use the □ Button to move the drill strut. It will continue to move while you are holding down the □ Button.","Quand le Jeu du Forage commence, déplacez le bras de la foreuse avec la touche □. Il avance tant que vous maintenez la touche □."
+ST0160:244,Hollyanna,Release the button when the drill strut reaches your desired location to make it stop.,Relâchez la touche quand le bras atteint l'endroit voulu pour l'arrêter.
+ST0160:224,Hollyanna,"Next, you will move the drill itself. You will also move this with the □ Button. When you are done moving the drill strut and the drill, the drill bit will drop. This will
+happen automatically.","Déplacez ensuite la foreuse elle-même, toujours avec la touche □. Une fois le bras et la foreuse en place, le foret descend. Cela se fait tout seul."
+ST0160:206,Hollyanna,"If there is a box below it, it will be destroyed. If nothing is there, you have failed. When you are not moving the drill, you can change your view freely with the Left Analog Stick.","S'il y a une caisse dessous, elle est détruite. S'il n'y a rien, c'est raté. Quand vous ne déplacez pas la foreuse, le stick analogique gauche change librement la vue."
+ST0160:179,Hollyanna,"Furthermore, the R2 Button allows you to switch between three viewpoints quickly. You will be more successful if you learn how to utilize this feature.","De plus, la touche R2 passe rapidement entre trois points de vue. Apprenez à bien vous en servir, vous réussirez mieux."
+ST0160:289,Hollyanna,"To discontinue the Driller Game, press the Ｘ Button. Please note that you cannot replay a Driller Game that you quit.","Pour abandonner la partie, appuyez sur la touche Ｘ. Notez qu'on ne peut pas reprendre une partie abandonnée."
+ST0160:279,Hollyanna,This concludes the explanation of the controls. Would you like me to explain it again?,Voilà pour les commandes. Voulez-vous les réentendre ?
+ST0160:274,Hollyanna,There are two modes in the Driller Game.,Le Jeu du Forage a deux modes.
+ST0160:270,Hollyanna,"The first one is Free Mode. In this mode, you will aim for randomly placed boxes and destroy them. This is a very popular mode -- drillers constantly play this
+mode in order to get the items that come out of the broken boxes.",Le premier est le Mode libre. Vous y visez des caisses placées au hasard pour les détruire. C'est un mode très prisé : les foreurs y jouent sans arrêt pour les objets que contiennent les caisses.
+ST0160:283,Hollyanna,This is where you can obtain the /[color(0x329bbe)]Drill Key/[color(0x808080)] that allows you access to rare prizes.,"C'est là que vous pouvez obtenir la /[color(0x329bbe)]Clé de Forage/[color(0x808080)], qui donne accès aux lots rares."
+ST0160:272,Hollyanna,"The second one is Mission Mode. In this mode, you can get a special, one-of-a-kind prize if you fulfill the conditions within the time limit. These highly difficult Driller Game missions are very popular among our veteran patrons.","Le second est le Mode Mission. Vous y gagnez un lot spécial, unique en son genre, si vous remplissez les conditions dans le temps imparti. Ces missions très difficiles plaisent beaucoup à nos habitués."
+ST0160:246,Hollyanna,"Some missions may be added later on, so come back and play periodically to see if we added any more games!",D'autres missions pourront s'ajouter plus tard : revenez de temps en temps voir s'il y a du nouveau !
+ST0160:280,Hollyanna,This concludes the explanation of the game modes. Would you like me to explain it again?,Voilà pour les modes de jeu. Voulez-vous les réentendre ?
+ST0160:185,Hollyanna,"Here at the Driller Game, we are proud to offer a large assortment of rare items!! ",Le Jeu du Forage est fier de vous offrir un grand choix d'objets rares !! 
+ST0160:207,Hollyanna,"If you have a real passion for drilling, all of our prizes are yours for the taking!","Si vous avez la passion du forage, tous nos lots sont à vous !"
+ST0160:210,Hollyanna,"In Free Mode, there are some boxes with a /[color(0x329bbe)]Drill Key/[color(0x808080)] hidden inside. If you are lucky enough to get a /[color(0x329bbe)]Drill Key/[color(0x808080)], please use it at the prize exhibit under the
+star-shaped, neon ""DRILL"" sign.","En Mode libre, certaines caisses cachent une /[color(0x329bbe)]Clé de Forage/[color(0x808080)]. Si vous avez la chance d'obtenir une /[color(0x329bbe)]Clé de Forage/[color(0x808080)], utilisez-la à la vitrine des lots, sous l'étoile au néon ""DRILL""."
+ST0160:328,Hollyanna,You may exchange one /[color(0x329bbe)]Drill Key/[color(0x808080)] for one prize. We also have deluxe prizes when you clear a game in Mission Mode. Please give it a try!,Une /[color(0x329bbe)]Clé de Forage/[color(0x808080)] s'échange contre un lot. Des lots de luxe vous attendent aussi en Mode Mission. Tentez votre chance !
+ST0160:281,Hollyanna,This concludes the explanation on prizes. Would you like me to explain it again?,Voilà pour les lots. Voulez-vous réentendre l'explication ?
+ST0160:284,Hollyanna,This will conclude the explanations. Will that be all?,Les explications sont terminées. Ce sera tout ?
+ST0160:273,Hollyanna,Then please enjoy the Driller Game!,"Alors, amusez-vous bien au Jeu du Forage !"
+ST0160:124,ST0160.<init>,...There's a mysterious button. Press it?,... Il y a un bouton mystérieux. Appuyer ?
+ST0160:266,ST0160.<init>,The Drill Angel has been destroyed.,L'Ange de la Foreuse a été détruit.
+ST0160:316,Hollyanna,Would you like to quit the Driller Game?,Voulez-vous quitter le Jeu du Forage ?
+ST0160:219,Holgar,"Mission 1, complete.",Mission 1 réussie.
+ST0160:251,Holgar,Swift and precise. You guys have all the qualities of a good driller! Hollyanna! Give them their prize!,Rapide et précis. Vous avez toutes les qualités d'un bon foreur ! Hollyanna ! Donne-leur leur lot !
+ST0160:320,Holgar,"Yes, Sir. Here's your prize. Please enjoy.","Oui, Monsieur. Voici votre lot. Profitez-en bien."
+ST0160:220,Holgar,"Mission 2, complete.",Mission 2 réussie.
+ST0160:262,Holgar,That was amazing! You guys have a great passion for Drilling. Hollyanna! Give them their prize! And make it a special rare one at that!!,"C'était incroyable ! Vous avez une sacrée passion pour le forage. Hollyanna ! Donne-leur leur lot ! Et un lot rare, avec ça !!"
+ST0160:321,Holgar,"Yes, Sir. Here's your special rare prize. Please enjoy.","Oui, Monsieur. Voici votre lot rare. Profitez-en bien."
+ST0160:221,Holgar,"Mission 3, complete!",Mission 3 réussie !
+ST0160:324,Holgar,"You destroyed all 5 Bunnies?! Hollyanna, give them their prize...","Vous avez détruit les 5 Bunnies ?! Hollyanna, donne-leur leur lot..."
+ST0160:264,Holgar,"That's i-impossible...m-my Bunnies...
+","C'est i-impossible... m-mes Bunnies...
+"
+ST0160:235,Holgar,Oh! Pardon me! Congratulations. Here's your prize. Please enjoy.,Oh ! Pardonnez-moi ! Félicitations. Voici votre lot. Profitez-en bien.
+ST0160:222,Holgar,"Mission 4, complete.",Mission 4 réussie.
+ST0160:139,Holgar,"An absolute defeat! Hollyanna, satisfied now? Give them their prize!","Une défaite totale ! Hollyanna, contente, maintenant ? Donne-leur leur lot !"
+ST0160:194,Hollyanna,How could my Bunnie lose...? I guess using those old circuits were...,Comment ma Bunnie a-t-elle pu perdre... ? Je n'aurais pas dû garder ces vieux circuits...
+ST0160:120,Hollyanna,"*mutter, mutter, mutter*","*Grommelle, grommelle*"
+ST0160:193,Holgar,Hollyanna!,Hollyanna !
+ST0160:234,Hollyanna,Oh! Pardon me! Congratulations. B-but what should I give them...?,Oh ! Pardonnez-moi ! Félicitations. M-mais que dois-je leur donner... ?
+ST0160:297,Holgar,"We have that thing, remember?","On a ce truc, tu te souviens ?"
+ST0160:144,Hollyanna,"B-by that, do you mean what we acquired just the other day at the Drilling Championship...?!",V-vous voulez dire ce que nous venons de gagner au Championnat de Forage... ?!
+ST0160:265,Holgar,"That's right, these people have a passion for drilling worthy of it.",Exactement. Ces gens ont une passion du forage qui en est digne.
+ST0160:146,Hollyanna,But...that's...,Mais... c'est...
+ST0160:263,Holgar,That's enough. The customers are waiting. Hurry up and give it to them!,Ça suffit. Les clients attendent. Dépêche-toi de le leur donner !
+ST0160:318,Holgar,"Yes, Sir, pardon me. Congratulations. Here's your prize. Please enjoy.","Oui, Monsieur, pardon. Félicitations. Voici votre lot. Profitez-en bien."
+ST0160:323,Holgar,"You cleared it again?! You guys are really something. Hollyanna, give them their pri...","Encore réussie ?! Vous êtes vraiment forts. Hollyanna, donne-leur leur l..."
+ST0160:240,Holgar,"Oops, I'd love to give you one, but we're out of prizes for that mission. Hollyanna, give them something else instead!","Oups, j'aimerais bien, mais nous n'avons plus de lot pour cette mission. Hollyanna, donne-leur autre chose !"
+ST0160:319,Holgar,"Yes, Sir. Here's your prize. It's a Card Game set that is popular right now. Please enjoy.","Oui, Monsieur. Voici votre lot : un paquet du Jeu de Cartes à la mode. Profitez-en bien."
+ST0160:276,Hollyanna,These people have now cleared all of the missions.,Ces personnes ont maintenant réussi toutes les missions.
+ST0160:242,Holgar,"Really?! So they finally did it! I knew you guys were the real deal! This item is a bit worn out from use, but take it with you. This is the most powerful drill in the world!","C'est vrai ?! Vous y voilà enfin ! Je savais que vous étiez des vrais ! Cet objet est un peu usé, mais emportez-le. C'est la foreuse la plus puissante du monde !"
+ST0160:145,Holgar,"Back in my day, I used this to wreck anything I saw. From now on, you can choose from either ""Most powerful drill"" or ""Normal drill"" to play with.","De mon temps, je démolissais tout avec. Désormais, vous pouvez jouer avec la ""Foreuse ultime"" ou la ""Foreuse normale""."
+ST0160:315,Holgar,Which drill are you going to play with?,Avec quelle foreuse voulez-vous jouer ?
+ST0160:141,Hollyanna,As you wish. Setting the most powerful drill.,À vos ordres. J'installe la foreuse ultime.
+ST0160:142,Hollyanna,As you wish. Setting the normal drill.,À vos ordres. J'installe la foreuse normale.
+ST0160:311,Hollyanna,What...?! Pardon me! I mistakenly attached the weakest drill!,Quoi... ?! Pardonnez-moi ! J'ai installé la foreuse la plus faible par erreur !
+ST0160:313,Holgar,"What?! Urg, i-it...w-won't come off...","Quoi ?! Argh, e-elle... n-ne veut pas partir..."
+ST0160:248,Holgar,"Sorry, but you gotta play with the weakest drill this time.","Désolé, mais cette fois, il faudra jouer avec la foreuse la plus faible."
+ST0160:310,Holgar,"What's wrong? Did you lose your passion for the drill? If it were me, I would...uh, I'm sorry, got carried away.","Eh bien ? Vous avez perdu la passion de la foreuse ? Moi, à votre place, je... euh, pardon, je m'emballe."
+ST0160:186,Holgar,"Here's your consolation prize, a Med Kit. Next time, show me that passion you had for the drill, okay?","Voici votre lot de consolation, un Medkit. La prochaine fois, montrez-moi cette passion du forage, d'accord ?"
+ST0160:327,Holgar,You haven't used the /[color(0x329bbe)]Drill Key/[color(0x808080)] that you got! Press the ○ Button in front of any DRILL door!,Vous n'avez pas utilisé votre /[color(0x329bbe)]Clé de Forage/[color(0x808080)] ! Appuyez sur la touche ○ devant l'une des portes DRILL !
+ST0160:269,ST0160.<init>,"The box with a ribbon on it is marked, ""Spectacular prize inside!""","La caisse à ruban porte l'inscription : ""Lot spectaculaire à l'intérieur !"""
+ST0160:261,Holgar,That door won't open without a /[color(0x329bbe)]Drill Key/[color(0x808080)]! The prize is yours if you have a /[color(0x329bbe)]Drill Key/[color(0x808080)]!,"Cette porte ne s'ouvre qu'avec une /[color(0x329bbe)]Clé de Forage/[color(0x808080)] ! Avec une /[color(0x329bbe)]Clé de Forage/[color(0x808080)], le lot est à vous !"
+ST0160:304,Holgar,"Well? Did you hit your targets? Pick up any items that came out, because they'll get cleared away before the next game.","Alors ? Vous avez touché vos cibles ? Ramassez les objets tombés, ils seront enlevés avant la prochaine partie."
+ST0160:187,Holgar,"Hey, hey, you quitting?! I guess being passionate about drilling isn't cool anymore, huh? Come play again...","Hé, hé, vous abandonnez ?! La passion du forage n'est plus à la mode, il faut croire... Revenez jouer..."
+ST0160:241,Hollyanna,Pardon me. That one is not ready yet. Please select a different mission.,Pardonnez-moi. Celle-ci n'est pas encore prête. Veuillez choisir une autre mission.
+ST0160:132,speaker's name,/[label(Retired Old Man)],/[label(Vieux retraité)]
+ST0160:191,Retired Old Man,"Ho ho ho, this child can't get items in the Driller Game, so she's asking me to buy them. If you people have any extra items, won't you sell them to me?","Ho ho ho, cette petite n'arrive pas à gagner d'objets au Jeu du Forage, alors elle me demande de les acheter. Si vous en avez en trop, voulez-vous me les vendre ?"
+ST0160:190,Retired Old Man,"Ho ho ho, I'll buy your items. If you're going to sell me some items, sell me a lot. Tam will be happier that way.","Ho ho ho, je vous achète vos objets. Tant qu'à faire, vendez-m'en beaucoup. Tam sera plus contente."
+ST0160:192,Retired Old Man,Ho ho ho. I'll buy any extra items that you have.,Ho ho ho. J'achète tous les objets que vous avez en trop.
+ST0160:182,Tam,"Grandpa, buy lots, okay?","Papi, achètes-en plein, d'accord ?"
+ST0160:298,Tam,We're buying!,On achète !
+ST0160:196,Tam,"I can't get any items!
+","J'arrive pas à gagner d'objets !
+"
+ST0160:214,Tam,"It's no fun!
+","C'est pas drôle !
+"
+ST0160:201,Tam,"I want items!
+","Je veux des objets !
+"
+ST0160:181,Tam,"Gimme!
+","Donne !
+"
+ST0160:180,Tam,Gimme!,Donne !
+ST0160:128,speaker's name,/[label(Driller Fan)],/[label(Fan de Forage)]
+ST0160:218,Driller Fan,Looks like it's your first time here. Why don't you check in first? The check-in counter is near the entrance.,"C'est votre première fois ici, on dirait. Allez d'abord vous inscrire. Le comptoir est près de l'entrée."
+ST0160:134,speaker's name,/[label(Unlucky Man)],/[label(Homme malchanceux)]
+ST0160:149,Unlucky Man,"Damn, damn, damn! Where is the /[color(0x329bbe)]Drill Key/[color(0x808080)]?! ","Zut, zut, zut ! Où est cette /[color(0x329bbe)]Clé de Forage/[color(0x808080)] ?! "
+ST0160:189,Unlucky Man,Hmm? You wanna know what a /[color(0x329bbe)]Drill Key/[color(0x808080)] is? You must be a first-timer. Go check in first.,Hein ? Ce qu'est une /[color(0x329bbe)]Clé de Forage/[color(0x808080)] ? Vous devez être nouveaux. Allez d'abord vous inscrire.
+ST0160:129,speaker's name,/[label(Hardcore Driller)],/[label(Foreur acharné)]
+ST0160:223,Hardcore Driller,"Never seen you around here. If you want to use the drill, you should get checked in first.","Je ne vous ai jamais vus ici. Pour utiliser la foreuse, il faut d'abord s'inscrire."
+ST0160:305,Driller Fan,"What mode do you like to play? I'm all about the Free Mode. It's so exciting to see what comes out. If you're lucky enough to get a /[color(0x329bbe)]Drill Key/[color(0x808080)], you can even get
+prizes. I really recommend the Free Mode.","Quel mode préférez-vous ? Moi, c'est le Mode libre. C'est tellement excitant de voir ce qui sort. Avec de la chance, on a une /[color(0x329bbe)]Clé de Forage/[color(0x808080)], et même des lots. Je vous recommande vraiment le Mode libre."
+ST0160:268,Driller Fan,"The box contents in Free Mode seem to have a pattern to them. There are all sorts of boxes, but for instance, there are some boxes that always have money in them. If you can figure out what box has what, it'll be easy to consistently get things.","En Mode libre, le contenu des caisses semble suivre une logique. Il y en a de toutes sortes, mais certaines, par exemple, contiennent toujours de l'argent. Si vous trouvez laquelle contient quoi, vous gagnerez à tous les coups."
+ST0160:147,Unlucky Man,"Damn, damn, damn! I can't get any /[color(0x329bbe)]Drill Key/[color(0x808080)]! If only I had a /[color(0x329bbe)]Drill Key/[color(0x808080)], I could open this door! The prizes here are all one of a kind.","Zut, zut, zut ! Pas moyen d'avoir une /[color(0x329bbe)]Clé de Forage/[color(0x808080)] ! Si seulement j'avais une /[color(0x329bbe)]Clé de Forage/[color(0x808080)], j'ouvrirais cette porte ! Les lots d'ici sont tous uniques."
+ST0160:183,Unlucky Man,"Grr, I don't want someone else to get it! Hey, you better not swipe them!","Grr, je ne veux pas qu'un autre les ait ! Hé, n'allez pas me les chiper !"
+ST0160:148,Unlucky Man,"Damn, damn, damn! I'm so worried. Someone else might make off with the prize while I'm looking for a /[color(0x329bbe)]Drill Key/[color(0x808080)]. Hey, you better not swipe them!","Zut, zut, zut ! Je suis si inquiet. Quelqu'un pourrait filer avec le lot pendant que je cherche une /[color(0x329bbe)]Clé de Forage/[color(0x808080)]. Hé, n'allez pas me les chiper !"
+ST0160:195,Hardcore Driller,"Humph. Missions are what the DG is about. Oops, sorry, sorry, it's the Driller Game, to be correct. Veterans like me call it DG.","Hmpf. Le JF, c'est avant tout les missions. Oups, pardon, le Jeu du Forage, pour être exact. Les anciens comme moi disent JF."
+ST0160:303,Hardcore Driller,"Well, you seem like a total newbie, so you should just stick to calling it the Driller Game.","Enfin, vous avez l'air de parfaits débutants : tenez-vous-en à Jeu du Forage."
+ST0160:259,Hardcore Driller,Tell you the secret to clearing missions?! Humph! What a lame thing to ask. A true driller has his own method of conquest. I can't just tell you so easily.,Vous dire le secret pour réussir les missions ?! Hmpf ! Quelle question. Un vrai foreur a sa propre méthode. Je ne vais pas vous la donner comme ça.
+ST0160:203,Driller Fan,"I'm beginning to understand what's in the boxes in Free Mode. You know those thin, green boxes?",Je commence à comprendre ce qu'il y a dans les caisses du Mode libre. Vous voyez les caisses vertes et minces ?
+ST0160:322,Driller Fan,"You always seem to get money when you break them. The amount varies, but I'm sure of it.","On dirait qu'elles donnent toujours de l'argent quand on les brise. La somme varie, mais j'en suis sûr."
+ST0160:212,Driller Fan,"It seems the /[color(0x329bbe)]Drill Key/[color(0x808080)] is always in the same type of box as well. It's just a rumor, though.",La /[color(0x329bbe)]Clé de Forage/[color(0x808080)] serait elle aussi toujours dans le même type de caisse. Mais ce n'est qu'une rumeur.
+ST0160:204,Driller Fan,"I'm friends with Hollyanna, but she still refuses to tell me. No matter how many times I ask her, all she talks about is her Bunnie. She's got some serious
+attachment issues with her Bunnie.","Hollyanna est une amie, mais elle refuse toujours de me le dire. J'ai beau insister, elle ne parle que de sa Bunnie. Elle y est vraiment trop attachée."
+ST0160:247,Unlucky Man,"Someone finally found a /[color(0x329bbe)]Drill Key/[color(0x808080)]...! I wonder what was in there. It bothers me so much, I can't sleep at night...",Quelqu'un a fini par trouver une /[color(0x329bbe)]Clé de Forage/[color(0x808080)]... ! Je me demande ce qu'il y avait là-dedans. Ça me travaille tellement que je n'en dors plus...
+ST0160:290,Unlucky Man,Two of the doors have been opened...There's only three left.,Deux des portes ont été ouvertes... Il n'en reste que trois.
+ST0160:309,Unlucky Man,"What's with you?! Grinning so happily...
+","Qu'est-ce que vous avez ?! À sourire comme ça...
+"
+ST0160:294,Unlucky Man,"Wait a minute, it's you, isn't it?! You're the one who got the /[color(0x329bbe)]Drill Key/[color(0x808080)], aren't you?!","Attendez, c'est vous, hein ?! C'est vous qui avez eu la /[color(0x329bbe)]Clé de Forage/[color(0x808080)], pas vrai ?!"
+ST0160:239,Unlucky Man,Only one door left...I've been looking for a long time. I have to get at least one. The other four probably didn't have anything great in them. I'm certain of it.,Plus qu'une porte... Je cherche depuis si longtemps. Il m'en faut au moins une. Les quatre autres ne devaient rien cacher d'intéressant. J'en suis certain.
+ST0160:184,Unlucky Man,"Ha ha...all the doors are open. You opened all of them, right? I was right. If only my drilling skills matched yours...","Ha ha... toutes les portes sont ouvertes. C'est vous, n'est-ce pas ? J'avais raison. Si seulement je forais aussi bien que vous..."
+ST0160:197,Hardcore Driller,"I hear a new mission was added to the Mission Mode. The targets are moving this time. Now that's too much, even for me.","Il paraît qu'il y a une nouvelle mission. Cette fois, les cibles bougent. Là, c'est trop, même pour moi."
+ST0160:205,Hardcore Driller,"I've heard that if you clear all the missions, Holgar plans to give that person an awesome reward. Hmmm...he has the most powerful drill. Could he possibly...",On dit que Holgar réserve une récompense géniale à celui qui réussira toutes les missions. Hum... Il a la foreuse la plus puissante. Se pourrait-il que...
+ST0160:236,Hardcore Driller,"Oh, forget what I was saying...after all, it has nothing to do with you.","Oh, oubliez ce que j'ai dit... Après tout, ça ne vous regarde pas."
+ST0160:293,Hollyanna,"Um, Sir, it isn't ready yet...","Euh, Monsieur, ce n'est pas encore prêt..."
+ST0160:312,Holgar,What?! How long is it going to take?,Quoi ?! Il y en a pour combien de temps ?
+ST0160:138,Hollyanna,"A while, Sir. I feel terrible for our customers, but I hope that they will return later.","Un moment, Monsieur. J'en suis navrée pour nos clients, mais j'espère qu'ils reviendront plus tard."
+ST0160:188,Holgar,"Hmm...sorry. You heard her. Come back later, okay?","Hum... désolé. Vous l'avez entendue. Revenez plus tard, d'accord ?"
+ST0160:232,ST0160.<init>,Obtained result of pattern D. This pattern was not anticipated. Please check the source.,Résultat du motif D obtenu. Ce motif n'était pas prévu. Veuillez vérifier la source.
+ST0160:245,ST0160.KickEvent,"Slow rotation
+Normal rotation
+Fast rotation
+Super fast rotation","Rotation lente
+Rotation normale
+Rotation rapide
+Rotation très rapide"
+ST0160:227,ST0160.M1_result,Obtained 5 /[color(0x329bbe)]Card Pack {#82}2/[color(0x808080)]./[waitkey(64)]/[close()],5 /[color(0x329bbe)]Paquets de cartes {#82}2/[color(0x808080)] obtenus./[waitkey(64)]/[close()]
+ST0160:226,ST0160.M1_result,Obtained 5 /[color(0x329bbe)]Card Pack {#82}1/[color(0x808080)]./[waitkey(64)]/[close()],5 /[color(0x329bbe)]Paquets de cartes {#82}1/[color(0x808080)] obtenus./[waitkey(64)]/[close()]
+ST0160:229,ST0160.M1_result,Obtained Speed Stim DX!/[waitkey(64)]/[close()],Stim vitesse DX obtenu !/[waitkey(64)]/[close()]
+ST0160:231,ST0160.M2_result,Obtained Yamato Belt!/[waitkey(64)]/[close()],Ceinture Yamato obtenue !/[waitkey(64)]/[close()]
+ST0160:228,ST0160.M3_result,Obtained Hunter Goggle!/[waitkey(64)]/[close()],Lunettes chasseur obtenues !/[waitkey(64)]/[close()]
+ST0160:230,ST0160.M4_result,Obtained Swimsuit!/[waitkey(64)]/[close()],Maillot de bain obtenu !/[waitkey(64)]/[close()]
+ST0160:317,ST0160.Talk_npc1_2,"Yes
+No","Oui
+Non"
+ST0160:166,ST0160.Talk_npc1_2,"Free Mode
+/[color(0xfa3232)]MISSION 1/[color(0x808080)]
+MISSION 2
+MISSION 3
+MISSION 4","Mode libre
+/[color(0xfa3232)]MISSION 1/[color(0x808080)]
+MISSION 2
+MISSION 3
+MISSION 4"
+ST0160:172,ST0160.Talk_npc1_2,"Free Mode
+MISSION 1
+/[color(0xfa3232)]MISSION 2/[color(0x808080)]
+MISSION 3
+MISSION 4","Mode libre
+MISSION 1
+/[color(0xfa3232)]MISSION 2/[color(0x808080)]
+MISSION 3
+MISSION 4"
+ST0160:175,ST0160.Talk_npc1_2,"Free Mode
+MISSION 1
+MISSION 2
+/[color(0xfa3232)]MISSION 3/[color(0x808080)]
+MISSION 4","Mode libre
+MISSION 1
+MISSION 2
+/[color(0xfa3232)]MISSION 3/[color(0x808080)]
+MISSION 4"
+ST0160:176,ST0160.Talk_npc1_2,"Free Mode
+MISSION 1
+MISSION 2
+MISSION 3
+/[color(0xfa3232)]MISSION 4/[color(0x808080)]","Mode libre
+MISSION 1
+MISSION 2
+MISSION 3
+/[color(0xfa3232)]MISSION 4/[color(0x808080)]"
+ST0160:162,ST0160.Talk_npc1_2,"Free Mode
+/[color(0xfa3232)]MISSION 1/[color(0x808080)]
+/[color(0xfa3232)]MISSION 2/[color(0x808080)]
+MISSION 3
+MISSION 4","Mode libre
+/[color(0xfa3232)]MISSION 1/[color(0x808080)]
+/[color(0xfa3232)]MISSION 2/[color(0x808080)]
+MISSION 3
+MISSION 4"
+ST0160:164,ST0160.Talk_npc1_2,"Free Mode
+/[color(0xfa3232)]MISSION 1/[color(0x808080)]
+MISSION 2
+/[color(0xfa3232)]MISSION 3/[color(0x808080)]
+MISSION 4","Mode libre
+/[color(0xfa3232)]MISSION 1/[color(0x808080)]
+MISSION 2
+/[color(0xfa3232)]MISSION 3/[color(0x808080)]
+MISSION 4"
+ST0160:163,ST0160.Talk_npc1_2,"Free Mode
+/[color(0xfa3232)]MISSION 1/[color(0x808080)]
+MISSION 2
+/[color(0xfa3232)]MISSION 3/[color(0x808080)]
+/[color(0xfa3232)]MISSION 4/[color(0x808080)]","Mode libre
+/[color(0xfa3232)]MISSION 1/[color(0x808080)]
+MISSION 2
+/[color(0xfa3232)]MISSION 3/[color(0x808080)]
+/[color(0xfa3232)]MISSION 4/[color(0x808080)]"
+ST0160:165,ST0160.Talk_npc1_2,"Free Mode
+/[color(0xfa3232)]MISSION 1/[color(0x808080)]
+MISSION 2
+MISSION 3
+/[color(0xfa3232)]MISSION 4/[color(0x808080)]","Mode libre
+/[color(0xfa3232)]MISSION 1/[color(0x808080)]
+MISSION 2
+MISSION 3
+/[color(0xfa3232)]MISSION 4/[color(0x808080)]"
+ST0160:160,ST0160.Talk_npc1_2,"Free Mode
+/[color(0xfa3232)]MISSION 1/[color(0x808080)]
+/[color(0xfa3232)]MISSION 2/[color(0x808080)]
+/[color(0xfa3232)]MISSION 3/[color(0x808080)]
+MISSION 4","Mode libre
+/[color(0xfa3232)]MISSION 1/[color(0x808080)]
+/[color(0xfa3232)]MISSION 2/[color(0x808080)]
+/[color(0xfa3232)]MISSION 3/[color(0x808080)]
+MISSION 4"
+ST0160:161,ST0160.Talk_npc1_2,"Free Mode
+/[color(0xfa3232)]MISSION 1/[color(0x808080)]
+/[color(0xfa3232)]MISSION 2/[color(0x808080)]
+MISSION 3
+/[color(0xfa3232)]MISSION 4/[color(0x808080)]","Mode libre
+/[color(0xfa3232)]MISSION 1/[color(0x808080)]
+/[color(0xfa3232)]MISSION 2/[color(0x808080)]
+MISSION 3
+/[color(0xfa3232)]MISSION 4/[color(0x808080)]"
+ST0160:159,ST0160.Talk_npc1_2,"Free Mode
+/[color(0xfa3232)]MISSION 1/[color(0x808080)]
+/[color(0xfa3232)]MISSION 2/[color(0x808080)]
+/[color(0xfa3232)]MISSION 3/[color(0x808080)]
+/[color(0xfa3232)]MISSION 4/[color(0x808080)]","Mode libre
+/[color(0xfa3232)]MISSION 1/[color(0x808080)]
+/[color(0xfa3232)]MISSION 2/[color(0x808080)]
+/[color(0xfa3232)]MISSION 3/[color(0x808080)]
+/[color(0xfa3232)]MISSION 4/[color(0x808080)]"
+ST0160:170,ST0160.Talk_npc1_2,"Free Mode
+MISSION 1
+/[color(0xfa3232)]MISSION 2/[color(0x808080)]
+/[color(0xfa3232)]MISSION 3/[color(0x808080)]
+MISSION 4","Mode libre
+MISSION 1
+/[color(0xfa3232)]MISSION 2/[color(0x808080)]
+/[color(0xfa3232)]MISSION 3/[color(0x808080)]
+MISSION 4"
+ST0160:171,ST0160.Talk_npc1_2,"Free Mode
+MISSION 1
+/[color(0xfa3232)]MISSION 2/[color(0x808080)]
+MISSION 3
+/[color(0xfa3232)]MISSION 4/[color(0x808080)]","Mode libre
+MISSION 1
+/[color(0xfa3232)]MISSION 2/[color(0x808080)]
+MISSION 3
+/[color(0xfa3232)]MISSION 4/[color(0x808080)]"
+ST0160:169,ST0160.Talk_npc1_2,"Free Mode
+MISSION 1
+/[color(0xfa3232)]MISSION 2/[color(0x808080)]
+/[color(0xfa3232)]MISSION 3/[color(0x808080)]
+/[color(0xfa3232)]MISSION 4/[color(0x808080)]","Mode libre
+MISSION 1
+/[color(0xfa3232)]MISSION 2/[color(0x808080)]
+/[color(0xfa3232)]MISSION 3/[color(0x808080)]
+/[color(0xfa3232)]MISSION 4/[color(0x808080)]"
+ST0160:174,ST0160.Talk_npc1_2,"Free Mode
+MISSION 1
+MISSION 2
+/[color(0xfa3232)]MISSION 3/[color(0x808080)]
+/[color(0xfa3232)]MISSION 4/[color(0x808080)]","Mode libre
+MISSION 1
+MISSION 2
+/[color(0xfa3232)]MISSION 3/[color(0x808080)]
+/[color(0xfa3232)]MISSION 4/[color(0x808080)]"
+ST0160:177,ST0160.Talk_npc1_2,"Free Mode
+MISSION 1
+MISSION 2
+MISSION 3
+MISSION 4","Mode libre
+MISSION 1
+MISSION 2
+MISSION 3
+MISSION 4"
+ST0160:250,ST0160.Talk_npc1_2,"Start game
+Hear instructions
+Forget it","Jouer
+Écouter les instructions
+Laisser tomber"
+ST0160:225,ST0160.Talk_npc1_2,"Normal drill
+Most powerful drill","Foreuse normale
+Foreuse ultime"
+ST0160:168,ST0160.Talk_npc1_2,"Free Mode
+/[color(0xfa3232)]MISSION 1/[color(0x808080)] 
+MISSION 2
+Under Construction
+Under Construction","Mode libre
+/[color(0xfa3232)]MISSION 1/[color(0x808080)] 
+MISSION 2
+En construction
+En construction"
+ST0160:173,ST0160.Talk_npc1_2,"Free Mode
+MISSION 1
+/[color(0xfa3232)]MISSION 2/[color(0x808080)] 
+Under Construction
+Under Construction","Mode libre
+MISSION 1
+/[color(0xfa3232)]MISSION 2/[color(0x808080)] 
+En construction
+En construction"
+ST0160:167,ST0160.Talk_npc1_2,"Free Mode
+/[color(0xfa3232)]MISSION 1/[color(0x808080)] 
+/[color(0xfa3232)]MISSION 2/[color(0x808080)] 
+Under Construction
+Under Construction","Mode libre
+/[color(0xfa3232)]MISSION 1/[color(0x808080)] 
+/[color(0xfa3232)]MISSION 2/[color(0x808080)] 
+En construction
+En construction"
+ST0160:178,ST0160.Talk_npc1_2,"Free Mode
+MISSION 1
+MISSION 2
+Under Construction
+Under Construction","Mode libre
+MISSION 1
+MISSION 2
+En construction
+En construction"
+ST0160:249,ST0160.Talk_npc1_2,"Start game
+Hear explanation
+Forget it","Jouer
+Écouter les explications
+Laisser tomber"
+ST0160:158,ST0160.Talk_npc2_2,"Explain the Driller Game
+Operating the drill
+About the game modes
+About the prizes
+End instructions","Le Jeu du Forage
+Manier la foreuse
+Les modes de jeu
+Les lots
+Fin des explications"

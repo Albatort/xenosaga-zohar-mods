@@ -1,0 +1,9 @@
+id,context,original,text
+8720:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8720:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8720:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8720:116,Jin,[Jin]Shion!<f>,[Jin]Shion !<f>
+8720:118,Shion,[Shion]Jin?<f>,[Shion]Jin ?<f>
+8720:120,Jin,"[Jin]Shion, stand up.<f>","[Jin]Shion, lève-toi.<f>"
+8720:122,Jin,"[Jin]I know you're in pain, but right now,\nwe have to save the girl, we have\nto save you.<f>","[Jin]Je sais que tu souffres, mais là,\non doit sauver la fille, on doit\nte sauver.<f>"
+8720:124,Shion,[Shion]Yeah.<f>,[Shion]Oui.<f>

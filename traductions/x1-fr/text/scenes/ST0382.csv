@@ -1,0 +1,26 @@
+id,context,original,text
+ST0382:271,ST0382.<init>,The airlock is operating in safety mode.,Le sas est en mode de sécurité.
+ST0382:274,Sgt. Swaine,Y-yo...well if it isn't the lady from Vector. I r-really liked this line of work. But looks like...it's over for me...,Y-yo... Tiens voilà la dame de chez Vector. J'ai v-vraiment aimé ce genre boulot. Mais on dirait... que c'est fini pour moi...
+ST0382:229,Sgt. Swaine,"*Cough* Ugh...o-oh, yeah, take this key...the red d-door across from me...there's a storage room only I know about.","Kof kof... o-oh, ouais, prends cette clé... la p-porte rouge en face de moi... il y a une salle de stockage dont je suis le seul à en connaitre l'existence."
+ST0382:254,Sgt. Swaine,I-inside you'll find something I've squirreled away. I don't think...I'm gonna need it where I'm going...so I want you to take it.,A l-l'intérieur tu trouveras quelque chose que j'ai mis de côté. Je ne pense pas... que j'en aurais besoin ou je vais... prends-le.
+ST0382:253,Sgt. Swaine,"I-I liked...being a soldier...Even though...our job is...
+","J-J'ai aimé... être un soldat... même si... notre boulot est...
+"
+ST0382:283,Sgt. Swaine,our job is...to die...,est de... de mourir...
+ST0382:260,ST0382.<init>,"O-oh, you're t-the one we played tag with! L-listen, there's a Connection Gear Plug-in in the A.G.W.S. hangar! You can fire small amounts of destructive agents with
+it using the Connection Gear's transmission function! If we destroy the car in our way, we can escape! C-can you get it for me?! I-if you don't hurry, they'll come! I-I'll hold them off here!","O-oh, vous êtes c-celle avec qui on a joué à chat ! É-écoutez, il y a un Plug-in pour PDA dans le hangar des A.G.W.S. ! Il envoie de petites charges destructrices par la fonction de transmission du PDA ! En détruisant le véhicule qui nous bloque, on pourra s'enfuir ! V-vous pouvez aller me le chercher ?! V-vite, ou ils vont arriver ! J-je les retiens ici !"
+ST0382:247,ST0382.<init>,H-hurry! I'll secure your retreat...,V-Vite ! Je surveillerai vos arrières...
+ST0382:248,ST0382.<init>,He's dead.,Il est mort.
+ST0382:265,Shion,S-Sergeant! Sergeant Swaine!,S-Sergent ! Sergent Swaine !
+ST0382:267,Shion,"Sergeant! Hang in there, Sir! Sergeant Swaine!","Sergent ! Tenez bon, Monsieur ! Sergent Swaine !"
+ST0382:268,Shion,Sergeant...Sergeant Swaine...,Sergent... Sergent Swaine...
+ST0382:251,Shion,"I don't know what might happen, so I better leave it alone.","Je ne sais pas ce qui pourrait arriver, mieux vaut ne pas y toucher."
+ST0382:255,Shion,"If I charge straight in, I will definitely die...","Si je fonce droit dedans, je vais mourir, c'est sûr..."
+ST0382:257,Shion,Isn't there another way...?,N'y a-t-il pas un autre moyen... ?
+ST0382:245,ST0382.<init>,Discovered Segment Address No. 7.,Vous avez découvert l'Adresse Fragmentaire No. 7.
+ST0382:258,ST0382.<init>,It is marked as Segment Address No. 7.,Il est inscrit Adresse Fragmentaire No. 7.
+ST0382:266,ST0382.<init>,"Segment Address No. 7, decoding complete.","Adresse Fragmentaire No. 7, décodage effectué."
+ST0382:264,ST0382.<init>,Press the switch?,Appuyer sur le bouton ?
+ST0382:275,ST0382.KickEvent,"Yes
+No","Oui
+Non"

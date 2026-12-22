@@ -1,0 +1,15 @@
+id,context,original,text
+9200:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9200:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9200:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9200:112,Miyuki,"[Miyuki]Oh, just a sec you two.","[Miyuki]Oh, une seconde vous deux."
+9200:113,Miyuki,"[Miyuki]I forgot to tell you, but in order to\nsuccessfully carry out this mission...<f>",[Miyuki]J'allais oublier.\nPour que cette mission soit un succès...<f>
+9200:114,Miyuki,[Miyuki]I made a note of the information you\nshould know ahead of time. Please\naccess the database.<f>,[Miyuki]J'ai archivé les informations importantes à connaître\nd'avance dans la Base De Données (BDD).<f>
+9200:115,Miyuki,[Miyuki]The database is located here.,[Miyuki]La Base De Données (BDD) est accessible\ndepuis le menu.
+9200:116,Miyuki,[Miyuki]New information is automatically added\nto the database. You should check it\nout frequently.,[Miyuki]Les nouvelles informations y seront ajoutées\nautomatiquement. Il vaut mieux la consulter\nrégulièrement.
+9200:117,Shion,[Shion]Not bad. You actually came prepared.,[Shion]Pas mal. C'est du bon boulot.
+9200:118,Miyuki,[Miyuki]I know!<f>,[Miyuki]Merci !<f>
+9200:119,Miyuki,"[Miyuki]Actually, I wanted to add a lot\nmore data files to it.<f>","[Miyuki]En fait, je voulais y ajouter beaucoup plus de choses.<f>"
+9200:120,Miyuki,"[Miyuki]But I didn't think even you could\nprocess all of them, so I stopped.<f>",[Miyuki]Mais je me suis dit que vous ne pourriez pas\ntout lire alors j'ai arrêté.<f>
+9200:121,Miyuki,"[Miyuki]I'll send the rest to you after this mission\nis over. There're quite a few, so I'll \nsend them in chunks.","[Miyuki]Je vous enverrai le reste après la mission,\nau fur et à mesure, car il y en a un bon paquet."
+9200:122,Canaan,[Canaan]...Let's go.,[Canaan]Allons-y...

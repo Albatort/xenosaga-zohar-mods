@@ -1,0 +1,7 @@
+id,context,original,text
+8390:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8390:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8390:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8390:113,Shion,[Shion]Where am I?<f>,[Shion]Où suis-je ?<f>
+8390:115,Shion,"[Shion]We went into the hypersphere to\nrescue the Elsa, and then T-elos\nand KOS-MOS--!<f>","[Shion]Nous sommes entrés dans\nl'hypersphère pour secourir l'Elsa,\npuis T-elos et KOS-MOS... !<f>"
+8390:117,Shion,[Shion]KOS-MOS! Where is everyone?!<f>,[Shion]KOS-MOS !\nOù sont les autres ?<f>

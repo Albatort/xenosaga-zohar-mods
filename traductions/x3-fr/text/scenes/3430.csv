@@ -1,0 +1,9 @@
+id,context,original,text
+3430:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3430:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3430:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3430:136,"talk.Msg, talk window",Security level B access\nprivileges confirmed .,Accès au niveau de sécurité B validé.
+3430:137,Central Elevator 2,[Central Elevator 2]Move?<f>,[Ascenseur Central 2]Appuyer ?<f>
+3430:139,"talk.Msg, talk window",Unable to confirm security level B\naccess privileges.,Accès au niveau de sécurité B refusé.
+3430:140,KOS-MOS,"[KOS-MOS]According to past data, we can head to the\nisolated research ward where the Vessels of\nAnima are located by using this elevator.<f>","[KOS-MOS]D'après mes données, nous devons prendre cet\nascenseur pour aller au service de recherche\noù sont les Réceptacles d'Anima.<f>"
+3430:141,KOS-MOS,[KOS-MOS]There are no alternative paths to the research\nward from this area.,[KOS-MOS]Il n'y a pas d'autre accès vers le service de\nrecherche depuis notre position.

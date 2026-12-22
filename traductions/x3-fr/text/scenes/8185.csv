@@ -1,0 +1,48 @@
+id,context,original,text
+8185:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8185:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8185:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8185:114,Doctus,"[Doctus]So, this is the footage from the\nT-weapon demonstration?<f>",[Doctus]Alors voici la démonstration\nde l'arme-T ?<f>
+8185:116,Doctus,[Doctus]You've got guts recording secret\ngovernment information right\nout in the open.<f>,[Doctus]Tu as un sacré culot pour\nenregistrer des informations\nconfidentielles du gouvernement\nà la vue de tout le monde.<f>
+8185:118,Doctus,[Doctus]I bet you could earn a pretty\npenny if you became a GNN\nreporter.<f>,[Doctus]Je parie que tu gagnerais gros à\ndevenir journaliste chez GNN.<f>
+8185:120,Shion,[Shion]Stop joking and take a look at it.<f>,[Shion]Arrête de plaisanter et\nregarde ça.<f>
+8185:122,Shion,[Shion]Do you think you can extract\nany data from this footage?<f>,[Shion]Tu penses pouvoir tirer quelque\nchose de cette vidéo ?<f>
+8185:124,Doctus,[Doctus]Not right away. I'll need some\ntime.<f>,[Doctus]Pas dans l'immédiat.\nLaisse-moi un peu de temps.<f>
+8185:126,Shion,[Shion]Please try. This T-weapon and an\nunknown developer are the core\nof the government's project.<f>,"[Shion]Oui, vas-y. Cette arme-T et un\ndéveloppeur inconnu sont au cœur\ndu projet.<f>"
+8185:128,Shion,[Shion]I'm sure we can find all sorts\nof things once we start poking\naround.<f>,[Shion]Je suis sûre qu'on peut trouver\nquelque chose si on fouille\nun peu.<f>
+8185:130,Doctus,"[Doctus]So, you think Vector is involved in\nthis as well?<f>",[Doctus]Tu penses que Vector en fait\npartie ?<f>
+8185:132,Doctus,"[Doctus]But they canceled KOS-MOS's\ndevelopment, right? Aren't they\nbeing a little roundabout?<f>","[Doctus]Pourtant ils ont annulé le\ndéveloppement de KOS-MOS, non ?\nIls ne tourneraient pas un peu\nen rond ?<f>"
+8185:134,Shion,"[Shion]True. But the way T-elos looks,\nI can't believe Vector isn't\ninvolved.<f>","[Shion]C'est vrai. Mais avec l'allure\nde T-elos, Vector est surement\nimpliqué.<f>"
+8185:136,Shion,[Shion]Something we know nothing\nabout is happening quickly.<f>,[Shion]Quelque chose se trame.<f>
+8185:138,Doctus,"[Doctus]All right. Leave it to us. Also, there\nwas something interesting in the\ndata from the other day.<f>",[Doctus]Bien. Laisse-nous faire. On a\naussi trouvé une chose intéressante\ndans les données de l'autre jour.<f>
+8185:140,Shion,[Shion]Is it information about my\nfather?<f>,[Shion]A propos de mon père ?<f>
+8185:142,Doctus,"[Doctus]No, we haven't found that yet.<f>","[Doctus]Non, nous n'avons encore rien\ntrouvé sur lui.<f>"
+8185:144,Doctus,[Doctus]But we did find a keyword:\nCanaan.<f>,[Doctus]Mais nous avons trouvé\nun mot-clé : Canaan.<f>
+8185:146,Shion,"[Shion]Canaan?\nYou mean, that Canaan?<f>",[Shion]Canaan ?\nNotre Canaan ?<f>
+8185:148,Doctus,"[Doctus]No, not the Realian.<f>","[Doctus]Non, pas le Realian.<f>"
+8185:150,Doctus,[Doctus]We think it's a name of some\nprogram or system used for\nobservation or investigation.<f>,[Doctus]Nous pensons que c'est le nom\nd'une sorte de programme ou de\nsystème de surveillance.<f>
+8185:154,Doctus,"[Doctus]We don't have the details on its\nobjective, but one thing is clear,<f>","[Doctus]Nous n'avons pas de détail sur\nson objectif, mais une chose\nest sûre,<f>"
+8185:156,Doctus,"[Doctus]Vector has been using this\n""Canaan"" for over one hundred\nyears to search something.<f>","[Doctus]Vector utilise ce ""Canaan"" depuis\nplus d'un siècle pour chercher\nquelque chose.<f>"
+8185:158,Shion,[Shion]Can you find out some more\nabout it?<f>,[Shion]Vous pourriez creuser\nun peu plus ?<f>
+8185:160,Doctus,"[Doctus]We can, but it'll cost extra.<f>","[Doctus]Nous pouvons, mais ça ne sera\npas gratuit.<f>"
+8185:162,Shion,[Shion]What? You're going to charge\nfor it?!<f>,[Shion]Quoi ? Tu vas me le facturer ?!<f>
+8185:164,Doctus,"[Doctus]Just kidding. It may have something\nto do with that Realian, so it's on\nthe house.<f>","[Doctus]Je plaisante. Ca pourrait avoir\nun lien avec le Realian, alors\nça sera offert par la maison.<f>"
+8185:166,Shion,[Shion]Huh!?<f>,[Shion]Hein ?<f>
+8185:168,Shion,[Shion]Nephilim. What is it?<f>,[Shion]Nephilim. Qu'y a-t-il ?<f>
+8185:170,Nephilim,[Nephilim]Trying to protect someone does\nnot always lead to happiness.<f>,[Nephilim]Tenter de protéger quelqu'un\nne mène pas toujours au bonheur.<f>
+8185:172,Shion,[Shion]What?<f>,[Shion]Quoi ?<f>
+8185:174,Nephilim,"[Nephilim]Grimoire, only wanted to find\nme.<f>",[Nephilim]Grimoire ne voulait\nque me retrouver.<f>
+8185:176,Nephilim,[Nephilim]But that made a great many\npeople suffer.<f>,[Nephilim]Mais il a fait souffrir\nbeaucoup de gens.<f>
+8185:178,Nephilim,"[Nephilim]With him gone, the Gnosis\nphenomenon should have \nstopped expanding. But it didn't.<f>","[Nephilim]Lorsqu'il est mort, le phénomène\nGnosis aurait dû s'estomper.\nMais ça n'a pas était le cas.<f>"
+8185:180,Nephilim,"[Nephilim]Shion, the Gnosis phenomenon\nhappening now is not caused by\nLemegeton.<f>","[Nephilim]Shion, le phénomène Gnosis qui\nse produit maintenant n'est pas\ndû à Lemegeton.<f>"
+8185:182,Nephilim,[Nephilim]A certain being is leading this\nuniverse to destruction.<f>,[Nephilim]Quelqu'un conduit cet univers\nvers sa destruction.<f>
+8185:184,Shion,[Shion]Destroy the universe? Who would\ndo that?<f>,[Shion]La destruction de l'univers ?\nQui pourrait faire ça ?<f>
+8185:186,Nephilim,[Nephilim]A sad individual who continues\nto exist for his own atonement.<f>,[Nephilim]Une personne déprimée qui continue\nd'exister pour son salut.<f>
+8185:188,Nephilim,"[Nephilim]He hopes for happiness of the\none important to him, but that\nwill bring suffering to many.<f>","[Nephilim]Il aspire au bonheur de celle\nqui lui est chère, mais beaucoup\nvont en souffrir.<f>"
+8185:190,Shion,[Shion]Atonement? Important to him?<f>,[Shion]Son salut ?\nQuelqu'un qui lui est chère ?<f>
+8185:192,Nephilim,"[Nephilim]Yes, for that person who is\nimportant to him,<f>","[Nephilim]Oui, pour cette personne,<f>"
+8185:194,Nephilim,[Nephilim]he feels it is acceptable to throw\naway this world.<f>,[Nephilim]il est prêt à sacrifier ce monde.<f>
+8185:196,Nephilim,[Nephilim]Shion. The only one who knows\nwhere we are headed is\nKOS-MOS.<f>,"[Nephilim]Shion, KOS-MOS est la seule à\nsavoir ce que nous devons faire.<f>"
+8185:198,Nephilim,"[Nephilim]The only one who can open\nKOS-MOS's heart is you. So,\nplease--<f>","[Nephilim]Et toi, tu es la seule à pouvoir\nouvrir le cœur de KOS-MOS.\nAlors, s'il te plait...<f>"
+8185:200,Shion,[Shion]Wait.<f>,[Shion]Attends.<f>
+8185:204,Shion,[Shion]KOS-MOS's heart.<f>,[Shion]le cœur de KOS-MOS.<f>

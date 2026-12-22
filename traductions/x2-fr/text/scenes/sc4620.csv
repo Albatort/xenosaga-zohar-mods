@@ -1,0 +1,8 @@
+id,context,original,text
+sc4620:1,talk.smsg,11Å¸ÇàÂºー·\n表示中,test
+sc4620:2,talk.smsg,{jis}12の人です,test
+sc4620:3,talk.msgDtl,Push the button?,Appuyer sur le bouton ?
+sc4620:4,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc4620:5,talk.msgDtl,There is a button with instructions.,Il y a un bouton avec des instructions.
+sc4620:6,talk.menuAddItem,Read the instructions.\nReset the water level.\nDon't do anything.,Lire les instructions.\nChanger le niveau de l'eau.\nNe rien faire.
+sc4620:7,【Water Level Adjustment Room】,"[【Water Level Adjustment Room】]In order to proceed to the next area, please adjust the water level to 0.\nWarning: If the water level exceeds 4 (-4) it will return to its default level of 3 (-3).","[【Salle de modification du niveau de l'eau 】]Pour accéder à la zone suivante, réglez le niveau de l'eau à 0.\nAvertissement : Si le niveau de l'eau excède 4 (-4) il retournera à son niveau par défaut de 3 (-3)."

@@ -1,0 +1,18 @@
+id,context,original,text
+ST0630:88,Shion,This is Hangar 2.,Voici le Hangar 2.
+ST0630:90,MOMO,Umm...it got scratched up all over the place during that fight. Do you think it will be okay?,Hum... Il a été endommagé de partout pendant le combat. Penses-tu que ca va tenir le coup ?
+ST0630:84,Shion,"It's fine, don't worry.","Ca va aller, ne t'en fais pas."
+ST0630:81,Shion,"Hangars are usually built to be durable. Besides, I have a feeling that there's more to this place than what we see.","Les hangars sont construits pour durer. D'ailleurs, j'ai l'impression que cet endroit cache quelque chose."
+ST0630:92,MOMO,What do you mean?,Que veux-tu dire ?
+ST0630:80,Shion,Did you notice that the floor of the catapult deck is made of induction panels?,As-tu remarqué que le sol du pont de catapultage est fabriqué avec des panneaux d'induction ?
+ST0630:89,Shion,"This room is structurally next to it, right? It's built like some sort of an accelerator room too.","Et cette salle est juste à côté, non ? Elle a été construite comme une sorte de salle d'accélération."
+ST0630:76,MOMO,Accelerator room?,Une salle d'accélération ?
+ST0630:91,Shion,"Well, it'd be quickest if we asked the Captain. But he probably won't tell us since it looks like black market parts were used.",Ca irait plus vite de demander au Capitaine mais il ne dirait probablement rien car ce doit être des pièces provenant du marché noir.
+ST0630:93,Ziggy,What is it?,Qu'y a-t-il ?
+ST0630:79,Shion,Commander Cherenkov has gone missing. Will you help me look for him?,Le Commandant Cherenkov a disparu. Veux-tu m'aider à le chercher ?
+ST0630:87,Ziggy,The Commander should be okay. I do not think you need to worry so much.,Le Commandant doit aller bien. Je ne crois pas qu'il faille vous inquiéter autant.
+ST0630:78,Shion,But there is a chance something did happen. I would feel more secure if you were here.,Mais il lui est peut-être arrivé quelque chose. Je serais plus rassurée si tu étais là.
+ST0630:77,Ziggy,"All right.
+",D'accord.
+ST0630:82,Ziggy,I'll help you look for him. We cannot have him delaying our departure.,Je vous aiderai à le chercher. Il ne doit pas retarder notre départ.
+ST0630:83,ST0630.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"

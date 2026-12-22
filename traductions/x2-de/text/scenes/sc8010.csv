@@ -1,0 +1,8 @@
+id,context,original,text
+sc8010:9,cfe.setMes,"Gaignun, we're headed for 2089.\nTell Helmer to send backup!","Gaignun, wir fliegen nach 2089. Helmer soll \nVerstärkung schicken!"
+sc8010:11,cfe.setMes,Sorry. What's your heading?,Tut mir Leid. Wo wollt ihr hin?
+sc8010:13,cfe.setMes,Got it!,Verstanden!
+sc8010:14,cfe.setMes,Strange...What was I just doing?,Seltsam ... Was habe ich eben gemacht?
+sc8010:15,cfe.setMes,Understood. I've already dispatched someone.\nI'll have him head to that point immediately.,Verstanden. Es ist schon jemand unterwegs. Er \nwird sofort zu diesen Koordinaten kommen.
+sc8010:16,cfe.setMes,Damn.,Verdammt.
+sc8010:17,cfe.setMes,It's not even safe on land anymore.,Wir können nicht mal mehr sicher landen.

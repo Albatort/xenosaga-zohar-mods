@@ -1,0 +1,99 @@
+id,context,original,text
+sc4070:3,King,"[King]Under these circumstances, dear, I don't care if the doctor is witty or not! I don't care if he's a veterinarian or not! Just please, please, please bring the best doctor there is to come see my Josephine!","[King]Unter diesen Umständen ist es mir völlig egal, ob der Arzt schlau ist oder nicht! Es ist mir egal, ob er Tierarzt ist oder nicht! Bitte, bitte, bitte, bringt mir einfach den besten Arzt, den ihr findet, der sich meine Josephine ansehen soll!"
+sc4070:4,King,[King]I've heard there's a famous nanotreatment doctor on Second Miltia!,"[King]Ich habe gehört, dass es einen berühmten Nanobehandlungsarzt auf Zweit-Miltia geben soll!"
+sc4070:5,King,[King]Oh! It was all just a false pregnancy! That poor pussycat must want little kittens of his own!,[King]Oh! Es war also keine richtige Schwangerschaft! Das arme Kätzchen will einfach nur eigenen Nachwuchs bekommen!
+sc4070:6,King,"[King]He's really a boy cat, you know! My poor, little fuzzy darling must be suffering terribly because his dream can't come true. I'm sure that's what got to him! He's very delicate, just like me!","[King]Wisst ihr, er ist eigentlich ein Kater! Mein armer, kleiner, felliger Schatz muss schrecklich leiden, da sich sein Traum nicht erfüllen kann. Das macht ihm bestimmt zu schaffen! Er ist sehr empfindlich, genau wie ich!"
+sc4070:7,King,"[King]Oh! Listen to this! Josephine is a boy cat, but he gave birth to the cutest little kitties!","[King]Oh! Hört euch das an! Josephine ist ein Kater, aber er hat ein paar süße kleine Kätzchen zur Welt gebracht!"
+sc4070:8,King,[King]It wasn't a false pregnancy after all! He was really pregnant! Teehee! ♪,[King]Es war also doch gar keine falsche Schwangerschaft! Er war wirklich schwanger! Tada!! ♪
+sc4070:10,King,[King]...\nOh! Where did my cute kitty-witties go?!,[King]...\nOh! Wo sind denn meine süßen Kätzchen hin?!
+sc4070:11,Riggs,"[Riggs]Ah, Little Master! If you find any good junk parts again, send them my way! There always seem to be unbelievable treasures hidden in the junk you bring!","[Riggs]Ah, Kleiner Meister! Wenn du mal wieder ein paar nette Teile findest, schick sie zu mir! In dem Müll, den du mir bringst, verbergen sich stets einige unglaubliche Schätze!"
+sc4070:12,Riggs,"[Riggs]By the way, what is good junk, anyway?",[Riggs]Was ist überhaupt guter Müll?
+sc4070:13,Riggs,"[Riggs]Hmm? Hey, what's a girl doing in a place like this? Oh, I got it! Do you want me to fix a broken doll or something?","[Riggs]Hmm? Was macht denn ein Mädchen an einem Ort wie diesem? Oh, verstehe! Soll ich dir eine kaputte Puppe reparieren oder etwas ähnliches?"
+sc4070:14,Riggs,"[Riggs]If anything breaks, just let me know! We've got a good group of repair pros in here!","[Riggs]Sag mir Bescheid, falls etwas kaputt geht! Wir haben wir ein paar Profis, die alles reparieren können!"
+sc4070:15,Riggs,"[Riggs]There was this music box in the junk Little Master brought me the other day! There was just something about it. So I fixed it up, and now it sounds great!","[Riggs]Neulich hat mir der Kleine Meister eine Spieluhr aus dem Müll mitgebracht! Die war schon was ganz besonderes, daher habe ich sie repariert und jetzt klingt sie wieder wie neu!"
+sc4070:16,Riggs,"[Riggs]That music box I repaired plays a wonderful melody! If you like, I'll give it to you!","[Riggs]Diese Spieluhr, die ich repariert habe, spielt eine wunderschöne Melodie! Wenn ihr sie haben wollt, dann gebe ich sie euch!"
+sc4070:17,Riggs,"[Riggs]What's that? You want that music box I was talking about before? You've got great timing! I was just thinking of giving it to someone! Here you go! This is what you wanted, right?","[Riggs]Wie bitte? Ihr möchtet die Spieluhr, von der ich vorhin gesprochen habe? Ihr kommt zur richtigen Zeit, ich hatte gerade überlegt, sie jemand anderem zu geben! Hier, bitte sehr! Die wolltest ihr doch haben, nicht wahr?"
+sc4070:18,talk.msgDtl,You obtained a Music Box!,Du hast eine Spielbox erhalten!
+sc4070:19,Riggs,"[Riggs]I went to the trouble of fixing it, so make sure a lot of people get to hear it!","[Riggs]Ich habe mir die Mühe gemacht, sie zu reparieren, also sorgt dafür, dass sie sich auch jemand anhört!"
+sc4070:20,Riggs,[Riggs]Did that music box I gave you come in handy?,"[Riggs]War euch die Spieluhr, die ich euch gegeben habe, von Nutzen?"
+sc4070:21,Riggs,[Riggs]Fixing junk is my hobby! That music box was a piece of cake!,"[Riggs]Es ist mein Hobby, Dinge zu reparieren! Diese Spieluhr war ein Kinderspiel!"
+sc4070:22,Clive,"[Clive]Oh, hi, Little Master. Man, I just don't know what to do about the boss' obsession with cats!","[Clive]Oh, hi Kleiner Meister. Mann, ich weiß einfach nicht, was ich unternehmen soll, der Boss ist so besessen von Katzen!"
+sc4070:23,Clive,"[Clive]Even when we go to a bar, he makes sure he finds a seat for his cat before getting seats for us!","[Clive]Wenn wir in eine Bar gehen, sucht er zuerst einen Platz für seine Katze, bevor er uns einen besorgt!"
+sc4070:24,Clive,"[Clive]Little lady, if you start to think of yourself as invincible just because you're cute, you're gonna get burned!","[Clive]Kleine Dame, wenn du dich für unbesiegbar hältst, nur weil du hübsch bist, dann wirst du damit noch gewaltig auf die Nase fallen!"
+sc4070:25,Clive,[Clive]A kid from around here started messing with the boss' cat the other day and whoa! He didn't go easy on that kid at all!,"[Clive]Ein Kind von hier hat neulich die Katze des Bosses geärgert, da war aber was los! Das Kind musste sich aber einiges anhören!"
+sc4070:26,Clive,[Clive]I thought I was used to the boss' announcements...,"[Clive]Ich dachte, ich wäre die Ankündigungen des Bosses gewohnt ..."
+sc4070:27,Clive,[Clive]...but I was really surprised by what he said the other day! He said he wants to get another cat!,"[Clive] ... aber ich war wirklich überrascht von dem, was er neulich verkündet hat! Er sagte, dass er noch eine Katze will!"
+sc4070:28,Clive,[Clive]You haven't found any owners for the kittens yet. Good luck!,[Clive]Ihr habt noch keine neuen Besitzer für die kleinen Katzen gefunden. Viel Glück!
+sc4070:29,Clive,[Clive]There're four kittens left! Hang in there!,[Clive]Es sind noch vier Kätzchen übrig. Gebt euch Mühe!
+sc4070:30,Clive,[Clive]There're three kittens left! Hang in there!,[Clive]Es sind noch drei Kätzchen übrig. Gebt euch Mühe!
+sc4070:31,Clive,[Clive]There're two kittens left! Hang in there!,[Clive]Es sind noch zwei Kätzchen übrig. Gebt euch Mühe!
+sc4070:32,Clive,[Clive]There's one kitten left! Hang in there!,[Clive]Es ist noch ein Kätzchen übrig. Gebt euch Mühe!
+sc4070:33,Clive,"[Clive]It probably would have been best to take care of those kittens at our place, just like the boss said, but...well, we'll go see them from time to time!","[Clive]Es wäre vielleicht besser, wenn ihr die Kätzchen mitnehmt, wie es der Boss gesagt hat, aber ... wir müssen sie von Zeit zu Zeit mal sehen!"
+sc4070:34,Clive,"[Clive]By the way, how's the boss? Is he lonely because the kittens are gone? What? I should ask him myself? I can't talk to him after what happened!","[Clive]Wie geht es übrigens dem Boss? Ist er einsam, weil alle Kätzchen fort sind? Was? Ich soll ihn selber fragen? Nach allem, was passiert ist, kann ich nicht mehr mit ihm reden!"
+sc4070:35,Clive,[Clive]I thought I was used to the boss' announcements...,"[Clive]Ich dachte, ich wäre die Ankündigungen des Bosses gewohnt ..."
+sc4070:36,Clive,[Clive]...but I was really surprised by what he said the other day! He said he wants to get another cat!,"[Clive] ... aber ich war wirklich überrascht von dem, was er neulich verkündet hat! Er sagte, dass er noch eine Katze will!"
+sc4070:37,Josephine,[Josephine]Meow. (My tummy hurts.),[Josephine]Miau. (Mein Bauch tut weh.)
+sc4070:38,Josephine,[Josephine]Meow. (My tummy feels weird.),[Josephine]Miau. (Mein Bauch fühlt sich komisch an.)
+sc4070:39,Josephine,[Josephine]Meow. (My tummy got better!),[Josephine]Miau. (Meinem Bauch geht es besser!)
+sc4070:40,Josephine,[Josephine]Meow. (I brought friends!),[Josephine]Miau. (Ich habe Freunde mitgebracht!)
+sc4070:41,Hirad,[Hirad]Hmm. Josephine is suffering from a stomachache of unknown cause.,[Hirad]Hmm. Josephine hat Bauchschmerzen und keiner weiß warum.
+sc4070:42,Hirad,[Hirad]It looks like King misunderstood what's wrong with Josephine.,"[Hirad]Anscheinend war King nicht ganz klar, was mit Josephine nicht stimmt."
+sc4070:43,Rockwell,"[Rockwell]No sir, I haven't done anything! I just...huh? Oh, you're not King! You startled me! Man! I snuck in here without knowing it was actually King's hideout! Did you wander in here by accident, too? I know a secret passage. Want me to tell you about it?","[Rockwell]Nein Sir, ich habe nichts gemacht! Ich habe nur ... hä, ist ja gar nicht King! Ihr habt mich erschreckt! Mann! Ich habe mich hier eingeschlichen, ohne zu wissen, dass es Kings Versteck ist! Seid ihr auch nur zufällig hier? Ich kenne einen Geheimgang. soll ich euch davon erzählen?"
+sc4070:44,talk.menuAddItem,Please tell me.\nMaybe next time.,Bitte erzähl uns davon.\nVielleicht beim nächsten Mal.
+sc4070:45,Rockwell,[Rockwell]Okay! Leave it to me!,[Rockwell]O. K.! Überlasst das nur mir!
+sc4070:46,Rockwell,"[Rockwell]Oh? Well, do what you like!",[Rockwell]Oh? Wie ihr wollt!
+sc4070:47,Ollie,[Ollie]Meow meow.,[Ollie]Miau miau.
+sc4070:48,talk.smsg,He's quiet and refined.,Er ist ruhig und brav.
+sc4070:49,talk.smsg,He's quiet and refined. Would you like to search for an owner for Ollie?,Er ist ruhig und brav. Möchtest du für Ollie einen Besitzer suchen?
+sc4070:50,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc4070:51,talk.msgDtl,Beginning the search for Ollie's new owner.,Beginn der Suche nach Ollies neuem Besitzer.
+sc4070:52,talk.smsg,Canceling the search for Ollie's new owner.,Abbruch der Suche nach Ollies neuem Besitzer.
+sc4070:53,Newt,[Newt]Meow meow meow meow. ♪,[Newt]Miau miau miau miau. ♪
+sc4070:54,talk.smsg,He seems to be sentimental and timid.,Er scheint sentimental und scheu zu sein.
+sc4070:55,talk.smsg,He seems to be sentimental and timid. Would you like to search for an owner for Newt?,Er scheint sentimental und scheu zu sein. Möchtest du für Newt einen neuen Besitzer suchen?
+sc4070:56,talk.msgDtl,Beginning the search for Newt's new owner.,Beginn der Suche nach Newts neuem Besitzer.
+sc4070:57,talk.smsg,Canceling the search for Newt's new owner.,Abbruch der Suche nach Newts neuem Besitzer.
+sc4070:58,Rebour,[Rebour]*Purr* *Purr* *Purr*,[Rebour]*Schnurr* *Schnurr* *Schnurr*
+sc4070:59,talk.smsg,He's a rough tomcat.,Das ist ein wilder Kater.
+sc4070:60,talk.smsg,He's a rough tomcat. Would you like to search for an owner for Rebour?,Das ist ein wilder Kater. Möchtest du für Rebour einen neuen Besitzer suchen?
+sc4070:61,talk.msgDtl,Beginning the search for Rebour's new owner.,Beginn der Suche nach Rebours neuem Besitzer.
+sc4070:62,talk.smsg,Canceling the search for Rebour's new owner.,Abbruch der Suche nach Rebours neuem Besitzer.
+sc4070:63,Walker,[Walker]Mew! Meow meow!,[Walker]Miau! Miau miau!
+sc4070:64,talk.smsg,He's cuddly and friendly.,Er ist verschmust und freundlich.
+sc4070:65,talk.smsg,He's cuddly and friendly. Would you like to search for an owner for Walker?,Er ist verschmust und freundlich. Möchtest du für Walker einen neuen Besitzer suchen?
+sc4070:66,talk.msgDtl,Beginning the search for Walker's new owner.,Beginn der Suche nach Walkers neuem Besitzer.
+sc4070:67,talk.smsg,Canceling the search for Walker's new owner.,Abbruch der Suche nach Walkers neuem Besitzer.
+sc4070:68,Loop,[Loop]Mew mew meow!,[Loop]Miau miau miau!
+sc4070:69,talk.smsg,That's one hip cat.,Das ist eine coole Katze!
+sc4070:70,talk.smsg,That's one hip cat. Would you like to search for an owner for Loop?,Das ist eine coole Katze! Möchtest du für Loop einen neuen Besitzer suchen?
+sc4070:71,talk.msgDtl,Beginning the search for Loop's new owner.,Beginn der Suche nach Loops neuem Besitzer.
+sc4070:72,talk.smsg,Canceling the search for Loop's new owner.,Abbruch der Suche nach Loops neuem Besitzer.
+sc4070:73,King,"[King]Oh, my, it's incredible how news travels! You've come here because you're worried about Josephine's condition, too, right dear? What? That's not why you're here?\n...\n...\n...\nSo, you bastards are just here to goof around then?! Is that it?! Huh?!\n...\n...\n...\nWhat? That's not it either?\n...\n...\n...\nThen you really are worried about Josephine, aren't you? Yes, my cutesy-wootsy fuzzy-wuzzy kitty cat Josephine has been feeling down in the dumps lately. I think he's caught a little cold! I'd really like to have a witty doctor take a look at him (A witty doctor? Okay...) but there aren't any veterinarians on the Foundation! And so, I have a favor to ask you dear. Could you please find a doctor somewhere and bring him here to see my precious Josephine? Pretty please with sugar on top?","[King]Oh wow, erstaunlich wie schnell sich Neuigkeiten verbreiten! Ihr seid gekommen, weil ihr euch um Josephine Sorgen macht, nicht wahr? Was? Deswegen seid ihr gar nicht hier?\n...\n...\n...\nAlso seid ihr nur hier, um Ärger zu machen?! Ist es das?! Hä?!\n...\n...\n...\nWas? Das ist es auch nicht?\n...\n...\n...\nDann macht ihr euch wirklich Sorgen um Josephine, nicht wahr? Ja, meine hübsche, kleine, knuddelige Katze Josephine fühlt sich in letzter Zeit nicht so gut. Ich glaube, sie hat sich ein wenig erkältet! Mir wäre es lieb, wenn sie sich mal ein guter Arzt ansehen würde (Ein guter Arzt? O. K. ...), aber es gibt kaum noch Tierärzte in der Stiftung! Und darum möchte ich euch um einen Gefallen bitten. Könntet ihr bitte irgendwo einen Arzt suchen und ihn hierher zu meiner geliebten Josephine bringen? Bitte, bitte, bitte?"
+sc4070:74,King,"[King]Really?! Oh, you're such a doll! ♪ *Kiss*","[King]Wirklich?! Oh, ihr seid so lieb! ♪ *Küsschen*"
+sc4070:76,King,"[King]I don't know if he's a veterinarian or not, but I heard there's a doctor who gives fabulous nanotreatments on Second Miltia! You might want to go check him out!","[King]Ich weiß nicht, ob er wirklich Tierarzt ist, aber ich habe gehört, dass es auf Zweit-Miltia einen Arzt geben soll, der hervorragende Nanobehandlungen macht! Vielleicht sucht ihr den mal auf!"
+sc4070:77,King,[King]You little punk! Come here! I'm gonna rip your head off and...,[King]Ihr kleinen Scheißer! Kommt her und ich reiße euch den Kopf ab und ...
+sc4070:78,King,"[King]Oh! You really brought a great doctor! ♪ Did you hear what was wrong with Josephine? It turns out *whisper* he was actually suffering from a false pregnancy! *whisper* Teehee, oh please!","[King]Oh! Ihr habt wirklich einen Arzt geholt! ♪ Habt ihr gehört, was mit Josephine nicht stimmt? Es hat sich herausgestellt *flüster*, dass er tatsächlich geglaubt hat, schwanger zu sein! *flüster* He he he, oh, bitte!"
+sc4070:80,King,"[King]Oh, my, I've been so happy and sad and all, I've forgotten to give you dears a reward. Please take this!","[King]Oje, ich war so froh und so traurig und alles, dass ich völlig vergessen habe, euch eine Belohnung zu geben. Bitte nehmt das!"
+sc4070:81,talk.msgDtl,You obtained Revive DX x2!,Du hast Wiederbeleben DX x2 erhalten!
+sc4070:82,King,"[King]You saved little Josephine's life! That means the same thing as saving my own life! If you're ever in trouble, sweetie, you just let me know! I'll help you out!","[King]Ihr habt das Leben der kleinen Josephine gerettet! Das bedeutet mir genauso viel, als ob ihr mein eigenes gerettet hättet! Wenn ihr je in Schwierigkeiten steckt, dann lasst es mich wissen! Ich werde euch helfen!"
+sc4070:83,Clive,"[Clive]Oh, jeez! Josephine found some kittens somewhere and brought them back! And our boss seriously believes Josephine gave birth to them! I think the boss is right when he says we should take care of the kittens, but take a look around! We're just a little repair shop! When you consider all the money you need...What should we do? Do you think you could find owners for the kittens?","[Clive]Oh Gott! Josephine hat irgendwo ein paar Kätzchen gefunden und sie mitgebracht! Und unser Boss glaubt nun ernsthaft, dass Josephine sie geboren hätte! Ich finde zwar genau wie der Boss, dass wir uns um die Kleinen kümmern sollten, aber seht euch doch mal um! Dies ist nur eine kleine Werkstatt! Wenn man bedenkt, wie viel Geld man braucht ...  Was sollen wir nur tun? Denkt ihr, dass ihr neue Besitzer für die Kätzchen finden könntet?"
+sc4070:84,talk.menuAddItem,"Well, I guess we could help.\nHmm, I'd rather not.","Das lässt sich wohl machen.\nHm, lieber nicht."
+sc4070:85,Clive,[Clive]Oh! Thank you! Thank you! ,[Clive]Oh! Danke! Vielen Dank! 
+sc4070:86,Clive,[Clive]I think it's going to be difficult to find owners for them. You'll just have to go around and talk to everyone!,"[Clive]Ich denke, dass es nicht leicht wird, für sie neue Besitzer zu finden. Ihr müsst euch umhören und mit allen reden!"
+sc4070:87,Clive,"[Clive]Oh, also! The kittens might be young, but they already have distinct personalities. If you talk to them, you might be able to find out what they're like! Once you've done that, if you know what kind of personality the prospective owners are looking for, maybe it won't be as hard as it sounds!","[Clive]Oh! die Kätzchen sind zwar jung, aber sie haben bereits eine eigene Persönlichkeit. Wenn ihr mit ihnen redet, findet ihr bestimmt heraus, wie sie so sind! Wenn ihr das getan habt und wenn ihr wisst, was die zukünftigen Besitzer haben wollen, dann habt ihr es schon fast geschafft!"
+sc4070:88,Clive,"[Clive]Hmm, five kittens. What should I do?","[Clive]Hmm, fünf Kätzchen. Was soll ich nur tun?"
+sc4070:89,Clive,"[Clive]Oh, you've found owners for all the kittens!","[Clive]Oh, ihr habt neue Besitzer für alle Kätzchen gefunden!"
+sc4070:90,Clive,"[Clive]We don't know what to do with this thing! I guess it's not quite a reward, but you can go ahead and take it with our thanks!","[Clive]Wir wissen nicht, was wir damit anfangen sollen! Ich schätze, es ist keine gute Belohnung, aber nehmt es nur und unseren Dank dazu!"
+sc4070:91,talk.msgDtl,"You can now use the Double Attack ""Cross Hilbert""! Cross Hilbert is a Double Attack for KOS-MOS and MOMO. ","Du kannst jetzt den Doppelangriff ""Kreuzhilbert"" verwenden! Der Kreuzhilbert ist ein Doppelangriff für KOS-MOS und MOMO. "
+sc4070:92,talk.msgDtl,The vibration checker is reacting. What would you like to do?,Der Vibrationsprüfer reagiert. Was möchtest du jetzt machen?
+sc4070:93,talk.menuAddItem,Check the reaction again.\nLeave it alone.\nRegister it as the matching ring and pick it up.,Erneut Reaktion prüfen.\nIgnorieren.\nIhn als passenden Ring anerkennen und aufheben.
+sc4070:94,talk.smsg,Reaction check complete.,Reaktionstest beendet.
+sc4070:95,talk.smsg,You left the ring alone.,Du lässt den Ring liegen.
+sc4070:96,talk.msgDtl,"Once you pick up a ring, the vibration checker will cease functioning. You will not be able to search for rings anymore. Are you sure?","Sobald du einen Ring aufhebst, funktioniert der Vibrationsprüfer nicht mehr. Du kannst dann nicht länger nach Ringen suchen. Bist du dir sicher?"
+sc4070:97,talk.menuAddItem,"Yes.\nNo, don't pick it up.","Ja.\nNein, nicht aufheben!"
+sc4070:98,talk.smsg,You obtained an Engagement Ring!,Du hast einen Verlobungsring gefunden!
+sc4070:99,talk.smsg,Please enter the password.,Bitte das Passwort eingeben.
+sc4070:100,talk.msgDtl,Releasing the lock.,Öffne das Schloss.
+sc4070:101,talk.msgDtl,The password is incorrect.,Das Passwort ist falsch.
+sc4070:102,talk.msgDtl,You cannot open it without King's Key.,Kann ohne Kings Schlüssel nicht geöffnet werden.
+sc4070:103,talk.msgDtl,The lock is open.,Das Schloss ist entriegelt.

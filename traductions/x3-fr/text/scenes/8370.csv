@@ -1,0 +1,14 @@
+id,context,original,text
+8370:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8370:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8370:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8370:113,Jin,[Jin]This is an impressive sight.<f>,[Jin]C'est impressionnant.<f>
+8370:115,Jr.,[Jr.]It looks like a tomb. Are those\ncoffins?<f>,[Jr.]On dirait un cimetière. Ce sont\ndes cercueils ?<f>
+8370:117,Jr.,[Jr.]It's empty. Did some grave robbers\nget to it or something?<f>,[Jr.]Il est vide. Des pilleurs de\ntombes sont passés par ici ou\nquoi ?<f>
+8370:119,Jin,"[Jin]I doubt there would be grave\nrobbers in a place like this, but\nthat is strange.<f>","[Jin]Je doute qu'il y ait des pilleurs\nde tombes ici, mais c'est étrange.<f>"
+8370:121,MOMO,[MOMO]Jr.! Look!<f>,[MOMO]Jr. ! Regarde !<f>
+8370:123,Jr.,"[Jr.]What is it, MOMO?<f>","[Jr.]Qu'y a-t-il, MOMO ?<f>"
+8370:125,MOMO,"[MOMO]This coffin has the name ""Asher""\non it.<f>","[MOMO]Il est écrit ""Asher"" sur\nce cercueil.<f>"
+8370:127,Jr.,[Jr.]Huh?<f>,[Jr.]Hein ?<f>
+8370:129,Jr.,"[Jr.]This one says ""Dinah""?<f>","[Jr.]Et sur celui-là ""Dinah"" ?<f>"
+8370:131,Jr.,[Jr.]You've gotta be kidding me. They're\nall E.S. names.<f>,[Jr.]C'est une plaisanterie. Ce sont\ntous des noms d'E.S..<f>

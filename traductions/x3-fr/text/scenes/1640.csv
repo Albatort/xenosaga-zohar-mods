@@ -1,0 +1,80 @@
+id,context,original,text
+1640:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1640:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1640:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1640:113,Zack,[Zack]<l2>The <kFourth Performance Grounds>\nare up ahead.<w45>,[Zack]<l2>Le <kTerrain d'Essai numéro Quatre>\nest par là.<w45>
+1640:114,"extalk.KeyWait, keyword of a <k...> tag",Fourth Performance Grounds,Terrain d'Essai numéro Quatre
+1640:115,Zack,[Zack]<l3>This facility has sixteen performance\ngrounds of all different sizes.<w15> The\nFourth is the largest of them all!<w45>,[Zack]<l3>Ce bâtiment comporte seize terrains\nd'essai de différentes tailles.\n<w15>Le quatrième est le plus grand !<w45>
+1640:116,Zack,"[Zack]<l3>Normally, it's not used very\nmuch.<w15> Today's demonstration\nmust be very large-scale.<w45>","[Zack]<l3>En temps normal, il n'est pas\ntrès utilisé.<w15> La démonstration\nd'aujourd'hui doit être importante.<w45>"
+1640:117,Zack,[Zack]<l4>How was the new weapon\ndemonstration?<w15> I heard\nit will take some time to\ncalibrate the <kOmega>.<w45>,[Zack]<l4>Comment était la démonstration\nde la nouvelle arme ?<w15> Il parait\nqu'il faudra un certains temps\npour calibrer <kOmega>.<w45>
+1640:119,Zack,"[Zack]<l5>The Galaxy Federation government\nconducted a large number of experiments\nin order to complete the Omega.<w15>\nApparently, one of them used an A.I.\nemulation of the pilot's personality.<w45>",[Zack]<l4>La Fédération Galactique a conduit\nun grand nombre d'expériences pour\nfinaliser Omega.<w15> Une d'entre elles\nfut d'émuler une I.A. du pilote.<w45>
+1640:120,Zack,[Zack]<l3>What? The next demonstration?<w15>\nNo large-scale ones like today's\nare currently planned.<w45>,[Zack]<l3>Quoi ? La prochaine démonstration ?\n<w15>Il n'y en a pas d'autre de prévu\naujourd'hui.<w45>
+1640:121,Zack,[Zack]<l2>The executives have ordered \ndisposal of <kKP-X>...<w45>,[Zack]<l2>Les dirigeants ont ordonné\nl'abandon du <kKP-X>...<w45>
+1640:123,Zack,"[Zack]<l4>No, never mind.<w15>\nAs Vector staff, you\nprobably know more\nabout that.<w45>","[Zack]<l4>J'ai dû me tromper alors.\n<w15>Vous êtes de Vector, vous\ndevez être mieux informé\nque moi.<w45>"
+1640:124,Piers,"[Piers]<l3>Oh, my, how did I get here?\nI was trying to go to the\n<kSpecial Weapons Development Sector>.<w45>","[Piers]<l3>Oh, mais, comment suis-je arrivé\nici moi ? Je voulais me rendre au\n<kSecteur de Développement des Armes Spéciales>.<w45>"
+1640:125,"extalk.KeyWait, keyword of a <k...> tag",Special Weapons Development Sector,Secteur de Développement des Armes Spéciales
+1640:126,Piers,"[Piers]<l3>I was summoned as a Special Weapons\nDevelopment Sector operator.<w15> But\nthis place is so big, I got lost!<w45>",[Piers]<l3>J'ai été convoquée pour le poste\nd'opératrice.<w15> Mais cet endroit est\nimmense et je me suis perdue !<w45>
+1640:127,Piers,"[Piers]<l3>Oh, I hate this! And I was so excited\nabout being picked to work at the\n<kSpecial Weapons Development Sector>.<w45>","[Piers]<l3>Oh, ça m'énerve ! J'étais tellement\ncontente d'avoir été embauchée au\n<kSecteur de Développement des Armes Spéciales>.<w45>"
+1640:128,Piers,"[Piers]<l3>I had to ask one of my coworkers\nto come find me.<w15> But now I wonder\nif they've gotten lost, too.<w45>",[Piers]<l4>J'ai dû demander à un collègue\nde venir me chercher.<w15> Mais je me\ndemande s'il ne s'est pas perdu\nlui aussi.<w45>
+1640:129,Piers,[Piers]<l3>Guess what?! I learned how\nto get to the Special Weapons\nDevelopment Sector!<w45>,[Piers]<l3>Vous savez quoi ? Je sais comment\nme rendre au Secteur de\nDéveloppement des Armes Spéciales !<w45>
+1640:130,Piers,[Piers]<l3>You get on the\n<ktransporter> in the\nnext area!<w45>,[Piers]<l2>Il faut prendre une <knavette>\ndepuis l'autre quai !<w45>
+1640:131,"extalk.KeyWait, keyword of a <k...> tag",transporter,navette
+1640:132,Piers,"[Piers]<l4>But no matter how long I wait,\nthe transporter for the Special\nWeapons Development Sector\ndoesn't show up. <w15>I wonder why.<w45>",[Piers]<l4>Mais j'ai déjà attendu un certain\ntemps et je n'ai vu aucune navette\npour le Secteur de Développement\ndes Armes Spéciales.<w15> C'est bizarre.<w45>
+1640:133,Samuel,[Samuel]<l1>How's the KP-X doing?,[Samuel]<l1>Ca donne quoi pour le KP-X ?
+1640:134,Meg,[Meg]<l2>How should I know? It's not like\nI'm a Vector employee!<w45>,[Meg]<l2>Comme le saurais-je ? Je ne suis\npas employée chez Vector moi !<w45>
+1640:135,Samuel,"[Samuel]<l4>It's called <kKOS-MOS>, right?\nAnd the man appointed as\nchief of development is\nnamed Allen Ridgeley.<w45>","[Samuel]<l4>Elle s'appelle <kKOS-MOS>,\nc'est ça ? Et le chef en\ncharge de son développement\ns'appelle Allen Ridgeley.<w45>"
+1640:137,Samuel,"[Samuel]<l4>Apparently, he's an elite graduate of the\nUniversity of Bormeo. I wonder how he'll\ndo in this demonstration.<w15> Let's see what\nhe's made of.<w45>",[Samuel]<l4>Il est diplômé de l'Université de Bormeo.\nJe me demande bien ce qu'il a prévu pour\nla démonstration.<w15> On va voir ce qu'il sait\nfaire.<w45>
+1640:138,Meg,[Meg]<l1>What happened to the previous chief?,[Meg]<l1>Qu'est-il arrivé à l'ancien chef ?
+1640:139,Samuel,[Samuel]<l2>How should I know? It's not like\nI'm a Vector employee!<w45>,[Samuel]<l2>Comme le saurais-je ? Je ne suis\npas employé chez Vector moi !<w45>
+1640:140,Samuel,"[Samuel]<l3>Hmm? Have you come to observe,\nas well?<w15> It's almost time for the\ndemonstration to start!<w45>","[Samuel]<l4>Hum ? Vous êtes venus en tant\nque spectateurs, vous aussi ?\n<w15>La démonstration va bientôt\ncommencer !<w45>"
+1640:141,Meg,[Meg]<l1>We'd better get inside the room!<w45>,[Meg]<l1>On devrait y aller !<w45>
+1640:142,Samuel,[Samuel]<l3>Hmm?<w15> The performance\nground seems to have quieted\ndown.<w45>,[Samuel]<l2>Hum ?<w15> Ca a l'air de s'être\ncalmé là-dedans.<w45>
+1640:143,Meg,[Meg]<l2>Yeah. Maybe the <knew weapon>\ndemonstration is over.<w45>,[Meg]<l3>Oui. La démonstration\nde la <knouvelle arme>\ndoit être terminée.<w45>
+1640:144,"extalk.KeyWait, keyword of a <k...> tag",new weapon,nouvelle arme
+1640:145,Samuel,"[Samuel]<l3>Is the demonstration over?<w15> We wasted\ntime here, and got stuck outside when\nentry restrictions were placed!<w45>",[Samuel]<l4>Est-ce que la démonstration est terminée ?\n<w15>Nous avons perdu notre temps ici et nous\nn'avons pas pu rentrer après que les\nrestrictions d'accès furent mises en place.<w45>
+1640:146,Meg,"[Meg]<l3>How was the new weapon?<w15>\nI guess it was something like\na giant A.M.W.S., huh?<w45>",[Meg]<l3>Elle avait l'air de quoi cette\nnouvelle arme ?<w15> Je parie qu'elle\nressemblait à un A.M.W.S. géant !<w45>
+1640:147,Samuel,[Samuel]<l2>Heya! I heard about <kKP-X>.<w15>\nThat's too bad.<w45>,[Samuel]<l2>Hé ! J'ai appris pour le <kKP-X>.<w15>\nC'est vraiment dommage.<w45>
+1640:148,Samuel,[Samuel]<l2>What? You haven't heard?\nI see. Forget what I just said.<w45>,[Samuel]<l3>Quoi ? Vous n'êtes pas au courant ?\nJe vois. Oubliez ce que je viens\nde dire.<w45>
+1640:149,Meg,[Meg]<l2>I heard the TP-XX\nis a <kfemale android>!<w45>,[Meg]<l2>J'ai entendu dire que le\nTP-XX était une <kfemme>!<w45>
+1640:150,"extalk.KeyWait, keyword of a <k...> tag",female android,femme
+1640:151,Meg,[Meg]<l4>And they say it looks just like KP-X.<w15>\nI wonder if they're based off the same\nmodel.<w15> She seems to look a little\nsad.<w45>,[Meg]<l4>Et qu'elle ressemblait fortement\nau KP-X.<w15> Je me demande si elles\nproviennent du même modèle.\n<w15>Elle a un regard triste.<w45>
+1640:152,Pilon,"[Pilon]<l3>Only <kspecial guests> can\nenter here.<w15> No hard\nfeelings, now.<w45>","[Pilon]<l3>Sans vouloir vous offenser,\n<w15>seuls les <kinvités de marque>\npeuvent passer par ici.<w45>"
+1640:153,"extalk.KeyWait, keyword of a <k...> tag",special guests,invités de marque
+1640:154,Pilon,"[Pilon]<l4>Today's special guests include\nhigh-ranking Galaxy Federation\nofficials, as well as Juli Mizrahi\nof the Contact Subcommittee.<w45>",[Pilon]<l5>Les personnalités présentent\naujourd'hui sont des hauts\nresponsables de la Fédération\nGalactique comme Juli Mizrahi\ndu Sous-comité de Contact.<w45>
+1640:155,Pilon,[Pilon]<l3>I apologize for my rudeness earlier!<w15>\nI had no idea you were acquaintances\nof <kCommittee Member Mizrahi>!,[Pilon]<l4>Veuillez excuser mon impolitesse\nde tout à l'heure !<w15> Je ne pouvais\npas savoir que vous connaissiez\nun <kMembre du Comité Mizrahi>!
+1640:156,"extalk.KeyWait, keyword of a <k...> tag",Committee Member Mizrahi,Membre du Comité Mizrahi
+1640:157,Pilon,"[Pilon]<l3>Can you enter the guest seating?<w15>\nOf course!<w15> Please, come and\ngo as you like!<w45>",[Pilon]<l3>Vous voulez entrer ?<w15> Bien sûr !\n<w15>Vous pouvez aller et venir comme\nbon vous semble !<w45>
+1640:158,Pilon,"[Pilon]<l3>The <kguest seating>?<w15> You can\ngo in, if you like, but the guests\nhave left already.<w45>","[Pilon]<l3>La <ksalle d'observation>?<w15> Vous\npouvez y aller si vous voulez,\nmais tout le monde est déjà parti.<w45>"
+1640:159,"extalk.KeyWait, keyword of a <k...> tag",guest seating,salle d'observation
+1640:160,Pilon,"[Pilon]<l3>Special Advisor Mantel\nappeared busy today,\nas well.<w45>","[Pilon]<l3>Le Conseiller Spécial Mantel\na l'air occupé aujourd'hui,\ncomme toujours.<w45>"
+1640:161,Agassi,[Agassi]<l2>Were you two <kinvited> to today's\nspecial demonstration as well?,[Agassi]<l2>Vous êtes <kinvités> à la\ndémonstration d'aujourd'hui ?
+1640:162,"extalk.KeyWait, keyword of a <k...> tag",invited,invités
+1640:163,Agassi,[Agassi]<l4>Observers from the general public\nshould enter the control room\non the left.<w15> It's almost time for the\nspecial demonstration to begin.<w45>,[Agassi]<l4>Les spectateurs doivent passer\npar la porte qui se trouve sur\nvotre gauche.<w15> La démonstration\nva bientôt commencer.<w45>
+1640:164,Agassi,[Agassi]<l2>Do you know that\n<kRoth Mantel> guy?<w45>,[Agassi]<l2>Connaissez-vous\n<kRoth Mantel>?<w45>
+1640:166,Agassi,"[Agassi]<l3>He's apparently a newcomer,\nbut I don't like him.<w15> He's always\nlooking down his nose at people.<w45>","[Agassi]<l3>Il est nouveau ici, mais\nje ne l'aime pas.<w15> Il prend\ntout le monde de haut.<w45>"
+1640:167,Agassi,[Agassi]<l2>Man! I was blown away by\nthe TP-XX's <kpotential>!<w45>,[Agassi]<l2>J'ai été époustouflé par\nles <kcapacités> du TP-XX !<w45>
+1640:168,"extalk.KeyWait, keyword of a <k...> tag",potential,capacités
+1640:169,Agassi,[Agassi]<l3>I bet she could take out\na cathedral ship-type Gnosis\nin one blast!<w45>,[Agassi]<l3>Je parie qu'elle pourrait\npulvériser un vaisseau\nmère Gnosis en un coup !<w45>
+1640:170,Ripoll,[Ripoll]<l2>That was a very impressive\ndemonstration.<w45>,[Ripoll]<l2>Cette démonstration\nfut impressionnante.<w45>
+1640:171,Zamora,"[Zamora]<l3>That's all well and good,\nbut is <kOmega's pilot>\nall right?","[Zamora]<l3>Tout s'est bien passé,\nmais est-ce que le\n<kpilote d'Omega>va bien ?"
+1640:172,"extalk.KeyWait, keyword of a <k...> tag",Omega's pilot,pilote d'Omega
+1640:173,Ripoll,[Ripoll]<l3>Hmm?<w15> The Omega is\ncontrolled by a human\npilot.<w45>,[Ripoll]<l3>Hmm ?<w15> L'Omega est\ncontrôlé par un\npilote humain.<w45>
+1640:174,Zamora,[Zamora]<l3>But only a select few know the\nidentity of the pilot.<w15> Not even\nwe know who he is.<w45>,"[Zamora]<l3>Rares sont ceux qui connaissent\nl'identité du pilote. Nous-même,\nnous ne le connaissons pas.<w45>"
+1640:175,Ripoll,[Ripoll]<l4>How did the Federation get hold\nof the <kinformation> regarding\nthe Omega? Didn't it belong to\nthe Immigrant Fleet?<w45>,[Ripoll]<l5>Comment la Fédération a pu mettre\nla main sur les <kinformations>\nconcernant l'Omega ?\nN'appartenaient-elles pas à la\nFlotte des Immigrants ?<w45>
+1640:176,"extalk.KeyWait, keyword of a <k...> tag",information,informations
+1640:177,Ripoll,[Ripoll]<l4>You probably realized it when you\nsaw Omega Res Novae that the\nbasic design of that thing wasn't\ncreated within the Federation.<w45>,[Ripoll]<l4>On se rend bien compte lorsqu'on\nvoit Omega Res Novae que son\ndesign ne vient pas de la\nFédération.<w45>
+1640:178,Ripoll,[Ripoll]<l3>I'd like to know the details.\nI must request the report\nimmediately.<w45>,[Ripoll]<l3>J'aimerais en savoir davantage.\nJe vais consulter le rapport\nimmédiatement.<w45>
+1640:179,Zamora,[Zamora]<l2>What?! You want to check out the\n<kGnosis storage sector>?,[Zamora]<l2>Quoi ?! Vous voulez vous rendre dans\nla <kSection de stockage des Gnosis>?
+1640:180,"extalk.KeyWait, keyword of a <k...> tag",Gnosis storage sector,Section de stockage des Gnosis
+1640:181,Zamora,[Zamora]<l3>Don't even think about it!<w15>\nLooking in there'll only\nmake you sick!<w45>,"[Zamora]<l3>N'y pensez même pas !<w15>\nRien que d'y jeter un œil,\nça vous rendrait malade.<w45>"
+1640:182,Jaime,[Jaime]<l1>Humph!<w15> Are you with <kVector>?<w45>,[Jaime]<l1>Oups !<w15> Vous êtes de <kVector>?<w45>
+1640:184,Jaime,[Jaime]<l2>Don't go sticking your noses\nwhere they don't belong!<w45>,[Jaime]<l2>N'allez pas fourrer votre nez là\noù vous n'avez rien à y faire !<w45>
+1640:185,Jaime,"[Jaime]<l3>Are you still wandering around here?<w15>\nWell, those <kVector staff> are still in\nthe research ward as well.<w45>","[Jaime]<l3>Vous trainez encore par ici ?<w15>\nLes <kmembres de Vector>sont dans\nl'aile de recherche, comme toujours.<w45>"
+1640:186,"extalk.KeyWait, keyword of a <k...> tag",Vector staff,membres de Vector
+1640:187,Jaime,"[Jaime]<l4>You may be an acquaintance of\nCommittee Member Mizrahi, but\nyou're a civilian, right?<w15> Leave here\nas soon as your business is done.<w45>","[Jaime]<l4>Vous connaissez peut-être Madame\nMizrahi, mais vous êtes une civile,\nnon ?<w15> Alors veuillez quitter les\nlieux dès vous aurez fini.<w45>"
+1640:188,Emily,[Emily]<l3>Committee Member Mizrahi\nnotified us!<w15> Please board\ntransporter <k#4>. <w45>,[Emily]<l3>Madame Mizrahi nous a contacté !\n<w15>Veuillez monter dans la navette\nnuméro <k4>.<w45>
+1640:189,"extalk.KeyWait, keyword of a <k...> tag",#4,4
+1640:190,Emily,"[Emily]<l4>It's a bit far to Vector's\nresearch ward, but if you\nfollow the path, you won't\nget lost!<w45>","[Emily]<l4>La section de recherche de Vector\nest assez loin, mais si vous\nsuivez le chemin, vous ne devriez\npas vous perdre !<w45>"
+1640:191,Emily,[Emily]<l3>I heard there's a databank\nabout <kOmega> in the Section 7\narea.<w45>,[Emily]<l3>Il parait qu'il y a une base\nde données sur <kOmega>\ndans la Section 7.<w45>
+1640:192,Emily,[Emily]<l3>It IS top-secret government data.<w15>\nI don't have any idea where that\nroom is.<w45>,[Emily]<l3>Ce sont des données gouvernementales\nultra-confidentielles.<w15> Je ne sais pas\ndu tout où elles peuvent-être stockées.<w45>
+1640:204,Demonstration Site Station,[Demonstration Site Station]Board the transporter?<f>,[Station du Site de Démonstration]Monter dans la navette ?<f>

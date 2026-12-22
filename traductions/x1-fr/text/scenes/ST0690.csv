@@ -1,0 +1,20 @@
+id,context,original,text
+ST0690:121,Shion,We have too many people to fight the enemy at one time. We should decide who's going to participate in the fighting.,Nous sommes trop nombreux pour tous se battre en même temps. Nous devons décider qui va participer aux combats.
+ST0690:104,KOS-MOS,"According to calculations, it's optimal to have three people participate in the melee. Shion, please determine battle party.","D'après mes calculs, il est optimal d'avoir trois personnes lors d'un combat. Shion, à toi de déterminer qui combattra."
+ST0690:120,chaos,"There's nothing wrong with having lots of people to fight the enemy, but it gets harder to move around.","Il n'y a rien de mal à ce que beaucoup de monde combatte l'ennemi, mais ça sera plus difficile de bouger."
+ST0690:117,chaos,So about three people would be ideal.,Donc avoir trois personnes serait l'idéal.
+ST0690:122,Ziggy,We shouldn't need that many people to annihilate the enemy.,Nous n'avons pas besoin de tant de personnes pour annihiler l'ennemi.
+ST0690:112,Ziggy,Now...what combination would be best?,Bon... quelle combinaison serait la meilleure ?
+ST0690:108,MOMO,Is three people the best for battle? I would like to help.,Est-ce que c'est mieux de combattre à trois ? J'aimerais aider.
+ST0690:97,speaker's name,/[label(Warning)],/[label(Avertissement)]
+ST0690:113,Warning,"Operating slide deck. Workers in the movement range, please retreat to a safe location immediately.",Passerelle en mouvement. Tous les ouvriers à proximité sont priés de se mettre en sécurité immédiatement.
+ST0690:118,Warning,The slide deck is currently locked and cannot be operated.,La passerelle mouvante est verrouillée pour le moment.
+ST0690:107,Warning,"In order to operate the slide deck, you will need a /[color(0x329bbe)]Disarm Key/[color(0x808080)].","Pour faire fonctionner la passerelle mouvante, vous aurez besoin d'une /[color(0x329bbe)]Disarm Key/[color(0x808080)]."
+ST0690:115,Warning,Releasing slide deck lock.,La passerelle est déverouillée.
+ST0690:119,ST0690.<init>,The slide deck switch is here.,Le bouton de la passerelle mouvante est là.
+ST0690:105,ST0690.<init>,Discovered Segment Address No. 8.,Vous avez découvert l'Adresse Fragmentaire No. 8.
+ST0690:109,ST0690.<init>,It is marked as Segment Address No. 8.,Il est inscrit Adresse Fragmentaire No. 8.
+ST0690:116,ST0690.<init>,"Segment Address No. 8, decoding complete.","Adresse Fragmentaire No. 8, décodage effectué."
+ST0690:114,ST0690.KickEvent,"Press
+Don't press","Appuyer
+Ne pas appuyer"

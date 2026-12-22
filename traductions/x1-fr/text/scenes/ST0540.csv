@@ -1,0 +1,71 @@
+id,context,original,text
+ST0540:111,chaos,"Good morning, Shion.","Bonjour, Shion."
+ST0540:133,chaos,"Shion, you're always so energetic.","Shion, tu es toujours si pleine d'énergie."
+ST0540:129,Shion,"Really?
+","Ah oui ?
+"
+ST0540:117,Shion,Is that weird?,C'est bizarre ?
+ST0540:121,chaos,"No, not at all. I think it's great. I like that about you.","Non, pas du tout. Je trouve ça très bien. C'est ce qui me plaît chez toi."
+ST0540:141,Shion,"Then chaos, you should be more energetic too. After all, you're younger than I am!","Alors toi aussi, chaos, montre un peu plus d'énergie. Après tout, tu es plus jeune que moi !"
+ST0540:114,chaos,I suppose you're right.,Tu as sans doute raison.
+ST0540:142,chaos,There seems to be a lot of commotion this morning. Is there something wrong?,Il y a beaucoup d'agitation ce matin. Quelque chose ne va pas ?
+ST0540:148,Shion,"Well,
+","Eh bien,
+"
+ST0540:161,Shion,looks like something's wrong with the catapult. I'm going to check on it right now.,on dirait que la catapulte a un problème. Je vais y jeter un œil.
+ST0540:113,chaos,"Hmm,
+","Hum,
+"
+ST0540:163,chaos,"the Captain and Tony really abuse the catapult, so it's probably falling apart.","le Capitaine et Tony la malmènent vraiment, elle doit tomber en morceaux."
+ST0540:146,chaos,Want some company?,Tu veux de la compagnie ?
+ST0540:120,Shion,"No, I'll be fine. I may not look it, but I did develop KOS-MOS after all! A problem or two on a passenger-
+cargo ship should be a piece of cake, you know?","Non, ça ira. Je n'en ai pas l'air, mais c'est moi qui ai conçu KOS-MOS, après tout ! Un ou deux pépins sur un cargo, ce devrait être du gâteau, tu sais ?"
+ST0540:151,chaos,"Well, no worries then.",Alors je ne m'en fais pas.
+ST0540:105,Ziggy,Are you in charge of this ship?,Etes-vous le Capitaine ?
+ST0540:123,Shion,"Oh, no. I'm just a passenger. Were you two the only ones on that ship?","Oh, non. je ne suis qu'une passagère. Sinon, vous étiez seuls sur ce vaisseau ?"
+ST0540:154,Ziggy,"Yes, that's right. I am a Federation government cyborg, Ziggurat...","Oui, c'est exact. Je suis un cyborg du gouvernement Fédéral, Ziggurat..."
+ST0540:106,Ziggy,Call me Ziggy...,Appelez-moi Ziggy...
+ST0540:94,MOMO,*Smile*,*Sourire*
+ST0540:132,Ziggy,"She's MOMO, a Realian. She is with the Federation government just like me.",Voici MOMO... C'est une Realian. Elle est du gouvernement Fédéral comme moi.
+ST0540:112,MOMO,"Hello, I'm MOMO. Thank you for saving us.","Salut, je m'appelle MOMO. Merci de nous avoir sauvés."
+ST0540:150,Shion,"Well, it's a little early for gratitude. There are still some enemies onboard the ship. What exactly are they?","Il est un peu tôt pour les remerciements. Il reste des ennemis à bord. Qui sont-ils, au juste ?"
+ST0540:140,Ziggy,"The enemy units that invaded the ship are the U-TIC Organization's Auto-Techs. Basically, they're unmanned craft. We escaped from their base, and they are the last of the pursuit. Unfortunately, the mother ship has a transfer system. The combat units will continue to arrive unless we destroy the mother ship.","Les unités ennemis sont des Auto-Techs utilisés par l'Organisation U-TIC. En gros, ce sont des vaisseaux sans pilote. Nous nous sommes échappés de leur base et c'est ce qu'il reste de nos poursuivants. Seulement, le vaisseau mère a un système de transfert et ils vont sans cesse venir jusqu'à ce qu'on le détruise."
+ST0540:137,Shion,"That's not good news. If we don't do anything about it, this ship will be swarming with enemies and we'll be taken down.","Ce n'est pas bon signe. Si on ne fait rien, le vaisseau va grouiller d'ennemis et on se fera abattre."
+ST0540:115,Ziggy,I'm sorry for getting you involved in this.,Je suis désolé de vous embarquer là-dedans.
+ST0540:122,Shion,"Oh, don't let it bother you. It isn't your fault. More importantly, we have to do something about that mother ship!","Oh, ne t'en fais pas. Ce n'est pas ta faute. Il faut surtout s'occuper de ce vaisseau mère !"
+ST0540:130,Ziggy,"Right. We will help, too.",Oui. Nous allons t'aider.
+ST0540:147,Shion,We? As in MOMO too?!,On ? MOMO aussi ?!
+ST0540:153,Ziggy,"Yes, she might not look it, but she's actually more useful than me.","Oui, elle n'en a pas l'air, mais elle est plus utile que moi."
+ST0540:128,Shion,Really?,Ah oui ?
+ST0540:149,MOMO,"Well, I don't know about that, but I'll do my best!","Je n'en suis pas sûre, mais je ferais de mon mieux !"
+ST0540:124,Shion,"Okay,
+","Ok,
+"
+ST0540:160,Shion,"let's hurry!
+","dépêchons-nous !
+"
+ST0540:126,ST0540.<init>,"Press the bulkhead switch?
+","Appuyer sur le bouton de commande de la cloison ?
+"
+ST0540:116,ST0540.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"
+ST0540:108,ST0540.<init>,Go to 1F?,Aller au 1er étage ?
+ST0540:118,Shion,It looks like an emergency switch.,On dirait un bouton d'urgence.
+ST0540:99,speaker's name,/[label(Warning)],/[label(Avertissement)]
+ST0540:131,Warning,Safety lock of electromagnetic floor confirmed.,Verrou du sol électromagnétique confirmé.
+ST0540:138,Warning,The anti-intruder program cannot be activated at this time. Closing partitions only.,Le programme d'anti-intrusion ne peut être activé en l'état. Fermeture des cloisons.
+ST0540:139,Warning,The anti-intruder program cannot be activated at this time. Opening partitions.,Le programme d'anti-intrusion ne peut être activé en l'état. Ouverture des cloisons.
+ST0540:145,Warning,Use of cargo elevator is restricted to the transportation of cargo only.,L'utilisation du monte-charge est réservée uniquement au transport de marchandises.
+ST0540:109,ST0540.<init>,Go to the lower level?,Descendre par l'échelle ?
+ST0540:143,ST0540.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST0540:125,ST0540.KickEvent,"Press
+Don't press","Appuyer
+Ne pas appuyer"
+ST0540:152,ST0540.KickEvent,"Yes
+No","Oui
+Non"
+ST0540:127,ST0540.KickEvent,"Read email
+Don't read email","Lire l'email
+Ne pas lire l'email"
+ST0540:107,ST0540.Talk_npc21,"Go down
+Stay here","Descendre
+Rester ici"

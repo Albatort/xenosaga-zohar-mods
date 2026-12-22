@@ -1,0 +1,25 @@
+id,context,original,text
+8435:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8435:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8435:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8435:113,Jin,[Jin]He's suffered heavy damage to his\nvital organs. Nanomachine treatment\nwon't be enough.<f>,[Jin]Ses organes vitaux ont été\nsévèrement touchés. Le traitement\naux nanomachines ne suffira pas.<f>
+8435:115,MOMO,[MOMO]The stem cell germination can't keep\nup. We have to transplant the basic\ntissue he needs.<f>,[MOMO]Le nombre de ses cellules souches\nn'augmente pas. Nous devons lui\ntransplanter les tissus nécessaires.<f>
+8435:117,Jin,[Jin]Damn. There's nothing we can do.<f>,[Jin]Merde. Nous ne pouvons rien\nfaire.<f>
+8435:119,Febronia,"[Febronia]Please, transplant my organs.<f>","[Febronia]S'il vous plaît, greffez-lui\nmes organes.<f>"
+8435:121,Febronia,[Febronia]That should compensate for\nwhat's missing.<f>,[Febronia]Ca devrait réparer ce qui lui\nmanque.<f>
+8435:123,Jin,[Jin]Transplant?<f>,[Jin]Une transplantation ?<f>
+8435:125,Jin,"[Jin]No offense, but you're a Realian.<f>","[Jin]Sans vouloir vous offenser,\nvous êtes une Realian.<f>"
+8435:127,Jin,[Jin]There's never been a case of\ntransplanting organs from a\nRealian to a human.<f>,[Jin]Une transplantation d'un Realian\nvers un humain n'a jamais été\nréalisée.<f>
+8435:129,Febronia,[Febronia]I'm a transgenic type.<f>,[Febronia]Je suis un Realian transgénique.<f>
+8435:131,Febronia,[Febronia]I was designed by Professor\nMizrahi as a template for\nnext-generation Realians.<f>,[Febronia]J'ai été créée par le Professeur\nMizrahi comme modèle pour la\nprochaine génération de Realians.<f>
+8435:133,Febronia,[Febronia]My body composition is virtually\nidentical to human beings.<f>,[Febronia]Mon corps est virtuellement\nidentique aux êtres humains.<f>
+8435:135,Febronia,"[Febronia]The cells should have an affinity\nfor each other. So, please.<f>","[Febronia]Mes cellules devraient se mélanger\navec les siennes. Alors, s'il\nvous plaît.<f>"
+8435:137,Jin,"[Jin]Even if that's true, what about you?<f>","[Jin]Même si c'est vrai, qu'est-ce qui\nva vous arriver ?<f>"
+8435:139,Jin,"[Jin]If we remove your organs, then you'll\nneed transplants as well.<f>","[Jin]Si nous retirons vos organes,\nvous aurez aussi besoin d'une\ntransplantation.<f>"
+8435:141,Febronia,"[Febronia]If we temporarily suspend my\ninternal circulation, I can last for\nseveral hours.<f>","[Febronia]Si nous désactivons temporairement\nma circulation interne, je pourrais\nsurvivre plusieurs heures.<f>"
+8435:143,Febronia,"[Febronia]If I return to Labyrinthos\nduring that time, I can\nregenerate there.<f>","[Febronia]Si je retourne à Labyrinthos\navant qu'il ne soit trop tard,\nje pourrais m'y régénérer.<f>"
+8435:145,Febronia,"[Febronia]I'll be fine. Please, help him.<f>","[Febronia]Tout ira bien. Aidez-le,\ns'il vous plaît.<f>"
+8435:147,Jin,[Jin]Uh...<f>,[Jin]Hum...<f>
+8435:149,Febronia,[Febronia]He's going to die. There's no\nother way.<f>,[Febronia]Il va mourir. Il n'y a pas\nd'autre solution.<f>
+8435:151,Jin,[Jin]Are you sure you want to do this?<f>,[Jin]Vous êtes sûre de vouloir faire\nça ?<f>
+8435:153,Febronia,[Febronia]Yes. Please.<f>,[Febronia]Oui. S'il vous plaît.<f>

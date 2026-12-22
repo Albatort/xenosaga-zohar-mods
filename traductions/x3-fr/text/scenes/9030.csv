@@ -1,0 +1,57 @@
+id,context,original,text
+9030:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9030:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9030:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9030:113,Voyager,"[Voyager]I've been waiting for you,\nJan Sauer.<f>","[Voyager]Je t'attendais, Jan Sauer.<f>"
+9030:115,Ziggy,[Ziggy]Agh!<f>,[Ziggy]Agh !<f>
+9030:117,Jr.,"[Jr.]Hey, that's--<f>","[Jr.]Hé, c'est...<f>"
+9030:119,Ziggy,[Ziggy]Voyager!<f>,[Ziggy]Voyager !<f>
+9030:121,Voyager,[Voyager]I was certain you'd come here.<f>,[Voyager]J'étais certains que tu viendrais\nici.<f>
+9030:123,Ziggy,[Ziggy]Ungh!<f>,[Ziggy]Ungh !<f>
+9030:125,Jr.,[Jr.]What's going on? What's he got to do\nwith this place?<f>,[Jr.]Qu'est-ce qui se passe ?\nQu'est-ce qu'il fait ici ?<f>
+9030:127,Ziggy,[Ziggy]This is where he killed my wife and\nchild.<f>,[Ziggy]C'est ici qu'il a tué ma femme et\nmon fils.<f>
+9030:129,Jr.,[Jr.]Ah!<f>,[Jr.]Ah !<f>
+9030:131,Ziggy,[Ziggy]Voyager. I'm already dead.<f>,[Ziggy]Voyager. Je suis déjà mort.<f>
+9030:133,Ziggy,[Ziggy]Whatever you're scheming in this\nplace means nothing.<f>,[Ziggy]Ce que tu manigances ici n'a\naucun sens.<f>
+9030:135,Voyager,"[Voyager]No, you're still suffering, even\nnow.<f>","[Voyager]Non, tu en souffres encore, même\nmaintenant.<f>"
+9030:137,Voyager,[Voyager]Aren't you?<f>,[Voyager]N'est-ce pas ?<f>
+9030:139,Voyager,[Voyager]Time stopped for you on that\nday.<f>,[Voyager]Le temps s'est arrêté pour toi\nce jour-là.<f>
+9030:141,Voyager,[Voyager]You can never escape from it.<f>,[Voyager]Tu ne pourras jamais y échapper.<f>
+9030:143,Voyager,"[Voyager]If you'd heeded my warning\nand became a Testament\ntogether with me,<f>","[Voyager]Si tu avais écouté mon\navertissement et que tu étais\ndevenu aussi un Testament,<f>"
+9030:145,Voyager,[Voyager]you wouldn't have had to suffer\nlike that.<f>,[Voyager]tu n'aurais pas eu à souffrir\ncomme ça.<f>
+9030:147,MOMO,"[MOMO]Ziggy, a Testament?<f>","[MOMO]Ziggy, un Testament ?<f>"
+9030:149,Voyager,[Voyager]Why are you so surprised?\nThe same applies to all of you.<f>,[Voyager]Pourquoi es-tu si surprise ?\nIl en va de même pour vous tous.<f>
+9030:151,Voyager,"[Voyager]You, you, and you.<f>","[Voyager]Toi, toi et toi.<f>"
+9030:153,Voyager,[Voyager]All of you possess the\ncharacteristics to become one\nof us.<f>,[Voyager]Vous tous possédez les qualités\npour devenir l'un des nôtres.<f>
+9030:155,Voyager,"[Voyager]He knows that, and has been\nobserving you all this time.<f>",[Voyager]Il le sait et il vous surveille\ndepuis le début.<f>
+9030:157,Jr.,"[Jr.]""He""? Observing what?!<f>","[Jr.]""Il""... nous surveille ?<f>"
+9030:159,Voyager,[Voyager]Yes. He planted an observational\nprogram in a special Realian.<f>,[Voyager]Oui. Il a implanté un programme\nd'observation dans un Realian\nspécial.<f>
+9030:161,Voyager,[Voyager]Didn't you notice him standing\nby and watching you for fifteen\nyears?<f>,[Voyager]Cela fait quinze ans et vous ne\nl'avez pas remarqué ?<f>
+9030:163,Voyager,[Voyager]Program Canaan. Or perhaps I\nshould say Lactis.<f>,[Voyager]Programme Canaan. Ou peut-être\ndevrais-je dire Lactis.<f>
+9030:167,Ziggy,[Ziggy]Lactis?! That's impossible!\nThat was one hundred years ago!<f>,[Ziggy]Lactis ? C'est impossible !\nC'était il y a cent ans !<f>
+9030:169,Ziggy,"[Ziggy]Canaan, it's you?!<f>","[Ziggy]Canaan, c'est toi ?<f>"
+9030:171,Ziggy,[Ziggy]You're that Lactis?<f>,[Ziggy]Tu es Lactis ?<f>
+9030:173,Canaan,"[Canaan]Codename ""Lactis.""<f>","[Canaan]Nom de code ""Lactis"".<f>"
+9030:175,Canaan,"[Canaan]I was given that name one hundred\nyears ago to observe both Voyager\nand you, Captain.<f>","[Canaan]On m'a donné ce nom il y a cent\nans pour observer Voyager et vous,\nCapitaine.<f>"
+9030:177,Canaan,"[Canaan]And now, I am observing all of you,\nRubedo.<f>","[Canaan]Et maintenant, je vous observe\ntous, Rubedo.<f>"
+9030:179,Jin,[Jin]Canaan is an observer?<f>,[Jin]Canaan est un observateur ?<f>
+9030:181,Jr.,"[Jr.]Canaan, you're kidding, right?\nThere's no way you'd be a spy.<f>","[Jr.]Canaan, tu plaisantes, n'est-ce\npas ? Tu n'es pas un espion.<f>"
+9030:183,Canaan,[Canaan]Rubedo. What he says is true.<f>,[Canaan]Rubedo. Ce qu'il dit est vrai.<f>
+9030:185,Canaan,[Canaan]That's how I'm programmed.<f>,[Canaan]Je suis programmé pour ça.<f>
+9030:187,Jr.,"[Jr.]Canaan, you've been betraying\nus this whole time?<f>","[Jr.]Canaan, tu nous as trahis tout\nce temps ?<f>"
+9030:190,Jr.,"[Jr.]Say something! Answer me,\nCanaan!<f>","[Jr.]Dis quelque chose !\nRéponds-moi, Canaan !<f>"
+9030:192,Voyager,[Voyager]Don't be so hard on Lactis.\nThat's what he was made for.<f>,[Voyager]Ne sois pas si dur avec Lactis.\nC'est ce pourquoi il a été créé.<f>
+9030:194,Voyager,"[Voyager]Just as you were created to be a\nweapon, he was created to be an\nobserver.<f>","[Voyager]Tout comme tu as été créé pour\nservir d'arme, il a été créé\npour être un observateur.<f>"
+9030:196,Canaan,"[Canaan]I'm sorry, Rubedo.<f>","[Canaan]Je suis désolé, Rubedo.<f>"
+9030:200,Ziggy,"[Ziggy]Enough of this, Voyager!<f>","[Ziggy]Ca suffit, Voyager !<f>"
+9030:202,Ziggy,[Ziggy]Why are you doing this?<f>,[Ziggy]Pourquoi fais-tu cela ?<f>
+9030:204,Ziggy,[Ziggy]What's the point in making\nLactis suffer now?<f>,[Ziggy]Pourquoi faire souffrir Lactis\nmaintenant ?<f>
+9030:206,Canaan,[Canaan]Captain...<f>,[Canaan]Capitaine...<f>
+9030:208,Ziggy,[Ziggy]Is this why you became a\nTestament?<f>,[Ziggy]C'est pour ça que tu es devenu\nun Testament ?<f>
+9030:210,Ziggy,[Ziggy]What's your real objective?!<f>,[Ziggy]Quel est ton véritable objectif ?<f>
+9030:212,Ziggy,"[Ziggy]Answer me, Erich!<f>","[Ziggy]Réponds-moi, Erich !<f>"
+9030:214,Voyager,"[Voyager]I became a Testament to escape\nthe fear of death,<f>","[Voyager]Je suis devenu un Testament pour\néchapper à la peur de la mort,<f>"
+9030:216,Voyager,[Voyager]and to obtain eternal pleasure.<f>,[Voyager]et pour obtenir le plaisir\néternel.<f>
+9030:218,Voyager,"[Voyager]It had nothing to do with you,\nJan Sauer.<f>","[Voyager]Ca n'a rien à voir avec toi,\nJan Sauer.<f>"
+9030:220,Voyager,[Voyager]The reason I concern myself with\nyou is extremely simple.<f>,[Voyager]La raison pour laquelle je\nm'intéresse à vous est\nextrêmement simple.<f>
+9030:222,Voyager,[Voyager]I just want to enjoy my eternal life\nalong with you.<f>,[Voyager]Je veux juste profiter de ma vie\néternelle à vos côtés.<f>

@@ -1,0 +1,8 @@
+id,context,original,text
+discchg:1,disc change 1,Please switch to DISC 2\nof Xenosaga Episode III.,Veuillez insérer le DISQUE 2\nde Xenosaga Episode III.
+discchg:2,disc change 2,This is the wrong disc.\n\nPlease insert DISC 2\nof Xenosaga Episode III.,Ce n'est pas le bon disque.\n\nVeuillez insérer le DISQUE 2\nde Xenosaga Episode III.
+discchg:3,disc change 3,There is no disc.\n\nPlease insert DISC 2\nof Xenosaga Episode III.,Il n'y a pas de disque.\n\nVeuillez insérer le DISQUE 2\nde Xenosaga Episode III.
+discchg:4,disc change 4,Checking disc...,Vérification du disque...
+discchg:5,disc change 5,$ax64;$ay296; Press START button to start anyway.,$ax64;$ay296; Appuyez sur START pour jouer.
+discchg:11,disc change 11,Save the game?\n\n\button0 button: Yes\n\n\button1 button: No,Sauvegarder la partie ?\n\n\button0 Touche : Oui\n\n\button1 Touche : Non
+discchg:12,disc change 12,Proceeding without saving the game.\nAre you sure?\n\n\button0 button: Yes\n\n\button1 button: No,Continuer la partie sans sauvegarder.\nEtes-vous sûr ?\n\n\button0 Touche : Oui\n\n\button1 Touche : Non

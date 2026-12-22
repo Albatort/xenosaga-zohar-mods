@@ -1,0 +1,32 @@
+# 1008_2 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+1 147 Vous allez devenir des machines,\travaillant jours et nuits !!
+200 279 Vous êtes tous des mous !
+333 421 J'ai l'impression que tous les départements\ne fonctionnent pas aussi bien que le nôtre.
+1528 1569 Tu es toujours là, toi ?
+1605 1685 Te tuer au travail,\ça ne t'avancera pas à grand-chose.
+1782 1811 Comment ça va ?
+1849 1960 Il fallait que je traite ces\données cette nuit, alors...
+2031 2119 Qu'est-ce que tu\fais ici si tard, Kevin ?
+2262 2312 Tu ferais mieux\d'aller te coucher.
+2312 2392 On se lève très tôt, demain.\- Tiens, c'est pour toi.
+2411 2505 Hein ?\Oh... Merci !
+2983 3066 Pour être honnête, cela fait\un moment que j'ai du mal à dormir.
+3072 3128 Quelque chose me tracasse.
+3165 3196 Ah oui ?
+3537 3597 Demain, elle va enfin\se réveiller.
+3657 3729 J'ai hâte de la voir\revenir à la vie, mais...
+3777 3846 Je ne sais pas ce que je vais\pouvoir lui dire à son réveil.
+3903 3956 Je n'arrête pas d'y penser...
+3988 4036 C'est moi qui suis bizarre hein ?
+4310 4405 Pourquoi ne pas lui dire..\"Bonjour, KOS-MOS" ?
+4427 4472 Bon...Bonjour ?
+4507 4619 Eh bien, c'est ce qu'on\dit le matin au réveil, pas vrai ?
+4793 4823 Ouais...
+4847 4889 Oui,\tu as raison !
+4925 4948 Merci.
+4957 5018 Je vais enfin\pouvoir dormir maintenant.
+5093 5146 Je suis contente d'avoir pu\t'aider, monsieur.
+5207 5253 Toi aussi tu devrais te reposer.
+5288 5317 Très bien.
+5361 5389 Bonne nuit, alors.
+5493 5522 Bonne nuit...

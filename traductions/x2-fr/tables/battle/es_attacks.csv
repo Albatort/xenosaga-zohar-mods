@@ -1,0 +1,22 @@
+id,name,description
+1,Poing spirale,Un adversaire/Longue/P/Impact\nPoing rocket
+2,Poing tornade,Un adversaire/Longue/P/Foudre/Impact\nDouble poing rocket
+3,Dragons jumeaux,Un adversaire/Courte/P/Tranchant\nEcharpe les adversaires comme un dragon.
+4,Explosions en chaîne,Un adversaire/Courte/P/Aura/Impact\nFrappe l'adversaire d'énergie psychique.
+5,Tempête de météores,Un adversaire/Longue/E/Feu\nBoule de feu concentrée.
+6,PULVERISATEUR-X,Tous les adversaires/Longue/E/Rayon\nRayon affectant une zone.
+7,Lame de fer,Un adversaire/Longue/P/Aura/Tranchant\nTranche le métal sans même le toucher.
+8,Pluie de flèches,Tous les adversaires/Longue/E/Perforant\nUne pluie de flèches de lumière s'abat du ciel.
+9,Flèche céleste,Un adversaire/Longue/E/Perforant\nAttaque de lumière semblable à une étoile filante
+10,Arc doré,Un adversaire/Longue/E/Aura/Perforant\nAttaque phys. et psy. & annule effets d'état
+11,Ronde de glace,Un adversaire/Courte/P/Glace/Tranchant\nCoup de pied tournoyant avec lames aux jambes
+12,Coup de pied en puissance,Un adversaire/Courte/P/Feu/Impact\nAttaque furieuse et très rapide
+13,Dispersion,Tous les adversaires/Longue/E/Rayon\nAttaque de rayon dispersée sur une zone
+14,Impact de météore,Un adversaire/Longue/E/Feu\nAttaque de météore géant
+15,Rayon dévastateur,Un adversaire/Longue/E/Rayon\nLibère un rayon semblable à une lance
+16,Déluge de Gatling,Un adversaire/Longue/P/Perforant\nAnnihilation par tirs rapides
+17,Ailes de lumière,Un adversaire/Courte/P/Aura/Tranchante\nDeux rayons de lumière lacèrent l'adversaire
+18,Tempête de glace,Un adversaire/Longue/E/Glace\nUne rafale de vent et de glace
+19,Couronne de feu,Un adversaire/Longue/E/Feu\nUne rafale de balles chauffées à blanc
+20,Rayon d'Odin,Un adversaire/Longue/E/Rayon\nTir synchronisé avec l'esprit de l'attaquant
+21,Lame du clair de lune,Tous les adversaires/Longue/E/Aura\nUn rayon de lune se reflète sur une épée tirée

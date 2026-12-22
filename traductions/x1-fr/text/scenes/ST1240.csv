@@ -1,0 +1,42 @@
+id,context,original,text
+ST1240:114,ST1240.<init>,"Say, have you heard about the planet disappearance incident?","Dites, avez-vous entendu parler de la planète qui a disparu ?"
+ST1240:102,ST1240.<init>,"A planet called Ariadne completely disappeared. The Federation government still doesn't know the cause of it, ","Une planète du nom d'Ariadne a complètement disparu. Le gouvernement de la Fédération n'en connait toujours pas la cause,"
+ST1240:137,ST1240.<init>,and the people who disappeared with the planet are still missing too. Some think it's the work of Gnosis. , et les gens qui ont disparu en même temps que la planète sont toujours portés disparus. Certains pensent qu'il s'agit d'un coup des Gnosis.
+ST1240:109,ST1240.<init>,"In any case, it's a terrible incident.","Dans tous les cas, c'est terrible."
+ST1240:126,ST1240.<init>,The truth of that incident is still a mystery. I can't believe that a planet could disappear without a trace.,La vérité sur cet incident est toujours un mystère. Je ne peux imaginer qu'une planète disparaisse sans laisser de trace.
+ST1240:131,ST1240.<init>,Welcome!,Bienvenue !
+ST1240:129,ST1240.<init>,We have everything from A.G.W.S. beam cannons to toilet paper. There's nothing you can't get here!,"Nous avons de tout, des canons à particules pour A.G.W.S. au papier toilette. Il y a tout ce que vous pouvez souhaiter ici !"
+ST1240:132,ST1240.<init>,What do you need?,De quoi avez-vous besoin ?
+ST1240:121,ST1240.<init>,Thank you very much! We look forward to your next visit.,Merci beaucoup ! Au plaisir de vous revoir.
+ST1240:125,ST1240.<init>,The selection here is the best in the Dock Colony. I can even get my grandkids' diapers here. The world's certainly become a convenient place.,Vous avez ici le plus grand choix d'articles de la Colonie. Je peux même avoir des couches pour mes petits enfants. Le monde est devenu un endroit plus pratique.
+ST1240:130,ST1240.<init>,"We went through some awful times during the war. The establishment of the Miltian Charter after the war was our saving grace. It would have been wrong to treat
+the Realians like murderers.","Nous avons connu des temps difficiles pendant la guerre. La constitution de la Charte Miltian après la guerre nous a sauvés. Ca n'aurait pas été normal de traiter
+les Realians comme des meurtriers."
+ST1240:113,ST1240.<init>,"Oh, yeah.","Oh, ouais."
+ST1240:107,ST1240.<init>,I heard the Charter passed through Parliament because the Executive Committee Director of the Federation government at the time pushed it through.,"J'ai entendu dire qu'à l'époque, la Charte a été adoptée par le Parlement parce que le Directeur du Comité Exécutif du Gouvernement de la Fédération l'a fait passer."
+ST1240:123,ST1240.<init>,The Executive Committee Director at the time?,Qui était le Directeur du Comité Exécutif ?
+ST1240:106,ST1240.<init>,I don't know. I think it was some bigwig from a large corporation.,Je ne sais pas. Il devait s'agir d'une personne importante venant d'une grande société.
+ST1240:104,ST1240.<init>,"Hey, did you hear?","Hé, vous avez entendu ?"
+ST1240:115,ST1240.<init>,Some people were attacked in that alleyway just now. The perpetrator is supposedly a Federation soldier.,Des gens se sont fait attaquer dans la ruelle. Le criminel serait un soldat de la Fédération.
+ST1240:112,ST1240.<init>,It's such a dangerous world.,On vit vraiment dans un monde dangereux.
+ST1240:110,ST1240.<init>,Isn't it so dangerous? The people who were attacked seem to be in serious condition.,"C'est inquiétant, non ? Les victimes sont gravement blessés."
+ST1240:128,ST1240.<init>,There's also a rumor that there's a soldier wandering around...I don't feel safe walking around outside anymore.,Il y aussi une rumeur comme quoi un soldat traine dans les parages... Je ne me sens plus en sécurité désormais.
+ST1240:105,ST1240.<init>,"Hey, did you hear? A soldier apparently started a fight in the alley there, and I heard his opponents are in critical condition. Isn't that terrible?","Dites, vous êtes au courant ? Un soldat aurait déclenché une bagarre dans la ruelle, là, et ses adversaires seraient dans un état critique. C'est affreux, non ?"
+ST1240:133,ST1240.<init>,Why do they allow such dangerous soldiers to run around doing as they please?,Pourquoi laisse-t-on des soldats aussi dangereux se promener et faire ce qu'ils veulent ?
+ST1240:124,ST1240.<init>,The Federation government pretends not to see this situation. They're completely hopeless.,Le gouvernement de la Fédération fait semblant de ne pas être au courant de notre situation. Ils sont désespérant.
+ST1240:122,Tom,"That's really weird.
+","C'est vraiment bizarre.
+"
+ST1240:127,Tom,"There used to be a pink ghost doll at this shop. Where did it go? It broke really easily, so maybe it got thrown away.","Il y avait une poupée fantôme rose dans ce magasin. Où est-elle ? Elle se casse très facilement, alors peut-être qu'elle a été jetée."
+ST1240:103,Tom,"Actually, that pink doll speaks.",Cette poupée rose parle vraiment.
+ST1240:111,Tom,"It broke easily, but if you spoke to it kindly, it would tell you all sorts of things!","Elle se casse facilement, mais si vous lui parlez gentiment, elle vous dit toutes sortes de choses !"
+ST1240:108,Tom,"If you happen to find it somewhere, please be kind to it for me!","Si jamais vous la trouvez, voulez-vous bien me la ramenez s'il vous plaît ?"
+ST1240:136,ST1240.Talk_npc2_1,"Yes, I have
+No, I haven't","Oui
+Non"
+ST1240:135,ST1240.Talk_npc2_2,"Yes, I did
+No, I haven't","Oui
+Non"
+ST1240:134,ST1240.Talk_npc2_2,"Yes
+No","Oui
+Non"

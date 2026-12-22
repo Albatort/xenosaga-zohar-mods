@@ -1,0 +1,29 @@
+id,context,original,text
+8950:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8950:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8950:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8950:114,Albedo,"[Albedo]Hey, what are you doing there\nMr. Goody Two-Shoes?<f>","[Albedo]Hé, que fais-tu là\nM. le bon samaritain ?<f>"
+8950:116,Dmitri,"[Dmitri]So, you're still alive you\nworthless failure. Why do\nyou interfere now?<f>","[Dmitri]Donc, tu es toujours en vie le\nraté. Pourquoi intervenir\nmaintenant ?<f>"
+8950:118,Albedo,[Albedo]Shut up. I don't have any business\nwith you.<f>,[Albedo]Ferme-là. Je ne suis pas là pour\ntoi.<f>
+8950:120,Albedo,[Albedo]I'm talking to the bastard who's\nhiding in the shadows.<f>,[Albedo]Je parle au bâtard qui se cache\ndans l'ombre.<f>
+8950:122,Albedo,[Albedo]You want to please our dear old\nDad that much? You've always\nbeen that way.<f>,[Albedo]Tu tiens tant que ça à plaire à\nnotre bon vieux Papa ? C'est ce\nque tu as toujours fait.<f>
+8950:124,Dmitri,[Dmitri]You're wasting your time.\nHe can't hear you!<f>,[Dmitri]Tu perds ton temps.\nIl ne peut pas t'entendre !<f>
+8950:126,Albedo,[Albedo]Really? He sure seems to be hearing\nme.<f>,[Albedo]Vraiment ? Il a pourtant l'air\nde m'entendre.<f>
+8950:128,Dmitri,[Dmitri]Augh! Wha-what?!<f>,[Dmitri]Augh ! Qu... quoi ?<f>
+8950:130,Gaignun,[Gaignun]J-Jr...<f>,[Gaignun]J... Jr...<f>
+8950:132,Jr.,[Jr.]Gaignun!<f>,[Jr.]Gaignun !<f>
+8950:134,Gaignun,[Gaignun]Kill me. Hurry.<f>,[Gaignun]Tue-moi. Vite.<f>
+8950:136,Gaignun,"[Gaignun]Right now, while I have my will, it's\npossible!<f>","[Gaignun]Tout de suite, tant que j'ai le\ncontrôle, c'est possible !<f>"
+8950:138,Gaignun,[Gaignun]Hurry!<f>,[Gaignun]Vite !<f>
+8950:140,Jr.,[Jr.]How can you say that?! I could\nnever--<f>,[Jr.]Comment peux-tu dire ça ?\nJe ne pourrais jamais...<f>
+8950:142,Albedo,"[Albedo]My, my, you're still a softy.<f>","[Albedo]Eh bien, tu es toujours du genre\nsensible.<f>"
+8950:144,Albedo,[Albedo]You won't save anyone like that.<f>,[Albedo]Tu ne sauveras personne de cette\nfaçon.<f>
+8950:146,Albedo,[Albedo]It's what he wants. Hurry up and\ndo it.<f>,[Albedo]C'est ce qu'il veut.\nDépêche-toi de le faire.<f>
+8950:148,Albedo,[Albedo]You have the power!<f>,[Albedo]Tu en as le pouvoir !<f>
+8950:150,Jr.,[Jr.]I can't!<f>,[Jr.]Je ne peux pas !<f>
+8950:152,Albedo,[Albedo]Sure you can. You killed me. It's the\nsame thing.<f>,[Albedo]Bien sûr que tu le peux ! Tu m'as\nbien tué ! C'est la même chose.<f>
+8950:154,Albedo,[Albedo]It should be easy for you.<f>,[Albedo]Ca devrait être facile pour toi.<f>
+8950:156,Jr.,"[Jr.]No, I--<f>","[Jr.]Non, je...<f>"
+8950:158,Albedo,"[Albedo]Then, want me to do it? It'd be easy\nwith the power I have now.<f>","[Albedo]Alors, tu veux que je le fasse ?\nCa me sera facile avec le pouvoir\nque j'ai acquis.<f>"
+8950:160,Jr.,[Jr.]Stop!<f>,[Jr.]Arrête !<f>
+8950:162,Albedo,"[Albedo]Good, that's it. Now, release your\npower!<f>","[Albedo]Bien, c'est ça. Maintenant,\nlibère ton pouvoir !<f>"

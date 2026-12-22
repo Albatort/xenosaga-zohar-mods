@@ -1,0 +1,24 @@
+id,context,original,text
+3180:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3180:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3180:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3180:112,Nielsen,[Nielsen]<l3>What's going on?<w15> Our Realians\nbecame <kberserk> when the descent\noperation started!<w45>,[Nielsen]<l3>Que se passe-t-il ?<w15> Nos Realians\nsont devenus <kfous>dès que\nl'invasion à commencé !<w45>
+3180:113,"extalk.KeyWait, keyword of a <k...> tag",berserk,fous
+3180:114,Nielsen,"[Nielsen]<l2>Hey, can you activate the <ksprinklers>\nand put out this fire?<w45>","[Nielsen]<l2>Hé,  pouvez-vous activer les\n<kgicleurs>pour éteindre l'incendie ?<w45>"
+3180:115,"extalk.KeyWait, keyword of a <k...> tag",sprinklers,gicleurs
+3180:116,Nielsen,[Nielsen]<l3>They started saying they heard\na song.<w15> But I couldn't hear\nanything.<w45>,[Nielsen]<l2>Ils disaient entendre une chanson.<w15>\nMais je n'entendais rien du tout.<w45>
+3180:117,Nielsen,[Nielsen]<l2>The switch to the sprinkler system\nis next to the elevator.<w15> Hurry.<w45>,[Nielsen]<l2>Le bouton du système anti-incendie\nest à côté de l'ascenseur.<w15> Vite.<w45>
+3180:118,Nielsen,"[Nielsen]<l5>I <kowe you one>.<w15> I may be a\ncombat Realian, but we're still protein-\nbased like human beings.<w15> If we\ncatch fire, we're pretty much done\nfor in a short amount of time.<w45>","[Nielsen]<l5>Je <kvous en dois une>.<w15> Je suis\npeut-être un Realian de combat, mais\nnous sommes fait à base de protéines\ncomme les êtres humains.<w15> Si on s'enflamme,\nc'en est fini de nous en peu de temps.<w45>"
+3180:119,"extalk.KeyWait, keyword of a <k...> tag",owe you one,vous en dois une
+3180:120,Nielsen,"[Nielsen]<l2>It's not much, but I hope you'll\nfind this useful!<w45>","[Nielsen]<l3>Ce n'est pas grand chose, mais\nj'espère que vous trouverez cela\nutile !<w45>"
+3180:121,Nielsen,[Nielsen]<l3>There's got to be some Realians\nwho are still in their <kright minds>!<w15>\nAre we all going to be crazy?<w45>,[Nielsen]<l3>Il doit encore y avoir des Realians\n<ksains d'esprit>!<w15> Allons-nous\ndevenir fous ?<w45>
+3180:122,"extalk.KeyWait, keyword of a <k...> tag",right minds,sains d'esprit
+3180:123,Nielsen,[Nielsen]<l3>What in the world is this song\nthe Realians were talking about\nbefore they went crazy?<w45>,[Nielsen]<l3>Que pouvait bien être cette chanson\ndont les Realians parlaient avant\nde devenir fous ?<w45>
+3180:137,Security Management,[Security Management]Activating sprinklers.,[Sécurité]Activation des gicleurs.
+3180:141,Security Management,[Security Management]The use of elevators within the facility is currently \nrestricted in accordance with the declaration of \nmartial law. Please use the emergency exits.,[Sécurité]L'utilisation des ascenseurs est actuellement restreinte\nconformément à la déclaration de la loi martiale.\nVeuillez emprunter les issues de secours.
+3180:142,"talk.Msg, talk window",No response.,Pas de réponse.
+3180:143,Maltia,[Maltia]<l1>I'm...<w15>I'm<w15> done<w15> for...<w45>,[Maltia]<l1>Je suis...<w15> Je suis<w15> fou<w15>tu...<w45>
+3180:145,Maltia,[Maltia]<l3>M...monsters!<w15> Help me!<w15>\nHurry!<w15> Hurry!!<w15> They're\ngonna get me!<w45>,[Maltia]<l2>Des m... monstres !<w15> A l'aide !<w15>\nVite !<w15> Vite !!<w15> Ils vont m'avoir !<w45>
+3180:147,Security Management,[Security Management]Emergency alert: Fires have broken out within the \nfacility. Staff in each wing are instructed to activate \ntheir respective fire control systems.\n,[Sécurité]Alerte : Des incendies se sont déclarés dans\nle bâtiment. Le personnel est chargé d'activer\nle système anti-incendie.\n
+3180:148,Steve,[Steve]<l3>The song...<w15>I can...<w15>hear\nthe song...<w15> That <ksong> is...<w15>\nIt's<w15> too late...<w15>...,[Steve]<l3>La chanson...<w15> Je peux...<w15> entendre\nla chanson...<w15> Cette <kchanson> est...<w15>\nIl est<w15> trop tard...<w15>...
+3180:149,"extalk.KeyWait, keyword of a <k...> tag",song,chanson

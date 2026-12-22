@@ -1,0 +1,78 @@
+# 1006 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+149 205 A tous les vaisseaux, sortie terminée.
+205 255 Passage du moteur principal\en mode furtif.
+266 339 Maintien de la vitesse actuelle\jusqu'au retrait du secteur.
+380 513 Nous quittons l'emplacement\actuel à 13 h sur le 22e.
+524 629 Retrait dans sept heures,\16 minutes et 30 secondes.
+673 778 Prochaine colonne U.M.N.\dans sept heures et 36 minutes.
+785 889 Tous les sauts de porte\des autres secteurs resteront\hors ligne jusqu'à ce moment.
+1466 1509 On est presque arrivés chez nous...
+1575 1591 Oui, chef.
+1613 1681 Nous ferons notre dernier saut\de porte à la prochaine colonne.
+1729 1758 On y est presque.
+1826 1884 On a réussi à aller jusqu'ici,\ça va aller !
+1896 1991 Les probabilités de contact entre\colonnes sont très faibles, statistiquement...
+2010 2142 Et puis ce champ d'astéroïdes va permettre\de cacher la flotte, ils ne la verront pas.
+2246 2362 Alors comme ça, Pollyanna pense\que ces astéroïdes vont nous protéger.
+2384 2426 Désolée, monsieur.
+2444 2508 Je vous trouve un peu\susceptible, Commandant.
+2539 2565 Il y a un problème ?
+2578 2635 Non...\bien sûr que non...
+2651 2763 Depuis que nous avons récupéré\cet objet il y a 10 jours, tout\le monde est un peu nerveux.
+2778 2855 Et nous avons encore du\chemin à faire avant d'arriver\à la zone de communication...
+2861 2911 Je peux comprendre ce que ressent\le Commandant.
+2966 3009 Oui...Capitaine....
+3042 3155 Pouvez-vous...euh..., nous\débriefer sur la situation actuelle ?
+3188 3303 Nos ordres prioritaires de la Fédération\Galactique étaient d'inspecter
+3303 3382 la planète disparue et\d'aider les chercheurs,
+3399 3472 mais depuis que nous\avons récupéré cet objet,
+3478 3562 on dirait que...\'ensemble de la mission a changé.
+3600 3661 Qu'est-ce que c'est\exactement, cette chose ?
+3683 3709 Je ne sais pas.
+3731 3796 L'équipe de recherche ne m'a\toujours rien transmis pour le moment.
+3834 3894 Mais comme je l'ai déjà dit,
+3919 3994 ils en ont également après\cet objet apparemment...
+4004 4072 C'est une information officieuse, bien sûr.
+4095 4204 Et à propos des rumeurs concernant les\blessés pendant le processus d'extraction...?
+4213 4293 Même si c'était vrai, cela ne\nous regarde pas.
+4318 4391 L'équipe de recherche a ses\propres ordres à traiter.
+4444 4540 Les seules instructions claires\que nous avons reçues...
+4560 4649 étaient que des objets repérés dans\cette zone étaient à récupérer,
+4676 4750 et que leur récupération\était top-prioritaire.
+4778 4847 Top-prioritaire ?\Qu'est-ce que tout cela signifie ?
+4867 4966 Cela signifie que, cette mission\est plus importante que nos vies.
+5087 5162 Allons, allons, inutile de les effrayer.
+5162 5246 Ces ordres reflètent l'importance\de cette mission
+5246 5311 aux yeux du gouvernement de la Fédération\Galactique, c'est tout.
+5316 5368 Restez concentré et soyez prudent.
+5373 5412 Je comprend, monsieur.
+5416 5486 La flotte entière a été\rénovée pour cette mission.
+5495 5601 En plus, si jamais il y a une urgence,\nous pouvons avoir recours à notre atout.
+5614 5731 Ahh, oui, à propos...\Quelles sont les dernières nouvelles ?
+5772 5860 Ils ont planifié de rendre les\rapports A-7 aujourd'hui.
+5886 5935 A-7, hein...
+5949 6023 Plus qu'un pas avant que cela\ne soit complètement opérationnel.
+6036 6087 C'est bientôt l'heure, je suppose...
+6112 6174 Lieutenant,\demandez au Chef Uzuki
+6174 6234 de venir sur le pont\dès que ses données seront prêtes.
+6255 6314 Demandez-lui également d'apporter\toutes les données précédentes.
+6323 6347 Oui, chef.
+6549 6583 Quel atout ?
+6609 6663 Parlait-il de\ce droïde de combat?
+6675 6740 C'est exact.\Tu ne savais pas ?
+6769 6837 Wow, alors c'est vrai...
+6851 6954 Hé, j'ai entendu dire que le projet\était vraiment en retard.
+6978 7024 Tu ne peux pas leur en vouloir.
+7033 7130 Il y avait eu des blessés pendant\le dernier test de démarrage il y a 2 ans.
+7138 7179 Ils sont devenus plus\méfiants du coup.
+7182 7276 C'est incroyable, quand on pense qu'ils\fabriquent un androïde de nos jours.
+7303 7394 Les seuls endroits où j'ai pu en voir sont\dans les vieux romans de science fiction.
+7428 7504 En tout cas, atout ou pas,\ce n'est toujours qu'un projet.
+7509 7604 Et ce n'est pas comme-ci un seul\androïde allait faire la différence.
+7606 7719 Tout ce projet donne seulement l'occasion\aux gars de Vector de se vanter.
+7731 7797 Le loisir d'une personne qui n'est plus à\la page, c'est tout.
+7800 7876 J'ai entendu dire que leurs modèles\commerciaux étaient très différents
+7876 7951 entre ceux qui ont déjà été\au combat et les autres.
+7969 8075 Ils disaient mieux vaut être ignorant...\il semble qu'ils avaient raison.
+8078 8095 Commandant ?!
+8162 8227 Je suis envieux, voilà tout.

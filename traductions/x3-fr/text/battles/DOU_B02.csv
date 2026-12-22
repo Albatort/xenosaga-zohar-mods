@@ -1,0 +1,9 @@
+id,context,original,text
+DOU_B02:9,"bat.msgOpen, battle message",Heat should work now that Mai is angry.,Mai est sensible à Provocation\nmaintenant qu'elle est en colère.
+DOU_B02:14,"bat.msgOpen, battle message","Mai Protection activated!\nWhen Mai suffers damage,\n<col284680>Counter Boost<cole> will activate!","Activation de la protection pour Mai !\nLorsque Mai subit des dégâts,\n<col284680>Un contre<cole> sera activé !"
+DOU_B02:16,"bat.msgOpen, battle message",Protection ended! Functionality\ntemporarily reduced!,Fin de la Protection ! Fonction\ntemporairement réduite !
+DOU_B02:17,"bat.msgOpen, battle message",No longer able to fire missiles.,Tires de missiles impossibles.
+DOU_B02:20,"bat.msgOpen, battle message",Leupold's left arm is not functioning.,Le bras gauche de Leupold ne fonctionne plus.
+DOU_B02:24,"bat.msgOpen, battle message",Leupold has gone out of control.\n<col284680>Missile launch limiter disengaged!<colFFFFFF>,Leupold est devenu incontrôlable.\n<col284680>Désactivation du limiteur de lancement de missiles !<colFFFFFF>
+DOU_B02:28,"bat.msgOpen, battle message",Leupold's left arm is damaged.,Le bras gauche de Leupold est endommagé.
+DOU_B02:29,"bat.msgOpen, battle message",Mai activated an emergency system to neutralize Heat.,Mai a activé un système d'urgence pour neutraliser Provocation.

@@ -1,0 +1,29 @@
+id,context,original,text
+8590:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8590:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8590:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8590:113,Shion,[Shion]J-Jin...<f>,[Shion]J... Jin...<f>
+8590:115,Shion,[Shion]I--<f>,[Shion]Je...<f>
+8590:117,Jin,[Jin]You fainted from exhaustion. You\nreally should rest more.<f>,[Jin]Tu t'es évanouie d'épuisement.\nTu devrais vraiment te reposer\ndavantage.<f>
+8590:119,Jin,[Jin]Or you just refuse to hear advice\nfrom a quack?<f>,[Jin]Ou refuses-tu simplement d'écouter\nles conseils d'un charlatan ?<f>
+8590:121,Shion,[Shion]I'm sorry. I'll be more careful.<f>,[Shion]Je suis désolée. Je ferai plus\nattention.<f>
+8590:123,Shion,"[Shion]Jin, I-I met Dad.<f>","[Shion]Jin, J'ai... j'ai rencontré Papa.<f>"
+8590:125,Jin,[Jin]I see.<f>,[Jin]Je vois.<f>
+8590:127,Shion,[Shion]Aren't you going to ask what we\ntalked about?<f>,[Shion]Tu ne vas pas me demander de quoi\nnous avons discuté ?<f>
+8590:129,Jin,[Jin]I don't think I need to. I doubt you\nwere able to have much of a\nconversation with him.<f>,[Jin]Je ne pense pas en avoir besoin.\nJe doute que tu aies pu avoir une\ngrande conversation avec lui.<f>
+8590:131,Jin,[Jin]You wouldn't be able to keep yourself\ncomposed enough for that.<f>,[Jin]Tu ne pourrais pas rester assez\ncalme pour ça.<f>
+8590:133,Shion,[Shion]You're being mean.<f>,[Shion]Tu es méchant.<f>
+8590:137,Allen,[Allen]Chief?<f>,[Allen]Chef ?<f>
+8590:139,Shion,[Shion]The U-TIC Organization had\nVessels of Anima.<f>,[Shion]L'Organisation U-TIC possède\ndes Réceptacles d'Anima.<f>
+8590:141,Shion,"[Shion]From what Professor Mizrahi\nsaid, they're needed to activate\nthe Zohar.<f>","[Shion]D'après le Professeur Mizrahi,\nils sont nécessaires pour activer\nle Zohar.<f>"
+8590:143,Shion,"[Shion]If we can stop their experiment,\nwe can prevent Miltia's space-\ntime anomaly.<f>","[Shion]Si nous arrivons à stopper leur\nexpérience, nous pourrons empêcher\nl'anomalie spatio-temporel de Miltia.<f>"
+8590:145,Shion,[Shion]And if we're able to do that--<f>,[Shion]Si nous y parvenons...<f>
+8590:147,Jin,[Jin]we might have a chance to save Mother\nand the others.<f>,[Jin]nous aurons une chance de sauver\nMaman et les autres.<f>
+8590:149,Shion,"[Shion]Also, if we can use the Vessels of\nAnima,<f>","[Shion]En outre, si nous sommes capables\nd'utiliser les Réceptacles d'Anima,<f>"
+8590:151,Shion,[Shion]we might be able to get the\nenergy needed to return to our\noriginal world.<f>,[Shion]il nous serait possible d'obtenir\nl'énergie nécessaire pour revenir\ndans notre époque.<f>
+8590:153,Shion,[Shion]We might also be able to find\nout what Professor Mizrahi was\nreally trying to do.<f>,[Shion]Nous pourrions aussi savoir ce\nque le Professeur Mizrahi essayait\nde faire.<f>
+8590:155,Jin,[Jin]That may indeed be possible. But\nthe risk is too great.<f>,[Jin]C'est possible. Mais c'est trop\nrisqué.<f>
+8590:157,Shion,[Shion]But we don't know what's going\nto happen to us either way!<f>,[Shion]Mais nous ne savons pas ce qui va\nnous arriver de toute façon !<f>
+8590:159,Shion,[Shion]Don't try to stop me.<f>,[Shion]N'essaie pas de m'arrêter.<f>
+8590:161,Shion,[Shion]This is a past I don't want. I'm going\nto change it.<f>,[Shion]Je ne veux pas de ce passé.\nJe vais le changer.<f>
+8590:163,Jin,"[Jin]Shion, you need your past to be\nwho you are now.<f>","[Jin]Shion, tu as besoin de ton passé\npour être celle que tu es\nmaintenant.<f>"

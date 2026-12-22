@@ -1,0 +1,6 @@
+id,context,original,text
+ST1010:48,ST1010.<init>,There is key card labeled /[color(0x329bbe)]Card No. 3/[color(0x808080)]. Pick it up?,il y a une carte d'accès avec l'inscription /[color(0x329bbe)]Carte Numéro 3/[color(0x808080)]. La prendre ?
+ST1010:50,ST1010.<init>,You have obtained /[color(0x329bbe)]Card No. 3/[color(0x808080)].,Vous avez obtenu la /[color(0x329bbe)]Carte Numéro 3/[color(0x808080)].
+ST1010:49,ST1010.DefaultMenu,"Yes
+No","Oui
+Non"

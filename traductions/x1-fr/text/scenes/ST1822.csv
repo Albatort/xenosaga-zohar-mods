@@ -1,0 +1,21 @@
+id,context,original,text
+ST1822$Mapunits:15,ST1822$Mapunits.Evt1,Bridge,Pont
+ST1822:80,ST1822.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1822:66,ST1822.<init>,Cancelled destination input.,Annulation de la destination.
+ST1822:70,ST1822.<init>,Go to the bridge?,Aller sur le pont ?
+ST1822:63,ST1822.<init>,'Bridge Station','Station du Pont'
+ST1822:82,ST1822.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST1822:76,ST1822.KickEvent,"Hangar
+Park
+Isolation Area
+Dock
+Residential Area
+Cancel","Hangar
+Parc
+Zone de Confinement
+Quai
+Zone Résidentielle
+Annuler"
+ST1822:83,ST1822.KickEvent,"Yes
+No","Oui
+Non"

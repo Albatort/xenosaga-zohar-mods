@@ -1,0 +1,33 @@
+id,context,original,text
+8800:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8800:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8800:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8800:113,Shion,"[Shion]Kevin, what should I do?<f>","[Shion]Kevin, que devrais-je faire ?<f>"
+8800:115,Shion,"[Shion]Am I just going to disappear\nfrom this world, unable to do\nanything?<f>","[Shion]Est-ce que je vais disparaître\nde ce monde, incapable de faire\nquoi que ce soit ?<f>"
+8800:119,Shion,[Shion]Jin?<f>,[Shion]Jin ?<f>
+8800:121,Shion,"[Shion]Jin, why? Why didn't you let me go?<f>","[Shion]Jin, pourquoi ? Pourquoi tu ne\nm'as pas laissée partir ?<f>"
+8800:123,Shion,[Shion]Why did you get in my way?<f>,[Shion]Pourquoi m'y as-tu empêchée ?<f>
+8800:126,Shion,"[Shion]If I'd gone with Kevin, I might have\nbeen able to be happy.<f>","[Shion]Si j'étais partie avec Kevin,\nj'aurais pu être heureuse.<f>"
+8800:128,Jin,[Jin]Do you really think so?<f>,[Jin]Tu le penses vraiment ?<f>
+8800:130,Shion,[Shion]What do you know?! You don't know\nanything about him!<f>,[Shion]Qu'est-ce que tu en sais ?\nTu ne sais rien de lui !<f>
+8800:132,Shion,[Shion]I'm going to die. Like Mom.<f>,[Shion]Je vais mourir. Comme Maman.<f>
+8800:134,Shion,[Shion]Are you saying you don't care?!<f>,[Shion]Tu t'en fous ?<f>
+8800:136,Jin,[Jin]Don't be stupid.<f>,[Jin]Ne sois pas bête.<f>
+8800:138,Jin,[Jin]No brother wants to see his\nsister die.<f>,[Jin]Aucun frère ne souhaite voir\nsa sœur mourir.<f>
+8800:140,Shion,[Shion]Then-then don't interfere. Let me\ngo to Kevin!<f>,[Shion]Alors... alors ne t'en mêle pas.\nLaisse-moi rejoindre Kevin !<f>
+8800:142,Shion,[Shion]Don't take anything else from me!<f>,[Shion]Ne m'arrachez plus rien !<f>
+8800:144,Jin,[Jin]Shion!<f>,[Jin]Shion !<f>
+8800:146,Shion,[Shion]Get out!<f>,[Shion]Va-t'en !<f>
+8800:148,KOS-MOS,[KOS-MOS]Is it all right for you to leave the\nroom?<f>,[KOS-MOS]Pouvez-vous quitter la pièce ?<f>
+8800:150,Jin,[Jin]Completely pathetic.<f>,[Jin]Complètement pathétique.<f>
+8800:152,KOS-MOS,"[KOS-MOS]Currently, Shion's mental\nbalance is in an extremely\nunstable state.<f>","[KOS-MOS]Actuellement, l'équilibre mental\nde Shion est extrêmement instable.<f>"
+8800:154,KOS-MOS,[KOS-MOS]That is the likely cause of her\nattitude towards you.<f>,[KOS-MOS]Sans doute à cause de son attitude\nenvers vous.<f>
+8800:156,KOS-MOS,"[KOS-MOS]Given time, she should return\nto her original mental state.<f>","[KOS-MOS]Avec du temps, elle devrait\nretrouver son état mental initial.<f>"
+8800:158,Jin,[Jin]That's not what I mean.<f>,[Jin]Tu m'as mal compris.<f>
+8800:160,Jin,[Jin]I'm pathetic for being unable to\nhelp Shion when she needs me\nthe most.<f>,[Jin]C'est moi qui suis pathétique\nd'être incapable d'aider Shion\nquand elle en a le plus besoin.<f>
+8800:162,Jin,[Jin]I might as well be a stranger!<f>,[Jin]Je pourrais aussi bien être un\nétranger !<f>
+8800:164,Jin,[Jin]I'm unable to do anything for her\nas her brother.<f>,[Jin]Je ne peux rien faire pour elle\nen tant que frère.<f>
+8800:166,Jin,"[Jin]KOS-MOS, not that I believe the\nwords of that Testament,<f>","[Jin]KOS-MOS, ce n'est pas que je crois\naux paroles de ce Testament,<f>"
+8800:168,Jin,[Jin]but it might really be for the best\nto remove you from Shion.<f>,[Jin]mais il se pourrait qu'il vaille\nmieux t'éloigner de Shion.<f>
+8800:170,Jin,"[Jin]But right now, you are the only one\nwho can save her.<f>","[Jin]Mais pour l'instant, tu es la\nseule à pouvoir la sauver.<f>"
+8800:172,Jin,[Jin]Please. Help Shion.<f>,[Jin]S'il te plaît. Aide Shion.<f>

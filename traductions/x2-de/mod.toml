@@ -1,0 +1,6 @@
+id = "x2-de"
+name = "Xenosaga Episode II - Deutsch"
+version = "0.1"
+game = "x2"
+author = "Offizielle europäische Übersetzung; Anpassung für Zohar"
+description = "German text from the European release, for the NTSC-U discs. Enable only one language mod at a time."

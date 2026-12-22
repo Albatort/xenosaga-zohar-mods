@@ -1,0 +1,8 @@
+id,context,original,text
+ST2800:61,MOMO,Oh?! This is combat armor exclusively for the 100-Series Observational Units!!,Oh ?! C'est une armure de combat créée exclusivement pour les Unités d'Observation de Série 100 !!
+ST2800:58,MOMO,"I'd heard of it, but I never thought it actually existed!!","J'en avais entendu parler, mais je ne pensais pas qu'elle existait !!"
+ST2800:60,ST2800.<init>,"Learned Tech Attack, ""MOMO's Kiss.""","Vous avez appris la Technique : ""MOMO's Kiss""."
+ST2800:59,ST2800.<init>,"Learned Ether, ""Starlight.""","Vous avez appris l'Ether : ""Starlight""."
+ST2800:62,ST2800.yesno,"Yes
+No","Oui
+Non"

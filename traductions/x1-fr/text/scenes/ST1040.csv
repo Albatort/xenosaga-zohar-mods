@@ -1,0 +1,41 @@
+id,context,original,text
+ST1040:320,Jr.,It's locked electronically.,C'est verrouillé électroniquement.
+ST1040:319,Jr.,It's inscribed with a large number 4. Don't think I can open it with my bare hands.,Il y a un grand numéro 4 de marqué. Je ne pense pas pouvoir l'ouvrir de mes mains.
+ST1040:354,ST1040.<init>,There is a switch. Press it?,Il y a un interrupteur. Appuyer dessus ?
+ST1040:298,ST1040.<init>,"'Door No. 4 switch'
+","'Interrupteur de la Porte Numéro 4'
+"
+ST1040:297,ST1040.<init>, Operate it?, Appuyer dessus ?
+ST1040:321,Jr.,It's locked electronically. I can see a switch flashing in the back.,C'est verrouillé électroniquement. Je peux voir un interrupteur clignoté derrière.
+ST1040:326,ST1040.<init>,"Little Master, your goal is the ship's bridge. The layout of this ship is rather unique, so its location is currently unknown. The other units have been dispatched to get control of the enemy forces. We'll take care of things here, so please go after the rest.","Petit Maître, votre but est d'atteindre le pont du vaisseau. L'agencement de ce vaisseau est plutôt unique, donc la localisation du pont est inconnue. Les autres unités ont été déployées pour contrôler les forces ennemis. Nous avons des choses à faire ici, alors veuillez poursuivre la mission."
+ST1040:304,ST1040.<init>,"According to the recon data from the lead squadron, some areas are booby-trapped. Please be careful.","Selon les données de reconnaissance fournies par l'équipe d'assaut, certaines zones sont piégées. Faites attention."
+ST1040:325,ST1040.<init>,"Little Master, please head to the bridge at once. Leave this area to us.","Petit Maître, dirigez-vous au plus vite vers le pont. Laissez-nous nous occuper de cette zone."
+ST1040:351,ST1040.<init>,"That idiot! He said he'd...pull out second, but he ended up being the first to run! He got scared just because we got some casualties! He's so incompetent!","Quel idiot ! Il a dit qu'il... en avait pour une seconde, mais c'était pour fuir le premier ! Il a eu peur parce qu'on a eu quelques blessés ! Quel incompétent !"
+ST1040:323,ST1040.<init>,"Little Master, if you find him, please tell him to come right back immediately.","Petit Maître, si vous le trouvez, dites-lui de revenir immédiatement."
+ST1040:324,ST1040.<init>,"Little Master, if you find that idiot, please tell him to return to his post.","Petit Maître, si vous trouvez cet idiot, dites-lui de retourner à son poste."
+ST1040:353,ST1040.<init>,The enemy's defensive line seems to be located down this corridor and to the right. It's possible that mulitple enemies have set up an ambush.,La ligne de défense ennemi semble se trouver au bout de ce couloir sur la droite. Il est possible que les ennemis aient préparé une embuscade.
+ST1040:340,ST1040.<init>,Please watch your six.,Surveillez vos arrières.
+ST1040:316,ST1040.<init>,"I believe you'll be able to get past easily if you avoid unnecessary battles. As they say, ""A wise man never courts danger.""","Vous devriez facilement vous frayer un chemin si vous évitez les combats. Comme ils disent : ""Un homme sage ne courtise jamais le danger."""
+ST1040:339,ST1040.<init>,Please do not recklessly fire your gun or poke around suspicious locations.,Ne tirez pas sans réfléchir et ne fouillez pas les endroits douteux.
+ST1040:349,ST1040.<init>,Talking to yourself will not change the situation. Let us hurry on!,Parlez tout seul ne changera rien. Dépêchons-nous !
+ST1040:327,ST1040.<init>,"May I ask you one thing? Little Master, do you ever get scared before a fight?","Puis-je vous poser une question ? Petit Maître, n'avez-vous jamais peur avant un combat ?"
+ST1040:352,ST1040.<init>,"That's surprising. But I'd guess you conquered your fears of battle long ago, so you probably don't feel it anymore, Little Master.","C'est surprenant. Mais je suppose que vous avez surmonté votre peur il y a longtemps, alors vous ne la ressentez plus, Petit Maître."
+ST1040:358,ST1040.<init>,"You're definitely not like me, Little Master. I run the moment I get scared. Just earlier, I charged ahead of you and confronted the enemy in front of Door No. 3, but then...","Nous sommes vraiment différents, Petit Maître. Je m'enfuis dès que j'ai peur. Juste avant, j'ai foncé devant vous et j'ai été confronté à l'ennemi devant la Porte Numéro 3, et alors..."
+ST1040:309,ST1040.<init>,"Come to think of it, they seemed rather panicked. They were saying they had to close it quickly, or the bridge...or something like that. Door No. 3 is definitely worth checking.","En y repensant, ils avaient l'air plutôt affolé. Ils disaient qu'il fallait qu'il la referme rapidement, ou alors le pont... quelque chose comme ça. La Porte Numéro 3 vaut la peine d'être vérifiée."
+ST1040:307,ST1040.<init>,"But please don't overdo it. If it gets dangerous...pulling out first is difficult, so I'll run away second.","Mais n'en faites pas trop. Si ça devient dangereux... Partir en premier est difficile, alors je serai le second à fuir."
+ST1040:322,ST1040.<init>,"Just kidding. Really, I'm just kidding!
+","Je plaisante. Vraiment, c'était pour rigoler !
+"
+ST1040:337,ST1040.<init>,"Oh, Little Master! Did you fall back here because it got too dangerous for you too? I think you made a wise decision.","Oh, Petit Maître ! Vous êtes vous replié ici parce que c'est trop dangereux pour vous aussi ? Vous avez pris une sage décision."
+ST1040:356,ST1040.<init>,"What? Me? Well, I felt that I was in danger too, so I came back here for the time being.","Quoi ? Moi ? Eh bien, j'ai senti que j'étais en danger, alors je suis revenu ici pour le moment."
+ST1040:318,ST1040.<init>,I-it's true!,C'est... c'est la vérité !
+ST1040:355,ST1040.<init>,What?,Quoi ?
+ST1040:328,ST1040.<init>,My patrol partner is looking for me? Oh...he's so hopeless without me.,Mon coéquipier me cherche ? Oh... Il est désespéré sans moi.
+ST1040:317,ST1040.<init>,"I-I'll wait here for a bit longer, then head back.","Je... Je vais attendre ici encore un peu, et j'y retournerai."
+ST1040:338,ST1040.<init>,"Please be careful, Little Master.","Soyez prudent, Petit Maître."
+ST1040:357,ST1040.DefaultMenu,"Yes
+No","Oui
+Non"
+ST1040:336,ST1040.Talk_npc2,"Of course
+No way","Bien sûr
+Jamais"

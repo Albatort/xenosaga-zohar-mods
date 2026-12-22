@@ -1,0 +1,77 @@
+id,context,original,text
+ST0120:218,ST0120.<init>,"Those ""Seraphim Sisters"" sure got some nice pipes! Their moves could use a little work though.","Ces ""Seraphim Sisters"" ont une sacrée voix ! Mais elles pourraient travailler un peu leur chorégraphie."
+ST0120:230,ST0120.<init>,Wish I could'a made it to their concert.,J'espère que je pourrais aller à un de leurs concerts.
+ST0120:176,ST0120.<init>,"Hey, whaddya do that for? I was watchin' that program.","Hé, qu'est-ce que vous foutez ? Je regardais ce programme."
+ST0120:228,ST0120.<init>,Why dontcha go to another info station?!,Pourquoi vous n'allez pas sur une autre station d'information ?!
+ST0120:217,ST0120.<init>,"This station's reserved for video programming in this time slot, and everyone's lookin' forward to it.","Cette station est réservée pour les programmes vidéos pendant ce créneau, et tout le monde le regarde."
+ST0120:214,ST0120.<init>,This central elevator goes directly to the bridge.,Cet ascenseur mène directement sur le pont.
+ST0120:236,ST0120.<init>,"You're Chief Uzuki of Vector, right? The Captain is expecting you. Please hurry.","Vous êtes le Chef Uzuki de chez Vector, pas vrai ? Le Capitaine vous attend. Dépêchez-vous."
+ST0120:184,ST0120.<init>,"If you have business on the bridge, please use this central elevator.","Si vous avez des choses à faire sur le pont, veuillez prendre cet ascenseur."
+ST0120:220,ST0120.<init>,"Uh, what? N-no, I'm not doing anything. Oh, I meant, I-I'm working, of course.","Euh, quoi ? N-non, je ne fais rien. Oh, je veux dire, j-je travaille, bien sûr."
+ST0120:219,ST0120.<init>,"Uh, let's see. Where did I put it? Hmm...Oh yes, that's right I remember now.","Euh, voyons. Ou est-ce que je l'ai mis ? Hum... Oh oui, je me souviens maintenant."
+ST0120:173,ST0120.<init>,"Geez, I don't believe this...","Zut, je n'y crois pas..."
+ST0120:229,ST0120.<init>,Why would anyone go out of their way and come into this room instead of just passing by?,Pourquoi se donner du mal à entrer dans cette pièce plutôt que de juste passer devant ?
+ST0120:164,ST0120.<init>,"And here I was, thinking that we finally found a place where we could be alone.","Voilà pourquoi, nous pensions avoir trouvé une pièce où nous serions seuls."
+ST0120:193,ST0120.<init>,"Sheesh, look at those two. They've been making out in there the whole time. Get a room, for crying out loud.","Pfff, regarde moi ces deux-là. Ils sont là-dedans depuis un bon moment. Allez dans une chambre, pour l'amour du ciel."
+ST0120:168,ST0120.<init>,"Damn, now I can't go inside! How am I supposed to get any work done?","Mince, je ne peux plus rentrer maintenant ! Comment puis-je faire mon travail ?"
+ST0120:223,ST0120.<init>,"What? Quit bugging me, will you? Things are heating up in there, so be quiet!","Quoi ? Arrêtez de me taper sur les nerfs. Ca chauffe là, alors taisez-vous !"
+ST0120:187,ST0120.<init>,"Man, things were finally getting hot and heavy, but you had to butt in, didn't you?","Hé, ça devenait vraiment chaud, mais il a fallu que vous interveniez, pas vrai ?"
+ST0120:172,ST0120.<init>,"Excuse me, have you seen Lieutenant Virgil?","Excusez-moi, avez-vous vu le Lieutenant Virgil ?"
+ST0120:232,Shion,"Yes, I just saw him in the Realian Infirmary.","Oui, je viens de le croiser dans l'infirmerie des Realians."
+ST0120:224,Shion,What? The Realian Infirmary? That's strange. Why would he go there? I thought he was a DME addict.,Quoi ? L'infirmerie des Realians ? C'est étrange. Pourquoi irait-il là bas ? Je pensais qu'il était accro au DME ?
+ST0120:163,Shion,"Ah, so he is a DME addict.","Ah, donc il est bien accro au DME."
+ST0120:170,Shion,"Doesn't DME addiction result from the consumption of Realian body tissue? Its symptoms are similar to poisoning, right? How did the Lieutenant become an addict?","L'addiction au DME résulte bien de la consommation de tissus corporels Realian ? Les symptômes sont similaires à l'empoisonnement, non ? Comment le Lieutenant est-il devenu accro ?"
+ST0120:180,Shion,"I don't know the specifics, but I heard there was an incident during the Miltian Conflict, and that the symptoms followed soon after.","Je ne connais pas les détails, mais j'ai entendu dire qu'il y avait eu un incident pendant le Conflit Miltian, et ces symptômes sont apparus peu de temps après."
+ST0120:213,Shion,There's so much mystery surrounding that man.,Il y a tant de mystères autour de cet homme.
+ST0120:181,ST0120.<init>,I heard that his hatred for Realians is due to DME toxicosis...but that still doesn't explain his extreme hatred of them.,"Apparemment, ça haine des Realians est due à la toxicité du DME... mais ça n'explique pas sa haine extrême envers eux."
+ST0120:209,ST0120.<init>,The holograms they have here are of the best quality.,Ces hologrammes sont de la meilleure qualité qui soit.
+ST0120:235,ST0120.<init>,"You know, the other day, we had a Gnosis holo, and the entire crew panicked. It was utter chaos.","Vous savez, l'autre jour, nous avons projeté un hologramme de Gnosis, et tout l'équipage s'est mis à paniquer. C'était le chaos absolu."
+ST0120:208,ST0120.<init>,The holograms are controled via the console panel.,Les hologrammes sont contrôlés par ce panneau de commandes.
+ST0120:165,ST0120.<init>,"But I'd recommend you not fiddle with it, or they could dock your pay, like they did to me.","Mais je vous recommande de ne pas le trafiquer, ou ils pourraient retenir votre paie. C'est ce qui m'est arrivé."
+ST0120:179,ST0120.<init>,I can't believe how laid-back they are.,C'est incroyable comment ils sont détendus.
+ST0120:221,ST0120.<init>,"We don't know when we'll be under attack, but those guys are totally oblivious. I've never fought Gnosis before, but I think I have a good grasp of how
+terrifying they are.","Nous ne savons pas quand nous allons être attaqués, mais ces gars sont totalement inconscient. Je n'ai jamais combattu de Gnosis, mais je crois savoir
+combien ils sont terrifiants."
+ST0120:188,ST0120.<init>,Not even this state-of-the-art ship will stand a chance against them.,Même ce vaisseau ultra moderne n'a aucune chance contre eux.
+ST0120:186,ST0120.<init>,"It's been repeating the same footage over and over, but if you try to change it, that Marine over there goes into a rage.","C'est la même séquence qui passe et repasse, mais si vous essayez de changer de chaîne, ce Marine, juste là, va rentrer dans une rage folle."
+ST0120:233,ST0120.<init>,You can tell they don't let him out often...,"En même temps, il n'est pas souvent en repos..."
+ST0120:216,ST0120.<init>,This is such a waste of my break.,Ca me fait perdre mon temps pendant ma pause.
+ST0120:183,ST0120.<init>,"I'm sorry,
+","Désolé,
+"
+ST0120:182,ST0120.<init>,I'll add it in later!,Je l'ajouterai plus tard !
+ST0120:210,ST0120.<init>,There are no lines for the 2nd time yet.,Pas encore de texte pour la 2e fois.
+ST0120:158,speaker's name,/[label(Ship Broadcast)],/[label(Annonce de bord)]
+ST0120:167,Ship Broadcast,"Chief Uzuki of Vector First R&D Division, you have a package from Vector HQ.","Chef Uzuki de la Première Division R&D de Vector, il y a un paquet provenant du QG de Vector pour vous."
+ST0120:190,Ship Broadcast,Please claim your package at the A.G.W.S. hangar as soon as possible.,Veuillez réclamer votre paquet au hangar des A.G.W.S. le plus tôt possible.
+ST0120:159,speaker's name,/[label(Warning)],/[label(Avertissement)]
+ST0120:215,Warning,This gate is currently closed. Please use another gate.,Cette porte est actuellement fermée. Veuillez utiliser un autre accès.
+ST0120:225,ST0120.<init>,"Whenever I look at this switch, I hear a voice...","A chaque fois que je regarde ce bouton, j'entends une voix qui me dit..."
+ST0120:155,ST0120.<init>,"""Press me.""
+","""Appuie sur moi.""
+"
+ST0120:153,ST0120.<init>,"""Hurry up and press me.""
+","""Dépêche-toi et appuie sur moi.""
+"
+ST0120:154,ST0120.<init>,"""I dare you to press me!""","""Je t'en supplie, appuie sur moi !"""
+ST0120:166,ST0120.<init>,Can't you hear it too?,"Vous l'entendez, vous aussi ?"
+ST0120:227,ST0120.<init>,"Why do people install doors? Is it to show a rejection of things that are different, or is it to create anticipation of the unknown space?","Pourquoi installe-t-on des portes ? Pour montrer qu'on rejette ce qui est différent, ou pour faire désirer l'espace inconnu ?"
+ST0120:211,ST0120.<init>,There is a switch. Press it?,Il y a un bouton. Appuyer dessus ?
+ST0120:222,ST0120.<init>,What's so great about Realians?! There's no way you can trust those puppets!,Qu'y a-t-il de si bien avec les Realians ?! Tu ne peux pas faire confiance à ces marionnettes !
+ST0120:234,ST0120.<init>,"You know what happened in Miltia, don't you? Who knows, the ones onboard this ship might go crazy too!","Vous savez ce qui s'est passé à Miltia, non ? Qui sait, ceux qui sont à bord de ce vaisseau pourrait aussi devenir dingue !"
+ST0120:175,ST0120.<init>,"Hey, enough is enough already. Don't blame them for everything.","Hé, c'en est assez. Ne les rends pas responsable de tout."
+ST0120:194,ST0120.<init>,"Shuddap! I've had enough of your ""Equal rights for Realians"" and ""It goes against humanity"" crap!","Ta gueule ! J'en ai assez avec tes phrases sur l' ""Egalité des droits pour les Realians"" et le fait que ""C'est contre nature"", merde !"
+ST0120:207,ST0120.<init>,The Realians on this ship aren't like the old models that were assigned to Miltia. An incident like that will never happen again.,Les Realians sur ce vaisseau ne sont pas comme les vieux modèles qui ont été assignés sur Miltia. Ce genre d'incident ne pourrait plus arriver.
+ST0120:178,ST0120.<init>,"How can you be so sure? After all, they're nothing but combat weapons!",Et comment peux-tu en être sûre ? Ce ne sont que des armes après tout !
+ST0120:177,ST0120.<init>,His family was murdered by Realians on Miltia. He's been prejudiced against Realians since then.,"Depuis que sa famille a été tuée par des Realians sur Miltia, il a des préjugés contre eux."
+ST0120:169,ST0120.<init>,Discovered Segment Address No. 16.,Vous avez découvert l'Adresse Fragmentaire No. 16.
+ST0120:185,ST0120.<init>,It is marked as Segment Address No. 16.,Il est inscrit Adresse Fragmentaire No. 16.
+ST0120:192,ST0120.<init>,"Segment Address No. 16, decoding complete.","Adresse Fragmentaire No. 16, décodage effectué."
+ST0120:174,ST0120.<init>,Go to the bridge?,Aller sur le pont ?
+ST0120:212,ST0120.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST0120:231,ST0120.KickEvent,"Yes
+No","Oui
+Non"
+ST0120:191,ST0120.KickEvent,"Read email
+Don't read email","Lire l'email
+Ne pas lire l'email"

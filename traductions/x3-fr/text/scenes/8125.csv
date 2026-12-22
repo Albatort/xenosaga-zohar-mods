@@ -1,0 +1,10 @@
+id,context,original,text
+8125:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8125:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8125:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8125:113,Shion,[Shion]Who designed her?<f>,[Shion]Qui est le concepteur ?<f>
+8125:115,Allen,[Allen]No one knows. Not even the staff\nwere informed of where she\nactually comes from.<f>,[Allen]Personne ne le sait. Même le\npersonnel n'a pas été informé\nde sa provenance.<f>
+8125:117,Allen,"[Allen]If we could take apart the OS, we\nmight be able to guess based on\nhow the code's written,<f>","[Allen]Si nous pouvions accéder au SE,\nnous pourrions nous faire une\nidée en examinant le code,<f>"
+8125:119,Allen,"[Allen]but the environment's proprietary,\nand we can't get anywhere close\nto it.<f>","[Allen]mais c'est un environnement\npropriétaire, et nous ne pouvons\nmême pas l'approcher.<f>"
+8125:121,Allen,"[Allen]Oh, that over there is Roth Mantel,\nthe man in charge of the T-weapon\ndevelopment.<f>","[Allen]Oh, voilà Roth Mantel, l'homme\nen charge du développement\ndes armes-T.<f>"
+8125:123,Shion,[Shion]Huh!<f>,[Shion]Hé !<f>

@@ -1,0 +1,41 @@
+# 1039 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+102 128 Merde !
+144 174 Pas maintenant !
+255 315 Je vais mourir pour rien ?
+743 783 Commandant Cherenkov ?
+806 826 Qu'est-ce que...
+846 894 Qu'est-ce que vous faites tous ici ?
+1206 1239 Les Gnosis !!
+1432 1492 Alors...\elle est en état de marche...
+1786 1795 Vous en voulez ?
+1798 1818 Vous en voulez ?
+1890 1969 Venez la chercher, bande d'enfoirés !
+3842 3875 Feb...
+4700 4805 Le vaisseau ne va pas tarder\à se renverser, dépêchez-vous.
+4860 4913 Attends...!\KOS-MOS.
+4964 4997 KOS-MOS...
+4997 5100 Tu... Te rends-tu compte de\ce que tu viens de faire ?!
+5123 5215 Mon devoir est de\protéger les employés de Vector.
+5265 5386 La protection du personnel militaire\ne fait pas partie de mes ordres de base.
+5386 5436 Ce n'est pas une excuse !
+5448 5529 Tu n'as pas le droit de tuer des\gens comme ça !
+5548 5613 Pourquoi as-tu tué le Lieutenant Virgil ?
+5613 5705 Avec le pouvoir que tu as,\tu n'as pas à sacrifier qui que ce soit pour...
+5705 5813 Le Lieutenant Virgil se trouvait\directement dans ma ligne de tir.
+5830 5932 Si j'avais dû changer ma position de tir\pour éviter le Lieutenant Virgil
+5932 6117 tout en vous protégeant, j'aurais\perdu 30% de mes capacités d'attaque.
+6140 6331 Alors que la mort du Lieutenant\limitait ma baisse d'efficacité à 0,2%.
+6359 6509 J'ai choisi l'option qui permettait d'avoir\le plus de chances de vous garder en vie.
+6509 6618 Et puis...
+6618 6713 La navette de secours a une capacité\maximum de deux personnes.
+6713 6775 Et il n'était évidemment\pas prioritaire.
+6787 6832 Comment est-ce que tu...
+6832 6946 Comment peux-tu dire ça !\Tu n'as donc pas de conscience ?!
+6957 6983 Shion.
+6999 7108 Tu oublies que je ne suis pas humaine,\je ne suis qu'une arme.
+7145 7241 Tu devrais le savoir plus\que quiconque, toi.
+7364 7464 Quelle est ta décision ? Vas-tu monter\à bord de la navette de secours ?
+7465 7525 Ou ne vas-tu pas monter à bord ?
+7528 7646 Si tu veux exprimer des remords quant à sa\mort, il vaut mieux que tu survives.
+7646 7725 Sinon, sa\mort n'aura servi à rien.
+7817 7888 Allez, Chef...\Il faut y aller...

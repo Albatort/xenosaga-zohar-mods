@@ -1,0 +1,26 @@
+id,context,original,text
+ST0020:63,ST0020.<init>,"'Ship Map
+","'Plan du vaisseau
+"
+ST0020:69,ST0020.<init>,Current Location: Corridor 1',Position actuelle : Couloir 1'
+ST0020:95,ST0020.<init>,"When you have lost sight of the path, when you have become lost in life, seek information. Information will surely give you a glimmer of hope.","Quand vous avez perdu de vue le passé, lorsque vous êtes perdus dans la vie, demandez un renseignement. Un renseignement est assurément une lueur d'espoir."
+ST0020:87,ST0020.<init>,"Seek, or you will not be granted what it is you are looking for. There is no shame in asking for information.","Osez demander, ou on ne vous accordera pas ce que vous cherchez. Il n'y a aucune honte à demander un renseignement."
+ST0020:79,ST0020.<init>,"Incidentally, you must not ask me, as I know nothing. I take pride in knowing nothing at all.","Soit dit en passant, vous ne devez pas me demander, car je ne sais rien. Je suis fier du fait de ne rien savoir du tout."
+ST0020:75,ST0020.<init>,"I have a bad feeling about this mission, but I can't put my finger on why.","J'ai un mauvais pressentiment à propos de cette mission, mais je ne saurais dire pourquoi."
+ST0020:80,ST0020.<init>,"It's just a weird, uneasy feeling...","c'est juste une drôle de sensation, c'est bizarre..."
+ST0020:74,ST0020.<init>,I agree with you.,Je suis d'accord avec toi.
+ST0020:88,ST0020.<init>,Some strangers are transporting odd objects into that hangar over there.,Des étrangers transportent des choses étranges dans le hangar juste là.
+ST0020:93,ST0020.<init>,There's something very odd about this mission.,Il se passe quelque chose de très étrange à propos de cette mission.
+ST0020:76,ST0020.<init>,I have a bad feeling about this mission.,J'ai un mauvais pressentiment à propos de cette mission.
+ST0020:77,ST0020.<init>,I hope it's just my imagination.,J'espère que c'est juste mon imagination.
+ST0020:83,ST0020.<init>,"Oh, Chief, are you going to present your report? Good luck!","Oh, Chef, Allez-vous présenter votre rapport ? Bonne chance !"
+ST0020:71,ST0020.<init>,Don't let that nasty Commander get to you.,Ne vous laissez pas intimider par le méchant Commandant.
+ST0020:82,ST0020.<init>,Oh yeah. Watch out for those people in the hangar next door.,Oh ouais. Faites attention à ces gens dans le hangar d'à côté.
+ST0020:94,ST0020.<init>,They act like they're so superior! They even yelled at me for no reason!,Ils prennent tout le monde de haut ! Ils ont même crié sur moi sans raison !
+ST0020:86,ST0020.<init>,"Oh, you didn't see the Assistant Chief? He walked by just a minute ago.","Oh, vous n'avez pas vu le Chef Assistant ? Il est passé il y a une minute à peine."
+ST0020:72,ST0020.<init>,Don't you think the Assistant Chief has a weak presence? I don't think I would notice him even if I passed him.,Vous ne trouvez pas que le Chef Assistant manque de présence ? Je pourrais le croiser sans le remarquer.
+ST0020:85,ST0020.<init>,"Oh, how did your report go?","Oh, comment s'est passé votre rapport ?"
+ST0020:73,ST0020.<init>,"From the look on your face, I guess they were pretty hard on you.","A vous voir, je dirais qu'ils n'y ont pas été de main morte avec vous."
+ST0020:70,ST0020.<init>,"Don't let it bother you too much. I don't think that the Commander is well liked, even in this unit here.","Ne le laissez pas vous embêter. Je ne pense pas que le Commandant soit apprécié, même dans son unité."
+ST0020:81,Shion,"Let's see, I take the elevator up to get to the bridge, I think...","Voyons voir, je dois prendre l'ascenseur pour rejoindre le pont, je crois..."
+ST0020:84,Shion,"Oh, I have an email!","Oh, J'ai reçu un email !"

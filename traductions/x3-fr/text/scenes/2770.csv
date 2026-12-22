@@ -1,0 +1,11 @@
+id,context,original,text
+2770:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2770:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2770:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2770:125,Jr.,"[Jr.]<l2>Hey, it's the Elsa!<w15> I wonder\nif the crew's ok.<w15>","[Jr.]<l2>Hé, c'est l'Elsa !<w15> J'espère que\nl'équipage va bien.<w15>"
+2770:126,Shion,[Shion]<l3>We finally found the Elsa.<w15>\nWe should check first to make\nsure the crew's safe.<w45>,[Shion]<l3>Nous avons finalement retrouvé\nl'Elsa.<w15> Nous devrions d'abord\naller voir si l'équipage va bien.<w45>
+2770:127,KOS-MOS,[KOS-MOS]<l3>I detect the Elsa ahead.<w15>\nIt would be prudent to first\nrendezvous with the crew.<w45>,[KOS-MOS]<l3>Je détecte l'Elsa.<w15>\nIl faudrait plutôt\naller retrouver l'équipage.<w45>
+2770:128,Jin,[Jin]<l2>I don't think this is the time\nto be going back.<w45>,[Jin]<l2>Je ne crois pas que ce soit\nle moment de faire demi-tour.<w45>
+2770:129,MOMO,[MOMO]<l3>The Elsa's over there!<w15> Are\nCaptain Matthews and the crew\nall right?<w45>,[MOMO]<l3>L'Elsa est là-bas !<w15> Est-ce que le\nCapitaine Matthews et les membres\nd'équipage vont bien ?<w45>
+2770:130,chaos,[chaos]<l3>We've finally located the Elsa.<w15>\nLet's hurry and check on the\ncrew.<w45>,[chaos]<l3>Nous avons fini par localiser\nl'Elsa.<w15> Dépêchons-nous d'aller\nvoir l'équipage.<w45>
+2770:131,Ziggy,[Ziggy]<l2>We've located the Elsa.<w15>\nNow to see if the crew is safe.<w45>,[Ziggy]<l2>Nous avons localisé l'Elsa.<w15>\nAllons voir si l'équipage va bien.<w45>

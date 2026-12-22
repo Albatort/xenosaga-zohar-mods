@@ -1,0 +1,45 @@
+Xenosaga Episode III - HD Fonts (version 1.0)
+Mod for Project Zohar: https://github.com/OpokXeno/project-zohar
+
+
+ENGLISH
+
+Sharper letters for the dialogue, subtitles and menus of Episode III.
+Only the font changes: words drawn inside pictures stay as they are.
+
+- For the US version of the game, with Zohar 0.4.0 or later.
+- Choose a high internal resolution (1440p, for example) in the
+  Graphics settings. At the original resolution you will see little
+  difference.
+- Works in English, or with a text mod in another Latin-alphabet
+  language: you can enable both.
+
+To install: in the launcher, open the Mods screen of Episode III, click
+"Add a mod", choose x3-polices-hd.zpk, then enable it.
+
+The letters were drawn from Jost (free typeface, SIL Open Font License).
+
+Note: with Zohar 0.4.1, "zmod check" reports 1 error about the size of
+the picture. The game itself needs this size and displays it correctly.
+
+
+FRANÇAIS
+
+Des lettres plus nettes pour les dialogues, les sous-titres et les menus
+d'Episode III. Seule la police change : les mots dessinés dans les images
+restent tels quels.
+
+- Pour la version américaine du jeu, avec Zohar 0.4.0 ou plus récent.
+- Choisissez une résolution interne élevée (1440p, par exemple) dans les
+  réglages graphiques. À la résolution d'origine, la différence se voit
+  peu.
+- Fonctionne en anglais ou avec un mod de traduction en alphabet latin :
+  vous pouvez activer les deux.
+
+Installation : dans le lanceur, ouvrez l'écran Mods d'Episode III, cliquez
+sur « Add a mod », choisissez x3-polices-hd.zpk, puis activez-le.
+
+Les lettres ont été dessinées avec Jost (police libre, licence SIL Open Font).
+
+À savoir : avec Zohar 0.4.1, « zmod check » affiche 1 erreur sur la
+taille de l'image. Le jeu a besoin de cette taille et l'affiche bien.

@@ -1,0 +1,15 @@
+id,context,original,text
+ST0621:110,ST0621.<init>,Use the lift?,Utiliser l'ascenseur ?
+ST0621:79,ST0621.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"
+ST0621:78,ST0621.<init>,I'm the hardest worker on this ship.,Je suis celui qui travaille le plus sur ce vaisseau.
+ST0621:75,ST0621.<init>,I even installed the locks on the slide deck.,J'ai même installé les verrous de la passerelle mouvante.
+ST0621:69,ST0621.<init>,"But when I was cleaning one of the cabins, I lost the /[color(0x329bbe)]Disarm Key/[color(0x808080)].",Mais j'ai perdu la /[color(0x329bbe)]Disarm Key/[color(0x808080)] en nettoyant les cabines.
+ST0621:89,ST0621.<init>,"Oh boy, oh no...",Oh non...
+ST0621:80,ST0621.<init>,It should be easy to find though. All I need to do is press the ○ Button.,Elle devrait être facile à trouver. Il faut juste appuyer sur la touche ○.
+ST0621:68,ST0621.<init>,But it's such a pain because the cabin's huge.,Mais c'est pénible car la cabine est immense.
+ST0621:123,ST0621.<init>,hellO! i am in charge of maintaining this shiP!,saluT ! je suis en charge de ce vaisseaU !
+ST0621:124,ST0621.<init>,is there anything you neeD? i will sell you anything on this ship for cheaP! i'd appreciate your patronage so the captaiN can repay his debtS!,as-tu besoin de quelque chosE ? je vends tout ce qui se trouve sur ce vaisseau pour pas cheR ! J'apprécierai votre mécénat pour que le Capitaine puisse payer ses detteS !
+ST0621:125,ST0621.<init>,thank yoU! thank you very mucH! i look forward to your next visiT!,mercI ! merci beaucouP ! J'attendrais votre prochaine visitE !
+ST0621:117,ST0621.KickEvent,"Yes
+No","Oui
+Non"

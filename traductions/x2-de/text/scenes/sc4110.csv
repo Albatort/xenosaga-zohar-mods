@@ -1,0 +1,65 @@
+id,context,original,text
+sc4110:0,Butch,"[Butch]Is that you, Dr. Uzuki? Why are you here on the Foundation?","[Butch]Sind Sie das, Dr. Uzuki? Was machen Sie hier in der Stiftung?"
+sc4110:1,talk.menuAddItem,How do you know me?\nI have a few things to take care of.,Woher kennen Sie mich?\nIch muss mich um einiges kümmern.
+sc4110:2,Butch,"[Butch]Oh, come now! You cured my son when he had a fever! My family has never liked relying on nanotreatment. You were the only doctor not using nanotreatment that we could find, so we went all the way to Second Miltia!","[Butch]Oh, kommen Sie schon! Sie haben meinen Sohn geheilt, als er Fieber hatte! Meine Familie hat sich noch nie auf die Nanobehandlung verlassen. Sie waren der einzige Arzt, den wir finden konnten, der keine Nanobehandlung einsetzte, also sind wir bis nach Zweit-Miltia geflogen!"
+sc4110:3,Butch,[Butch]Are you making a house call or something? What's that? You're not a doctor anymore?,[Butch]Machen Sie hier einen Hausbesuch oder so etwas in der Art? Wie war das? Sie sind jetzt kein Arzt mehr?
+sc4110:4,Butch,"[Butch]Oh? Are you a cyborg? You look like a model from the Ziggurat company, right? I may not look it, but I'm good with machines!","[Butch]Oh? Sind Sie ein Cyborg? Sie sehen aus wie ein Modell aus der Ziggurat-Firma, oder? Man sieht es mir zwar nicht an, aber mit Maschinen kenne ich mich aus!"
+sc4110:5,talk.menuAddItem,I'd rather not talk about it.\nSo it would seem.,Ich möchte lieber nicht darüber reden.\nSieht ganz danach aus.
+sc4110:6,Butch,"[Butch]Ah, sorry, sorry! Didn't mean to pry! Anyway, let's change the subject. You know, I've got a big dream I'm trying to reel in here! If you're interested, come see me. You might enjoy a little fishing!","[Butch]Ah, tut mir wirklich Leid! Ich wollte niemanden belästigen! Wechseln wir einfach das Thema. Ich habe einen großen Traum, den ich hier verwirklichen möchte! Kommen Sie mal vorbei, wenn es Sie interessiert. Wir könnten fischen gehen!"
+sc4110:7,Butch,"[Butch]I knew it. Well, just because you're a cyborg, doesn't mean you've thrown away your manly soul, right? I've got a big dream I'm trying to reel in here! If you're interested, come talk to me.","[Butch]Ich wusste es. Also nur weil Sie ein Cyborg sind, müssen Sie ja nicht gleich Ihre menschliche Seele verlieren, oder? Ich habe einen großen Traum, den ich hier verwirklichen möchte! Kommen Sie mal vorbei, falls es Sie interessiert."
+sc4110:8,Butch,"[Butch]Yo, Little Master! What brings you here?",[Butch]Kleiner Meister! Was führt dich hierher?
+sc4110:9,talk.menuAddItem,I came to check up on you!\nHow's it going? Did you reel in your dream?,Ich wollte mal nach Ihnen sehen!\nWie läuft's? Was macht Ihr Traum?
+sc4110:10,Butch,"[Butch]Ah-hah! Are you after the treasure in this lake, too? I'm not gonna lose it, even to you, Little Master! I swear I'm going to haul in the treasure here myself!","[Butch]Aha! Du bist also auch hinter dem Schatz in diesem See her? Ich werde ihn nicht verlieren, auch nicht an dich, Kleiner Meister! Ich schwöre, dass ich den Schatz hier persönlich heben werde!"
+sc4110:11,Butch,"[Butch]Haha, are you just here to chat? Go on, make fun of me! Once I've pulled up my prize, you'll see with your own eyes that it wasn't just a dream!","[Butch]Haha, du willst dich also nur unterhalten? Hör auf, dich über mich lustig zu machen! Sobald ich meinen Schatz gehoben habe, wirst du mit eigenen Augen sehen, dass es nicht nur ein Traum ist!"
+sc4110:12,Butch,[Butch]The Dream-Fishing festival will begin real soon!,[Butch]Das Traumfischfestival wird bald beginnen!
+sc4110:13,Butch,"[Butch]Come watch, if you like! You won't regret it!","[Butch]Komm vorbei, wenn du möchtest! Du wirst es nicht bereuen!"
+sc4110:14,Butch,[Butch]The seeeeeeea ♪ iiis caaaaaalling ♪ meeeeeeeee! ♪,[Butch]Das Meeeeeer ♪ ruuuuuuuft ♪ miiiiiiiiiich! ♪
+sc4110:15,Butch,"[Butch]What do you think of my singing? Sweet music to the ears, huh?","[Butch]Wie gefällt euch mein Gesang? Süße Klänge in den Ohren, was?"
+sc4110:16,Butch,"[Butch]Right now, I'm running a special campaign to reel in a legendary giant fish. But I'm sorry, I'm afraid only men are allowed to participate! If you know anyone who thinks he's got what it takes, please let him know about it!","[Butch]Im Moment läuft gerade eine besondere Aktion, um einen legendären Riesenfisch zu fangen. Aber leider dürfen nur Männer daran teilnehmen! Falls ihr jemanden kennt, der dem gewachsen ist, erzählt ihm bitte davon!"
+sc4110:17,Butch,"[Butch]I'm sorry. It's not that I'm being sexist, but I just can't lend a girl a fishing rod! The prize I want people to haul in is enormous! It'd be cruel to make a girl lift something that big! I'm a gentleman, you see!","[Butch]Tut mir Leid. Es ist nicht so, dass ich sexistisch bin, aber ich kann einem Mädchen keine Angel leihen! Der Fisch, der eingeholt werden muss, ist gigantisch! Es wäre grausam, wenn ein Mädchen so etwas Schweres heben sollte! Ich bin ein Gentleman, wie ihr seht!"
+sc4110:18,Butch,[Butch]Yo! Want to try fishing up a big dream?,[Butch]Wollt ihr nach einem großen Traum fischen?
+sc4110:19,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc4110:20,Butch,"[Butch]Okay, let's get started!","[Butch]O. K., dann lasst uns anfangen!"
+sc4110:21,Butch,"[Butch]Hahaha, scared, huh? Oh, well. If you change your mind, just talk to me again!","[Butch]Hahaha, ihr habt Angst, was? Na gut. Wenn ihr eure Meinung ändert, sagt mir einfach Bescheid!"
+sc4110:22,Butch,"[Butch]If you want to fish up a great story, you gotta bring me something! Hmm, let's see. One piece of scrap iron should do it!","[Butch]Wenn ihr etwas Großes an Land ziehen wollt, müsst ihr mir schon etwas bringen! Hmm, lasst mich überlegen. Ein Stück Eisenabfall würde mir schon reichen!"
+sc4110:23,Butch,[Butch]Oh?! You've brought some scrap iron? You can fish one time for each piece of scrap iron. Well? Want to give it a try?,[Butch]Oh?! Ihr habt mir etwas Eisenabfall gebracht? Für jedes Stück dürft ihr einmal fischen. Und? Wollt ihr es versuchen?
+sc4110:24,Butch,"[Butch]Whoa, whoa! What are you going to do with all that scrap iron? Go sell it off somewhere!",[Butch]Wow wow wow! Was wollt ihr denn mit dem ganzen Eisenabfall machen? Geht und verkauft ihn irgendwo!
+sc4110:25,Butch,[Butch]There are still some unbelievable monsters lurking in this sea!,[Butch]In diesem See lauern noch immer einige unheimliche Monster!
+sc4110:26,Butch,[Butch]I'm going to keep fighting the monsters of the sea!,[Butch]Ich werde die Monster des Meeres weiterhin bekämpfen!
+sc4110:27,Hoshino,[Hoshino]Bow-wow!,[Hoshino]Wuff wuff!
+sc4110:28,Mika,[Mika]I come here to play a lot!,[Mika]Ich komme oft her zum Spielen!
+sc4110:29,Mika,"[Mika]Mommy and Daddy said I shouldn't come alone, but Butch and Etsuko are here, so it should be okay, right?","[Mika]Mama und Papa sagen, dass ich nicht allein herkommen soll, aber Butch und Etsuko sind hier, also ist es doch in Ordnung, oder?"
+sc4110:30,Mika,"[Mika]Guess what! It was so cool! A weird droid picked up my handkerchief that I dropped in the ocean! He got all wet and I asked him if he was okay, but he just ran off somewhere in a big hurry! The droid left this behind in the water. Etsuko fished it up with a net!","[Mika]Hört mal! Das war so cool! Ein seltsamer Droide hat mein Taschentuch geholt, das mir ins Meer gefallen war! Er wurde ganz nass und ich habe ihn gefragt, ob es ihm gut geht, aber er rannte einfach ganz schnell weg! Der Droide hat dies im Wasser zurückgelassen. Etsuko hat es mit einem Netz rausgefischt!"
+sc4110:31,talk.msgDtl,You obtained ZAZA's Clue 2!,Du hast ZAZAs Hinweis Nr. 2 erhalten!
+sc4110:32,Mika,"[Mika]That nice droid said he was going to Second Miltia. If you see him, please thank him for me! If I'd lost my handkerchief, Mommy would've been mad at me again!","[Mika]Der Droide sagte, dass er nach Zweit-Miltia wollte. Bitte dankt ihm von mir, wenn ihr ihn seht! Wenn ich mein Taschentuch verloren hätte, wäre meine Mama wieder wütend auf mich geworden!"
+sc4110:33,Mika,[Mika]That nice droid said he was going to Second Miltia!,"[Mika]Dieser nette Droide sagte, dass er nach Zweit-Miltia wollte!"
+sc4110:34,Mika,[Mika]I wish I had a droid like that.,[Mika]Ich hätte auch gern so einen Droiden.
+sc4110:35,Mika,[Mika]What? A weird droid? It hasn't come here!,[Mika]Was? Ein komischer Droide? Den habe ich nicht gesehen!
+sc4110:36,Mika,"[Mika]You were looking for a droid, right?","[Mika]Ihr sucht nach einem Droiden, nicht wahr?"
+sc4110:37,Mika,[Mika]Did you thank him for getting my handkerchief?,[Mika]Habt ihr ihm wegen meines Taschentuchs gedankt?
+sc4110:38,Butch's Voice,[Butch's Voice]The time limit is one minute. Find a spot you like and press <○>! Here we go!,"[Butchs Stimme]Ihr habt eine Minute Zeit. Findet einen Platz, der euch gefällt, und drückt <○>! Los geht's!"
+sc4110:39,Butch,"[Butch]Yeah, that's pretty normal.","[Butch]Ja, das ist ganz normal."
+sc4110:40,Butch,"[Butch]You weren't able to catch Red Eye? Well, that's typical.","[Butch]Ihr konntet Rotauge nicht fangen? Tja, das ist typisch."
+sc4110:42,Etsuko,"[Etsuko]Not that I care, but my silly husband can't swim.","[Etsuko]Nicht, dass es mir wichtig wäre, aber mein dummer Ehemann kann nicht schwimmen."
+sc4110:43,Etsuko,"[Etsuko]Hey, Butch! Are you practicing your swimming?","[Etsuko]He, Butch! Übst du schwimmen?"
+sc4110:44,Etsuko,"[Etsuko]How can there be treasure in a man-made lake, huh? Oh, men are so stupid.","[Etsuko]Wie kann ein Schatz in einem künstlichen See liegen, hm? Oh, Männer sind so dumm."
+sc4110:45,Butch,"[Butch]The time has finally come for someone to reel in my big dream! Somewhere lurking in this artificial lake is a four-meter long giant fish named Red Eye! There're a number of theories as to how a fish like that can exist, but the most plausible one is that prior to the strengthening of the Species Preservation Act, someone released a genetically modified black bass which grew to an enormous size! That thing is causing all sorts of trouble in the lake now. So, how about it? Want to try hauling him in?","[Butch]Endlich ist die Zeit gekommen, meinen großen Traum zu verwirklichen! Irgendwo in diesem künstlichen See lauert ein vier Meter langer Riesenfisch namens Rotauge! Es gibt einige Theorien darüber, wie ein so großer Fisch existieren kann, aber die plausibelste ist, dass aufgrund des Artenschutzgesetzes irgendjemand einen genetisch modifizierten Schwarzbarsch ausgesetzt hat, der so unglaublich groß geworden ist! Das Ding macht nun ziemlich viel Ärger im See. Wie sieht es aus? Wollen wir versuchen, ihn zu fangen?"
+sc4110:46,Butch,[Butch]Then just let me know when you're ready!,"[Butch]Dann lasst mich wissen, wenn ihr bereit seid!"
+sc4110:48,Butch,[Butch]I wouldn't want anything to happen when I wasn't looking!,"[Butch]Ich möchte nicht, dass etwas passiert, wenn ich grad mal nicht hinsehe!"
+sc4110:49,Butch,[Butch]Good luck!,[Butch]Viel Glück!
+sc4110:50,Butch,[Butch]Whoa! You did it! You actually caught Red Eye!,[Butch]Wow! Ihr habt es geschafft! Ihr habt Rotauge wirklich gefangen!
+sc4110:52,Butch,"[Butch]With this, we've restored peace to the beaches of the Foundation. Please take this in honor of your bravery!",[Butch]Dadurch haben wir den Frieden an den Stränden der Stiftung wieder hergestellt. Bitte nehmt dies als Auszeichnung für eure Tapferkeit!
+sc4110:53,talk.msgDtl,You obtained Decoder 16!,Du hast Dekoder 19 erhalten!
+sc4110:54,Butch,[Butch]And here's a bonus souvenir!,[Butch]Und hier ist noch ein kleines Souvenir!
+sc4110:55,talk.msgDtl,You obtained a Red Eye Fish Print!,Du hast einen Rotaugenfischdruck erhalten!
+sc4110:56,Butch,[Butch]I'm sure there are still countless monsters lurking around this beach! And I'm going to haul every last one of them in!,"[Butch]Es gibt bestimmt noch zahllose andere Monster, die an den Stränden lauern! Und ich werde jedes einzelne davon jagen und einfangen!"
+sc4110:57,talk.msgDtl,Rotate the right analog stick clockwise to reel in the line!,"Drehe den rechten Analog-Stick in Uhrzeigerrichtung, um die Leine einzuholen!"
+sc4110:58,talk.msgDtl,You obtained scrap iron!,Du hast ein Stück Eisenabfall erhalten!
+sc4110:59,talk.msgDtl,You didn't catch anything!,Du hast nichts gefangen!
+sc4110:60,talk.msgDtl,It was just a little fish! You felt sorry for it and let it go!,Das war nur ein kleiner Fisch! Er tut dir Leid und du lässt ihn wieder frei!
+sc4110:61,talk.msgDtl,"You caught a naughty magazine! We don't need that, so we'll throw it away!","Du hast ein Erwachsenenmagazin gefangen! Das brauchen wir nicht, also werfen wir es weg!"
+sc4110:62,talk.msgDtl,"You caught an empty can! We don't need that, so we'll throw it away!","Du hast eine leere Dose gefangen! Die brauchen wir nicht, also werfen wir sie weg!"
+sc4110:63,talk.msgDtl,It got your bait!,Er hat sich deinen Köder geschnappt!
+sc4110:64,talk.msgDtl,"You caught someone's boots! We don't need those, so we'll throw them away!","Du hast ein Paar Stiefel gefangen. Die brauchen wir nicht, also werfen wir sie weg!"
+sc4110:65,talk.msgDtl,You caught Red Eye!,Du hast Rotauge gefangen!
+sc4110:66,Butch,[Butch]That's it!,[Butch]Das war's!

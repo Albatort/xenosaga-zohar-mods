@@ -1,0 +1,35 @@
+id,context,original,text
+E2_KML07:0,bat.msgPut,$zoom15;$colFAB2AA;The time of annihilation has\ncome and the curse is lifted.\n$col0fd0e0;You are now free to move!$colc0c0c0;,$zoom15;$colFAB2AA;Die Zeit der Vernichtung ist gekommen und der Fluch \nwurde gebrochen.\n$col0fd0e0;Du kannst dich jetzt frei bewegen!$colc0c0c0;
+E2_KML07:1,bat.msgPut,$zoom15;$colc0c0c0;He grimaces at your $col7AF9FB;piercing attack$colc0c0c0;.,$zoom15;$colc0c0c0;Mit einer Grimasse verspottet er deinen \n$col7AF9FB;durchbohrenden Angriff$colc0c0c0;.
+E2_KML07:2,bat.msgPut,$zoom15;$colc0c0c0;He hates your $col7AF9FB;piercing attacks$colc0c0c0;!,$zoom15;$colc0c0c0;Er hasst deine $col7AF9FB;durchbohrenden Angriffe$colc0c0c0;!
+E2_KML07:3,bat.msgPut,$zoom15;$colc0c0c0;Enough of your measly piercing attacks!\n$col7AF9FB;He is furious and relaxes his defense.$colc0c0c0;,$zoom15;$colc0c0c0; Ich habe jetzt genug von deinen schäbigen \ndurchbohrenden Angriffen!\n$col7AF9FB;Er ist wütend und vernachlässigt seine Verteidigung.$colc0c0c0;
+E2_KML07:4,bat.msgPut,$zoom15;$colc0c0c0;He grimaces at your $col7AF9FB;striking attack$colc0c0c0;.,$zoom15;$colc0c0c0;Mit einer Grimasse verspottet er deinen \n$col7AF9FB;Schlagangriff$colc0c0c0;.
+E2_KML07:5,bat.msgPut,$zoom15;$colc0c0c0;He hates your $col7AF9FB;striking attacks$colc0c0c0;!,$zoom15;$colc0c0c0;Er hasst deine $col7AF9FB;Schlagangriffe$colc0c0c0;!
+E2_KML07:6,bat.msgPut,$zoom15;$colc0c0c0;Enough of your measly striking attacks!\n$col7AF9FB;He is furious and relaxes his defense.$colc0c0c0;,$zoom15;$colc0c0c0;Ich habe jetzt genug von deinen schäbigen Schlagangriffen!\n$col7AF9FB;Er ist wütend und vernachlässigt seine Verteidigung.$colc0c0c0;
+E2_KML07:7,bat.namePut,$zoom13;Heca Strike (Slash/Strike/Thunder),$zoom13;Hecaschlag (Hieb/Schlag/Donner)
+E2_KML07:8,bat.namePut,$zoom13;Hedge Smash (Slash/Strike/Fire),$zoom13;Heckenschmetterschlag (Hieb/Schlag/Feuer)
+E2_KML07:9,bat.namePut,$zoom13;Baten Kaitos (Strike/Fire),$zoom13;Baten Kaitos (Schlag/Feuer)
+E2_KML07:10,bat.msgPut,$zoom15;$colc0c0c0;Baal Zebul is amassing his bile.$colc0c0c0;,$zoom15;$colc0c0c0;Baal Zebul sammelt seine Galle.$colc0c0c0;
+E2_KML07:11,bat.msgPut,$zoom15;$colc0c0c0;Baal Zebul is amassing his bile.\n$colc0c0c0;He focuses and hardens his defense!$colc0c0c0;,$zoom15;$colc0c0c0;Baal Zebul sammelt seine Galle.\n$colc0c0c0;Er konzentriert sich und verstärkt seine Abwehr!$colc0c0c0;
+E2_KML07:13,bat.msgPut,$zoom15;$colc0c0c0;Baal Zebul has spewed his bile!$colc0c0c0;,$zoom15;$colc0c0c0;Baal Zebul hat seine Galle verspuckt!$colc0c0c0;
+E2_KML07:14,bat.namePut,$zoom13;Aqua Regia (L Poison),$zoom13;Aqua Regia (L Gift)
+E2_KML07:16,bat.namePut,$zoom13;Baal's Wrath (Thunder/H Bind),$zoom13;Baals Wut (Donner/H Binden)
+E2_KML07:17,bat.namePut,$zoom13;The Cycle of Destruction at Great Cost,$zoom13;Der Zyklus der Zerstörung zu einem hohen Preis
+E2_KML07:18,bat.namePut,$zoom13;The Price of Gluttony,$zoom13;Der Preis der Gefräßigkeit
+E2_KML07:19,bat.msgPut,$zoom15;$col7AF9FB;He is amassing bloody bile...,$zoom15;$col7AF9FB;Er sammelt blutige Galle ...
+E2_KML07:20,bat.namePut,$zoom13;Triple Aqua Regia,$zoom13;Dreifach Aqua Regia
+E2_KML07:21,bat.msgPut,$zoom15;$colc0c0c0;Baal Zebul has spewed his bile for the first time!\n$col7AF9FB;He is amassing his bile for the second time!$colc0c0c0;,$zoom15;$colc0c0c0;Baal Zebul hat seine Galle zum ersten Mal versprüht!\n$col7AF9FB;Er sammelt seine Galle für das zweite Mal!$colc0c0c0;
+E2_KML07:22,bat.msgPut,$zoom15;$colc0c0c0;Baal Zebul has spewed his bile for the second time!\n$col7AF9FB;He is amassing his bile for the third time!$colc0c0c0;,$zoom15;$colc0c0c0;Baal Zebul hat seine Galle zum zweiten Mal versprüht!\n$col7AF9FB;Er sammelt seine Galle für das dritte Mal!$colc0c0c0;
+E2_KML07:23,bat.msgPut,$zoom15;$colc0c0c0;Baal Zebul has spewed his bile for the last time!\n$col7AF9FB;It forms a parabola and circles in the air!$colc0c0c0;,$zoom15;$colc0c0c0;Baal Zebul hat zum letzten Mal Galle gesprüht!\n$col7AF9FB;Er produziert eine Parabel und bewegt sich in einem \nKreis in der Luft!$colc0c0c0;
+E2_KML07:24,bat.namePut,$zoom13;The God of Dung,$zoom13;Der Gott des Mists
+E2_KML07:25,bat.msgPut,$zoom15;$colc0c0c0;He has used his own HP\nto raise his Boost count!$colc0c0c0;,"$zoom15;$colc0c0c0;Er hat seine eigenen HP benutzt, um seinen \nTurbozähler zu erhöhen!$colc0c0c0;"
+E2_KML07:26,bat.namePut,$zoom13;Destruction at Great Cost,$zoom13;Zerstörung zu einem hohen Preis
+E2_KML07:27,bat.msgPut,$zoom15;$colc0c0c0;He wounds himself and amasses his bile to change\nhis body! Baal Zebul's eyes darken to$col0fd0e0; pitch black$colc0c0c0;!$colc0c0c0;,"$zoom15;$colc0c0c0;Er verwundet sich selbst und sammelt seine Galle, um \nseinen Körper zu verändern! Baal Zebuls Augen \nwerden$col0fd0e0; pechschwarz$colc0c0c0;!$colc0c0c0;"
+E2_KML07:28,bat.msgPut,$zoom15;$colc0c0c0;He wounds himself and amasses his bile to change\nhis body! Baal Zebul's eyes shine$col0fd0e0; emerald green$colc0c0c0;!$colc0c0c0;,"$zoom15;$colc0c0c0;Er verwundet sich selbst und sammelt seine Galle, um \nseinen Körper zu verändern! Baal Zebuls Augen \nwerden$col0fd0e0; smaragdgrün$colc0c0c0;!$colc0c0c0;"
+E2_KML07:29,bat.msgPut,$zoom15;$colc0c0c0;He wounds himself and amasses his bile to change\nhis body! Baal Zebul's eyes return to$col0fd0e0; a mix of colors$colc0c0c0;!$colc0c0c0;,"$zoom15;$colc0c0c0;Er verwundet sich selbst und sammelt seine Galle, um \nseinen Körper zu verändern! Baal Zebuls Augen \nwerden$col0fd0e0; bunt$colc0c0c0;!$colc0c0c0;"
+E2_KML07:30,bat.namePut,$zoom13;Baal's Curse,$zoom13;Baals Fluch
+E2_KML07:31,bat.msgPut,$zoom15;$colc0c0c0;Baal chants a curse and forbids movement$colc0c0c0;!\n$colc0c0c0;You cannot move until $col0fd0e0;the time of annihilation$colc0c0c0;!,$zoom15;$colc0c0c0;Baal spricht einen Fluch aus und unterbindet Bewegungen$colc0c0c0;!\n$colc0c0c0;Du kannst dich nicht bewegen bis zur $col0fd0e0;Zeit der \nVernichtung$colc0c0c0;!
+E2_KML07:32,bat.namePut,$zoom13;Baal's Curse ― Casting,$zoom13;Baals Fluch - Aussprechen
+E2_KML07:33,bat.msgPut,$zoom15;$colc0c0c0;Baal's curse has forbidden movement!\n$col0fd0e0;The time of annihilation$colc0c0c0; has not come!$colc0c0c0;,$zoom15;$colc0c0c0;Baals Fluch hat Bewegungen unterbunden!\n$col0fd0e0;Die Zeit der Vernichtung$colc0c0c0; ist nicht gekommen!$colc0c0c0;
+E2_KML07:34,bat.namePut,$zoom13;Baal's Curse ― Release,$zoom13;Baals Fluch - Aufheben
+E2_KML07:35,bat.msgPut,"$zoom15;$colc0c0c0;Baal's curse has worn off, and you are free to move!\nThe curse turns on the caster and wounds him!$colc0c0c0;",$zoom15;$colc0c0c0;Baals Fluch ist aufgehoben und du kannst dich wieder bewegen!\nDer Fluch wendet sich gegen seinen Erzeuger und \nverwundet ihn!$colc0c0c0;

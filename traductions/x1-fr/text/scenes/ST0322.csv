@@ -1,0 +1,19 @@
+id,context,original,text
+ST0322$Mapunits:2,ST0322$Mapunits.Evt,"Of course
+Um, I forgot","Bien sûr
+Oh, j'ai oublié"
+ST0322:83,ST0322.<init>,"Press partition switch?
+","Appuyer sur le bouton de commande de la cloison ?
+"
+ST0322:84,Allen,Really Chief. I feel like I'm going to have a heart attack just watching you.,"J'ai vraiment cru avoir une crise cardiaque en voyant dans quel état vous étiez, Chef."
+ST0322:78,Allen,Here you go. It's the prototype A.G.W.S. VX-10000 transport capsule that HQ sent over. At least it's better than nothing.,Tenez. C'est le prototype de capsule de transport A.G.W.S. VX-10000 que le QG a envoyé. C'est toujours mieux que rien.
+ST0322:88,Allen,"You know how to use it, right?","Vous savez vous en servir, pas vrai ?"
+ST0322:86,Allen,"What?! This is the one developed by Second R&D! Did you forget this capsule is capable of carrying a single A.G.W.S? Press the × Button during battle to deploy it. It's essentially a portable A.G.W.S. hangar created by applying the space compression technology used in transportation. You can, of course, switch out the current A.G.W.S. and load another.","Quoi ?! C'est un prototype développé par la Seconde Division R&D ! Avez-vous oublié que cette capsule est capable de transporter un A.G.W.S. ? Appuyez sur la touche × pour le déployer. C'est un hangar pour A.G.W.S. portable créé à partir de la technologie de compression de l'espace qui est utilisé dans le transport. Vous pouvez, bien sûr, changer d'A.G.W.S. et en charger un autre."
+ST0322:82,Allen,"Please be more careful, okay? I don't know what I'll do if anything were to happen to you...","Soyez plus prudente, ok ? Je ne sais pas ce que je ferais s'il vous arrivait quelque chose..."
+ST0322:80,Allen,"Nothing! Let's go! Let's find an escape pod quickly, and get out of here!!",Rien ! Allons-y ! Allons vite trouver une capsule de sauvetage et partons d'ici !!
+ST0322:81,Shion,Of course! I just got a little confused with all that's been going on.,Bien sûr ! J'étais un peu embrouillée avec tout ce qui s'est passé.
+ST0322:79,Shion,"I'm sorry. I sort of remember, but...","Je suis désolée, je m'en souviens vaguement, mais..."
+ST0322:85,Shion,What?! Did you say something?!,Quoi ?! tu viens de dire quelque chose ?!
+ST0322:87,ST0322.KickEvent,"Yes
+No","Oui
+Non"

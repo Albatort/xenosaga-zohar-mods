@@ -1,0 +1,17 @@
+id,context,original,text
+ST1851$Mapunits:13,ST1851$Mapunits.Evt,Park,Parc
+ST1851:89,ST1851.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1851:78,ST1851.<init>,Cancelled destination input.,Annulation de la destination.
+ST1851:90,ST1851.<init>,Security Alert Level AAA. Entry beyond this point is prohibited.,Niveau d'Alerte de Sécurité AAA. L'accès par cette porte est interdite.
+ST1851:76,ST1851.<init>,'Park Station','Station du Parc'
+ST1851:86,ST1851.KickEvent,"Isolation Area
+Dock
+Residential Area
+Bridge
+Hangar
+Cancel","Zone de Confinement
+Quai
+Zone Résidentielle
+Pont
+Hangar
+Annuler"

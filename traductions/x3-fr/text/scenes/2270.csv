@@ -1,0 +1,5 @@
+id,context,original,text
+2270:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2270:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2270:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2270:124,Shion,[Shion]Let's go ahead and exit the U.M.N.,[Shion]Il n'y a plus qu'à sortir de l'U.M.N.

@@ -1,0 +1,31 @@
+id,context,original,text
+E2_EXC02:0,bat.msgPut,$zoom15;$colc0c0c0;Big Waaaaaaaave!,$zoom15;$colc0c0c0;Grosse vvvaaaague !
+E2_EXC02:1,bat.msgPut,$zoom15;$colc0c0c0;Seems unhappy.,$zoom15;$colc0c0c0;Il n'a pas l'air content.
+E2_EXC02:2,bat.namePut,$zoom13;Knuckle Crush (Strike),$zoom13;Brise-articulation (Impact)
+E2_EXC02:3,bat.namePut,$zoom13;Air Riding (Strike/L Stun),$zoom13;Raid aérien (Impact/Etourdissement L)
+E2_EXC02:4,bat.msgPut,$zoom15;$colc0c0c0;Deion starts to sniff around!,$zoom15;$colc0c0c0;Deion commence à renifler partout !
+E2_EXC02:5,bat.msgPut,$zoom15;$colc0c0c0;Charging towards the smell!,$zoom15;$colc0c0c0;Se précipite vers l'odeur!
+E2_EXC02:6,bat.namePut,$zoom13;Tail Slash (Slash),$zoom13;Coup de queue (Tranchant)
+E2_EXC02:7,bat.namePut,$zoom13;Heave (Strike),$zoom13;Projection (Impact)
+E2_EXC02:8,bat.namePut,$zoom13;Seed Bomb (Aura),$zoom13;Bombe psychique (Aura)
+E2_EXC02:9,bat.namePut,$zoom13;Quick,$zoom13;Célérité
+E2_EXC02:10,bat.namePut,$zoom13;Down Force (L Heavy),$zoom13;Réduction Force (Masse L)
+E2_EXC02:11,bat.namePut,$zoom13;Down Ether (L Ether PD),$zoom13;Réduction éther (Ether PD L)
+E2_EXC02:12,bat.namePut,$zoom13;Down P Def (L Weak),$zoom13;Réduction déf P (Faiblesse L)
+E2_EXC02:13,bat.namePut,$zoom13;Down E Def (L Ether DD),$zoom13;Réduction déf E (Ether DD L)
+E2_EXC02:14,bat.namePut,$zoom13;Medica,$zoom13;Médic
+E2_EXC02:15,bat.msgPut,$zoom15;$colc0c0c0;Broke the Sanchin stance!,$zoom15;$colc0c0c0;Position du Sanchin annulée !
+E2_EXC02:16,bat.namePut,$zoom13;Low Right Roundhouse Kick (Strike),$zoom13;Balayage droit (Impact)
+E2_EXC02:17,bat.namePut,$zoom13;Revised Rakshasa 27F (Strike),$zoom13;Rakshasa 27F amélioré (Impact)
+E2_EXC02:18,bat.namePut,$zoom13;Sanchin Stance,$zoom13;Position de Sanchin
+E2_EXC02:19,bat.msgPut,$zoom15;$colc0c0c0;Sanchin stance! Taking a counterattack stance.,$zoom15;$colc0c0c0;Position du Sanchin ! Adopte une position de \ncontre-attaque.
+E2_EXC02:20,bat.namePut,$zoom13;Battle Focus,$zoom13;Concentration au combat
+E2_EXC02:21,bat.namePut,$zoom13;Whispering Rain (Thunder/L Blind),$zoom13;Murmure de la pluie (Foudre/Aveuglement L)
+E2_EXC02:22,bat.namePut,$zoom13;Boost 1,$zoom13;Turbo 1
+E2_EXC02:23,bat.namePut,$zoom13;Miracle Star,$zoom13;Etoile miraculeuse
+E2_EXC02:24,bat.namePut,$zoom13;Curse,$zoom13;Malédiction
+E2_EXC02:25,bat.msgPut,$zoom15;$col7AF9FB;Elemental energy overload!,$zoom15;$col7AF9FB;Surcharge d'énergie élémentaire !
+E2_EXC02:26,bat.namePut,$zoom13;Heat Claw (Pierce/Fire),$zoom13;Griffe ardente (Perforant/Feu)
+E2_EXC02:27,bat.namePut,$zoom13;Burn Wave (Fire),$zoom13;Vague incendiaire (Feu)
+E2_EXC02:28,bat.namePut,$zoom13;Hell Cannon (Fire),$zoom13;Canon infernal (Feu)
+E2_EXC02:29,bat.namePut,$zoom13;Flame Blast,$zoom13;Projection de feu

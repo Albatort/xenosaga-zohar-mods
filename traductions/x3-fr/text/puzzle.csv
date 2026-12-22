@@ -1,0 +1,37 @@
+id,context,original,text
+actor_stage_0_0_clear,"the puzzle game, src/ov04/actor.c",STAGE 0-0 CLEAR!,ETAPE 0-0 FINIE!
+actor_stage_0_clear,"the puzzle game, src/ov04/actor.c", STAGE 0 CLEAR! , ETAPE 0 FINIE! 
+actor_world_0_clear,"the puzzle game, src/ov04/actor.c",WORLD 0 CLEAR!!!,MONDE 0 FINI !!!
+actor_edit_world_clear,"the puzzle game, src/ov04/actor.c",EDIT WORLD CLEAR,MONDE EDIT FINI
+board_play_world_0_00,"the puzzle game, src/ov04/board_play.c",...WORLD 0-00,...MONDE 0-00
+board_play_edit_stage_00,"the puzzle game, src/ov04/board_play.c",EDIT STAGE 00,MON NIVEAU 00
+g_stage_file_error_text,"the puzzle game, src/ov04/menus.c",That stage file doesn't exist.,Ce fichier de niveau n'existe pas.
+options_empty,"the puzzle game, src/ov04/options.c",EMPTY!,VIDE !
+minigame_main_congratulations,"the puzzle game, src/ov04/minigame_main.c",CONGRATULATIONS!,FELICITATIONS !
+minigame_main_world_is_yours,"the puzzle game, src/ov04/minigame_main.c",WORLD IS YOURS!!,LE MONDE EST A VOUS !!
+minigame_main_world_clear,"the puzzle game, src/ov04/minigame_main.c",WORLD CLEAR!!,MONDE TERMINE !!
+minigame_main_try_other_world,"the puzzle game, src/ov04/minigame_main.c",TRY OTHER WORLD.,ESSAYEZ UN AUTRE MONDE.
+minigame_main_try_other_stage,"the puzzle game, src/ov04/minigame_main.c",TRY OTHER STAGE.,ESSAYEZ UN AUTRE NIVEAU.
+minigame_main_see_you_again,"the puzzle game, src/ov04/minigame_main.c",SEE YOU AGAIN.,A BIENTOT.
+minigame_main_play_name_iii,"the puzzle game, src/ov04/minigame_main.c",PLAY XENOSAGA III.,JOUEZ A XENOSAGA III.
+minigame_main_press_start_button,"the puzzle game, src/ov04/minigame_main.c",PRESS START BUTTON!,APPUYEZ SUR START !
+minigame_main_now_loading,"the puzzle game, src/ov04/minigame_main.c",NOW LOADING!?,CHARGEMENT !?
+minigame_main_mode_select,"the puzzle game, src/ov04/minigame_main.c",MODE SELECT,CHOIX DU MODE
+minigame_main_edit_mode,"the puzzle game, src/ov04/minigame_main.c",EDIT MODE,MODE EDITION
+minigame_main_tutorial,"the puzzle game, src/ov04/minigame_main.c",TUTORIAL!,TUTORIEL !
+minigame_main_see_you_again_2,"the puzzle game, src/ov04/minigame_main.c",SEE YOU AGAIN!!,A BIENTOT !!
+minigame_main_fatal_error,"the puzzle game, src/ov04/minigame_main.c",FATAL ERROR!,ERREUR FATALE !
+minigame_main_yes,"the puzzle game, src/ov04/minigame_main.c",YES!,OUI !
+minigame_main_good,"the puzzle game, src/ov04/minigame_main.c",GOOD!,BIEN !
+minigame_main_nice,"the puzzle game, src/ov04/minigame_main.c",NICE!,JOLI !
+minigame_main_great,"the puzzle game, src/ov04/minigame_main.c",GREAT!,SUPER !
+minigame_main_amazing,"the puzzle game, src/ov04/minigame_main.c",AMAZING!,INCROYABLE !
+minigame_main_wonderful,"the puzzle game, src/ov04/minigame_main.c",WONDERFUL!,MAGNIFIQUE !
+minigame_main_fantastick,"the puzzle game, src/ov04/minigame_main.c",FANTASTICK!,FANTASTIQUE !
+minigame_main_press,"the puzzle game, src/ov04/minigame_main.c",PRESS,APPUI
+minigame_main_start_2,"the puzzle game, src/ov04/minigame_main.c",START,SUR
+minigame_main_button,"the puzzle game, src/ov04/minigame_main.c",BUTTON!,START !
+minigame_main_edit_world_clear,"the puzzle game, src/ov04/minigame_main.c",EDIT WORLD CLEAR!,MONDE EDITION FINI !
+minigame_main_this_is_your_game,"the puzzle game, src/ov04/minigame_main.c",THIS IS YOUR GAME.,A VOUS DE JOUER.
+minigame_main_try_bonus_world,"the puzzle game, src/ov04/minigame_main.c",TRY BONUS WORLD.,ESSAYEZ LE MONDE BONUS.
+minigame_main_world_end,"the puzzle game, src/ov04/minigame_main.c",WORLD END!!,FIN DU MONDE !!

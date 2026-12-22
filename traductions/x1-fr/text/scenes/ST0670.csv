@@ -1,0 +1,16 @@
+id,context,original,text
+ST0670:99,speaker's name,/[label(Warning)],/[label(Avertissement)]
+ST0670:94,Warning,"'You crazy?!
+","'Tu es dingue ?!
+"
+ST0670:92,Warning," Opening this hatch during
+"," Ouvrir ce sas pendant
+"
+ST0670:93,Warning," flight is strictly prohibited!!
+"," le vol est strictement interdit !!!!
+"
+ST0670:91,Warning, -The Great Matthews', -Le Grand Matthews'
+ST0670:108,ST0670.<init>,Would you like to go to B1?,Voulez-vous aller à l'étage B1 ?
+ST0670:109,ST0670.KickEvent,"Yes
+No","Oui
+Non"

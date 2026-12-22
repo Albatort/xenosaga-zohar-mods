@@ -1,0 +1,6 @@
+id,context,original,text
+sc5210:1,talk.msgDtl,Use the elevator?,Utiliser l'ascenseur ?
+sc5210:2,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc5210:3,talk.msgDtl,There is a button with instructions.,Il y a un bouton avec des instructions
+sc5210:4,talk.menuAddItem,Read the instructions.\nReset the blocks.\nDon't do anything.,Lire les instructions.\nRéactiver les blocs.\nNe rien faire.
+sc5210:5,talk.smsg,Item Storage\nThe blocks here can only be destroyed from a set direction.,Stock d'objets\nLes blocs ici ne peuvent être détruits que d'une certaine direction.

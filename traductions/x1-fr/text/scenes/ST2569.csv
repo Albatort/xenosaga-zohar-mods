@@ -1,0 +1,17 @@
+id,context,original,text
+ST2560:88,ST2560.<init>,Discovered Segment Address No. 5.,Vous avez découvert l'Adresse Fragmentaire No. 5.
+ST2560:91,ST2560.<init>,It is marked as Segment Address No. 5.,Il est inscrit Adresse Fragmentaire No. 5.
+ST2560:94,ST2560.<init>,"Segment Address No.5, decoding complete.","Adresse Fragmentaire No.5, décodage effectué."
+ST2560:95,ST2560.<init>,There's a button. Press it?,Il y a un bouton. Appuyer ?
+ST2560:92,ST2560.<init>,It's locked.,C'est verrouillé.
+ST2560:83,ST2560.<init>,"'◇Eternal Peace for the Children◇
+","'◇Paix Eternelle pour les Enfants◇
+"
+ST2560:82,ST2560.<init>,                       Miltia Park',                    Parc de Miltia'
+ST2560:90,MOMO,Huh?,Hein ?
+ST2560:93,Jr.,Oh?,Oh ?
+ST2560:84,ST2560.<init>,/[color(0x329bbe)]PM Card A/[color(0x808080)] obtained.,/[color(0x329bbe)]PM Card A/[color(0x808080)] obtenue.
+ST2560:89,ST2560.<init>,Exit the EVS (Environmental Simulator)?,Sortir de l'EVS (Simulateur Environnemental) ?
+ST2560:96,ST2560.evsExit,"Yes
+No","Oui
+Non"

@@ -1,0 +1,26 @@
+id,context,original,text
+ST1832$Mapunits:12,ST1832$Mapunits.Evt,Isolation Area,Zone de Confinement
+ST1832:85,ST1832.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1832:70,ST1832.<init>,Cancelled destination input.,Annulation de la destination.
+ST1832:91,ST1832.<init>,This area is secure.,Cette zone est sécurisée.
+ST1832:73,ST1832.<init>,Don't worry about this area. Please go rescue the Foundation.,Ne vous en faites pas. Allez sauver la Fondation.
+ST1832:69,ST1832.<init>,Beyond that door is a storage warehouse for important secrets.,Derrière cette porte se trouve un entrepôt secret.
+ST1832:96,ST1832.<init>,You cannot pass through this area without permission from either Master Gaignun or Little Master.,Vous ne pourrez passer sans la permission de Maître Gaignun ou de Petit Maître.
+ST1832:80,ST1832.<init>,Hello Sir. There's no unusual activity. Please rest assured.,Bonjour Monsieur. Il n'y a eu aucune activité anormale. Soyez-en certain.
+ST1832:92,ST1832.<init>,What's the situation over on the Foundation?,Quelle est la situation sur la Fondation ?
+ST1832:86,ST1832.<init>,Please let us know if there is anything we can do.,Dites-nous si nous pouvons faire quoi que ce soit.
+ST1832:93,ST1832.<init>,"You are a V.I.P., correct? Please go right ahead.","Vous êtes un V.I.P, pas vrai ? Je vous en prie, vous pouvez avancer."
+ST1832:84,ST1832.<init>,"Please do not worry. No matter what happens, we will guard this door with our lives!","Ne vous inquiétez pas. Quoi qu'il arrive, nous garderons cette porte au péril de nos vies !"
+ST1832:81,ST1832.<init>,"Little Master, please proceed with your own duties.","Petit Maître, vous pouvez repartir dans vos obligations."
+ST1832:65,ST1832.<init>,'Isolation Area Station','Station de la Zone de Confinement'
+ST1832:72,ST1832.KickEvent,"Dock
+Residential Area
+Bridge
+Hangar
+Park
+Cancel","Quai
+Zone Résidentielle
+Pont
+Hangar
+Parc
+Annuler"

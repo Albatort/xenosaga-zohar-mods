@@ -1,0 +1,7 @@
+id,context,original,text
+sc5110:0,talk.msgDtl,Board the E.S.?,Monter à bord de l'E.S. ?
+sc5110:1,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc5110:2,talk.msgDtl,Exit the E.S.?,Quitter l'E.S. ?
+sc5110:3,talk.msgDtl,There is a button with instructions.,Il y a un bouton avec des instructions
+sc5110:4,talk.menuAddItem,Read the instructions.\nReset the blocks.\nDon't do anything.,Lire les instructions.\nRéactiver les blocs.\nNe rien faire.
+sc5110:5,talk.smsg,Destroying a block will destroy all adjacent blocks of the same color.,Détruire un bloc détruit tous les blocs adjacents de la même couleur.

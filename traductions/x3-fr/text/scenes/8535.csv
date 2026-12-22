@@ -1,0 +1,23 @@
+id,context,original,text
+8535:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8535:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8535:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8535:113,Security Guard,[Security Guard]What is it?<f>,[Agent de Sécurité]Qu'y a-t-il ?<f>
+8535:115,Shion,"[Shion]Um, the door won't open.<f>",[Shion]Euh... la porte ne s'ouvre pas.<f>
+8535:117,Security Guard,[Security Guard]Of course not. The area past\nhere is restricted. You can't\nenter without permission.<f>,[Agent de Sécurité]Bien sûr que non. L'accès à cette\nzone est restreinte. Vous ne pouvez\ny entrer sans permission.<f>
+8535:119,Shion,[Shion]We were told to deliver this data to\nthe test subject management wing.<f>,[Shion]On nous a demandé de livrer ces\ndonnées dans l'aile de gestion\ndes sujets test.<f>
+8535:121,Security Guard,"[Security Guard]ID, please.<f>","[Agent de Sécurité]Identifiants, s'il vous plaît.<f>"
+8535:123,Shion,[Shion]Here.<f>,[Shion]Voilà.<f>
+8535:125,Security Guard,[Security Guard]Confirmed. I'll release the lock.\nHurry through.<f>,[Agent de Sécurité]C'est bon. Je vous ouvre.\nAllez-y.<f>
+8535:127,Allen,"[Allen]Chief, look!<f>","[Allen]Chef, regardez !<f>"
+8535:129,Shion,[Shion]Huh!<f>,[Shion]Hein !<f>
+8535:131,Security Guard,[Security Guard]What is it now?<f>,[Agent de Sécurité]Quoi encore ?<f>
+8535:133,Shion,[Shion]What's that image?<f>,[Shion]C'est quoi cette image ?<f>
+8535:135,Security Guard,"[Security Guard]Hmm? Hey, what's that display\nshowing?<f>","[Agent de Sécurité]Hmm ?\nHé, que montre cet écran ?<f>"
+8535:137,Security Guard,[Security Guard]That's the surveillance camera\nfor the isolated underground\nresearch wing. What about it?<f>,[Agent de Sécurité]C'est la caméra de surveillance\nde l'aile de recherche souterraine\nisolée. Et alors ?<f>
+8535:139,Shion,"[Shion]Oh, nothing. It just caught my\neye, that's all.<f>","[Shion]Oh, rien. Ca a attiré mon\nattention. C'est tout.<f>"
+8535:141,Security Guard,[Security Guard]That place isn't something you need\nto worry about. Just get back to your\nposts!<f>,[Agent de Sécurité]Vous n'avez pas à vous soucier\nde cet endroit. Retournez à vos\npostes !<f>
+8535:143,Shion,[Shion]I'm sorry.<f>,[Shion]Excusez-moi.<f>
+8535:145,Allen,"[Allen]Chief, that was a Vessel of\nAnima.<f>","[Allen]Chef, c'était un réceptacle\nd'Anima.<f>"
+8535:147,Shion,"[Shion]Yes, there's no mistaking it.<f>","[Shion]Oui, aucun doute là dessus.<f>"
+8535:149,Shion,[Shion]They're conducting experiments here\nto connect Vessels of Anima and the\nZohar.<f>,[Shion]Ils font des expériences pour\nconnecter les réceptacles d'Anima\nau Zohar.<f>

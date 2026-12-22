@@ -1,0 +1,252 @@
+id,context,original,text
+ST0060:237,Shion,"Let's see, I just need to check the Realians lying on the maintenance beds, right?","Voyons voir, je dois juste vérifier les Realians sur les lits de maintenance, c'est ça ?"
+ST0060:350,Caspase,"Yes, thank you for your help.","Oui, merci pour votre aide."
+ST0060:316,Shion,"They're definitely rejecting the data. It has to do with the motivator and the motivating body. The sector that discriminates between self and others needs a
+tune-up.","Ils rejètent définitivement les données. Ca doit avoir un lien avec le motivateur et le corps de motivation. Le secteur qui différencie le soi des autres
+nécessite un réglage."
+ST0060:358,Shion,"You have to make their self-preservation clear to them, or they get confused about the correlation between themselves and their orders.","Vous devez faire en sorte qu'ils restent lucides pour préserver leur intégrité, ou ils seront désorientés entre leur bien-être et leurs ordres."
+ST0060:202,Caspase,I see...,Je vois...
+ST0060:238,ST0060.<init>,"Let's see, so basically,
+","Voyons voir, donc en gros,
+"
+ST0060:365,ST0060.<init>,"it means that if they cannot clearly distinguish themselves from others, they aren't able to tell where they exist within the world.","ca veut dire que s'ils ne distinguent pas correctement eux-même des autres, ils ne seront pas en mesure de savoir à quel endroit ils se trouvent dans le monde."
+ST0060:223,Caspase,"If we could keep the Realians constantly activated, I suppose these types of things wouldn't happen. But during a battle tour, it's not exactly easy...","Si nous pouvions laisser les Realians constamment activés, je suppose que ce genre de choses n'arriveraient pas. Mais pendant un combat,
+ce n'est pas simple..."
+ST0060:204,Caspase,"I specialize in biochemistry, so I understand purely physical matters, but I have a hard time grasping psychological software.","Je suis spécialisé en biochimie, donc je comprend les aspects purement physiques, mais j'ai du mal à saisir le logiciel psychologique."
+ST0060:327,ST0060.<init>,"We had a full-time counselor do the servicing before we left port. Unfortunately, when it's a long tour and we only have maintenance beds, problems always crop up.","Nous avons eu un conseiller à temps plein qui a fait l'entretien avant de quitter le port. Malheureusement, quand on fait un long voyage et qu'il n'y a que les
+lits de maintenance, des problèmes surgissent toujours."
+ST0060:243,Shion,"Long missions are stressful for us, too.",Les missions de longue durée sont stressantes pour nous aussi.
+ST0060:156,Shion,"Besides, these guys were just born, so it's not surprising.","De plus, ces gens viennent de voir le jour, donc ce n'est pas surprenant."
+ST0060:200,ST0060.<init>,"I placed a request for a counselor, but I was denied due to chronic shortages of manpower.","J'ai demandé à avoir un conseiller, mais ca a été refusé en raison du manque de main-d'œuvre."
+ST0060:344,ST0060.<init>,"With some light counseling, they seem to have no problems at first glance. But errors show up when we try to install new software.","En les regardant comme ça, ils n'ont pas l'air d'avoir de problème au premier abord. Mais des erreurs surviennent lorsque nous essayons d'installer de nouveaux logiciels."
+ST0060:311,Shion,"That's because their compensator program makes it seem like you are getting through to them. But if you examine more closely, errors start showing up in their subconscious. In other words, the stress eventually gets to them.","C'est à cause de leur programme de compensation que vous ne vous en rendez pas compte. Mais si vous les examinez de plus près, on peut remarquer des
+erreurs dans leur subconscient. Autrement dit, ils ont été envahis par le stress."
+ST0060:154,Shion,"Basically, they're the same as infants.","En gros, ils sont comme des nouveau-nés."
+ST0060:220,ST0060.<init>,"I'm sure at Vector, you must have a much larger and more sophisticated tuning department.","Je suis sûre que chez Vector, vous devez avoir un département bien plus large et plus sophistiqué pour la maintenance."
+ST0060:224,ST0060.<init>,"In the army, the Realians are becoming a more vital part of the force, but we are still way behind when it comes to maintenance and tuning.","Dans l'armée, les Realians deviennent une force de plus en plus vitale, mais nous sommes toujours à la traîne quand il s'agit de la maintenance et des réglages."
+ST0060:329,ST0060.<init>,"Well, I guess it just means many of the army higher-ups only think of Realians as disposable tools.","Eh bien, je pense que ça signifie que les hautes instances de l'armée pense les Realians sont des outils jetables."
+ST0060:190,Shion,"How is that? It's just a temporary fix, though.",Ca donne quoi ? C'est juste une réparation temporaire.
+ST0060:355,Shion,"Yes. I cannot express it appropriately, but I feel like some weight has been lifted. Everything feels a bit brighter. Thank you very much.","Oui. Je ne peux pas l'exprimer proprement, mais ça me fait un poids en moins. Tout me semble aller un peu mieux. Merci beaucoup."
+ST0060:176,Shion,"Good! If the world looks brighter to you, then you're fine!","Bien ! Si vous avez l'impression que c'est plus clair pour vous, c'est que vous allez bien !"
+ST0060:310,Shion,That should do it. Well? Do you have any dizziness or anything?,Ca devrait aller. Bon ? As-tu des vertiges ou autre chose ?
+ST0060:249,Shion,"No, I am fine.","Non, je vais bien."
+ST0060:326,Shion,"We are combat models, so even our training causes heavy wear and tear. Regular tune-ups like this are very much appreciated.","Nous sommes des modèles de combat, donc même notre entraînement nous use fortement. Et ces réglages sont très appréciés."
+ST0060:248,Shion,"No no no, I didn't really do much.","Non non non, je t'en prie, ce n'est rien."
+ST0060:317,Shion,"To be honest, I wish you guys didn't have to fight.","Pour être honnête, j'espère que vous n'aurez pas à combattre."
+ST0060:356,Shion,You are very kind.,Vous êtes très gentille.
+ST0060:159,Shion,But I was developed for combat. To deny combat is to deny my very existence.,"Mais j'ai été fabriqué pour le combat. Et renier le combat, ce serait comme renier ma propre existence."
+ST0060:361,Shion,"You're right, I'm sorry if I said anything that confused you.","Tu as raison, je suis désolée si j'ai dit quelque chose qui t'a embarrassé."
+ST0060:282,Shion,"Okay, your values are stable. I don't see any particular problems.","Ok, tes valeurs sont stables. Je ne constate aucun problème particulier."
+ST0060:323,Shion,Understood. Then I will return to my duties.,Compris. Je vais retourner à mon poste.
+ST0060:325,Shion,"Wait a minute, I think you could express a bit more joy. Maybe your emotional expression isn't working right...","Une minute, je pense que tu pourrais exprimer un peu plus de joie. Peut-être que ton système émotionnel ne fonctionne pas bien..."
+ST0060:195,ST0060.<init>,I am a Realian developed for combat. I believe such fluctuations of emotions are unnecessary for my duties.,Je suis un Realian fabriqué pour le combat. Je crois que de telles fluctuations d'émotions ne sont pas nécessaires pour faire mon devoir.
+ST0060:312,Shion,"That's true, but...","C'est exact, mais..."
+ST0060:163,Shion,"But you know, the phrase, ""Thank you,"" is the first step in communicating. Do you understand?","Mais tu sais, la phrase, ""Merci"", est une première étape dans la communication. Tu comprends ?"
+ST0060:322,Shion,"Understood. ""Thank you.""","J'ai compris. ""Merci""."
+ST0060:229,ST0060.<init>,Is there something else necessary?,Vous avez besoin d'autre chose ?
+ST0060:182,Shion,"Hmm, I wonder what's wrong? Your brain waves seem to be chaotic.","Hum, qu'avons-nous ici ? Vos ondes cérébrales semblent anormales."
+ST0060:320,Shion,"Um, ever since I was assigned to the Woglinde, I haven't been the same. I've slowly lost mental composure, and my body has begun to manifest minute spasms.","Hum, depuis que j'ai été assigné au Woglinde, je ne suis plus la même. J'ai lentement perdu ma sérénité, et mon corps a commencé à avoir des spasmes."
+ST0060:187,Shion,"Hmm, the shape of these waves...could it be fear of battle?","Hum, ces symptômes sont ceux de... serait-ce dû à la peur du combat ?"
+ST0060:174,ST0060.<init>,"Fear of fighting? I was developed for combat, how could that be?!","La peur du combat ? J'ai été développé pour le combat, comment ça pourrait être possible ?!"
+ST0060:232,Shion,"It's okay, don't worry about it. There's nothing wrong with you. The emotion called fear is natural to all living things.","Ca va aller, ne t'inquiète pas. Il n'y a rien qui cloche chez toi. L'émotion appelée la peur est naturelle chez tous les êtres vivants."
+ST0060:145,ST0060.<init>,"A Realian designed for combat, feeling fear?","Un Realian créé pour le combat, qui ressent la peur ?"
+ST0060:173,Shion,"Even the greatest, strongest soldier feels fear and terror. To conquer your fears is a key to becoming stronger.",Même le plus grand et le plus fort des soldats ressent la peur. Surpasser tes peurs est la clé pour devenir plus fort.
+ST0060:158,Shion,But I am a Realian.,Mais je suis un Realian.
+ST0060:308,Shion,"That doesn't matter, you're the same as us humans.","Ce n'est pas important, tu es comme les humains."
+ST0060:359,Shion,"You just happened to be born differently, that's all.","Tu es née d'une façon différente, c'est tout."
+ST0060:228,Shion,Is there anything that feels wrong?,Sentez-vous quelque chose d'anormal ?
+ST0060:180,Shion,"Hey, are you okay?","Hé, ça va ?"
+ST0060:138,Shion,...zzz,... zzz
+ST0060:263,Shion,"Oh, dear, he's fast asleep. We'll give him some peace and quiet for now.","Oh, il dort à poings fermés. Laissons-le tranquille pour l'instant."
+ST0060:185,Shion,"Hmm, nothing seems particularly unusual. Are you not feeling well?","Hum, rien ne me semble particulièrement inhabituel. Tu ne te sens pas bien ?"
+ST0060:198,Shion,"I have been studying fables and proverbs. But I am unable to use them properly, and I am always being laughed at.","J'ai étudié des fables et des proverbes. Mais je ne peux pas les utiliser correctement et du coup, on se moque toujours de moi."
+ST0060:183,Shion,"Hmm, but your linguistic center doesn't seem to have any abnormalities.","Hum, mais ton centre linguistique ne semble n'avoir rien d'anormal."
+ST0060:201,ST0060.<init>,"I see, I must be just thinking too much. They do say ""better safe than curry,"" so I figured I had nothing to lose in being overly cautious.","Je vois, je dois juste un peu trop réfléchir. Ils disaient : ""Mieux vaut prévenir que soigner"", alors je me suis dit que je n'avais rien à perdre à être
+trop prudente."
+ST0060:137,Shion,"...Say, do you know any other proverbs?","... Dis-moi, connais-tu d'autres proverbes ?"
+ST0060:283,Shion,Others?,D'autres proverbes ?
+ST0060:122,Shion,"""Casting food before swine.""
+","""Donner de la nourriture aux cochons.""
+"
+ST0060:121,Shion,"""Adding insult to perjury.""
+","""Ajoutez l'insulte à la parjure.""
+"
+ST0060:124,Shion,"""Roast meat prey upon the meal.""","""La viande rôtie dénature le repas."""
+ST0060:343,Shion,Where...did you learn those?,Où... les as-tu appris ?
+ST0060:147,Shion,A soldier knowledgeable in proverbs taught me. Is there something wrong with me after all?,Un soldat qui s'y connait en proverbes me les a appris. Y a-t-il quelque chose qui ne va pas chez moi ?
+ST0060:324,Shion,"W-well...first, I think you should change teachers.","E-Eh bien... Premièrement, je pense que tu devrais changer de professeur."
+ST0060:321,ST0060.<init>,"Umm...lately I find functional impediments occurring when communicating with a certain person. My pulse becomes rapid, perspiration increases, and I become unable to articulate well.","Hum... j'ai récemment des obstacles fonctionnels quand je communique avec une certaine personne. Mon pouls s'accélère, ma respiration augmente, et je ne peux plus articuler."
+ST0060:186,Shion,"Hmm, that's odd. I wonder if it's an OS bug?","Hum, c'est bizarre. Est-ce un bug du Système d'Exploitation ?"
+ST0060:230,Shion,It doesn't hinder you in your normal duties?,Et ça ne te gêne pas pour faire ton travail ?
+ST0060:250,Shion,"No, as long as I do not come in contact with that person, the abnormalities do not seem to appear.","Non, tant que je n'entre pas en contact avec cette personne, les anomalies ne se manifestent pas."
+ST0060:333,Shion,What could it be? Is that person spreading a virus or something?,De quoi ça pourrait venir ? Est-ce que cette personne propagerait un virus ?
+ST0060:290,Shion,So who is this person?,De qui s'agit-il ?
+ST0060:150,Shion,"Allen, a member of Vector First R&D Division.","Allen, Un membre de la première Division R&D de chez Vector."
+ST0060:335,Shion,What? Allen?,Quoi ? Allen ?
+ST0060:346,Shion,"Yes, I feel lightheaded whenever I see Allen, and I become confused and embarrassed. I become unable to converse normally.","Oui, je me sens étourdie à chaque fois que je vois Allen, et je deviens confuse et embarrassée. Je deviens incapable de discuter normalement."
+ST0060:188,Shion,"Hmm, you have some interesting symptoms.","Hum, tu as des symptômes intéressants."
+ST0060:125,ST0060.<init>,"(I see, she has a crush on Allen...)","(Je vois, elle a flashé sur Allen...)"
+ST0060:184,Shion,"Hmm, it's no good. I don't know what the cause is!","Hum, c'est inquiétant. Je ne sais pas quelle est la cause de tout cela !"
+ST0060:130,ST0060.<init>,(What? She can't tell?!),(Quoi ? Elle ne sait pas ?!)
+ST0060:166,Shion,Could it possibly be that Allen is emitting strange waves?,Serait-ce possible que cet Allen émette des ondes étranges ?
+ST0060:126,ST0060.<init>,"(No, that's not it, she probably has a crush on Allen...)","(Non, ce n'est pas ça, elle a probablement le béguin pour Allen...)"
+ST0060:197,Shion,I guess we'll need to examine Allen!,Je suppose que nous devrons examiner Allen !
+ST0060:129,ST0060.<init>,(She's off...she's WAY off base.),(Elle s'est arrêté... elle a BIEN pété les plombs.)
+ST0060:215,ST0060.<init>,"I'm sorry,
+","Désolé,
+"
+ST0060:212,ST0060.<init>,I'll add it later!,je l'ajouterai plus tard !
+ST0060:287,ST0060.<init>,"Really, that Lieutenant Virgil is just so slimy.","Vraiment, ce Lieutenant Virgil est pourri."
+ST0060:168,ST0060.<init>,"Did you see? He's wearing a women's bracelet. I'm sure he thinks it's cool, but that just makes him smug and even less likeable.","Avez-vous remarqué ? Il porte un bracelet de femme. Je suis sûre qu'il croit que ça fait cool, mais ça le rend encore plus suffisant et moins sympathique."
+ST0060:289,ST0060.<init>,"Shion, you feel the same way too, don't you?","Shion, vous êtes d'accord avec moi, n'est-ce pas ?"
+ST0060:319,ST0060.<init>,"Um, Shion, what is this ""Emergency Override Code"" for the Realians?","Hum, Shion, c'est quoi ce ""Code d'Urgence Prioritaire"" pour les Realians ?"
+ST0060:217,Shion,I'm sorry.,Je suis désolé.
+ST0060:231,Shion,"It's classified information that only a handful of people know, even at HQ. So I'm afraid I can't tell you.","C'est une information classé secret que seule une poignée de personnes connaissent, même au QG. Donc j'ai peur de ne rien pouvoir dire."
+ST0060:288,Shion,Really? Awww...,Vraiment ? Hooo...
+ST0060:146,ST0060.<init>,A secret code that only Vector's developers know. Hmmm...I want to know.,Un code secret que seul les employés de chez Vector connaissent. Hum... je veux le connaître.
+ST0060:306,ST0060.<init>,"That Lieutenant Virgil is definitely a skilled soldier, but he doesn't take good care of Realians. He won't hesitate to use them as shields or to abandon them in battle.","Ce Lieutenant Virgil est bien un soldat expérimenté, mais il ne prend pas soin des Realians. Il n'hésitera pas à les utiliser comme des boucliers ou à les abandonner en combat."
+ST0060:152,ST0060.<init>,"Apparently, something happened in the past, and ever since then, he's come to hate Realians, I hear.","Apparemment, il lui est arrivé quelque chose, et depuis ce moment, il hait les Realians."
+ST0060:172,ST0060.<init>,"Even if that were the truth, I still can't forgive his actions.","Même si c'était la vérité, je ne peux pas lui pardonner."
+ST0060:241,ST0060.<init>,Lieutenant Virgil's actions are unforgivable!,Les méfaits du Lieutenant Virgil sont impardonnables !
+ST0060:278,Shion,"Okay, it looks good now. But be careful, it's just a temporary fix.","Ok, ça a l'air d'aller maintenant. Mais fais attention, la réparation n'est que temporaire."
+ST0060:276,Shion,"Okay, but umm...are you all right, Miss Uzuki?","Ok, mais hum... vous allez bien, Melle Uzuki ?"
+ST0060:193,Shion,Huh? Why?,Heu ? Pourquoi ?
+ST0060:155,Shion,Because Lieutenant Virgil just...,Parce que le Lieutenant Virgil vient de...
+ST0060:264,Shion,"Oh, don't worry about me, I'm fine! But I've caused you pain. I'm sorry.","Oh, ne t'inquiète pas pour moi, je vais bien ! Mais je t'ai fait souffrir. Je suis désolé."
+ST0060:160,Shion,"But don't worry, I've never thought of you guys as tools.","Mais ne t'en fais pas, je ne vous ai jamais considéré comme de vulgaires outils."
+ST0060:354,Shion,"Yes, your feelings for us are very clear to us.","Oui, vos sentiments pour nous sont très claires."
+ST0060:218,Shion,I'm sorry. Don't let what the Lieutenant said bother you.,Je suis désolé. Ne te laisse pas perturber par ce qu'a dit le Lieutenant.
+ST0060:304,Shion,"Thank you, Miss Uzuki. We know very well that you care about us.","Merci, Melle Uzuki. Nous savons très bien que vous vous souciez de nous."
+ST0060:234,Shion,"It's true, we follow any order to fight the enemy.","C'est vrai, nous suivons tous les ordres pour combattre l'ennemi."
+ST0060:162,Shion,"But we do not think of ourselves as tools. We fight in order to protect everyone, and we are proud to do so.","Mais nous ne nous voyons pas comme des outils. Nous nous battons pour protéger tout le monde, et nous en sommes fiers."
+ST0060:328,ST0060.<init>,We sacrifice ourselves to preserve that honor.,Nous nous sacrifions pour préserver cet honneur.
+ST0060:347,Shion,"Yes, but that kind of life is a bit sad...","Oui, mais ce genre de vie est un peu triste..."
+ST0060:244,ST0060.<init>,May I ask a question?,Puis-je vous poser une question ?
+ST0060:285,Shion,"Please, go ahead.","Je t'en prie, vas-y."
+ST0060:170,Shion,Do you hate Lieutenant Virgil?,Haïssez-vous le Lieutenant Virgil ?
+ST0060:340,Shion,"What? Well, I just met him, but the way he thinks is a little...","Quoi ? Eh bien, je viens juste de faire sa connaissance, mais sa façon de penser est un peu..."
+ST0060:240,Shion,Lieutenant Virgil is an excellent soldier. I believe he thinks of us as objects because of his excellence.,Le Lieutenant Virgil est un excellent soldat. Je crois qu'il nous prend pour des objets à cause de son excellence.
+ST0060:309,Shion,"That might be true, but...I don't like such a heartless way of thinking.","C'est possible, mais... Je n'aime pas cette façon de penser."
+ST0060:219,Shion,I'm sorry. I am not yet able to comprehend that emotion.,Je suis désolé. Je ne suis pas encore capable de comprendre cette émotion.
+ST0060:194,ST0060.<init>,Human emotions are very difficult. I still do not understand them well.,Les émotions humaines sont très difficile à comprendre. Je ne les comprends pas encore toutes très bien.
+ST0060:334,Shion,What's wrong?  You're trembling.,Qu'est-ce qui ne va pas ? Tu trembles.
+ST0060:318,Shion,"Um, I...am feeling fear.","Hum, je... ressens de la peur."
+ST0060:342,Shion,"When I heard what Lieutenant Virgil said, my body began to shake, and I cannot control it.","Quand j'ai entendu ce qu'a dit le Lieutenant Virgil, mon corps s'est mis à trembler, et je ne peux pas le contrôler."
+ST0060:206,Shion,I understand clearly what Lieutenant Virgil said. But my body seems to be rejecting it.,Je comprend parfaitement ce qu'a dit le Lieutenant Virgil. Mais mon corps semble ne pas l'admettre.
+ST0060:233,Shion,"It's okay, don't worry, you're not a disposable tool. I won't let anyone treat you that way!","Ca va aller, ne t'inquiète pas, tu n'es pas qu'un objet jetable. Je ne laisserai personne te traiter comme tel !"
+ST0060:291,Shion,T-thank you.,M-merci.
+ST0060:134,ST0060.<init>,......zzz,...... zzz
+ST0060:179,Shion,He really seems to be sleeping comfortably.,Il a l'air de dormir comme un bienheureux.
+ST0060:196,ST0060.<init>,I do not think I could get myself to like Lieutenant Virgil very much. But I hear he is quite influential among those in this unit.,Je ne pensais pas que je pouvais beaucoup aimer le Lieutenant Virgil. Mais j'ai entendu dire qu'il était très influent parmi ceux de l'unité.
+ST0060:123,ST0060.<init>,"""Ill weeds grow a mace,"" they say!","""La mauvaise graine grandit comme une masse"", ils disaient !"
+ST0060:281,Shion,"Okay, that's it. Next time I come by, I'm bringing you a proper proverb dictionary.","Ok, voilà, la prochaine fois que je passerai, je t'apporterai un dictionnaire avec les bons proverbes."
+ST0060:247,ST0060.<init>,"My body seems to manifest a particular response to Lieutenant Virgil, too.",Mon corps semble également manifester une réponse particulière concernant le Lieutenant Virgil.
+ST0060:169,Shion,Do you get short of breath and become unable to talk?,As-tu eu le souffle coupé et une impossibilité de parler ?
+ST0060:252,Shion,"No, my stomach feels nauseous and my spine feels tingly.","Non, j'avais la nausée et j'ai senti des picotements le long de ma colonne vertébrale."
+ST0060:265,Shion,"Oh, don't worry about that, I feel the same way.","Oh, ce n'est rien, j'ai ressenti la même chose."
+ST0060:259,Caspase,"Oh, Shion, did you go to the bridge already? If you don't hurry, Virgil's sarcasm will rear its ugly head again.","Oh, Shion, êtes-vous déjà allé sur le pont ? Sinon dépêchez-vous, les sarcasmes de Virgil vont ressurgir."
+ST0060:178,Shion,"Ha ha ha,
+","Ah ah ah,
+"
+ST0060:211,Shion,I'd like to avoid that if possible.,J'aimerais éviter ça si possible.
+ST0060:258,ST0060.<init>,"Oh, Miss Uzuki.
+","Oh, Melle Uzuki.
+"
+ST0060:331,ST0060.<init>,"Weren't you summoned to the bridge? I think it would be better if you hurried. After all, on the bridge is the infamous Commander Cherenkov. He won't let you off easily.","N'étiez-vous pas appelé sur le pont ? Ca serait mieux si vous vous dépêchiez. Après tout, sur le pont,
+il y a l'infâme Commandant Cherenkov. Il ne vous laissera pas tranquille facilement."
+ST0060:360,Shion,"You're kidding...
+","Tu plaisantes...
+"
+ST0060:227,Shion,Is the Commander that scary?!,Le Commandant est si effrayant ?!
+ST0060:210,Shion,"I wouldn't say scary, but there's just something peculiar about him.","Je ne dirais pas effrayant, mais il y a quelque chose de bizarre chez lui."
+ST0060:313,ST0060.<init>,"The Commander was just transferred, so I haven't exactly talked to him much. But I'm uncomfortable around him.","Le Commandant vient d'être transféré, donc je n'ai pas encore pu beaucoup lui parler. Mais je ne me sens pas très bien quand il est là."
+ST0060:255,ST0060.<init>,"Oh, Miss Uzuki! Perfect timing. I was hoping you could take a look at this error here.","Oh, Melle Uzuki ! Juste au bon moment. J'espérais que vous puissiez jeter un œil sur cette erreur."
+ST0060:165,Shion,Certainly.,Certainement.
+ST0060:239,Shion,"Let's see, when you run this code like this, it'll give you an error. Here's a semi-trick you can use -- if you interrupt the command...","Voyons ça, quand tu exécutes ce code, ça te donne une erreur. Voici une demi-astuce que tu peux utiliser -- si tu interromps la commande..."
+ST0060:273,Shion,"Oh, you're right! It's working now.","Oh, c'est vrai ! Ca marche maintenant."
+ST0060:348,Shion,"Yes, depending on the OS version, these little tricks become necessary.","Oui, ça dépend de la version du Système d'Exploitation, ces petites astuces deviennent nécessaires."
+ST0060:256,ST0060.<init>,"Oh, Miss Uzuki, you're still here? Wow, you must be quite a big shot to be able to ignore a summons from the bridge!","Oh, Melle Uzuki, vous êtes toujours là ? Waouh, vous devez être quelqu'un de très haut placé pour ignorer une convocation sur le pont !"
+ST0060:336,Shion,"What? No,
+","Quoi ? Non,
+"
+ST0060:214,Shion,I'm not really ignoring it.,Je ne l'ignore pas vraiment.
+ST0060:261,Shion,"Oh, but you know, I hear that you do some reckless things.","Oh, mais vous savez, j'ai entendu dire que vous aviez fait des trucs insensés."
+ST0060:149,Shion,Allen was lamenting that he was going to get a bunch of ulcers.,Allen se lamentait sur le fait qu'il allait attrapé une flopée d'ulcères.
+ST0060:338,Shion,"What? Really? Is that true? I'm not doing it on purpose, though.",Quoi ? Vraiment ? C'est vrai ? Je ne le fais pas exprès pourtant.
+ST0060:148,ST0060.<init>,"A young, beautiful, talented scientist who won't compromise her work! That's so great, I really admire that.","Une jeune, belle et talentueuse scientifique qui ne veut pas compromettre son travail ! C'est génial, j'admire ça."
+ST0060:221,Shion,"I-I don't know about beautiful and talented, but it's true I try not to compromise my work as much as possible.","Je-je ne sais pas si je suis belle et talentueuse, mais c'est vrai que j'essaie, autant que faire se peu, de ne pas compromettre mon travail."
+ST0060:257,Shion,"Oh, Miss Uzuki, you've reported to the bridge already?","Oh, Melle Uzuki, vous avez déjà fait votre rapport sur le pont ?"
+ST0060:175,Shion,"From the look on your face, it seems you got chewed out pretty good by Commander Cherenkov.","A voir votre visage, vous avez dû vous prendre un savon par le Commandant Cherenkov."
+ST0060:262,Shion,"Oh, can you tell?","Oh, ça se voit tant que ça ?"
+ST0060:353,Caspase,"Yes, you've got ""I hate that stupid Commander!"" written all over your face.","Oui, il y a écrit sur votre front : ""Je hais ce stupide Commandant !""."
+ST0060:339,Shion,What? Really?!,Quoi ? Vraiment ?!
+ST0060:177,Caspase,Ha ha ha ha. Cherenkov can be a bit much sometimes.,Ha ha ha ha. Cherenkov en fait un peu trop parfois.
+ST0060:254,ST0060.<init>,"Oh, Miss Uzuki! How did it go?","Oh, Melle Uzuki ! Comment va ?"
+ST0060:345,Shion,"Yeah, well, it went so-so, I guess.","Ouais, Eh bien, comme-ci comme-ça."
+ST0060:269,Shion,"Oh, really? How boring. I was expecting more.","Oh, vraiment ? C'est tout. Je m'attendais à mieux."
+ST0060:235,Shion,Just what were you expecting?!,A quoi vous attendiez-vous ?!
+ST0060:271,Shion,"Oh, uh, umm...well, back to work! Back to work!","Oh, euh, hum... allez, au boulot ! Au boulot !"
+ST0060:267,ST0060.<init>,"Oh, how are you?","Oh, comment allez-vous ?"
+ST0060:192,Shion,How's the tuning progressing? Going okay?,Comment se passe la mise en place des réglages ? Tout va bien ?
+ST0060:352,Shion,"Yes, thanks to you, Miss Uzuki, I think we'll manage to get it done. After this, we're all on standby until their mission starts.","Oui, grâce à vous, Melle Uzuki, je pense que nous nous en sortirons. Après ça, nous serons tous en attente jusqu'à ce que leur mission commence."
+ST0060:222,Shion,"If I had it my way, this mission will end without anything happening.",J'aimerais que cette mission se termine sans que rien ne se passe.
+ST0060:362,ST0060.<init>,"You're so amazing, Miss Uzuki. You designed KOS-MOS, and you're the next rising star of Vector.","Vous êtes incroyable, Melle Uzuki. Vous faites la conception de KOS-MOs, et vous êtes la future star de Vector."
+ST0060:236,ST0060.<init>,"KOS-MOS, our Athena against the Gnosis! With the Hilbert Effect to boot, the Gnosis won't stand a chance!","KOS-MOS, notre Athéna contre les Gnosis ! Rien qu'avec l'Effet Hilbert, les Gnosis n'ont aucune chance !"
+ST0060:167,ST0060.<init>,Did something happen on the bridge?,S'est-il passé quelque chose sur le pont ?
+ST0060:341,Shion,What?! Nothing really. Why?,Quoi?! Rien. Pourquoi ?
+ST0060:330,Shion,"Well, you looked a little down.",Vous avez l'air un peu abattu.
+ST0060:253,Shion,"Not at all! I'm fine, really. I don't get discouraged that easily!","Pas du tout ! Je vais bien, vraiment. Je ne me décourage pas si facilement !"
+ST0060:246,Shion,"Miss Uzuki, you're not good at hiding things, are you?","Melle Uzuki, vous n'êtes pas bonne pour cacher des choses."
+ST0060:277,Shion,"Okay, everything checks out. You can go back to your duties.","Ok, tout va bien. tu peux retourner à ton travail."
+ST0060:303,Shion,"Thank you, Miss Uzuki.
+","Merci, Melle Uzuki.
+"
+ST0060:164,Shion,Call me Shion.,Appelle-moi Shion.
+ST0060:305,Shion,"Thank you, Shion.","Merci, Shion."
+ST0060:242,Shion,"Listen, honor and pride are important, but it's not worth throwing your life away, okay?","Ecoute, l'honneur et la fierté sont importants, mais pas au point de gâcher ta vie, ok ?"
+ST0060:349,Shion,"Yes, of course. We do not want to die, either.","Oui, bien sûr. Nous ne voulons quand même pas mourir."
+ST0060:275,Shion,"Okay, I'm glad you feel that way.","Ok, je suis contente que tu le vois comme ça."
+ST0060:171,Shion,Do your best with your duties!,Fais ton travail de ton mieux !
+ST0060:351,Shion,"Yes, thank you very much.","Oui, merci beaucoup."
+ST0060:191,Shion,How's that? Can you express your emotions a bit better now?,Alors ? Peux-tu exprimer un peu mieux tes émotions maintenant ?
+ST0060:357,Shion,You guys aren't tools of warfare. You need to become more capable of communicating with a variety of people.,Vous n'êtes pas des outils de guerre. Vous devez être capables de communiquer avec toute sorte de gens.
+ST0060:226,Shion,"Is that an order? If it is an order, I will work hard to express my emotions.","Est-ce un ordre ? C'est c'en est un, je travaillerai dur pour exprimer mes émotions."
+ST0060:337,Shion,"What? No, it's not an order. Besides, I have no right to give you orders.","Quoi ? Non, ce n'est pas un ordre. En plus, je n'ai pas le droit de vous donner des ordres."
+ST0060:314,Shion,"Then, I cannot accept the request, as I do not recognize its necessity for my duties.","Alors je ne peux accéder à votre demande, car je ne reconnais pas ces choses comme étant une nécessité dans mon devoir."
+ST0060:135,Shion,...I see you have no problem being stubborn.,... Je vois que tu n'as pas de mal à être têtue.
+ST0060:151,ST0060.<init>,Anything else?,Autre chose ?
+ST0060:272,Shion,"Oh, you're new, aren't you?","Oh, tu es nouveau, n'est-ce pas ?"
+ST0060:181,Shion,"Hey, my sweet honeycake. To you, I could reveal everything.","Hé, ma douce chérie. Pour toi, je ferais n'importe quoi."
+ST0060:332,Shion,Wha...?,Quo... ?
+ST0060:268,Shion,"Oh, how cute! Your puzzled look is sexy, baby!","Oh, tu es si jolie ! Ton regard perplexe est tellement sexy, bébé !"
+ST0060:153,Shion,"Baby...? Um, what's going on?","Bébé... ? Hum, qu'est-ce qui se passe ?"
+ST0060:274,Shion,Oh...it seems the soldiers were having some fun teaching him stuff and it's altered his personality.,Oh... On dirait que les soldats se sont amusés à lui apprendre des bêtises et ça a altéré sa personnalité.
+ST0060:132,Shion,*Sigh* Soldiers do the stupidest things!,*Pff* Les soldats font vraiment des trucs stupides !
+ST0060:161,Shion,"But this is a problem, because we can't reset him here. I guess he'll have to stay this way until we get back.","Mais c'est un problème, car nous ne pouvons pas le réinitialiser ici. Il devra rester ainsi jusqu'à ce que nous soyons rentrés."
+ST0060:260,Shion,"Oh, are you dumping me? Kitten, don't say such sad things. I am so devoted to you, but you are so frigid. But then again, that's part of your charm, lover!","Oh, tu m'abandonnes ? Mon chaton, ne dis pas des choses comme ça. Je suis si dévoué à toi, mais tu es si frigide. Mais ça fait encore parti de ton charme, mon amour !"
+ST0060:279,Shion,"Okay, okay, honey or lover, call me what you want, but just be quieter, okay?","Ok, ok, chérie ou amour, appelle-moi comme tu veux, mais silencieusement, ok ?"
+ST0060:266,Shion,"Oh, god, she is still asleep.","Mon Dieu, elle dort encore."
+ST0060:367,Shion,zzz...,zzz...
+ST0060:208,Shion,"I wonder if Realians dream, too...?","Je me demande si les Realians rêvent, eux aussi... ?"
+ST0060:245,ST0060.<init>,"Miss Uzuki! They call beautiful people like you ""trash on a dunghill!""","Melle Uzuki ! Ils appellent les jolies femmes telles que vous des ""ordures au milieu d'un tas de fumier !"""
+ST0060:136,Shion,"...It's ""jewel,"" for crying out loud!","... C'est ""rose"", bon sang de bonsoir !"
+ST0060:189,Shion,How is it? Still not feeling right?,Qu'est-ce que ça donne ? Tu ne te sens toujours pas bien ?
+ST0060:251,Shion,"No, just thinking about Allen makes me feel tense and hot. I just can't stand it...","Non, rien que le fait de penser à Allen me rend nerveuse et bouillante. Je n'en peux plus..."
+ST0060:203,Shion,"I see...I don't know the cause, but this seems to be a pretty severe case.","D'accord... Je n'en connais pas la cause, mais ça a l'air d'un cas extrême."
+ST0060:127,ST0060.<init>,"(No, that's not it, she's got a crush on Allen.)","(Non, ce n'est pas ça, elle a le béguin pour Allen.)"
+ST0060:209,Shion,I wonder if it has something to do with Allen after all?,Je me demande si ça n'a pas quelque chose à voir avec Allen après tout ?
+ST0060:131,ST0060.<init>,(Why doesn't she get it? Is she going senile?),(Pourquoi elle ne pige pas ? Deviendrait-elle sénile ?)
+ST0060:199,Shion,"I know, next time I'll bring Allen here and run some tests. That should clarify the cause of your problem.","Je sais, la prochaine fois j'amènerai Allen et nous ferons des tests. Ca devrait mettre en évidence la cause de ton problème."
+ST0060:128,ST0060.<init>,(Now I understand why Allen's so uncomfortable.),(Maintenant je comprends pourquoi Allen n'est pas très détendu.)
+ST0060:205,Shion,I still haven't talked to all the Realians. ,Je n'ai pas encore discuté avec tous les Realians.
+ST0060:157,Shion,"Better hurry and finish up the tuning. Okay, back to work!","Je ferais mieux de me dépêcher et de finir les réglages. Bien, au boulot !"
+ST0060:284,ST0060.<init>,"Phew...this is my second all-nighter in a row, and my ninth cup of coffee.","Pfiou... c'est ma seconde nuit blanche d'affilée, et ma neuvième tasse de café."
+ST0060:225,ST0060.<init>,Irregular lifestyles like this are really bad for your complexion!,La vie irrégulière que je mène est très mauvaise pour mon teint !
+ST0060:213,ST0060.<init>,"I'm definitely sleeping in my room tonight. I'll eat a lot of good food and sleep well in a soft, comfortable bed!","Ce soir, je dormirai dans ma chambre. Je vais m'empiffrer et dormir dans un lit douillet !"
+ST0060:307,ST0060.<init>,"That Lieutenant Virgil really ticks me off. He doesn't do any work and just hangs around here, talking like a big shot.","Ce Lieutenant Virgil m'agace vraiment. Il ne fait rien et il passe son temps à trainer dans le coin, en parlant comme s'il était important."
+ST0060:270,ST0060.<init>,"Oh, sorry. We're bringing in supplies right now.","Oh, désolé. Nous livrons des provisions."
+ST0060:216,ST0060.<init>,"I'm sorry, but would you mind using the door over there?","Je suis désolé, mais ça ne vous dérangerez pas de prendre la porte qui est là bas ?"
+ST0060:315,ST0060.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST0060:286,ST0060.KickEvent,"Read email
+Don't read email","Lire l'email
+Ne pas lire l'email"

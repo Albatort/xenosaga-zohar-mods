@@ -1,0 +1,22 @@
+id,context,original,text
+8345:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8345:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8345:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8345:117,Ziggy,[Ziggy]What does the scan of the interior\nshow?<f>,[Ziggy]Que dit le scanner ?<f>
+8345:119,MOMO,[MOMO]Temperature: 18 degrees Celsius.\nPressure: 0.94. Wind speed at landing\npoint is 20 m/s.<f>,[MOMO]Température : 18 degrés Celsius.\nPression : 0.94. La vitesse du\nvent sur la zone d'attérissage\nest de 20 m/s.<f>
+8345:121,MOMO,"[MOMO]Atmosphere is 77% nitrogen, 20%\noxygen with traces of argon and\ncarbon dioxide.<f>","[MOMO]L'atmosphère est composée de\n77% d'azote, 20% d'oxygène avec\ndes traces d'argon et de\ndioxyde de carbone.<f>"
+8345:123,MOMO,[MOMO]The air is breathable.<f>,[MOMO]L'air est respirable.<f>
+8345:125,Jr.,[Jr.]What's the Elsa's position? Can we\nget in touch with the crew?<f>,[Jr.]Quelle est la position de l'Elsa ?\nPeut-on contacter l'équipage ?<f>
+8345:127,chaos,[chaos]There's a response on the\nunderside of the object.<f>,[chaos]Je détecte un signal en dessous\nde l'objet.<f>
+8345:129,MOMO,[MOMO]I'm opening the channel.<f>,[MOMO]J'ouvre un canal.<f>
+8345:131,Hammer,[Hammer]Woohoo! We're saved!\nWe're gonna get out of here!<f>,[Hammer]Wouhou ! On est sauvé !\nOn va sortir d'ici !<f>
+8345:133,Hammer,[Hammer]Little Master! Thank God you're\nhere!<f>,[Hammer]Petit Maître !\nDieu merci vous êtes là !<f>
+8345:135,Matthews,[Matthews]Out of the way!<f>,[Matthews]Barrez-vous !<f>
+8345:137,Matthews,[Matthews]Can't believe you're gettin' all\nexcited just because they showed\nup.<f>,[Matthews]J'arrive pas à croire que vous\nêtes tout excités juste en les\nvoyant.<f>
+8345:139,Jr.,[Jr.]You guys sound like you're doing just\nfine.<f>,[Jr.]Ca a l'air d'aller pour vous\nles gars.<f>
+8345:141,Matthews,[Matthews]Of course. You can't run a\nsalvage business if you let every\nlittle setback get you down.<f>,[Matthews]Bien sûr. On ne peut pas se lancer\ndans le business de récupération\nsi on se fait descendre au moindre\npetit problème.<f>
+8345:143,Jr.,[Jr.]Looks like there's a couple of exceptions\nto that rule.<f>,[Jr.]Il semblerait qu'il y ait\nquelques exceptions à la règle.<f>
+8345:145,Matthews,[Matthews]Hey! Stop goofin' around and\nget to your posts!<f>,[Matthews]Hé ! Arrêtez de faire les idiots\net retournez à vos postes !<f>
+8345:147,Jr.,[Jr.]We're on our way there now. Get the\nhangar ready for us.<f>,[Jr.]On arrive.\nPréparez le hangar.<f>
+8345:149,Matthews,[Matthews]Roger. We'll be waiting to\nwelcome you.<f>,[Matthews]Bien reçu.\nNous vous attendons.<f>
+8345:150,Tony,[Tony]Woohoo! We're saved!\nWe're gonna get out of here!<f>,[Tony]Wouhou ! On est sauvé !\nOn va sortir d'ici !<f>

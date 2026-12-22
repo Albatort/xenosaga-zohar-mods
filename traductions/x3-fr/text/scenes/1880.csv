@@ -1,0 +1,7 @@
+id,context,original,text
+1880:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1880:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1880:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1880:127,"talk.Msg, talk window",Move?<f>,Utiliser l'ascenseur ?<f>
+1880:128,"talk.Msg, talk window",Call the elevator?<f>,Appeler l'ascenseur ?<f>
+1880:130,"talk.Msg, talk window",Warning: Purging restraint power unit.<f>,Alerte : Vidange du bloc d'alimentation\nd'une entrave.<f>

@@ -1,0 +1,16 @@
+id,context,original,text
+8615:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8615:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8615:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8615:113,Jr.,[Jr.]What about Asher? The cage is\nempty!<f>,[Jr.]Et pour Asher ? Son caisson\nest vide !<f>
+8615:115,Professor,"[Professor]I know that! I thought we'd be able to\nuse a different Vessel, but it seems\nthat won't work.<f>","[Professeur]Je le sais ! Je pensais qu'on\naurait pu utiliser un autre\nvaisseau, mais ça n'a pas l'air\nde marcher.<f>"
+8615:117,Jr.,[Jr.]Don't tell me we can't use Asher!<f>,[Jr.]Ne me dites pas qu'on ne peut pas\nse servir d'Asher !<f>
+8615:119,Professor,"[Professor]Oh, stop whining.<f>","[Professeur]Oh, arrête de pleurnicher.<f>"
+8615:121,Scott,[Scott]We've got another reactor for Asher.<f>,[Scott]Nous avons un autre réacteur\npour Asher.<f>
+8615:123,Professor,"[Professor]We originally developed it for\nErde, so its capabilities are top-\nclass!<f>","[Professeur]Nous l'avions développé pour Erde,\nalors ses capacités sont de\npremière classe !<f>"
+8615:125,Jr.,[Jr.]Are you sure it's\ngoing to be okay to use some\nweird thing like that?!<f>,[Jr.]Vous êtes sûr que ce n'est pas\ntrop risqué d'utiliser un truc\naussi bizarre ?<f>
+8615:127,Jr.,"[Jr.]chaos, say something!<f>","[Jr.]chaos, dis quelque chose !<f>"
+8615:129,chaos,"[chaos]Well, we'll just have to trust the\nProfessor. And it's not like we have\nany other choice.<f>","[chaos]Eh bien, nous devons faire\nconfiance au Professeur. Et ce\nn'est pas comme si nous avions\nle choix.<f>"
+8615:131,Professor,[Professor]Heh heh heh heh.<f>,[Professeur]Hé hé hé hé.<f>
+8615:133,Jr.,[Jr.]I have a really bad feeling about\nthis.<f>,[Jr.]J'ai un très mauvais\npressentiment.<f>
+8615:134,Scott,[Scott]Hee hee hee hee.<f>,[Scott]Hu hu hu hu.<f>

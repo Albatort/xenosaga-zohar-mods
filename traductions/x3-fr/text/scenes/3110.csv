@@ -1,0 +1,62 @@
+id,context,original,text
+3110:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3110:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3110:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3110:113,Gemini,[Gemini]<l2>You want to use the <kelevator>\nup ahead?<w30>,[Gemini]<l2>Vous souhaitez utiliser\ncet <kascenseur>?<w30>
+3110:114,"extalk.KeyWait, keyword of a <k...> tag",elevator,ascenseur
+3110:115,Gemini,[Gemini]<l2>It leads to a high-security\nresearch area.<w30>,[Gemini]<l2>Il mène à une zone de recherche\nhautement sécurisée.<w30>
+3110:116,Gemini,[Gemini]<l2>I can't allow regular staff members\nin there without permission.<w30>,[Gemini]<l3>Je ne peux pas laisser entrer\nles membres du personnel sans\npermission.<w30>
+3110:117,Eli,[Eli]<l2><kProfessor Mizrahi>'s laboratory\nis located on the fourth floor.<w30>,[Eli]<l3>Le laboratoire du\n<kProfesseur Mizrahi>est\nau quatrième étage.<w30>
+3110:118,"extalk.KeyWait, keyword of a <k...> tag",Professor Mizrahi,Professeur Mizrahi
+3110:119,Eli,[Eli]<l3>He'll be in the facility all day\ntoday for the connection\nexperiment.<w45>,[Eli]<l3>Il sera présent ici toute la\njournée pour l'expérience de\nconnexion.<w45>
+3110:120,Eli,[Eli]<l2>The <ktest subject management wing>\nis located on the fourth floor.<w45>,[Eli]<l2><kL'aile de gestion des sujets test>\nest au quatrième étage.<w45>
+3110:121,"extalk.KeyWait, keyword of a <k...> tag",test subject management wing,L'aile de gestion des sujets test
+3110:122,Eli,[Eli]<l2>Things are pretty hectic there today\nbecause of the connection experiment.<w45>,[Eli]<l2>C'est plutôt agité là-bas aujourd'hui\nen raison de l'expérience de connexion.<w45>
+3110:123,Rosanna,[Rosanna]<l2>The elevator to the <kfourth floor>\nis straight ahead and to your right.<w30>,[Rosanna]<l3>L'ascenseur qui mène au\n<kquatrième étage>est tout\ndroit puis à droite.<w30>
+3110:124,"extalk.KeyWait, keyword of a <k...> tag",fourth floor,quatrième étage
+3110:125,Rosanna,[Rosanna]<l3>Passage to the second and third floors\nis currently prohibited.<w15> Please get\noff on a different floor.<w30>,[Rosanna]<l3>L'accès au deuxième et troisième\nétage est actuellement interdit.<w15>\nVeuillez descendre à un autre étage.<w30>
+3110:126,Rosanna,[Rosanna]<l2>Use of the <kelevator> up ahead\nis generally prohibited.<w45>,[Rosanna]<l2>L'utilisation de cet <kascenseur>\nest généralement interdit.<w45>
+3110:127,Rosanna,[Rosanna]<l3>It's unlocked once a week when\nlarge numbers of subjects are\nmoved in.<w45>,[Rosanna]<l3>Sauf une fois par semaine\nlorsqu'un grand nombre de\nsujets sont déplacés.<w45>
+3110:128,Kaoru,"[Kaoru]<l2>Well, this should be all the drugs needed\nfor the upcoming experiment.<w30>","[Kaoru]<l2>Voilà, j'ai fini de préparer tous les\nmédicaments pour l'expérience à venir.<w30>"
+3110:129,Kaoru,[Kaoru]<l1>Aaaaah!<w20>,[Kaoru]<l1>Aaaaah !<w20>
+3110:130,Kaoru,"[Kaoru]<l2>Oh, no! All the drugs\nI brought are...<w30>","[Kaoru]<l2>Oh, non ! Tous les médicaments\nsont...<w30>"
+3110:131,Kaoru,[Kaoru]<l1>What do you think you're doing?!<w30>,[Kaoru]<l1>Qu'avez-vous fait ?!<w30>
+3110:133,Kenneth,[Kenneth]<l2>I don't think I've <kseen you>\nhere before.<w30>,[Kenneth]<l2>Je ne crois pas vous avoir\n<kdéjà vu>ici avant.<w30>
+3110:134,"extalk.KeyWait, keyword of a <k...> tag",seen you,déjà vu
+3110:135,Kenneth,"[Kenneth]<l2>Of course, in a facility this size, there are\nmore people I don't know than I do.<w30>","[Kenneth]<l3>Evidemment, avec un bâtiment aussi\ngrand, je ne peux pas connaître\ntout le monde.<w30>"
+3110:136,Kenneth,[Kenneth]<l4>Is the connection experiment over?<w15>\nProfessor Mizrahi seems to be busy\nright now with the development of a\n <knew type of Realian>.<w45>,[Kenneth]<l4>L'expérience de connexion est terminée ?<w15>\nLe Professeur Mizrahi a l'air fort occupé\nen ce moment avec le développement d'un\n<knouveau type de Realian>.<w45>
+3110:137,"extalk.KeyWait, keyword of a <k...> tag",new type of Realian,nouveau type de Realian
+3110:138,Kenneth,[Kenneth]<l3>I heard it's equipped with both an\nimaginary space sensory system \nand the Hilbert Effect!<w45>,[Kenneth]<l3>Il paraît qu'il est équipé\nd'un système d'espace sensoriel\nimaginaire et de l'Effet Hilbert !<w45>
+3110:139,Kenneth,"[Kenneth]<l4>I think he called it the 100-Series\nObservational System.<w15> If he\nfinishes it, maybe it'll reduce\nthe threat of the Gnosis a little.<w45>","[Kenneth]<l4>Je crois qu'il se nomme le Système\nd'Observation de Série 100.<w15> S'il\nle termine, sa réduira peut-être\nun peu la menace des Gnosis.<w45>"
+3110:140,Ice,"[Ice]<l3>Hey, have you seen the\nboy who's Professor Mizrahi's\nnew assistant?<w45>","[Ice]<l2>Hé, as-tu vu le nouvel assistant\ndu Professeur Mizrahi ?<w45>"
+3110:141,Torin,"[Torin]<l3>Yes! He's a little cold, but\nhe's still cute.<w15> What was\nhis <kname> again?<w45>","[Torin]<l3>Oui ! Il est un peu froid, mais\nil est mignon.<w15> C'était quoi son\n<knom>déjà ?<w45>"
+3110:142,"extalk.KeyWait, keyword of a <k...> tag",name,nom
+3110:143,Ice,"[Ice]<l3>I don't remember his name, but\nhe was cute. He didn't look like a\nresearcher at all.<w45>","[Ice]<l3>Je ne m'en souviens pas, mais\nqu'est-ce qu'il est beau. Il n'a\npas du tout l'air d'un chercheur.<w45>"
+3110:144,Torin,"[Torin]<l2>And he's really young, too!<w15>\nStill probably in his teens.<w45>",[Torin]<l2>Et il est très jeune !<w15>\nIl a l'air d'un adolescent.<w45>
+3110:145,Ice,[Ice]<l2>Does it seem like Professor\nMizrahi's changed lately?<45>,[Ice]<l2>Tu ne trouves pas que le Professeur\nMizrahi a changé dernièrement ?<45>
+3110:146,Torin,"[Torin]<l3>Yeah, I kind of noticed that, too.<w15>\nHe seems to be having trouble\ngetting over losing his <kdaughter>.<w15>","[Torin]<l3>Oui, je l'ai remarqué aussi.<w15>\nIl a l'air d'avoir des problèmes\ndepuis la perte de sa <kfille>.<w15>"
+3110:147,"extalk.KeyWait, keyword of a <k...> tag",daughter,fille
+3110:148,Ice,"[Ice]<l2>Her name was Sakura, right?<w15>\nI heard she was a sweet little girl.<w45>","[Ice]<l2>Elle s'appelait Sakura, c'est ça ?<w15>\nIl paraît qu'elle était adorable.<w45>"
+3110:149,Torin,"[Torin]<l4>I understand he's sad, but I've\nalso heard rumors that he's using\nthis facility for his own personal\nresearch.<w45>","[Torin]<l4>Je comprend qu'il soit triste,\nmais j'ai entendu des rumeurs comme\nquoi il utiliserait cette installation\npour ses recherches personnelles.<w45>"
+3110:150,Gizem,[Gizem]<l2>I wish I could see what's on the\nother side of that <kdoor>!<w45>,[Gizem]<l3>J'espère que je pourrais voir\nce qu'il y a de l'autre côté\nde cette <kporte>!<w45>
+3110:151,"extalk.KeyWait, keyword of a <k...> tag",door,porte
+3110:152,Gizem,"[Gizem]<l4>That door supposedly leads\nto the core of Labyrinthos,<w15>\nbut we regular staff members\naren't allowed through.<w45>","[Gizem]<l4>Cette porte est censée mener au\ncœur de Labyrinthos,<w15> mais les\nemployés sans autorisation ne\npeuvent pas y aller.<w45>"
+3110:153,Gizem,"[Gizem]<l4>Hmm, when was the next\nset of recalibrated Realians\nsupposed to arrive from\n<kProto Merkabah>?<w45>","[Gizem]<l4>Hmm, quand est-ce que le\nprochain groupe de Realians\nrecalibrés devrait-il arriver\ndu <kProto Merkabah>?<w45>"
+3110:155,Gizem,[Gizem]<l4>Proto Merkabah was originally designed\nto be a Realian development plant.<w15>\nI have a feeling that's not all it's being\nused for.<w45>,[Gizem]<l4>Le Proto Merkabah a été conçu à l'origine\npour être une usine de développement de\nRealians.<w15> J'ai le sentiment que ce n'est\npas sa seule utilité.<w45>
+3110:156,Gizem,[Gizem]<l5>I think this facility could easily handle\nRealian development and calibration by\nitself.<w15> And I heard rumors that\ndevelopment of a new type of Realian is\ntaking place there.<w45>,[Gizem]<l5>Cette installation aurait pu facilement\ngérer le développement et l'étalonnage\ndes Realians.<w15> Et des rumeurs disent que\nle développement d'un nouveau type de\nRealian a lieu là-bas.<w45>
+3110:157,Sinan,[Sinan]<l2>I made a big mistake the other day\nand got in trouble!<w45>,[Sinan]<l2>J'ai fait une grosse erreur l'autre\njour et j'ai eu des ennuis !<w45>
+3110:158,Shirley,[Shirley]<l2>That <ksupervisor> got angry\nat you?<45>,[Shirley]<l2>Le <ksuperviseur> s'est\nmis en colère ?<45>
+3110:159,"extalk.KeyWait, keyword of a <k...> tag",supervisor,superviseur
+3110:160,Sinan,[Sinan]<l3>His face looked like a\nmonster when he got mad!<w15>\nIt scared me!<w45>,[Sinan]<l3>Il avait l'air d'un monstre\nlorsqu'il s'est énervé !<w15>\nIl m'a fait peur !<w45>
+3110:161,Shirley,[Shirley]<l2>Really?<15> He was really nice\nwhen I screwed up!<w45>,[Shirley]<l3>Vraiment ?<15> Pourtant il avait\nété vraiment très sympa quand\nj'avais merdé !<w45>
+3110:162,Sinan,[Sinan]<l5>U-TIC seems to be increasing\nits <kmilitarization> since the\nFederation began its descent\noperation. I wonder what's\ngoing on.<w45>,[Sinan]<l5>L'U-TIC semble augmenter sa\n<kprésence militaire>depuis que\nla Fédération a commencé son\nopération d'invasion. Je me \ndemande ce qui se passe.<w45>
+3110:163,"extalk.KeyWait, keyword of a <k...> tag",militarization,présence militaire
+3110:164,Sinan,"[Sinan]<l5>I thought it was a research organization\ncreated by Professor Mizrahi, but the\nmilitarization and the conflict with the\nFederation these past few months must\nmean something is wrong.<w45>","[Sinan]<l5>Je pensais que ce n'était qu'un organisme\nde recherche créé par le Professeur Mizrahi,\nmais la militarisation et le conflit avec\nla Fédération de ces derniers mois doivent\nsignifier que quelque chose ne va pas.<w45>"
+3110:165,Shirley,[Shirley]<l2>I've been worried about where\n<kFebronia> has been going lately.<w45>,[Shirley]<l2>J'étais inquiète de savoir où allait\n<kFebronia>ces derniers temps.<w45>
+3110:167,Shirley,"[Shirley]<l4>She may be a special model, but\nshe's still a Realian.<w15> I hope she\ndoesn't get mixed up in anything\ndangerous.<w45>","[Shirley]<l4>C'est peut-être un modèle spécial,\nmais elle reste un Realian.<w15>\nJ'espère qu'elle ne sera pas mêlée\nà quelque chose de dangereux.<w45>"
+3110:181,Information,[Information]Which floor would you like to go to?<f>,[Information]A quel étage voulez-vous aller ?<f>
+3110:182,"talk.Sel, choices",5th\n4th\n3rd\n2nd\nCancel,5e\n4e\n3e\n2e\nAnnuler
+3110:184,Information,[Information]Preparations are underway for the connection\nexperiment. Entry to this floor is restricted.,[Information]Préparatifs en cours pour l'expérience de\nconnexion. L'accès à cet étage est limité.
+3110:185,Check Gate,[Check Gate]Use of chemicals that may cause an explosion\nis prohibited in this facility.,[Portique de sécurité]L'utilisation de produits chimiques pouvant causer\nune explosion est interdite dans ce bâtiment.
+3110:186,Shion,[Shion]<l2>Oh.<w15> I guess we shouldn't\nuse traps.<w45>,[Shion]<l2>Oh.<w15> Il ne faudra pas\nutiliser de piège.<w45>
+3110:187,Security Management,[Security Management]The passage ahead is currently sealed.,[Sécurité]Ce passage est actuellement fermé.

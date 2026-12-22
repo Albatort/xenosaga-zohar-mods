@@ -1,0 +1,5 @@
+id,context,original,text
+sc4710:1,Canaan,[Canaan]A full backup of the data will take some time. You guys go on ahead.,[Canaan]Die Datensicherung wird eine Weile dauern. Ihr könnt schon mal vorgehen.
+sc4710:2,Jin,[Jin]Hurry! The Zohar is in the Isolation Area beyond the Lock B door. You should be able to release the lock using the panel behind Canaan.,[Jin]Beeilt euch! Der Zohar befindet sich im Isolationsbereich hinter der Tür mit Schloss B. Mit der Schalttafel hinter Canaan müsstet ihr das Schloss öffnen können.
+sc4710:3,talk.msgDtl,Push the button?,Den Knopf drücken?
+sc4710:4,talk.menuAddItem,Yes\nNo,Ja\nNein

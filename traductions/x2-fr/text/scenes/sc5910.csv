@@ -1,0 +1,4 @@
+id,context,original,text
+sc5910:3,talk.smsg,Forbidden Device initialization complete. Dive out and return to Second Miltia?,Initialisation de la machine interdite terminée. Plonger pour retourner sur Seconde Miltia ?
+sc5910:4,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc5910:5,talk.smsg,Canceling dive-out.,Annulation de la plongée virtuelle

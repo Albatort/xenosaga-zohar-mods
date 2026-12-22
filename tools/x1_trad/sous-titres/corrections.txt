@@ -1,0 +1,796 @@
+# Corrections de l'OCR, relues sur l'image : « film début | texte » ; « - » supprime (fausse détection).
+# Appliquées par : python tools/x1_soustitres.py corrige
+1001_1 219 | Allen, il semble y avoir un problème visuel\avec la connexion du terrain.
+1001_1 432 | Ah... je vois une disjonction\au niveau du domaine MT, chemin K12.
+1001_1 539 | On dirait aussi que... le lien bi-directionnel\dans le champ V4 a du retard.
+1001_1 698 | Attendez une minute...\Je le répare tout de suite.
+1001_1 998 | Continuons.
+1001_1 1098 | Séparation\de l'hôte KOS-MOS.
+1003B2 67 | Jusqu'ici, tout va bien...
+1003B2 131 | Change la cible en mode réel. Nous\allons tester l'Effet Hilbert.
+1003B2 877 | Quoi ?!\Que va-t-il se passer pour le Chef ?!
+1003B2 1467 | Bien reçu !\J'entre les commandes d'arrêt !
+1006 266 | Maintien de la vitesse actuelle\jusqu'au retrait du secteur.
+1006 380 | Nous quittons l'emplacement\actuel à 13 h sur le 22e.
+1006 524 | Retrait dans sept heures,\16 minutes et 30 secondes.
+1006 673 | Prochaine colonne U.M.N.\dans sept heures et 36 minutes.
+1006 785 | Tous les sauts de porte des autres secteurs\resteront hors ligne jusqu'à ce moment.
+1006 1826 | On a réussi à aller jusqu'ici,\ça va aller !
+1006 2246 | Alors comme ça, Pollyanna pense\que ces astéroïdes vont nous protéger.
+1006 2651 | Depuis que nous avons récupéré cet objet il y a\10 jours, tout le monde est un peu nerveux.
+1006 2778 | Et nous avons encore du chemin à faire avant\d'arriver à la zone de communication...
+1006 2861 | Je peux comprendre ce que ressent\le Commandant.
+1006 3188 | Nos ordres prioritaires de la Fédération\Galactique étaient d'inspecter
+1006 3600 | Qu'est-ce que c'est\exactement, cette chose ?
+1006 3731 | L'équipe de recherche ne m'a\toujours rien transmis pour le moment.
+1006 4318 | L'équipe de recherche a ses\propres ordres à traiter.
+1006 4444 | Les seules instructions claires\que nous avons reçues...
+1006 5614 | Ahh, oui, à propos...\Quelles sont les dernières nouvelles ?
+1006 5772 | Ils ont planifié de rendre les\rapports A-7 aujourd'hui.
+1006 5886 | A-7, hein...
+1006 5949 | Plus qu'un pas avant que cela\ne soit complètement opérationnel.
+1006 6255 | Demandez-lui également d'apporter\toutes les données précédentes.
+1006 6549 | Quel atout ?
+1006 6609 | Parlait-il de\ce droïde de combat?
+1006 6769 | Wow, alors c'est vrai...
+1006 6851 | Hé, j'ai entendu dire que le projet\était vraiment en retard.
+1006 7033 | Il y avait eu des blessés pendant\le dernier test de démarrage il y a 2 ans.
+1006 7428 | En tout cas, atout ou pas,\ce n'est toujours qu'un projet.
+1006 7731 | Le loisir d'une personne qui n'est plus à\la page, c'est tout.
+1008_2 1 | Vous allez devenir des machines,\travaillant jours et nuits !!
+1008_2 2031 | Qu'est-ce que tu\fais ici si tard, Kevin ?
+1008_2 5361 | Bonne nuit, alors.
+1010_1 79 | Ouais...Tout le\monde a tellement envie de la voir...
+1011_2 165 | C'est dangereux de marcher en\étant dans les vappes, comme ça.
+1011_2 327 | Désolée.\Je pensais juste à autre chose...
+1011_2 756 | Hein ? Oui...\Je ne suis pas dans mes baskets, aujourd'hui.
+1017 1263 | C'est pour cette raison que nous avons\dû faire avancer le plan de deux phases.
+1017 1992 | Ils vont croiser votre Vecteur\dans cinq heures, 22 minutes.
+1017 2447 | Alors protégez-le jusqu'à l'arrivée\des renforts.
+1017 2620 | Protégez-le jusqu'à leur\arrivée, c'est tout.
+1017 3903 | Commandant Margulis !
+1022 2915 | Quelqu'un aurait activé KOS-MOS...?
+1022 3144 | KOS-MOS n'est pas censée se réveiller\avant que j'ai pu entrer les codes d'activation
+1022 4109 | Ca arrive vraiment...
+1022 6534 | Droit devant !!
+1022 8604 | Passage en alerte de sécurité 1.\Virgil, amène ton équipe au secteur D.
+1028 679 | Eliminez le vaisseau mère !
+1028 2836 | Où est passé Cherenkov ?
+1032 297 | On a désactivé ce\mode après l'incident !
+1032 388 | Elle ne peut être activée qu'à partir du terminal\du chef !
+1032 567 | A moins... qu'elle réagisse aux...\Gnosis ?!
+1032 1895 | Que s'est-il passé ?
+1033 2462 | Qu'est-ce que vous faites ?\Vous auriez pu me tuer !
+1033 2574 | Qu'est-ce que tu fous à\courir partout comme une idiote ?!
+1033 2700 | Nous pensions que tu étais un Gnosis !!
+1033 2753 | Ecoutez, j'ai mes propres\problèmes à régler !
+1033 3196 | Je ne fais pas partie de l'équipe de conception !\Je ne connais rien aux vaisseaux !!
+1033 3485 | Eh bien, j'ai une urgence à régler !\Je suis inquiète pour KOS-MOS...
+1033 3887 | Croyez-moi, si je pouvais, je le ferais !!
+1033 4577 | H-hé... toi !!\Ecarte-toi du mur !!
+1033 5677 | C'est bien.\Shion, vous allez sortir d'ici.
+1033 5774 | Allez au bout de ce couloir,\passez la Section E vers le hangar.
+1033 6904 | Pas possible... !
+1033 7417 | Mais vous allez...
+1033 7451 | Toi !! Qu'est-ce que tu fous ?!\Reviens ici et reprends le combat !
+1035 2099 | Hornst ?!
+1035 3737 | Je vais te le rendre tout de suite.
+1035 3942 | Attends...\Ils sont basés sur la série 508, n'est-ce pas ?
+1035 4145 | Cela fait près de 14 ans maintenant.\Que je suis revenu de Miltia, je veux dire.
+1035 4766 | Lieutenant,\vous avez consommé leur... neuro...
+1035 4953 | Comment avez-vous pu...
+1035 4995 | C'est là que j'ai entendu\parler du code de contrôle.
+1035 5084 | C'est une fonction bien pratique\que tu as intégrée là !
+1035 5795 | C'est une violation de...
+1035 6051 | Convention de Miltia, Article 4,\Paragraphe 13...
+1035 6517 | "L'utilisation de ces fonctions seront\déterminées par l'officier le plus gradé
+1035 7638 | Arrêtez !
+1035 7684 | Vous n'avez pas à vous prendre\pour Dieu et jouer avec leurs vies !
+1035 7790 | Les utiliser comme des bombes...!\Je ne vais pas vous laisser faire ça !
+1035 8889 | Nous sommes ceux qui leur donnons\une raison de vivre.
+1035 10154 | Fils de pute !!
+1035 10267 | Enlève-toi de là !\Allez !
+1035 13033 | ...déjà vu... quelque part...?\...dangereux ici...
+1035 13376 | C'est... inutile...\ma... voix...
+1035 13524 | Oh... De toute...\façon, je vais mourir...
+1035 15143 | A-Allen...?!\Qu'est-ce que tu fais là ?!
+1035 15252 | KOS-MOS a aidé tout le monde à s'échapper.\Ils sont tous sur le vaisseau d'entraînement.
+1035 18805 | Il y a 99,998% de chances\que la cible des Gnosis
+1035 19036 | Mes prérogatives sont de contrôler et\de protéger l'intégrité de cet objet.
+1039 846 | Qu'est-ce que vous faites tous ici ?
+1039 1432 | Alors...\elle est en état de marche...
+1039 1890 | Venez la chercher, bande d'enfoirés !
+1039 4700 | Le vaisseau ne va pas tarder à se renverser,\dépêchez-vous.
+1039 6140 | Alors que la mort du Lieutenant\limitait ma baisse d'efficacité à 0,2%.
+1039 6359 | J'ai choisi l'option qui permettait d'avoir\le plus de chances de vous garder en vie.
+1039 6999 | Tu oublies que je ne suis pas humaine,\je ne suis qu'une arme.
+1039 7817 | Allez, Chef...\Il faut y aller...
+1040 2014 | C'était un Emulateur.
+1041_1 101 | Les vitres avant de l'Elsa sont prévues pour\résister à des débris de plus de 6 mm !
+1043_1 491 | Hoo ! Je n'ai jamais\dit une chose pareille !
+1043_1 753 | Héé ?!
+1043_1 893 | KOS-MOS,\c'est toi ?
+1043_1 2482 | En fait,\la suffocation viendra en premier.
+1043_1 2563 | Votre réserve d'air\sera épuisée dans 46 heures.
+1043_1 3105 | heu... mais...
+1043_1 3614 | Tu as intérêt à nous faire monter\sinon j'ouvre le pod !
+1043_1 3748 | Haaa !\Qu'est-ce que vous faites Chef ?!
+1043_1 3949 | Ecoute-moi bien, KOS-MOS.
+1043_1 4420 | Vous me retardez dans ma mission.\Je vous suggère de faire ce que vous voulez.
+1043_1 4764 | Waaaaaaa !\Elle va vraiment le faire !!
+1043_1 5050 | Pourquoi ne pas l'aider ?
+1044B 18 | Capitaine.\Serait-il possible de s'arrêter à Senir ?
+1044B 155 | C'est sur le chemin de la colonne...\Environ à 3 jours d'Atalya.
+1044B 478 | Aujourd'hui ce n'est pas mon jour...\et être avare ne m'apportera rien de bon.
+1044B 1216 | Un G, G, Gn, Gno, Gno...
+1044B 1350 | J'en étais sûr. Il en reste\quelques-uns qui traînent dans le coin !
+1044B 1556 | Fils de pute !
+1044B 2263 | Ca va aller.
+1044B 3942 | Il y a ceux qui dessinent bien,\et ceux qui courent vite.
+1044B 4086 | Les talents de navigateur d'Hammer sont\exceptionnels et sa connaissance du net est vaste.
+1044B 4658 | Ha oui...\Héé, attends une seconde !
+1044B 4783 | Je crois que tout le monde a au moins un\talent où il excède par rapport aux autres.
+1044B 5035 | Shion...\Qu'est-ce qui te définit ?
+1044B 5301 | C'est pareil pour moi.\C'est juste quelque chose que je peux faire.
+1044B 5575 | Je vois.\Ok... je crois que j'ai compris !
+1044B 5833 | Ouaip c'est comme ça.
+1044B 5929 | Oui c'est tout...\Mais qu'est-ce... ?!
+1044B 6010 | Comment pouvez-vous être convaincus par ça !
+1044B 6346 | On dirait qu'elle est stricte avec\les emplois du temps.
+1044B 6454 | Et merde...\Je vais devoir reporter mes plans grandioses.
+1044B 6818 | Mais vous devez trop à Maître Gaignun.\Vous ne pourrez jamais le rembourser.
+1044B 6939 | Et puis les Seraphim Sisters encore ?
+1044B 7927 | Bon. Je vais emmener\Shion et les autres dans leurs chambres.
+1044B 8212 | Et merde...\Aujourd'hui c'est vraiment pas mon jour...
+2004C_1 111 | Tu es bien le prototype d'Unité d'Observation\de Série 100, n'est-ce pas ?
+2004D_2 397 | Merci, Papa !!
+2004D_2 524 | J'aurais voulu t'en\donner un vrai, mais...
+2004D_2 618 | je n'ai pas réussi à en trouver...
+2004D_2 661 | Tu plaisantes, c'est super, Papa !\Il est trop mignon !
+2004D_2 822 | Hé, Papa, comment il s'appelle ?\Tu lui as donné un nom ?
+2004D_2 953 | Nexus 6.
+2004D_2 1012 | C'est son numéro de modèle, non ?\Ca fait nom de robot.
+2004D_2 1180 | Ah, ouais...
+2004D_2 1286 | Hum...
+2004D_2 1355 | Je sais ! Si on l'appelait Nex ?\Le diminutif de Nexus 6 !
+2004D_2 1510 | Qu'est-ce que tu en penses, Papa ?
+2004D_2 1710 | Vraiment ?
+2006_1 350 | L'Effet Hilbert...
+2007 1035 | Je n'arrive pas à croire qu'ils n'aient\pas réussi à arrêter un pauvre cyborg.
+2007 1355 | On dirait que je vais enfin pouvoir faire\un peu d'exercice.
+2007B 1265 | Faites décoller les traqueurs !\Vite !
+2010 0 | --- Pendant ce temps, dans la Zone 66 ---\Secteur Rupen
+2010 587 | Préparation du saut longue distance vers la\Cinquième Jérusalem, capitale de la Fédération.
+2010 1103 | On m'a demandé de t'escorter jusqu'au\gouvernement autonome de la Seconde Miltia.
+2010 1421 | Très bien... Destination : le\système solaire de Miltia.
+2015 32 | Merci d'avoir choisi\les portes de transfert U.M.N..
+2015 666 | Capitaine : M. Matthews.\Est-ce correct ?
+2015 1210 | Ho, il semble que vous ayez\un excès de poids dans votre cargaison.
+2015 1312 | Il y aura une surtaxe sur la
+2015 1815 | j'en étais sûr qu'ils remarqueraient.
+2017 272 | Et je dis que ces ordres sont\inacceptables !
+1003B2 743 | C'est pas très bon ! Quelque chose ne\tourne pas rond dans l'Encephalon !
+1003B2 823 | Toute la structure pourrait s'effondrer\d'un moment à l'autre !
+1003B2 1238 | Impulsions nerveuses dans le système\limbique ! Nous avons des Kindling !
+1003B2 1333 | Ca suffit ! Coupez tout !\Sortez-la immédiatement !
+1003B2 1685 | On ne peut plus contrôler ça d'ici !
+1003B2 1737 | Quoooi ?!
+1003B2 1765 | 10 secondes\avant que l'Encephalon ne s'effondre !
+1003B2 3138 | Chef !!
+1003B2 3168 | Chef !!
+1006 149 | A tous les vaisseaux, sortie terminée.
+1006 5087 | Allons, allons, inutile de les effrayer.
+1006 6112 | Lieutenant,\demandez au Chef Uzuki
+1006 7606 | Tout ce projet donne seulement l'occasion\aux gars de Vector de se vanter.
+1008_2 2262 | Tu ferais mieux\d'aller te coucher.
+1008_2 2312 | On se lève très tôt, demain.\- Tiens, c'est pour toi.
+1011_2 0 | Ne prends pas cet air surpris.
+1017 2705 | Même si pour cela, vous devez\l'envoyer dans l'hyperespace.
+1017 3191 | E-Excusez moi, Chef,
+1022 315 | C'est arrivé si soudainement.\Nous vérifions ça tout de suite!
+1022 416 | Alerte de l'état de KOS-MOS, niveau 1 !\Les connexions sont coupées !
+1022 535 | Merde !\Ca démarre tout seul !
+1022 627 | Le compte à rebours a déjà commencé!
+1022 2429 | Nous sommes\en urgence niveau 3.
+1022 2515 | Cette liaison est réservée aux\utilisateurs de classes A et B.
+1022 4215 | C'est exactement comme\la dernière fois....
+1022 5523 | Nous sommes toujours\en dehors de la zone de la colonne ! C'est...
+1022 5715 | La cible... Il semble qu'elle intéragisse\d'une façon ou d'une autre avec l'U.M.N. !
+1022 6016 | Impossible !\Ca défie toutes les lois de la physique !
+1022 6085 | Calcul de la masse...\Les chiffres sont complètement incohérents !
+1022 6598 | Les Gnosis !!
+1022 8729 | Empêche les ennemis\d'entrer dans la salle du réacteur.
+1022 9277 | On va voir comment ils s'en\tirent en tant que boucliers.
+1028 507 | Fonctionnalité de contrôle du tir\descendue à 20 % !
+1028 1661 | On a perdu l'Ogetsu !
+1028 1699 | L'équipe de Beason est détruite !
+1028 1812 | Ici le croiseur Woglinde,\de la 117e division marine !
+1028 1921 | Les Gnosis nous attaquent !\Coordonnées KX417, Y009, Z735 !
+1028 2152 | Demandons renforts\immédiats !
+1033 2617 | Qu'est-ce que tu fous à\courir partout comme une idiote ?!
+1033 2817 | Je me suis fait\attaquer par les Gnosis...
+1033 2950 | Ne venez pas\me faire la morale maintenant !
+1033 3036 | Mais merde ?!\Tu étais perdue ?!
+1033 3110 | Tu es l'idiote qui a conçu ce\vaisseau !
+1033 3324 | On est en alerte DefCon 1 !
+1033 3382 | Qu'est-ce qu'une civile peut bien\foutre à errer dans les couloirs du vaisseau ?!
+1033 3630 | C'est quoi ça, KOS-MOS ?!
+1033 4107 | Gaahh, ferme la !
+1033 4149 | H...hé !
+1033 4191 | Ils reviennent !\A couvert !
+1035 5664 | Arrêtez-ça !\Pour quoi les prenez-vous ?!
+1035 6199 | "Les Armes de soutien Realians sont\équipées d'un limitateur de comportement
+1035 6347 | à distance ainsi que d'un système d'auto-\destruction en cas d'urgence ou de malfonction."
+1035 7917 | Et que vas-tu faire pour m'en empêcher ?
+1035 9057 | C'est la différence\entre nous et eux !
+1035 11854 | Je pense qu...\C'est la fin...
+1035 12765 | Qu'est-ce que... cette fille...\fait ici ...?
+1035 14599 | KOS-MOS...?!
+1035 16794 | KOS-MOS ?!
+1035 18938 | soit l'objet stocké dans ce hangar.
+1035 19163 | et de protéger le personnel\de Vector.
+1035 19330 | Navettes de secours localisées\au second étage du hangar.
+1035 19418 | Prenez-en une pour vous enfuir.
+1035 19488 | KOS-MOS...
+1035 19532 | Ch-Chef !!
+1039 3842 | Feb...
+1039 4997 | Tu... Te rends-tu compte de\ce que tu viens de faire ?!
+1039 5265 | La protection du personnel militaire\ne fait pas partie de mes ordres de base.
+1039 5386 | Ce n'est pas une excuse !
+1039 5548 | Pourquoi as-tu tué le Lieutenant Virgil ?
+1039 5613 | Avec le pouvoir que tu as,\tu n'as pas à sacrifier qui que ce soit pour...
+1039 5705 | Le Lieutenant Virgil se trouvait\directement dans ma ligne de tir.
+1039 5830 | Si j'avais dû changer ma position de tir\pour éviter le Lieutenant Virgil
+1039 5932 | tout en vous protégeant,\j'aurais perdu 30% de mes capacités d'attaque.
+1039 6713 | Et il n'était évidemment\pas prioritaire.
+1043_1 1113 | S'il vous plaît restez sur\votre position actuelle.
+1043_1 1172 | Un vaisseau de sauvetage de la Fédération\devrait bientôt arriver.
+1043_1 2820 | Mais il y a une probabilité de 96%
+1043_1 2880 | qu'un vaisseau arrive dans\moins de 15 heures.
+1044B 3765 | Il vous sauve souvent ?!\Mais comment a-il fait ça ?
+1044B 3849 | Je n'ai jamais entendu parler d'un humain\capable de battre un Gnosis...
+1044B 6681 | puis aller à Keltia pour voir\les Séraphim Sisters en concert...
+1044B 7099 | Capitaine... vous n'avez pas besoin\d'aller jusqu'à Keltia.
+1044B 7762 | Hé, toi...\Magne-toi et dégage-nous d'ici !
+2004D_2 473 | Ahhh...
+2007 768 | C'est grâce à ce corps que\tu es arrivé jusqu'ici.
+2015 279 | Organisation : Fondation Kukai.\Classe du vaisseau : Vaisseau Cargo de type II.
+2015 422 | Numéro du vaisseau : MFHE-59824751.\Nom du vaisseau : Elsa.
+2015 1387 | Il y aura une surtaxe sur la\note envoyée à la Fondation Kukai.
+2017 90 | M-mais je n'y peux rien !\Je... je ne fais que transmettre les ordres.
+2017 440 | Ca ne sert à rien de parler avec toi. Mets-moi\en contact avec le directeur, maintenant !
+2017 983 | Tu t'attendais à quoi ? Comment ne pourrais-tu\pas t'attendre à me voir hurler à ce sujet ?
+2017 1415 | A moins que ce ne soit une partie de mon\imagination, on dirait qu'il est écrit
+2017 1670 | nous devrons la donner à la\Seconde Division R&D sur la Seconde Miltia
+2017 1808 | et rentrer immédiatement au quartier\général.
+2017 1908 | Comme je le disais, ça veut dire\ce que ça veut dire.
+2017 2007 | C'est ce qui était prévu depuis le début,\je ne vois pas en quoi cela pose un problème.
+2017 2221 | Shion,
+2017 2274 | ne rends pas les choses plus difficiles,\je t'en prie. Je comprends ce que tu ressens.
+2017 2464 | Mais j'ai lu ton rapport,\et je ne pense pas qu'il y ait
+2017 2537 | de problèmes majeurs\concernant KOS-MOS.
+2017 2651 | Non, Monsieur, vous ne comprenez pas !\Vous m'avez écoutée ?
+2017 2795 | Elle est en train d'agir de son propre chef !
+2017 2882 | Je ne pourrai pas la remettre à la Seconde\Division tant que je n'en aurai pas déterminé la cause !
+2017 3464 | Togashi m'a expliqué ce qui s'était\passé sur le Woglinde.
+2017 3574 | Heureusement,\il n'y a pas eu de victimes humaines,
+2017 3661 | mais j'ai l'impression\que ça aurait pu être catastrophique.
+2017 3778 | Tu penses vraiment que je vais vous\abandonner dans de telles circonstances ?
+2017 4320 | Je vais arranger les choses avec\les responsables.
+2017 4671 | Si tu sens le moindre danger,\je veux que tu décampes immédiatement.
+2017 5210 | J'ai fait ce que j'avais à faire, c'est tout.
+2017 5504 | Les militaires nous ont dit que tu\avais été tuée lors de l'escarmouche.
+2017 5640 | Ca a fait un tollé dans tout le département.\Tu as beaucoup d'admirateurs.
+2017 5801 | Oh, allez. Arrête\un peu, je t'en prie.
+2017 6202 | Tu ne m'avais pas vu ?\Je te signale que moi aussi, j'avais disparu !
+2017 6454 | Vraiment ?!\Bon, et les autres n'ont rien dit ?
+2017 6784 | Mais hé, c'est bien que tu sois\sain et sauf.
+2017 6909 | Ouais, merci... je me sens\beaucoup mieux tout à coup...
+2018 491 | J'ai envoyé un signal\de détresse omnidirectionnel.
+2018 612 | Ziggy ! Il y a un vaisseau civil\dans l'hyperespace ! Il faut les avertir !
+2018 772 | Tu peux ouvrir un canal ?
+2018 951 | Attention, vaisseau civil.\Un combat a éclaté dans l'hyperespace.
+2018 1113 | Pour votre sécurité, nous vous recommandons\d'en sortir le plus vite possible.
+2018 1271 | Quoi ? Attends une minute !\Un combat dans l'hyperespace ?!
+2018 1563 | Dépêche-toi de venir sur le pont !
+2018 1986 | Wow...
+2018 2003 | Wow...
+2018 2023 | Wow...
+2018 2037 | Je n'aurais jamais cru que des vaisseaux aussi\petits pouvaient pénétrer dans l'hyperespace.
+2018 3016 | Pourquoi est-ce qu'on ne les aide pas ?
+2018 3740 | Je ne veux pas mourir !\Que quelqu'un nous vienne en aide !
+2018 3840 | C'est dingue ! On essaie d'être\poli, et voilà ce qui arrive !
+2018 4504 | Ils l'ont fait maintenant, ces enfoirés !
+2018 4973 | Tu vas engager un vaisseau comme ça\dans un combat dans l'hyperespace ?!
+2018 5184 | Te bile pas.\Avec le disque logique de l'Elsa
+2018 5414 | C'est partiiiii !!!
+2018 5782 | Oui.\On dirait qu'ils cherchent les ennuis.
+2018 6682 | Waouh !\Ce vaisseau est vraiment impressionnant !
+2018 6872 | Ah ouais, super !\Je le sens, bébé, je le sens !
+2018 7017 | Yahoooooooo !
+2018 8753 | On dirait bien...\que c'est la fin pour nous.
+2018 8865 | Désolé de ne pas avoir pu\te protéger jusqu'au bout.
+2018 9647 | Bien joué, Shion !
+2018 11155 | spatiales et utilisez la coque comme\protection...!
+2018 11782 | Je suis bien plus solide que j'en ai l'air.
+2018 13003 | Si ce ne sont que des auto-tech,\on devrait être capable de s'en occuper.
+2018 13486 | Alerte intrus !\Ils sont sur la catapulte !
+2018 13989 | Je répète.\Rendez-vous et maintenez votre vitesse actuelle.
+2018 14313 | Un Auto-Tech.
+2018 14371 | Mon cul... Tu déconnes ?\Nous sommes foutus de toute façon.
+2018 15328 | Joli !\Le choc a fait fermer la catapulte !
+2018 15457 | Mais c'est de la folie !
+2018 16129 | Bien reçu !
+2018 16375 | Ne t'inquiète pas, KOS-MOS vient avec moi !
+2018 16736 | Je vais utiliser seulement 30% de ma puissance.
+2031_1 537 | Tout est calme après la tempête.\Il ne reste plus une trace. Rien.
+2031_1 1115 | Est-ce que ce lac de ténèbres dans\lequel pêche Nero ressemble à ça ?
+2031_1 1361 | Tu es un vrai poète, aujourd'hui, Petit Maître.
+2031_1 1583 | Tu devrais lire un peu, Mary.\Ca ne te ferait pas de mal !
+2031_1 2167 | Rien du tout. On dirait\que même les atomes se reposent.
+2031_1 2869 | Il y a peu de temps,\il y avait une planète à cet endroit...
+2032 284 | nous avons remonté la piste jusqu'au Bureau\de Renseignement des Opérations Spéciales.
+2032 408 | Nous sommes en train de chercher\comment ils ont trouvé le chemin pour Pleroma.
+2032 1037 | Après tout, c'est la raison\de leur existence.
+2032 1143 | Il se trouve qu'il s'agit aussi\du talon d'Achille de Miltia.
+2032 1618 | Cherenkov...\Qu'y a-t-il ?
+2032 1869 | M-Mais j'ai réussi à\récupérer le Realian de Série 100.
+2032 2254 | Je crois que c'est la même que celle\que vous aviez récupérée sur Pleroma.
+2032 2721 | La situation\évolue comme prévu.
+2032 3043 | Trouvez l'immatriculation du\vaisseau d'où provenait ce signal.
+2032 3254 | Tu aimes toujours autant\donner des ordres, hein, Margulis.
+2032 3717 | J'en ai marre de ces\Kirschwassers.
+2032 4066 | Ah, ouuuiiii...
+2032 4415 | Non, attends !
+2033A 476 | C'est dingue ! Ce vaisseau\a été complètement détruit !
+2033A 1819 | Bingo !
+2033A 2030 | Shelley...\Mets en place le séquençage des bases.
+2033A 2169 | Je commence le séquençage.\J'analyse les traces d'entrée en hyperespace.
+2033A 3261 | On dirait que quelqu'un est\venu ici avant nous !
+2033A 3539 | Ils utilisent des téléportations courtes ?\Plutôt ingénieux de leur part !
+2033A 4163 | Mary, je reviens une fois\que j'en aurai fini avec eux !
+2033A 4248 | Ordonne à tout l'équipage de retourner\au Durandal !
+2033B 591 | Wahou, wahou, arrêtez...\Essayeraient-ils d'effacer les preuves ?
+2034 110 | Bon retour parmi nous, Petit Maître.
+2034 321 | Toutes les armes sont en Condition\Zebra, verrous enlevés.
+2034 1335 | Arrivée d'une seconde salve d'attaques.\Impact dans 10 secondes !
+2034 1435 | A toutes les Séries 100, connectez-vous\au système du Canon à Haute Vitesse !
+2034 1668 | Torpille à photon ennemie proche\du port ! Impact imminent !
+2034 3659 | Shelley,\donnons leur une petite pichenette.
+2034 3763 | Et quand il dit une pichenette,\tu sais ce que ça veut dire !
+2051 544 | On pourrait dire que les circonstances\entourant l'accusé
+2051 646 | font de lui une victime\de la Loi de recyclage de la vie.
+2051 767 | Dans ce cas, est-il normal qu'il soit la première\victime d'un système de punition capitale
+2051 1007 | L'accusé doit payer pour ses crimes.
+2051 1387 | S'il vous plaît... Je vous demande de\rendre un jugement humain et sage.
+2051 1565 | Le tribunal condamne l'accusé,\Andrew Cherenkov,
+2051 1742 | à subir un reconditionnement\de personnalité de niveau 7.
+2051 2047 | Mais cela marquera également\le début d'une nouvelle vie pour vous !
+2051 2691 | Qu'est-ce que ça veut dire ?
+2051 3038 | Ne me dis pas que tu voudrais\lui faire don de ton ADN anormal.
+2051 3465 | Tu es pathétique... Quelques gouttes d'acide\nucléique qui s'accrochent désespérément à la vie.
+2051 3795 | c'est ce qui fait de toi qui tu es.
+2051 3874 | Pourquoi m'avoir épousé, dans ce cas ?
+2051 4375 | Arrête de faire l'enfant. Je peux avoir\tout l'amour dont j'ai besoin avec ce truc !
+2051 5725 | l'accusé va à présent subir un\reconditionnement de personnalité de niveau 8.
+2051 5845 | Les droits humains de l'accusé n° 12584\seront donc révoqués,
+2051 8269 | Il a rejeté la procédure de niveau 8.
+2051 8455 | Nous pouvons l'utiliser comme\sujet test pour la procédure de niveau 9...
+2051 10447 | Pas étonnant que la police de la Fédération\n'ait pas réussi à te maîtriser...
+2051 11008 | Commandant Margulis, la\308e division de Vulgata est...
+2051 11837 | Rien qu'à moi...
+3000 905 | Gaignuuuun !
+3000 1646 | Gaignun...
+3000 2722 | Al... bedo...
+3000 3664 | Et merde !
+3000 4815 | Pierre... André... Boanergès...
+3000 4985 | Thomas... John...
+3000 5187 | Philippe, Matthieu, Barthélémy,\Jacques, Matthias, Simon, Judas.
+3000 5511 | On dirait que c'est Marienkind.
+3000 5643 | Marienkind...
+3000 5838 | Ca signifie, "l'enfant de Marie".
+3000 5944 | C'est ici que nous entreposons\tous les objets dangereux.
+3000 6439 | En fait, ce sont tous des Emulateurs.
+3000 8677 | Qu'est-ce que c'est ?
+3000 8908 | Tous ces specimens semblent être des humains\dont leur corps se sont transformés en Gnosis.
+3000 9391 | Nous l'avons appelée Betty.
+3000 9503 | Il est difficile de les regarder droit dans les yeux...
+3000 9910 | C'était une petite fille...\la dernière fois que nous l'avons vu.
+3000 10298 | Jusqu'à maintenant, plein de restes de\Gnosis ont été récupérés,
+3000 10800 | est principalement composé\d'eau et d'hydroxyde de sodium.
+3000 11871 | Alors ils pourraient\venir d'une autre dimension ?
+3000 12269 | Bien que ce sentiment\ne leur soit pas propre.
+3000 13397 | Le Conflit Miltian.
+3000 13484 | Joachim Mizrahi...
+3000 13560 | C'est lui qui a ouvert la Boîte de Pandore et\qui a libéré les Gnosis dans la galaxie...
+3000 13797 | Joachim Mizrahi...
+3000 14880 | et l'entretien des Zohars\n'est pas gratuit non plus.
+3052 1427 | Albedo...
+3052 2662 | Qu'est-ce que c'est que ça ?
+3052 4014 | L'enfoiré !\Invoquer de petits joujoux inutiles...
+3052 4640 | J'ai bien peur qu'il\va falloir que tu t'y habitues.
+3052 4749 | C'est...
+3052 6135 | Ce n'était pas pour ça, à l'origine.
+3052 6857 | C'est exactement pour ça que nous l'avons jeté\dans les Abysses après avoir récupéré la Série 100 !
+3052 8826 | Alors Rubedo...\Que penses-tu de mon nouveau jouet ?
+3052 9594 | Cette lumière...
+3052 10167 | A l'origine, cette chose,\la Chanson de Nephilim, et le Zohar
+3052 10330 | constituaient un tout. Les Gnosis\qui recherchent le Zohar répondent
+3052 10491 | aux faibles ondes qui émanent\de la Miltia confinée.
+3052 12531 | Ne te moque pas de nous, enfoiré !
+3052 12745 | Hum... alors, que faire...
+3052 13348 | L'arme change de cible !
+3052 13645 | Ces Séries 100\sont loin d'être bêtes !
+3052 13757 | Je ne te laisserai pas faire ça !\Ecoute-moi bien, Albedo !
+3052 14176 | Comme si tu te\préoccupais des autres...
+3052 14277 | Quoooi ?!
+3052 14849 | Et merde...
+3052 15601 | Les données envoyées plus tôt comprennent une carte\de l'itinéraire le plus direct pour atteindre le cœur.
+3052 16175 | Une bonne fois pour toute...
+3052 16229 | Maman...
+1001_1 900 | Okay, ça a l'air d'aller.
+1001_1 1047 | Bien reçu.
+1003B2 225 | Quoi ?!\Chef !
+1003B2 323 | KOS-MOS, active l'Hilbert.
+1003B2 429 | Effet Hilbert en activation.
+1003B2 674 | Je savais que ça arriverait !
+1003B2 714 | Ca donne quoi ?
+1003B2 1013 | Chef ! Vous êtes en danger !\Sortez immédiatement de là !
+1003B2 1185 | Chef !!
+1003B2 1571 | Ma commande a été rejetée !\Le Chef nous a devancés.
+1003B2 1826 | Monsieur !!
+1003B2 1848 | Merde !
+1006 1896 | Les probabilités de contact entre\colonnes sont très faibles, statistiquement...
+1006 2010 | Et puis ce champ d'astéroïdes va permettre\de cacher la flotte, ils ne la verront pas.
+1006 2444 | Je vous trouve un peu\susceptible, Commandant.
+1006 2539 | Il y a un problème ?
+1006 2966 | Oui...Capitaine....
+1006 3042 | Pouvez-vous...euh..., nous\débriefer sur la situation actuelle ?
+1006 4095 | Et à propos des rumeurs concernant les\blessés pendant le processus d'extraction...?
+1006 4213 | Même si c'était vrai, cela ne\nous regarde pas.
+1006 4778 | Top-prioritaire ?\Qu'est-ce que tout cela signifie ?
+1006 4867 | Cela signifie que,\cette mission est plus importante que nos vies.
+1006 5246 | aux yeux du gouvernement de la Fédération\Galactique, c'est tout.
+1006 5495 | En plus, si jamais il y a une urgence,\nous pouvons avoir recours à notre atout.
+1006 6036 | C'est bientôt l'heure, je suppose...
+1006 6174 | de venir sur le pont\dès que ses données seront prêtes.
+1006 7182 | C'est incroyable, quand on pense qu'ils\fabriquent un androïde de nos jours.
+1006 7303 | Les seuls endroits où j'ai pu en voir sont\dans les vieux romans de science fiction.
+1006 7509 | Et ce n'est pas comme-ci un seul\androïde allait faire la différence.
+1006 7800 | J'ai entendu dire que leurs modèles\commerciaux étaient très différents
+1006 7969 | Ils disaient mieux vaut être ignorant...\il semble qu'ils avaient raison.
+1008_2 200 | Vous êtes tous des mous !
+1008_2 333 | J'ai l'impression que tous les départements\ne fonctionnent pas aussi bien que le nôtre.
+1008_2 1849 | Il fallait que je traite ces\données cette nuit, alors...
+1008_2 2411 | Hein ?\Oh... Merci !
+1008_2 3537 | Demain, elle va enfin\se réveiller.
+1008_2 3777 | Je ne sais pas ce que je vais\pouvoir lui dire à son réveil.
+1017 78 | ...C'était une grave erreur,\Cherenkov.
+1017 1545 | Deux phases ?\Mais pourquoi est-ce que vous...
+1017 1704 | Nous avons détecté de l'activité U.M.N.\locale sur notre radar EPR.
+1017 2139 | Non, ça ne peut pas être... Eux ?!!
+1017 3228 | mais ils n'ont pas encore\commencé les tests sur le terrain !
+1022 215 | Hé !\Mais qu'est-ce qui se passe ?!
+1022 272 | Je ne sais pas !
+1022 694 | Mais qu'est-ce...?!
+1022 1742 | Le compte à rebours ?!\Comment est-ce possible ?!
+1022 2775 | ...Oh, allez !\Pourquoi me faire ça maintenant !
+1022 3068 | Attends, mais c'est impossible.
+1022 3249 | depuis ce terminal...\C'est la sécurité que nous avons intégrée.
+1022 3440 | Ca...\Ca ne peut pas arriver...
+1022 5493 | Impossible !
+1022 5610 | Il y a une brèche dans\la structure géodésique de l'U.M.N. !
+1022 5836 | C'est un piratage ?!\Impossible ?!
+1022 5900 | Fluctuations massives de la gravité ! Formation\d'anomalies de surface dans l'espace-temps !
+1022 6176 | Je ne peux pas obtenir de résultats précis !\En tout cas, c'est énorme !
+1022 6380 | Ca se rapproche !\Elle entre dans l'espace normale !
+1022 6467 | -- Capitaine !!\Capitaine !!
+1022 9127 | De braves petits soldats...\Ca me donne presque envie de pleurer, tiens...
+1028 600 | Contrôle du tir,\mais que se passe-t-il ?
+1028 954 | Les pertes A.G.W.S. dépassent les 70% !
+1028 2311 | C'est certains.\Ils en veulent à cette... chose !
+1028 4022 | Brèche dans le périmètre de défense !\Ils se dirigent droit vers le vaisseau !
+1032 474 | Merde alors !!\Pourquoi maintenant...?
+1032 758 | mais les canaux UNP normaux sont bloqués,\et je n'arrive pas à la joindre.
+1032 856 | Et la ligne d'urgence ?!
+1032 1650 | Ah, super !
+1032 1931 | Je ne sais pas !\L'électricité vient de...
+1032 2096 | Qu...quoi ?!
+1033 1891 | Merde !!
+1022 152 | C'est impossible !
+1022 782 | Pourquoi si soudainement...?!
+1033 2888 | Je me suis perdue\dans les couloirs, et, et...
+1033 4858 | Merde !!
+1033 5571 | Est-ce que ça va ?
+1033 5967 | Veuillez en prendre une et\abandonnez le vaisseau immédiatement.
+1033 6397 | Reculez !\Reculez !!
+1033 6920 | Pas possible... !
+1033 7260 | Je vous en prie... !
+1033 7292 | Ca va aller.\C'est pour ça que nous sommes nés.
+1035 292 | Merde !\Nos armes ne servent à rien...
+1035 594 | Non !!
+1035 2651 | Il faut que je les arrête...\Il doit y avoir un moyen... Mais comment...?
+1035 3415 | Qu'est-ce que vous faites ?!\Rendez-moi ça !
+1035 4078 | Qu'est-ce que ça peut vous faire ?!
+1035 4331 | Quand j'étais sur place, j'en ai démonté tout\un tas pour trouver ce que je recherchais.
+1035 4498 | C'était du boulot,\tu sais ?
+1035 5251 | Eh oui, je vais ordonner à ces\marionnettes de contenir les Gnosis pour nous.
+1035 5420 | Comme... ça...!
+1035 5892 | C'est pour la paix, jeune fille.
+1035 6640 | en charge de l'opération."\...n'est-ce pas ?
+1035 8246 | Depuis le temps que tu te soucies d'eux,\il aurait juste fallu un petit réglage,
+1035 8544 | Parce que...\les protocoles de la compagnie prévalent...
+1035 9036 | Mais je...
+1035 9168 | Je me trompe ?!
+1035 11930 | Je... vais...\mourir...
+1035 13218 | Courez...\Allez fuyez...
+1035 15028 | Chef !\Tout va bien ?!
+1035 15361 | Il faut te\sortir d'ici, à présent.
+1035 15439 | KOS-MOS ?!
+1035 15879 | Quoi ?!\L'effet Hilbert ?!
+1035 16687 | Et merde ?!\Qu'est-ce que c'est que ça ?!
+1035 18623 | Euh... oui ?
+1035 19257 | Mais... je...
+1039 4964 | KOS-MOS...
+1039 5448 | Tu n'as pas le droit de tuer des\gens comme ça !
+1039 6618 | La navette de secours a une capacité\maximum de deux personnes.
+1039 7145 | Tu devrais le savoir plus\que quiconque, toi.
+1039 7364 | Quelle est ta décision ?\Vas-tu monter à bord de la navette de secours ?
+1039 7528 | Si tu veux exprimer des remords quant à sa\mort, il vaut mieux que tu survives.
+1040 1749 | ...Affirmatif.
+1040 1954 | ...Affirmatif.
+1040 2187 | ...Bien reçu.
+1041_1 295 | Un coup de poing d'une fillette telle\que toi ne pourrait même pas...
+1041_1 707 | Je pourrais simplement vous jeter dans\l'espace et prendre ce vaisseau.
+1043_1 561 | Vous venez juste de le faire !\Vous pensez que je suis un androïde !
+1043_1 854 | ...KOS-MOS ?!
+1043_1 1267 | Restez... ici ?
+1043_1 1337 | KOS-MOS,\qu'est-ce que tu es en train de faire ?
+1043_1 1764 | Malheureusement, vous n'étiez\pas mentionnés dans mes ordres.
+1043_1 1935 | Oh, je vois... Tu espères qu'on va\rester gentiment ici à attendre la cavalerie ?
+1043_1 2159 | Quelle garantie avons-nous que la Fédération\va envoyer un vaisseau pour nous sauver ?
+1043_1 2761 | C'est exact.
+1043_1 2972 | Vos chances de survie sont élevées\mais il n'y a aucune certitude.
+1043_1 3251 | Tu ne peux pas agir par toi-même\KOS-MOS.
+1043_1 3819 | S'il vous plaît,\ne faites pas de bêtise !
+1043_1 4015 | Tu sais ce qu'il va se passer\si je tourne ce levier, pas vrai ?
+1043_1 4259 | N'est-ce pas... ?
+1043_1 4570 | KOS-MOS !!\Tu ne me crois pas capable de le faire ?!
+1043_1 5350 | Hé, chaos,\tu t'es réveillé ?
+1043_1 6148 | Alors, est-ce que ça te va ?
+1044B 384 | Je vois.\Et pour les frais... ?
+1044B 884 | Disons juste que c'est un geste\que je fais pour le corps des marines.
+1044B 3627 | Eh bien, c'est ce que je voulais dire\quand je disais qu'il nous sauvait souvent...
+1044B 4271 | Le pilotage de Tony est inégalé et personne\ne lui arrive à la cheville.
+1044B 5243 | Eh bien, je...
+1044B 6235 | Nous devrions partir vers notre destination\avant qu'elle nous jette du vaisseau.
+1044B 7036 | Vous êtes un gros fan en fait,\n'est-ce pas ?
+1044B 7208 | Pourquoi ne pas vous connecter à\l'U.M.N. pour voir le concert plus tard ?
+1044B 7367 | Avoir juste le visuel n'est rien en comparaison\d'une immersion totale dans le concert !
+1044B 7507 | Il y a un gouffre énorme\entre les deux !
+1044B 7651 | Vous plaisantez, c'est la même chose !\Votre cerveau ne peut pas faire la différence.
+1044B 8052 | C'est très gentil de votre part.
+2001A_1 0 | --- 5ème Jerusalem Capitale de la Fédération ---\Tour en orbite
+2004C_1 53 | Juste une chose...
+2004D_2 1622 | O, Ouais... C'est un nom très bien...!
+2004D_2 1751 | Allez, Nex !\On y va !
+2006_1 421 | Alors c'est ça notre arme secrète\contre les Gnosis.
+2007B 2689 | Tu arrives trop tard...
+2010 497 | Je viens de recevoir une impulsion U.M.N.
+2015 185 | Nous voudrions confirmer\l'immatriculation de votre vaisseau.
+2015 1054 | Cargaison constituée de pièces d'attachées.\Destination : le système stellaire de Miltia.
+2015 1995 | Il y a pas à s'en faire, non ?\On dépasse toujours la limite de toute façon.
+2015 2242 | T'es folle !
+2017 398 | Oh, laisse tomber !
+2017 713 | Chef, vous avez vu comment elle était terrorisée ?\Vous me faites peur à moi aussi.
+2017 888 | Vous n'avez pas besoin d'hurler, vous savez.
+2017 1366 | Je vois.
+2017 3034 | C'est beaucoup trop dangereux de l'utiliser\à pleine capacité en combat !
+2017 3928 | Je suis consciente des risques.
+2017 4414 | Miyuki s'occupera de la paperasse.
+2017 4808 | Je ne veux pas qu'il se passe\la même chose qu'il y a deux ans. Compris ?
+2017 5111 | Hé, bien joué, Chef !
+2017 5272 | Je suis si contente que tu sois saine et sauve !
+2017 5368 | Oh, tu aurais dû nous prévenir plus tôt\que tu allais bien !
+2017 6097 | Salut, Allen.\Je ne t'avais pas vu.
+2017 6335 | Tu rigoles !\Je ne l'avais même pas remarqué !
+2017 6552 | Je pense qu'ils ont dû t'oublier.
+2017 6679 | Tu ne laisses pas une grosse\impression aux gens.
+2018 2608 | Aucune idée. Je n'ai pas l'impression\qu'il s'agisse d'un de nos produits.
+2018 3952 | Qu'est-ce qu'on fait, Capitaine ?\On se joint à la fête ?
+2018 4052 | Ca va pas la tête ?!\Qu'est-ce que je viens de te dire ?!
+2018 4426 | Le secteur quatre est touché ! La coque\externe a été partiellement endommagée !
+2018 4921 | Hein ? Attends un peu !
+2018 5094 | Tu dois plaisanter là !
+2018 5276 | et mes incroyables talents de pilote,\il n'y a absolument rien à craindre !
+2018 5738 | Ziggy !
+2018 5955 | Oui !\Pas de problème.
+2018 6785 | Ca c'est ce que j'appelle surfer sur la vague !
+2018 8955 | Ce n'est pas grave.
+2018 9729 | On dirait que c'était juste à temps !
+2018 10016 | On va vous faire entrer. Dépêchez-vous\de venir ici, une fois la trappe fermée.
+2018 10648 | Qu'est-ce qui s'est passé ?
+2018 10738 | Quoi ?!
+2018 10958 | A l'attention des occupants du vaisseau.\Pouvez-vous y arriver par vous-même ?
+2018 11053 | La protection du vaisseau devrait vous couvrir\un peu, alors si vous mettez des combinaisons
+2018 11730 | Je vais bien.
+2018 12110 | Eh bien, je suis aussi solide que j'en ai l'air.
+2018 12910 | Je les vois. Nous n'avons pas le choix ;\nous devons entrer dans le vaisseau.
+2018 13099 | M.O.M.O. donne-moi des rapports\fréquents du statut de l'ennemi.
+2018 13848 | Rendez-vous et maintenez votre vitesse actuelle.\Si vous ne coopérez pas, nous attaquerons.
+2018 14177 | Nous vous garantissons que vous ne serez\pas blessés si vous suivez nos ordres.
+2018 16033 | Préparez-vous au combat à mains nues !\Scelle les portes qui servent de barrière interne !
+2018 16282 | Je ne peux pas te laisser y aller tout seul, chaos.
+2018 16517 | Oui.\Je vais éliminer les unités ennemies.
+2018 16611 | Mais n'endommage pas le vaisseau !\Compris ?
+2018 16816 | Allen, va trouver le\Commandant et protège la cabine !
+2018 16902 | Hein !?\Vous êtes sérieuse ?!
+2031_1 402 | tel un bébé.\Hmm...
+2031_1 1068 | Je me demande si...
+2031_1 1850 | Le papier et les tablettes de pierre durent plus\longtemps que les données optiques, tu sais.
+2031_1 2385 | Si c'était une torche géante, elle aurait dû laisser\des particules chargées en énergie derrière elle.
+2032 53 | Nous l'avons sous-estimé car nous pensions\qu'il était une relique du passé.
+2032 223 | Concernant les fuites d'informations,
+2032 645 | C'est inévitable.\Il y aura toujours de la vermine.
+2032 1565 | Commandant...
+2032 2017 | Elle se trouve à bord d'un vaisseau cargo...
+2032 2147 | ... qui se dirige vers le système solaire de Miltia.
+2032 2971 | C'est compris ?
+2032 3398 | Tu ferais bien d'être plus gentil avec tes sbires,\si tu ne veux pas qu'ils te trahissent un jour.
+2032 5506 | Ah, MOMO...
+2033A 942 | J'imagine.
+2033A 975 | C'est comme plonger dans des eaux infestées\de requins avec un steak sanguinolent.
+2033A 1848 | Je viens de trouver les restes\des anneaux de sécurité d'un Zohar !
+2033A 1943 | Je suppose qu'il\devait être entreposé ici.
+2033A 2525 | Je n'arrive pas à croire que vous espérez\que ces choses soient toujours par ici...
+2033A 2691 | Il y a plein de choses plus\effrayantes que les Gnosis dans ce monde.
+2033A 3044 | Je suis en plein milieu de l'analyse...
+2033B 687 | Petit Maître, vous devez vous dépêcher !\Leur vaisseau mère arrive !
+2034 3188 | Ils commencent déjà à fuir.
+2051 270 | ... actuellement,\on ne connaît pas l'origine de l'accusé.
+2051 902 | qui a été abandonné\depuis des milliers d'années ?
+2051 1124 | Avec tous les progrès réalisés dans le domaine\des sciences et l'étude de l'esprit humain,
+2051 1241 | il existe certainement d'autres façons\pour lui de payer sa dette à la société ?
+2051 2774 | Pourquoi on ne peut pas avoir un enfant à nous ?
+2051 3645 | Tu es toujours\le même.
+2051 4189 | C'est pour ça que je me suis portée\volontaire pour m'occuper de toi.
+2051 4751 | Si tu ne le fais pas, c'est moi qui\en serai tenue responsable.
+2051 6006 | et celui-ci\sera traité comme
+2051 6164 | Les réglementations actuelles stipulent\que cette sentence octroie à l'accusé
+2051 6243 | les mêmes droits et\privilèges que ceux d'un Realian.
+2051 8136 | Je dois admettre que... Je n'ai jamais\vu un réseau neuronal aussi têtu...
+2051 9327 | Alors c'est toi qui as assassiné\tous les ouvriers qui travaillaient ici,
+2051 10349 | Une variante de vie recyclée...
+2051 11117 | Je sais.\On l'emmène avec nous.
+2051 11473 | La seule chose qui t'as toujours intéressé,\c'est laisser quelque chose après toi.
+3000 3758 | --- Le jour suivant ---
+3000 4239 | C'est si grand...
+3000 6547 | Et ils ont tous été scellés, y compris\celui que nous venons de récupérer.
+3000 6978 | Et on ne peut pas se payer le luxe d'attendre\que la Fédération décide de se bouger.
+3000 7699 | Car l'armement de ce vaisseau dépasse\n'importe quel vaisseau militaire...
+3000 7915 | Nous étions plus ou moins une\organisation gouvernementale, auparavant.
+3000 9109 | J'en avais seulement entendu parlé...
+3000 9575 | Mais je refuse de les nommer par des\numéros ou bien des noms de code.
+3000 10914 | Comment des composants si ordinaires\peuvent former des créatures comme ça ?
+3000 11043 | Personne ne sait vraiment pourquoi ceux qui\survivent à un affrontement avec les Gnosis
+3000 11319 | que ce sont des êtres d'une autre dimension\qui prennent temporairement forme dans la nôtre.
+3000 11547 | Toujours... ?\Il n'y a pas d'exception ?
+3000 11951 | Cela ne voudrait-il pas dire que leur vraie\forme pourrait exister ailleurs... ?
+3000 12152 | La seule chose qui est sûre\c'est qu'ils sont hostiles envers les humains.
+3000 12958 | Officieusement, des phénomènes comme\celui-là sont arrivés de temps en temps
+3000 13154 | Mais... après un certain incident, les Gnosis\ont pris une importance historique...
+3000 13877 | Le brillant scientifique qui\a fondé l'Organisation U-TIC...
+3000 14092 | Incapable de supporter sa curiosité,\il a invité les Gnosis dans notre monde.
+3000 14413 | nouvellement formé de la Seconde Miltia, pour\nettoyer et enquêter sur les causes de cet incident.
+3000 14761 | En plus de cela, le fonctionnement de la Fondation\coûte une somme astronomique,
+3000 14966 | Alors nous avons fini par faire nos propres opérations\et nous sommes devenus une fondation.
+3000 15106 | Nous n'aurions jamais imaginé que nos affaires\parallèles auraient un si gros impact.
+3052 287 | Quoi ?!
+3052 369 | Ce sont...
+3052 405 | ... Les Gnosis ! Le reste des\Gnosis... Ils sont... ?!
+3052 1641 | Attends un peu de voir l'intégralité\de ma performance, avant de t'énerver...
+3052 3548 | Proto... Merkabah...
+3052 3701 | L'endroit où... je suis née...
+3052 4976 | Alors c'est de ça qu'il s'agit...\Tu es un petit malin, toi...
+3052 5131 | Très bien, alors... Mais la prochaine fois,\je ferai les choses... à ma façon.
+3052 5339 | ... C'est ce qui est prévu.
+3052 5756 | Papa a rassemblé les données dont\il avait besoin pour me créer sur Miltia,
+3052 5974 | Tu veux dire que cette chose a été\conçue dans le seul but de te créer, toi ?
+3052 6348 | ... la forme que nous étions nous-mêmes\censés avoir.
+3052 6526 | Exactement. Songez un instant à\tous ces phénomènes provoqués par
+3052 6683 | ce fou furieux. Si jamais cette chose, la Chanson,\et le Zohar étaient connectés...
+3052 8986 | Et je n'ai utilisé que les quelques fragments\d'énergie qui restaient dans cette chose !
+3052 10617 | Cette chose se sert des Gnosis pour\récupérer les ondes du Zohar,
+3052 10968 | C'est grâce à ma pêche. Quand\je me suis connecté à sa conscience,
+3052 11870 | Je devrais peut-être vous transformer en\colonnes de sel... Ce n'est pas une mauvaise idée.
+3052 13541 | Quoi... ?!
+3052 14973 | La cible est une installation d'expérimentation\géante abandonnée il y a très longtemps
+3052 15082 | avant d'avoir été achevée. Il y a un\réseau de tunnels un peu partout,
+3052 15223 | et le cœur du réacteur se situe à\l'endroit où ils se rejoignent tous.
+3052 15355 | Tout ce que nous avons à faire,\c'est de détruire ce réacteur, c'est ça ?
+3052 15866 | Je vous demande de la part du\gouvernement de la Fédération,
+# Répliques trop larges pour l'écran (510 px, zmod check 0.4.1), recoupées
+1006 785 | Tous les sauts de porte\des autres secteurs resteront\hors ligne jusqu'à ce moment.
+1011_2 756 | Hein ? Oui... Je ne suis pas\dans mes baskets, aujourd'hui.
+1022 3144 | KOS-MOS n'est pas censée se\réveiller avant que j'ai pu\entrer les codes d'activation
+1032 388 | Elle ne peut être activée qu'à\partir du terminal du chef !
+1033 3196 | Je ne fais pas partie de\l'équipe de conception ! Je ne\connais rien aux vaisseaux !!
+1035 3942 | Attends... Ils sont basés sur\la série 508, n'est-ce pas ?
+1039 4700 | Le vaisseau ne va pas tarder\à se renverser, dépêchez-vous.
+1043_1 1935 | Oh, je vois... Tu espères qu'on va rester\gentiment ici à attendre la cavalerie ?
+1044B 4086 | Les talents de navigateur\d'Hammer sont exceptionnels et\sa connaissance du net est vaste.
+2001A_1 0 | 5ème Jerusalem\Capitale de la Fédération\Tour en orbite
+2004C_1 111 | Tu es bien le prototype d'Unité\d'Observation de Série 100, n'est-ce pas ?
+2010 587 | Préparation du saut longue distance\vers la Cinquième Jérusalem,\capitale de la Fédération.
+2015 279 | Organisation : Fondation Kukai. Classe\du vaisseau : Vaisseau Cargo de type II.
+2017 440 | Ca ne sert à rien de parler\avec toi. Mets-moi en contact\avec le directeur, maintenant !
+2018 1113 | Pour votre sécurité,\nous vous recommandons d'en\sortir le plus vite possible.
+2031_1 1361 | Tu es un vrai poète,\aujourd'hui, Petit Maître.
+2032 408 | Nous sommes en train de chercher comment\ils ont trouvé le chemin pour Pleroma.
+2033A 975 | C'est comme plonger dans des\eaux infestées de requins\avec un steak sanguinolent.
+2034 2084 | Alignez notre direction et\notre vitesse à la leur !
+2051 767 | Dans ce cas, est-il normal qu'il\soit la première victime d'un\système de punition capitale
+3000 6978 | Et on ne peut pas se\payer le luxe d'attendre que la\Fédération décide de se bouger.
+3052 6683 | ce fou furieux. Si jamais cette chose, la\Chanson, et le Zohar étaient connectés...
+1035 5251 | Eh oui, je vais ordonner à ces marionnettes\de contenir les Gnosis pour nous.
+1039 5932 | tout en vous protégeant, j'aurais\perdu 30% de mes capacités d'attaque.
+1043_1 2159 | Quelle garantie avons-nous\que la Fédération va envoyer\un vaisseau pour nous sauver ?
+2015 1995 | Il y a pas à s'en faire, non ? On dépasse\toujours la limite de toute façon.
+2031_1 1850 | Le papier et les tablettes de\pierre durent plus longtemps que\les données optiques, tu sais.
+2032 2147 | ... qui se dirige vers le\système solaire de Miltia.
+2034 3871 | Réglez les moteurs à une\vitesse de collision !
+3052 6857 | C'est exactement pour ça que\nous l'avons jeté dans les Abysses\après avoir récupéré la Série 100 !
+1006 2651 | Depuis que nous avons récupéré\cet objet il y a 10 jours, tout\le monde est un peu nerveux.
+1022 5900 | Fluctuations massives de la\gravité ! Formation d'anomalies\de surface dans l'espace-temps !
+1033 3382 | Qu'est-ce qu'une civile peut bien foutre\à errer dans les couloirs du vaisseau ?!
+1035 6347 | à distance ainsi que d'un\système d'auto-destruction en\cas d'urgence ou de malfonction."
+1039 7364 | Quelle est ta décision ? Vas-tu monter\à bord de la navette de secours ?
+1043_1 4420 | Vous me retardez dans ma mission. Je\vous suggère de faire ce que vous voulez.
+1044B 6010 | Comment pouvez-vous\être convaincus par ça !
+2010 1103 | On m'a demandé de t'escorter\jusqu'au gouvernement\autonome de la Seconde Miltia.
+2017 713 | Chef, vous avez vu comment\elle était terrorisée ? Vous\me faites peur à moi aussi.
+2018 2037 | Je n'aurais jamais cru que des\vaisseaux aussi petits pouvaient\pénétrer dans l'hyperespace.
+2031_1 2385 | Si c'était une torche géante, elle\aurait dû laisser des particules\chargées en énergie derrière elle.
+2032 3398 | Tu ferais bien d'être plus gentil\avec tes sbires, si tu ne veux\pas qu'ils te trahissent un jour.
+2033A 2169 | Je commence le séquençage. J'analyse\les traces d'entrée en hyperespace.
+2051 1124 | Avec tous les progrès réalisés\dans le domaine des sciences\et l'étude de l'esprit humain,
+3000 7637 | vous êtes toujours une\fondation, n'est-ce pas ?
+1022 6085 | Calcul de la masse... Les chiffres\sont complètement incohérents !
+1033 7190 | Rappelez-vous pourquoi\nous avons été créés !
+1035 8361 | et ils auraient été libres\comme des oiseaux...
+1044B 6454 | Et merde... Je vais devoir\reporter mes plans grandioses.
+2018 3561 | Si on touche les murs de\la colonne, c'est fini !
+2032 4478 | Ne t'inquiète pas. Je ne me mettrai\pas en travers de ton chemin.
+2051 2774 | Pourquoi on ne peut pas\avoir un enfant à nous ?
+3000 8908 | Tous ces specimens semblent\être des humains dont leur corps\se sont transformés en Gnosis.
+3052 11870 | Je devrais peut-être vous\transformer en colonnes de sel...\Ce n'est pas une mauvaise idée.
+1006 2778 | Et nous avons encore du\chemin à faire avant d'arriver\à la zone de communication...
+1022 9127 | De braves petits soldats... Ca me donne\presque envie de pleurer, tiens...
+1044B 7367 | Avoir juste le visuel n'est rien\en comparaison d'une immersion\totale dans le concert !
+2017 983 | Tu t'attendais à quoi ? Comment\ne pourrais-tu pas t'attendre\à me voir hurler à ce sujet ?
+2018 6785 | Ca c'est ce que j'appelle\surfer sur la vague !
+2051 3465 | Tu es pathétique... Quelques\gouttes d'acide nucléique qui\s'accrochent désespérément à la vie.
+3000 9503 | Il est difficile de les\regarder droit dans les yeux...
+1006 4867 | Cela signifie que, cette mission\est plus importante que nos vies.
+1044B 7651 | Vous plaisantez, c'est la\même chose ! Votre cerveau ne\peut pas faire la différence.
+2017 2007 | C'est ce qui était prévu depuis le début, je\ne vois pas en quoi cela pose un problème.
+2018 11053 | La protection du vaisseau devrait\vous couvrir un peu, alors\si vous mettez des combinaisons
+2051 5725 | l'accusé va à présent subir\un reconditionnement de\personnalité de niveau 8.
+3000 11319 | que ce sont des êtres\d'une autre dimension qui prennent\temporairement forme dans la nôtre.
+3052 14973 | La cible est une installation\d'expérimentation géante\abandonnée il y a très longtemps
+2017 2274 | ne rends pas les choses plus difficiles, je\t'en prie. Je comprends ce que tu ressens.
+2018 13848 | Rendez-vous et maintenez votre\vitesse actuelle. Si vous ne\coopérez pas, nous attaquerons.
+2051 6078 | une forme de vie\appartenant à la Fédération.
+3052 15601 | Les données envoyées plus tôt\comprennent une carte de l'itinéraire\le plus direct pour atteindre le cœur.
+2017 2882 | Je ne pourrai pas la remettre à la\Seconde Division tant que je n'en\aurai pas déterminé la cause !
+2018 13989 | Je répète. Rendez-vous et\maintenez votre vitesse actuelle.
+3000 12825 | Alors... quand est-ce\que tout a commencé... ?
+2018 16033 | Préparez-vous au combat à mains\nues ! Scelle les portes qui\servent de barrière interne !
+3000 14413 | nouvellement formé de la Seconde\Miltia, pour nettoyer et enquêter\sur les causes de cet incident.
+2017 5272 | Je suis si contente que\tu sois saine et sauve !
+3000 14676 | Le problème est que les fonds se\font maigres en période de paix.
+2018 16282 | Je ne peux pas te laisser\y aller tout seul, chaos.
+3000 14761 | En plus de cela, le fonctionnement de la\Fondation coûte une somme astronomique,
+2018 16736 | Je vais utiliser seulement\30% de ma puissance.
+3000 14966 | Alors nous avons fini par faire\nos propres opérations et nous\sommes devenus une fondation.
+3000 15106 | Nous n'aurions jamais imaginé\que nos affaires parallèles\auraient un si gros impact.

@@ -1,0 +1,18 @@
+id,context,original,text
+E2_OMG16:0,bat.msgPut,$col7AF9FB;$zoom15;Nanomachine malfunction.,$col7AF9FB;$zoom15;Nanomaschinenfehlfunktion.
+E2_OMG16:1,bat.msgPut,$col7AF9FB;$zoom15;Regeneration complete.,$col7AF9FB;$zoom15;Regeneration abgeschlossen.
+E2_OMG16:2,bat.namePut,$zoom13;Decapitation Contest (Pierce/Ice/L Weak),$zoom13;Enthauptungswettbewerb (Schuss/Eis/L Schwach)
+E2_OMG16:3,bat.namePut,$zoom13;Throes of the Beast (Strike),$zoom13;Agonie der Bestie (Schlag)
+E2_OMG16:4,bat.namePut,$zoom13;Apoptosis Program (Pierce),$zoom13;Apoptose-Programm (Schuss)
+E2_OMG16:5,bat.namePut,$zoom13;Quick,$zoom13;Schnell
+E2_OMG16:6,bat.namePut,$zoom13;Gravestone Bind (H Bind),$zoom13;Grabstein Binden (H Binden)
+E2_OMG16:7,bat.namePut,$zoom13;HP Drain,$zoom13;HP-Entzug
+E2_OMG16:8,bat.namePut,$zoom13;Recovery from Hades (Thunder),$zoom13;Erholung von Hades (Donner)
+E2_OMG16:9,bat.namePut,$zoom13;Beginning Valor (H Lost),$zoom13;Beginnender Heldenmut (H verloren)
+E2_OMG16:10,bat.namePut,$zoom13;Agneia (Fire),$zoom13;Agneia (Feuer)
+E2_OMG16:12,bat.namePut,$zoom13;Refresh L,$zoom13;V-Feld
+E2_OMG16:13,bat.namePut,$zoom13;Refresh H,$zoom15;$col7AF9FB;Der Äther um die E.S. Issachar zog sich zusammen und \neine Verzerrung erschien.$colc0c0c0;
+E2_OMG16:14,bat.namePut,$zoom13;Pulverize (Strike/L Slow),$zoom13;Pulverisieren (Schlag/L Langsam)
+E2_OMG16:15,bat.namePut,$zoom13;Traces of a Giant (Strike),$zoom13;Spuren eines Riesen (Schlag)
+E2_OMG16:16,bat.namePut,$zoom13;Earthquake (Strike),$zoom13;Erdbeben (Schlag)
+E2_OMG16:17,bat.namePut,$zoom13;H Boost Lock,$zoom13;H Turbosperre

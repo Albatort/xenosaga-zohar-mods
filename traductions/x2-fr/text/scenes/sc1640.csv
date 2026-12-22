@@ -1,0 +1,36 @@
+id,context,original,text
+sc1640:5,talk.smsg,Valve 1 is already open.,La valve 1 est déjà ouverte.
+sc1640:6,talk.smsg,Valve 2 is already open.,La valve 2 est déjà ouverte.
+sc1640:7,talk.smsg,Valve 3 is already open.,La valve 3 est déjà ouverte.
+sc1640:8,talk.smsg,Turning valve 3 at this time will not control the water flow.,Tourner la valve 3 maintenant ne permettra pas de contrôler l'écoulement d'eau.
+sc1640:9,talk.smsg,Valve 4 is already open.,La valve 4 est déjà ouverte.
+sc1640:10,talk.smsg,Valve 5 is already open.,La valve 5 est déjà ouverte.
+sc1640:11,talk.smsg,Valve 6 is already open.,La valve 6 est déjà ouverte.
+sc1640:12,talk.smsg,Turning valve 6 at this time will not control the water flow.,Tourner la valve 6 maintenant ne permettra pas de contrôler l'écoulement d'eau.
+sc1640:13,talk.smsg,The slide deck is operational.,La glissière est opérationnelle.
+sc1640:14,talk.smsg,The water gate is closed.,La porte d'écoulement est fermée.
+sc1640:15,talk.smsg,The water flow seems to have improved.,L'écoulement d'eau semble s'être amélioré.
+sc1640:16,talk.smsg,You cannot use the hover platform.,Il est impossible d'utiliser la plate-forme flottante.
+sc1640:17,Second Miltia Water Works,[Second Miltia Water Works]A release key is required to open the partition to water conditioning tank B.,[Centrale hydraulique de la Seconde Miltia]La clé d'ouverture A est nécessaire pour ouvrir l'accès au réservoir d'eau B.
+sc1640:18,talk.smsg,Use Water Tank B Key?,Utiliser la clé du réservoir d'eau B ?
+sc1640:19,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc1640:20,Second Miltia Water Works,[Second Miltia Water Works]A release key is required to open the partition to water conditioning tank B. Please place the water conditioning tank B key near the sensor on the right.,[Centrale hydraulique de la Seconde Miltia]La clé d'ouverture A est nécessaire pour ouvrir l'accès au réservoir d'eau B. Prière de placer la clé du réservoir d'eau B près du capteur de droite.
+sc1640:21,Second Miltia Water Works,[Second Miltia Water Works]Water conditioning tank B is currently sealed.,[Centrale hydraulique de la Seconde Miltia]Le réservoir d'eau B est actuellement scellé.
+sc1640:22,talk.smsg,Go to B1?,Aller à B1 ?
+sc1640:23,talk.msgDtl,Going to B1.,Déplacement jusqu'en B1.
+sc1640:24,talk.smsg,Turn valve 1?,Tourner la valve 1 ?
+sc1640:25,talk.msgDtl,Rotate the right analog stick clockwise 15 times!,Tourne le joystick analogique droit 15 fois dans le sens des aiguilles d'une montre.
+sc1640:26,talk.msgDtl,You opened water gate 1!,Tu as ouvert la porte d'écoulement 1 !
+sc1640:29,talk.smsg,Turn valve 2?,Tourner la valve 2 ?
+sc1640:30,talk.msgDtl,You opened water gate 2!,Tu as ouvert la porte d'écoulement 2 !
+sc1640:31,talk.smsg,Turn valve 3?,Tourner la valve 3 ?
+sc1640:32,talk.msgDtl,You opened water gate 3!,Tu as ouvert la porte d'écoulement 3 !
+sc1640:33,talk.smsg,Turn valve 4?,Tourner la valve 4 ?
+sc1640:34,talk.msgDtl,You opened water gate 4!,Tu as ouvert la porte d'écoulement 4 !
+sc1640:35,talk.smsg,Turn valve 5?,Tourner la valve 5 ?
+sc1640:36,talk.msgDtl,You opened water gate 5!,Tu as ouvert la porte d'écoulement 5 !
+sc1640:37,talk.smsg,Turn valve 6?,Tourner la valve 6 ?
+sc1640:38,talk.msgDtl,Rotate the right analog stick clockwise 30 times!,Tourne le joystick analogique droit 30 fois dans le sens des aiguilles d'une montre.
+sc1640:39,talk.msgDtl,You opened the last water gate!,Tu as ouvert la porte d'écoulement 6 !
+sc1640:42,talk.msgDtl,Activate the hover platform?,Activer la plate-forme flottante ?
+sc1640:44,talk.msgDtl,Push the button?,Appuyer sur le bouton ?

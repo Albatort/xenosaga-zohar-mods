@@ -1,0 +1,16 @@
+id,context,original,text
+8298:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8298:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8298:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8298:113,Shion,"[Shion]What's going on, Miyuki? The\nelevator went past our floor.<f>","[Shion]Que se passe-t-il, Miyuki ?\nL'ascenseur continue de\ndescendre.<f>"
+8298:115,Miyuki,"[Miyuki]What? Uh, hmm...<f>",[Miyuki]Quoi ? Euh... hmm...<f>
+8298:117,Miyuki,[Miyuki]I wonder why.<f>,[Miyuki]C'est bizarre.<f>
+8298:119,Shion,"[Shion]You messed up again, didn't you?<f>","[Shion]Tu t'es encore trompé,\nc'est ça ?<f>"
+8298:121,Miyuki,"[Miyuki]No, I couldn't have. I checked it!\nReally, I did!<f>","[Miyuki]Non, ce n'est pas possible.\nJ'avais vérifié ! Je t'assure !<f>"
+8298:123,Jin,[Jin]This isn't her fault.<f>,[Jin]Ce n'est pas de sa faute.<f>
+8298:125,Jin,[Jin]We are being lead somewhere by\nsomeone or something.<f>,[Jin]Nous sommes attirés ailleurs\npar quelqu'un ou quelque chose.<f>
+8298:127,Shion,[Shion]What do you mean?<f>,[Shion]Que sous-entends-tu ?<f>
+8298:129,Ziggy,[Ziggy]Where does this elevator go?<f>,[Ziggy]Il y a quoi plus bas ?<f>
+8298:131,Allen,"[Allen]Oh, it's, uh...<f>","[Allen]Oh, c'est... euh...<f>"
+8298:133,Allen,"[Allen]If we keep going down this way,\nwe should end up at a large\nunderground hangar.<f>","[Allen]Si nous allons tout en bas,\nnous devrions arriver dans\nun grand hangar souterrain.<f>"
+8298:135,Jr.,"[Jr.]So, something's down there, then,\nhuh.<f>","[Jr.]Alors il y a quelque chose\nlà-dessous, hein.<f>"

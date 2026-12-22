@@ -1,0 +1,123 @@
+id,description,name
+1,FOR: 9  EATQ: 8,White Silver
+2,FOR: 12  EATQ: 13,Auto Macer
+3,FOR: 15  EATQ: 15,Blue Lady
+4,FOR: 21  EATQ: 21,Red Cancer
+5,FOR: 25  EATQ: 26,Toll Bunker
+6,FOR: 31  EATQ: 32,Viper Bunker
+7,FOR: 36  EATQ: 35  VIT: 6\nCHAN: 4,Guardian
+8,FOR: 37  EATQ: 38,Combat Lady
+9,FOR: 46  EATQ: 47,Night Bunker
+10,FOR: 46  EATQ: 45  CHAN: 10,VI Emperor
+11,FOR: 79  EATQ: 81,Sp{e9}cial Miyuki
+12,FOR: 15  EATQ: 9,Bo Yan
+13,FOR: 19  EATQ: 11,Hinoka Sanju
+14,FOR: 19  EATQ: 11  EVA: 3,Qi Yan
+15,FOR: 25  EATQ: 17,VB-Rain
+16,FOR: 28  EATQ: 20  CHAN: 7\nBL: 30,Yasoma Sanju
+17,FOR: 30  EATQ: 22,VB-Fall
+18,FOR: 36  EATQ: 28  EVA: 10\nCHAN: 10,Hinoka Kagura
+19,FOR: 36  EATQ: 28,VB-Flame
+20,FOR: 42  EATQ: 34,Shen Yan
+21,FOR: 49  EATQ: 35  EVA: 14,Yasoma Kagura
+22,FOR: 51  EATQ: 36,VB-Crimson
+23,FOR: 88  EATQ: 60,VB-Dawn
+27,FOR: 9  EATQ: 15,Compound VI
+28,FOR: 12  EATQ: 21,Delta Edge I
+29,FOR: 18  EATQ: 28,Compound VII
+30,FOR: 23  EATQ: 33,Delta Edge II
+31,FOR: 29  EATQ: 39,Adona Shooter
+32,FOR: 34  EATQ: 45,Compound VIII
+33,FOR: 36  EATQ: 53,Barbit Shooter
+34,FOR: 42  EATQ: 48  CHAN: 12,Delta Edge III
+35,FOR: 36  EATQ: 53  AGI: 10\nCHAN: 10,Marki Shooter
+36,FOR: 60  EATQ: 92,Moon Bridge
+37,FOR: 15  EATQ: 9,Blast Knuckle
+39,FOR: 18  EATQ: 11,Zero Crusher
+41,FOR: 24  EATQ: 17,Ranger Hunt
+43,FOR: 29  EATQ: 22,Rock Star
+45,FOR: 35  EATQ: 28,Break Knuckle
+47,FOR: 41  EATQ: 31  AGI: 6\nBL: 30,Blue Nail
+52,FOR: 16  EATQ: 8,KWP-PI
+54,FOR: 21  EATQ: 13  VIT: 3,KWAP-PII
+56,FOR: 29  EATQ: 16  VIT: 10\nEDEF: 10,KWP-XI
+58,FOR: 28  EATQ: 19,KWP-XII
+60,FOR: 33  EATQ: 23,KWP-XIII
+61,FOR: 39  EATQ: 29,KWP-XIV
+62,FOR: 48  EATQ: 38  AGI: 6\nCHAN: 5,KWP-XV
+63,FOR: 92  EATQ: 74,KWP-XX
+65,FOR: 13  EATQ: 15,Paraiba Hand
+67,FOR: 15  EATQ: 17,Force Hand
+69,FOR: 21  EATQ: 23,Psycho Driver
+71,FOR: 26  EATQ: 28,Medes Driver
+73,FOR: 32  EATQ: 34,Timaeus
+75,FOR: 38  EATQ: 40  VIT: 10,Kritias
+77,FOR: 47  EATQ: 49  DEX: 10\nCHAN: 10,Seigneur du chaos
+79,FOR: 81  EATQ: 84,Souffle divin
+81,FOR: 14  EATQ: 13,Blood M9
+83,FOR: 17  EATQ: 16,Desert Eagle
+85,FOR: 23  EATQ: 22,H{e9}ritage de Zara
+87,FOR: 27  EATQ: 27,Phantom Silver
+89,FOR: 33  EATQ: 33,Blood M40
+91,FOR: 39  EATQ: 39  VIT: 10,Black Relic
+93,FOR: 48  EATQ: 47   VIT: 15\nAGI: 5,VI-SHOT
+95,FOR: 82  EATQ: 82,Vaquero
+97,FOR: 9  EATQ: 9,MWS Type 76
+98,FOR: 11  EATQ: 8,R{f4}deur
+99,FOR: 20  EATQ: 19,Benzer Ace
+100,FOR: 49  EATQ: 33  VIT: 10\nBL: 50,Barbelo Knuckle
+102,FOR: 85  EATQ: 54,Gnosis Nail
+108,Gatling (Physique)\nCadence: 14  PUIS: 42\nEATQ: 42  EN: 190  Coups: 5,G88 Assault
+109,Gatling (Physique)\nCadence: 14  PUIS: 47\nEATQ: 43  EN: 190  Coups: 5,G90 Assault
+110,Pile Bunker (Physique)\nCadence: 10  PUIS: 42\nEATQ: 42  EN: 230  Coups: 2,Sting Ray
+111,Pile Bunker (Physique)\nCadence: 10  PUIS: 47\nEATQ: 43  EN: 230  Coups: 2,Sting Ray II
+112,Fusil {e0} pompe (Physique)\nCadence: 10  PUIS: 50\nEATQ: 35  EN: 170  Coups: 6,SG-M20
+113,Fusil {e0} pompe (Physique)\nCadence: 10  PUIS: 55\nEATQ: 54  EN: 170  Coups: 6,SG-M30P
+114,Bazooka (Feu)\nCadence: 5  PUIS: 60\nEATQ: 54  EN: 300  Coups: 2,Tempest
+115,Bazooka (Feu)\nCadence: 5  PUIS: 67\nEATQ: 64  EN: 300  Coups: 2,Tempest GP
+116,Lance-grenades (Feu)\nCadence: 3  PUIS: 70\nEATQ: 64  EN: 410  Coups: 2,Drache
+117,Lance-grenades (Feu)\nCadence: 3  PUIS: 75\nEATQ: 67  EN: 410  Coups: 2,Drache-RR
+118,DouBLe Gatling Gun (Physical)\nRapid: 25  POW: 112\nEATQ: 108  EN: 320  Hits: 10\nTwo-Handed,V18 Assault II
+119,DouBLe Gatling Gun (Physical)\nRapid: 25  POW: 127\nEATQ: 124  EN: 320  Hits: 10\nTwo-Handed,V2 Assault II
+120,Pile Bunker (Physique)\nCadence: 10  PUIS: 71\nEATQ: 67  EN: 230  Coups: 2,Sting Ray V
+121,Fusil {e0} pompe (Physique)\nCadence: 10  PUIS: 65\nEATQ: 64  EN: 170  Coups: 6,SG-M Wolf
+122,Bazooka (Feu)\nCadence: 5  PUIS: 73\nEATQ: 67  EN: 300  Coups: 2,BZ Avenger
+126,Arme-bouclier (Foudre)\nCadence: 10  PUIS: 42\nEATQ: 42  EN: 220  Coups: 2,ST Swift
+127,Arme-bouclier (Foudre)\nCadence: 10  PUIS: 48\nEATQ: 49  EN: 220  Coups: 2,ST Swift HG
+128,Pistolet laser (Laser)\nCadence: 14  PUIS: 42\nEATQ: 42  EN: 180  Coups: 3\n[R{e9}duction D{e9}f E]  ,Schwalbe
+129,Pistolet laser (Laser)\nCadence: 14  PUIS: 56\nEATQ: 59  EN: 180  Coups: 3\n[R{e9}duction D{e9}f E],Schwalbe F
+130,Pistolet paralysant (Foudre)\nCadence: 18  PUIS: 48\nEATQ: 52  EN: 180  Coups: 1\n[R{e9}duction {c9}quilibre] ,EM Faden
+131,Pistolet paralysant (Foudre)\nCadence: 18  PUIS: 56\nEATQ: 60  EN: 180  Coups: 1\n[R{e9}duction {c9}quilibre] ,EM Faden R
+132,Canon {e0} rayon (Foudre)\nCadence: 10  PUIS: 48\nEATQ: 49  EN: 160  Coups: 4\n[R{e9}duction D{e9}f E],Lindwurm
+133,Canon {e0} rayon (Foudre)\nCadence: 10  PUIS: 56\nEATQ: 57  EN: 160  Coups: 4\n[R{e9}duction D{e9}f E],Lindwurm M2
+134,Laser Aird (Laser)\nCadence: 5  PUIS: 104\nEATQ: 106  EN: 300  Coups: 6\nDeux mains,AIRD-E
+135,Laser Aird (Laser)\nCadence: 5  PUIS: 108\nEATQ: 111  EN: 300  Coups: 6\nDeux mains,AIRD-E+
+136,Canon Aird (Laser)\nCadence: 3  PUIS: 108\nEATQ: 115  EN: 450  Coups: 3\nDeux mains,AIRD-C II
+137,Canon Aird (Laser)\nCadence: 3  PUIS: 123\nEATQ: 126  EN: 450  Coups: 3\nDeux mains,AIRD-C V
+138,Arme-bouclier (Foudre)\nCadence: 10  PUIS: 53\nEATQ: 60  EN: 220  Coups: 2,ST2-Swift
+139,Pistolet laser (Laser)\nCadence: 14  PUIS: 70\nEATQ: 75  EN: 180  Coups: 3\n[R{e9}duction D{e9}f E],Schwalbe SW
+140,Canon {e0} rayon (Foudre)\nCadence: 10  PUIS: 70\nEATQ: 70  EN: 160  Coups: 4\n[R{e9}duction D{e9}f E],SC Lindwurm
+141,Laser Aird (Laser)\nCadence: 5  PUIS: 123\nEATQ: 124  EN: 300  Coups: 6\nDeux mains,Sentir A-L
+142,Lame (Laser)\nCadence: 10  PUIS: 43\nEATQ: 43  EN: 230  Coups: 2,S Sife
+143,Pistolet (Laser)\nCadence: 14  PUIS: 43\nEATQ: 43  EN: 190  Coups: 5,Volans
+144,Pistolet (Laser)\nCadence: 14  PUIS: 49\nEATQ: 49  EN: 190  Coups: 5,Volans G
+145,Fusil (Laser)\nCadence: 12  PUIS: 49\nEATQ: 52  EN: 220  Coups: 3\n[R{e9}duction {c9}ther],ARF-R5
+146,Fusil (Laser)\nCadence: 12  PUIS: 54\nEATQ: 67  EN: 220  Coups: 3\n[R{e9}duction {c9}ther],ARF-R7
+147,Gatling (Laser)\nCadence: 16  PUIS: 49\nEATQ: 50  EN: 200  Coups: 7,G Phalanx
+148,Gatling (Laser)\nCadence: 16  PUIS: 54\nEATQ: 59  EN: 200  Coups: 7,G Phalanx II
+149,Fusil S (Laser)\nCadence: 5  PUIS: 54\nEATQ: 70  EN: 380  Coups: 1\n[R{e9}duction D{e9}f E],SR Shaula A
+150,Fusil S (Laser)\nCadence: 5  PUIS: 59\nEATQ: 63  EN: 380  Coups: 1\n[R{e9}duction D{e9}f E],SR Shaula R2
+151,Bazooka g{e9}ant (Laser)\nCadence: 3  PUIS: 59\nEATQ: 66  EN: 450  Coups: 2,Dorade RK-3
+152,Bazooka g{e9}ant (Laser)\nCadence: 3  PUIS: 74\nEATQ: 85  EN: 450  Coups: 2,Dorade RK-5
+153,Lame (Laser)\nCadence: 10  PUIS: 49\nEATQ: 60  EN: 230  Coups: 2,S Sife FX
+154,Pistolet (Laser)\nCadence: 14  PUIS: 74\nEATQ: 78  EN: 190  Coups: 5,Volans SV
+155,Fusil (Laser)\nCadence: 12  PUIS: 74\nEATQ: 82  EN: 220  Coups: 3\n[R{e9}duction {c9}ther]  ,ARF Rastaban
+156,Gatling (Laser)\nCadence: 16  PUIS: 74\nEATQ: 80  EN: 200  Coups: 7,Phalanx XX
+158,{c9}p{e9}es longues (Physique)\nCadence: 10  PUIS: 86\nEATQ: 79  EN: 250  Coups: 2\nDeux mains,Type II - Rafale
+160,{c9}p{e9}es longues (Feu)\nCadence: 10  PUIS: 93\nEATQ: 87  EN: 250  Coups: 2\nDeux mains,Type II - Bourrasque
+163,Paire d'{e9}p{e9}es (Physique)\nCadence: 12  PUIS: 100\nEATQ: 93  EN: 180  Coups: 2\nDeux mains  [R{e9}duction {c9}quilibre],Shiranui
+164,Paire d'{e9}p{e9}es (Feu)\nCadence: 12  PUIS: 109\nEATQ: 97  EN: 180  Coups: 2\nDeux mains  [R{e9}duction D{e9}f P],Quatre Cieux
+166,{c9}p{e9}e d'hast (Physique)\nCadence: 3  PUIS: 96\nEATQ: 87  EN: 410  Coups: 1\nDeux mains,Lune de l'aube
+167,{c9}p{e9}e d'hast (Feu)\nCadence: 3  PUIS: 105\nEATQ: 93  EN: 410  Coups: 1\nDeux mains,Lune brumeuse
+168,{c9}p{e9}e d'hast (Physique)\nCadence: 3  PUIS: 112\nEATQ: 97  EN: 410  Coups: 1\nDeux mains,Nouvelle lune
+169,{c9}p{e9}e d'hast (Feu)\nCadence: 3  PUIS: 126\nEATQ: 102  EN: 410  Coups: 1\nDeux mains,Pleine lune

@@ -1,0 +1,48 @@
+id,context,original,text
+8010:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8010:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8010:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8010:114,Shion,"[Shion]Miyuki, keep watch.<f>","[Shion]Miyuki, tu fais le guet.<f>"
+8010:116,Shion,"[Shion]Canaan, please start the data\nbackup.<f>","[Shion]Canaan, tu t'occupes de transférer\nles données.<f>"
+8010:118,Canaan,[Canaan]I'm already on it.<f>,[Canaan]Je suis déjà dessus.<f>
+8010:120,Canaan,"[Canaan]Don't screw up, now that we've\nmade it this far.<f>","[Canaan]Ne fais pas tout foirer, maintenant\nque nous sommes arrivés jusqu'ici.<f>"
+8010:122,Miyuki,"[Miyuki]I know, I know!<f>","[Miyuki]Oui, je sais !<f>"
+8010:124,Miyuki,[Miyuki]But will this really expose\nVector's crimes?<f>,[Miyuki]Mais est-ce que ça va vraiment\nnous aider à révéler les crimes\nde Vector ?<f>
+8010:126,Shion,"[Shion]Miyuki, do you understand what\nthis U.M.N. really is?<f>","[Shion]Miyuki, est-ce que tu sais ce qu'est\nvraiment l'U.M.N. ?<f>"
+8010:128,Miyuki,"[Miyuki]Uh, it's a wide-area network\nsystem or something, right?<f>","[Miyuki]Euh... C'est une sorte de système\nréseau longue portée, non ?<f>"
+8010:130,Canaan,[Canaan]A wide-area information\nnetwork system with non-local\nconnections.<f>,[Canaan]Un réseau d'informations longue\nportée sans connexion locale.<f>
+8010:132,Canaan,[Canaan]Its characteristics enable warp\ntravel and light speed\ncommunication.<f>,[Canaan]Il permet les voyages dans\nl'espace et les communications\nà la vitesse de la lumière.<f>
+8010:134,Shion,[Shion]An exemplary answer.<f>,[Shion]C'est un exemple.<f>
+8010:136,Shion,[Shion]But do you think that's really\nall there is to it?<f>,[Shion]Mais tu penses vraiment que\nça ne sert qu'à ça ?<f>
+8010:138,Canaan,[Canaan]What do you mean?<f>,[Canaan]Que veux-tu dire ?<f>
+8010:140,Shion,[Shion]A wide-area network that\nconnects our star cluster.<f>,[Shion]Un réseau immense qui connecte\nnos amas stellaires.<f>
+8010:142,Shion,"[Shion]But who built it, and when?<f>",[Shion]Mais qui l'a construit ?\nEt quand ?<f>
+8010:144,Shion,[Shion]Who established the gate jump\ncolumns?<f>,[Shion]Qui a créé les colonnes\nde saut spatial ?<f>
+8010:146,Shion,"[Shion]For that matter, what division of\nVector even handles the base\ntheory development?<f>","[Shion]D'ailleurs, quelle division de Vector\nest capable de développer ces\nthéories de base ?<f>"
+8010:148,Miyuki,"[Miyuki]It's, um...<f>",[Miyuki]C'est... Hum...<f>
+8010:150,Shion,"[Shion]Exactly. No one knows, because no\none established it or built it.<f>",[Shion]Exactement. Aucune.\nParce que personne ne l'a créé\nou ne l'a construit.<f>
+8010:152,Shion,[Shion]It was already there.<f>,[Shion]Il était déjà là.<f>
+8010:154,Shion,[Shion]We just use it as if we invented it.<f>,[Shion]Nous nous sommes contenter\nde l'utiliser.<f>
+8010:156,Canaan,[Canaan]That's nothing more than\nyour own conjecture.<f>,[Canaan]Ce ne sont que des hypothèses.<f>
+8010:158,Canaan,"[Canaan]I'll give you credit for your\nvivid imagination, but you\nhave no proof.<f>","[Canaan]Je dois reconnaître ta\nperspicacité, mais tu n'as\naucune preuve.<f>"
+8010:160,Miyuki,[Miyuki]He's right. Don't you think you're\njumping to conclusions?<f>,[Miyuki]Il a raison. Tu ne penses pas\nque tes conclusions sont un peu\nhâtives ?<f>
+8010:162,Shion,[Shion]I hope so.<f>,[Shion]Je l'espère.<f>
+8010:164,Shion,"[Shion]If I'm wrong, everyone can live in\npeace.<f>","[Shion]Si j'ai tort, tout le monde pourra\nvivre en paix.<f>"
+8010:166,Shion,[Shion]But we need to make sure.<f>,[Shion]Mais nous devons nous en assurer.<f>
+8010:168,Shion,[Shion]We need to know what they intend\nto accomplish with the U.M.N.<f>,[Shion]Nous devons savoir ce qu'ils\nessayent d'accomplir avec l'U.M.N..<f>
+8010:170,Shion,[Shion]What their ultimate goal is.<f>,[Shion]Savoir quelle est la finalité\nde tout ça.<f>
+8010:172,Miyuki,"[Miyuki]Huh? Shion, there's something\nweird.<f>",[Miyuki]Heu... Shion ?\nQuelque chose cloche.<f>
+8010:174,Shion,"[Shion]""Something""? I've told you time and\nagain to make precise reports.<f>","[Shion]""Quelque chose"" ? Je t'ai déjà dit\nmaintes et maintes fois de me faire\ndes rapports précis.<f>"
+8010:176,Miyuki,"[Miyuki]Well, there's a strange\nfluctuation in the particle flow.<f>","[Miyuki]Hé bien, il y a de drôles de\nfluctuations dans le flux de\nparticule.<f>"
+8010:178,Miyuki,[Miyuki]It started about 300 seconds\nago. Looks like a fractal pattern.<f>,[Miyuki]Ca a commencé il y a 300 secondes.\nCa ressemble à un modèle fractal.<f>
+8010:180,Miyuki,[Miyuki]I think someone or something's\ntrying to interfere with us.<f>,[Miyuki]Quelqu'un ou quelque chose\nessaie de nous barrer la route.<f>
+8010:182,Shion,[Shion]Is it a pursuit craft or the cyber\nsurveillance system?<f>,"[Shion]Est-ce un vaisseau de poursuite,\nou le système de surveillance ?<f>"
+8010:184,Canaan,[Canaan]No.<f>,[Canaan]Non.<f>
+8010:186,Canaan,[Canaan]There hasn't been any physical\ncontact from macrophages--<f>,[Canaan]Il n'y a eu aucun contact\navec les macrophages--<f>
+8010:188,Canaan,[Canaan]And there's no sign that our \njamming of the surveillance\nnetwork has been broken.<f>,[Canaan]Et on ne dirait pas que le brouillage\ndu réseau de surveillance ait été\ninterrompu.<f>
+8010:190,Canaan,"[Canaan]It's like someone's watching, no\nstudying us.<f>","[Canaan]C'est comme si quelqu'un nous\nsurveillait... Non, nous étudiait.<f>"
+8010:192,Shion,[Shion]Studying us? Who? Why?<f>,[Shion]Nous étudier ? Qui ? Pourquoi ?<f>
+8010:194,Miyuki,[Miyuki]There's no way for me to tell.<f>,[Miyuki]Impossible à dire.<f>
+8010:196,Shion,[Shion]How's that data coming?<f>,"[Shion]Ces données, ça vient ?<f>"
+8010:198,Canaan,[Canaan]Just a little more.<f>,[Canaan]Encore un peu.<f>
+8010:200,Shion,[Shion]Hurry. It's dangerous to stay here\nmuch longer.<f>,[Shion]Vite. C'est dangereux de rester\nici plus longtemps.<f>

@@ -1,0 +1,123 @@
+id,context,original,text
+2910:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2910:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2910:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2910:112,Colin,[Colin]<l1>A cat took my balloon! Get it back!<w45>,[Colin]<l2>Ce chat m'a pris mon ballon !\nVa me le chercher !<w45>
+2910:113,Colin,[Colin]<l2>The cat took my balloon again!\nGet it back!<w45>,[Colin]<l2>Le chat m'a encore pris mon ballon !\nVa me le chercher !<w45>
+2910:114,Colin,[Colin]<l1>How can we catch that cat?<w45>,[Colin]<l2>Comment peut-on faire pour\nattraper ce chat ?<w45>
+2910:115,Colin,"[Colin]<l2>Even if the cat lets go of the balloon, don't pop it!<w15>\nHold on to it with <○>.<w45>","[Colin]<l3>Si jamais le chat lâche le ballon,\nne le fais pas éclater !<w15>\nTiens-le en maintenant la touche <○>.<w45>"
+2910:116,Colin,"[Colin]<l1>Oh,<w15> <kmy balloon>.<w15> It's so cute.","[Colin]<l1>Oh,<w15> <kmon ballon>.<w15> Il est si mignon."
+2910:117,"extalk.KeyWait, keyword of a <k...> tag",my balloon,mon ballon
+2910:118,Colin,"[Colin]<l4>As long as I have this balloon,\nI can go anywhere.<w15> \nI'm going to stay here for a while.<w15>\nI really like this place.<w45>","[Colin]<l4>Tant que j'ai ce ballon, je peux\naller n'importe où.<w15> Je vais\nrester ici un moment.<w15> J'aime\nbeaucoup cet endroit.<w45>"
+2910:119,Piquet,[Piquet]<l2>This is where we're supposed to meet.<w15>\nWhere is <kLinda>?<w45>,[Piquet]<l2>C'est ici que nous devions nous\nretrouver.<w15> Où est <kLinda>?<w45>
+2910:121,Piquet,"[Piquet]<l3>Oh, I'm meeting my girlfriend here.<w15>\nI don't like her to be alone, especially\nwith what's been happening lately.<w45>","[Piquet]<l3>Oh, j'attends ma copine.<w15> Je n'aime\npas la savoir seule, surtout avec ce\nqu'il s'est passé dernièrement.<w45>"
+2910:122,Piquet,[Piquet]<l2>I heard that a <kspy> breached\nthe facility up ahead.<w45>,[Piquet]<l3>J'ai entendu dire qu'un <kespion>\navait pénétré le bâtiment un peu\nplus loin.<w45>
+2910:123,"extalk.KeyWait, keyword of a <k...> tag",spy,espion
+2910:124,Piquet,[Piquet]<l3>This city is becoming more and\nmore dangerous.<w15> It's making\nme more worried about Linda.<w45>,[Piquet]<l3>Cette ville devient de plus en plus\ndangereuse.<w15> Je suis encore plus\ninquiet pour Linda.<w45>
+2910:125,Piquet,[Piquet]<l2>I heard the spy that breached\nLabyrinthos is a <kwoman>.<w45>,[Piquet]<l2>L'espion qui a pénétré Labyrinthos\nest une <kfemme>.<w45>
+2910:126,"extalk.KeyWait, keyword of a <k...> tag",woman,femme
+2910:127,Piquet,"[Piquet]<l2>I didn't expect that! Hey, wait a minute...<w15>\nmaybe the spy was Linda!<w45>","[Piquet]<l3>Je ne m'y attendais pas ! Hé,\nattends une minute...<w15> c'est\npeut-être Linda l'espion !<w45>"
+2910:128,Linda,[Linda]<l1>Where the hell is Piquet?<w60>,[Linda]<l1>Où a bien pu passer Piquet ?<w60>
+2910:129,Haramiya,[Haramiya]<l2>Harami! Haramiya Ice Cream\nfor sale!<w30>,[Haramiya]<l2>Harami ! Glace Haramiya\nà vendre !<w30>
+2910:130,Haramiya,[Haramiya]<l1>Put the switch back!<w30>,[Haramiya]<l1>Rappuyez sur l'interrupteur !<w30>
+2910:131,Haramiya,[Haramiya]<l1>Open the store!<w30>,[Haramiya]<l1>Ouvrez le magasin !<w30>
+2910:132,Nena,[Nena]<l1>I love <kHaramiya ice cream>!<w45>,[Nena]<l1>J'adore <kles glaces d'Haramiya>!<w45>
+2910:133,"extalk.KeyWait, keyword of a <k...> tag",Haramiya ice cream,les glaces d'Haramiya
+2910:134,Nena,[Nena]<l2>What is it? Do you want to\nask me something?<f>,[Nena]<l2>Qu'y a-t-il ? Vous voulez\nsavoir quelque chose ?<f>
+2910:135,"talk.Sel, choices",Tell me about the switch by Haramiya Ice Cream!\nTell me about Haramiya Ice Cream's regular customers!\nI don't have anything to ask.,Parle-moi du bouton sur le camion d'Haramiya !\nQui d'autre vient acheter les glaces d'Haramiya ?\nNon rien.
+2910:136,Nena,[Nena]<l3>Don't touch that switch!<w15>\nI got yelled at when\nI was playing with it.<w45>,[Nena]<l3>Ne touchez surtout pas à ce bouton !<w15>\nJe me suis fait crier dessus quand\nj'ai joué avec.<w45>
+2910:137,Nena,[Nena]<l4>The ice cream there is\nreally good!<w15> A man\nwith a red hat comes by\na lot!<w45>,[Nena]<l3>Les glaces y sont délicieuses !<w15>\nUn homme avec un chapeau rouge\nen achète souvent !<w45>
+2910:138,Nena,[Nena]<l1>Oh. You're not much fun.<w45>,[Nena]<l1>Oh. Vous n'êtes pas rigolos.<w45>
+2910:139,Nena,"[Nena]<l2>Mr. Haramiya acts tough, but\nhe's really a <ksuper-coward>!<w45>","[Nena]<l2>M. Haramiya joue les durs, mais en\nréalité, il est <ksuper lâche>!<w45>"
+2910:140,"extalk.KeyWait, keyword of a <k...> tag",super-coward,super lâche
+2910:141,Nena,[Nena]<l3>He has it set up so he can\nclose his shop in case any\nbad people come!<w45>,[Nena]<l3>Il a installé ce bouton pour\nfermer sa boutique au cas où des\nméchants viendraient !<w45>
+2910:142,Nena,"[Nena]<l3>Hey,<w15> want me to tell\nyou about the <ksecret passage>\nto the church?<w45>","[Nena]<l3>Hé,<w15> tu veux que je te parle du\n<kpassage secret> pour aller à\nl'église ?<w45>"
+2910:143,"extalk.KeyWait, keyword of a <k...> tag",secret passage,passage secret
+2910:144,Nena,[Nena]<l1>Want to take the secret passage?<f>,[Nena]<l1>Tu veux emprunter le passage secret ?<f>
+2910:145,Nena,[Nena]<l1>Roger!<w15> I'll let you through!<w45>,[Nena]<l1>D'accord !<w15> Je te laisse passer !<w45>
+2910:146,Hartman,"[Hartman]<l4>Dammit, I lost again.<w15> I was\nso sure about the winning\nnumbers on the <kChallenge Coupon>\nthis time around.<w45>","[Hartman]<l3>Fais chier, j'ai encore perdu.<w15>\nPourtant, j'étais sûr de gagner\nà la <kLoterie>cette fois.<w45>"
+2910:147,"extalk.KeyWait, keyword of a <k...> tag",Challenge Coupon,Loterie
+2910:148,Hartman,"[Hartman]<l4>Did you come to buy Challenge\nCoupons?<w15> If only I knew what\nthe numbers were ahead of time,\nI'd be rich.<w45>","[Hartman]<l4>Vous êtes venus acheter un ticket\nde Loterie ?<w15> Si seulement je\npouvais connaître les numéros à\nl'avance, je deviendrais riche.<w45>"
+2910:149,Daniel,[Daniel]<l3>Everyone's just ignoring the current\n<ksituation> and going about as if\neverything's normal!<w45>,[Daniel]<l3>Tout le monde veut ignorer\nla <ksituation>et agirent\ncomme si tout était normal !<w45>
+2910:151,Daniel,[Daniel]<l2>I'll have to protect people like\nthem once the fighting begins.<f>,[Daniel]<l2>Je vais devoir les protéger quand\nles combats commenceront.<f>
+2910:152,"talk.Sel, choices",Does Miltia not have its own military?\nYou can say that again.,Miltia n'a pas sa propre armée ?\nJe ne vous le fais pas dire
+2910:153,Daniel,"[Daniel]<l6>Miltia's military, the former Theocratic\nGovernment military is the main force\nof the U-TIC Organization.<w15> So\nthe Federation's plan to disassemble\nthe Theocratic Government forces\nfailed.<w45>","[Daniel]<l6>L'armée de Miltia, qui est l'ancienne\narmée de la théocratie, est la principale\nforce de l'Organisation U-TIC.<w15> Alors\nle plan de la Fédération consistant à\ndémonter les forces théocratiques du\ngouvernement a échoué.<w45>"
+2910:154,Daniel,[Daniel]<l4>You've got real promise!\nHave you ever considered\nenlisting with the Special\nForces?<w45>,[Daniel]<l3>Vous êtes prometteurs !\nAvez-vous déjà envisagé de vous\nenrôler dans les Forces Spéciales ?<w45>
+2910:155,Daniel,[Daniel]<l3>Seems the door to <kArea 13>\nat the medical facility was\nopened.<w45>,[Daniel]<l2>La porte de la <kZone 13>\na été ouverte.<w45>
+2910:156,"extalk.KeyWait, keyword of a <k...> tag",Area 13,Zone 13
+2910:157,Daniel,[Daniel]<l4>They secured the power sources for\nthe mobile weapon craft which belonged\nto an organization thought to be a\npart of enemy forces.<w45>,[Daniel]<l5>Ils ont protégé les sources\nd'énergie de l'arme mobile qui\nappartenait à une organisation\nconsidérée comme faisant partie\ndes forces ennemies.<w45>
+2910:158,Daniel,[Daniel]<l4>A <klist> of test subjects in the\nexperiments at Labyrinthos?<w15>\nWhy would a civilian like you be\ninterested in that?<w45>,[Daniel]<l4>Une <kliste>des sujets test des\nexpériences ayant eu lieu à\nLabyrinthos ?<w15> Pourquoi un civil\ntel que vous s'y intéresse ?<w45>
+2910:159,"extalk.KeyWait, keyword of a <k...> tag",list,liste
+2910:160,Daniel,"[Daniel]<l4>I guess even if I did tell you, there's\nno way for you to get there...<w15> \nIf you take the central elevator\ndown from the entrance, you'll understand.<w45>","[Daniel]<l4>Même si je vous le disais, vous\nn'aurez aucun moyen d'y aller...<w15>\nSi vous prenez l'ascenseur central\ndepuis l'entrée, vous comprendrez.<w45>"
+2910:161,Deez,[Deez]<l4>The <ksituation> is becoming\ntense.<w15> All that's left now is to\nwait for Commander Margulis's\norders.<w45>,[Deez]<l3>La <ksituation>s'aggrave.<w15> Il ne\nreste plus qu'à attendre les ordres\ndu Commandant Margulis.<w45>
+2910:162,Deez,[Deez]<l3>Hmm? Don't you know anything?<w15>\nThere's a rumor that the Federation\nis going to invade Miltia soon!<w45>,[Deez]<l3>Hmm ? Vous savez quelque chose ?<w15>\nLa rumeur court que la Fédération\nva bientôt envahir Miltia !<w45>
+2910:163,Deez,[Deez]<l3>What's that? Isn't Miltia a member\nof the Federation?<w15> You really\ndon't know anything!<f>,[Deez]<l3>Pardon ? Miltia fait partie de la\nFédération ?<w15> Vous n'y connaissez\nvraiment rien !<f>
+2910:164,"talk.Sel, choices","Well, now that you mention it...\nHow rude!",Maintenant que vous le dites...\nQuelle impolitesse !
+2910:165,Deez,"[Deez]<l6>Miltia has always been a land with\nstrong ties to the Immigrant Fleet.<w15>\nNaturally, U-TIC, which built its\nheadquarters here, also has a large\nnumber of Immigrant Fleet descendants\nas its members.<w45>","[Deez]<l6>Miltia a toujours été fortement liée à\nla Flotte des Immigrants.<w15> Naturellement,\nl'U-TIC, ayant construit son quartier\ngénéral ici, compte également un grand\nnombre de descendants de la Flotte des\nImmigrants.<w45>"
+2910:166,Deez,"[Deez]<l6>I don't know if it's directly related,\nbut high-ranking government officials\nestablished the Mizrahi Cerebral\nSciences Research Center here\nafter the destruction of planet\nMichtam.<w45>","[Deez]<l5>Je ne sais pas si c'est directement lié,\nmais des hauts responsables du gouvernement\nont établi le Centre de Recherche des\nSciences Cérébrales Mizrahi ici après\nla destruction de la planète Michtam.<w45>"
+2910:167,Deez,"[Deez]<l6>We feared vital research resources\nand researchers of the Immigrant\nFleet would be taken by the Federation,\nso we created the U-TIC Organization\nin secret from the heads of the\nFederation.<w45>","[Deez]<l6>Nous craignions que les ressources\nnécessaires aux recherches ainsi\nque les chercheurs de la Flotte des\nImmigrants ne soient réquisitionnés\npar la Fédération, alors nous avons\ncréé l'Organisation U-TIC en secret.<w45>"
+2910:168,Deez,"[Deez]<l6>As the project progressed,\nU-TIC's influence grew stronger.<w15>\nThe government probably isn't\nvery happy that a group of Immigrant\nFleet descendants is running the\nproject.<w45>","[Deez]<l5>Au fur et à mesure que le projet progressait,\nl'influence de l'U-TIC se renforçait.<w15>\nLe gouvernement n'est probablement pas très\ncontent qu'un groupe de descendants de\nla Flotte des Immigrants dirige le projet.<w45>"
+2910:169,Deez,"[Deez]<l4>For the past several months, there have\nbeen numerous incidents of Realians\nwho were calibrated on this planet going\nout of control.<w45>","[Deez]<l4>Depuis plusieurs mois, il y a eu de nombreux\nincidents concernant des Realians devenus\nhors de contrôle qui avaient été calibrés\nsur cette planète.<w45>"
+2910:170,Deez,"[Deez]<l4>Suppressing that is the perfect\nexcuse for them to occupy Professor\nMizrahi's lab, our most valued\ntreasure!<w45>","[Deez]<l4>C'est l'excuse parfaite pour\noccuper le labo du Professeur\nMizrahi, notre trésor le plus\nprécieux !<w45>"
+2910:171,Deez,[Deez]<l5>This planet is an autonomous nation\nmostly comprised of Immigrant Fleet\ndescendants.<w15> Of course the\npeople of Miltia won't look kindly on the\ngovernment's behavior.<w45>,[Deez]<l6>Cette planète est une nation autonome\ncomposée principalement de descendants\nde la Flotte des Immigrants.<w15>\nIl est évident que le peuple de Miltia\nne voit pas d'un bon œil l'attitude\ndu gouvernement.<w45>
+2910:172,Deez,[Deez]<l2>I suppose I shouldn't expect\noutsiders to care.<w45>,[Deez]<l3>J'aurais dû m'en douter que\ndes étrangers n'en auraient\nrien à faire.<w45>
+2910:173,Deez,[Deez]<l3>Was the Realian test subject\n<kconnection experiment>they just\nperformed a failure?<w45>,[Deez]<l2>Est-ce que <kl'expérience de connexion>\ndu sujet test Realian a échoué ?<w45>
+2910:174,"extalk.KeyWait, keyword of a <k...> tag",connection experiment,l'expérience de connexion
+2910:175,Deez,[Deez]<l4>The Federation is trying to\nsteal these experiment results\nthat aren't even complete.\nWhat a joke.<w45>,[Deez]<l4>La Fédération essaie de voler les\nrésultats expérimentaux alors\nqu'ils ne sont même pas complets.\nQuelle blague.<w45>
+2910:176,Deez,[Deez]<l3>I heard the person who tried to infiltrate\nthe <ktest subject management wing>was\ncaptured.<w45>,[Deez]<l3>On m'a dit que la personne qui avait essayé\nd'infiltrer <kl'aile de gestion du sujet test>\navait été capturée.<w45>
+2910:177,"extalk.KeyWait, keyword of a <k...> tag",test subject management wing,l'aile de gestion du sujet test
+2910:178,Deez,[Deez]<l4>The medical facility is currently\nunder a level 3 security alert.<w15>\nI'll have to return there when\nit's my shift.<w45>,[Deez]<l3>Le bâtiment médical est en alerte\nde niveau 3.<w15> Je devrais y retourner\nlorsque ce sera mon quart.<w45>
+2910:179,Deez,[Deez]<l3>I guess I'll have to go in through\nLabyrinthos and pass through\nArea 13.<w45>,[Deez]<l3>Je vais devoir passer par\nLabyrinthos en empruntant\nla zone 13.<w45>
+2910:180,Colin,[Colin]<l1>You did it!<w15> Thank you very much!<w45>,[Colin]<l1>Vous avez réussi !<w15> Merci beaucoup !<w45>
+2910:181,Colin,[Colin]<l3>This balloon is my treasure!<w15>\nThanks for getting it back to me!\nTake this.<w45>,[Colin]<l3>Je tiens énormément à ce ballon !<w15>\nMerci de me l'avoir ramené !\nTiens.<w45>
+2910:182,Colin,[Colin]<l2>No!<w15> I told you not to pop it!<w15>\nYou have to hold onto it with <○>!<w45>,[Colin]<l3>Non !<w15> Je vous avais dit de\nne pas le faire éclater !<w15>\nIl faut le tenir avec <○>!<w45>
+2910:183,Colin,[Colin]<l2>Hey!<w15> Make sure you grab on to it!<w15>\nUse the <○> to hold on to it!<w45>,"[Colin]<l2>Hé !<w15> Faites en sorte de l'attraper !<w15>\nPour ça, il faut utiliser la touche <○> !<w45>"
+2910:184,Colin,[Colin]<l1>Never mind!<15> I'll just get a <knew balloon>!<w45>,[Colin]<l2>Tant pis !<15> Je vais aller me chercher\nun <knouveau ballon>!<w45>
+2910:185,"extalk.KeyWait, keyword of a <k...> tag",new balloon,nouveau ballon
+2910:186,Colin,"[Colin]<l1>But my new one might get taken, too.<w45>",[Colin]<l2>Mais il se pourrait\nqu'on me le reprenne.<w45>
+2910:187,Jr.,[Jr.]<l2>Oops!<w15> We have to\nget the balloon.<w45>,[Jr.]<l2>Oups!<w15> Il faut qu'on\nrécupère le ballon.<w45>
+2910:188,Shion,[Shion]<l2>Hmmm.<w15> We need to\nget the balloon.<w45>,[Shion]<l2>Hmmm.<w15> Nous devons attraper\nle ballon.<w45>
+2910:189,KOS-MOS,[KOS-MOS]<l1>We have something we must do.<w45>,[KOS-MOS]<l2>On devrait pouvoir\nfaire quelque chose.<w45>
+2910:190,Jin,[Jin]<l2>We can't stomp all over a\nchild's feelings.<w45>,[Jin]<l2>Nous ne pouvons pas ignorer\nla détresse d'un enfant.<w45>
+2910:191,MOMO,[MOMO]<l1>We have to get that balloon back!<w45>,[MOMO]<l1>Nous devons reprendre ce ballon !<w45>
+2910:192,chaos,[chaos]<l3>I feel sorry for that child.<w15>\nWe should get his balloon\nback.<w45>,[chaos]<l3>Ce garçon me fait de la peine.<w15>\nNous devrions lui récupérer\nson ballon.<w45>
+2910:193,Ziggy,[Ziggy]<l1>We must retrieve his balloon.<w45>,[Ziggy]<l1>Nous devons récupérer son ballon.<w45>
+2910:194,"extalk.Msg, balloon",Press <○>!<f>,Appuyez sur <○>!<f>
+2910:218,Miltia Waterworks Management Office,[Miltia Waterworks Management Office]Move through the underground passage?<f>,[Bureau de Gestion des Eaux de Miltia]Traverser la voie souterraine ?<f>
+2910:219,Miltia Waterworks Management Office,[Miltia Waterworks Management Office]Water is a precious resource. Try to\nrecycle as much as possible.,[Bureau de Gestion des Eaux de Miltia]L'eau est une ressource précieuse.\nEssayez de la recycler autant que possible.
+2910:220,Miltia Waterworks Management Office,[Miltia Waterworks Management Office]Operate the console?<f>,[Bureau de Gestion des Eaux de Miltia]Activer la console ?<f>
+2910:221,"talk.Sel, choices",Fountain A\nFountain B\nFountain C\nCancel,Fontaine A\nFontaine B\nFontaine C\nAnnuler
+2910:222,Miltia Waterworks Management Office,[Miltia Waterworks Management Office]Fountain operation canceled.,[Bureau de Gestion des Eaux de Miltia]Annulation du fonctionnement de la fontaine.
+2910:223,Miltia Waterworks Management,"[Miltia Waterworks Management]Due to conservation measures, the\nfountain will automatically shut down.","[Bureau de Gestion des Eaux de Miltia]En raison des mesures de restrictions,\nla fontaine s'arrêtera automatiquement."
+2910:224,"talk.Msg, talk window",100G is needed to operate the binoculars.,Il faut payer 100G pour utiliser les jumelles.
+2910:225,"talk.Msg, talk window",Look through the binoculars?\nLeft analog stick: adjusts direction\nRight analog stick: adjusts zoom\n<×> button: cancel <f>,Utiliser les jumelles ?\nAnalogique gauche : direction\nAnalogique droite : zoom\ntouche <×> : annuler <f>
+2910:227,"talk.Msg, talk window",Press the switch?<f>,Appuyer sur le bouton ?<f>
+2910:228,Haramiya,[Haramiya]<l1>Hey! Don't mess with the switch!<w60>,[Haramiya]<l1>Hé ! Ne touchez pas à ce bouton !<w60>
+2910:229,Haramiya,[Haramiya]<l1>Hey! Don't close my shop!<w60>,[Haramiya]<l1>Hé ! Qui a éteint la lumière ?<w60>
+2910:230,Haramiya,[Haramiya]<l1>Phew. Good!<w30>,[Haramiya]<l1>Fiou. Merci !<w30>
+2910:231,Haramiya,[Haramiya]Hey there! What flavor do you want?,[Haramiya]Hé Salut ! Quel parfum voulez-vous ?
+2910:232,Quincy's Select Shop,[Quincy's Select Shop]Thank you for visiting. Would you\nlike to make a purchase today?<f>,[Magasin de Quincy]Merci de nous rendre visite. Voulez-vous\nacheter quelque chose aujourd'hui ?<f>
+2910:233,Quincy's Select Shop,[Quincy's Select Shop]Logging in to the shop...,[Magasin de Quincy]Connexion au magasin...
+2910:234,Quincy's Select Shop,[Quincy's Select Shop]Please come again.,[Magasin de Quincy]A bientôt.
+2910:235,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]Welcome to the Challenge Coupon\nAssociation official shop!\n\nThe 777th Challenge Coupon session\nis currently underway.,[Distributeur Officiel de Tickets de Loterie]Bienvenue au magasin officiel\nde Tickets de Loterie !\n\nLa 777e Loterie est en cours.
+2910:236,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]You may purchase five more tickets.\nEach costs 100G. Buy a ticket?<f>,[Distributeur Officiel de Tickets de Loterie]Vous pouvez encore acheter cinq tickets.\n100G l'unité. Acheter un ticket ?<f>
+2910:237,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]You may purchase four more tickets.\nEach costs 100G. Buy a ticket?<f>,[Distributeur Officiel de Tickets de Loterie]Vous pouvez encore acheter quatre tickets.\n100G l'unité. Acheter un ticket ?<f>
+2910:238,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]You may purchase three more tickets.\nEach costs 100G. Buy a ticket?<f>,[Distributeur Officiel de Tickets de Loterie]Vous pouvez encore acheter trois tickets.\n100G l'unité. Acheter un ticket ?<f>
+2910:239,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]You may purchase two more tickets.\nEach costs 100G. Buy a ticket?<f>,[Distributeur Officiel de Tickets de Loterie]Vous pouvez encore acheter deux tickets.\n100G l'unité. Acheter un ticket ?<f>
+2910:240,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]You may purchase one more ticket.\nEach costs 100G. Buy a ticket?<f>,[Distributeur Officiel de Tickets de Loterie]Vous pouvez encore acheter un ticket.\n100G l'unité. Acheter un ticket ?<f>
+2910:241,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]Tickets are limited to five per customer.\nPlease wait for the winning number\nannouncement day.,[Distributeur Officiel de Tickets de Loterie]Les tickets sont limités à cinq par\npersonne. Veuillez attendre le tirage\ndes numéros gagnants.
+2910:242,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]You lack sufficient funds.,[Distributeur Officiel de Tickets de Loterie]Crédits insuffisants
+2910:243,Challenge Coupon Association Official Shop,"[Challenge Coupon Association Official Shop]Purchase what number?\n*Enter ""00"" to cancel.<f>","[Distributeur Officiel de Tickets de Loterie]Quel numéro voulez-vous ?\n*Entrez ""00"" pour annuler.<f>"
+2910:245,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]Please come again.,[Distributeur Officiel de Tickets de Loterie]A bientôt.
+2910:246,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]You have already purchased that\nnumber. Please try again.,[Distributeur Officiel de Tickets de Loterie]Vous avez déjà acheté ce numéro.\nVeuillez recommencer.
+2910:247,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]Thank you for your purchase.\nPlease come again.,[Distributeur Officiel de Tickets de Loterie]Merci de votre achat.\nA bientôt.
+2910:248,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]Welcome to the Challenge Coupon\nAssociation official shop!,[Distributeur Officiel de Tickets de Loterie]Bienvenue au Distributeur Officiel\nde Tickets de Loterie !
+2910:249,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]The winning numbers for the 777th Challenge\nCoupon drawing have been announced!,[Distributeur Officiel de Tickets de Loterie]Les numéros gagnants du 777e tirage\nde Loterie ont été annoncés !
+2910:250,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]The timing of the next drawing has\nnot been decided yet.,[Distributeur Officiel de Tickets de Loterie]La date du prochain tirage n'a\npas encore été fixée.
+2910:251,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]The winning numbers are:\n1st Prize: 68\n2nd Prize: 37\n3rd Prize: 12,[Distributeur Officiel de Tickets de Loterie]Les numéros gagnants sont :\n1er Prix : 68\n2ème Prix : 37\n3ème Prix : 12
+2910:252,Challenge Coupon Association Official Shop,"[Challenge Coupon Association Official Shop]Congratulations. You've won first prize.\nYour prize is 50,000G.","[Distributeur Officiel de Tickets de Loterie]Félicitations. Vous avez gagné le 1er prix.\nVous avez gagné 50,000G."
+2910:253,Challenge Coupon Association Official Shop,"[Challenge Coupon Association Official Shop]Congratulations. You've won second prize.\nYour prize is 20,000G.","[Distributeur Officiel de Tickets de Loterie]Félicitations. Vous avez gagné le 2ème prix.\nVous avez gagné 20,000G."
+2910:254,Challenge Coupon Association Official Shop,"[Challenge Coupon Association Official Shop]Congratulations. You've won third prize.\nYour prize is 10,000G.","[Distributeur Officiel de Tickets de Loterie]Félicitations. Vous avez gagné le 3ème prix.\nVous avez gagné 10,000G."
+2910:255,Challenge Coupon Association Official Shop,"[Challenge Coupon Association Official Shop]Unfortunately, you do not have\nthe winning numbers.","[Distributeur Officiel de Tickets de Loterie]Malheureusement, vous n'avez\naucun numéro gagnant."
+2910:256,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]Thank you for playing. The timing of the\nnext drawing has not been decided yet.,[Distributeur Officiel de Tickets de Loterie]Merci d'avoir joué.\nLa date du prochain tirage n'a\npas encore été fixée.
+2910:257,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]You've already turned in your tickets.\nThe timing of the next drawing has\nnot been decided yet.,[Distributeur Officiel de Tickets de Loterie]Vous avez déjà rendu vos tickets.\nLa date du prochain tirage n'a\npas encore été fixée.

@@ -1,0 +1,26 @@
+id,context,original,text
+8790:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8790:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8790:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8790:113,Pellegri,"[Pellegri]What are you doing, Margulis?<f>","[Pellegri]Que faites-vous, Margulis ?<f>"
+8790:115,Pellegri,[Pellegri]No orders have been issued to move\nthe fleet.<f>,[Pellegri]Aucun ordre n'a été donné de\ndéplacer la flotte.<f>
+8790:117,Margulis,[Margulis]They have Omega. And now this.<f>,[Margulis]Ils ont Omega. Et maintenant ça.<f>
+8790:119,Pellegri,[Pellegri]That's the unknown entity\ncurrently moving through the\nU.M.N.<f>,[Pellegri]C'est l'entité inconnue qui se\ndéplace à travers l'U.M.N..<f>
+8790:121,Margulis,[Margulis]It's Abel's Ark.<f>,[Margulis]C'est l'Arche d'Abel.<f>
+8790:123,Pellegri,[Pellegri]Abel's Ark? The object that was\nsaid to appear when the Messiah\nwas crucified?<f>,[Pellegri]L'Arche d'Abel ? L'objet qui\nserait apparu lorsque le Messie\nfut crucifié ?<f>
+8790:125,Margulis,[Margulis]Do you see where it's headed?<f>,[Margulis]Sais-tu dans quelle direction\nelle va ?<f>
+8790:127,Pellegri,[Pellegri]It's Michtam.<f>,[Pellegri]Vers Michtam.<f>
+8790:129,Pellegri,[Pellegri]Why is this thing that appeared\nat Old Miltia a year ago heading\nfor Michtam now?<f>,[Pellegri]Pourquoi cette chose apparut à\nl'ancienne Miltia il y a un an se\ndirige-t-elle vers Michtam ?<f>
+8790:131,Margulis,"[Margulis]That, I don't know.<f>","[Margulis]Ca, je ne sais pas.<f>"
+8790:133,Margulis,[Margulis]But the Federation's Salvator faction\nis headed for Michtam as well.<f>,[Margulis]Mais la faction Salvator de la\nFédération se dirige aussi vers\nMichtam.<f>
+8790:135,Margulis,[Margulis]Do you think that's just a coincidence?\nThere's something there on that\nplanet.<f>,[Margulis]Tu crois que ce n'est qu'une\ncoïncidence ? Il y a quelque chose\nde particulier sur cette planète.<f>
+8790:137,Pellegri,[Pellegri]And that's why you're taking the\nfleet?<f>,[Pellegri]Et c'est pour ça que vous prenez\nla flotte ?<f>
+8790:139,Pellegri,[Pellegri]So that planet is more than\njust our birthplace?<f>,[Pellegri]Alors cette planète représente\nplus que notre patrie ?<f>
+8790:141,Margulis,"[Margulis]Zarathustra, the blessed Saint's\nwomb.<f>","[Margulis]Zarathustra, le sein béni du\nSaint.<f>"
+8790:143,Margulis,[Margulis]It is said to be vital for the return to\nLost Jerusalem.<f>,[Margulis]On dit qu'il est vital pour le\nretour de la Jérusalem Perdue.<f>
+8790:147,Margulis,"[Margulis]or Abraxas, was the planet where\nthe worshippers of the Saint\nlanded.<f>","[Margulis]ou Abraxas, était la planète où\nles adorateurs du Saint\ndébarquèrent.<f>"
+8790:149,Margulis,[Margulis]The Y-Data we obtained from the\nFederation also supports it.<f>,[Margulis]Les Données-Y que nous avons\nobtenues de la Fédération en\nattestent.<f>
+8790:151,Pellegri,[Pellegri]You believe...<f>,[Pellegri]Vous croyez que...<f>
+8790:153,Pellegri,[Pellegri]Zarathustra lies on Michtam.<f>,[Pellegri]Zarathustra se trouve sur\nMichtam.<f>
+8790:155,Margulis,"[Margulis]Yes. And if so, we cannot allow them\nto intrude upon that land.<f>","[Margulis]Oui. Si tel est le cas, nous ne\npouvons leur permettre d'empiéter\nsur cette terre.<f>"
+8790:157,Pellegri,[Pellegri]Even if it means disobeying the orders\nof His Eminence?<f>,[Pellegri]Même si cela signifie désobéir\naux ordres de Son Eminence ?<f>

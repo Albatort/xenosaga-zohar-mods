@@ -1,0 +1,43 @@
+id,context,original,text
+8072:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8072:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8072:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8072:113,Sellers,"[Sellers]So, you've finally decided to\ncome listen to me, Dmitri Yuriev.<f>","[Sellers]Vous êtes enfin venu m'écouter,\nDmitri Yuriev.<f>"
+8072:115,Dmitri,"[Dmitri]I see you're as unfriendly as ever,\nSellers.<f>","[Dmitri]Tu es toujours aussi amicale,\nSellers.<f>"
+8072:117,Dmitri,[Dmitri]I don't have much time. Just tell\nme the results.<f>,[Dmitri]Je n'ai pas de temps à perdre.\nDonne-moi seulement les\nrésultats.<f>
+8072:119,Sellers,"[Sellers]You're as bad as Margulis. You\n""commanders"" are so inflexible.<f>","[Sellers]Vous êtes aussi désagréable que\nMargulis. Vous, les commandants,\nêtes tous si rigides.<f>"
+8072:121,Sellers,"[Sellers]Anyway, the start-up experiment\nhas already succeeded. The\nproblem is--<f>","[Sellers]Bref, le début de l'expérience\nest un succès. Le problème\nc'est que...<f>"
+8072:123,Dmitri,[Dmitri]What?<f>,[Dmitri]Quoi ?<f>
+8072:125,Sellers,[Sellers]Look at these values.<f>,[Sellers]Regardez ces valeurs.<f>
+8072:127,Citrine,[Citrine]The pulse from the temporal lobe\nis unstable. Perhaps there's a\nproblem in the link with the pilot.<f>,[Citrine]Les pulsations du lobe temporal\nsont instables. Il y a peut-être\nun problème de liaison avec\nle pilote.<f>
+8072:129,Sellers,[Sellers]This is based on the prototype\nrecovered from the ruins of\nMiltia.<f>,[Sellers]Il est basé sur le prototype\nrécupéré dans les ruines de\nMiltia.<f>
+8072:131,Sellers,[Sellers]It was originally calibrated for\nan Ormus priest. So these\nresults are unsurprising.<f>,[Sellers]Il était normalement calibré\npour un prêtre d'Ormus. Donc ces\nrésultats ne sont pas surprenants.<f>
+8072:133,Sellers,[Sellers]Same as the power supply. It\nwas designed to match the\nOriginal Zohar.<f>,[Sellers]Tout comme la source d'énergie.\nElle a été créée pour fonctionner\navec le Zohar Original.<f>
+8072:135,Sellers,"[Sellers]Currently, we're operating it\nusing the spare emulator unit\nI constructed,<f>","[Sellers]Nous utilisons actuellement\nl'émulateur de rechange que\nj'ai construit,<f>"
+8072:137,Sellers,"[Sellers]but because of it, the output\nis unstable and the link with\nthe pilot is poor.<f>","[Sellers]mais à cause de cela,\nla puissance est instable et\nla liaison avec le pilote n'est\npas bonne.<f>"
+8072:139,Dmitri,[Dmitri]Are you saying it won't run?<f>,[Dmitri]Donc ça ne va pas marcher ?<f>
+8072:141,Sellers,"[Sellers]Exactly the opposite. It\ngenerates too much power,\nand we're unable to stop it.<f>","[Sellers]Tout le contraire. Cela génère\ntrop d'énergie, et nous ne\npouvons pas l'arrêter.<f>"
+8072:143,Sellers,"[Sellers]Federation's technicians are no\nfools, but Ormus is much more\nexperienced in regards to this.<f>","[Sellers]Les techniciens de la Fédération\nne sont pas idiots, mais Ormus\na beaucoup plus d'expérience\ndans ce domaine.<f>"
+8072:145,Sellers,"[Sellers]If we at least had Vector\nparticipating, the outcome might\nhave been a little different.<f>","[Sellers]Si seulement Vector y participait,\nle résultat pourrait être un peu\ndifférent.<f>"
+8072:147,Sellers,[Sellers]Why did you remove them from\nthe project?<f>,[Sellers]Pourquoi les avez-vous retiré\ndu projet ?<f>
+8072:149,Dmitri,[Dmitri]The Lemegeton incident. I'm\nsure you're aware they were\ninvolved in it.<f>,[Dmitri]A cause de l'incident de Lemegeton.\nTu dois être au courant\nqu'ils étaient impliqués.<f>
+8072:151,Dmitri,"[Dmitri]I don't know what he's scheming,\nbut I can't allow him to gain top\nsecret information.<f>","[Dmitri]Je ne sais pas ce qu'il prépare,\nmais je ne peux pas lui permettre\nd'obtenir des informations\nconfidentielles.<f>"
+8072:153,Sellers,[Sellers]What about the alternative\nyou're using in place of\nKOS-MOS?<f>,[Sellers]Qu'en est-il de la solution de\nremplacement pour KOS-MOS ?<f>
+8072:155,Sellers,[Sellers]Have you determined its origin?\nIt may be another Vector plot.<f>,[Sellers]Avez-vous déterminé son origine ?\nC'est peut-être un autre complot\nde Vector.<f>
+8072:157,Dmitri,[Dmitri]I have people working on that now.<f>,[Dmitri]J'ai une équipe qui y travaille.<f>
+8072:159,Dmitri,"[Dmitri]Even if it was, it's still just an\nanti-Gnosis weapon. We'll just\nuse it for our own purpose.<f>","[Dmitri]Même si elle existe, ce n'est\nqu'une arme anti-Gnosis. Nous\nl'utiliserons pour nos projets.<f>"
+8072:161,Dmitri,"[Dmitri]Now, give me an update on the\nMerkabah.<f>","[Dmitri]Maintenant, parle-moi du\nMerkabah.<f>"
+8072:163,Sellers,[Sellers]No visible problems with that\nthing. We've already completed\nthe final calibration.<f>,[Sellers]Aucun problème apparent. Nous\navons déjà effectué les tests\nfinaux<f>
+8072:165,Sellers,[Sellers]Thanks to the Y-Data you\nbrought.<f>,[Sellers]grâce aux Données Y que vous\nnous avez apportées.<f>
+8072:167,Dmitri,[Dmitri]Did I hurt your pride?<f>,[Dmitri]Aurais-je blessé ton amour\npropre ?<f>
+8072:169,Sellers,[Sellers]Take that how you like. But I\nhope you appreciate my work.<f>,[Sellers]Prenez-le comme vous voulez.\nMais j'espère que vous\napprécierez mon travail.<f>
+8072:171,Sellers,[Sellers]I painfully reconstructed it by\nputting the fragments together.<f>,[Sellers]Je l'ai difficilement reconstruit\nen le remontant pièce par pièce.<f>
+8072:173,Sellers,[Sellers]It would almost have been\nfaster to build it from scratch.<f>,[Sellers]Ca aurait été presque plus vite\nde le reconstruire à partir de\nzéro.<f>
+8072:175,Sellers,"[Sellers]Of course, with the core in this\ncondition, I can't guarantee its\nsafety.<f>","[Sellers]Bien sûr, avec le cœur dans cet\nétat, je ne peux rien vous\npromettre.<f>"
+8072:177,Dmitri,[Dmitri]There's not much time left before\nthe demonstration. I trust you'll\nhave it ready by then.<f>,[Dmitri]Il n'y a pas de temps à perdre.\nJ'espère qu'il sera prêt pour\nla démonstration.<f>
+8072:179,Sellers,"[Sellers]Of course. Otherwise, there'd be\nno point of me being here.<f>",[Sellers]Evidemment. Sinon je ne\nserais pas ici.<f>
+8072:181,Sellers,"[Sellers]By the way, have you found an\nopponent?<f>","[Sellers]A propos, avez-vous trouvé\nun adversaire ?<f>"
+8072:183,Sellers,[Sellers]You're going to need something\nimpressive to fight this thing.<f>,[Sellers]Vous allez avoir besoin de\nquelque chose d'impressionnant\npour combattre ça.<f>
+8072:185,Citrine,[Citrine]Don't worry. That's already been\narranged.<f>,[Citrine]Ne t'inquiète pas. C'est déjà\narrangé.<f>
+8072:187,Sellers,[Sellers]Oh?<f>,[Sellers]Oh ?<f>
+8072:189,Dmitri,[Dmitri]It's the perfect opponent to\nsilence the fools that support\nVector.<f>,[Dmitri]C'est l'adversaire parfait pour\nfaire taire les imbéciles qui\nsoutiennent Vector.<f>

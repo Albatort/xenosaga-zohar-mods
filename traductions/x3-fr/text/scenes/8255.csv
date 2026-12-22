@@ -1,0 +1,58 @@
+id,context,original,text
+8255:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8255:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8255:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8255:113,Juli,"[Juli]Shion, have you heard about\nKOS-MOS?<f>","[Juli]Shion, as-tu appris pour\nKOS-MOS ?<f>"
+8255:115,Shion,[Shion]KOS-MOS? No. What's going on?<f>,[Shion]KOS-MOS ? Non.\nQu'est-ce qu'il y a ?<f>
+8255:117,Allen,"[Allen]Committee Member Mizrahi, I'll tell\nher.<f>","[Allen]Madame Mizrahi, je préfère lui\napprendre moi-même.<f>"
+8255:119,Allen,"[Allen]Chief, they've decided to scrap\nKOS-MOS.<f>","[Allen]Chef, ils veulent se débarrasser\nde KOS-MOS.<f>"
+8255:121,Shion,[Shion]Scrap? You can't be serious.<f>,[Shion]S'en débarrasser ?\nCe n'est pas sérieux.<f>
+8255:123,Juli,[Juli]I'm afraid it's true.<f>,"[Juli]Malheureusement, ça l'est.<f>"
+8255:125,Juli,[Juli]They made the decision yesterday.<f>,[Juli]Ils ont pris cette décision hier.<f>
+8255:129,Juli,"[Juli]I understand how you feel, but there's\nno time to get depressed.<f>","[Juli]Je sais ce que tu dois ressentir,\nmais nous n'avons pas le temps de\nnous apitoyer.<f>"
+8255:131,Juli,[Juli]I want you to listen carefully to what\nI'm about to say.<f>,[Juli]Je veux que tu m'écoutes\nattentivement<f>
+8255:133,Juli,[Juli]and then make a decision.<f>,[Juli]et que tu prennes une décision.<f>
+8255:135,Shion,[Shion]Hm?<f>,[Shion]Hein ?<f>
+8255:137,Juli,"[Juli]First, take a look at this.<f>","[Juli]D'abord, regarde ça.<f>"
+8255:139,Shion,[Shion]What is it?<f>,[Shion]Qu'est-ce que c'est ?<f>
+8255:141,Jr.,[Jr.]It's a hypersphere that appeared\nduring a battle with Ormus.<f>,[Jr.]C'est une hypersphère apparut\npendant un combat contre Ormus.<f>
+8255:143,Jr.,[Jr.]The Elsa was swallowed by it.<f>,[Jr.]L'Elsa a été aspirée\nà l'intérieur.<f>
+8255:145,Juli,"[Juli]Right. And now, this hypersphere\nis beginning to shrink.<f>","[Juli]Oui. Et maintenant, cette\nhypersphère se réduit.<f>"
+8255:147,Juli,[Juli]It'll likely continue to shrink to\nPlanck-scale size and then\ndisappear from this dimension.<f>,[Juli]Elle va continuer à rétrécir\njusqu'une longueur de Planck et\ndisparaître de cette dimension.<f>
+8255:149,Shion,[Shion]What will happen to the Elsa?!<f>,[Shion]Que va-t-il arriver à l'Elsa ?<f>
+8255:151,Juli,[Juli]At this rate...<f>,[Juli]A ce rythme...<f>
+8255:153,Juli,[Juli]it will be taken into phase space\nalong with the hypersphere.<f>,[Juli]Il va être pris dans l'espace\nde phase avec l'hypersphère.<f>
+8255:155,Juli,"[Juli]If that happens, it'll be impossible\nfor us to rescue them.<f>","[Juli]Si ça arrive, il nous sera\nimpossible de les secourir.<f>"
+8255:157,Juli,"[Juli]If we don't break through this\nhypersphere, we can't rescue the\nElsa.<f>","[Juli]Si nous ne traversons pas cette\nhypersphère, nous ne pourrons pas\nsauver l'Elsa.<f>"
+8255:159,Jr.,[Jr.]But weapons on the Durandal or\nE.S.s don't even make a dent.<f>,[Jr.]Mais la puissance de feu du\nDurandal ou des E.S. ne lui font\npas une égratignure.<f>
+8255:161,Juli,[Juli]The surface of that hypersphere is\nconnected to imaginary space.<f>,[Juli]La surface de cette hypersphère\nest connecté à l'espace\nimaginaire.<f>
+8255:163,Juli,[Juli]Ordinary attacks are useless against\nit.<f>,[Juli]Les attaques ordinaires ne lui\nfont aucun effet.<f>
+8255:165,Juli,[Juli]Its only weak spot is a part called the\nKlein Point.<f>,[Juli]Son seul point faible est ce\nqu'on appelle :\nLe Point de Klein.<f>
+8255:167,Juli,[Juli]If we can pierce that point with a\nhigh-output weapon<f>,"[Juli]Si nous arrivons à percer ce\npoint avec une arme assez\npuissante,<f>"
+8255:169,Juli,"[Juli]and reverse the space, then perhaps.<f>",[Juli]nous pourrons peut-être renverser\nl'espace.<f>
+8255:171,Jr.,[Jr.]You've gotta be kidding me!\nHow the hell can we do that?<f>,[Jr.]C'est une plaisanterie ?!\nComment pourrions-nous faire\nça ?<f>
+8255:173,Shion,[Shion]Oh! KOS-MOS! KOS-MOS's phase\ntransfer unit!<f>,[Shion]Oh ! KOS-MOS ! L'unité de\ntransfert de phase de KOS-MOS !<f>
+8255:175,Juli,[Juli]Exactly.<f>,[Juli]Exactement.<f>
+8255:177,Juli,[Juli]KOS-MOS's Tertiary Weapons\nSystem may be able to break\nthrough that hypersphere.<f>,[Juli]Le Système d'Armement Tertiaire\nde KOS-MOS pourrait être capable\nde percer cette hypersphère.<f>
+8255:179,Allen,[Allen]But KOS-MOS has been slated\nfor scrap. How are we supposed\nto do this?<f>,[Allen]Mais KOS-MOS va être détruite.\nComment allons-nous faire ?<f>
+8255:181,Allen,"[Allen]Besides, there's no way we'll get\npermission to use the Tertiary\nWeapons System.<f>","[Allen]En plus, on ne nous donnera jamais\nla permission d'utiliser le\nSystème d'Armement Tertiaire.<f>"
+8255:185,Juli,"[Juli]Yes, that's why I've gathered you all\nhere.<f>","[Juli]Oui, c'est pourquoi je vous ai\ntous convoqué ici.<f>"
+8255:187,Juli,[Juli]KOS-MOS is currently awaiting\ndisposal inside the Zohar Project\nfacility.<f>,[Juli]KOS-MOS attend d'être détruite\nà l'intérieur du bâtiment du\nProjet Zohar.<f>
+8255:189,Ziggy,[Ziggy]You're planning to steal KOS-MOS?<f>,[Ziggy]Vous avez l'intention de voler\nKOS-MOS ?<f>
+8255:191,Juli,[Juli]There's no other way to rescue\nthe Elsa.<f>,[Juli]Nous n'avons pas le choix si\nnous voulons secourir l'Elsa.<f>
+8255:193,Juli,"[Juli]I'll guide you during the\ninfiltration,<f>","[Juli]Je vous guiderai pour vous\ninfiltrer,<f>"
+8255:195,Juli,[Juli]but it'll still be dangerous.<f>,[Juli]mais cela reste périlleux.<f>
+8255:197,Juli,[Juli]It'll be up to you to decide.<f>,[Juli]C'est à vous de décider.<f>
+8255:199,Shion,[Shion]All right. I'll do it.<f>,[Shion]Très bien. J'en suis.<f>
+8255:201,Shion,[Shion]I can't just abandon the Elsa's\ncrew.<f>,"[Shion]Je ne peux pas abandonner\nl'équipage de l'Elsa,<f>"
+8255:203,Shion,[Shion]or KOS-MOS.<f>,[Shion]ni KOS-MOS.<f>
+8255:205,Jin,[Jin]Shion!<f>,[Jin]Shion !<f>
+8255:207,Jr.,"[Jr.]Yeah, I guess if we do them a big\nfavor now, we'll be able to make use\nof it later.<f>","[Jr.]Ouais, c'est vrai que si on leur\nrend service, ils nous en devront\nune plus tard.<f>"
+8255:209,Juli,[Juli]Then it's settled.<f>,[Juli]Alors c'est décidé.<f>
+8255:211,Juli,[Juli]We don't know how long the\nhypersphere's shrinking will last. We\nneed to begin immediately.<f>,[Juli]Nous ignorons combien de temps va\ntenir l'hypersphère. Nous devons\ncommencer immédiatement.<f>
+8255:213,Juli,[Juli]We move tonight.<f>,[Juli]Nous partirons ce soir.<f>
+8255:215,Shion,[Shion]Right. Let's get ready and--<f>,[Shion]D'accord. Allons nous préparer\net...<f>
+8255:218,Allen,[Allen]Chief? Are you all right?<f>,[Allen]Chef ? Tout va bien ?<f>
+8255:220,Shion,"[Shion]Yes, I'm fine--<f>","[Shion]Oui, ça va...<f>"
+8255:222,Jin,[Jin]Shion?<f>,[Jin]Shion ?<f>
+8255:226,Allen,[Allen]Chief!<f>,[Allen]Chef !<f>

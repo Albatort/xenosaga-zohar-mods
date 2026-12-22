@@ -1,0 +1,20 @@
+id,context,original,text
+8465:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8465:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8465:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8465:113,Shion,[Shion]Captain! You're all okay!<f>,[Shion]Capitaine !\nTout le monde va bien !<f>
+8465:114,Tony,[Tony]Shion!<f>,[Tony]Shion !<f>
+8465:116,Matthews,"[Matthews]Hey, glad to see you're alive, too.<f>","[Matthews]Hé, content de voir que tu es en\nvie toi aussi.<f>"
+8465:118,Jr.,[Jr.]I knew it'd take more than\nthat to do you guys in.<f>,[Jr.]Je savais bien qu'il en faudrait\nplus pour vous avoir.<f>
+8465:120,Matthews,"[Matthews]Heh, we're not gonna go that easy.<f>","[Matthews]Hé, on ne se laisse pas avoir\naussi facilement.<f>"
+8465:122,Allen,[Allen]Chief! Thank God! I thought I'd\nnever see you again!<f>,[Allen]Chef ! Dieu merci ! Je croyais\nne plus jamais vous revoir !<f>
+8465:124,Shion,"[Shion]Allen! Hey, where's KOS-MOS? Does\nanyone know where she is?<f>","[Shion]Allen ! Hé, Où est KOS-MOS ?\nQuelqu'un sait où elle est ?<f>"
+8465:126,Allen,"[Allen]Chief, a-about KOS-MOS.<f>","[Allen]Chef, à... à propos de KOS-MOS.<f>"
+8465:128,Shion,[Shion]What's wrong?<f>,[Shion]Qu'est-ce qui ne va pas ?<f>
+8465:130,Professor,"[Professor]We recovered the E.S. craft and\nKOS-MOS,<f>","[Professeur]Nous avons récupéré les E.S. et\nKOS-MOS,<f>"
+8465:132,Professor,[Professor]but there was nothing we could do.<f>,[Professeur]mais nous n'avons rien pu faire.<f>
+8465:134,Shion,[Shion]What? What do you mean?<f>,[Shion]Quoi ? Que voulez-vous dire ?<f>
+8465:136,Professor,[Professor]It's best you see for yourself.<f>,[Professeur]Il vaut mieux que tu la vois\npar toi-même.<f>
+8465:138,Professor,"[Professor]Assistant #2, show her the way.<f>","[Professeur]Assistant n°2, montre-lui.<f>"
+8465:140,Allen,"[Allen]Chief, this way.<f>","[Allen]Par ici, Chef.<f>"
+8465:142,Hammer,[Hammer]Shion!<f>,[Hammer]Shion !<f>

@@ -1,0 +1,55 @@
+id,text
+1,Erhalten!
+2,Gestohlen!
+3,Konnte nichts stehlen!
+4,L Langsam
+5,L Gift
+6,L Blend
+7,L Schwer
+8,L Schwach
+9,L Langsam
+10,L Äther PR
+11,L Äther VR
+12,L Gift ÄP
+13,L Widerst. runter
+14,L Müll
+15,L Ladung runter
+16,H Halt
+17,H Gift
+18,H Blend
+19,H Schwer
+20,H Schwach
+21,H Langsam
+22,H Äther PR
+23,H Äther VR
+24,H Gift ÄP
+25,H binden
+26,H verloren
+27,H Turbosperre
+28,Fluch
+29,H Ladung runter
+30,Strahlenschwert
+31,Auraschwert
+32,Donnerschwert
+33,Flammenschwert
+34,Eisschwert
+35,Serum
+36,Geschw. + 25 %
+37,Geschw. + 50 %
+38,Ladung
+39,Fluch
+40,Sicherheit
+41,Bester Verbünd.
+42,ÄP-Autoerholung
+43,Autoreflexion
+44,Auraschleier
+45,Auraschleier
+46,Donnerschleier
+47,Leuchtschleier
+48,Eisschleier
+49,Explosionsschleier
+50,Ätherschild
+51,Ätherspeer
+52,Verteidiger
+53,Angreifer
+54,V-Feld

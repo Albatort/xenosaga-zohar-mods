@@ -1,0 +1,9 @@
+id,context,original,text
+sc5070:4,【A.M.W.S. Elevator Lock Release Switch】,[【A.M.W.S. Elevator Lock Release Switch】]Release the elevator's lock bar?,[【A.M.W.S.-Fahrstuhlöffnungsschalter】]Den Sperrbalken des Fahrstuhls entfernen?
+sc5070:5,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc5070:6,【A.M.W.S. Elevator Lock Release Switch】,[【A.M.W.S. Elevator Lock Release Switch】]You released all the elevator lock bars.,[【A.M.W.S.-Fahrstuhlöffnungsschalter】]Alle Fahrstuhlsperrbalken wurden entfernt.
+sc5070:7,talk.smsg,"When activating the A.M.W.S. elevator, please remove the lock bars.\nNote: The lock bars will return to their default positions after a set period of time.",Vor Aktivierung des A.M.W.S.-Fahrstuhls müssen die Sperrbalken entfernt werden.\nHinweis: Die Sperrbalken kehren nach gewisser Zeit in ihre Ausgangsposition zurück.
+sc5070:8,【A.M.W.S. Elevator Operation Switch】,[【A.M.W.S. Elevator Operation Switch】]Start the A.M.W.S. elevator?,[【A.M.W.S.-Fahrstuhlbedienschalter】]Den A.M.W.S.-Fahrstuhl starten?
+sc5070:9,【A.M.W.S. Elevator Operation Switch】,"[【A.M.W.S. Elevator Operation Switch】]This A.M.W.S. elevator does not have sufficient power. To proceed, activate the power switch located on the lower levels.\n...\n...\n...\n(If we use this elevator, it looks like we can keep going a little further in the E.S.)","[【A.M.W.S.-Fahrstuhlbedienschalter】]Dieser A.M.W.S.-Fahrstuhl verfügt nicht über genug Energie. Um fortzufahren muss der Energieschalter auf den unteren Ebenen aktiviert werden.\n...\n...\n...\n(Wenn wir diesen Fahrstuhl benutzen, kommen wir mit den E.S.s wohl etwas weiter.)"
+sc5070:10,talk.msgDtl,Use the elevator?,Den Fahrstuhl benutzen?
+sc5070:11,talk.smsg,This door is locked while the A.M.W.S. elevator is in operation.,"Diese Tür ist versperrt, solange der A.M.W.S.-Fahrstuhl in Betrieb ist."

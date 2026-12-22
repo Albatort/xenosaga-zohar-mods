@@ -1,0 +1,10 @@
+id,context,original,text
+8173:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8173:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8173:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8173:113,Shion,"[Shion]Wait, this is a VX-7000!<f>","[Shion]Attends, mais c'est\nun VX-7000 !<f>"
+8173:115,Allen,"[Allen]It's because of the Gnosis terrorism.\nSince we don't know when or where\nthey'll attack,<f>","[Allen]C'est à cause de la terreur Gnosis.\nComme on ne sait pas quand et où\nils vont attaquer,<f>"
+8173:117,Allen,[Allen]the top brass is leaving nothing to\nchance.<f>,[Allen]les hauts-gradés ne veulent rien\nlaisser au hasard.<f>
+8173:119,Shion,"[Shion]I see. Vector's participating, too,\nso I guess it's only natural.<f>",[Shion]Je vois. C'est logique que Vector\ny participe.<f>
+8173:121,Allen,[Allen]Does it bring back memories?<f>,[Allen]Ca te rappelle des souvenirs ?<f>
+8173:123,Shion,"[Shion]Well, yeah.<f>",[Shion]Oui.<f>

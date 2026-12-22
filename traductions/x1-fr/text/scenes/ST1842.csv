@@ -1,0 +1,49 @@
+id,context,original,text
+ST1842$Mapunits:13,ST1842$Mapunits.Evt,Residential Area,Zone Résidentielle
+ST1842:125,ST1842.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1842:93,ST1842.<init>,Cancelled destination input.,Annulation de la destination.
+ST1842:102,ST1842.<init>,"Hey, no loitering around here!","Hé, pas de fouineur par ici !"
+ST1842:90,ST1842.<init>,A whole lot of people are evacuating from the Foundation.,Un grand nombre de personnes évacuent la Fondation.
+ST1842:114,ST1842.<init>,Make sure you don't get in the way!,Veillez à ne pas rester dans le passage !
+ST1842:107,ST1842.<init>,It's a terrible situation down there right now! There are lots of injured people too. Please hurry and call the medical team!,La situation est terrible en bas ! Beaucoup de gens sont blessés. Dépêchez-vous d'appeler l'équipe médical !
+ST1842:115,ST1842.<init>,"Man, why did this happen to us?! What did we ever do to the Gnosis?!",Pourquoi ça nous arrive ?! Qu'est-ce qu'on a bien pu faire aux Gnosis ?!
+ST1842:104,Axle,"Huh? Oh, Little Captain.","Heu ? Oh, Petit Capitaine."
+ST1842:109,Axle,Leave the safety of the Durandal to us!!,Nous nous chargeons de la sécurité du Durandal !!
+ST1842:105,Axle,I intend to stand here everyday from now on and nip criminals in the bud.,"Dorénavant, je resterai ici tous les jours pour coincer les criminels avant qu'il ne fasse des méfaits."
+ST1842:142,Axle,What?! WE look like criminals?!,Quoi ?! NOUS avons l'air de criminels ?!
+ST1842:144,Axle,"You gotta be kidding me! I may not look like a security guard, but I'm fighting crime night and day!!","Vous me faites marcher ! Je n'ai peut-être pas l'air d'un agent de sécurité, mais je combats le crime nuit et jour !!"
+ST1842:110,Riggs,Little Captain? Is something big gonna happen on the Durandal?,Petit Capitaine ? Quelque chose d'important s'est passé sur le Durandal ?
+ST1842:140,Riggs,"Well, when I say big, I mean something that I can still handle.","En fait, quand je dis important, je veux dire quelque chose dont je peux me charger."
+ST1842:143,Riggs,Yo! Don't do anything too flashy and scratch up the Durandal!,Yo ! Ne faites rien de trop tape-à-l'oeil et ne raclez pas les fonds de tiroir du Durandal !
+ST1842:108,ST1842.<init>,"It's great that there's more life to the ship ever since the people from the Foundation came here, but there seem to be more weirdos now too.","C'est super qu'il y ait plus de vie dans ce vaisseau depuis que les gens de la Fondation sont là, mais il y a aussi plus de gens bizarres."
+ST1842:113,ST1842.<init>,Ma'am! You should go back to the Residential Area. You're family's probably worried about you.,Madame ! Vous devriez retourner dans la Zone Résidentielle. Vos proches se font certainement du souci pour vous.
+ST1842:112,ST1842.<init>,Little Master! Please do something about this old lady!,"Petit Maitre ! S'il vous plaît, faites quelque chose pour cette vieille dame !"
+ST1842:106,ST1842.<init>,"I told her that she can't sell things here, but she won't listen to me!!","Je lui ai dit qu'elle ne pouvait pas vendre de choses ici, mais elle ne m'écoute pas !!"
+ST1842:116,ST1842.<init>,"Man, why is she trying to sell stuff when she has nothing to sell?",Mais pourquoi essaie-t-elle de vendre des trucs si elle n'a rien à vendre ?
+ST1842:84,McLane,"'lo!! It's great that we organized a security unit on this ship, but nothing big happens!","C'est géant que nous ayons organisé une unité de garde sur ce vaisseau, mais il ne s'y passe rien d'intéressant !"
+ST1842:92,McLane,"But when an incident does happen, it's too big of an incident for us to handle!!","Mais lorsqu'un incident arrive, c'est toujours quelque chose de trop difficile à gérer !!"
+ST1842:103,McLane,Hmm? What? An incident?!,Hum ? Quoi ? Un incident ?!
+ST1842:137,McLane,There's a lost old lady? Maybe you should leave those kinds of incidents to the crew members here.,Il y a une vieille dame perdue ? Vous devriez peut-être laisser faire les membres d'équipage pour ce genre d'incident.
+ST1842:111,ST1842.<init>,Little Master! I've recently come across some shady looking people claiming to be a security staff!,Petit Maître ! J'ai récemment croisé des gens louches qui prétendaient faire partie de l'équipe de sécurité !
+ST1842:138,ST1842.<init>,"They're actually being pretty helpful, but there's something scary about them!","Ils sont plutôt serviables, mais ils ont quelque chose d'effrayant !"
+ST1842:122,ST1842.<init>,Oh! Did the security staff do anything to you?,Oh ! Les agents de sécurité ont-ils fait quelque chose pour vous ?
+ST1842:141,ST1842.<init>,What? They delivered something you lost?,Quoi ? Ils vous ont rendu quelque chose que vous aviez perdu ?
+ST1842:117,ST1842.<init>,Maybe they are good people after all.,Ce sont peut-être des gens biens après tout.
+ST1842:123,ST1842.<init>,"Oh, why am I here?","Oh, pourquoi suis-je ici ?"
+ST1842:120,ST1842.<init>,"Normally, I'd be at the cafe at the Foundation, enjoying a cup of afternoon tea...","Normalement, je devrais être au café de la Fondation, en train d'apprécier une bonne tasse de thé..."
+ST1842:139,ST1842.<init>,Waah!! I wanna go back to the Foundation!!,Ouinn !! Je veux retourner sur la Fondation !!
+ST1842:101,ST1842.<init>,"Hey! Little guy, come over here...","Hé ! Petit gars, viens par ici..."
+ST1842:118,ST1842.<init>,"No, not woof. Meow, right?! Meow!","Non, pas ouaf. Miaou, c'est ça ?! Miaou !"
+ST1842:121,ST1842.<init>,Oh my! Are you all feeling faint from seeing my irresistible body?,Oh mais ! Est-ce que vous avez tous un faible pour mon corps irresistible ou quoi ?
+ST1842:83,ST1842.<init>,'Residential Area Station','Station de la Zone Résidentielle'
+ST1842:91,ST1842.KickEvent,"Bridge
+Hangar
+Park
+Isolation Area
+Dock
+Cancel","Pont
+Hangar
+Parc
+Zone de Confinement
+Quai
+Annuler"

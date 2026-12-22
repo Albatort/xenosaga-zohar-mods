@@ -1,0 +1,28 @@
+id,context,original,text
+E2_RAV06:0,bat.namePut,$zoom13;Medeia (Pierce/L Poison),$zoom13;Médée (Perforant/Poison L)
+E2_RAV06:1,bat.namePut,$zoom13;Ismene (Beam),$zoom13;Ismène (Rayon)
+E2_RAV06:2,bat.namePut,$zoom13;Antigone (Beam),$zoom13;Antigone (Rayon)
+E2_RAV06:3,bat.namePut,$zoom13;Iphigeneia,$zoom13;Iphigénie
+E2_RAV06:4,bat.msgPut,$col7AF9FB;$zoom15;Anti-attribute voltage at maximum!,$col7AF9FB;$zoom15;Voltage anti-caractéristiques au maximum !
+E2_RAV06:5,bat.namePut,$zoom13;Clytemnestra (Pierce/Fire/L Slow),$zoom13;Clytemnestre (Perforant/Fzu/Lenteur L)
+E2_RAV06:6,bat.namePut,$zoom13;Hekabe (Fire),$zoom13;Hekabe (Feu)
+E2_RAV06:7,bat.namePut,$zoom13;Muscle Break (L Heavy),$zoom13;Déchirure musculaire (Masse L)
+E2_RAV06:8,bat.namePut,$zoom13;Break Spirit (L Ether PD),$zoom13;Rupture psychique(Ether PD L)
+E2_RAV06:9,bat.namePut,$zoom13;Hyams P88R (Pierce),$zoom13;Hyams P88R (Perforant)
+E2_RAV06:10,bat.namePut,$zoom13;Flash Grenade (L Blind),$zoom13;Grenade flash (Aveuglement L)
+E2_RAV06:11,bat.namePut,$zoom13;Double Tap (Pierce),$zoom13;Double frappe(Perforant)
+E2_RAV06:12,bat.namePut,$zoom13;Full Magazine Shot (Pierce),$zoom13;Vider le chargeur (Perforant)
+E2_RAV06:13,bat.namePut,$zoom13;Operation A,$zoom13;Opération A
+E2_RAV06:14,bat.namePut,$zoom13;Retreat (Fire),$zoom13;Retraite (Feu)
+E2_RAV06:15,bat.namePut,$zoom13;Medica,$zoom13;Médic
+E2_RAV06:16,bat.namePut,$zoom13;Cover Shot (Pierce),$zoom13;Tir de couverture (Perforant)
+E2_RAV06:17,bat.namePut,$zoom13;Quick Shot (Pierce),$zoom13;Tir rapide (Perforant)
+E2_RAV06:18,bat.namePut,$zoom13;Adjust Reticle,$zoom13;Ajustement réticule
+E2_RAV06:19,bat.msgPut,$col7AF9FB;$zoom15;Adjusting gun aim and strength.,$col7AF9FB;$zoom15;Ajuster visée et dégâts de l'arme.
+E2_RAV06:20,bat.namePut,$zoom13;Sniper (Pierce/H Bind),$zoom13;Sniper (Perforant/Immobilisation H)
+E2_RAV06:21,bat.namePut,$zoom13;Weak Point - Visibility (Slash/Thunder/L Blind),$zoom13;Point faible - Visibilité (Tranchant/Foudre/Aveuglement L)
+E2_RAV06:22,bat.namePut,$zoom13;Weak Point - Immobile (Pierce/Thunder),$zoom13;Point faible - Immobile (Perforant/Foudre)
+E2_RAV06:23,bat.namePut,$zoom13;Jackal (Pierce/Thunder),$zoom13;Chacal (Perforant/Foudre)
+E2_RAV06:24,bat.msgPut,$zoom15;$col7AF9FB;Increased laser output.,$zoom15;$col7AF9FB;Laser à rendement accru.
+E2_RAV06:25,bat.namePut,$zoom13;Penetrating Laser (Beam),$zoom13;Laser perforant (Rayon)
+E2_RAV06:26,bat.namePut,$zoom13;Head Hunt (Strike/Beam),$zoom13;Chasse tête (Impact/Rayon)

@@ -1,0 +1,6 @@
+id,context,original,text
+ST2480:122,ST2480.<init>,There's a button. Press it?,Il y a un bouton. Appuyer dessus ?
+ST2480:121,ST2480.<init>,It's locked.,C'est fermé.
+ST2480:123,ST2480.yesno,"Yes
+No","Oui
+Non"

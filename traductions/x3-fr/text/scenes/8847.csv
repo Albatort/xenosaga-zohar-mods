@@ -1,0 +1,21 @@
+id,context,original,text
+8847:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8847:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8847:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8847:113,Shelley,[Shelley]Little Master!<f>,[Shelley]Petit Maître !<f>
+8847:115,Jr.,[Jr.]Shelley! You're okay.<f>,[Jr.]Shelley ! Tu vas bien.<f>
+8847:117,Shelley,"[Shelley]Yes, I'm fine. But Mary--<f>","[Shelley]Oui, ça va. Mais Mary...<f>"
+8847:119,Jr.,[Jr.]What about Mary?<f>,[Jr.]Qu'est-il arrivé à Mary ?<f>
+8847:121,Shelley,"[Shelley]I think she's being held on this\nfloor,<f>","[Shelley]Je pense qu'elle est enfermée à\ncet étage,<f>"
+8847:123,Shelley,[Shelley]but she's hurt.<f>,[Shelley]mais elle est blessée.<f>
+8847:125,Jr.,[Jr.]What?!<f>,[Jr.]Quoi ?<f>
+8847:127,Canaan,[Canaan]I'm sorry. I failed to stop them.<f>,[Canaan]Je suis désolé. Je n'ai pas\nréussi à les arrêter.<f>
+8847:129,Jr.,"[Jr.]No, none of this is your fault. I'm\nresponsible for all of this.<f>","[Jr.]Non, ce n'est pas de ta faute.\nC'est moi qui suis responsable\nde tout ça.<f>"
+8847:131,Jr.,[Jr.]I'll rescue Mary.\nYou can count on it.\nGo ahead and escape!<f>,"[Jr.]Je vais secourir Mary.\nVous pouvez compter sur moi.\nAllez-y, fuyez !<f>"
+8847:133,Shelley,[Shelley]But--<f>,[Shelley]Mais...<f>
+8847:135,Jr.,[Jr.]That's an order!<f>,[Jr.]C'est un ordre !<f>
+8847:137,Jr.,[Jr.]The Elsa's in the dock.<f>,[Jr.]L'Elsa est à quai.<f>
+8847:139,Jr.,"[Jr.]Canaan, escape and take\nher there.<f>","[Jr.]Canaan, emmène-la là-bas.<f>"
+8847:141,Canaan,[Canaan]Understood.<f>,[Canaan]Entendu.<f>
+8847:143,Shelley,"[Shelley]Little Master, please take care of Mary.<f>","[Shelley]Petit Maître, prenez bien soin\nde Mary.<f>"
+8847:145,Jr.,[Jr.]You bet I will. Leave it to me.<f>,[Jr.]Compte sur moi. Je vais m'en\noccuper.<f>

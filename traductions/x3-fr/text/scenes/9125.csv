@@ -1,0 +1,59 @@
+id,context,original,text
+9125:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9125:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9125:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9125:114,Jin,[Jin]What is that?<f>,[Jin]Qu'est-ce que c'est ?<f>
+9125:116,Jr.,[Jr.]What the hell is that?!<f>,[Jr.]C'est quoi ça ?<f>
+9125:118,Shion,[Shion]That thing...that's Zarathustra?<f>,[Shion]Cette chose...\nc'est Zarathustra ?<f>
+9125:120,Wilhelm,"[Wilhelm]Shion, your will is even stronger\nthan I expected. You are truly\nworthy of being the Maiden.<f>","[Wilhelm]Shion, ton esprit est plus puissant\nque ce à quoi je m'attendais. Tu\nes vraiment digne d'être la Vierge.<f>"
+9125:122,Wilhelm,"[Wilhelm]Now, I will make use of that\npower.<f>","[Wilhelm]Maintenant, je vais utiliser ce\npouvoir.<f>"
+9125:124,Kevin,"[Kevin]Please, wait. Shion is still--<f>","[Kevin]S'il te plaît, attends. Shion est\nencore...<f>"
+9125:126,Wilhelm,"[Wilhelm]I told you to stand down, Kevin.\nKOS-MOS failed, and you lost\nT-elos, as well.<f>","[Wilhelm]Je t'ai dit d'arrêter, Kevin.\nKOS-MOS a échoué, et tu as perdu\nT-elos aussi.<f>"
+9125:128,Wilhelm,[Wilhelm]Even the Maiden with the\nKey has left you.<f>,[Wilhelm]Même la Vierge avec la Clé t'a\nquitté.<f>
+9125:130,Wilhelm,[Wilhelm]Acknowledge the truth. You\nwere unable to fulfill your role.<f>,[Wilhelm]Accepte la vérité. Tu n'as pas\nété en mesure d'accomplir ta\ntâche.<f>
+9125:133,Ziggy,[Ziggy]You're Wilhelm? What is Vector's\nCEO doing here?<f>,[Ziggy]Vous êtes Wilhelm ? Que fait le\nPDG de Vector ici ?<f>
+9125:135,Wilhelm,"[Wilhelm]That is one of the phrases that\ndefines me. However, words give\npeople many forms.<f>","[Wilhelm]C'est une façon de me définir.\nCependant, les mots peuvent\ndonner plusieurs formes aux gens.<f>"
+9125:137,Wilhelm,"[Wilhelm]Vector's CEO, head of Hyams,\nOrmus Patriarch, the Federation\nExecutive Committee Director...<f>","[Wilhelm]PDG de Vector, chef de Hyams,\nPatriarche d'Ormus, Directeur du\nComité Exécutif de la Fédération...<f>"
+9125:139,Wilhelm,[Wilhelm]All of those are nothing more\nthan phrases that define me.<f>,[Wilhelm]Ce ne sont rien de plus que des\nmots qui me définissent.<f>
+9125:141,Wilhelm,"[Wilhelm]They each define me,\nyet none of them are me.<f>","[Wilhelm]Ils me définissent tous, mais\naucun n'est moi.<f>"
+9125:143,Wilhelm,"[Wilhelm]So far, the only one who can\ndefine me is you, Yeshua.<f>","[Wilhelm]Pour l'instant, le seul qui puisse\nme définir, c'est toi, Yeshua.<f>"
+9125:146,Wilhelm,"[Wilhelm]Now, Shion. I'd like to\nstart Zarathustra with the Key\nyou hold.<f>","[Wilhelm]Maintenant, Shion. J'aimerais\ndémarrer Zarathustra avec la Clé\nque tu détiens.<f>"
+9125:148,Shion,[Shion]I have no intention of doing that!<f>,[Shion]Je n'ai pas l'intention de faire\nça !<f>
+9125:150,Wilhelm,[Wilhelm]I expected you to say that. You\nfoolishly chose your death over\nrestoring your time with Kevin.<f>,[Wilhelm]Je m'attendais à ce que tu dises\nça. Tu as bêtement choisi la mort\nplutôt que de rattraper le temps\nperdu avec Kevin.<f>
+9125:152,Wilhelm,"[Wilhelm]The preciousness of limited life,\nthe beauty of death. You're\nintoxicated by that narcissism.<f>","[Wilhelm]La valeur de la vie, la beauté de\nla mort. Tu es intoxiquée par ce\nnarcissisme.<f>"
+9125:154,Wilhelm,[Wilhelm]It's such an incredibly human\nchoice.<f>,[Wilhelm]C'est un choix incroyablement\nhumain.<f>
+9125:156,Wilhelm,"[Wilhelm]But unfortunately, your\nlife doesn't matter to me\nat this point.<f>","[Wilhelm]Mais malheureusement, ta vie ne\ncompte pas pour moi.<f>"
+9125:158,Wilhelm,"[Wilhelm]All I need is your power as the\nMaiden, the Key, and Mary.<f>","[Wilhelm]Tout ce dont j'ai besoin, c'est de\nton pouvoir de Vierge, de la Clé,\net de Marie.<f>"
+9125:160,Wilhelm,[Wilhelm]Are you perhaps bewildered?<f>,[Wilhelm]Tu es peut-être étonnée ?<f>
+9125:162,Wilhelm,[Wilhelm]Zarathustra is one of the\nsystems created by people in\nancient times.<f>,[Wilhelm]Zarathustra a été l'un des\nsystèmes créé par un peuple\nantique.<f>
+9125:164,Wilhelm,[Wilhelm]It was used to ascend to the\nrealm of God.<f>,[Wilhelm]Il servait à s'élever au royaume\nde Dieu.<f>
+9125:166,Wilhelm,"[Wilhelm]It was orchestrated by Mary\nand its power source was you,\nright, Yeshua?<f>","[Wilhelm]Tout fut orchestré par Marie et\nsa source d'énergie c'était toi,\nn'est-ce pas, Yeshua ?<f>"
+9125:168,Wilhelm,[Wilhelm]But it didn't turn out the way\nthey expected. God did not\npermit mankind's actions.<f>,[Wilhelm]Mais ça ne s'est pas passé comme\nprévu. Dieu n'a pas toléré ces\nactions humaines.<f>
+9125:170,Wilhelm,"[Wilhelm]So, in order to prevent the\ndestruction of the universe, I\nbestowed upon it a certain role.<f>","[Wilhelm]Donc, pour éviter la destruction\nde l'univers, je lui ai confié\nun certain rôle.<f>"
+9125:172,Wilhelm,"[Wilhelm]That's right, Yeshua, the\ndestruction you will bring.<f>","[Wilhelm]Oui, Yeshua, c'est la destruction\nque tu vas occasionner.<f>"
+9125:174,Shion,[Shion]chaos? Who are you?<f>,[Shion]chaos ? Qui es-tu ?<f>
+9125:176,Wilhelm,[Wilhelm]Everything that makes up this\nuniverse is connected by the\ncollective subconscious.<f>,[Wilhelm]Tout ce qui compose cet univers\nest connecté par le subconscient\ncollectif.<f>
+9125:178,Wilhelm,"[Wilhelm]""Redoing"" everything from\nnothing by acting upon that\ncollective subconscious,<f>","[Wilhelm]""Tout refaire"" à partir de rien\nen agissant sur ce subconscient\ncollectif,<f>"
+9125:180,Wilhelm,[Wilhelm]and sending everything into the\nflow of imaginary time.<f>,[Wilhelm]et en envoyant tout dans le flux\ndu temps imaginaire.<f>
+9125:182,Wilhelm,"[Wilhelm]This is the role I gave to the\neternal circle, Zarathustra.<f>","[Wilhelm]Voici le rôle que j'ai donné au\ncercle éternel, Zarathustra.<f>"
+9125:184,Wilhelm,[Wilhelm]U-DO is God himself.<f>,[Wilhelm]U-DO est Dieu.<f>
+9125:186,Wilhelm,"[Wilhelm]The ""two Abels"" exist as U-DO's\nobservational terminals for this\nlower domain.<f>","[Wilhelm]Les ""deux Abel"" sont des\nobservateurs créés par U-DO pour\nce royaume inférieur.<f>"
+9125:188,Wilhelm,"[Wilhelm]In order to assure the\ncontinuation of our world,\nwe must seal them away.<f>","[Wilhelm]Pour assurer la continuité de\nnotre monde, nous devons les\nenfermer.<f>"
+9125:190,Wilhelm,"[Wilhelm]We will cover the eyes of God,\nremove His influence from this\nworld,<f>","[Wilhelm]Nous allons couvrir les yeux de\nDieu, enlever son influence de\nce monde,<f>"
+9125:192,Wilhelm,[Wilhelm]and affect the recurrence of\nwills through Zarathustra.<f>,[Wilhelm]et affecter la récurrence des\nesprits à travers Zarathustra.<f>
+9125:194,Wilhelm,[Wilhelm]And that is precisely the reason\nwhy I exist.<f>,[Wilhelm]Et c'est précisément la raison\nde mon existence.<f>
+9125:196,Wilhelm,"[Wilhelm]Shion, you are the Maiden. When\nyou use your Key,<f>","[Wilhelm]Shion, tu es la Vierge. Lorsque\ntu utiliseras ta Clé,<f>"
+9125:198,Wilhelm,[Wilhelm]Mary can lead the wills from\nthroughout the entire universe to\nZarathustra.<f>,[Wilhelm]Marie pourra conduire les esprits\nde tout l'univers à Zarathustra.<f>
+9125:200,Shion,[Shion]You're wasting your time. I have\nno intention of activating a\nsystem like this!<f>,[Shion]Vous perdez votre temps. Je n'ai\npas l'intention d'activer un tel\nsystème !<f>
+9125:202,Shion,"[Shion]Besides, mankind doesn't want that.\nWe're all fighting to live this\nmoment!<f>","[Shion]En plus, l'humanité ne veut pas\nde ça. Nous nous battons tous\npour vivre ce moment !<f>"
+9125:204,Wilhelm,[Wilhelm]Are you sure? Large numbers of\nwills have already gathered here\non their own.<f>,[Wilhelm]En es-tu sûre ? Un grand nombre\nd'esprits se sont déjà rassemblés\nici par eux-même.<f>
+9125:206,Wilhelm,[Wilhelm]They all reject the world as\nit is now and wish for days\nlong past.<f>,[Wilhelm]Ils rejettent tous le monde tel\nqu'il est aujourd'hui et ce\ndepuis longtemps.<f>
+9125:208,Shion,[Shion]That can't be. There's no way\neveryone will reject the universe.<f>,[Shion]Ce n'est pas possible. Tout le\nmonde ne reniera pas l'univers.<f>
+9125:210,Jin,[Jin]The Gnosis!<f>,[Jin]Les Gnosis !<f>
+9125:212,Wilhelm,[Wilhelm]Yes. Gnosis are the form of\npeople who have rejected\nothers and the world.<f>,[Wilhelm]Oui. Les Gnosis sont la forme\nqu'ont pris les gens qui ont\nrenié les autres et l'univers.<f>
+9125:214,Wilhelm,"[Wilhelm]They seek salvation. Faced\nwith being overcome with\nloneliness and fading away,<f>","[Wilhelm]Ils cherchent le salut.\nConfrontés à la solitude et\nà la disparition,<f>"
+9125:216,Wilhelm,[Wilhelm]they choose instead to return\neverything to the beginning.<f>,[Wilhelm]ils choisissent plutôt de tout\nramener au commencement.<f>
+9125:218,Wilhelm,"[Wilhelm]Mary and I shall give them\nwhat they seek, the eternal\nrecurrence!<f>","[Wilhelm]Marie et moi leur donnerons ce\nqu'ils cherchent, la récurrence\néternelle !<f>"
+9125:220,Wilhelm,"[Wilhelm]Are you ready to help, now?<f>","[Wilhelm]Es-tu prête à les aider,\nmaintenant ?<f>"
+9125:222,Shion,[Shion]You must be joking. No! I'll never\ndo what you say!<f>,[Shion]Vous plaisantez ? Non ! Je ne\nferais jamais ce que vous dites !<f>
+9125:224,Wilhelm,"[Wilhelm]I see. That's too bad, for I am\nnot as kind as Kevin.<f>","[Wilhelm]Je vois. C'est dommage, car\nje ne suis pas aussi gentil\nque Kevin.<f>"

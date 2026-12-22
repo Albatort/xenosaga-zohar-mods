@@ -1,0 +1,43 @@
+id,context,original,text
+E2_EXB06:0,bat.msgPut,$zoom15;$colc0c0c0;Big Waaaaaaaave!,$zoom15;$colc0c0c0;Große Weeelleeee!
+E2_EXB06:1,bat.msgPut,$zoom15;$colc0c0c0;Seems unhappy.,$zoom15;$colc0c0c0;Scheint unglücklich zu sein.
+E2_EXB06:2,bat.namePut,$zoom13;Knuckle Crush (Strike),$zoom13;Knöchelstoß (Schlag)
+E2_EXB06:3,bat.namePut,$zoom13;Air Riding (Strike/L Stun),$zoom13;Luftreiten (Schlag/L Betäubung)
+E2_EXB06:4,bat.msgPut,$zoom15;$colc0c0c0;Deion starts to sniff around!,$zoom15;$colc0c0c0;Deion beginnt herumzuschnüffeln!
+E2_EXB06:5,bat.msgPut,$zoom15;$colc0c0c0;Charging towards the smell!,$zoom15;$colc0c0c0;Geht auf den Geruch zu!
+E2_EXB06:6,bat.namePut,$zoom13;Tail Slash (Slash),$zoom13;Schweifschlag (Hieb)
+E2_EXB06:7,bat.namePut,$zoom13;Heave (Strike),$zoom13;Heben (Schlag)
+E2_EXB06:8,bat.namePut,$zoom13;Seed Bomb (Aura),$zoom13;Keimbombe (Aura)
+E2_EXB06:9,bat.namePut,$zoom13;Quick,$zoom13;Schnell
+E2_EXB06:10,bat.namePut,$zoom13;Down Force (L Heavy),$zoom13;Kraft Runter (L Schwer)
+E2_EXB06:11,bat.namePut,$zoom13;Down Ether (L Ether PD),$zoom13;Äther Runter (L Äther PR)
+E2_EXB06:12,bat.namePut,$zoom13;Down P Def (L Weak),$zoom13;Pabw Runter (L Schwach)
+E2_EXB06:13,bat.namePut,$zoom13;Down E Def (L Ether DD),$zoom13;Äabw Runter (L Ether VR)
+E2_EXB06:15,bat.msgPut,$zoom15;$colc0c0c0;Broke the Sanchin stance!,$zoom15;$colc0c0c0;Sanchin-Haltung durchbrochen!
+E2_EXB06:16,bat.namePut,$zoom13;Low Right Roundhouse Kick (Strike),$zoom13;Niedriger rechter Rundtritt (Schlag)
+E2_EXB06:17,bat.namePut,$zoom13;Revised Rakshasa 27F (Strike),$zoom13;Veränderte Rakshasa 27F (Schlag)
+E2_EXB06:18,bat.namePut,$zoom13;Sanchin Stance,$zoom13;Sanchin-Haltung
+E2_EXB06:19,bat.msgPut,$zoom15;$colc0c0c0;Sanchin stance! Taking a counterattack stance.,$zoom15;$colc0c0c0;Sanchin-Haltung! Nehme Gegenangriffhaltung ein.
+E2_EXB06:20,bat.namePut,$zoom13;Battle Focus,$zoom13;Kampfkonzentration
+E2_EXB06:21,bat.namePut,$zoom13;Whispering Rain (Thunder/L Blind),$zoom13;Flüsternder Regen (Blitz/L Blend)
+E2_EXB06:22,bat.namePut,$zoom13;Boost 1,$zoom13;Turbo 1
+E2_EXB06:23,bat.namePut,$zoom13;Miracle Star,$zoom13;Wunderstern
+E2_EXB06:24,bat.namePut,$zoom13;Curse,$zoom13;Fluch
+E2_EXB06:25,bat.msgPut,$zoom15;$colc0c0c0;...sm...a...gh...asu,$zoom15;$colc0c0c0; ...rie...ei ... Ge...ru
+E2_EXB06:26,bat.msgPut,$zoom15;$colc0c0c0;...el...l...I...,$zoom15;$colc0c0c0; ...rie...ch...e... 
+E2_EXB06:27,bat.msgPut,$zoom15;$colc0c0c0;...Roy...sm...l,$zoom15;$colc0c0c0; ... Roy ... rie ... ch
+E2_EXB06:28,bat.msgPut,$zoom15;$colc0c0c0;Smell...Roy...\n$col7AF9FB;Break block disappeared!,$zoom15;$colc0c0c0;Rieche ... Roy ...\n$col7AF9FB;Bruchblock verschwunden!
+E2_EXB06:29,bat.msgPut,$zoom15;$colc0c0c0;My...consciousness...is gone...\n$col7AF9FB;Dullea Soul turns into a complete Gnosis!,$zoom15;$colc0c0c0;Mein ... Bewusstsein ... schwindet ...\n$col7AF9FB;Dulleaseele wird zu einem vollständigen Gnosis!
+E2_EXB06:30,bat.msgPut,$zoom15;$colc0c0c0;Sky Blue: 1\nYellow: 3●,$zoom15;$colc0c0c0;Himmelblau: 1\nGelb: 3●
+E2_EXB06:31,bat.msgPut,$zoom15;$colc0c0c0;Blue: 5\nRed: 7●,$zoom15;$colc0c0c0;Blau: 5\nRot: 7●
+E2_EXB06:32,bat.msgPut,$zoom15;$colc0c0c0;Orange: -2\nGray: -4●,$zoom15;$colc0c0c0;Orange: -2\nGrau: -4●
+E2_EXB06:33,bat.msgPut,$zoom15;$colc0c0c0;Purple: -6\nGreen: -8●,$zoom15;$colc0c0c0;Lila: -6\nGrün: -8●
+E2_EXB06:34,bat.msgPut,$zoom15;$colc0c0c0;Must...say...before...I...$colc0c0c0;,$zoom15;$colc0c0c0;Ich ... muss ... sagen ... bevor ... ich ...$colc0c0c0;
+E2_EXB06:35,bat.namePut,$zoom13;Big Jab (Pierce),$zoom13;Großer Stich (Stich)
+E2_EXB06:36,bat.namePut,$zoom13;Flesh Searing Gale (Slash),$zoom13;Fleisch verdörrender Anfall (Hieb)
+E2_EXB06:37,bat.namePut,$zoom13;No Talking (Slash/H Poison EP),$zoom13;Nicht sprechen (Hieb/H Gift ÄP)
+E2_EXB06:38,bat.namePut,$zoom13;Madness,$zoom13;Wahnsinn
+E2_EXB06:39,bat.msgPut,$zoom15;$col7AF9FB;Methane gas fills the room!$colc0c0c0;,$zoom15;$col7AF9FB;Der Raum füllt sich mit Methangas!$colc0c0c0;
+E2_EXB06:40,bat.namePut,$zoom13;Bone Crushing Gale (Slash),$zoom13;Knochenzerschmetternder Anfall (Hieb)
+E2_EXB06:41,bat.namePut,$zoom13;Ignite (Fire),$zoom13;Entzünden (Feuer)
+E2_EXB06:42,bat.namePut,$zoom13;Decaying Gas (L Poison),$zoom15;$col7AF9FB;Offensichtlich sind Mikumaris Parameter zu einem \nSpezialangriffsmodus übergegangen.●$colc0c0c0;

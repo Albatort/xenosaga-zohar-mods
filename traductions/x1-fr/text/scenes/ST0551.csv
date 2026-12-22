@@ -1,0 +1,14 @@
+id,context,original,text
+ST0551:43,speaker's name,/[label(Warning)],/[label(Avertissement)]
+ST0551:67,Warning,Operating slide deck. Workers within its moving range should retreat to a safe area immediately.,Passerelle en mouvement. Les ouvriers se trouvant à proximité de la passerelle sont priés de se mettre en sécurité immédiatement.
+ST0551:73,ST0551.<init>,There is a slide deck switch.,Il y a un bouton de commande de la passerelle.
+ST0551:60,ST0551.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"
+ST0551:51,ST0551.<init>,Discovered Segment Address No. 8.,Vous avez découvert l'Adresse Fragmentaire No. 8.
+ST0551:62,ST0551.<init>,It is marked as Segment Address No. 8.,Il est inscrit Adresse Fragmentaire No. 8.
+ST0551:71,ST0551.<init>,"Segment Address No. 8, decoding complete.","Adresse Fragmentaire No. 8, décodage effectué."
+ST0551:72,Warning,The slide deck is currently locked and cannot be operated.,La passerelle est verrouillée et ne peut être déplacée.
+ST0551:61,Warning,"In order to operate the slide deck, you will need a /[color(0x329bbe)]Disarm Key/[color(0x808080)].","Pour déplacer la passerelle, vous aurez besoin d'une /[color(0x329bbe)]Disarm Key/[color(0x808080)]."
+ST0551:70,Warning,Releasing the slide deck lock.,Déverrouillage de la passerelle.
+ST0551:68,ST0551.KickEvent,"Press
+Don't press","Appuyer
+Ne pas appuyer"

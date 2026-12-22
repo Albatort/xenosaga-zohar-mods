@@ -1,0 +1,22 @@
+id,context,original,text
+ST2051:65,ST2051.<init>,"All the rooms have been opened up for the townspeople, so please feel free to get some rest!","Toutes les chambres sont ouvertes aux habitants de la ville, alors n'hésitez pas à vous y reposer !"
+ST2051:73,ST2051.<init>,"My father isn't here anymore, but I intend to continue running this hotel, even on my own.","Mon père n'est plus ici, mais j'ai l'intention de continuer à faire tourner cet hôtel, même si je dois le faire toute seule."
+ST2051:66,ST2051.<init>,"And someday, I'm going to tell my children that my mother and father were wonderful people!","Et un jour, je dirai à mes enfants que ma mère et mon père étaient des gens merveilleux !"
+ST2051:78,ST2051.<init>,Please make yourselves at home.,Faites comme chez vous.
+ST2051:79,ST2051.<init>,Really? Then please come again.,Vraiment ? Alors revenez quand vous voulez.
+ST2051:76,ST2051.<init>,"Oh, welcome! Can I help you with something?","Oh, bienvenue ! Puis-je faire quelque chose pour vous ?"
+ST2051:91,ST2051.<init>,Welcome!,Bienvenue !
+ST2051:77,ST2051.<init>,Please come again.,Au plaisir de vous revoir.
+ST2051:68,ST2051.<init>,Can I help you with something?,Puis-je vous aider ?
+ST2051:75,ST2051.<init>,"Oh, welcome!","Oh, bienvenue !"
+ST2051:72,ST2051.<init>,Just look at that girl. She's running this hotel all on her own.,Regardez cette fille. Elle fait tourner cet hôtel toute seule.
+ST2051:70,ST2051.<init>,"I bet deep down inside she's so sad and wants to cry, but she's not letting things get to her.","Je parie qu'au fond d'elle, elle est très triste et voudrait pleurer, mais elle ne se laisse pas envahir par ses émotions."
+ST2051:90,ST2051.<init>,We could all learn from her.,Nous devons tous prendre exemple sur elle.
+ST2051:82,ST2051.<init>,She's really amazing.,Elle est vraiment incroyable.
+ST2051:81,ST2051.<init>,"She just lost her father, but she says she's going to run the hotel to help everyone!","Elle vient de perdre son père, mais elle dit vouloir ouvrir l'hôtel pour aider tout le monde !"
+ST2051:89,ST2051.<init>,We adults have to be as strong as the children!,Nous les adultes nous devons d'être aussi fort que les enfants !
+ST2051:71,ST2051.<init>,"If you guys are just wandering around, why don't you make yourselves useful and fix a door or something!","Si vous trainez juste dans le coin, pourquoi ne pas vous rendre utile et aller réparer une porte ou quelque chose !"
+ST2051:69,ST2051.<init>,HP & EP restored!!,HP & EP récupérés !!
+ST2051:80,ST2051.Talk_npc2,"Rest
+Don't rest","Se reposer
+Ne pas se reposer"

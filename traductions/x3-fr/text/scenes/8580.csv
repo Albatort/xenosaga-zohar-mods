@@ -1,0 +1,23 @@
+id,context,original,text
+8580:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8580:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8580:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8580:113,Shion,[Shion]Yes?<f>,[Shion]Oui ?<f>
+8580:115,Allen,"[Allen]It's me, Allen. Sorry, have you\ngot a minute?<f>","[Allen]C'est moi, Allen. Désolé,\nvous avez une minute ?<f>"
+8580:117,Shion,[Shion]Sure. What is it?<f>,[Shion]Bien sûr. Qu'y a-t-il ?<f>
+8580:119,Allen,[Allen]Thanks. Whoa!<f>,[Allen]Merci. Whoa !<f>
+8580:121,Shion,[Shion]What is it? Hurry up. I'm going to\ncatch cold.<f>,[Shion]Qu'est-ce qu'il y a ? Vite.\nJe vais attraper froid.<f>
+8580:123,Allen,"[Allen]Ah, um, yeah. I mean, um, uh...<f>","[Allen]Ah... euh... ouais.  En fait,\neuh... euh...<f>"
+8580:125,Allen,[Allen]th-the Professor--<f>,[Allen]l... le Professeur...<f>
+8580:127,Shion,[Shion]What about the Professor?<f>,[Shion]Quoi le Professeur ?<f>
+8580:129,Allen,"[Allen]Uh, rebooting KOS-MOS isn't\nworking,<f>","[Allen]Euh... le redémarrage de KOS-MOS\nne marche pas,<f>"
+8580:131,Allen,[Allen]and he says he wants your\nopinion.<f>,[Allen]et il a dit qu'il voulait avoir\nvotre avis.<f>
+8580:133,Shion,"[Shion]I see. Okay, I'll be right--<f>","[Shion]Je vois. Ok, j'arriv...<f>"
+8580:135,Shion,[Shion]What?!<f>,[Shion]Quoi ?<f>
+8580:137,Allen,[Allen]Chief!<f>,[Allen]Chef !<f>
+8580:139,Allen,"[Allen]Chief, are you all right?! Chief!<f>","[Allen]Chef, tout va bien ? Chef !<f>"
+8580:141,Allen,[Allen]Augh!<f>,[Allen]Augh !<f>
+8580:143,Shion,[Shion]Where's the explosion?<f>,[Shion]D'où provient l'explosion ?<f>
+8580:145,Allen,[Allen]In KOS-MOS's maintenance room.<f>,[Allen]De la salle de maintenance de\nKOS-MOS.<f>
+8580:147,Shion,[Shion]What are you doing? Hurry up!<f>,[Shion]Que fais-tu ? Dépêche-toi !<f>
+8580:149,Allen,"[Allen]W-wait, up, Chief!<f>","[Allen]A... attendez, Chef !<f>"

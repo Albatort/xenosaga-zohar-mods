@@ -1,0 +1,36 @@
+id,context,original,text
+1420:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1420:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1420:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1420:112,Panache,[Panache]<l3>What's my dream?<w15>\nWhat else?<w15> I want to\nmake a <klegendary sword>!<w45>,[Panache]<l4>Quel est mon rêve ?<w15>\nQuoi encore ?<w15>\nJe veux créer une\n<képée légendaire>!<w45>
+1420:113,"extalk.KeyWait, keyword of a <k...> tag",legendary sword,épée légendaire
+1420:114,Panache,[Panache]<l4>Captain Matthews promised to\nchange my appearance to look\nlike Bunnie if I make the legendary\nsword!<w45>,[Panache]<l3>Le Capitaine Matthews a promis\nde me changer en Bunnie si\nje créais l'épée légendaire !<w45>
+1420:115,Panache,[Panache]<l2>I've finally learned the method\nto make the <klegendary sword>!<w45>,[Panache]<l2>J'ai finalement appris le procédé\npour créer l'<képée légendaire>!<w45>
+1420:116,Panache,[Panache]<l2>Are you interested in how\nto make the sword?<f>,[Panache]<l2>Voulez-vous savoir comment\nfabriquer l'épée ?<f>
+1420:117,Panache,[Panache]<l2>Really?<w15> Then allow\nme to tell you.<w45>,[Panache]<l2>Vraiment ?<w15> Laissez-moi\nvous expliquer.<w45>
+1420:118,Panache,[Panache]<l3>The ultimate sword is the VB-Dawn.<w15>\nYou'll need Prayer Beads and\nVB-Crimson to create it!<w45>,[Panache]<l3>L'épée ultime est la VB-Dawn.<w15>\nVous aurez besoin de Chapelet\net de la VB-Crimson pour la créer !<w45>
+1420:119,Panache,[Panache]<l4>Please bring Prayer Beads and\nVB-Crimson to me!<w15> I'll forge\nthe ultimate sword with all of my\nheart!<w45> But be careful!<w15> ,[Panache]<l4>Apportez-moi les Chapelet et\nla VB-Crimson !<w15> Je forgerai\nl'épée ultime de tout mon cœur !<w45>\nMais faites attention !<w15> 
+1420:120,Panache,"[Panache]<l6>I can't work with the VB-Crimson while\nyou have it equipped, and if you have\nmore than two in your possession,\nI won't know what to do, so make sure\nyou unequip and carry only one\nVB-Crimson before talking to me!<w45>","[Panache]<l7>Je ne pourrai pas travailler la\nVB-Crimson si vous en êtes équipé. Et\nsi vous en avez plus d'une en votre\npossession, je ne saurai pas quoi\nfaire. Alors assurez-vous de ne pas\nl'équiper et de n'en transporter\nqu'une seule avant de me parler !<w45>"
+1420:121,Panache,"[Panache]<l4>As for the Prayer Beads, it was\na relatively famous jewel on\nMiltia, but it's hard to get hold\nof now.<w45>","[Panache]<l4>Quant aux Chapelet, c'étaient\ndes bijoux relativement célèbres sur\nMiltia, mais il est difficile de\ns'en procurer maintenant.<w45>"
+1420:122,Panache,[Panache]<l2>Oh.<w15> And I was thinking\nI could be of help.<w45>,[Panache]<l2>Oh.<w15> Je pensais que\nje pourrais être utile.<w45>
+1420:123,Panache,"[Panache]<l3>Prayer Beads and VB-Crimson.<w15>\nIf you get <kboth of them>, I can\nmake the legendary sword!<w45>","[Panache]<l3>Des Chapelet et la VB-Crimson.<w15>\nSi vous obtenez <kles deux>, je\npourrais faire l'épée légendaire !<w45>"
+1420:124,"extalk.KeyWait, keyword of a <k...> tag",both of them,les deux
+1420:125,Panache,[Panache]<l2>What is it?<w15> Have you\ngotten everything ready?<f>,[Panache]<l2>Qu'y a-t-il ?<w15>\nVous avez tout ce qu'il faut ?<f>
+1420:126,"talk.Sel, choices",I want to ask about the VB-Crimson.\nI want to ask about the Prayer Beads.\nI have them both.\nGive me a little more time to get ready.,J'aimerais des précisions sur la VB-Crimson.\nJ'aimerais des précisions sur les Chapelet.\nJ'ai les deux.\nJ'ai besoin de plus de temps pour tout rassembler.
+1420:127,Panache,"[Panache]<l4>I can't work with the VB-Crimson\nwhile you have it equipped, so\nmake sure you unequip it\nbefore bringing it to me!<w45>","[Panache]<l4>Je ne pourrai pas travailler la\nVB-Crimson si vous en êtes équipée,\nalors assurez-vous de la déséquiper\navant de me l'apporter !<w45>"
+1420:128,Panache,"[Panache]<l4>Prayer Beads were relatively\nfamous jewels on Miltia, but they\nare hard to get hold of now.<w15>\nIf you can go to Miltia...<w45>","[Panache]<l4>Les Chapelet étaient des bijoux\nrelativement célèbres sur Miltia, mais il\nest difficile de s'en procurer maintenant.<w15>\nSi vous pouviez vous rendre sur Miltia...<w45>"
+1420:129,Panache,[Panache]<l3>Oh!<w15> You really brought\nthe materials!<w15> I'll make it\nright away.<w45>,[Panache]<l3>Oh !<w15> Vous les avez vraiment\napportés !<w15> Je vous la fabrique\ntout de suite.<w45>
+1420:130,Panache,[Panache]<l2>It's done!<w15> I present\nyou my greatest work!<w45>,[Panache]<l2>C'est fini !<w15>\nVoici ma plus grande œuvre !<w45>
+1420:131,Panache,"[Panache]<l3>Oh and I got these from\nthe Prayer Beads, so I'll\ngive you that, too.<w45>","[Panache]<l3>Oh et j'ai obtenu ça des Prayer\nBeads, alors je vous le donne\naussi.<w45>"
+1420:132,Panache,[Panache]<l5>It's not good to tell lies!<w15> Please\nbring me both one VB-Crimson and\nPrayer Beads. Are you sure you\nhave ONLY ONE VB-Crimson and\nit is not equipped?<w45>,[Panache]<l4>Ce n'est pas bien de raconter des mensonges !<w15>\nIl me faut une VB-Crimson et les Chapelet.\nEtes-vous sûr d'avoir UNE SEULE VB-Crimson et\nqu'elle n'est pas équipée ?<w45>
+1420:133,Panache,[Panache]<l2>Just le me know when you\nget both of them.<w45>,[Panache]<l2>Prévenez-moi quand vous\naurez les deux.<w45>
+1420:134,Panache,[Panache]<l2>There's no need to thank me.<w15>\nI only did this <kfor myself>!<w45>,[Panache]<l3>Inutile de me remercier.<w15>\nJe n'ai fait ça que dans\n<kmon intérêt>!<w45>
+1420:135,"extalk.KeyWait, keyword of a <k...> tag",for myself,mon intérêt
+1420:136,Panache,"[Panache]<l2>Now, I can get a Bunnie body\nfrom Captain Matthews!<w45>","[Panache]<l2>Maintenant, le Capitaine Matthews va\ndevoir me transformer en Bunnie !<w45>"
+1420:137,Panache,[Panache]<l2>Huh?<w15> Have you\n<kforgotten> me?<w45>,[Panache]<l2>Hein ?<w15> Vous m'avez\n<koublié>?<w45>
+1420:138,"extalk.KeyWait, keyword of a <k...> tag",forgotten,oublié
+1420:139,Panache,[Panache]<l3>I got a Bunnie body from\nCaptain Matthews just like\nhe promised!<w45>,[Panache]<l3>Le Capitaine Matthews m'a\ntransformé en Bunnie comme\nil me l'avait promis !<w45>
+1420:140,Tony,[Tony]<l1>Is the <kCaptain> ok?<w45>,[Tony]<l1>Le <kCapitaine> va bien ?<w45>
+1420:141,"extalk.KeyWait, keyword of a <k...> tag",Captain,Capitaine
+1420:142,Tony,[Tony]<l4>He has trauma from the time\nhe was in the military.<w15> He\ngets really emotional when he\nhears the name U-TIC.<w45>,[Tony]<l4>Il est traumatisé du temps où\nil était dans l'armée.<w15> Il est\nvite perturbé dès qu'il entend\nle nom U-TIC.<w45>
+1420:154,Warning,[Warning]Females are restricted from this cabin.,[Alerte]Les femmes sont interdites dans cette cabine.

@@ -1,0 +1,9 @@
+id,context,original,text
+1080:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1080:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1080:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1080:112,"talk.Msg, talk window",Move?<f>,Se téléporter ?<f>
+1080:125,"talk.Msg, talk window",Press the switch?<f>,Appuyer sur le bouton ?<f>
+1080:126,Shion,"[Shion]We made it to Sector 5, Main Server\nRoom. I wonder how much information\nis processed here.<f>","[Shion]Nous voilà au Secteur 5, Salle du Serveur Principal.\nJe me demande combien d'informations peuvent\ntransiter par ici.<f>"
+1080:127,Shion,[Shion]But this is only the local server for Miltia\nspace. What exactly is the U.M.N. that's\nlaid out throughout the star cluster?<f>,[Shion]Et il s'agit uniquement du serveur de la Seconde\nMiltia. A quoi peut bien servir l'U.M.N. en parcourant\nl'univers ?<f>
+1080:128,Shion,"[Shion]Oh, the current mission objective is to\nacquire the top secret data. Let's\naccess it through that terminal.","[Shion]Oh, notre objectif est de récupérer les données\nultra-confidentielles. Accédons à ce terminal\npour y parvenir."

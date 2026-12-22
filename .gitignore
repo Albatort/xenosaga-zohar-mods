@@ -1,0 +1,45 @@
+# Données de jeu et patchs fournis : jamais dans git
+/iso/
+/patches/
+/work/
+/extract/
+*.iso
+*.chd
+*.cso
+*.zso
+*.xdelta
+*.zpk
+
+# Programmes et dépôt tiers, à réinstaller
+/bin/
+/vendor/
+
+# Générés : mods construits et archives à diffuser
+/mods/
+/dist/
+
+# Fichiers du jeu copiés ou réécrits entiers dans les mods (images et données du disque
+# européen, tutoriels de combat de Noug, index et fin de partie de x3) : régénérés par
+# x2_images.py, x3_index.py, x3_mondes.py et x3_images.py ; les tutoriels de x1 se
+# recopient depuis l'ISO patchée de Noug (iso/fr/x1-fr.iso)
+/traductions/*/files/
+# sauf ce que nous écrivons nous-mêmes (barre d'index du terminal de x1, x1_pages.py)
+!/traductions/x1-fr/files/
+/traductions/x1-fr/files/*
+!/traductions/x1-fr/files/data/
+/traductions/x1-fr/files/data/*
+!/traductions/x1-fr/files/data/umn/
+
+# Python
+__pycache__/
+*.pyc
+
+# Système et éditeurs
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Réglages locaux de Claude Code
+.claude/settings.local.json

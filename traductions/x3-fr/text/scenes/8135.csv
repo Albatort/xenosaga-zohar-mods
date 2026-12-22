@@ -1,0 +1,10 @@
+id,context,original,text
+8135:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8135:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8135:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8135:113,Togashi,"[Togashi]Stay calm, just stay calm. It just looks\ntough, there's nothing to it.<f>","[Togashi]Reste calme, tout va bien.\nCa s'annonce difficile,\nmais y a pas de lézard.<f>"
+8135:115,Togashi,"[Togashi]All right, KOS-MOS. Full power.<f>","[Togashi]Bon, KOS-MOS.\nPuissance Maximale.<f>"
+8135:117,Togashi,[Togashi]Show no mercy and send it home\npacking.<f>,"[Togashi]Pas de pitié,\non le renvoie à la casse.<f>"
+8135:119,KOS-MOS,[KOS-MOS]Acknowledged.<f>,[KOS-MOS]Bien reçu.<f>
+8135:121,KOS-MOS,"[KOS-MOS]I will respond with assault mode,\nreferencing past combat data.<f>","[KOS-MOS]J'engage le mode assaut,\nen me référant aux données\ndes combats passés.<f>"
+8135:123,KOS-MOS,[KOS-MOS]Estimating forty seconds to enemy\ncontact. Maximum output.<f>,[KOS-MOS]Quarante secondes avant contact.\nPuissance maximale.<f>

@@ -1,0 +1,5 @@
+id,context,original,text
+2010:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2010:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2010:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2010:125,Dumping Elevator,[Dumping Elevator]Press the switch?<f>,[Ascenseur de la décharge]Appuyer sur le bouton ?<f>

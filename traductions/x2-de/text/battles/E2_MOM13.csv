@@ -1,0 +1,15 @@
+id,context,original,text
+E2_MOM13:0,bat.msgPut,$col7AF9FB;$zoom15;I loathe your beauty.,$col7AF9FB;$zoom15;Ich verabscheue deine Schönheit.
+E2_MOM13:1,bat.msgPut,$col7AF9FB;$zoom15;I loathe your strength.,$col7AF9FB;$zoom15;Ich verabscheue deine Stärke.
+E2_MOM13:2,bat.msgPut,$col7AF9FB;$zoom15;I loathe your charm.,$col7AF9FB;$zoom15;Ich verabscheue deinen Liebreiz.
+E2_MOM13:3,bat.namePut,$zoom13;Piercing Gaze (Thunder),$zoom13;Durchdringender Blick (Donner)
+E2_MOM13:4,bat.namePut,$zoom13;Salem's Tear (L Weak),$zoom13;Salems Träne (L Schwach)
+E2_MOM13:5,bat.namePut,$zoom13;Salem's Tear (L Slow),$zoom13;Salems Träne (L Langsam)
+E2_MOM13:6,bat.msgPut,$col7AF9FB;$zoom15;Overload (strength down).,$col7AF9FB;$zoom15;Überladung (Stärke runter)
+E2_MOM13:7,bat.namePut,$zoom13;Enforcement (Slash),$zoom13;Vollstreckung (Hieb)
+E2_MOM13:8,bat.namePut,$zoom13;Jack Ketch is a Killer (Slash),$zoom13;Jack Ketch ist ein Killer (Hieb)
+E2_MOM13:9,bat.namePut,$zoom13;Power Enhancement,$zoom13;Machtsteigerung
+E2_MOM13:10,bat.namePut,$zoom13;First Horn (Strike),$zoom13;Erstes Horn (Schlag)
+E2_MOM13:11,bat.msgPut,$col7AF9FB;$zoom15;Increased attack power of all allies!,$col7AF9FB;$zoom15;Erhöhte Angriffskraft für alle Verbündeten!
+E2_MOM13:12,bat.namePut,$zoom13;Second Horn,$zoom13;Zweites Horn
+E2_MOM13:13,bat.namePut,$zoom13;Third Horn (L Poison),$zoom13;Drittes Horn (L Gift)

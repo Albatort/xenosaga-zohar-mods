@@ -1,0 +1,10 @@
+id,context,original,text
+E2_SYD10:0,bat.msgPut,$col7AF9FB;$zoom15;Warning!\nFurther destruction will be met with deadly force!,$col7AF9FB;$zoom15;Warnung!\nWeitere Zerstörungen werden mit tödlicher Gewalt \nbeantwortet!
+E2_SYD10:1,bat.msgPut,$col7AF9FB;$zoom15;Disengage your weapon and surrender.,$col7AF9FB;$zoom15;Waffe runter und ergeben.
+E2_SYD10:2,bat.msgPut,$col7AF9FB;$zoom15;This area is off-limits to unauthorized personnel.,$col7AF9FB;$zoom15;Das Betreten dieses Gebietes ist unautorisierten \nPersonen verboten.
+E2_SYD10:3,bat.namePut,$zoom13;Reinforcements,$zoom13;Verstärkungen
+E2_SYD10:4,bat.namePut,$zoom13;Warning Shot (Beam),$zoom13;Warnschuss (Strahl)
+E2_SYD10:5,bat.namePut,$zoom13;Open Fire (Beam),$zoom13;Feuer eröffnen (Strahl)
+E2_SYD10:6,bat.namePut,$zoom13;Sticky Beam (L Slow),$zoom13;Klebriger Strahl (L Langsam)
+E2_SYD10:7,bat.namePut,$zoom13;Heavy Axe (Strike),$zoom13;Schwere Axt (Schlag)
+E2_SYD10:8,bat.namePut,$zoom13;33-Series Vulcan Cannon (Pierce),$zoom13;Vulkankanone der 33er Serie (Schuss)

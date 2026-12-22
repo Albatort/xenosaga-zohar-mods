@@ -1,0 +1,4 @@
+id,context,original,text
+5010:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+5010:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+5010:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>

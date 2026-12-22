@@ -1,0 +1,117 @@
+id,description
+1,PV +300
+2,PV +800
+3,PV +1500
+4,PE +50
+5,PE +100
+6,PE +300
+7,LR +50
+8,LR +100
+9,LR +150
+10,PV +300\nPE +50\nLR +50
+11,PV +800\nPE +100\nLR +100
+12,PV +1500\nPE +300\nLR +150
+13,Ajoute Feu
+14,Ajoute Foudre
+16,Ajoute Laser
+17,Ajoute Feu\nPV +300
+18,Ajoute Foudre\nPV +300
+19,Ajout Glace\nPV +300
+20,Ajoute Laser\nPV +300
+21,Ajoute Poison\nPE +50
+22,Contre +
+23,Riposte +
+24,Double +
+25,Annule Garde ennemie
+26,Annule Esquive ennemie
+27,Annule Garde ennemie\nAnnule Esquive ennemie
+28,Contre +\nAnnule Contre ennemi
+29,Riposte +\nAnnule Riposte ennemie
+30,Contre +\nRiposte +
+31,Contre +\nRiposte +\nDouble +
+32,Annule Contre ennemi\nAnnule Riposte ennemie
+33,1/2 PE
+34,PE=1
+35,PE 1/2\nAnnule Contre ennemi\nAnnule Riposte ennemie
+36,Garde-Ω Poing\nPV +800
+37,Garde-Ω {c2}me\nPV +800
+38,PV Drain
+39,PV Drain\nPE +100\nLR +100
+40,PV Drain\nAnnule Garde ennemie\nAnnule Esquive ennemie
+41,PE Drain\nAnnule Garde ennemie\nPE +50
+42,PV Drain\nContre +\nDouble +
+43,PE Drain\nContre +\nDouble +
+49,D{e9}fense x2 contre B
+50,D{e9}fense x2 contre M
+51,D{e9}fense x2 contre G
+52,D{e9}fense x2 contre B\nD{e9}fense x2 contre M\nD{e9}fense x2 contre G
+53,D{e9}fense : D{e9}g{e2}ts/2
+54,Physique 1/2
+55,Absorbe Physique
+56,Feu 1/2
+57,Annule Feu
+58,Absorbe Feu
+59,Foudre 1/2
+60,Annule Foudre
+61,Absorbe Foudre
+63,Annule Glace
+64,Absorbe Glace
+65,Laser 1/2
+66,Annule Laser
+67,Absorbe Laser
+68,Feu 1/2\nGlace 1/2
+69,Foudre 1/2\nLaser 1/2
+70,Feu 1/2\nGlace 1/2\nFoudre 1/2
+71,Physique 1/2\nD{e9}g{e2}ts en garde 1/2
+72,D{e9}fense x2 contre B\nFoudre 1/2\nD{e9}g{e2}ts en garde 1/2
+73,D{e9}fense x2 contre M\nFeu 1/2\nD{e9}g{e2}ts en garde 1/2
+74,D{e9}fense x2 contre G\nGlace 1/2\nD{e9}g{e2}ts en garde 1/2
+77,Poison 1/2
+78,Annule Poison
+79,Entrave 1/2\nBrume 1/2
+80,Verrou 1/2\nMal{e9}diction 1/2
+81,Annule Entrave
+82,Annule Brume
+83,Annule Verrou
+84,Annule Mal{e9}diction
+85,Baisse Att. 1/2\nBaisse D{e9}f. 1/2\n
+86,Annule Baisse Att.\nAnnule Baisse D{e9}f.
+87,Baisse Pr{e9}c+Esq 1/2\nPoison 1/2
+88,Annule Baisse Pr{e9}c+Esq
+89,Baisse Att. 1/2\nBaisse D{e9}f. 1/2\nBaisse Pr{e9}c+Esq 1/2
+90,Annule les baisses
+91,Entrave 1/2\nBrume 1/2\nVerrou 1/2
+92,Annule Entrave\nAnnule Brume\nAnnule Verrou
+93,Annule les baisses
+97,PV +300
+98,PV +800
+99,PE +50
+100,PE +100
+101,LR +50
+102,LR +100
+103,LR +150
+104,Ether de soin +
+105,Objets + (faible)
+106,Objets + (fort)
+107,Objets rares (faible)
+108,Objets rares (fort)\nAffiche des donn{e9}es simples sur l'ennemi.\nPE +50
+109,G + (faible)
+110,G + (moyen)
+111,G + (fort)
+112,Turbo max +1
+113,Turbo max +2
+114,Turbo max +3
+115,EXP + (faible)
+116,EXP + (fort)
+117,PC + (faible)
+118,PC + (fort)
+119,Turbo max +1\nEther de soin +
+120,Turbo max +2\nEXP + (faible)\nPC + (faible)
+121,Turbo max +3\nEXP + (fort)\nPC + (fort)
+122,Turbo max +3\nPV +1500\nPE +300
+123,G + (faible)\nObjets rares (faible)
+124,G + (moyen)\nObjets rares (fort)
+125,G + (fort)\nObjets rares (fort)\nPE +100
+126,Affiche les attributs
+127,Affiche les donn{e9}es\nPV +300
+128,Affiche les donn{e9}es\nPV +300\nPE +50

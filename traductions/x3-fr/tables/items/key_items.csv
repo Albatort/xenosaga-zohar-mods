@@ -1,0 +1,60 @@
+id,description,name
+1,Appareil miniature pour invoquer Erde Kaiser.,Appareil EK
+2,Appareil miniature pour invoquer Furie Erde Kaiser.,Appareil EK Furie
+3,Appareil miniature pour invoquer Erde Kaiser Sombre.,Appareil EK Sombre
+4,Appareil miniature pour invoquer Erde Kaiser Sigma.,Appareil EK Σ
+5,D{e9}verrouille l'Adresse Fragmentaire N{b0}01.,D{e9}codeur 01
+6,D{e9}verrouille l'Adresse Fragmentaire N{b0}02.,D{e9}codeur 02
+7,D{e9}verrouille l'Adresse Fragmentaire N{b0}03.,D{e9}codeur 03
+8,D{e9}verrouille l'Adresse Fragmentaire N{b0}04.,D{e9}codeur 04
+9,D{e9}verrouille l'Adresse Fragmentaire N{b0}05.,D{e9}codeur 05
+10,D{e9}verrouille l'Adresse Fragmentaire N{b0}06.,D{e9}codeur 06
+11,D{e9}verrouille l'Adresse Fragmentaire N{b0}07.,D{e9}codeur 07
+12,D{e9}verrouille l'Adresse Fragmentaire N{b0}08.,D{e9}codeur 08
+13,D{e9}verrouille l'Adresse Fragmentaire N{b0}09.,D{e9}codeur 09
+14,D{e9}verrouille l'Adresse Fragmentaire N{b0}No. 10.,D{e9}codeur 10
+15,D{e9}verrouille l'Adresse Fragmentaire N{b0}11.,D{e9}codeur 11
+16,D{e9}verrouille l'Adresse Fragmentaire N{b0}12.,D{e9}codeur 12
+17,D{e9}verrouille l'Adresse Fragmentaire N{b0}13.,D{e9}codeur 13
+18,D{e9}verrouille l'Adresse Fragmentaire N{b0}14.,D{e9}codeur 14
+19,D{e9}verrouille l'Adresse Fragmentaire N{b0}15.,D{e9}codeur 15
+20,Enregistrement Miltian du terminal d'un soldat de la\nF{e9}d{e9}ration 1.,Rapport f{e9}d{e9}ral 01
+21,Enregistrement Miltian du terminal d'un soldat de la\nF{e9}d{e9}ration 2.,Rapport f{e9}d{e9}ral 02
+22,Enregistrement Miltian du terminal d'un soldat de la\nF{e9}d{e9}ration 3.,Rapport f{e9}d{e9}ral 03
+23,Enregistrement Miltian du terminal d'un soldat de la\nF{e9}d{e9}ration 4.,Rapport f{e9}d{e9}ral 04
+24,Enregistrement Miltian du terminal d'un soldat de la\nF{e9}d{e9}ration 5.,Rapport f{e9}d{e9}ral 05
+25,Enregistrement Miltian du terminal d'un soldat de la\nF{e9}d{e9}ration 6.,Rapport f{e9}d{e9}ral 06
+26,Enregistrement Miltian du terminal d'un soldat de la\nF{e9}d{e9}ration 7.,Rapport f{e9}d{e9}ral 07
+27,Enregistrement Miltian du terminal d'un soldat de la\nF{e9}d{e9}ration 8.,Rapport f{e9}d{e9}ral 08
+28,<Terrain d'Essai>\nCl{e9} d'acc{e8}s {e0} la zone de D{e9}veloppement d'Armes Sp{e9}ciales.,"$zoom9,16;Cl{e9} de la Zone de D{e9}v. d'Armes$zoom16;"
+29,<Labyrinthos>\nCl{e9} d'acc{e8}s pour d{e9}marrer l'ascenseur central.,Carte de S{e9}curit{e9} Niveau B
+30,<Labyrinthos>\nCl{e9} de la salle de garde.,Cl{e9} d'acc{e8}s
+31,Rapport d'enqu{ea}te sur les donn{e9}es exp{e9}rimentales\ndes Realians.,PDA de Suou Uzuki
+32,<Morceau Terrestre>\nPierre {e0} placer sur un autel dans les ruines sur le morceau\nterrestre. Sept p{e9}ridots y sont incorpor{e9}s.,Ressource Arcadienne
+33,<Ancienne Miltia>\nCl{e9} pour d{e9}verrouiller l'ancienne porte de transit.,Cl{e9} de la Porte de Transit
+34,<Base de donn{e9}es>\nMise {e0} jour en rapport avec l'U.M.N.,Fichier de mise {e0} jour N{b0}01
+35,<Base de donn{e9}es>\nMise {e0} jour en rapport avec Erde Kaiser.,Fichier de mise {e0} jour N{b0}02
+36,<Base de donn{e9}es>\nMise {e0} jour en rapport avec Rapport F{e9}d{e9}ral.,Fichier de mise {e0} jour N{b0}03
+37,<Base de donn{e9}es>\nMise {e0} jour en rapport avec la plan{e8}te Abraxas.,Fichier de mise {e0} jour N{b0}04
+38,<Base de donn{e9}es>\nMise {e0} jour en rapport avec les habitants de la plan{e8}te\nAbraxas.,Fichier de mise {e0} jour N{b0}05
+39,<Base de donn{e9}es>\nMise {e0} jour en rapport avec l'EPISODE II.,Fichier de mise {e0} jour N{b0}06
+40,<Base de donn{e9}es>\nMise {e0} jour en rapport avec la famille Magus.,Fichier de mise {e0} jour N{b0}07
+41,<Base de donn{e9}es>\nMise {e0} jour en rapport avec Xenosaga Freaks.,Fichier de mise {e0} jour N{b0}08
+42,<Base de donn{e9}es>\nMise {e0} jour en rapport avec la culture populaire.,Fichier de mise {e0} jour N{b0}09
+43,<Base de donn{e9}es>\nMise {e0} jour en rapport avec les armes.,Fichier de mise {e0} jour N{b0}10
+44,<Base de donn{e9}es>\nMise {e0} jour en rapport avec le Conflit Miltian.,Fichier de mise {e0} jour N{b0}11
+45,<Base de donn{e9}es>\nMise {e0} jour en rapport avec l'EPISODE I.,Fichier de mise {e0} jour N{b0}12
+46,<Base de donn{e9}es>\nMise {e0} jour en rapport avec les Gnosis.,Fichier de mise {e0} jour N{b0}13
+47,<Base de donn{e9}es>\nMise {e0} jour en rapport avec les plan{e8}tes de la galaxie.,Fichier de mise {e0} jour N{b0}14
+48,<Base de donn{e9}es>\nMise {e0} jour en rapport avec les habitants de la plan{e8}te\nAbraxas.,Fichier de mise {e0} jour N{b0}15
+49,Maillot de bain pr{e9}f{e9}r{e9} d'Allen.,Maillot de bain d'Allen
+50,Explications sur les m{e9}moires du Professeur.,M{e9}moires du Professeur
+51,Explications sur les m{e9}moires version 2 du Professeur.,M{e9}moires du Professeur Version 2
+52,Ep{e9}e utilis{e9} par le rival de Jin.\nD{e9}verrouille l'attaque sp{e9}ciale de Jin : Lightning Waltz.,Ep{e9}e de Margulis
+53,Une forme brut d'un G{e9}ocristal. A besoin d'{ea}tre raffin{e9}.,G{e9}ocristal Brut
+54,Un Bloc de g{e9}ocristal. Donnez-le {e0} Miyuki.,G{e9}ocristal
+55,Mot de passe de la Porte du Quartier des Affaires : 5150.,Note de Suou Uzuki
+56,Combinez le avec VB-Crimson pour cr{e9}er VB-Dawn.,Chapelet
+57,Bague ayant pour effet de diminuer les PE jusqu'{e0} 1.,Porte du paradis
+58,Elle semble r{e9}agir avec l'Arche d'Abel.,Pierre de Grief
+59,Copie d'une ordonnance pour du Revive.,Copie d'Ordonnance

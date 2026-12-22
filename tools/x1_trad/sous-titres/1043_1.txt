@@ -1,0 +1,71 @@
+# 1043_1 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+53 152 Qu'est-ce que vous voulez dire ?\Bien sûr que je suis traumatisé !
+167 235 Chef, c'est vraiment très mal venu\de votre part.
+247 340 Vous croyez que je suis\un androïde sans émotion ?
+358 482 Rien que le fait que vous y\pensiez est une chose traumatisante !
+491 557 Hoo ! Je n'ai jamais\dit une chose pareille !
+561 648 Vous venez juste de le faire !\Vous pensez que je suis un androïde !
+648 688 C'est quoi ce truc ?
+753 778 Héé ?!
+791 809 Shion.
+854 880 ...KOS-MOS ?!
+893 931 KOS-MOS,\c'est toi ?
+947 990 Où es-tu maintenant ?!
+1013 1107 Je suis à bord d'un vaisseau\civil qui passait par ici.
+1113 1172 S'il vous plaît restez sur\votre position actuelle.
+1172 1255 Un vaisseau de sauvetage de la Fédération\devrait bientôt arriver.
+1267 1315 Restez... ici ?
+1337 1411 KOS-MOS,\qu'est-ce que tu es en train de faire ?
+1463 1551 Je dirige ce vaisseau pour\qu'il se rende sur la Seconde Miltia.
+1562 1622 Ce sont les ordres que\j'ai reçus du QG.
+1628 1671 Tu vas aller où ??
+1680 1746 Attends un peu !\Et nous alors ?
+1764 1851 Malheureusement, vous n'étiez\pas mentionnés dans mes ordres.
+1855 1926 Et cette\mission est prioritaire.
+1935 2057 Oh, je vois... Tu espères qu'on va rester\gentiment ici à attendre la cavalerie ?
+2057 2103 C'est la\conclusion logique.
+2107 2147 Attends une seconde !
+2159 2260 Quelle garantie avons-nous\que la Fédération va envoyer\un vaisseau pour nous sauver ?
+2281 2326 Et si personne ne venait ?!
+2331 2423 Nous allons mourir de faim\tous les deux dans cette navette !
+2432 2470 Tu ne peux pas faire ça !
+2482 2553 En fait,\la suffocation viendra en premier.
+2563 2653 Votre réserve d'air\sera épuisée dans 46 heures.
+2681 2713 Dans ce cas...
+2721 2751 Suffocation ?!
+2761 2787 C'est exact.
+2820 2880 Mais il y a une probabilité de 96%
+2880 2965 qu'un vaisseau arrive dans\moins de 15 heures.
+2972 3078 Vos chances de survie sont élevées\mais il n'y a aucune certitude.
+3105 3160 heu... mais...
+3184 3251 Je ne vais pas te laisser\faire ça !
+3251 3316 Tu ne peux pas agir par toi-même\KOS-MOS.
+3316 3360 Fais-nous monter\à bord immédiatement !
+3368 3457 Je n'ai pas le temps.\Je coupe la conversation.
+3458 3532 Shion, Allen,\prenez soin de vous.
+3541 3598 Attend juste une seconde,\KOS-MOS !
+3614 3703 Tu as intérêt à nous faire monter\sinon j'ouvre le pod !
+3713 3736 Tu m'entends ?!
+3748 3812 Haaa !\Qu'est-ce que vous faites Chef ?!
+3819 3872 S'il vous plaît,\ne faites pas de bêtise !
+3872 3914 Tais-toi, Allen !
+3949 3998 Ecoute-moi bien, KOS-MOS.
+4015 4101 Tu sais ce qu'il va se passer\si je tourne ce levier, pas vrai ?
+4107 4166 Cela ne va-t-il pas à l'encontre tes ordres ?
+4173 4254 Après tout,\tu es supposée nous ramener en vie...
+4259 4292 N'est-ce pas... ?
+4420 4518 Vous me retardez dans ma mission. Je\vous suggère de faire ce que vous voulez.
+4570 4673 KOS-MOS !!\Tu ne me crois pas capable de le faire ?!
+4686 4736 Je suis sérieuse, tu sais !
+4764 4849 Waaaaaaa !\Elle va vraiment le faire !!
+5050 5090 Pourquoi ne pas l'aider ?
+5253 5309 On dirait qu'elle en a besoin.
+5350 5414 Hé, chaos,\tu t'es réveillé ?
+5437 5508 Avec tout ce raffut...\qui pourrait dormir ?
+6148 6212 Alors, est-ce que ça te va ?
+6331 6401 Hé bien, on dirait\qu'elle n'a pas d'objection.
+6420 6479 Alors ça dépend de vous Capitaine.
+6526 6558 Qu'en dites-vous ?
+6576 6628 Je pense qu'on devrait les sauver.
+6696 6781 Si tu le dis...\Moi ça ne me dérange pas.
+6800 6823 Tony ?

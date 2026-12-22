@@ -1,0 +1,47 @@
+id,context,original,text
+ST2210:185,ST2210.<init>,Press the switch?,Appuyer sur le bouton ?
+ST2210:169,ST2210.<init>,"Hmmm, this statue can be pretty useful. I've got renewed respect for it!","Hum, cette statue peut être très pratique. J'ai un respect réciproque pour elle !"
+ST2210:176,ST2210.<init>,"It's a good example of how you can find a use for just about anything, even if at first glance it seems useless.","C'est un bon exemple de la façon dont vous pouvez trouver une utilisation pour à peu près n'importe quoi, même si au premier coup d'œil ça semble inutile."
+ST2210:194,ST2210.<init>,"Sheesh, why do I have to repair the statue of this old guy?!","Pfff, pourquoi dois-je réparer la statue de ce vieillard ?!"
+ST2210:180,ST2210.<init>,Mr. King said it's only natural that we should fix it since it was his city that got wrecked...but what a pain in the butt!,Monsieur King a dit que c'était naturel de le réparer vu que ça faisait partie de sa ville... mais qu'est-ce que ça fait chier !
+ST2210:208,ST2210.<init>,What are you doing?! I finally got it back to the way it was! Now I gotta start over again.,Qu'est-ce que vous avez fait ?! Je venais enfin de lui redonner son aspect d'antan ! Maintenant je vais devoir recommencer depuis le début.
+ST2210:209,ST2210.<init>,"You're mean! Do you have something against me?!
+","Vous êtes méchants ! Vous avez quelque chose contre moi ?!
+"
+ST2210:182,ST2210.<init>,"Oh, did you hear? Johnny rescued Mina.","Oh, vous avez entendu ? Johnny a sauvé Mina."
+ST2210:193,ST2210.<init>,She's saying that she's annoyed and that she never asked for his help.,Elle dit qu'elle est ennuyée et qu'elle ne demandera plus jamais son aide.
+ST2210:192,ST2210.<init>,She should put her pride aside and just thank him.,Elle pourrait mettre sa fierté de côté et simplement le remercier.
+ST2210:183,Mina,"Oh, thank you for what you did earlier! You were a great help. My father is baking bread for everyone in town. Please stay and have some!","Oh, merci pour ce que vous avez fait ! Vous avez été d'un grand secours. Mon père fait du pain pour tout le monde. Restez un moment et profitez-en !"
+ST2210:181,Mina,"Oh, Johnny! How long is it going to take you to fix that thing? When you're done there, please work on the inside too!","Oh, Johnny ! Combien de temps ça va encore te prendre pour réparer ce truc ? Quand tu auras fini, tu pourras faire l'extérieur aussi !"
+ST2210:177,Mina,"Johnny is somewhat unreliable, so I can't help but feel like I need to keep an eye on him.","Johnny n'est pas très fiable, alors je ne peux m'empêcher de penser que je dois garder un œil sur lui."
+ST2210:175,Mina,It was kind of cool what he did earlier though.,Mais c'était plutôt ce qu'il a fait pour moi.
+ST2210:156,Johnny,"Are you here to rebuild the city too? Then, let me ask you guys a question, okay?","Etes-vous là pour reconstruire la ville, vous aussi ? Alors, laissez-moi vous poser une question, ok ?"
+ST2210:160,Johnny,Do you think that Mina is in love with me?,Pensez-vous que Mina est amoureuse de moi ?
+ST2210:172,Johnny,"I see, so you think so too!","Je vois, alors vous pensez comme moi !"
+ST2210:166,Johnny,"Hmm, then I don't understand. If that's true, I wonder why she's always getting mad at me?
+","Hum, alors je ne comprends pas. Si c'est vrai, pourquoi est-elle toujours en colère après moi ?
+"
+ST2210:171,Johnny,"I see, so she's using reverse psychology! Hmm, she's sooo cute.","Je vois, elle utilise la psychologie inversé ! Hum, elle est siii mignonne."
+ST2210:168,Johnny,Hmm? I can't hear you very well.,Hum ? Je ne vous entends pas très bien.
+ST2210:155,Johnny,"Ah, well, someday, I'll melt her heart with my charms.","Ah, bien, un jour, Je ferai fondre son cœur."
+ST2210:161,Johnny,Don't bother me. Mina will get mad at me if I slack off.,Ne me dérangez pas. Mina va se mettre en colère si je glande.
+ST2210:170,ST2210.<init>,I like this place! You have to do your own things yourself!,J'aime cet endroit ! Vous devrez vous débrouiller par vous-même !
+ST2210:205,ST2210.<init>,The thing I like best about this town is that it doesn't give up even at times like this!,"La chose que j'aime le plus dans cette ville est que quoi qu'il arrive, personne n'abandonne jamais !"
+ST2210:207,ST2210.<init>,"This is a cleaners. The shop has been wrecked though, so we're in no condition to work.","C'est un pressing. Le magasin a été détruit, alors nous ne sommes pas en condition de travailler."
+ST2210:174,ST2210.<init>,"If you insist, though, I won't stop you. Come right in.","Si vous insistez, alors, je ne vous arrêterai pas. Allez-y, entrez."
+ST2210:179,ST2210.<init>,"King may act tough, but at the end of the day it's only because he's worried about the people of this city.","King peut être dur, mais en fin de compte, c'est parce qu'il s'inquiète pour tous les gens de la ville."
+ST2210:187,ST2210.<init>,"Really, he's not very straightforward...he's sort of twisted.","Vraiment, il n'est pas très direct... il est un peu tordu."
+ST2210:167,ST2210.<init>,"Hmm, there's a treasure box on the roof of this building. But how do I get to it?","Hum, il y a un coffre à trésor sur le toit de ce bâtiment. Mais comment l'atteindre ?"
+ST2210:195,ST2210.<init>,"Some of the surroundings collapsed from the earlier fighting, so I may be able to find a way up there now. I wonder how it was placed there in the first place?","Certains endroits se sont effondrés pendant le combat, alors je devrais pouvoir trouver un accès maintenant. Je me demande bien comment il a été mis là ?"
+ST2210:206,ST2210.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST2210:184,ST2210.KickEvent,"Press
+Don't press
+","Appuyer
+Ne pas appuyer
+"
+ST2210:186,ST2210.KickEvent,"Read email
+Don't read email","Lire l'email
+Ne pas lire l'email"
+ST2210:173,ST2210.Talk_npc5_1,"I think she loves you
+I don't think so","Je pense qu'elle t'aime
+Je ne pense pas"

@@ -1,0 +1,18 @@
+# 1032 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+39 69 On ne F.eut pas l'arrêter ?
+69 128 C'est pas la peine !\Ca ne répond pas !
+150 208 KOS-MOS est en train de démarrer\en mode automatique !
+229 277 Hein ?\C'est impossible !
+297 366 On a désactivé ce\mode après l'incident !
+388 458 Elle ne peut être activée qu'à\partir du terminal du chef !
+474 541 Merde alors !!\Pourquoi maintenant...?
+567 664 A moins... qu'elle réagisse aux...\Gnosis ?!
+664 694 Où est le Chef ?
+704 758 Elle devrait être en route,
+758 856 mais les canaux UNP normaux sont bloqués,\et je n'arrive pas à la joindre.
+856 890 Et la ligne d'urgence ?!
+899 939 J'essaye ça tout de suite !
+1650 1680 Ah, super !
+1895 1920 Que s'est-il passé ?
+1931 2000 Je ne sais pas !\L'électricité vient de...
+2096 2115 Qu...quoi ?!

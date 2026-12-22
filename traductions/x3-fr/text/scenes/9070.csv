@@ -1,0 +1,25 @@
+id,context,original,text
+9070:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9070:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9070:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9070:115,Allen,"[Allen]Chief, wait! Why do you torture\nyourself like this?!<f>","[Allen]Chef, attendez ! Pourquoi vous\ntorturez-vous de la sorte ?<f>"
+9070:117,Shion,"[Shion]Move, Allen. This doesn't\nconcern you.<f>","[Shion]Laisse-moi, Allen. Cela ne te\nregarde pas.<f>"
+9070:119,Allen,[Allen]Yes it does! I've always lov--<f>,[Allen]Oui ça me regarde ! J'ai toujours\nétait amou...<f>
+9070:121,Allen,[Allen]I-I'm worried about you!<f>,[Allen]Je... Je m'inquiète pour vous !<f>
+9070:123,Shion,[Shion]You saw what happened. I summoned\nthe Gnosis.<f>,[Shion]Tu as vu ce qui s'est passé.\nC'est moi qui ai invoqué les\nGnosis.<f>
+9070:125,Shion,[Shion]I caused the destruction of the\nuniverse and everything.<f>,[Shion]J'ai causé la destruction de\nl'univers.<f>
+9070:127,Allen,[Allen]That doesn't mean you have to\ntake on everything by yourself!<f>,[Allen]Ca ne veut pas dire que vous\ndevez vous occuper de tout toute\nseule !<f>
+9070:129,Allen,"[Allen]I, I mean, we, we're all--<f>",[Allen]Je... Je veux dire... nous...\nnous sommes tous...<f>
+9070:131,Allen,"[Allen]If we put our heads together,\nwe can find another way!<f>","[Allen]Si on s'y met tous, on trouvera\nun moyen !<f>"
+9070:133,Shion,[Shion]You're so naive. The situation is\nalready far beyond that.<f>,[Shion]Tu es tellement naïf. La\nsituation est déjà hors de\ncontrôle.<f>
+9070:135,Shion,"[Shion]Allen, what power do you have?!<f>","[Shion]Allen, quel pouvoir as-tu ?<f>"
+9070:137,Shion,[Shion]Can you save me? Can you save my\nlife?!<f>,[Shion]Peux-tu me sauver ? Peux-tu me\nsauver la vie ?<f>
+9070:139,Allen,[Allen]I--<f>,[Allen]Je...<f>
+9070:141,Shion,"[Shion]You don't have any power at all.\nIf you can't do anything, then\njust shut up!<f>","[Shion]Tu n'as aucun pouvoir. Si tu ne\npeux rien faire, alors tais-toi !<f>"
+9070:143,Allen,[Allen]Chief...<f>,[Allen]Chef...<f>
+9070:145,Jin,"[Jin]Shion, that's going too far!\nHe loves you!<f>","[Jin]Shion, ça va trop loin !\nIl t'aime !<f>"
+9070:149,Allen,"[Allen]Chief, do you miss him that\nbadly?!<f>","[Allen]Chef, il vous manque à ce point ?<f>"
+9070:151,Allen,"[Allen]Even with your body broken like\nthat, you still have to see him?!<f>","[Allen]Même dans votre état, vous voulez\nencore le voir ?<f>"
+9070:153,Shion,[Shion]I've made up my mind. Leave me\nalone!<f>,[Shion]J'ai pris ma décision. Laisse-moi\ntranquille !<f>
+9070:155,Nephilim,"[Nephilim]Shion, are you sure?<f>","[Nephilim]Shion, tu es sûre ?<f>"
+9070:157,Shion,[Shion]Yes.<f>,[Shion]Oui.<f>

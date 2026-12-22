@@ -1,0 +1,18 @@
+id,context,original,text
+ST3080:153,ST3080.<init>,Press the switch?,Appuyer sur le bouton ?
+ST3080:159,chaos,This one's a list of sick and wounded soldiers. Looks like it's from during the Miltian Conflict.,La liste d'ici répertorie les soldats malades ou blessés. J'ai l'impression qu'elle date du Conflit Miltian.
+ST3080:158,Ziggy,"They were transferred to Miltia for treatment, just like those Realians we saw earlier. An odd coincidence.","Ils ont été transférés sur Miltia pour être soignés, tout comme les Realians que nous avons vu tout à l'heure. Une étrange coïncidence."
+ST3080:160,Shion,Those don't look like ordinary wounds.,Ils n'ont pas l'air d'être blessés.
+ST3080:157,Shion,"There're only fragments of the data left, but it looks like something more serious, like mental illness.","Il ne reste que des données fragmentées, mais ça a l'air plus sérieux que des blessures physiques, comme une maladie mentale."
+ST3080:165,Jr.,You can tell all that from these fragments? ,Tu arrives à savoir tout ça rien qu'à partir de ces fragments de données ?
+ST3080:164,Shion,Yes.,Oui.
+ST3080:154,Shion,The list of medications here are all ones used to treat psychological disorders.,La liste des traitements présente est indiquée pour traiter les désordres psychologiques.
+ST3080:151,Jr.,I see.,Je vois.
+ST3080:150,Jr.,I guess there's a reason why you're a chief engineer at Vector.,Je suppose que c'est pour ça que tu es ingénieur en chef chez Vector.
+ST3080:162,Jr.,What?,Quoi ?
+ST3080:149,Jr.,Did I say something weird?,J'ai dit quelque chose de bizarre ?
+ST3080:152,Shion,No...it's nothing.,Non... ce n'est rien.
+ST3080:156,ST3080.<init>,There is a list of sick and wounded soldiers that were transferred from Miltia. It seems they were receiving treatment for psychological disorders.,Il y a une liste des soldats malades ou blessés qui ont été transférés vers Miltia. Il semblerait qu'ils aient reçu un traitement pour des problèmes mentaux.
+ST3080:163,ST3080.KickEvent,"Yes
+No","Oui
+Non"

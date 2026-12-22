@@ -1,0 +1,17 @@
+id,context,original,text
+8520:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8520:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8520:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8520:113,Allen,"[Allen]Say Chief, isn't this the hospital\nwe saw when we dove into\nKOS-MOS's encephalon?<f>","[Allen]Dites Chef, n'est-ce pas l'hôpital\nque nous avons vu lorsque nous\navons plongé dans l'encéphale\nde KOS-MOS ?<f>"
+8520:115,Allen,[Allen]But it looks too heavily guarded\nfor a hospital.<f>,[Allen]Mais il a l'air bien trop gardé\npour un hôpital.<f>
+8520:117,Shion,[Shion]No.<f>,[Shion]Non.<f>
+8520:119,Allen,[Allen]What?<f>,[Allen]Quoi ?<f>
+8520:121,Shion,[Shion]This is no hospital.<f>,[Shion]Ce n'est pas un hôpital.<f>
+8520:123,Shion,"[Shion]When I was a child, I thought it was\na hospital.<f>","[Shion]Lorsque j'étais petite, je croyais\nque c'en était un.<f>"
+8520:125,Shion,[Shion]but this is a holding ward for the test\nsubjects that are necessary for their\nproject.<f>,"[Shion]En réalité, c'est un lieu d'attente\npour les cobayes nécessaires à\nleur projet.<f>"
+8520:127,Security Guard,[Security Guard]Stop. Ahead is Labyrinthos. You\ncan't pass without a dedicated\nID.<f>,[Agent de Sécurité]Arrêtez. Vous voici à Labyrinthos.\nVous ne pouvez passer sans\nidentifiant approprié.<f>
+8520:129,Shion,[Shion]I knew it. This facility is part of\nLabyrinthos.<f>,[Shion]Je le savais. Ce bâtiment fait\npartie de Labyrinthos.<f>
+8520:131,Security Guard,[Security Guard]What?<f>,[Agent de Sécurité]Quoi ?<f>
+8520:133,Allen,"[Allen]Ah, um, here's my ID.<f>","[Allen]Ah, euh, voici mon identifiant.<f>"
+8520:135,Security Guard,"[Security Guard]No, your ID doesn't permit you\nto pass through here.<f>","[Agent de Sécurité]Non, votre identifiant ne vous\npermet pas de passer.<f>"
+8520:137,Security Guard,[Security Guard]Return to your work.<f>,[Agent de Sécurité]Retournez travailler.<f>

@@ -1,0 +1,10 @@
+id,context,original,text
+E2_SYD03:0,bat.msgPut,$col7AF9FB;$zoom15;Warning!\nFurther destruction will be met with deadly force!,$col7AF9FB;$zoom15;Avertissement !\nToute autre destruction sera punie par la mort !
+E2_SYD03:1,bat.msgPut,$col7AF9FB;$zoom15;Disengage your weapon and surrender.,$col7AF9FB;$zoom15;Désactivez vos armes et rendez-vous.
+E2_SYD03:2,bat.msgPut,$col7AF9FB;$zoom15;This area is off-limits to unauthorized personnel.,$col7AF9FB;$zoom15;Cette zone est interdite au personnel non autorisé.
+E2_SYD03:3,bat.namePut,$zoom13;Reinforcements,$zoom13;Renforts
+E2_SYD03:4,bat.namePut,$zoom13;Warning Shot (Beam),$zoom13;Tir de sommation (Rayon)
+E2_SYD03:5,bat.namePut,$zoom13;Open Fire (Beam),$zoom13;Ouvrez le feu (Rayon)
+E2_SYD03:6,bat.namePut,$zoom13;Sticky Beam (L Slow),$zoom13;Rayon gluant (Lenteur L)
+E2_SYD03:7,bat.namePut,$zoom13;Heavy Axe (Strike),$zoom13;Hache massive (Impact)
+E2_SYD03:8,bat.namePut,$zoom13;33-Series Vulcan Cannon (Pierce),$zoom13;Canon Volcan série 33 (Perforant)

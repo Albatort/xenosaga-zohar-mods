@@ -1,0 +1,12 @@
+id,context,original,text
+1340:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1340:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1340:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1340:132,"talk.Msg, talk window",Go to the lobby?<f>,Aller vers le hall d'entrée ?<f>
+1340:133,Shion,[Shion]<l2>I wonder who's calling me.<w15>\nI should check it out.<w45>,[Shion]<l2>Qui peut bien m'appeler ?<w15>\nAllons voir.<w45>
+1340:134,Shion,[Shion]<l1>Mmm.<w15> I think I overslept.<w45>,[Shion]<l1>Hum.<w15> Je ne me suis pas réveillée.<w45>
+1340:135,Shion,[Shion]<l3>Hmm?<w15> There's a call\nfrom someone.<w15> I wonder\nwho it is.<w45>,[Shion]<l3>Hum ?<w15> Quelqu'un\nm'appelle.<w15> Qui ça\npeut bien être ?<w45>
+1340:136,Shion,"[Shion]Oh, I've got mail? It's from Doctus.<f>","[Shion]Oh, J'ai un nouveau mail ? C'est Doctus.<f>"
+1340:137,Doctus,"[Doctus]Hello Shion. I've compiled some information and\nsent it to your database. Use it like a dictionary\nif you don't know some terms or forgot them.\nOh, and sometimes terms in the database will be\nupdated with new information, so I suggest you\nlook through them from time to time. I hope you'll\nuse my gift wisely.","[Doctus]Salut Shion. J'ai compilé des informations et\nje te les ai envoyées dans ta base de données.\nTu peux l'utiliser comme un dictionnaire si\ntu ne connais pas certains termes. Oh, et parfois,\ncertains termes se mettent à jour, alors je te\nrecommande d'y jeter un œil de temps en temps.\nJ'espère que tu en feras bon usage."
+1340:138,Shion,"[Shion]I appreciate it, Doctus.","[Shion]Merci, Doctus."
+1340:139,"extalk.Msg, balloon",Press <○>!<f>,Appuyez sur <○> !<f>

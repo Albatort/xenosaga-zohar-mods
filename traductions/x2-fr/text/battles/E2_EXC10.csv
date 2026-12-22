@@ -1,0 +1,31 @@
+id,context,original,text
+E2_EXC10:0,bat.msgPut,$zoom15;$colc0c0c0;You guys aren't bad!\nI'm impressed!●,$zoom15;$colc0c0c0;Vous n'êtes pas mauvais !\nje suis impressionné !●
+E2_EXC10:1,bat.msgPut,$zoom15;$colc0c0c0;How about it? Wanna play a game\nthat tests each other's courage?●,$zoom15;$colc0c0c0;Alors ? Vous voulez jouer à un jeu qui va mettre votre \ncourage à l'épreuve ?●
+E2_EXC10:2,bat.msgPut,"$zoom15;$col7AF9FB;I'll just sit here while one of you\nattacks me! If you can't beat me\nin one blow, then it'll be your\nturn to stand defenseless.●","$zoom15;$col7AF9FB;Je vais rester assis ici pendant que l'un de vous \nm'attaque ! S'il peut me vaincre en un seul coup, alors \nce sera à l'un de vous de rester assis sans se défendre. \n●"
+E2_EXC10:3,bat.msgPut,"$zoom15;$col7AF9FB;Now, start whenever you're ready!\nLet's have some fun!●",$zoom15;$col7AF9FB;Allez-y dès que vous êtes prêts !\nQu'on s'amuse un peu !●
+E2_EXC10:5,bat.namePut,$zoom13;Reload >> Magna,$zoom13;Recharge >> Magna
+E2_EXC10:6,bat.namePut,$zoom13;Reload >> Hemorrhage,$zoom13;Recharge >> Hemorrhage
+E2_EXC10:7,bat.namePut,$zoom13;Reload >> Kreuz,$zoom13;Recharge >> Kreuz
+E2_EXC10:8,bat.msgPut,$zoom15;$col7AF9FB;The block is gone!$colc0c0c0;,$zoom15;$col7AF9FB;Le bloc a disparu !$colc0c0c0;
+E2_EXC10:9,bat.msgPut,$zoom15;$col7AF9FB;The door to ruin opens!,$zoom15;$col7AF9FB;La porte des ruines s'ouvre !
+E2_EXC10:10,bat.namePut,$zoom13;Memory of Time,$zoom13;Mémoire du temps
+E2_EXC10:11,bat.namePut,$zoom13;Magna Shot (Pierce),$zoom13;Tir de Magna (Perforant)
+E2_EXC10:12,bat.namePut,$zoom13;Hemorrhage Shot (Pierce/L Poison EP),$zoom13;Tir Hemorrhage (Perforant/Poison PE L)
+E2_EXC10:13,bat.namePut,$zoom13;Kreuz Shot (Pierce/H Bind),$zoom13;Tir Kreuz (Perforant/Immobilisation H)
+E2_EXC10:14,bat.namePut,$zoom13;Ragnarok (Fire),$zoom13;Ragnarok (Feu)
+E2_EXC10:15,bat.msgPut,$zoom15;$colc0c0c0;Fate is unavoidable.,$zoom15;$colc0c0c0;Impossible d'échapper à son destin.
+E2_EXC10:16,bat.namePut,$zoom13;Embrace (Strike),$zoom13;Etreinte (Impact)
+E2_EXC10:17,bat.namePut,$zoom13;Quick,$zoom13;Célérité
+E2_EXC10:18,bat.namePut,$zoom13;Safety Level,$zoom13;Niveau de sécurité
+E2_EXC10:19,bat.msgPut,$zoom15;$col7AF9FB;Impenetrable against frontal attacks!$colc0c0c0;,$zoom15;$col7AF9FB;Invulnérable aux attaques frontales !$colc0c0c0;
+E2_EXC10:20,bat.namePut,$zoom13;Unbreakable Block,$zoom13;Parade infranchissable
+E2_EXC10:21,bat.namePut,$zoom13;Boost 1,$zoom13;Turbo 1
+E2_EXC10:22,bat.msgPut,$zoom15;$col7AF9FB;Mimicked the parameters of the\nhighest level target!$colc0c0c0;,$zoom15;$col7AF9FB;Imitation des paramètres de la cible de plus haut \nniveau !$colc0c0c0;
+E2_EXC10:23,bat.namePut,$zoom13;Stigma (Pierce),$zoom13;Stigma (Perforant)
+E2_EXC10:24,bat.namePut,$zoom13;Inescapable Arrow - Shot 1 (Pierce/L Resistance D),$zoom13;Flèche infaillible - Tir 1 (Perforant/Baisse Résistance L)
+E2_EXC10:25,bat.namePut,$zoom13;Inescapable Arrow - Shot 2 (Pierce/L Weak),$zoom13;Flèche infaillible - Tir 2 (Perforant/Affaiblissement L)
+E2_EXC10:26,bat.namePut,$zoom13;Inescapable Arrow - Shot 3 (Pierce/L Slow),$zoom13;Flèche infaillible - Tir 3 (Perforant/Lenteur L)
+E2_EXC10:27,bat.namePut,$zoom13;Inescapable Arrow - Final (Pierce),$zoom13;Flèche infaillible - Dernier tir  (Perforant)
+E2_EXC10:28,bat.namePut,$zoom13;Pandora's Gate,$zoom13;Portail de Pandore
+E2_EXC10:29,bat.namePut,$zoom13;The Curse of Zero (L Poison),$zoom13;Malédiction de Zero (Poison L)
+E2_EXC10:30,bat.namePut,$zoom13;Conditions for Invincibility ,$zoom13;Conditions d'invincibilité 

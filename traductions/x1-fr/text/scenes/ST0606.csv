@@ -1,0 +1,45 @@
+id,context,original,text
+ST0606$NPC_NORMAL:8,ST0606$NPC_NORMAL.ANNAI,"Yeah, I'm a little sleepy
+No, I have to show them around properly","Ouais, je suis un peu fatiguée
+Non, je dois leur faire visiter"
+ST0606:71,Shion,"Allen?! Hey, what are you doing?","Allen ?! Hé, qu'est-ce que tu fais ici ?"
+ST0606:93,Shion,This is the women's quarters you know.,On est dans le quartier des femmes là tu sais.
+ST0606:95,Allen,"Uh, umm...C-C-Chief...","Euh, hum... C-C-Chef..."
+ST0606:56,Allen,"(Go, Allen!)","(Allez, Allen !)"
+ST0606:61,Allen,(You're alone with the Chief now. You can tell her how you feel without any interruptions!),(Tu es seul avec le Chef maintenant. Tu peux lui dire ce que tu ressens pour elle sans être interrompu !)
+ST0606:55,Allen,"(Go, Allen! Go!!)","(Allez, Allen ! Vas-y !!)"
+ST0606:83,Shion,"Oh, you just went to the wrong room, right? Allen, you're so scatterbrained.","Oh, tu t'es trompé de chambre, non ? Allen, tu es si écervelé."
+ST0606:60,Allen,"(No, that isn't it.)","(Non, ce n'est pas ça.)"
+ST0606:58,Allen,"(I was waiting for you, Chief!)","(Je vous attendais, Chef !)"
+ST0606:80,Shion,It's a good thing you're in my room. Just imagine if it was some other woman's room. You wouldn't get off so easily.,Tu es plutôt chanceux d'être tombé dans ma chambre. Imagine que tu sois allé dans la chambre d'une autre femme. Tu ne t'en serais pas sorti aussi facilement.
+ST0606:57,Allen,(I don't care about any other women...as long as I can be with you.),(Je me fiche des autres femmes... tant que je peux être auprès de vous.)
+ST0606:59,Allen,(If only I could express my feelings!),(Si seulement j'arrivais à exprimer mes sentiments !)
+ST0606:72,Allen,C-Chief!,C-Chef !
+ST0606:70,Shion,"Allen, technically you are a man, so you need to be more careful.","Allen, techniquement tu es un homme, alors tu te dois de faire plus attention."
+ST0606:96,Allen,"Uh, w-what? Uh, um, what do you mean, technically...?","Euh, q-quoi ? Euh, hum, que voulez-vous dire par techniquement... ?"
+ST0606:98,Shion,What? You're not a man?,Quoi ? Tu n'es pas un homme ?
+ST0606:81,Allen,"No, technically...I am.","Non, techniquement... Je le suis."
+ST0606:101,Allen,Yes.,Oui.
+ST0606:97,Allen,Uh...,Euh...
+ST0606:73,Shion,"Come on, you should hurry up and go. People will make a fuss if they find out you were here.","Allez, tu devrais te dépêcher de partir. Les autres vont en faire tout un foin s'ils voient que tu étais ici."
+ST0606:94,Allen,"Uh, um, Chief...the thing is, I...","Euh, hum, Chef... le truc c'est que, je..."
+ST0606:76,Shion,"I'm really sorry, but I'm busy right now. Do you think we can talk later?","Je suis vraiment désolé, mais je suis occupée là. On pourra en reparler plus tard ?"
+ST0606:82,Allen,"Oh, okay...","Oh, ok..."
+ST0606:92,Shion,This is Cabin 2.,La Cabine 2.
+ST0606:91,Shion,They actually let me use this huge cabin by myself!,Ils laissent cette grande cabine rien que pour moi !
+ST0606:103,MOMO,"You get to use it all by yourself, Shion?","Tu l'as pour toi toute seule, Shion ?"
+ST0606:102,Shion,Yes. I think the Captain was trying to be thoughtful because I'm a woman.,Oui. Je pense que le Capitaine voulait faire preuve d'attention car je suis une femme.
+ST0606:89,MOMO,The Captain did that? But why? It's more fun to be with everyone.,Pourquoi le Capitaine a fait ça ? C'est plus marrant d'être avec tout le monde.
+ST0606:75,Shion,"Heh heh, that's true. To be honest, I was a little lonely. But starting today, you'll be with me, so I won't be so lonesome anymore. I hope we'll make good roommates, MOMO.","Hé, hé, c'est vrai. Pour être honnête, je me sentais un peu seule. Mais à partir de maintenant, tu seras avec moi. J'espère que nous serons de bonnes colocataires, MOMO."
+ST0606:100,MOMO,"Yes, I hope we will be good roommates too!","Oui, je l'espère moi aussi !"
+ST0606:78,Shion,I'm tired. Maybe we should call it a day?,Je suis fatiguée. Devons-nous arrêter pour aujourd'hui ?
+ST0606:74,Shion,Good night.,Bonne nuit.
+ST0606:85,Shion,Staying up late is bad for my skin too!,Mais se coucher tard est mauvais pour ma peau !
+ST0606:79,ST0606.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"
+ST0606:90,ST0606.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST0606:99,ST0606.KickEvent,"Yeah, I'm a little sleepy
+No, I have to show them around properly","Ouais, je suis fatiguée.
+Non, je dois leur faire visiter avant"
+ST0606:84,ST0606.KickEvent,"Read email
+Don't read email","Lire l'email
+Ne pas lire l'email"

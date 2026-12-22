@@ -1,0 +1,21 @@
+id,context,original,text
+8020:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8020:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8020:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8020:113,Allen,"[Allen]Ah, um, uh, I guess it's been a\nwhile, Chief.<f>","[Allen]Ah... Hum... Euh...\nCa fait un bout de temps, Chef.<f>"
+8020:115,Allen,"[Allen]Um, actually, this is pretty\ndifficult to tell you, but...<f>","[Allen]Hum... En fait, je ne sais pas\ntrop comment vous l'annoncer,\nmais...<f>"
+8020:117,Allen,"[Allen]at a staff meeting a few days\nago, they officially decided to\ncancel...<f>",[Allen]Il y a eu une réunion il y a\nquelques jours et ils ont décidé\nde se passer...<f>
+8020:119,Allen,[Allen]First Division's KOS-MOS\ndevelopment project.<f>,[Allen]de la Première Division pour\nle développement du projet\nKOS-MOS.<f>
+8020:121,Allen,"[Allen]Actually, it's being transferred\nto the military, so the project\nitself isn't going away,<f>","[Allen]En vérité, ce sont les militaires\nqui vont s'en charger, donc\nle projet n'est pas annulé,<f>"
+8020:123,Allen,"[Allen]but the military is going to\noversee the development of a\nnew model,<f>","[Allen]mais les militaires vont\nsupervisés le développement\nd'un nouveau modèle,<f>"
+8020:125,Allen,[Allen]so the KOS-MOS unit\ndevelopment will come to a\nclose at the end of this month.<f>,[Allen]alors le développement de KOS-MOS\nse terminera à la fin du mois.<f>
+8020:127,Allen,[Allen]Togashi and I have the\nmisfortune of being transferred\nto the military along with it.<f>,[Allen]Togashi et moi sommes\nmalheureusement transférés en\nmême temps chez les militaires.<f>
+8020:129,Allen,"[Allen]The decision was sudden, so\nwe're all scrambling to organize\nthe data we've accumulated.<f>","[Allen]La décision a été prise\nsoudainement, alors tout le monde\nest débordé à remettre en ordre\ntoutes les données que nous avons\naccumulées jusqu'ici.<f>"
+8020:131,Allen,"[Allen]Though, all of us are pretty down\nsince you've left.<f>",[Allen]Et nous n'avons pas trop le moral\ndepuis que vous êtes partie.<f>
+8020:133,Allen,"[Allen]So, now I'm on Fifth Jerusalem,\nwhere the project is being\ntransferred to.<f>","[Allen]Maintenant, je suis sur\nla Cinquième Jerusalem, où\nle projet va être transféré.<f>"
+8020:135,Allen,[Allen]Would you like to come and\nvisit us?<f>,[Allen]Vous viendrez nous rendre\nvisite ?<f>
+8020:137,Allen,[Allen]Everyone misses you. I'm sure\neven KOS-MOS--<f>,[Allen]Vous manquez à tout le monde.\nMême à KOS-MOS...<f>
+8020:139,Allen,"[Allen]Well, she's anti-social as usual, so\nI don't know what she thinks, but\nI bet she misses you, too.<f>","[Allen]Bon, elle est toujours aussi\nantipathique, alors je ne sais ce\nqu'elle pense, mais je parie\nqu'elle vous manque à vous aussi.<f>"
+8020:141,Allen,"[Allen]I'll await your answer. I hope to\nsee you soon, Chief, our Flower\nof First Division.<f>","[Allen]Dans l'attente de votre réponse,\nj'espère vous revoir bientôt, Chef,\nnotre Fleur de la Première Division.<f>"
+8020:143,Shion,"[Shion]Well, he's certainly learned how\nto talk smoothly.<f>","[Shion]Eh bien, il aura au moins appris\nà prendre des gants.<f>"
+8020:145,Shion,[Shion]I can't believe it's been six\nmonths already.<f>,[Shion]Je n'arrive pas à croire que\nça fait déjà 6 mois.<f>

@@ -1,0 +1,43 @@
+id,context,original,text
+ST1860$Mapunits:12,ST1860$Mapunits.Evt,Hangar,Hangar
+ST1860:103,ST1860.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1860:82,ST1860.<init>,Cancelled destination input.,Annulation de la destination.
+ST1860:81,ST1860.<init>,"Awww, Little Master! Please handle your A.G.W.S. with a bit more care.","Ah, Petit Maître ! Faites un peu plus attention en pilotant votre A.G.W.S. "
+ST1860:116,ST1860.<init>,We can't keep fixing it if you keep breaking it as soon as we fix it!,On ne peut pas continuer à le réparer si vous l'endommagez dès qu'on vient de le remettre en état !
+ST1860:104,ST1860.<init>,Please put yourself in our shoes!!,Mettez-vous à notre place !!
+ST1860:80,ST1860.<init>,Arrrgh! Little Master's piloting sure is rough. His cutting edge A.G.W.S. is already falling apart.,Arrrgh ! Petit Maître pilote comme une brute. Son A.G.W.S. dernier cri tombe déjà en morceaux.
+ST1860:78,ST1860.<init>,"And to top things off, he's really strict about being meticulous when fixing it, and he always wants it done immediately.","Pour couronner le tout, il veut absolument que nous soyons méticuleux lorsque nous le réparons, et il veut toujours que ce soit fait tout de suite."
+ST1860:99,ST1860.<init>,"Oh, going out again, Little Master? Then please use another A.G.W.S.","Oh, vous sortez encore, Petit Maître ? Alors veuillez prendre un autre A.G.W.S."
+ST1860:120,ST1860.<init>,Your A.G.W.S. is in no condition to be used yet!,Votre A.G.W.S. n'est pas encore en état !
+ST1860:119,ST1860.<init>,"When Little Master uses an A.G.W.S., it's more often than not a dangerous investigation.","Quand Petit Maître utilise un A.G.W.S., l'examen de celui-ci est dangereux en général."
+ST1860:105,ST1860.<init>,So those of us servicing it have to put our hearts into maintaining it.,Alors ceux d'entre nous qui s'en occupe doivent s'y consacrer pleinement.
+ST1860:90,ST1860.<init>,"Hello, Sir! No one has entered the armory under my watch!","Salut, Chef ! Personne n'est entré dans l'armurie pendant mon tour de garde !"
+ST1860:98,ST1860.<init>,"Oh, Little Master? You can't! You can't just take the weapons...","Oh, Petit Maître ? Ce n'est pas possible ! Vous ne pouvez pas prendre d'arme comme ça..."
+ST1860:92,ST1860.<init>,"I'm the one who always gets in trouble, you know!",C'est toujours moi qui se récolte les ennuis !
+ST1860:100,ST1860.<init>,"Oh, no, no, no!!","Oh, non, non, non !!"
+ST1860:113,ST1860.<init>,"There're all sorts of valuable things, like explosives, in the armory!!","Il y a plein de choses de valeur, comme des explosifs, dans l'armurerie !!"
+ST1860:93,ST1860.<init>,"If you go in there without permission, I'm the one who gets in trouble!","Si vous allez là-dedans sans autorisation, je vais avoir des problèmes !"
+ST1860:117,ST1860.<init>,"What do you want?
+","Que voulez-vous ?
+"
+ST1860:114,ST1860.<init>,This is the armory. This place does not concern guests.,C'est l'armurerie. Cet endroit ne regarde pas les invités.
+ST1860:77,ST1860.<init>,A girl with pink hair? This seems the least likely place you'd come across someone like that.,"Une fille avec des cheveux roses ? C'est vraiment le dernier endroit où on pourrait croiser quelqu'un comme ça, ici."
+ST1860:79,ST1860.<init>,And who is this girl? Is she a musician or something?,Qui est cette fille ? Est-elle musicienne ?
+ST1860:94,ST1860.<init>,It's locked.,C'est fermé.
+ST1860:115,ST1860.<init>,Used /[color(0x329bbe)]Armory Key/[color(0x808080)].,Vous avez utilisé la /[color(0x329bbe)]Clé de l'Arsenal/[color(0x808080)].
+ST1860:95,ST1860.<init>,"Man, those Federation guys messed with them!",Ces gars de la Fédération n'y ont pas été de main morte !
+ST1860:91,ST1860.<init>,I better hurry and adjust them or Little Master will be really mad.,Je ferais mieux de me dépêcher sinon Petit Maître va devenir dingue.
+ST1860:118,ST1860.<init>,What? A guy named Allen? There's no one here by that name.,Quoi ? Un gars du nom d'Allen ? Personne ici ne s'appelle comme ça.
+ST1860:96,ST1860.<init>,Maybe he went down to the Foundation to do some sightseeing?,Il est peut-être allé à la Fondation pour faire du tourisme.
+ST1860:74,ST1860.<init>,'Hangar Station','Station du Hangar'
+ST1860:102,ST1860.KickEvent,"Park
+Isolation Area
+Dock
+Residential Area
+Bridge
+Cancel","Parc
+Zone de Confinement
+Quai
+Zone Résidentielle
+Pont
+Annuler"

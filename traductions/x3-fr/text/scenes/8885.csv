@@ -1,0 +1,24 @@
+id,context,original,text
+8885:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8885:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8885:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8885:113,Heinlein,"[Heinlein]Margulis, what is it?<f>","[Heinlein]Margulis, qu'y a-t-il ?<f>"
+8885:115,Margulis,"[Margulis]Your Eminence, our fleet has already\nsunk 70% of the Federation fleet.<f>","[Margulis]Votre Eminence, notre flotte a\ndéjà englouti 70% de la flotte\nde la Fédération.<f>"
+8885:117,Margulis,[Margulis]All that remains is to await your order.\nGive us the order to attack the Ark.<f>,[Margulis]Nous sommes en attente de vos\nordres. Donnez-nous l'ordre\nd'attaquer l'Arche.<f>
+8885:119,Heinlein,"[Heinlein]Margulis, I don't even recall giving you\nan order to move the fleet.<f>","[Heinlein]Margulis, je ne me souviens même\npas vous avoir donné l'ordre de\ndéplacer la flotte.<f>"
+8885:121,Margulis,[Margulis]Why should we stand by and watch\nwhile the Original Zohar is right\nbefore our eyes?<f>,[Margulis]Pourquoi devrions-nous rester là\nà regarder le Zohar Original\njuste devant nos yeux ?<f>
+8885:123,Margulis,[Margulis]Dmitri Yuriev has already taken action.\nWe can't just hand it over without\nany protest.<f>,[Margulis]Dmitri Yuriev est déjà entré en\naction. Nous ne pouvons pas lui\nlaisser sans rien faire.<f>
+8885:125,Heinlein,"[Heinlein]Know your place, Margulis. Just follow my orders.<f>","[Heinlein]Restez à votre place, Margulis.\nObéissez à mes ordres.<f>"
+8885:127,Margulis,[Margulis]But--<f>,[Margulis]Mais...<f>
+8885:129,Heinlein,"[Heinlein]That is all, Margulis!<f>","[Heinlein]Ca suffit, Margulis !<f>"
+8885:131,Heinlein,[Heinlein]You are not permitted to touch the Ark.\nPull back the fleet and leave Michtam!<f>,[Heinlein]Vous n'avez pas le droit de\ntoucher à l'Arche. Retirez la\nflotte et quittez Michtam !<f>
+8885:133,Margulis,[Margulis]Your Eminence...<f>,[Margulis]Votre Eminence...<f>
+8885:135,Pellegri,[Pellegri]What does this mean? Is he\nsaying to give up on the\nZohar?<f>,[Pellegri]Qu'est-ce que ça veut dire ?\nEst-il en train de dire qu'il\nfaut abandonner le Zohar ?<f>
+8885:137,Margulis,[Margulis]I don't know.<f>,[Margulis]Je ne sais pas.<f>
+8885:139,Margulis,[Margulis]But don't you feel as if something\nhas been out of place...<f>,[Margulis]Mais n'as-tu pas l'impression\nque quelque chose cloche...<f>
+8885:141,Margulis,[Margulis]ever since Rennes-le-Château\nappeared?<f>,[Margulis]depuis l'apparition de\nRennes-le-Château ?<f>
+8885:143,Margulis,"[Margulis]It's as if we are no longer acting\nfor our own objectives, but for\nsome other will.<f>","[Margulis]C'est comme si nous n'agissions\nplus dans nos intérêts, mais pour\nle compte de quelqu'un d'autre.<f>"
+8885:145,Pellegri,[Pellegri]Are you insinuating that His\nEminence is betraying Ormus?<f>,[Pellegri]Insinuez-vous que Son Eminence\na trahi Ormus ?<f>
+8885:147,Pellegri,[Pellegri]Such insolence will not be\nforgiven.<f>,[Pellegri]Une telle insolence ne sera pas\npardonnée.<f>
+8885:149,Pellegri,"[Pellegri]Even for you, Chief Inquisitor.<f>","[Pellegri]Même pour vous, Inquisiteur en\nChef.<f>"
+8885:151,Margulis,[Margulis]I am aware of that. But still--<f>,[Margulis]J'en suis bien conscient.\nMais quand même...<f>

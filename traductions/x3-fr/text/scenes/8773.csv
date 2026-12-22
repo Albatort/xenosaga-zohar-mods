@@ -1,0 +1,20 @@
+id,context,original,text
+8773:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8773:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8773:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8773:113,Jr.,[Jr.]That's--<f>,[Jr.]C'est...<f>
+8773:115,chaos,[chaos]Abel's Ark!<f>,[chaos]L'Arche d'Abel !<f>
+8773:117,Matthews,[Matthews]What's going on?! I thought it\ndisappeared along with the past\nMiltia just a moment ago!<f>,[Matthews]Que se passe-t-il ? Je croyais\nqu'il avait disparu avec la\nMiltia du passé !<f>
+8773:119,Matthews,[Matthews]Hammer! Where the hell are we?!<f>,[Matthews]Hammer ! Où sommes-nous bon sang ?<f>
+8773:121,Hammer,"[Hammer]Coordinates confirmed! We're at\npoint KZ255, Y724.<f>","[Hammer]Coordonnées confirmées ! On est\nau point KZ255, Y724.<f>"
+8773:123,Hammer,[Hammer]It's the same point where we came in\ncontact with the hypersphere.<f>,[Hammer]C'est le même point où nous\nsommes entrés en contact avec\nl'hypersphère.<f>
+8773:125,Matthews,[Matthews]What?!<f>,[Matthews]Quoi ?<f>
+8773:127,MOMO,[MOMO]U.M.N. column pulse received.\nTime axis confirmed. We're in\nthe present!<f>,[MOMO]Impulsion de la colonne U.M.N.\nreçue. Axe temporel confirmé.\nNous sommes dans le présent !<f>
+8773:129,Jr.,"[Jr.]Then, we were never really--<f>","[Jr.]Alors, nous n'avons pas vraiment\nété...<f>"
+8773:131,chaos,[chaos]Right.<f>,[chaos]Exact.<f>
+8773:133,chaos,[chaos]We were trapped in the world of\nShion's subconscious this whole\ntime.<f>,[chaos]Nous étions piégés tout ce temps\ndans le monde du subconscient de\nShion.<f>
+8773:135,chaos,"[chaos]In order to awaken ""that.""<f>","[chaos]Afin de réveiller ""ça"".<f>"
+8773:137,Allen,[Allen]The thing they were unable to\naccomplish in the past...<f>,[Allen]La chose qu'ils étaient incapables\nde réussir dans le passé...<f>
+8773:139,Allen,[Allen]That's why they needed the power of\nboth Shions!<f>,[Allen]C'est pour ça qu'ils avaient besoin\nde la puissance des deux Shion !<f>
+8773:141,MOMO,[MOMO]Captain! There's a powerful\nenergy wave coming from\nAbel's Ark!<f>,[MOMO]Capitaine ! Je détecte une\npuissante vague d'énergie venant\nde l'Arche d'Abel !<f>
+8773:144,MOMO,"[MOMO]Shockwave, incoming!<f>",[MOMO]Onde de choc en approche !<f>

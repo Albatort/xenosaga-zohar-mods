@@ -1,0 +1,6 @@
+id,context,original,text
+REN_B03:9,"bat.msgOpen, battle message",Boost charge rate increased greatly!,La jauge de turbo augmente plus rapidement !
+REN_B03:10,"bat.msgOpen, battle message",T-elos is preparing for a special attack.,T-elos prépare une attaque spéciale.
+REN_B03:11,"bat.msgOpen, battle message",T-elos is analyzing the enemy's remaining break gauge.,T-elos analyse les jauges de rupture de ces ennemis.
+REN_B03:13,"bat.msgOpen, battle message",T-elos is unable to act due to analysis failure.,T-elos ne peut agir à cause de l'échec de l'analyse.
+REN_B03:16,"bat.msgOpen, battle message",T-elos is analyzing the enemy's remaining HP.,T-elos analyse les PV restant de ces ennemis.

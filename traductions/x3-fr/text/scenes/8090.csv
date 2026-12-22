@@ -1,0 +1,58 @@
+id,context,original,text
+8090:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8090:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8090:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8090:113,Shion,"[Shion]So, how are things? Is everyone doing\nwell?<f>",[Shion]Alors ? Comment ça se passe ?\nTout le monde va bien ?<f>
+8090:115,Allen,"[Allen]Yes, they're all fine.<f>","[Allen]Oui, ils vont bien.<f>"
+8090:117,Allen,[Allen]But they don't seem to be very\nhappy with the sudden decision\nto cancel the project.<f>,[Allen]Mais ils ne sont pas très\nheureux de l'annulation\nsoudaine du projet.<f>
+8090:119,Allen,[Allen]I'm not happy about it either.<f>,[Allen]Et moi non plus d'ailleurs.<f>
+8090:121,Shion,[Shion]They didn't give any advance notice?<f>,[Shion]Ils n'ont pas donné de préavis ?<f>
+8090:123,Allen,[Allen]Nothing of the sort.<f>,[Allen]Rien de la sorte.<f>
+8090:125,Allen,"[Allen]Second Division had already\nbegun the next phase along\nwith First Division,<f>","[Allen]La Seconde Division a déjà\ncommencé la phase suivante\navec la Première Division,<f>"
+8090:127,Allen,[Allen]so they wound up putting a lot\nof work to waste. Miyuki said\nthey're all in a really bad mood.<f>,[Allen]alors ils se sont retrouvés avec\nbeaucoup de travail pour rien.\nMiyuki m'a dit qu'ils étaient\nde très mauvaise humeur.<f>
+8090:129,Allen,"[Allen]The government is compensating\nour financial losses,<f>","[Allen]Le gouvernement a compensé\nnos pertes financières,<f>"
+8090:131,Allen,[Allen]but they can't compensate us\nfor the time we spent on this\nproject.<f>,[Allen]mais ils ne peuvent pas\ncompenser tout notre temps\npassé sur ce projet.<f>
+8090:133,Shion,[Shion]Is that really how Second Division\nfeels and not how Miyuki feels?<f>,[Shion]Est-ce vraiment le ressenti de la\nSeconde Division ou bien celui de\nMiyuki ?<f>
+8090:135,Shion,[Shion]That girl was so excited about\nKOS-MOS's weapons development.<f>,[Shion]Le développement des armes de\nKOS-MOS lui tenait tellement à\ncœur.<f>
+8090:137,Allen,[Allen]Hmm? Who is it?<f>,[Allen]Hum ? Qui est-ce ?<f>
+8090:139,Miyuki,[Miyuki]Hi Allen. Is Shion there yet?<f>,[Miyuki]Salut Allen. Shion est déjà là ?<f>
+8090:141,Miyuki,"[Miyuki]Oh, there you are.<f>","[Miyuki]Oh, te voilà.<f>"
+8090:143,Shion,"[Shion]""Oh""?<f>","[Shion]""Oh"" ?<f>"
+8090:145,Shion,[Shion]Is that all you have to say to your\nformer coworker after not seeing her\nfor six months?<f>,[Shion]C'est tout ce que tu as à dire à ton\nancienne collègue que tu n'as pas vue\ndepuis six mois ?<f>
+8090:147,Miyuki,[Miyuki]Six months? We just met last--<f>,[Miyuki]Six mois ? Mais on s'est vu...<f>
+8090:149,Shion,[Shion]Six months ago! Remember?<f>,[Shion]Ca fait six mois.\nTu te souviens ?<f>
+8090:151,Miyuki,"[Miyuki]Oh, uh, yeah, right. Has it really\nbeen that long?<f>",[Miyuki]Oh... euh... ouais... c'est vrai.\nCa fait vraiment si longtemps ?<f>
+8090:153,Allen,[Allen]Huh?<f>,[Allen]Hein ?<f>
+8090:155,Shion,"[Shion]Ah, um, nothing. I can't believe\nMiyuki lost track of time!<f>",[Shion]Ah... hum... rien. C'est dingue\nque Miyuki est perdu la notion\ndu temps !<f>
+8090:157,Miyuki,"[Miyuki]Yeah, I guess time just flew by.<f>","[Miyuki]Ouais, le temps passe si vite.<f>"
+8090:159,Miyuki,"[Miyuki]Anyway I bet you're happy, \nAllen, since you're all alone in a\nhotel room with Shion.<f>","[Miyuki]Bref, je parie que tu dois être aux\nanges, Allen, vu que tu te retrouves\ntout seul avec Shion dans\nune chambre d'hôtel.<f>"
+8090:161,Miyuki,"[Miyuki]Are you planning to enjoy some\n""quality time"" with her after this?<f>","[Miyuki]Tu as prévu de passer du ""bon\ntemps"" avec elle après ?<f>"
+8090:163,Allen,[Allen]Wha-wha-what are you talking\nabout?!<f>,[Allen]Qu... qu... qu'est-ce que\ntu racontes ?!<f>
+8090:165,Miyuki,"[Miyuki]Hehehe, I hit the nail on the head,\nhuh?<f>","[Miyuki]Hé hé hé. J'ai tapé dans le mille,\nhein ?<f>"
+8090:167,Allen,[Allen]Wh-what are you talking about?\nI-I-I'm not that kind of guy!<f>,[Allen]De... de quoi tu parles ? Je...\nje... je ne suis pas de ce genre !<f>
+8090:169,Allen,[Allen]Jeez!<f>,[Allen]Bon sang !<f>
+8090:171,Miyuki,"[Miyuki]Ooo, a little nervous stutter?<f>",[Miyuki]Ooh. Un petit bégaiement\nnerveux ?<f>
+8090:173,Miyuki,[Miyuki]Men are such animals!<f>,[Miyuki]Les hommes sont des animaux !<f>
+8090:175,Shion,[Shion]You two.<f>,[Shion]Toi aussi.<f>
+8090:177,Shion,"[Shion]Miyuki, did you have some reason\nfor calling Allen?<f>","[Shion]Miyuki, pourquoi as-tu appelé\nAllen ?<f>"
+8090:179,Miyuki,"[Miyuki]Oh, yeah. I'm going to need the\nnecessary weapon details by\ntonight.<f>","[Miyuki]Oh, ouais. Je vais avoir besoin\ndes détails sur l'évolution des\narmes pour ce soir.<f>"
+8090:181,Allen,[Allen]Weapons? For what?<f>,[Allen]Des armes ? Pourquoi faire ?<f>
+8090:183,Miyuki,"[Miyuki]For KOS-MOS, of course. Didn't\nTogashi tell you?<f>","[Miyuki]Pour KOS-MOS, bien sûr. Togashi\nne t'en a pas parlé ?<f>"
+8090:185,Miyuki,[Miyuki]There's going to be a public\ndemonstration to show off that\nnew weapon tomorrow.<f>,[Miyuki]Il va y avoir une démonstration\npublic pour dévoiler cette\nnouvelle arme demain.<f>
+8090:187,Miyuki,"[Miyuki]And KOS-MOS is going to be a\npart of it. Rumor is, she's going\nup against it.<f>",[Miyuki]Et KOS-MOS va y participer.\nLa rumeur prétend qu'elle va\nse battre contre elle.<f>
+8090:189,Allen,[Allen]What?! This is the first I've heard\nabout it!<f>,[Allen]Quoi ?! C'est la première fois que\nj'en entends parler !<f>
+8090:191,Allen,"[Allen]Besides, I've already taken\ntoday off, and--<f>","[Allen]En plus, j'ai déjà pris congé,\net...<f>"
+8090:193,Miyuki,[Miyuki]What are you talking about?<f>,[Miyuki]Qu'est-ce que tu racontes ?<f>
+8090:195,Miyuki,[Miyuki]Please send the details by this\nevening. It takes time to put\nthese things together you know.<f>,"[Miyuki]Envoie-moi les détails avant ce\nsoir. Ca demande du temps de\ns'occuper de ça, tu sais.<f>"
+8090:197,Miyuki,"[Miyuki]Anyway, that's how it goes, so\ngood luck, Chief Ridgeley.<f>","[Miyuki]De toute façon, c'est comme ça,\nalors bonne chance, Chef Ridgeley.<f>"
+8090:199,Allen,[Allen]W-wait a minute!<f>,[Allen]A... attends une minute !<f>
+8090:201,Shion,"[Shion]Sounds like you're a pretty busy man,\nChief Ridgeley.<f>","[Shion]Vous avez l'air d'être fort occupé,\nChef Ridgeley.<f>"
+8090:203,Allen,"[Allen]Uh, yeah, I'm sorry. Looks like I\nhave to get back to work.<f>",[Allen]Euh... ouais... je suis désolé. Je\nvais devoir me remettre au boulot.<f>
+8090:205,Allen,"[Allen]I'd actually planned to show you\na good time around town after\nthis, but--<f>","[Allen]J'envisageais de vous faire\nvisiter la ville après,\nmais...<f>"
+8090:207,Shion,[Shion]Don't worry about it.<f>,[Shion]Ne t'en fais pas.<f>
+8090:209,Shion,"[Shion]Hey, do you think I can sit in on the\npublic demonstration tomorrow?<f>","[Shion]Hé, tu crois que je pourrais\nassister à la démonstration\npublic de demain ?<f>"
+8090:211,Shion,"[Shion]I would love to see KOS-MOS and\neveryone else, too. Think that'll be\nall right?<f>",[Shion]J'aimerais bien voir KOS-MOS et\nles autres. Tu penses que c'est\npossible ?<f>
+8090:213,Allen,"[Allen]Oh. Sure, I'll ask the Director\nto let you observe as a special\nadvisor.<f>","[Allen]Oh. Evidemment, je demanderai au\nDirecteur de vous avoir une place en\ntant que conseillère particulière.<f>"
+8090:215,Allen,"[Allen]Officially, you left the company\non a positive note, so I doubt\nthere'll be any problems.<f>","[Allen]Officiellement, vous êtes partie\nà l'amiable, donc je doute que\nça pose problème.<f>"
+8090:217,Allen,[Allen]I'll come by and get you\ntomorrow.<f>,[Allen]Je passerai vous prendre\ndemain.<f>
+8090:219,Shion,[Shion]Sounds good. Thanks.<f>,[Shion]Ca me va. Merci.<f>

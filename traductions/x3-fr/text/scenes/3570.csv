@@ -1,0 +1,6 @@
+id,context,original,text
+3570:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3570:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3570:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3570:131,"talk.Msg, talk window",No response.,Pas de réponse.
+3570:132,"talk.Msg, talk window",Acquired EK Fury Device. Learned the \n$col509030;ether skill$colc0c0c0;: $col404080;Erde Kaiser Fury$colc0c0c0;.,Appareil EK Fury Obtenu. Acquisition de\n$col509030;l'ether $colc0c0c0;: $col404080;Furie Erde Kaiser$colc0c0c0;.

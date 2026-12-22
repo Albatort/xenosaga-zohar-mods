@@ -1,0 +1,13 @@
+id,context,original,text
+E2_EXC09:0,bat.msgPut,$zoom15;$col7AF9FB;25 killed!\n$colc0c0c0;The party is just getting started!$colc0c0c0;,$zoom15;$col7AF9FB;25 getötet!\n$colc0c0c0;Die Party fängt gerade erst an!$colc0c0c0;
+E2_EXC09:1,bat.msgPut,$zoom15;$col7AF9FB;50 killed!\n$colc0c0c0;The 100 party is still going strong!$colc0c0c0;,$zoom15;$col7AF9FB;50 getötet!\n$colc0c0c0;Die 100-Mann-Party trumpft immer wieder auf!$colc0c0c0;
+E2_EXC09:2,bat.msgPut,$zoom15;$col7AF9FB;75 killed!\n$colc0c0c0;The party is at its high!$colc0c0c0;,$zoom15;$col7AF9FB;75 getötet!\n$colc0c0c0;Die Party ist auf ihrem Höhepunkt!$colc0c0c0;
+E2_EXC09:3,bat.msgPut,"$zoom15;$col7AF9FB;90 killed!\n$colc0c0c0;Good job! Hmm? Gettin' tired?\nHere, take this reward from me!$colc0c0c0;",$zoom15;$col7AF9FB;90 getötet!\n$colc0c0c0;Gute Arbeit! Hmm? Langsam müde?\nHier ist eine Belohnung von mir!$colc0c0c0;
+E2_EXC09:4,bat.namePut,$zoom13;Handshake (Aura/Strike),$zoom13;Handschlag (Aura/Schlag)
+E2_EXC09:5,bat.namePut,$zoom13;Proof of Subordination (Strike),$zoom13;Beweis der Subordination (Schlag)
+E2_EXC09:6,bat.namePut,$zoom13;Sweet Whispers (Ice),$zoom13;Süßes Flüstern (Eis)
+E2_EXC09:7,bat.namePut,$zoom13;Trembling Voice (Ice),$zoom13;Zitternde Stimme (Eis)
+E2_EXC09:8,bat.namePut,$zoom13;March of Meros (Quick),$zoom13;Marsch von Meros (Schnell)
+E2_EXC09:9,bat.namePut,$zoom13;Full Moon Serenade (EP Drain),$zoom13;Vollmondserenade (ÄP-Entzug)
+E2_EXC09:11,bat.namePut,$zoom13;Healing Water,$zoom13;Heilendes Wasser
+E2_EXC09:12,bat.namePut,$zoom13;Invitation to a Dance,$zoom13;Aufforderung zum Tanz

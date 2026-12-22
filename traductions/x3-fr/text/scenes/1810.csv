@@ -1,0 +1,5 @@
+id,context,original,text
+1810:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1810:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1810:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1810:124,"talk.Msg, talk window",Board the mono-carrier?<f>,Monter à bord du monorail ?<f>

@@ -1,0 +1,43 @@
+id,context,original,text
+8530:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8530:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8530:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8530:113,young man,[young man]How dare you barge in here\nwithout knocking!<f>,[jeune homme]Comment osez-vous débarquer ici\nsans frapper !<f>
+8530:115,Shion,[Shion]You-you're--<f>,[Shion]Tu... vous êtes...<f>
+8530:117,young man,[young man]Hmm? Have we met before?<f>,[jeune homme]Hmm ? On s'est déjà rencontré ?<f>
+8530:119,Shion,"[Shion]N-no. Um, are you Mr. Winnicot?<f>","[Shion]N... non. Hum, Etes-vous\nM. Winnicot ?<f>"
+8530:121,young Kevin,"[young Kevin]What, is my name that unusual?<f>","[jeune Kevin]Quoi, mon nom est si\nparticulier ?<f>"
+8530:123,Shion,"[Shion]Oh, no, I'm sorry.<f>","[Shion]Oh, non, je suis désolée.<f>"
+8530:125,Shion,"[Shion]Um, Professor Mizrahi is calling you.\nHe wants you to report on Febronia's\ncondition.<f>","[Shion]Hum, le Professeur Mizrahi vous\ndemande. Il veut un rapport sur\nl'état de Febronia.<f>"
+8530:127,young Kevin,"[young Kevin]Oh, it's already that time?<f>","[jeune Kevin]Oh, c'est déjà l'heure ?<f>"
+8530:129,young Kevin,[young Kevin]Understood. I'll get things ready.\nTell him I'll be right up.<f>,[jeune Kevin]Compris. Je vais tout préparer.\nDites-lui que j'arrive.<f>
+8530:131,Shion,[Shion]That boy is Kevin?<f>,[Shion]Ce garçon est Kevin ?<f>
+8530:133,Allen,"[Allen]His face looks similar, but he\ndoesn't have the same\ntemperament.<f>","[Allen]Il y a une ressemblance, mais\nil n'a pas le même tempérament.<f>"
+8530:135,Shion,"[Shion]Yes, but I'm pretty sure it's him.\nThat's Kevin.<f>","[Shion]Oui, mais je suis quasiment sûre\nque c'est lui. C'est Kevin.<f>"
+8530:137,Shion,[Shion]So he was involved with U-TIC.<f>,[Shion]Alors il était avec l'U-TIC.<f>
+8530:139,Allen,"[Allen]Chief, Chief!<f>","[Allen]Chef, Chef !<f>"
+8530:141,Shion,[Shion]What?<f>,[Shion]Quoi ?<f>
+8530:143,Allen,[Allen]Look at this!<f>,[Allen]Regardez !<f>
+8530:145,Shion,[Shion]Outline of the managing OS for a\nweapon system to combat the Gnosis\nphenomenon.<f>,[Shion]Aperçu de la gestion de l'OS\nd’un système d’arme pour lutter\ncontre le phénomène Gnosis.<f>
+8530:147,Shion,[Shion]The effectiveness of a human-modeled\nweapon for Gnosis combat?<f>,[Shion]L'efficacité d'une arme humanoïde\npour combattre les Gnosis ?<f>
+8530:149,Shion,[Shion]Basic theory of a strategically\nmultiple-operation system that obeys\nthe rules of order?<f>,[Shion]Approche théorique d’un système\nstratégique multi-opération qui\nobéit aux lois de l’ordre ?<f>
+8530:151,Shion,"[Shion]Hey, this is KOS-MOS's basic theory.<f>","[Shion]Hé, c'est la théorie fondamentale\nde KOS-MOS.<f>"
+8530:153,Allen,[Allen]It sure is. He must have already been\nworking on the basic design back\nthen.<f>,[Allen]Oui. Il devait déjà travailler\nsur la conception de base à\nl’époque.<f>
+8530:155,Allen,[Allen]It really is Kevin.<f>,[Allen]Il s'agit vraiment de Kevin.<f>
+8530:157,Allen,"[Allen]Chief, what are you doing?!<f>","[Allen]Chef, que faites-vous ?<f>"
+8530:159,Shion,[Shion]What else? Taking a backup.<f>,[Shion]A ton avis ?\nJe fais une copie.<f>
+8530:161,Allen,[Allen]What?! Here?! That's crazy!<f>,[Allen]Quoi ? Ici ?\nC'est de la folie !<f>
+8530:163,Shion,"[Shion]I know it's risky,<f>","[Shion]Je sais que c'est risqué,<f>"
+8530:165,Shion,"[Shion]but with this, we may be able to\nreboot KOS-MOS.<f>","[Shion]mais avec ça, nous pourrions\nêtre en mesure de redémarrer\nKOS-MOS.<f>"
+8530:167,Shion,"[Shion]Sorry, could you distract him\nuntil I'm done? Please?<f>",[Shion]Tu pourrais le distraire pendant\nque je termine ? S'il te plaît ?<f>
+8530:169,Allen,[Allen]Distract him?<f>,[Allen]Le distraire ?<f>
+8530:171,young Kevin,[young Kevin]You're still here?<f>,[jeune Kevin]Vous êtes toujours là ?<f>
+8530:173,Allen,"[Allen]Oh, um, actually, there's something\nI'd like to ask you.<f>","[Allen]Oh... euh... en fait, j'aimerais\nvous demander quelque chose.<f>"
+8530:175,young Kevin,[young Kevin]What? The connection\nexperiment is about to begin.\nCan't you wait until later?<f>,[jeune Kevin]Quoi ? La tentative de connexion\nva bientôt commencer. Ca ne peut\npas attendre ?<f>
+8530:177,Allen,[Allen]It won't take long.<f>,[Allen]Ca ne sera pas long.<f>
+8530:179,Allen,[Allen]It's about the effectiveness of mental\nstabilization in regards to\nRealians.<f>,[Allen]C'est à propos de l’efficacité\nde la stabilisation mentale des\nRealians.<f>
+8530:181,Allen,"[Allen]Chief please, make it quick. I can't\nkeep him much longer.<f>","[Allen]Chef, par pitié, faites vite.\nJe ne vais pas pouvoir le faire\npatienter plus longtemps.<f>"
+8530:183,young Kevin,[young Kevin]Would you stop bothering me?\nI'm in a hurry. Please leave my\nroom at once.<f>,[jeune Kevin]Voulez-vous bien arrêter de\nm'ennuyer ? Je suis pressé.\nVeuillez partir maintenant.<f>
+8530:185,Shion,"[Shion]Uh, um, we're sorry for disturbing\nyou!<f>",[Shion]Euh... hum... nous sommes désolés\nde vous avoir dérangé !<f>
+8530:187,Shion,"[Shion]Come on, Allen, let's go!<f>","[Shion]Viens, Allen, allons-y !<f>"
+8530:189,Allen,"[Allen]What? Oh, right!<f>","[Allen]Quoi ? Oh, j'arrive !<f>"

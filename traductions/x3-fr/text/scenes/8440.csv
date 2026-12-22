@@ -1,0 +1,35 @@
+id,context,original,text
+8440:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8440:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8440:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8440:113,Febronia,[Febronia]Is he...Did the transplant go well?<f>,[Febronia]Est-ce qu'il... La transplantation\ns'est-elle bien passée ?<f>
+8440:115,Shion,"[Shion]Yes. With that quack as the\nsurgeon, I wasn't too sure, but\nsomehow, he managed it.<f>","[Shion]Oui. Avec ce chirurgien de\npacotille, je n'étais pas\nrassurée, mais il y est arrivé.<f>"
+8440:117,Shion,[Shion]He's sleeping in the back now.\nDon't worry. The others are with\nhim.<f>,[Shion]Il dort là-derrière maintenant.\nNe t'inquiète pas. Les autres\nsont avec lui.<f>
+8440:119,Febronia,[Febronia]I see. Good.<f>,[Febronia]Je vois. Bonne nouvelle.<f>
+8440:121,Shion,[Shion]You should rest here for a while.<f>,[Shion]Tu devrais te reposer un peu.<f>
+8440:123,Shion,"[Shion]Replication may be finished,\nbut your body cycle still hasn't\nreturned.<f>","[Shion]La duplication est peut-être\nterminée, mais ton organisme n'a\npas redémarré.<f>"
+8440:125,Febronia,[Febronia]Yes. I'll do that.<f>,[Febronia]Oui. Je vais me reposer.<f>
+8440:127,Shion,"[Shion]Um, thanks. For saving him.<f>","[Shion]Hum, merci. De l'avoir sauvé.<f>"
+8440:129,young girl,"[young girl]Feb, are you okay?<f>","[jeune fille]Feb, tu vas bien ?<f>"
+8440:131,Febronia,"[Febronia]Yes, I'm okay, Shion.\nEverything's fine.<f>","[Febronia]Oui, ça va, Shion.\nTout va bien.<f>"
+8440:133,Shion,[Shion]Your name's Shion?<f>,[Shion]Tu t'appelles Shion ?<f>
+8440:135,young Shion,[young Shion]Yeah. Did you and your friends come\nin that green ship?<f>,[jeune Shion]Ouais. Vous êtes tous venus\nà bord de ce vaisseau vert ?<f>
+8440:137,Shion,[Shion]Green ship?<f>,[Shion]Un vaisseau vert ?<f>
+8440:139,young Shion,[young Shion]Yeah. A pretty ship I've never seen\nbefore came down by the east cave.<f>,[jeune Shion]Ouais. Un joli vaisseau que je\nn'avais jamais vu avant est tombé\nprès de la grotte à l'Est.<f>
+8440:141,young Shion,"[young Shion]You were on it, right?<f>","[jeune Shion]Vous étiez à bord, pas vrai ?<f>"
+8440:143,Shion,[Shion]Could that be the Elsa?<f>,[Shion]Se pourrait-il que ce soit\nl'Elsa ?<f>
+8440:145,chaos,[chaos]Yes. It makes sense for the Elsa to\nhave been sent to the same place\nwith us.<f>,[chaos]Oui. Ce serait logique que l'Elsa\nsoit arrivé au même endroit que\nnous.<f>
+8440:147,chaos,[chaos]We should check it out.<f>,[chaos]Nous devrions aller voir.<f>
+8440:149,young man,[young man]I can't believe you went and did this.<f>,[jeune homme]Je n'arrive pas à croire que\nvous ayez fait ça.<f>
+8440:151,young man,[young man]They're going to question my\nsupervision.<f>,[jeune homme]Ils vont remettre en cause\nma supervision.<f>
+8440:153,Febronia,[Febronia]I did it on my own. I won't\nbring any trouble upon you.<f>,[Febronia]C'était ma décision. Je ne vais\npas te causer d'ennui.<f>
+8440:155,young man,[young man]I certainly hope not.<f>,[jeune homme]J'espère que non.<f>
+8440:157,young man,[young man]It's about time for the Organization\nto show up. Could I ask you all to\nleave?<f>,[jeune homme]L'Organisation va bientôt venir\nnous chercher. Puis-je vous\ndemander de partir ?<f>
+8440:159,young man,[young man]It's only going to complicate matters\nif you are here.<f>,[jeune homme]Ca ne ferait que compliquer\nla situation s'ils vous voient\nici.<f>
+8440:161,Shion,[Shion]What about him?<f>,[Shion]Et pour lui ?<f>
+8440:163,young man,"[young man]Sorry, but he has to stay right here.<f>","[jeune homme]Désolé, mais il va devoir rester\nici.<f>"
+8440:165,young man,[young man]There is going to be serious trouble\nif someone finds out I helped an\nenemy soldier.<f>,[jeune homme]Je vais avoir de graves ennuis\nsi on découvre que j'ai aidé\nun soldat ennemi.<f>
+8440:167,young man,"[young man]Once we're gone, you can do as\nyou please.<f>","[jeune homme]Une fois que nous serons partis,\nvous pourrez faire ce que vous\nvoulez.<f>"
+8440:169,Shion,[Shion]All right.<f>,[Shion]Très bien.<f>
+8440:171,Shion,"[Shion]Shion, thanks for telling me\nabout the ship.<f>","[Shion]Shion, merci de m'avoir parlé\ndu vaisseau.<f>"
+8440:173,young Shion,[young Shion]Sure. Goodbye.<f>,[jeune Shion]Ya pas de quoi. Au revoir.<f>

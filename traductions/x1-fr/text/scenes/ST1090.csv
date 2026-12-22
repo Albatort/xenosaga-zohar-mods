@@ -1,0 +1,4 @@
+id,context,original,text
+ST1090:22,ST1090.<init>,Discovered Segment Address No. 11.,Vous avez découvert l'Adresse Fragmentaire No. 11.
+ST1090:23,ST1090.<init>,It is marked as Segment Address No. 11.,Il est inscrit Adresse Fragmentaire No. 11.
+ST1090:24,ST1090.<init>,"Segment Address No. 11, decoding complete.","Adresse Fragmentaire No. 11, décodage effectué."

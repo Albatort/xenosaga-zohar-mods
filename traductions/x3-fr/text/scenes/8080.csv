@@ -1,0 +1,6 @@
+id,context,original,text
+8080:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8080:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8080:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8080:113,Shion,[Shion]Let's see. I'm supposed to meet\nhim at the hotel.<f>,[Shion]Alors... Je suis censée le\nretrouver à l'hôtel.<f>
+8080:115,Shion,[Shion]There's still some time. I think I'll\nlook around the city.<f>,[Shion]J'ai encore un peu de temps. Je peux\naller faire un tour en ville.<f>

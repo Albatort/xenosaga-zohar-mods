@@ -1,0 +1,9 @@
+id,context,original,text
+9010:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9010:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9010:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9010:113,Shion,[Shion]What is this?<f>,[Shion]Qu'est-ce que c'est ?<f>
+9010:115,Allen,[Allen]It looks like an emergency\nplatform. Is there something\nhere?<f>,[Allen]On dirait un quai de secours.\nIl y a quoi ici ?<f>
+9010:117,Shion,[Shion]I don't know. It's sadness?\nFear?<f>,[Shion]Je ne sais pas. De la tristesse ?\nDe la peur ?<f>
+9010:119,Shion,[Shion]I just feel something here.<f>,[Shion]Je ressens quelque chose ici.<f>
+9010:121,Allen,[Allen]Chief...<f>,[Allen]Chef...<f>

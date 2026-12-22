@@ -1,0 +1,16 @@
+id,context,original,text
+8425:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8425:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8425:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8425:114,Ziggy,[Ziggy]Is someone there?!<f>,[Ziggy]Il y a quelqu'un ?<f>
+8425:116,Shion,[Shion]That's Feb?<f>,[Shion]C'est Feb ?<f>
+8425:118,Shion,"[Shion]Hey, wait!<f>","[Shion]Hé, attends !<f>"
+8425:120,MOMO,[MOMO]Shion! Virgil's getting worse.<f>,[MOMO]Shion ! L'état de Virgil empire.<f>
+8425:122,Jin,"[Jin]His condition is critical! We\nhave to find somewhere to\ntreat him, quickly!<f>",[Jin]Son état est critique ! Il faut\nqu'on trouve un abri pour le\nsoigner et vite !<f>
+8425:124,Jr.,[Jr.]But where?<f>,[Jr.]Mais où ?<f>
+8425:126,Shion,[Shion]Wait! There should be a church up\nahead.<f>,[Shion]Attendez ! Il devrait y avoir\nune église un peu plus loin.<f>
+8425:128,Jr.,[Jr.]A church?<f>,[Jr.]Une église ?<f>
+8425:130,Shion,"[Shion]Yes. When I woke up in this forest, I\nfelt strange.<f>","[Shion]Oui. Lorsque je me suis réveillée\ndans cette forêt, ça m'a fait\nbizarre.<f>"
+8425:132,Shion,"[Shion]But if this is Miltia, and that's Feb,\nthen this is a place I know well.<f>","[Shion]Mais nous sommes sur Miltia, et\nc'était Feb, alors je connais\nbien cet endroit.<f>"
+8425:134,Shion,"[Shion]If we follow her, we should arrive at\nan old church.<f>","[Shion]Si nous la suivons, nous devrions\narriver à une vieille église.<f>"
+8425:136,Jin,[Jin]There's no time to hesitate. Let's\ncarry him there.<f>,[Jin]Il n'y a pas à hésiter.\nEmmenons-le là-bas.<f>

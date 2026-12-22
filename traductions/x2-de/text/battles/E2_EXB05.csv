@@ -1,0 +1,25 @@
+id,context,original,text
+E2_EXB05:0,bat.msgPut,$zoom15;$colc0c0c0;Big Waaaaaaaave!,$zoom15;$colc0c0c0;Große Weeelleeee!
+E2_EXB05:1,bat.msgPut,$zoom15;$colc0c0c0;Seems unhappy.,$zoom15;$colc0c0c0;Scheint unglücklich zu sein.
+E2_EXB05:2,bat.namePut,$zoom13;Knuckle Crush (Strike),$zoom13;Knöchelstoß (Schlag)
+E2_EXB05:3,bat.namePut,$zoom13;Air Riding (Strike/L Stun),$zoom13;Luftreiten (Schlag/L Betäubung)
+E2_EXB05:4,bat.msgPut,$zoom15;$colc0c0c0;Deion starts to sniff around!,$zoom15;$colc0c0c0;Deion beginnt herumzuschnüffeln!
+E2_EXB05:5,bat.msgPut,$zoom15;$colc0c0c0;Charging towards the smell!,$zoom15;$colc0c0c0;Geht auf den Geruch zu!
+E2_EXB05:6,bat.namePut,$zoom13;Tail Slash (Slash),$zoom13;Schweifschlag (Hieb)
+E2_EXB05:7,bat.namePut,$zoom13;Heave (Strike),$zoom13;Heben (Schlag)
+E2_EXB05:8,bat.namePut,$zoom13;Seed Bomb (Aura),$zoom13;Keimbombe (Aura)
+E2_EXB05:9,bat.namePut,$zoom13;Quick,$zoom13;Schnell
+E2_EXB05:10,bat.namePut,$zoom13;Down Force (L Heavy),$zoom13;Kraft Runter (L Schwer)
+E2_EXB05:11,bat.namePut,$zoom13;Down Ether (L Ether PD),$zoom13;Äther Runter (L Äther PR)
+E2_EXB05:12,bat.namePut,$zoom13;Down P Def (L Weak),$zoom13;Pabw Runter (L Schwach)
+E2_EXB05:13,bat.namePut,$zoom13;Down E Def (L Ether DD),$zoom13;Äabw Runter (L Ether VR)
+E2_EXB05:15,bat.msgPut,$zoom15;$colc0c0c0;Broke the Sanchin stance!,$zoom15;$colc0c0c0;Sanchin-Haltung durchbrochen!
+E2_EXB05:16,bat.namePut,$zoom13;Low Right Roundhouse Kick (Strike),$zoom13;Niedriger rechter Rundtritt (Schlag)
+E2_EXB05:17,bat.namePut,$zoom13;Revised Rakshasa 27F (Strike),$zoom13;Veränderte Rakshasa 27F (Schlag)
+E2_EXB05:18,bat.namePut,$zoom13;Sanchin Stance,$zoom13;Sanchin-Haltung
+E2_EXB05:19,bat.msgPut,$zoom15;$colc0c0c0;Sanchin stance! Taking a counterattack stance.,$zoom15;$colc0c0c0;Sanchin-Haltung! Nehme Gegenangriffhaltung ein.
+E2_EXB05:20,bat.namePut,$zoom13;Battle Focus,$zoom13;Kampfkonzentration
+E2_EXB05:21,bat.namePut,$zoom13;Whispering Rain (Thunder/L Blind),$zoom13;Flüsternder Regen (Blitz/L Blend)
+E2_EXB05:22,bat.namePut,$zoom13;Boost 1,$zoom13;Turbo 1
+E2_EXB05:23,bat.namePut,$zoom13;Miracle Star,$zoom13;Wunderstern
+E2_EXB05:24,bat.namePut,$zoom13;Curse,$zoom13;Fluch

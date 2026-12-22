@@ -1,0 +1,14 @@
+id,context,original,text
+E2_EVE75:0,bat.msgPut,$zoom15;$colc0c0c0;Analyzing drained body fluid.$colc0c0c0;,$zoom15;$colc0c0c0;Analyse du fluide vital absorbé.$colc0c0c0;
+E2_EVE75:1,bat.msgPut,$zoom15;$colc0c0c0;Failed genome analysis.$colc0c0c0;,$zoom15;$colc0c0c0;Echec de l'analyse génome.$colc0c0c0;
+E2_EVE75:2,bat.msgPut,$zoom15;$colc0c0c0;Completed genome analysis.$colc0c0c0;,$zoom15;$colc0c0c0;Analyse génome terminée.$colc0c0c0;
+E2_EVE75:3,bat.msgPut,$col7AF9FB;$zoom15;The body becomes slightly tougher.,$col7AF9FB;$zoom15;L'organisme devient légèrement plus résistant.
+E2_EVE75:4,bat.namePut,$zoom13;Horizontal Strike (Strike),$zoom13;Frappe horizontale (Impact)
+E2_EVE75:5,bat.namePut,$zoom13;Scoop Up (Strike),$zoom13;Uppercut (Impact)
+E2_EVE75:6,bat.namePut,$zoom13;Quick,$zoom13;Célérité
+E2_EVE75:7,bat.namePut,$zoom13;Down Force (L Heavy),$zoom13;Réduction Force (Masse L)
+E2_EVE75:8,bat.namePut,$zoom13;Drain Fluids,$zoom13;Absorption des fluides
+E2_EVE75:9,bat.namePut,$zoom13;Boost 1,$zoom13;Turbo 1
+E2_EVE75:10,bat.namePut,$zoom13;Almighty Calus,$zoom13;Tout-puissant Calus
+E2_EVE75:11,bat.namePut,$zoom13;Drain Fluids (Drain HP),$zoom13;Absorption des fluides (Absorption PV)
+E2_EVE75:12,bat.namePut,$zoom13;Drain Spirit (Drain EP),$zoom13;Absorption psychique (Absorption PE)

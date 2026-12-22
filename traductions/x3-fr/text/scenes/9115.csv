@@ -1,0 +1,36 @@
+id,context,original,text
+9115:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9115:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9115:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9115:113,Allen,"[Allen]Stop! Please, stop this!<f>","[Allen]Arrête ! S'il te plaît, arrête !<f>"
+9115:115,Jr.,"[Jr.]Get out of the way, Allen!<f>","[Jr.]Ne reste pas là, Allen !<f>"
+9115:117,Jin,"[Jin]Yes, I'm afraid I'll have to ask\nyou not to interfere.<f>","[Jin]Oui, je vais devoir te demander\nde ne pas intervenir.<f>"
+9115:119,Allen,"[Allen]No, I won't move!<f>","[Allen]Non, je ne bougerai pas !<f>"
+9115:121,Allen,"[Allen]Chief, guys, everyone get a hold of\nyourselves.<f>","[Allen]Chef, les amis, restez calme.<f>"
+9115:123,Allen,[Allen]What are you all trying to prove by\nfighting like this?!<f>,[Allen]Qu'essayez-vous de prouver en\nvous battant ?<f>
+9115:125,Allen,[Allen]I've had enough! I didn't come\nhere to do something\nmeaningless like this!<f>,[Allen]J'en ai assez ! Je ne suis pas\nvenu jusqu'ici pour faire quelque\nchose d'aussi insensée !<f>
+9115:127,Allen,"[Allen]We're all fighting to protect the\nuniverse so we could all survive,\nright?!<f>","[Allen]Nous nous battons tous pour\nprotéger l'univers et survivre,\nnon ?<f>"
+9115:129,Kevin,[Kevin]You still don't understand? The\ncries of the powerless is what's\nmeaningless.<f>,[Kevin]Tu ne comprends toujours pas ?\nCe sont les cris des impuissants\nqui n'ont pas de sens.<f>
+9115:131,Kevin,[Kevin]Your pathetic voice will reach no\none.<f>,[Kevin]Ta voix pathétique n'atteindra\npersonne.<f>
+9115:133,Allen,"[Allen]That's enough, Kevin!<f>","[Allen]Ca suffit, Kevin !<f>"
+9115:135,Allen,[Allen]Are you saying you're the only\nones who can save the world?!<f>,[Allen]Es-tu en train de dire que vous\nêtes les seuls à pouvoir sauver\nle monde ?<f>
+9115:137,Allen,[Allen]Are you saying that it's\nimpossible for us?!<f>,[Allen]Es-tu en train de dire que c'est\nimpossible pour nous ?<f>
+9115:139,Kevin,[Kevin]Exactly. You cannot save the\nuniverse or Shion.<f>,"[Kevin]Exactement. Vous ne pouvez sauver\nni l'univers, ni Shion.<f>"
+9115:141,Allen,[Allen]That's not true!<f>,[Allen]Ce n'est pas vrai !<f>
+9115:143,Allen,[Allen]Everyone here is resolved to face\nthis fight.<f>,[Allen]Tout le monde ici est prêt à\ny faire face.<f>
+9115:145,Allen,[Allen]No one can laugh at that resolve!<f>,[Allen]Et personne n'a le droit de se\nmoquer de notre volonté !<f>
+9115:147,Kevin,[Kevin]Resolve? Do you think we Testaments\nlack resolve?<f>,[Kevin]Volonté ? Penses-tu que les\nTestaments manquent de volonté ?<f>
+9115:149,Allen,[Allen]Yes! You lost confidence in\nyour ability to live as human\nbeings and just ran away!<f>,[Allen]Oui ! Vous avez perdu confiance en\nvotre capacité de vivre en tant\nqu'êtres humains et vous avez fui !<f>
+9115:151,Allen,"[Allen]Because they were scared of\ndeath, because they couldn't\nstand being weak,<f>","[Allen]Parce qu'ils avaient peur de la\nmort, parce qu'ils ne supportaient\npas d'être faibles,<f>"
+9115:153,Allen,"[Allen]Virgil, Voyager, Yuriev, and even\nOrmus.<f>","[Allen]Virgil, Voyager, Yuriev et même\nOrmus.<f>"
+9115:155,Allen,[Allen]They were all just trying to run\naway from the harshness of\nreality!<f>,[Allen]Ils essayaient tous de fuir la\ndure réalité !<f>
+9115:157,Allen,[Allen]The power of the Testaments?<f>,[Allen]Le pouvoir des Testaments ?<f>
+9115:159,Allen,[Allen]All you're doing is using that\ntremendous power to run away!<f>,[Allen]Vous ne faites qu'utiliser cet\nénorme pouvoir pour vous défiler !<f>
+9115:161,Kevin,"[Kevin]Then, are you saying you have that\nresolve?<f>",[Kevin]Alors tu es en train de dire que\ntu as cette volonté ?<f>
+9115:163,Kevin,[Kevin]You have no power. You can't even\nwin the heart of the one single\nwoman you love.<f>,[Kevin]Tu n'as aucun pouvoir. Tu n'es\nmême pas capable de gagner le cœur\nde la seule femme que tu aimes.<f>
+9115:165,Kevin,[Kevin]What resolve does a man like you\nhave?!<f>,[Kevin]Quel genre de volonté a un homme\ncomme toi ?<f>
+9115:167,Allen,"[Allen]That's right, I'm a weak human\nbeing.<f>","[Allen]C'est vrai, je suis un être\nfaible.<f>"
+9115:169,Allen,"[Allen]And to you, I'm only an\ninsignificant, powerless creature.<f>","[Allen]Et pour toi, je ne suis qu'une\ncréature insignifiante et\nimpuissante.<f>"
+9115:171,Allen,[Allen]But I'll never leave the Chief\nand run!<f>,[Allen]Mais je n'abandonnerai jamais le\nChef pour m'enfuir !<f>
+9115:173,Allen,"[Allen]I will stand firm on this spot\nand save her, no matter what!<f>",[Allen]Je me tiendrai immobile quoi\nqu'il arrive !<f>
+9115:175,Kevin,[Kevin]Very well.<f>,[Kevin]Très bien.<f>

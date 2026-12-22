@@ -1,0 +1,7 @@
+id,context,original,text
+ST2520:41,ST2520.<init>,Discovered Segment Address No. 15.,Vous avez découvert l'Adresse Fragmentaire No. 15.
+ST2520:42,ST2520.<init>,It is marked as Segment Address No. 15.,Il est inscrit Adresse Fragmentaire No. 15.
+ST2520:43,ST2520.<init>,"Segment Address No. 15, decoding complete.","Adresse Fragmentaire No. 15, décodage effectué."
+ST2520:44,ST2520.yesno,"Yes
+No","Oui
+Non"

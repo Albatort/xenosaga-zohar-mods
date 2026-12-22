@@ -1,0 +1,91 @@
+## Répliques de lieux et de combats laissées en anglais par Noug. Format : voir tools/x3_complete.py.
+## x3 ne replie pas les bulles : couper avec \n et garder <lN> = nombre de lignes.
+## Termes de Noug : Zohar original. Les mots-clés <k...> sont repris tout seuls dans les lignes KeyWait.
+
+@ text/scenes/*.csv
+Board the E.S.?<f> = Monter dans l'E.S. ?<f>
+Disembark the E.S.?<f> = Descendre de l'E.S. ?<f>
+Yes\nNo = Oui\nNon
+
+@ text/battles/*.csv
+Evasion and Accuracy increased! = Esquive et précision augmentées !
+Speed, Evasion, and Accuracy increased! = Vitesse, esquive et précision augmentées !
+Boost charge rate increased greatly! = La jauge de turbo se remplit bien plus vite !
+Virgil is preparing for a special attack. = Virgil prépare une attaque spéciale.
+Anima Awakening = Éveil de l'Anima
+
+@ text/scenes/1210.csv
+#1210:140 = [Jr.]<l2>Mince.<w15> On dirait qu'on\nne peut pas entrer.<w45>
+#1210:143 = [Jin]<l2>Hmm...<w15> Nous ferions\nmieux de faire demi-tour.<w45>
+#1210:144 = [MOMO]<l2>On ne peut pas entrer<w15>\nsans autorisation.<w45>
+#1210:145 = [chaos]<l3>On ne peut pas entrer\nsans autorisation.<w15>\nRevenons plus tard.<w45>
+#1210:146 = [Ziggy]<l2>Il semble qu'il faille\nrevenir plus tard.<w45>
+
+@ text/scenes/1290.csv
+#1290:143 = [Oksana]<l5>Eh bien !<w15> Je n'ai jamais vu\nde client aussi violent !<w15>\nSi vous n'aviez rien cassé,\nvous auriez pu obtenir\ndes <kinformations> utiles.<w45>
+#1290:154 = [Oksana]<l3>Vous voulez savoir ce que c'est ?<w15>\nEh bien, je ne le dirai pas\nà des brutes comme vous !<w45>
+#1290:158 = [Oksana]<l2>Patron !<w15> Patron !<w15>\nDes voleurs !<w45>
+#1290:159 = [Oksana]<l3>N'abîmez pas les objets\ndu restaurant !<w15> Je vais\nappeler le gérant !<w45>
+#1290:160 = [Oksana]<l3>Oh, non !<w15> Vous allez avoir\ndes ennuis !<w15> Je vous en prie,\narrêtez !<w45>
+#1290:161 = [Oksana]<l2>Ne faites pas ça, je vous en prie !<w15>\nUn peu de douceur !<w45>
+#1290:162 = [Oksana]<l2>Mais qu'est-ce que vous faites ?<w15>\nVous avez cassé la caisse !<w45>
+
+@ text/scenes/1350.csv
+#1350:114 = Quelque chose est coincé.
+#1350:115 = Donner un coup de pied ?<f>
+
+@ text/scenes/1470.csv
+#1470:121 = [Juli]<l3>Omega et Abel...<w15>\nDmitri Yuriev a maintenant tout\nce qu'il voulait.<w45>
+#1470:122 = [Juli]<l3>Il ne lui reste que le <kZohar original>\nsur Michtam.<w15> Une fois qu'il l'aura, il\npense pouvoir surpasser même U-DO.<w45>
+#1470:124 = [Juli]<l2>Son plan centenaire est sur le point\nde se réaliser.<w45>
+#1470:125 = [Juli]<l4>Mais je ne crois pas qu'il mesure\nlui-même le prix que nous\naurons à payer\nen échange.<w45>
+#1470:126 = [Canaan]<l3>Hmm ?<w15> Vous avez besoin\nde quelque chose ?<w15> Ce n'est pas\nle moment de s'inquiéter pour moi.<w45>
+#1470:127 = [Canaan]<l2>Pour l'instant, ne pensez qu'aux\n<kchiffres et stratégies de combat>.<w45>
+#1470:129 = [Canaan]<l1>Ça ne me ressemble pas ?<w45>
+#1470:130 = [Canaan]<l2>Je ne sais pourquoi, ces mots\nsont gravés dans mon esprit.<w45>
+
+@ text/scenes/2320.csv
+#2320:148 = [Porte du Quartier Commercial]Veuillez entrer le mot de passe pour continuer.<f>
+#2320:150 = [Porte du Quartier Commercial]Mot de passe confirmé. Ouverture de la porte.
+#2320:151 = [Porte du Quartier Commercial]Échec de la confirmation du mot de passe.
+
+@ text/scenes/2670.csv
+#2670:125 = →Église
+
+@ text/scenes/2780.csv
+#2780:113 = [Aizen]<l4>Hmm. On dirait que vous avez vos\npropres problèmes.<w15> Si vous voyez\n<kMai>, dites-lui de revenir tout\nde suite, je vous prie.<w45>
+#2780:115 = [Aizen]<l4>Désolé pour ce malentendu.<w15>\nU-TIC m'a tout pris.<w15>\nCet endroit était autrefois\nplein de vie.<w45>
+#2780:116 = [Aizen]<l3>Je suis sûr que Mai se bat pour rendre\nà la mine sa splendeur d'antan.<w15>\nMais je ne peux m'empêcher de m'inquiéter.<w45>
+#2780:120 = [Aizen]<l2>Au fait, vous connaissez\nles <kCoupons Challenge> ?<w45>
+#2780:122 = [Aizen]<l3>J'y suis accro, moi aussi.<w15>\nJ'ai hâte de voir le 777e\ntirage !<w45>
+#2780:123 = [Jr.]<l4>Le 777e tirage des Coupons Challenge ?<w15>\nJe crois que Shion a dit qu'elle\navait raté le billet gagnant, dont le\nnuméro était dans les soixante.<w45>
+#2780:124 = [Shion]<l3>Le 777e tirage des Coupons\nChallenge ?!<w15> C'est celui que j'ai raté !<w15> Le premier prix...<w15>\nle numéro était dans les soixante, je crois.<w45>
+#2780:125 = [KOS-MOS]<l4>Le tirage des Coupons Challenge.<w15>\nMes conversations avec Shion\nindiquent que le premier numéro\nétait dans les soixante.<w45>
+#2780:126 = [Jin]<l3>Le tirage des Coupons Challenge ?<w15>\nJe crois que le numéro gagnant\nétait dans les soixante.<w45>
+#2780:127 = [MOMO]<l3>Shion m'a dit un jour que le premier\nnuméro du 777e tirage\nétait dans les soixante.<w45>
+#2780:128 = [chaos]<l4>Le tirage des Coupons Challenge ?<w15>\nShion m'a dit qu'elle avait raté\nle billet gagnant, dont le numéro\nétait dans les soixante.<w45>
+#2780:129 = [Ziggy]<l3>Le 777e tirage des Coupons Challenge ?<w15>\nShion a dit un jour que le premier\nnuméro était dans les soixante.<w45>
+#2780:130 = [Mai]<l4>Je suis désolée.<w15> J'étais persuadée\nque vous travailliez pour eux.<w15>\nJe ferais tout pour savoir ce qui\nest arrivé à mon <kpère>.<w45>
+#2780:132 = [Mai]<l3>Si mon père est encore en vie, il doit\nêtre retenu prisonnier quelque part\ndans Labyrinthos.<w45>
+#2780:133 = [Mai]<l2>Je vous en prie,<w15> si vous trouvez un indice,\nquoi que ce soit, dites-le-moi.<w45>
+#2780:134 = [Mai]<l2>Oh, c'est vous.<w15> Vous avez appris\nquelque chose sur mon <kpère> ?<w15>
+#2780:135 = [Mai]<l3>Pas besoin d'entendre votre réponse,\nje le vois sur vos visages.<w15>\nJe m'en doutais.<w45>
+#2780:136 = [Mai]<l4>Ça ira !<w15> Je me sens libérée\nd'un poids !<w15>\nEn fait,<w15> je crois que je vais vivre\nde façon encore plus positive !<w45>
+#2780:137 = [Mai]<l4>Merci de m'avoir dit la vérité !<w15>\nJe poursuivrai l'œuvre de mon père.\nAvec mon grand-père, nous rendrons\nà cette mine sa gloire d'antan !<w45>
+#2780:138 = [Mai]<l2>Voici pour vous remercier !<w15>\nPrenez-le, je vous en prie !<w45>
+
+@ text/scenes/9248.csv
+#9248:116 = [Jr.]Qu'est-ce que c'est ? Ils se remettent\nà entrer en résonance ?<f>
+#9248:118 = [chaos]Non, c'est... Ils ne résonnent pas\navec nous.<f>
+#9248:120 = [chaos]Ils résonnent avec le Zohar\noriginal qui se trouve plus loin.<f>
+#9248:122 = [Jr.]Avec le Zohar original ?\nTu es sûr que c'est sans danger ?<f>
+#9248:124 = [chaos]Je ne sais pas. Mais les ondes\ndu Zohar deviennent nettement\nplus fortes.<f>
+#9248:126 = [chaos]Ce phénomène est sans doute\nprovoqué par...<f>
+#9248:128 = [Jr.]Mon fichu père.<f>
+#9248:130 = [Ziggy]Autrement dit, il faut supposer\nque le Zohar est tombé entre\nles mains de Dmitri Yuriev.<f>
+#9248:132 = [chaos]La disparition des planètes\nsemble s'accélérer à mesure que\nla puissance du Zohar se libère.<f>
+#9248:134 = [chaos]Elle finira par toucher toute la\nFédération Galactique. Il faut\nl'arrêter avant que ça n'arrive !<f>
+#9248:136 = [Jr.]Ouais, on va l'arrêter. Et on\nva aussi récupérer Gaignun !<f>
+
+@ text/captions/mov/s073120.csv
+#s073120:163 = Arrête, T-elos.

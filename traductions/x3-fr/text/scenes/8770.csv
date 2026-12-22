@@ -1,0 +1,8 @@
+id,context,original,text
+8770:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8770:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8770:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8770:113,Matthews,[Matthews]Is everyone okay?!<f>,[Matthews]Tout le monde va bien ?<f>
+8770:115,Ziggy,"[Ziggy]Yeah, everything seems fine.<f>","[Ziggy]Oui, ça a l'air d'aller.<f>"
+8770:117,Matthews,"[Matthews]Hammer, hurry up and give us a\ndamage report and our current\nposition.<f>","[Matthews]Hammer, dépêche-toi de nous faire\nun rapport des dégâts et indique\nnotre position.<f>"
+8770:119,Hammer,[Hammer]Roger... Huh?!<f>,[Hammer]Bien reçu... Huh?<f>

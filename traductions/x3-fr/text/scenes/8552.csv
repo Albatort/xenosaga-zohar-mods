@@ -1,0 +1,9 @@
+id,context,original,text
+8552:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8552:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8552:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8552:113,Shion,[Shion]Shion? Wait. Where are you going?<f>,[Shion]Shion ? Attends. Où vas-tu ?<f>
+8552:115,young Shion,[young Shion]This is a shortcut.<f>,[jeune Shion]C'est un raccourci.<f>
+8552:117,Shion,"[Shion]Oh. Oh, yeah that's right.<f>","[Shion]Oh. oh, oui c'est vrai.<f>"
+8552:119,young Shion,[young Shion]Come on!<f>,[jeune Shion]Viens !<f>
+8552:121,Shion,[Shion]Right.<f>,[Shion]J'arrive.<f>

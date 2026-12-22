@@ -1,0 +1,102 @@
+id,context,original,text
+SCE01015:512,SCE01015.play,I see.,Je vois.
+SCE01015:513,SCE01015.play,I understand the basic specs.,Je comprends les spécificités de base.
+SCE01015:567,SCE01015.play,"So, where's the actual field data?","Mais, où sont les données pratiques ?"
+SCE01015:585,SCE01015.play,"Well, it's not quite ready...",Elles ne sont pas prêtes...
+SCE01015:457,SCE01015.play,All I can provide today is up to A-7.,Je ne peux vous fournir que jusqu'à A-7.
+SCE01015:566,SCE01015.play,So you don't have it?/[wait(55)],Alors vous ne les avez pas ?/[wait(55)]
+SCE01015:587,SCE01015.play,Well...,Eh bien...
+SCE01015:584,SCE01015.play,"We'll begin testing with a mock-up unit
+very soon, but the system is still
+a little unstable, and...","Nous allons commencer une maquette
+très bientôt, mais le système est
+encore un peu instable, et..."
+SCE01015:461,SCE01015.play,Aren't you just making excuses?,Cherchez-vous des excuses ?
+SCE01015:529,SCE01015.play,"Listen, Chief Uzuki.","Ecoutez, Chef Uzuki."
+SCE01015:591,SCE01015.play,Why do you think you're on this ship?,"Pourquoi pensez-vous être
+sur ce vaisseau ?"
+SCE01015:576,SCE01015.play,Think about that for a moment./[wait(70)],Réfléchissez-y un peu./[wait(70)]
+SCE01015:577,SCE01015.play,"This fleet may be newly outfitted,
+but it was assembled under major
+time constraints.","Cette flotte est peut-être récente,
+mais elle a été assemblée
+en un temps record."
+SCE01015:460,SCE01015.play,"And we have A.G.W.S. units, but the
+100-Series Observational Units that go
+with them aren't available until later.","Et nous avons des A.G.W.S., mais les
+unités d'observation de Série 100 qui
+vont avec ne sont pas encore disponibles."
+SCE01015:588,SCE01015.play,"What would happen, if by some chance,
+we were attacked by those things?","Que se passerait-il si nous étions
+attaqués par ces choses ?"
+SCE01015:511,SCE01015.play,"I don't think I need to describe
+the outcome to you.",Je pense que vous en devinez l'issue.
+SCE01015:573,SCE01015.play,"The purpose of KOS-MOS' deployment
+was to address this issue.","C'est bien pour cette raison que
+KOS-MOS a été créée."
+SCE01015:551,SCE01015.play,Or am I mistaken?,Ou je me trompe ?!
+SCE01015:541,SCE01015.play,"N-no, Sir...","N-Non, Monsieur..."
+SCE01015:530,SCE01015.play,"Listen, you're not in a
+laboratory anymore.","Ecoutez, vous n'êtes plus
+dans un laboratoire là."
+SCE01015:597,SCE01015.play,You're on a warship.,Vous êtes sur un vaisseau de guerre.
+SCE01015:578,SCE01015.play,This is a battlefield!,Le champ de bataille !
+SCE01015:520,SCE01015.play,"KOS-MOS was supposed to be
+our frontline defense here,","KOS-MOS était censée constituer
+notre première ligne de défense,"
+SCE01015:620,SCE01015.play,"and now you're telling us
+it hasn't even woken up yet?!","et vous nous dites qu'elle
+n'est pas encore réveillée ?!"
+SCE01015:574,SCE01015.play,"There's no point in having a weapon
+that can't even get out of bed!","A quoi peut bien servir une arme qui
+n'arrive même pas à sortir du lit !"
+SCE01015:570,SCE01015.play,"That thing's only meaningful to us
+when it's fully operational!","Cette chose n'a pas d'utilité si
+elle n'est pas opérationnelle !"
+SCE01015:590,SCE01015.play,Why can't you...,Pourquoi ne pouvez pas...
+SCE01015:527,SCE01015.play,"Let it go, Commander.","Arrêtez, Commandant."
+SCE01015:575,SCE01015.play,"These people are working under
+serious time constraints,","Ces gens travaillent vraiment
+sous pression,"
+SCE01015:637,SCE01015.play,just like our own squadron.,tout comme notre propre escadron.
+SCE01015:465,SCE01015.play,"Besides, they're only one step away
+from actual field testing.","Et ils sont presque arrivés aux tests
+de conditions réelles."
+SCE01015:518,SCE01015.play,"In the end, we all want to see this
+operation completed without having to
+resort to that thing,","Nous voulons tous pouvoir terminer
+cette mission sans avoir à recourir
+à cette chose,"
+SCE01015:624,SCE01015.play,don't we?,n'est-ce pas ?
+SCE01015:548,SCE01015.play,"Of course, Captain,","Bien sûr, Capitaine,"
+SCE01015:623,SCE01015.play,but I believe...,mais je crois...
+SCE01015:448,SCE01015.play,...Arg! Who's calling me...,... Arg ! Qui est-ce qui m'appelle...
+SCE01015:519,SCE01015.play,Is there a problem?,Il y a un problème ?
+SCE01015:550,SCE01015.play,"Oh, uh, no.","Oh, euh, non."
+SCE01015:568,SCE01015.play,Something urgent's come up...,Une urgence...
+SCE01015:517,SCE01015.play,If you will excuse me.,Veuillez m'excuser.
+SCE01015:514,SCE01015.play,I wonder what's wrong?,Je me demande ce qu'il lui prend ?
+SCE01015:510,SCE01015.play,I don't know...,Je ne sais pas...
+SCE01015:586,SCE01015.play,"Well, never mind.",Peu importe.
+SCE01015:571,SCE01015.play,"That's enough for today,
+Chief Uzuki.","Ce sera tout pour aujourd'hui,
+Chef Uzuki."
+SCE01015:528,SCE01015.play,"Let me know if any
+new developments arise.",Je tiens à savoir s'il y a du nouveau.
+SCE01015:515,SCE01015.play,"I'm sorry we failed to meet your
+expectations.","Je suis désolée de ne pas avoir
+répondu à vos attentes."
+SCE01015:549,SCE01015.play,"Oh, there's no need to apologize.","Oh, il n'y a pas besoin de vous excuser."
+SCE01015:589,SCE01015.play,What's important to us is,"L'important, c'est la fiabilité du système"
+SCE01015:633,SCE01015.play,"how reliable the system is
+once we start using it.",une fois que nous l'utiliserons.
+SCE01015:563,SCE01015.play,"Rushing the project
+won't get us anywhere,",Allez trop vite n'apportera rien de bon.
+SCE01015:676,SCE01015.play,"so just calm down and take
+as much time as you need.","Alors restez calme et
+prenez le temps qu'il vous faudra."
+SCE01015:572,SCE01015.play,"The government's funding it all,
+anyway, right?","Le gouvernement finance tout
+de toute façon, pas vrai ?"
+SCE01015:596,SCE01015.play,You must be tired.,Vous devez être fatiguée.
+SCE01015:569,SCE01015.play,Take the rest of the day off.,Prenez le reste de votre journée.

@@ -1,0 +1,17 @@
+id,context,original,text
+E2_OLM08:0,bat.namePut,$zoom13;Maximilian G4 (Pierce),$zoom13;Maximilian G4 (Schuss)
+E2_OLM08:1,bat.namePut,$zoom13;Grenade (Fire),$zoom13;Granate (Feuer)
+E2_OLM08:2,bat.namePut,$zoom13;Hyams P88R (Pierce),$zoom13;Hyams P88R (Schuss)
+E2_OLM08:3,bat.namePut,$zoom13;Flash Grenade (L Blind),$zoom13;Blitzgranate (L Blend)
+E2_OLM08:4,bat.namePut,$zoom13;Double Tap (Pierce),$zoom13;Doppelloch (Schuss)
+E2_OLM08:5,bat.namePut,$zoom13;Full Magazine Shot (Pierce),$zoom13;Voller Magazinschuss (Schuss)
+E2_OLM08:7,bat.namePut,$zoom13;Retreat (Fire),$zoom13;Rückzug (Feuer)
+E2_OLM08:9,bat.namePut,$zoom13;Medeia (Pierce/L Poison),$zoom13;Medeia (Schuss/L Gift)
+E2_OLM08:10,bat.namePut,$zoom13;Ismene (Beam),$zoom13;Ismene (Strahl)
+E2_OLM08:11,bat.namePut,$zoom13;Antigone (Beam),$zoom13;Antigone (Strahl)
+E2_OLM08:13,bat.msgPut,$col7AF9FB;$zoom15;Anti-attribute voltage increases!,$col7AF9FB;$zoom15;Antiattributspannung steigt!
+E2_OLM08:14,bat.msgPut,$col7AF9FB;$zoom15;Anti-attribute voltage at maximum!,$col7AF9FB;$zoom15;Antiattributspannung ist maximal!
+E2_OLM08:15,bat.namePut,$zoom13;Clytemnestra (Pierce/Fire/L Slow),$zoom13;Clytemnestra (Schuss/Feuer/L Langsam)
+E2_OLM08:16,bat.namePut,$zoom13;Elektra (Ice),$zoom13;Elektra (Eis)
+E2_OLM08:17,bat.namePut,$zoom13;Muscle Break (L Heavy),$zoom13;Muskelbruch (L Schwer)
+E2_OLM08:18,bat.namePut,$zoom13;Break Spirit (L Ether PD),$zoom13;Geistbrechen (L Äther PR)

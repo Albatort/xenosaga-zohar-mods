@@ -1,0 +1,40 @@
+{
+ "fr": {
+  "sc8017:19": "J'abandonne !",
+  "sc8017:20": "Qu'est-ce que tu essaies de me dire, Shion ?",
+  "sc8017:21": "Pas si fort !",
+  "sc8017:22": "Ah !",
+  "sc8017:23": "\"Shion ?\"",
+  "sc8017:24": "Et une voix que j'ai déjà entendue quelque part...",
+  "sc8017:25": "Salut. Contente de te revoir après tout ce temps.",
+  "sc8027:12": "Une scientifique célèbre...",
+  "sc8027:13": "La célébrité, c'est pas toujours la panacée.",
+  "sc8027:42": "On ne l'a pas fait exprès.",
+  "sc8027:43": "Mais je dois dire que tu \\nes quelqu'un de surprenant.",
+  "sc8050:18": "Qu'est-ce que...\\nQui a eu cette idée de génie, au fait ?",
+  "sc8050:19": "C'était l'idée du capitaine, mais Tony,",
+  "sc8050:20": "c'est toi qui étais aux commandes !",
+  "sc8051:22": "Il a dit que si on laissait le Petit Maître\\ns'occuper de tout, il ferait sûrement une bêtise\\nà un moment ou un autre.",
+  "MainMenu:568": "Les données sont corrompues.",
+  "Tutorial:70": "$colFAB2AA;Obtenir des compétences$colc0c0c0;"
+ },
+ "de": {
+  "sc8017:19": "Mann, ich gebe auf!",
+  "sc8017:20": "Was willst du mir sagen, Shion?",
+  "sc8017:21": "Nicht so laut!",
+  "sc8017:22": "Ah!",
+  "sc8017:23": "\"Shion?\"",
+  "sc8017:24": "Und eine Stimme, \\ndie ich schon mal gehört habe ...",
+  "sc8017:25": "Oh, hallo. Lange nicht gesehen.",
+  "sc8027:12": "Eine berühmte Wissenschaftlerin ...",
+  "sc8027:13": "Berüchtigt wäre wohl treffender.",
+  "sc8027:42": "Es war keine Absicht.",
+  "sc8027:43": "Doch ich muss zugeben, dass du voller \\nÜberraschungen steckst, alter Mann.",
+  "sc8050:18": "Was zum ...? Wer hat das Schiff \\ndenn überhaupt erst hier reingerammt?",
+  "sc8050:19": "Nun, das war die Idee des Captains, aber du, Tony,",
+  "sc8050:20": "hast sie ausgeführt!",
+  "sc8051:22": "Er sagte, wenn der Kleine Meister alles regelt, \\nwäre er gezwungen, etwas Tollkühnes zu unternehmen.",
+  "MainMenu:568": "Die Daten sind beschädigt.",
+  "Tutorial:70": "$colFAB2AA;Fähigkeiten erlernen$colc0c0c0;"
+ }
+}

@@ -1,0 +1,21 @@
+id,context,original,text
+8300:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8300:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8300:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8300:113,Shion,"[Shion]You're Abel, right?<f>","[Shion]C'est bien toi, Abel ?<f>"
+8300:115,Abel,"[Abel]Sad being, this way.<f>","[Abel]Un être malheureux, par ici.<f>"
+8300:117,Shion,"[Shion]Hey, wait!<f>","[Shion]Hé, attends !<f>"
+8300:119,Jr.,[Jr.]Who's that kid? You know him?<f>,[Jr.]Qui est cet enfant ?\nTu le connais ?<f>
+8300:121,Shion,"[Shion]No, but Juli said he's an invaluable\nmember of the Zohar Project.<f>","[Shion]Non, mais Juli a dit qu'il était\nessentiel au Projet Zohar.<f>"
+8300:123,Allen,"[Allen]Oh, I forgot to tell you earlier,\nbut he's the pilot of Omega.<f>","[Allen]Oh, j'ai oublié de te le dire\ntout à l'heure, mais c'est lui\nqui pilote Omega.<f>"
+8300:125,Allen,[Allen]He lives in this facility. You see\nhim around CR a lot.<f>,[Allen]Il vit ici. On le voit beaucoup\nautour de CR.<f>
+8300:127,Shion,[Shion]That boy is Omega's pilot?<f>,[Shion]Ce garçon pilote Omega ?<f>
+8300:129,Shion,[Shion]But why is he here by himself?<f>,[Shion]Mais pourquoi est-il ici tout seul ?<f>
+8300:131,Jr.,[Jr.]Maybe it's a trap?<f>,[Jr.]C'est peut-être un piège ?<f>
+8300:133,Shion,"[Shion]Who would do that? And more\nimportantly, why?<f>",[Shion]Tendu par qui ? Et pourquoi ?<f>
+8300:135,Shion,"[Shion]And who does he mean by ""sad\nbeing""?<f>","[Shion]Et que voulait-il dire par :\n""Un être malheureux"" ?<f>"
+8300:137,Allen,[Allen]Maybe he's trying to lead us to\nKOS-MOS.<f>,[Allen]Il essaie peut-être de nous mener\nà KOS-MOS.<f>
+8300:139,Jr.,"[Jr.]So, you wanna follow him?<f>","[Jr.]Alors, tu comptes le suivre ?<f>"
+8300:141,Miyuki,"[Miyuki]Um, I don't understand any of what\nyou just said. What's going on?<f>","[Miyuki]Hum, je n'ai rien compris.\nQu'est-ce qui se passe ?<f>"
+8300:143,Shion,"[Shion]Yeah, there's no point in staying\nhere.<f>","[Shion]Oui, ça ne sert à rien\nde rester ici.<f>"
+8300:145,Miyuki,"[Miyuki]Hey, wait, Shion!<f>","[Miyuki]Hé, attends, Shion !<f>"

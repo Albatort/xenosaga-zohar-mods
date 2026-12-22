@@ -1,0 +1,115 @@
+id,context,original,text
+sc2510:0,Shion,[Shion]Captain! We owe you one!,[Shion]Capitaine ! Nous avons une dette envers vous !
+sc2510:1,Matthews,[Matthews]Yo! Looks like you're causing trouble like always!,"[Matthews]Salut ! On dirait que tu es encore là pour causer des ennuis, comme d'habitude !"
+sc2510:2,Shion,"[Shion]Yeah, something kind of happened at First Division.","[Shion]Oui, il s'est produit quelque chose à la Première division."
+sc2510:3,chaos,[chaos]Something?,[chaos]Quelque chose ? C'est-à-dire ?
+sc2510:4,Shion,"[Shion]Yeah. I can't put it into words very well, but I felt I had to go to Old Miltia.","[Shion]J'ai du mal à l'expliquer, mais j'ai eu la sensation qu'il me fallait aller à l'Ancienne Miltia."
+sc2510:5,Matthews,[Matthews]What?!,[Matthews]Pardon ?
+sc2510:6,Shion,"[Shion]What? What's wrong, Captain?","[Shion]Quoi ? Qu'y a-t-il, capitaine ?"
+sc2510:7,Matthews,"[Matthews]Representative Helmer asked us to go to Old Miltia, too. I didn't think there was anyone else crazy enough to head there.",[Matthews]Le représentant Helmer nous a justement demandé de nous rendre à l'Ancienne Miltia. Je ne pensais pas qu'il y avait quelqu'un d'autre d'assez fou pour vouloir y aller.
+sc2510:8,Jr.,"[Jr.]Yeah, Helmer asked me to go there, too! Besides, that's where the original Zohar is.","[Jr.]Oui, Helmer m'a demandé d'y aller, moi aussi. Et puis, c'est là où se trouve le premier Zohar, de toute façon."
+sc2510:9,Jin,[Jin]Canaan and I have business on Old Miltia as well. Representative Helmer asked me to analyze Canaan's data.,[Jin]Canaan et moi avons également à faire sur l'Ancienne Miltia. Le représentant Helmer m'a demandé d'analyser les données de Canaan.
+sc2510:10,Shion,"[Shion]So, everyone is headed for Old Miltia.","[Shion]Autrement dit, tout le monde se dirige vers l'Ancienne Miltia..."
+sc2510:11,Allen,[Allen]KOS-MOS was amazing back there!,"[Allen]KOS-MOS a vraiment été stupéfiante, là-bas !"
+sc2510:12,Jr.,"[Jr.]Yeah, even I was surprised. But who was that enemy? It even dodged KOS-MOS' attack! I have a bad feeling about this.","[Jr.]Oui, même moi, j'en ai été surpris. Mais qui était cet ennemi ? Il a réussi à esquiver l'attaque de KOS-MOS ! Je n'aime pas ça du tout..."
+sc2510:13,Shion,"[Shion]Yeah, I wonder about that myself.","[Shion]C'est vrai que je me pose des questions, moi aussi..."
+sc2510:14,Matthews,"[Matthews]All right, lemme say something. Our next destination is Old Miltia, right? I can't say I'm looking forward to it, but it looks like we have to go, so let me know when you're ready to set out. Until then, go take a look around the newly remodeled Elsa!","[Matthews]Bon, j'ai quelque chose à dire. Notre prochaine destination est l'Ancienne Miltia, pas vrai ? Je ne peux pas dire que ça m'amuse, mais on dirait qu'il faut y aller, alors, tiens-moi au courant quand tu seras prête. Et en attendant, n'hésite pas à te promener à bord de l'Elsa pour voir les modifications qui y ont été apportées !"
+sc2510:15,Jr.,"[Jr.]Okay, then! That was a little rough, but we made it. There's no time to waste! Let's hurry up, get inside there, and take it out! That's a pretty big fortress, so we'll take the E.S.s!","[Jr.]Bien, ce n'était pas rigolo, mais on a réussi. Pas de temps à perdre, maintenant ! Entrons vite et faisons notre boulot ! La forteresse est grande, alors, prenons les E.S. !"
+sc2510:16,Jr.,[Jr.]All right! Let's finish this!,[Jr.]Très bien ! Finissons-en !
+sc2510:17,Canaan,[Canaan]This area used to be the capital of Old Miltia. The area up ahead was ground zero fourteen years ago. It was filled with U-TIC Organization facilities. The area that handled the most important research was...,"[Canaan]Cet endroit était autrefois la capitale de l'Ancienne Miltia. Le point d'origine était droit devant, il y a quatorze ans. C'est là que se trouvaient les usines de l'organisation U-TIC, qui effectuaient des recherches cruciales."
+sc2510:18,Jin,[Jin]Labyrinthos. The original Zohar should still be sleeping deep inside it.,[Jin]Labyrinthos. Le premier Zohar doit encore dormir à l'intérieur.
+sc2510:19,Canaan,"[Canaan]Rubedo, your objective is to secure the original Zohar, correct?","[Canaan]Rubedo, ton objectif est de récupérer le premier Zohar, n'est-ce pas ?"
+sc2510:20,Jr.,"[Jr.]Yeah. Shion? Shion, are you all right?",[Jr.]Oui. Shion ? Tu vas bien ?
+sc2510:21,Shion,"[Shion]What? Ah, yes.\n(Cecily and Cathe may be there as well.)","[Shion]Hein ? Oui, oui...\n(Peut-être que Cecily et Cathe seront là, elles aussi...)"
+sc2510:22,Jr.,[Jr.]Hmm? Did you say something?,[Jr.]Hmm ? Tu as dit quelque chose ?
+sc2510:23,Shion,"[Shion]No, it's nothing.","[Shion]Non, ce n'est rien."
+sc2510:24,Canaan,[Canaan]Now we can finally analyze the data in my head.,[Canaan]Nous allons enfin pouvoir analyser les données contenues dans ma tête.
+sc2510:25,Jin,[Jin]Yes. We should hurry.,"[Jin]Oui, il faut faire vite."
+sc2510:26,Canaan,"[Canaan]I agree. The Immigrant Fleet should already be here, but it's really quiet. That has me worried.","[Canaan]Je suis d'accord. La Flotte des Immigrants devrait déjà être là, et pourtant, quel calme... Ça m'inquiète..."
+sc2510:27,Matthews,"[Matthews]Well? Whaddaya think of the Elsa's new look? Beautiful, isn't she?","[Matthews]Alors ? Que penses-tu du nouveau look de l'Elsa ? Splendide, n'est-ce pas ?"
+sc2510:28,Matthews,[Matthews]There's no point in hanging out on the bridge the whole time. Why don't you have a look around? Or do you want to head off for Old Miltia at top speed right now?,[Matthews]Inutile de rester en permanence sur la passerelle. Pourquoi ne pas te promener ? À moins que tu ne préfères aller sur l'Ancienne Miltia à pleine vitesse...
+sc2510:29,talk.menuAddItem,I'll look around the Elsa a bit more!\nI want to head for Old Miltia now!,Je vais faire un petit tour à bord de l'Elsa !\nJe voudrais aller à l'Ancienne Miltia sans attendre !
+sc2510:30,Matthews,"[Matthews]I thought so! You know, you should be honored to be on board a great ship like this! Take your time!","[Matthews]C'est bien ce que je pensais ! Tu sais, c'est un honneur de se trouver à bord d'un tel vaisseau ! Prends ton temps !"
+sc2510:31,Matthews,"[Matthews]Okay, you got it! Hey, Tony! You heard that, right? Hit it!","[Matthews]D'accord, comme tu veux. Hé, Tony ! C'est bien compris ? En avant, toute !"
+sc2510:32,Matthews,[Matthews]What are you doing? Don't worry about things here. Go destroy that thing!,[Matthews]Qu'est-ce que tu fabriques ? Ne t'inquiète pas de ce qui se passe ici. Va plutôt détruire cette chose !
+sc2510:33,Matthews,"[Matthews]If we get swallowed up by the Abyss, we won't be able to get out!","[Matthews]Si nous nous faisons engloutir par l'Abîme, nous n'en ressortirons pas !"
+sc2510:34,Matthews,"[Matthews]Dammit! I just had this ship remodeled, and it got wrecked again! Well, at least that old man who joined the crew could fix it.","[Matthews]Malédiction ! Ce vaisseau vient juste d'être réparé, et le voilà de nouveau endommagé. Au moins, le vieil homme qui a rejoint l'équipage devrait pouvoir arranger ça..."
+sc2510:35,Matthews,"[Matthews]So, want to head for Old Miltia now?","[Matthews]Alors, tu veux aller sur l'Ancienne Miltia sans attendre ?"
+sc2510:36,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc2510:37,Matthews,[Matthews]Okay! Tony! Hit it!,"[Matthews]Très bien. Tony ! En avant, toute !"
+sc2510:38,Matthews,[Matthews]Huh? Is there somewhere else you wanna go?,[Matthews]Hmm ? Tu veux aller ailleurs ?
+sc2510:39,talk.menuAddItem,Second Miltia\nCancel,La Seconde Miltia\nAnnuler
+sc2510:40,Matthews,[Matthews]Let me know if you wanna go somewhere!,"[Matthews]Si vous voulez aller quelque part, faites-le moi savoir."
+sc2510:41,Matthews,[Matthews]Yo! Heading out?,[Matthews]Alors ? C'est parti ?
+sc2510:42,Matthews,[Matthews]Where you wanna go?,[Matthews]Où veux-tu aller ?
+sc2510:43,talk.menuAddItem,Old Miltia\nThe Foundation\nCancel,L'Ancienne Miltia\nLa Fondation\nAnnuler
+sc2510:44,Matthews,[Matthews]You want to go back to Old Miltia?,[Matthews]Tu veux retourner à l'Ancienne Miltia ?
+sc2510:45,Matthews,[Matthews]Huh? Did you forget something? Where you wanna go?,[Matthews]Hmm ? Tu as oublié quelque chose ? Où veux-tu aller ?
+sc2510:46,Matthews,"[Matthews]Let me know if you wanna go somewhere! Though personally, I want to take care of business on Old Miltia as soon as we can!","[Matthews]Si tu veux aller quelque part, fais-le moi savoir. Personnellement, j'aimerais bien que cette affaire de l'Ancienne Miltia soit réglée au plus vite."
+sc2510:47,talk.menuAddItem,The Foundation\nCancel,La Fondation\nAnnuler
+sc2510:48,Matthews,"[Matthews]Hey, hey! You're just going to leave without finishing things here? Of course, I'll launch if you tell me to!","[Matthews]Hé ! Tu as l'intention de partir sans finir ce qui se passe ici ? Si c'est ce que tu veux, je donnerai l'ordre, bien sûr..."
+sc2510:49,Matthews,"[Matthews]So, do you want to launch?","[Matthews]Alors, veux-tu partir ?"
+sc2510:50,talk.menuAddItem,Second Miltia\nThe Foundation\nCancel,La Seconde Miltia\nLa Fondation\nAnnuler
+sc2510:51,Matthews,[Matthews]Hurry up and take care of your business! I don't want to stay in a creepy place like this a second longer than I have to!,[Matthews]Dépêche-toi de régler cette affaire ! Je n'ai pas l'intention de rester ici une seconde de plus que nécessaire.
+sc2510:52,talk.menuAddItem,Submerged City\nSecond Miltia\nCancel,La ville engloutie\nLa Seconde Miltia\nAnnuler
+sc2510:53,talk.menuAddItem,Submerged City\nThe Foundation\nCancel,La ville engloutie\nLa Fondation\nAnnuler
+sc2510:54,Matthews,[Matthews]Yo! Wanna go somewhere?,[Matthews]Tu veux aller quelque part ?
+sc2510:55,talk.menuAddItem,Omega System\nSecond Miltia\nCancel,Le Système Omega\nLa Seconde Miltia\nAnnuler
+sc2510:56,Matthews,[Matthews]Looks like this is gonna be a big fight. You better be ready!,[Matthews]On dirait que le combat va être terrible. Vous avez intérêt à tous vous tenir prêts...
+sc2510:57,talk.menuAddItem,Omega System\nThe Foundation\nCancel,Le Système Omega\nLa Fondation\nAnnuler
+sc2510:58,Matthews,[Matthews]Okay! The E.S.s are ready! Go out there and get 'em!,"[Matthews]Très bien, les E.S. sont prêts ! Allez-y et payez-vous ces types !"
+sc2510:59,Matthews,"[Matthews]Yo, Little Master! I'm not one to stick my nose into other people's business, but go out there and settle this thing for good!","[Matthews]Bonjour, Petit Maître ! Je ne suis pas du genre à fourrer mon nez dans les affaires des autres, mais ce serait bien de mettre un terme à cette affaire une bonne fois pour toutes !"
+sc2510:60,Matthews,[Matthews]I like straight-shooters like you.,[Matthews]J'apprécie les gens fiables.
+sc2510:61,Tony,[Tony]That enemy! What was that mobile weapon? I've never seen a human pilot move like that!,[Tony]Cet ennemi... qu'est-ce que c'était que cette arme mobile ? Je n'ai jamais vu un pilote humain se déplacer de la sorte !
+sc2510:62,Tony,[Tony]You guys sure love getting into trouble.,"[Tony]Vous aimez vraiment les ennuis, les mecs."
+sc2510:63,Tony,[Tony]There's nothing we can do if the Elsa can't move. Hurry up and take care of this thing.,[Tony]On ne peut rien faire si l'Elsa ne peut pas bouger. Dépêchez-vous de régler ça !
+sc2510:64,Tony,"[Tony]Okay, then! We're off to Old Miltia!",[Tony]Très bien. En route pour l'Ancienne Miltia !
+sc2510:65,Tony,"[Tony]Hey relax! This time, I'll make sure we don't get surprised by the enemy!","[Tony]Hé ! Du calme ! Cette fois-ci, je vais faire en sorte que l'ennemi ne puisse pas nous prendre par surprise !"
+sc2510:66,Tony,[Tony]I've done my job. The rest is up to you.,"[Tony]J'ai fait mon travail. À vous de jouer, maintenant."
+sc2510:67,Tony,"[Tony]Oh, and we can't put something as dangerous as the Zohar on this ship. Get Helmer to arrange transportation.","[Tony]Oh, et il est impossible d'amener une chose aussi dangereuse que le Zohar à bord de ce vaisseau. Demandez à Helmer qu'il s'occupe du transport."
+sc2510:68,Tony,[Tony]Are you serious? We're going to take on that thing? I don't see how the Elsa can handle that.,[Tony]Vous êtes sérieux ? Il va falloir prendre ce truc à notre bord ? Je ne vois pas comment l'Elsa va pouvoir le faire...
+sc2510:69,Tony,"[Tony]Well, there's nothing the great Tony can't do. We've come this far. I won't turn back now!","[Tony]Rien n'est impossible pour le grand Tony ! On est arrivé jusque-là, je ne vais pas faire demi-tour maintenant !"
+sc2510:70,Tony,[Tony]I've done all I can do. The rest is up to you. Go get 'em!,"[Tony]J'ai fait tout mon possible. À vous de jouer, maintenant. Allez-y !"
+sc2510:71,Hammer,[Hammer]Welcome back. This place is definitely livelier with you around.,[Hammer]Heureux de vous revoir ! C'est bien plus vivant quand vous êtes dans le coin !
+sc2510:72,Hammer,[Hammer]This place reeks of testosterone. Not even you could clear it up by yourself.,"[Hammer]Ça pue la testostérone, ici. Même vous, vous n'arriverez pas à chasser cette odeur."
+sc2510:73,Hammer,[Hammer]Leave the trip to Old Miltia to us and have a look around this brand new Elsa!,[Hammer]Laissez-nous nous occuper du voyage en direction de l'Ancienne Miltia et profitez-en pour faire le tour de notre Elsa flambant neuf !
+sc2510:74,Hammer,"[Hammer]That was a close one, wasn't it?! KOS-MOS, you were really cool!","[Hammer]C'était juste, pas vrai ? Qu'est-ce que tu es cool, KOS-MOS !"
+sc2510:75,Hammer,[Hammer]It's no good. The Logical Drive took a direct hit. It's going to take more than a little tinkering to fix this.,[Hammer]Ça ne sert à rien. Le système logique a été frappé de plein fouet. Il va falloir bien plus qu'un petit bricolage de fortune pour le réparer.
+sc2510:76,Hammer,"[Hammer]It's okay. We managed to fix it. Of course, it's just temporary, so if it breaks again, we're gonna be stuck.","[Hammer]Tout va bien, c'est réparé. Mais ce n'est qu'une réparation de fortune, bien sûr. Et s'il casse de nouveau, on se retrouvera coincé..."
+sc2510:77,Hammer,[Hammer]It's amazing how the capital looks exactly the same as it did back then!,"[Hammer]La capitale n'a pas changé, depuis le temps. C'est stupéfiant !"
+sc2510:78,Hammer,"[Hammer]It's a little eerie, though. It feels so dead.","[Hammer]Cela dit, c'est un peu sinistre. Tout a l'air si mort..."
+sc2510:79,Hammer,"[Hammer]All right, this is it! Don't worry. We won't leave without you. We got you covered.","[Hammer]Bien, on y est ! Ne vous en faites pas, on ne partira pas sans vous. Vous ne risquez rien."
+sc2510:80,Hammer,[Hammer]What are you still doing here?,[Hammer]Qu'est-ce que vous faites encore ici ?
+sc2510:81,Hammer,[Hammer]It'd probably be a good idea for you to hurry up!,[Hammer]Ce serait sans doute une bonne idée de vous dépêcher...
+sc2510:82,Hammer,"[Hammer]You're going, right? Out to fight that huge thing? It's all yours...","[Hammer]Vous allez affronter ce truc, pas vrai ? On vous le laisse..."
+sc2510:83,Hammer,[Hammer]It's all up to you now. We'll cheer you on from up here.,"[Hammer]À vous de jouer, maintenant. On vous encouragera d'ici."
+sc2510:84,Canaan,[Canaan]That mobile weapon you were in seems to be an E.S. series. Our E.S. reacted to it.,[Canaan]Cette arme mobile dans laquelle vous étiez semble être un modèle de la série E.S. Notre propre E.S. a réagi à son contact.
+sc2510:85,Canaan,[Canaan]There are two other E.S. crafts onboard this ship. They were all assigned here by Vector's CEO. I didn't think there were that many people that could pilot those things.,[Canaan]Il y a deux navettes E.S. à bord de ce vaisseau. Elles lui ont été assignées sur ordre du PDG de Vector. Je ne crois pas qu'il existe beaucoup de gens capables de les piloter.
+sc2510:86,Canaan,"[Canaan]The enemy isn't behaving very rationally, bringing out a giant fortress like this against a single freighter.","[Canaan]L'ennemi n'est vraiment pas rationnel, pour envoyer une forteresse géante comme celle-là contre un seul vaisseau-cargo..."
+sc2510:87,Canaan,"[Canaan]If you want to go down to Miltia, talk to Matthews, not me.","[Canaan]Si vous voulez aller sur Miltia, c'est à Matthews qu'il faut en parler, pas à moi."
+sc2510:88,Canaan,[Canaan]How long am I going to have to wait?,[Canaan]Combien de temps vais-je devoir attendre ?
+sc2510:89,Canaan,"[Canaan]Every second counts, right? I want that data in my head analyzed as soon as possible.","[Canaan]Chaque seconde compte, pas vrai ? Je veux que ces données soient analysées le plus vite possible."
+sc2510:90,Canaan,[Canaan]Cecily and Cathe? Never heard of them. Are you saying they're here?,[Canaan]Cecily et Cathe ? Jamais entendu parler. Vous voulez dire qu'elles se trouvent ici ?
+sc2510:91,Canaan,"[Canaan]Rubedo, I don't think securing the original Zohar is going to be easy.","[Canaan]Je ne pense pas que récupérer le premier Zohar soit une partie de plaisir, Rubedo."
+sc2510:92,Canaan,"[Canaan]This area used to be the capital of Old Miltia. Up ahead is ground zero from fourteen years ago. I remember U-TIC Organization facilities scattered everywhere around here. One of those was Labyrinthos, the facility where the most important research took place. The original Zohar should still be sleeping deep inside it.","[Canaan]Cet endroit était autrefois la capitale de l'Ancienne Miltia. Le point d'origine était droit devant, il y a quatorze ans. Il y avait tout un tas d'usines de l'organisation U-TIC, ici. L'une d'elles avait pour nom Labyrinthos, et c'est là que les recherches les plus cruciales avaient lieu. Le premier Zohar doit encore dormir en son sein."
+sc2510:93,Canaan,[Canaan]It's strange. The Immigrant Fleet should already be here.,[Canaan]C'est étrange... la Flotte immigrante devrait déjà être arrivée...
+sc2510:94,Canaan,[Canaan]Why is it so quiet?,[Canaan]Pourquoi est-ce si calme ?
+sc2510:95,Canaan,[Canaan]What's wrong? Don't you need to finish up on Old Miltia?,[Canaan]Qu'est-ce qui ne va pas ? Vous n'avez rien à terminer sur l'Ancienne Miltia ?
+sc2510:96,Canaan,[Canaan]You don't have time to be hanging around here.,[Canaan]Vous n'avez pas de temps à perdre en restant ici.
+sc2510:97,Canaan,[Canaan]Relax. I'll help out with the ship while you're away. I'm sure I'll be much more useful than that Vector Assistant Chief or whatever he is.,"[Canaan]Détendez-vous. J'aiderai l'équipage du vaisseau en votre absence. Nul doute que je serai plus utile que le chef assistant de Vector, quel que soit son titre."
+sc2510:98,Canaan,"[Canaan]Don't worry about this ship. If anything happens, I'll make sure you get out alive.","[Canaan]Ne vous en faites pas pour le vaisseau. S'il arrive quoi que ce soit, je veillerai à ce que vous vous en tiriez en vie."
+sc2510:99,Allen,"[Allen]Are you all right? If it gets dangerous, come right back, okay? Don't do anything stupid.","[Allen]Ça va ? En cas de danger, revenez au plus vite, d'accord ? Pas de décisions inconsidérées, surtout !"
+sc2510:100,Allen,"[Allen]We just barely got away, and now we're headed right back?!","[Allen]Hein ? On s'en est tiré de justesse, et maintenant, il faudrait qu'on y retourne ?"
+sc2510:101,Allen,[Allen]How can everyone be so tough?,"[Allen]Vous êtes vraiment des durs, vous... comment vous faites ?"
+sc2510:102,Allen,[Allen]It's a long way to Labyrinthos. Please use the E.S. when heading out!,[Allen]La route est longue jusqu'à Labyrinthos. Prenez l'E.S. pour y aller.
+sc2510:103,Allen,"[Allen]So, this is Miltia. Looking at a whole city submerged like this makes me feel like I'm watching a movie.",[Allen]Voici donc Miltia. Voir toute la ville engloutie me donne l'impression d'assister à un film...
+sc2510:104,Allen,[Allen]Shouldn't you be taking care of business in Labyrinthos?,[Allen]Vous n'avez rien à régler à Labyrinthos ?
+sc2510:105,Allen,[Allen]Hurry up and take care of things so we can get out of here.,"[Allen]Dépêchez-vous de faire ce qui doit être fait, qu'on puisse filer d'ici !"
+sc2510:106,Allen,[Allen]Impossible! We can't win against something like that! What is everyone thinking?! This isn't the job I signed up for!,"[Allen]C'est impossible ! On ne pourra jamais l'emporter face à un tel monstre ? Mais qu'est-ce que vous avez dans le crâne ? J'ai pas signé pour ça, moi !"
+sc2510:107,Allen,[Allen]All right. I won't say anymore. Leave the rest to me and go out there and fight.,"[Allen]Très bien, je ne dis plus rien. Allez vous battre et laissez-moi m'occuper du reste."
+sc2510:108,Jin,"[Jin]I told you time and again to think before you act. Oh well, I'm just glad you're safe. So, I assume you still intend to go to Old Miltia?","[Jin]Je t'ai dit et répété de réfléchir avant d'agir. Enfin, tu es saine et sauve, c'est le principal. J'imagine que tu as toujours l'intention d'aller sur l'Ancienne Miltia, non ?"
+sc2510:109,Jin,"[Jin]I'm sure you have your reasons, and since you're already here, I'm not going to tell you to leave. But please listen to me. Don't do anything foolish. Do you understand?","[Jin]J'imagine que tu as tes raisons et, comme tu es déjà là, je ne vais pas te dire de repartir. Mais écoute-moi, s'il te plaît. Pas d'imprudence, d'accord ?"
+sc2510:110,Jr.,"[Jr.]Hehehe, that was a pretty flashy entrance you guys made. I guess the fact that we ran into each other here means we're thinking the same thing.","[Jr.]Hé, hé, hé ! Difficile de ne pas te remarquer, hein ? Et si on se croise ici, c'est sans doute que tu penses comme moi..."
+sc2510:111,Jr.,"[Jr.]You're headed to Old Miltia, right?","[Jr.]Tu vas sur l'Ancienne Miltia, pas vrai ?"
+sc2510:112,chaos,[chaos]Welcome back. I'm glad you're safe. I didn't think we'd run into you out here.,[chaos]Heureux de te revoir saine et sauve. Je ne pensais pas te trouver ici.
+sc2510:113,chaos,"[chaos]I'm sure you have your own reasons for being out here, but anyway, it's good to have you on board.","[chaos]J'imagine que tu as tes raisons de te trouver ici, mais quoi qu'il en soit, c'est bon de t'avoir à bord."

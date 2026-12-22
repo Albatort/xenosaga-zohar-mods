@@ -1,0 +1,5 @@
+id,context,original,text
+ST0581:54,speaker's name,/[label(Warning)],/[label(Avertissement)]
+ST0581:79,Warning,Safety lock of electromagnetic floor confirmed.,Verrou du sol électromagnétique confirmé.
+ST0581:82,Warning,The anti-intruder program cannot be activated at this time.,Le programme d'anti-intrusion ne peut être activé pour le moment.
+ST0581:70,ST0581.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"

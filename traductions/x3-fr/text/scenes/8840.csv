@@ -1,0 +1,12 @@
+id,context,original,text
+8840:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8840:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8840:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8840:113,MOMO,"[MOMO]Oh, no.<f>","[MOMO]Oh, non.<f>"
+8840:115,MOMO,"[MOMO]No, they're all...<f>","[MOMO]Non, ils sont tous...<f>"
+8840:117,MOMO,"[MOMO]Jr., they're all--<f>","[MOMO]Jr., ils sont tous...<f>"
+8840:121,Jr.,"[Jr.]Sorry, but don't say anything\nto me right now.<f>","[Jr.]Désolé, mais ne me parlez pas\npour l'instant.<f>"
+8840:123,Jr.,[Jr.]I'm not cool-headed enough\nto keep calm after seeing\nsomething like this.<f>,[Jr.]Je ne peux pas garder mon\nsang-froid après avoir vu ça.<f>
+8840:125,Ziggy,"[Ziggy]I know. This time, even I'm going\nto get emotional.<f>","[Ziggy]Je comprends. Cette fois-ci,\nmême moi, j'y suis sensible.<f>"
+8840:127,Ziggy,[Ziggy]I can't stay quiet after what they've\ndone.<f>,[Ziggy]Je ne peux pas rester calme après\nce qu'ils ont fait.<f>
+8840:129,Jr.,"[Jr.]Yeah. First, we'll rescue the\nsurvivors. Let's go!<f>","[Jr.]Ouais. D'abord, on va secourir\nles survivants. Allons-y !<f>"

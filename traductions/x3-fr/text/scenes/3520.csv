@@ -1,0 +1,6 @@
+id,context,original,text
+3520:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3520:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3520:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3520:132,"talk.Msg, talk window",Press the switch?<f>,Appuyer sur le bouton ?<f>
+3520:134,"talk.Msg, talk window",Please use the console on the left to\nopen the air lock.,Veuillez utiliser la console de gauche\npour ouvrir le sas.

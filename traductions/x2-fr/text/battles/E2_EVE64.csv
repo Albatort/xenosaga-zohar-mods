@@ -1,0 +1,6 @@
+id,context,original,text
+E2_EVE64:0,bat.msgPut,$zoom15;$col7AF9FB;The main monitor cracked!$colc0c0c0;,$zoom15;$col7AF9FB;Le moniteur principal est endommagé !$colc0c0c0;
+E2_EVE64:1,bat.msgPut,$zoom15;$col7AF9FB;The main monitor is destroyed!\nAuto-cooling system malfunction.$colc0c0c0;,$zoom15;$col7AF9FB;Le panneau de contrôle principal est détruit !\nDysfonctionnement du système de refroidissement \nautomatique.$colc0c0c0;
+E2_EVE64:2,bat.namePut,$zoom13;Octo Ray (Beam),$zoom13;Rayon Octo (Rayon)
+E2_EVE64:3,bat.namePut,$zoom13;ASM 1229 (Strike/Fire),$zoom13;ASM 1229 (Impact/Feu)
+E2_EVE64:4,bat.namePut,$zoom13;Sonic Boom (Strike),$zoom13;Mur sonique (Impact)

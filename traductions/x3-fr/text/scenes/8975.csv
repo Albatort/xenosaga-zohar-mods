@@ -1,0 +1,51 @@
+id,context,original,text
+8975:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8975:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8975:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8975:113,Heinlein,"[Heinlein]What are you doing, Margulis?\nDid you not hear my order to leave?<f>","[Heinlein]Que faites-vous, Margulis ?\nN'avez-vous pas entendu mon ordre\nde partir ?<f>"
+8975:115,Margulis,"[Margulis]My apologies, Your Eminence,\nbut we cannot let our birthplace\nbe destroyed by Gnosis.<f>","[Margulis]Mes excuses, Votre Eminence, mais\nnous ne pouvons laisser notre terre\nnatale se faire détruire par les\nGnosis.<f>"
+8975:117,Heinlein,[Heinlein]That's unimportant.\nEverything has existed for this day.<f>,[Heinlein]C'est sans importance. Tout a\nexisté pour ce jour.<f>
+8975:119,Margulis,"[Margulis]But Zarathustra is here. Without\nthat, our dream of returning to\nLost Jerusalem...<f>","[Margulis]Mais Zarathustra est là. Sans ça,\nnos rêves de retourner sur la\nJérusalem Perdue...<f>"
+8975:121,Margulis,"[Margulis]to return to the land where\nour Lord sleeps, cannot be\nfulfilled.<f>","[Margulis]de retourner sur la terre où\nnotre Seigneur repose, ne peuvent\nêtre accomplis.<f>"
+8975:123,Margulis,[Margulis]Isn't that what you said?<f>,[Margulis]N'est-ce pas ce que vous disiez ?<f>
+8975:125,Heinlein,[Heinlein]Urgh!<f>,[Heinlein]Urgh !<f>
+8975:127,Margulis,[Margulis]Your Eminence!<f>,[Margulis]Votre Eminence !<f>
+8975:129,Wilhelm,[Wilhelm]It seems you've had a great misunderstanding.<f>,[Wilhelm]Il semblerait que vous faites\nerreur.<f>
+8975:131,Margulis,[Margulis]What?!<f>,[Margulis]Quoi ?<f>
+8975:133,Margulis,[Margulis]Y-your Eminence... Is that what\nyou look like?<f>,[Margulis]V... votre Eminence...\nEst-ce là votre apparence ?<f>
+8975:135,Wilhelm,[Wilhelm]That's right. Are you surprised?<f>,[Wilhelm]C'est exact. Etes-vous surpris ?<f>
+8975:137,Wilhelm,"[Wilhelm]You've served me well all this\ntime,<f>","[Wilhelm]Vous m'avez bien servi tout ce\ntemps,<f>"
+8975:139,Wilhelm,[Wilhelm]but it seems your faith was too\nstrong.<f>,[Wilhelm]mais il semblerait que votre foi\nfut trop grande.<f>
+8975:141,Wilhelm,[Wilhelm]Overly strong faith clouds the\neyes.<f>,[Wilhelm]Une foi démesurée obscurcit le\njugement.<f>
+8975:143,Wilhelm,[Wilhelm]You are no longer able to see\nwhat you should.<f>,[Wilhelm]Vous n'êtes plus capable de voir\nce que vous devriez.<f>
+8975:145,Wilhelm,"[Wilhelm]But perhaps that is still good,\nin its own way.<f>","[Wilhelm]Mais peut-être est-ce toujours\nbon, d'une certaine façon.<f>"
+8975:147,Margulis,[Margulis]Your Eminence...<f>,[Margulis]Votre Eminence...<f>
+8975:149,Wilhelm,"[Wilhelm]You probably don't know the\norigin of Ormus, so I shall tell\nyou.<f>","[Wilhelm]Vous ne connaissez probablement\npas les origines d'Ormus, alors\nje vais vous les raconter.<f>"
+8975:151,Wilhelm,"[Wilhelm]Ormus was born approximately\n6,000 years ago.<f>",[Wilhelm]Ormus a vu le jour il y a environ\n6.000 ans.<f>
+8975:153,Wilhelm,[Wilhelm]It began from the death of the\nman you worship as your Lord.<f>,[Wilhelm]Tout a commencé à la mort de\nl'homme que vous vénérez comme\nvotre Seigneur.<f>
+8975:155,Wilhelm,"[Wilhelm]Officially, it existed to convey\nthe man's existence to coming\ngenerations.<f>","[Wilhelm]Officiellement, son but était de\ntransmettre l'existence de l'homme\naux générations futures.<f>"
+8975:157,Wilhelm,[Wilhelm]But its true purpose...<f>,[Wilhelm]Mais son véritable objectif...<f>
+8975:159,Wilhelm,"[Wilhelm]was to manage the ""words"" he\npassed on.<f>","[Wilhelm]était de contrôler les ""paroles""\nqu'il véhiculait.<f>"
+8975:161,Wilhelm,"[Wilhelm]The program you call Lemegeton\nis, in fact, those words.<f>","[Wilhelm]Le programme que vous appelez\nLemegeton est, en réalité, ces\nparoles.<f>"
+8975:163,Wilhelm,[Wilhelm]It's a failsafe installed by God\nthat can cause this universe\nto dissipate.<f>,[Wilhelm]C'est une sécurité installée par\nDieu qui peut faire disparaître\ncet univers.<f>
+8975:165,Wilhelm,[Wilhelm]Though it appears the man you\ncall your Lord didn't know that.<f>,[Wilhelm]Bien qu'il semblerait que l'homme\nque vous appelez Seigneur ne le\nsavait pas.<f>
+8975:167,Wilhelm,"[Wilhelm]Of course that was to be\nexpected, for those were the\nwords of Yeshua.<f>","[Wilhelm]Il fallait bien sûr s'y attendre,\ncar ce sont les paroles de Yeshua.<f>"
+8975:169,Wilhelm,"[Wilhelm]To protect the universe from\ndissipation,<f>","[Wilhelm]Pour éviter que l'univers ne\ndisparaisse,<f>"
+8975:171,Wilhelm,[Wilhelm]I created an organization to\nmanage and watch over those\nwords.<f>,[Wilhelm]j'ai créé une organisation pour\ncontrôler et surveiller ces\nparoles.<f>
+8975:173,Wilhelm,[Wilhelm]That's Ormus's true objective.<f>,[Wilhelm]C'est le véritable objectif\nd'Ormus.<f>
+8975:175,Wilhelm,"[Wilhelm]Not just the words, but also\nthe artifacts of God, passed\ndown from ancient times.<f>","[Wilhelm]Pas seulement les paroles, mais\naussi les artéfacts de Dieu\ntransmis depuis les temps anciens.<f>"
+8975:177,Wilhelm,[Wilhelm]All of them are beyond human\ncontrol.<f>,[Wilhelm]Ils sont tous hors de contrôle\ndes humains.<f>
+8975:179,Margulis,[Margulis]Are you saying our devout wish to\nreturn to Lost Jerusalem is all\na lie?<f>,[Margulis]Vous dites que notre fervent désir\nde retourner à la Jérusalem Perdue\nn'est qu'un mensonge ?<f>
+8975:181,Wilhelm,"[Wilhelm]Yes, exactly.<f>","[Wilhelm]Oui, exactement.<f>"
+8975:183,Wilhelm,"[Wilhelm]You needed words, faith, to\ndefine who you are.<f>","[Wilhelm]Vous aviez besoin de paroles, de\nfoi, pour définir qui vous étiez.<f>"
+8975:185,Wilhelm,[Wilhelm]What were you planning on\ndoing once you returned to that\nplace?<f>,[Wilhelm]Que comptiez-vous faire une fois\nretourné là-bas ?<f>
+8975:187,Wilhelm,[Wilhelm]It disappeared because it was\nfated to. Because of human\naction.<f>,[Wilhelm]Elle a disparu parce qu'elle y\nétait destinée. A cause des\nhumains.<f>
+8975:189,Margulis,"[Margulis]Then all we've done so far,<f>","[Margulis]Alors tout ce qu'on a fait jusqu'à\nprésent,<f>"
+8975:191,Margulis,[Margulis]all we've worked for was meaningless?<f>,"[Margulis]tout ce pour quoi nous avons\ntravaillé, c'était pour rien ?<f>"
+8975:193,Wilhelm,"[Wilhelm]It wasn't meaningless as long as\nyou, yourself, believe it wasn't\nmeaningless.<f>",[Wilhelm]Ce n'était pas inutile si vous\npensez que ça ne l'était pas.<f>
+8975:195,Wilhelm,"[Wilhelm]After all, that's why I've\ncontinued to exist.<f>","[Wilhelm]Après tout, c'est pour ça que\nj'ai continué d'exister.<f>"
+8975:197,Wilhelm,"[Wilhelm]Now, what will you do, Margulis?\nYou must make a decision that\nwill define who you are.<f>","[Wilhelm]Maintenant, qu'allez-vous faire,\nMargulis ? Vous devez prendre une\ndécision qui définira qui vous êtes.<f>"
+8975:199,Wilhelm,"[Wilhelm]Will you leave this place, or--<f>","[Wilhelm]Allez-vous quitter cet endroit,\nou...<f>"
+8975:201,Margulis,[Margulis]I-I...<f>,[Margulis]Je... Je...<f>
+8975:203,Wilhelm,[Wilhelm]Yes. You are a man who has\nlived a life without regret.<f>,[Wilhelm]Oui. Vous êtes un homme qui a\nvécu une vie sans regret.<f>
+8975:205,Wilhelm,[Wilhelm]You truly are a worthy actor to\ndecorate the final stage.<f>,[Wilhelm]Vous êtes vraiment un protagoniste\ndigne d'orner l'étape finale.<f>

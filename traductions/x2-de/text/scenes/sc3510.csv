@@ -1,0 +1,7 @@
+id,context,original,text
+sc3510:0,talk.msgDtl,Use the elevator?,Den Fahrstuhl benutzen?
+sc3510:1,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc3510:2,talk.msgDtl,There is a button with instructions.,Dort ist ein Knopf mit Anweisungen.
+sc3510:3,talk.menuAddItem,Read the instructions.\nReset the blocks.\nDon't do anything.,Die Anweisungen lesen.\nDie Blöcke zurücksetzen.\nNichts tun.
+sc3510:4,talk.smsg,The elevator rests on an industrial weight-resistant coil. Place cargo on the platform to lower it by degrees. It can be raised again by removing the load.,"Der Fahrstuhl ruht auf einer industriellen gewichtsresistenten Spule. Lege Lasten auf die Plattform, um sie um einige Grad zu senken. Durch das Entfernen der Lasten kann sie wieder angehoben werden."
+sc3510:5,talk.smsg,This is the elevator's current status.,Das ist der aktuelle Status des Fahrstuhls.

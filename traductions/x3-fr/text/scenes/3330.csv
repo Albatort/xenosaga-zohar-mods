@@ -1,0 +1,30 @@
+id,context,original,text
+3330:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3330:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3330:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3330:113,Luther,[Luther]<l4>The <kconnection experiment>\nis going to begin soon.<w15> Aren't\nyou going to join Professor\nMizrahi?<w45>,[Luther]<l3><kL'expérience de connexion>va\nbientôt commencer.<w15> Vous ne\nrejoignez pas le Professeur Mizrahi ?<w45>
+3330:114,"extalk.KeyWait, keyword of a <k...> tag",connection experiment,L'expérience de connexion
+3330:115,Luther,[Luther]<l3>Professor Mizrahi is preparing for the\nexperiment!<w15> What? His room?<w15>\nIt's the second door down that passage.<w45>,[Luther]<l3>Le Professeur Mizrahi se prépare pour\nl'expérience !<w15> Quoi ? Quelle salle ?<w15>\nC'est la seconde porte de ce couloir.<w45>
+3330:116,Cecilia,[Cecilia]<l3>I heard that Professor Mizrahi's\nassistant is a descendant of\nthe Immigrant Fleet.<w45>,[Cecilia]<l3>J'ai entendu dire que l'assistant du\nProfesseur Mizrahi était un descendant\nde la Flotte des Immigrants.<w45>
+3330:117,Ruprecht,"[Ruprecht]<l3>Oh, really?<w15> That's not surprising,\nthough.<w15> I thought half the people\non <kthis planet> were.<w45>","[Ruprecht]<l3>Oh, vraiment ?<w15> Mais ce n'est pas si\nsurprenant.<w15> Je crois que la moitié\ndes gens de <kcette planète>le sont.<w45>"
+3330:118,"extalk.KeyWait, keyword of a <k...> tag",this planet,cette planète
+3330:119,Cecilia,[Cecilia]<l3>I wonder if Labyrinthos exists here\nbecause they're taking advantage of\nthat situation.<w45>,[Cecilia]<l3>Je me demande si Labyrinthos\nexiste ici parce qu'ils profitent\nde cette situation.<w45>
+3330:120,Ruprecht,[Ruprecht]<l3>Who knows?<w15> This place has\nbecome a mecca for people who\noppose the Galaxy Federation.<w45>,[Ruprecht]<l4>Qui sait ?<w15> Cet endroit est devenu\nla Mecque pour tous ceux qui\ns'opposent à la Fédération\nGalactique.<w45>
+3330:121,Ruprecht,[Ruprecht]<l4>It's certainly possible they're using\nthis place because the descendants\nof the Immigrant Fleet gather\nhere.<w45>,[Ruprecht]<l4>C'est possible qu'ils utilisent cet\nendroit parce que les descendants\nde la Flotte des Immigrants se\nrassemblent ici.<w45>
+3330:122,Alessio,"[Alessio]<l3>Hey, is it all right for Professor\nMizrahi's assistant to do his own\nresearch?<w45>",[Alessio]<l3>Est-ce normal que l'assistant\ndu Professeur Mizrahi fait ses\npropres recherches ?<w45>
+3330:123,Domenico,"[Domenico]<l4>Yeah, I thought about that, too. There\nmust be something going on by giving\nhim that <kpost> at his age.<w15> But I don't\nwant to stick my nose into it.<w45>","[Domenico]<l4>Oui, j'y ai pensé aussi. Il doit avoir\nquelque chose de particulier pour lui\ndonner ce <kposte>à son âge.<w15> Mais je\nn'ai pas envie d'y fourrer mon nez.<w45>"
+3330:124,"extalk.KeyWait, keyword of a <k...> tag",post,poste
+3330:125,Alessio,[Alessio]<l4>It's not easy to become a direct\nassistant to Professor Mizrahi.<w15> He gets\ntens of thousands of applicants from\nthroughout the star cluster every year.<w45>,[Alessio]<l4>Il n'est pas facile de devenir l'assistant\ndu Professeur Mizrahi.<w15> Il reçoit des\ndizaines de milliers de candidatures\nde toute la galaxie chaque année.<w45>
+3330:126,Domenico,[Domenico]<l4>No kidding. Rumor has it that\nkid and the Professor know\neach other from the Cerebral\nSciences Research Center.<w45>,[Domenico]<l4>Sans blague. La rumeur court que\ncet enfant et le Professeur se\nconnaissent depuis le Centre de\nRecherche en Sciences Cérébrales.<w45>
+3330:127,Guglielmo,[Guglielmo]<l3>I heard that the \n<k34th Special Transport Team>\ncame under enemy attack.<w45>,[Guglielmo]<l3>On m'a dit que\n<kl'Equipe de Transport Spéciale 34>\na été attaquée.<w45>
+3330:128,"extalk.KeyWait, keyword of a <k...> tag",34th Special Transport Team,l'Equipe de Transport Spéciale 34
+3330:129,Guglielmo,[Guglielmo]<l3>I heard they were transporting\nRealians that were recalibrated\non the Proto Merkabah.<w45>,[Guglielmo]<l3>Il paraît qu'ils transportaient\ndes Realians qui avaient été\nrecalibrés sur le Proto Merkabah.<w45>
+3330:141,Information,[Information]Which floor would you like to go to?<f>,[Information]A quel étage voulez-vous aller ?<f>
+3330:142,"talk.Sel, choices",5th\n3rd\n2nd\n1st\nCancel,5e\n3e\n2e\n1er\nAnnuler
+3330:144,Information,[Information]Preparations are underway for the connection\nexperiment. Entry to this floor is restricted.,[Information]Préparatifs en cours pour l'expérience de\nconnexion. L'accès à cet étage est limité.
+3330:145,Security Management,[Security Management]The sprinkler system is currently being repaired.,[Sécurité]Le système anti-incendie est en cours\nde réparation.
+3330:147,Security Management,[Security Management]Preparations are currently under way for\nthe connection experiment. Permission\nfrom management is required to enter.,[Sécurité]Préparatifs en cours pour l'expérience de\nconnexion. Vous devez obtenir l'accord de\nla direction pour entrer.
+3330:148,Security Management,[Security Management]The passage ahead is currently sealed.,[Sécurité]Ce passage est actuellement fermé.
+3330:150,Information,[Information]4th floor: Central Management,[Information]4e étage : Gestion Centrale
+3330:151,Shion,"[Shion]Well, seems like we fooled them.\nI don't think Dad's on this floor.",[Shion]On dirait qu'on les a eus. Je ne crois pas\nque mon père soit à cet étage.
+3330:152,Shion,[Shion]Let's return to Professor Mizrahi\nfor now.,[Shion]Retournons voir le Professeur Mizrahi.

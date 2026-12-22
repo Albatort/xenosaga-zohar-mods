@@ -1,0 +1,357 @@
+id,context,original,text
+sc4060:1,Reina,"[Reina]What is it, dear? ♪ Oh, it's Johnny's project? I just need to play rock-paper-scissors, right? Okay!","[Reina]Qu'y a-t-il, mon coeur ?♪ Oh, c'est le projet de Johnny ? J'adore jouer à pierre-papier-ciseau ! On y va ?"
+sc4060:2,Reina,"[Reina]Ready? One, two, three, go!","[Reina]C'est bon ? Un, deux, trois !"
+sc4060:3,talk.menuAddItem,Rock\nScissors\nPaper,Pierre\nCiseaux\nPapier
+sc4060:4,Reina,[Reina]I chose rock! Looks like we tie!,"[Reina]J'ai choisi pierre, moi aussi ! Match nul !"
+sc4060:5,Reina,[Reina]I chose scissors. Looks like I lose! ♪,[Reina]J'ai choisi ciseaux ! On dirait que j'ai perdu ! ♪
+sc4060:6,Reina,"[Reina]I chose paper. Oh dear, I won!","[Reina]J'ai choisi papier ! Oh, là, là ! J'ai gagné !"
+sc4060:7,Reina,"[Reina]I chose rock! Oh dear, I won!","[Reina]J'ai choisi pierre ! Oh, là, là ! J'ai gagné !"
+sc4060:8,Reina,[Reina]I chose scissors. Looks like we tie!,"[Reina]J'ai choisi ciseaux, moi aussi ! Match nul !"
+sc4060:9,Reina,[Reina]I chose paper. Looks like I lose! ♪,[Reina]J'ai choisi papier ! On dirait que j'ai perdu ! ♪
+sc4060:10,Reina,[Reina]I chose rock! Looks like I lose! ♪,[Reina]J'ai choisi pierre ! On dirait que j'ai perdu ! ♪
+sc4060:11,Reina,"[Reina]I chose scissors. Oh dear, I won!","[Reina]J'ai choisi ciseaux ! Oh, là, là ! J'ai gagné !"
+sc4060:12,Reina,[Reina]I chose paper. Looks like we tie!,"[Reina]J'ai choisi papier, moi aussi ! Match nul !"
+sc4060:13,Reina,[Reina]I won!,[Reina]J'ai gagné !
+sc4060:14,Reina,[Reina]I lost!,[Reina]J'ai perdu !
+sc4060:15,Reina,[Reina]Looks like we ended in a tie. ♪,[Reina]On dirait qu'on termine sur un match nul ! ♪
+sc4060:16,Reina,[Reina]Looks like Johnny's started another strange project. ♪,[Reina]On dirait que Johnny a encore lancé un de ces projets étranges dont il a le secret... ♪
+sc4060:17,Reina,"[Reina]Oh, my, it's the Little Master! Say, I heard you like to collect old books.","[Reina]Oh, mais c'est le Petit Maître ! J'ai entendu dire que tu collectionnais les vieux livres..."
+sc4060:18,Reina,"[Reina]If you really are interested in old books, then how about visiting Kiku on Second Miltia? It seems her hobby is collecting paper books, too.","[Reina]Si tu t'intéresses vraiment aux vieux livres, tu devrais aller voir Kiku sur la Seconde Miltia. Apparemment, elle aussi adore collectionner les livres papier."
+sc4060:19,Reina,"[Reina]Kiku might have that ""Rules of High Society"" book that everyone's talking about now. I think you two might get along well!","[Reina]Kiku a peut-être ce livre dont tout le monde parle, ""Règles de la haute société"". Vous devriez bien vous entendre, tous les deux !"
+sc4060:20,Reina,"[Reina]Have you heard? There's a book called ""Rules of High Society"" that everyone's talking about!","[Reina]Tu es au courant ? Tout le monde n'arrête pas de parler du livre intitulé ""Règles de la haute société"" !"
+sc4060:21,Reina,"[Reina]Although, these days, one doesn't get many opportunities to get a hold of paper books. Those who have them must be pretty obsessed!","[Reina]Mais, ces temps-ci, on n'a pas souvent l'occasion d'avoir un livre papier entre les mains. Ceux qui font tout pour en avoir doivent en être fous !"
+sc4060:22,Reina,"[Reina]Would you like to meet Kiku? Then go to Area 40 on Second Miltia! As long as she's in a good mood, I'm sure she'll speak with you. ♪","[Reina]Tu aimerais faire la connaissance de Kiku ? Dans ce cas, va à la Zone 40 de la Seconde Miltia. Si elle est de bonne humeur, je suis sûre qu'elle acceptera de te parler. ♪"
+sc4060:23,Reina,"[Reina]Hmm...Kiku is pretty easily flattered, so if you play your cards right, you might be able to get an old book or two from her!","[Reina]Hmm... Kiku est très sensible à la flatterie, alors, si tu te débrouilles bien, tu devrais pouvoir obtenir un ou deux livres d'elle !"
+sc4060:24,Roy,"[Roy]What's that? Johnny's Rock-Paper-Scissors event? Well, I can't skip out on that! So, all I have to do is play rock-paper-scissors? All right, here I go!","[Roy]Qu'est-ce que c'est ? Le concours de pierre-papier-ciseaux de Johnny ? Je ne peux pas laisser passer ça ! Il suffit de faire une partie, c'est ça ? Très bien, allons-y !"
+sc4060:25,Roy,"[Roy]One, two, three, go!","[Roy]Un, deux, trois, go !"
+sc4060:26,Roy,[Roy]I chose rock. We tied!,"[Roy]J'ai choisi pierre, moi aussi ! Match nul !"
+sc4060:27,Roy,[Roy]I chose scissors. I lose!,[Roy]J'ai choisi ciseaux ! J'ai perdu !
+sc4060:28,Roy,[Roy]I chose paper. I win!,[Roy]J'ai choisi papier ! J'ai gagné !
+sc4060:29,Roy,[Roy]I chose rock. I win!,[Roy]J'ai choisi pierre ! J'ai gagné !
+sc4060:30,Roy,[Roy]I chose scissors. We tied!,"[Roy]J'ai choisi ciseaux, moi aussi ! Match nul !"
+sc4060:31,Roy,[Roy]I chose paper. I lose!,[Roy]J'ai choisi papier ! J'ai perdu !
+sc4060:32,Roy,[Roy]I chose rock. I lose!,[Roy]J'ai choisi pierre ! J'ai perdu !
+sc4060:33,Roy,[Roy]I chose scissors. I win!,[Roy]J'ai choisi ciseaux ! J'ai gagné !
+sc4060:34,Roy,[Roy]I chose paper. We tied!,"[Roy]J'ai choisi papier, moi aussi ! Match nul !"
+sc4060:35,Roy,[Roy]I win!,[Roy]J'ai gagné !
+sc4060:36,Roy,[Roy]I lose!,[Roy]J'ai perdu !
+sc4060:37,Roy,[Roy]We tied.,[Roy]Match nul !
+sc4060:38,Roy,"[Roy]Regardless of his crazy ideas, I just love Johnny's enthusiasm!","[Roy]Johnny a toujours des idées folles, mais son enthousiasme fait plaisir à voir !"
+sc4060:39,Roy,[Roy]Hmm...Are you the one that's been trying to sniff out my secret?,[Roy]C'est toi qui essaies de découvrir mon secret ?
+sc4060:40,talk.menuAddItem,Yes indeed!\nNothing of the sort!,"Oui, en effet.\nPas le moins du monde !"
+sc4060:41,Roy,[Roy]Well! What are you trying to find?!,[Roy]Et alors ? Qu'est-ce que tu cherches à découvrir ?
+sc4060:42,talk.menuAddItem,The secret of Roy's arithmetic lessons.\nStories about Roy's past.,Le secret des cours d'arithmétique de Roy.\nLe passé de Roy.
+sc4060:43,Roy,"[Roy]""8+5+7-17"" It's simple arithmetic, but it holds the key to an important secret! I don't remember what was important about it, though.","[Roy]""8+5+7-17"" C'est tout simple, mais il y a un important secret dans cette formule ! Par contre, j'ai oublié de quoi il s'agit..."
+sc4060:44,Roy,"[Roy]A long time ago, I used to work in a factory. I spent my entire youth there!","[Roy]Il y a bien longtemps, je travaillais à l'usine. J'y ai passé toute ma jeunesse."
+sc4060:45,Roy,"[Roy]You don't have a sense of humor, do you?","[Roy]Tu n'as pas le sens de l'humour, on dirait..."
+sc4060:46,Roy,"[Roy]After fifty years, I'm finally reunited with the naughty little book that supported me in my youth!","[Roy]Au bout de cinquante ans, j'ai enfin retrouvé le petit livre qui m'a soutenu toute mon enfance durant !"
+sc4060:47,Roy,[Roy]I'm going to get down tonight! Hehehe!,"[Roy]Ce soir, je descends ! Hé, hé, hé !"
+sc4060:48,Ed,"[Ed]What?! You're helping Johnny? Then I'll help, too! I'm supposed to play rock-paper-scissors, right?","[Ed]Quoi ? Tu donnes un coup de main à Johnny ? Très bien, je vais le faire aussi. Il faut jouer à pierre-papier-ciseaux, c'est ça ?"
+sc4060:49,Ed,"[Ed]Okay! One, two, three, go!","[Ed]Bien ! Un, deux, trois, go !"
+sc4060:50,Ed,[Ed]I picked rock. We tied!,"[Ed]J'ai choisi pierre, moi aussi ! Match nul !"
+sc4060:51,Ed,[Ed]I picked scissors. You did it! You win!,[Ed]J'ai choisi ciseaux ! Tu as gagné !
+sc4060:52,Ed,[Ed]I picked paper. Oh! I won!,[Ed]J'ai choisi papier ! Oh ! J'ai gagné !
+sc4060:53,Ed,[Ed]I picked rock. Oh! I won!,[Ed]J'ai choisi pierre ! Oh ! J'ai gagné !
+sc4060:54,Ed,[Ed]I picked scissors. We tied!,"[Ed]J'ai choisi ciseaux, moi aussi ! Match nul !"
+sc4060:55,Ed,[Ed]I picked paper. You did it! You win!,[Ed]J'ai choisi papier ! Tu as gagné !
+sc4060:56,Ed,[Ed]I picked rock. You did it! You win!,[Ed]J'ai choisi pierre ! Tu as gagné !
+sc4060:57,Ed,[Ed]I picked scissors. Oh! I won!,[Ed]J'ai choisi ciseaux ! Oh ! J'ai gagné !
+sc4060:58,Ed,[Ed]I picked paper. We tied!,"[Ed]J'ai choisi papier, moi aussi ! Match nul !"
+sc4060:59,Ed,[Ed]I won?,[Ed]J'ai gagné ?
+sc4060:60,Ed,[Ed]You win!,[Ed]Tu as gagné !
+sc4060:61,Ed,"[Ed]Oh, we tied.",[Ed]Oh. Match nul !
+sc4060:62,Ed,[Ed]I love the bread from the Smile Bakery! My friends all like the A.G.W.S. bread!,"[Ed]J'adore le pain de la boulangerie Smile Bakery ! Mais mes amis préfèrent tous celui de l'A.G.W.S., eux !"
+sc4060:63,Ed,"[Ed]Oh, it's you, Little Master! Do you know about Second Class Dive Engineers?","[Ed]Oh, c'est toi, Petit Maître ? Tu connais les ingénieurs de plongée de seconde classe ?"
+sc4060:64,talk.menuAddItem,"Sorry, what?\nDo you think there's anything I don't know?",Euh... pardon ?\nTu crois vraiment qu'il y a des choses que j'ignore ?
+sc4060:65,Ed,"[Ed]Aww, I guess I'd better tell you then. Encephalon Dive Engineers are generally divided into First and Second classes! First Class engineers don't actually dive, but perform the dive operation control. It's the Second Class engineers that actually dive into the Encephalon and confirm that the simulation is working properly. Both of them are ranked from one to five! Hugo told me about it!","[Ed]Dans ce cas, il vaut mieux que je t'en parle. Les ingénieurs de plongée Encephalon sont répartis en deux catégories, la première et la seconde classe. Ceux de première classe ne plongent pas véritablement ; ils s'occupent des commandes. Ce sont les ingénieurs de seconde classe qui plongent dans l'Encephalon et s'assurent que tout fonctionne comme il faut. A l'intérieur de chacune de ces catégories, les ingénieurs sont classés de un à cinq. C'est Hugo qui me l'a dit."
+sc4060:66,Ed,[Ed]Wow! That's our Little Master for you!,"[Ed]Ah, Petit Maître ! Toujours égal à toi-même !"
+sc4060:67,Ed,[Ed]There's a guy on the Foundation called Hugo who's an Encephalon dive engineer!,[Ed]Il y a à la Fondation un dénommé Hugo qui est ingénieur de plongée Encephalon.
+sc4060:68,Ed,"[Ed]If you're looking for Hugo, he should be at the launch boarding area!","[Ed]Si tu cherches Hugo, il doit être au secteur d'embarquement de la navette."
+sc4060:69,Ed,"[Ed]The other day, the ground started vibrating while I was running around! When I looked down, I saw a ring on the ground!","[Ed]L'autre jour, le sol s'est mis à vibrer alors que j'étais en train de courir. J'ai baissé les yeux et j'ai vu une bague par terre."
+sc4060:70,Ed,"[Ed]It was a pretty ring, so I thought I'd give it to my mother, but she got mad at me for taking someone else's stuff!","[Ed]Comme elle était belle, je l'ai offerte à ma mère, mais elle s'est mise en colère parce qu'elle a dit que c'était du vol !"
+sc4060:71,Johnny,"[Johnny]Who's calling me a chicken?! O...oh, Little Master! Hey, come on. Don't look at me like that. I've changed my ways and I'm working hard now!","[Johnny]Qui dit que je suis un dégonflé ? Oh... Petit Maître ! Allons, me regarde pas comme ça ! J'ai changé et je travaille dur, maintenant !"
+sc4060:72,Johnny,[Johnny]Why did I change my ways? I decided to become a baker for my beloved Mina!,"[Johnny]Pourquoi est-ce que j'ai changé ? J'ai décidé de devenir boulanger pour Mina, parce que je l'aime."
+sc4060:73,Johnny,"[Johnny]And I've got an event I'm planning so I can show her that I'm a dependable, mature man. Right now, it's a secret, though. I can't even tell you, Little Master!","[Johnny]Et je prépare quelque chose pour montrer à tout le monde que je suis quelqu'un sur qui on peut compter. Mais c'est un secret et je ne peux le dire à personne pour le moment... pas même à toi, Petit Maître !"
+sc4060:74,Johnny,"[Johnny]Wow, you're cute, girl! But you can't beat my Mina!","[Johnny]Ouah, tu es vraiment mignonne ! Mais pas autant que ma Mina !"
+sc4060:75,Johnny,"[Johnny]I'm planning on holding a big event in the near future to promote the Smile Bakery! I might have something special for a cute girl like you, so come back and see me!","[Johnny]J'ai l'intention d'organiser une importante manifestation pour promouvoir la boulangerie Smile Bakery, très bientôt, et j'aurai peut-être quelque chose de spécial pour une jolie fille comme toi, alors, n'hésite pas à revenir me voir !"
+sc4060:76,Johnny,[Johnny]It's such a pleasant day! I'm sure Mina will be in a good mood today!,"[Johnny]Qu'est-ce qu'il fait beau, aujourd'hui ! Mina sera sûrement de bonne humeur !"
+sc4060:77,Johnny,"[Johnny]Yo! Welcome! I'm going to be holding a special event soon, so please come help―uh, I mean, please come buy some bread when it starts!","[Johnny]Bonjour ! Je vais bientôt organiser une manifestation très particulière, alors, n'hésite pas à venir me donner un coup de m... euh, je veux dire, à venir nous acheter du pain."
+sc4060:78,Johnny,[Johnny]Hmm. The promotion seems to be going well! I think maybe it's time to start the bread festival.,"[Johnny]Hmm... l'opération promotionnelle semble se dérouler parfaitement. A mon avis, c'est le moment de lancer notre festival du pain."
+sc4060:79,Johnny,[Johnny] 12 people remaining.,[Johnny]Il reste 12 personnes.
+sc4060:80,Johnny,[Johnny] 11 people remaining.,[Johnny]Il reste 11 personnes.
+sc4060:81,Johnny,[Johnny] 10 people remaining.,[Johnny]Il reste 10 personnes.
+sc4060:82,Johnny,[Johnny] 9 people remaining.,[Johnny]Il reste 9 personnes.
+sc4060:83,Johnny,[Johnny] 8 people remaining.,[Johnny]Il reste 8 personnes.
+sc4060:84,Johnny,[Johnny] 7 people remaining.,[Johnny]Il reste 7 personnes.
+sc4060:85,Johnny,[Johnny] 6 people remaining.,[Johnny]Il reste 6 personnes.
+sc4060:86,Johnny,[Johnny] 5 people remaining.,[Johnny]Il reste 5 personnes.
+sc4060:87,Johnny,[Johnny] 4 people remaining.,[Johnny]Il reste 4 personnes.
+sc4060:88,Johnny,[Johnny] 3 people remaining.,[Johnny]Il reste 3 personnes.
+sc4060:89,Johnny,[Johnny] 2 people remaining.,[Johnny]Il reste 2 personnes.
+sc4060:90,Johnny,[Johnny] 1 person remaining.,[Johnny]Il reste 1 personne.
+sc4060:91,Johnny,[Johnny]Hmm. When's the best time to propose?,[Johnny]Hmm... quel est le meilleur moment pour faire sa demande en mariage ?
+sc4060:92,Johnny,"[Johnny]But man, it's hard to picture myself calling Farouk, ""Dad.""","[Johnny]Mais j'ai vraiment du mal à me voir appeler Farouk ""Papa"" !"
+sc4060:93,Johnny,"[Johnny]Well, maybe this event ended in failure, but I'm not giving up that easily!","[Johnny]Peut-être que si cette opération promotionnelle se passait mal... mais non, je ne suis pas du genre à laisser tomber aussi facilement !"
+sc4060:94,Johnny,"[Johnny]My next event is called, ""A Rendezvous of Spies and Bread""! Watch out for it! What's it about? Hehehe, I can't tell you that!","[Johnny]La prochaine manifestation que j'organiserai s'appellera ""Le rendez-vous des espions et du pain"". Et quel sera le sujet ? Hé, hé, hé ! Ça, je ne peux pas te le dire !"
+sc4060:95,Jaimie,"[Jaimie]What? Rock-paper-scissors? If I lose, I get bread cheaper? That's kind of weird! Well, okay, let's do it!","[Jaimie]Comment ? Pierre-papier-ciseaux ? Et si je perds, je paierai mon pain moins cher ? Quelle drôle d'idée ! Bon, d'accord !"
+sc4060:96,Jaimie,"[Jaimie]One, two, three, go. ♪","[Jaimie]Un, deux, trois, go ! ♪"
+sc4060:97,Jaimie,"[Jaimie]I picked rock. Hmm, we tied!","[Jaimie]J'ai choisi pierre, moi aussi ! Hmm... match nul."
+sc4060:98,Jaimie,[Jaimie]I picked scissors. I lost!,[Jaimie]J'ai choisi ciseaux ! J'ai perdu !
+sc4060:99,Jaimie,[Jaimie]I picked paper. I won!,[Jaimie]J'ai choisi papier ! J'ai gagné !
+sc4060:100,Jaimie,[Jaimie]I picked rock. I won!,[Jaimie]J'ai choisi pierre ! J'ai gagné !
+sc4060:101,Jaimie,"[Jaimie]I picked scissors. Hmm, we tied!","[Jaimie]J'ai choisi ciseaux, moi aussi ! Hmm... match nul."
+sc4060:102,Jaimie,[Jaimie]I picked paper. I lost!,[Jaimie]J'ai choisi papier ! J'ai perdu !
+sc4060:103,Jaimie,[Jaimie]I picked rock. I lost!,[Jaimie]J'ai choisi pierre ! J'ai perdu !
+sc4060:104,Jaimie,[Jaimie]I picked scissors. I won!,[Jaimie]J'ai choisi ciseaux ! J'ai gagné !
+sc4060:105,Jaimie,"[Jaimie]I picked paper. Hmm, we tied!","[Jaimie]J'ai choisi papier, moi aussi ! Hmm... match nul."
+sc4060:106,Jaimie,[Jaimie]Oh no! I won!,"[Jaimie]Oh, non ! J'ai gagné !"
+sc4060:107,Jaimie,"[Jaimie]Okay, I lost!","[Jaimie]Bon, j'ai perdu !"
+sc4060:108,Jaimie,[Jaimie]We tied.♪,[Jaimie]Match nul ! ♪
+sc4060:109,Jaimie,[Jaimie]That rock-paper-scissors was fun! Say hi to Johnny for me! ♪,[Jaimie]Je me suis bien amusée ! Dis bonjour à Johnny pour moi ! ♪
+sc4060:110,Jaimie,[Jaimie]I know the secret of this statue! The eyes light up at night! The mayor was so cool!,[Jaimie]Je connais le secret de cette statue ! Les yeux s'allument à la nuit tombée ! Le maire était vraiment quelqu'un de cool !
+sc4060:111,Jaimie,"[Jaimie]This is a statue of the mayor, right? He used to give me candy!","[Jaimie]C'est une statue du maire, pas vrai ? Il me donnait des bonbons !"
+sc4060:112,Jaimie,[Jaimie]I want to see the mayor again.,[Jaimie]Je veux revoir le maire.
+sc4060:113,Jaimie,[Jaimie]Janet came back to the Foundation the other day! She looked at the statue of the mayor and cried! I wonder why?,[Jaimie]Janet est revenue de la Fondation l'autre jour ! Elle a pleuré en voyant la statue du maire. Je me demande bien pourquoi...
+sc4060:114,Jaimie,"[Jaimie]If Janet comes back, the mayor will come back too, right? And then I can get candies again!","[Jaimie]Si Janet revient, le maire reviendra aussi, pas vrai ? Et je recommencerai à avoir des bonbons !"
+sc4060:115,Jaimie,[Jaimie]The mayor and Janet actually liked each other! You can ask Vimala! She knows all about it!,"[Jaimie]Le maire et Janet s'appréciaient beaucoup mutuellement, tu sais ! Demande à Vimala, si tu ne me crois pas. Elle sait tout à ce sujet !"
+sc4060:116,Jaimie,[Jaimie]Vimala is at the Ironman!,[Jaimie]Vimala se trouve à l'Ironman.
+sc4060:117,Jessica,"[Jessica]Huh? Is Johnny doing crazy things again? What? A bread discount special? I'll help with that! Hmm, so we play rock-paper-scissors, huh?","[Jessica]Hein ? Johnny a encore eu une idée de dingue ? Hmm ? Une promotion sur le prix du pain ? Ça, je suis d'accord pour aider. Hmm... il faut jouer à pierre-papier-ciseaux, pas vrai ?"
+sc4060:118,Jessica,"[Jessica]One, two, three, go!","[Jessica]Un, deux, trois, go !"
+sc4060:119,Jessica,[Jessica]I chose rock! We tied!,"[Jessica]J'ai choisi pierre, moi aussi ! Match nul !"
+sc4060:120,Jessica,[Jessica]I chose scissors! I lost!,[Jessica]J'ai choisi ciseaux ! J'ai perdu !
+sc4060:121,Jessica,"[Jessica]I chose paper! Oops, I won!",[Jessica]J'ai choisi papier ! Oups ! J'ai gagné !
+sc4060:122,Jessica,"[Jessica]I chose rock! Oops, I won!",[Jessica]J'ai choisi pierre ! Oups ! J'ai gagné !
+sc4060:123,Jessica,[Jessica]I chose scissors! We tied!,"[Jessica]J'ai choisi ciseaux, moi aussi ! Match nul !"
+sc4060:124,Jessica,[Jessica]I chose paper! I lost!,[Jessica]J'ai choisi papier ! J'ai perdu !
+sc4060:125,Jessica,[Jessica]I chose rock! I lost!,[Jessica]J'ai choisi pierre ! J'ai perdu !
+sc4060:126,Jessica,"[Jessica]I chose scissors! Oops, I won!",[Jessica]J'ai choisi ciseaux ! Oups ! J'ai gagné !
+sc4060:127,Jessica,[Jessica]I chose paper! We tied!,"[Jessica]J'ai choisi papier, moi aussi ! Match nul !"
+sc4060:128,Jessica,"[Jessica]Looks like I win! But if I win, I don't get the cheap bread? What the?!","[Jessica]On dirait que j'ai gagné ! Mais dans ce cas, je n'aurai pas droit à la réduction sur mon pain, c'est ça ? Oh, non !"
+sc4060:129,Jessica,[Jessica]I lose!,[Jessica]J'ai perdu !
+sc4060:130,Jessica,[Jessica]We tied? Hmm.,[Jessica]Match nul ? Hmm...
+sc4060:131,Jessica,[Jessica]Tell Johnny to take his work more seriously!,[Jessica]Dis à Johnny de prendre son travail un peu plus au sérieux !
+sc4060:132,Jessica,[Jessica]*Sigh* It's so peaceful.,"[Jessica]*Soupir* C'est si paisible, ici..."
+sc4060:133,Jessica,"[Jessica]You know how those monsters attacked the other day? After that incident, my grandkids added a vaporizer plug-in to my connection gear! Now I've got this brand new feature, but I don't have anything to try it out on, so I'm a bit bored!","[Jessica]Tu sais, quand ces monstres nous ont attaqués, l'autre jour... eh bien, après ça, mes petits-enfants ont ajouté l'option vaporisateur à mon matériel de connexion. Mais maintenant que j'ai cette option, je n'ai rien pour l'utiliser ! Quel dommage !"
+sc4060:134,Jessica,"[Jessica]It sure did come by! Some weird droid came here and harassed me! I threatened it with my vaporizer plug-in and it ran off at full speed! I think I managed to wound it! It dropped this! I don't have any use for it, so you can have it!","[Jessica]Oui, pour sûr ! Un droïde vraiment bizarre est venu ici et m'a harcelée ! Je l'ai menacé de mon vaporisateur, et il s'est enfui sans demander son reste ! Je crois bien que j'ai réussi à le blesser, car il a fait tomber ceci ! Je n'en ai pas besoin, alors, tu peux le garder."
+sc4060:135,talk.msgDtl,You obtained ZAZA's Clue 6!,Tu as obtenu l'indice n°6 de ZAZA !
+sc4060:136,Jessica,"[Jessica]You want to know where it ran off to? There's not that many places that can repair droids, so I bet it's either Vector's Second Division or the U.M.N. Control Center.","[Jessica]Tu sais où il s'est enfui ? Il n'y a pas beaucoup d'endroits où on répare les droïdes, alors, je parie qu'il s'agit soit de la Seconde Division de Vector, soit du centre de contrôle de l'U.M.N."
+sc4060:137,Jessica,[Jessica]I can't believe a droid would dare to harass me! Humph!,[Jessica]Je n'arrive pas à croire qu'un droïde ait osé me harceler ! Hmph !
+sc4060:138,Jessica,[Jessica]A weird droid? I haven't seen one! What's that? It might be dangerous? I'd like to see it try and threaten me! I'll turn it into dust with the vaporizer plug-in on my connection gear!,"[Jessica]Un droïde bizarre ? Je n'en ai pas vu, non. C'est dangereux ? Ha ! Qu'il ose un peu me menacer, pour voir ! Qu'il essaie, et je le transforme en poussière grâce au tout nouveau vaporisateur de mon matériel de connexion !"
+sc4060:139,Jessica,"[Jessica]I see, I see. So, that droid was one of yours. Well I'm sorry I broke it, but you can't blame me for defending myself when something like that suddenly attacks!","[Jessica]Je vois, je vois... donc, ce droïde t'appartenait. Je suis désolée de l'avoir cassé, mais il fallait bien que je me défende quand il m'a attaquée !"
+sc4060:140,Shawna,"[Shawna]You want to play rock-paper-scissors with me? Oh, so it's something Johnny cooked up? All right. Let's do it.","[Shawna]Tu veux jouer à pierre-papier-ciseaux avec moi ? C'est encore une idée à Johnny, non ? D'accord, je veux bien."
+sc4060:141,Shawna,"[Shawna]Okay! One, two, three, go!","[Jessica]Bon ! Un, deux, trois, go !"
+sc4060:142,Shawna,[Shawna]I chose rock. Tie!,"[Jessica]J'ai choisi pierre, moi aussi ! Match nul !"
+sc4060:143,Shawna,"[Shawna]I chose scissors. Haha, looks like I lose.","[Jessica]J'ai choisi ciseaux ! Ha, ha ! On dirait que j'ai perdu !"
+sc4060:144,Shawna,[Shawna]I chose paper. Looks like I win.,[Jessica]J'ai choisi papier ! On dirait que j'ai gagné !
+sc4060:145,Shawna,[Shawna]I chose rock. Looks like I win.,[Jessica]J'ai choisi pierre ! On dirait que j'ai gagné !
+sc4060:146,Shawna,[Shawna]I chose scissors. Tie!,"[Jessica]J'ai choisi ciseaux, moi aussi ! Match nul !"
+sc4060:147,Shawna,"[Shawna]I chose paper. Haha, looks like I lose.","[Jessica]J'ai choisi papier ! Ha, ha ! On dirait que j'ai perdu !"
+sc4060:148,Shawna,"[Shawna]I chose rock. Haha, looks like I lose.","[Jessica]J'ai choisi pierre ! Ha, ha ! On dirait que j'ai perdu !"
+sc4060:149,Shawna,[Shawna]I chose scissors. Looks like I win.,[Jessica]J'ai choisi ciseaux ! On dirait que j'ai gagné !
+sc4060:150,Shawna,[Shawna]I chose paper. Tie!,"[Jessica]J'ai choisi papier, moi aussi ! Match nul !"
+sc4060:151,Shawna,[Shawna]Haha. Looks like I win.,"[Jessica]Ha, ha ! On dirait que j'ai gagné !"
+sc4060:152,Shawna,[Shawna]I lost!,[Jessica]J'ai perdu !
+sc4060:153,Shawna,[Shawna]We tied.,[Jessica]Match nul.
+sc4060:154,Shawna,"[Shawna]Johnny might not look it, but he works really hard.","[Shawna]On ne dirait peut-être pas, à le voir, mais Johnny travaille dur."
+sc4060:155,Shawna,"[Shawna]Do you know Kate Blondel, the singer who captured the hearts of all the youth in the Miltian system a long time ago? Do you know what she's doing these days?","[Shawna]Tu connais Kate Blondel, la chanteuse dont tous les jeunes gens étaient fous dans le système de Miltia, il y a si longtemps ? Tu sais ce qu'elle fait, en ce moment ?"
+sc4060:156,Shawna,[Shawna]I learned from a net-mag that she lost her younger brother in the conflict fourteen years ago and hasn't sung since. What a shame.,"[Shawna]J'ai appris dans un magazine du Réseau qu'elle n'a plus chanté depuis la disparition de son frère cadet au cours du conflit, il y a quatorze ans. Quel dommage !"
+sc4060:157,Shawna,[Shawna]I'd love to have the chance to let my heart dance to her voice once more. ,[Shawna]J'aimerais tant avoir l'occasion de l'entendre chanter encore une fois...
+sc4060:158,Shawna,"[Shawna]Hmm? Someone who collects old books? Now that you mention it, I've heard that there's a strange guy on Second Miltia who runs an antique book store.","[Shawna]Hmm ? Quelqu'un qui collectionne les vieux livres ? Maintenant que tu m'en parles, j'ai entendu dire qu'il y avait un étrange bouquiniste sur la Seconds Miltia..."
+sc4060:159,Shawna,"[Shawna]What's that? What does he look like? He's tall, with long hair, and apparently pretty good looking. But I heard he's kind of strange, and over thirty and single.","[Shawna]Comment ? A quoi il ressemble ? Il est grand, plutôt séduisant et a les cheveux longs, apparemment. Mais à ce que j'en sais, il est vraiment bizarre. Il a plus de trente ans et est toujours célibataire, tu te rends compte ?"
+sc4060:160,Shawna,"[Shawna]Besides him? Hmm. Kiku, who's also on Second Miltia, is supposed to be an avid collector of old books, but she's really narrow-minded. She might not even speak to you!","[Shawna]A part lui ? Hmm... Kiku, qui habite également sur la Seconde Miltia, est censée être une grande collectionneuse de livres, mais elle a vraiment l'esprit étroit. Si ça se trouve, elle ne voudra même pas te parler."
+sc4060:161,Shawna,"[Shawna]There's another book besides ""Rules of High Society"" that's getting a lot of attention lately. It's called the ""Entertainment Guide."" It's perfect for all of us living on the Foundation.","[Shawna]Il n'y a pas que ""Règles de la haute société"" qui plaise beaucoup, ces temps-ci. ""Savoir recevoir"" a également beaucoup de succès, et il est parfait pour les habitants de la Fondation."
+sc4060:162,Shawna,[Shawna]But it's hard to find someone who actually has it!,[Shawna]Mais trouver quelqu'un qui l'a n'est vraiment pas simple !
+sc4060:163,Lee,[Lee]What? A special campaign to get cheap bread from the Smile Bakery? I'd love to participate!,[Lee]Quoi ? Une campagne spécial pour payer son pain moins cher à la boulangerie Smile Bakery ? Avec plaisir !
+sc4060:164,Lee,"[Lee]One, two, three, go!","[Lee]Un, deux, trois, go !"
+sc4060:165,Lee,[Lee]I chose rock. It's a tie!,"[Lee]J'ai choisi pierre, moi aussi ! Match nul !"
+sc4060:166,Lee,[Lee]I chose scissors. I lose. ♪,[Lee]J'ai choisi ciseaux ! J'ai perdu ! ♪
+sc4060:167,Lee,"[Lee]I chose paper. Oh no, I won?!","[Lee]J'ai choisi papier ! Oh, non ! J'ai gagné !"
+sc4060:168,Lee,"[Lee]I chose rock. Oh no, I won?!","[Lee]J'ai choisi pierre ! Oh, non ! J'ai gagné !"
+sc4060:169,Lee,[Lee]I chose scissors. It's a tie!,"[Lee]J'ai choisi ciseaux, moi aussi ! Match nul !"
+sc4060:170,Lee,[Lee]I chose paper. I lose. ♪,[Lee]J'ai choisi papier ! J'ai perdu ! ♪
+sc4060:171,Lee,[Lee]I chose rock. I lose. ♪,[Lee]J'ai choisi pierre ! J'ai perdu ! ♪
+sc4060:172,Lee,"[Lee]I chose scissors. Oh no, I won?!","[Lee]J'ai choisi ciseaux ! Oh, non ! J'ai gagné !"
+sc4060:173,Lee,[Lee]I chose paper. It's a tie!,"[Lee]J'ai choisi papier, moi aussi ! Match nul !"
+sc4060:174,Lee,[Lee]What?! I won?!,[Lee]Quoi ? J'ai gagné ?
+sc4060:175,Lee,[Lee]Looks like I lose! ♪,[Lee]On dirait que j'ai perdu ! ♪
+sc4060:176,Lee,[Lee]It's a tie.,[Lee]Match nul.
+sc4060:177,Lee,"[Lee]Even without a special festival, I still love the bread there! Tell Johnny he doesn't have to worry so much!","[Lee]Même sans opération promotionnelle, j'adore le pain qu'ils font, là-bas ! Dis à Johnny qu'il n'a pas à s'en faire !"
+sc4060:178,Lee,"[Lee]Little Master, could you keep what I'm about to say a secret from Director Gaignun?","[Lee]Dis, Petit Maître, tu pourrais éviter de répéter ce que je vais te dire au directeur Gaignun ?"
+sc4060:179,talk.menuAddItem,"Well, all right...\nWhat?! I can't do that!","Bon, d'accord.\nQuoi ? Mais je ne peux pas faire ça !"
+sc4060:180,Lee,"[Lee]I heard the architect talking, and apparently, they used construction nanomachines to build that statue of the mayor! That's unusual in this district, but well, that in and of itself wasn't a big deal. The thing is, it turns out there was a problem with those nanomachines! Apparently, they made some kind of addition on their own to the statue. The architect should have just told Director Gaignun about it, but he didn't. When the mayor's daughter came back to the Foundation, the architect secretly admitted what happened. I wonder what kind of trick they built into that statue. I guess I could just ask Janet.","[Lee]J'ai entendu l'architecte dire qu'apparemment, des nanomachines auraient été utilisées dans la construction de la statue du maire ! C'est très inhabituel dans le quartier, mais bon, ce n'est pas bien grave en soi. Sauf qu'il y a apparemment un problème au niveau des nanomachines utilisées, et elles auraient apporté une modification à la statue ! L'architecte aurait dû le dire au directeur Gaignun, mais il n'a pas osé. Quand la fille de l'ancien maire est revenue à la Fondation, l'architecte a fini par reconnaître ce qui s'était produit. Je me demande ce qu'elle peut bien avoir de si spécial, cette statue. Peut-être que je devrais demander à Janet..."
+sc4060:181,Lee,"[Lee]Yes, of course. I guess I can't ask you to lie to Director Gaignun.","[Lee]C'est vrai, je ne peux pas te demander de mentir sciemment au directeur Gaignun, j'imagine..."
+sc4060:182,Lee,[Lee]What? Janet was here? Then I wonder if she went to see Vimala.,[Lee]Quoi ? Janet est passée ? Je me demande si elle est allée voir Vimala...
+sc4060:183,Lee,"[Lee]The previous mayor lost his wife when Janet was very young, so Vimala looked after her.","[Lee]L'ancien maire a perdu sa femme quand Janet était très jeune, et c'est Vimala qui l'a élevée."
+sc4060:184,Chris,"[Chris]Ah, I get it! Johnny's started something to try and impress Mina, huh? Well, I guess I'll lend him a hand. All I have to do is play rock-paper-scissors, right? Let's go!","[Chris]Ah, j'ai pigé ! Johnny a essayé de monter quelque chose pour impressionner Mina, c'est ça ? Très bien, j'accepte de lui donner un coup de main ! Tu dis qu'il suffit de jouer à pierre-papier-ciseaux ? Très bien, allons-y !"
+sc4060:185,Chris,"[Chris]One, two, three, go!","[Chris]Un, deux, trois, go !"
+sc4060:186,Chris,[Chris]I picked rock. A tie!,"[Chris]J'ai choisi pierre, moi aussi ! Match nul !"
+sc4060:187,Chris,[Chris]I picked scissors. I lose!,[Chris]J'ai choisi ciseaux ! J'ai perdu !
+sc4060:188,Chris,[Chris]I picked paper. Looks like I win!,[Chris]J'ai choisi papier ! On dirait que j'ai gagné !
+sc4060:189,Chris,[Chris]I picked rock. Looks like I win!,[Chris]J'ai choisi pierre ! On dirait que j'ai gagné !
+sc4060:190,Chris,[Chris]I picked scissors. A tie!,"[Chris]J'ai choisi ciseaux, moi aussi ! Match nul !"
+sc4060:191,Chris,[Chris]I picked paper. I lose!,[Chris]J'ai choisi papier ! J'ai perdu !
+sc4060:192,Chris,[Chris]I picked rock. I lose!,[Chris]J'ai choisi pierre ! J'ai perdu !
+sc4060:193,Chris,[Chris]I picked scissors. Looks like I win!,[Chris]J'ai choisi ciseaux ! On dirait que j'ai gagné !
+sc4060:194,Chris,[Chris]I picked paper. A tie!,"[Chris]J'ai choisi papier, moi aussi ! Match nul !"
+sc4060:195,Chris,"[Chris]Hmm, looks like I win!",[Chris]Hmm... on dirait que j'ai gagné !
+sc4060:196,Chris,"[Chris]Damn, I lost!","[Chris]Bon sang, j'ai perdu !"
+sc4060:197,Chris,[Chris]It's a tie!,[Chris]Match nul !
+sc4060:198,Chris,[Chris]Tell that doofus Johnny to hang in there!,[Chris]Dis à ce balourd de Johnny de rester là où il est !
+sc4060:199,Chris,"[Chris]Oh, Little Master! What's that? Do I know Dreamy Bonny? Sure, I've heard of her. She's that master thief who's been stirring up trouble in Miltian space lately.","[Chris]Oh, Petit Maître ! Quoi ? Si je connais Dreamy Bonny ? Bien sûr ! J'ai entendu parler d'elle, comme tout le monde. C'est bien la voleuse qui pose tant de problèmes dans l'espace de Miltia, depuis quelque temps, non ?"
+sc4060:200,Chris,"[Chris]Not that I've seen her with my own eyes or anything. It seems like no one has actually seen her, although there sure are a lot of people talking about her.","[Chris]Evidemment, je n'ai jamais eu l'occasion de la voir. Apparemment, personne ne l'a jamais vue, en fait, même si tout le monde ou presque parle d'elle."
+sc4060:201,Chris,[Chris]What? What do I think Bonny looks like? That's hard to say. The descriptions of her are all different. Some say she's a huge woman three meters tall. Others say she's a ninety-year-old lady. I've even heard some people say she's really a man dressed as a woman. I can't imagine what she really looks like!,"[Chris]Hein ? A quoi elle ressemble, selon moi ? Difficile à dire. Toutes les descriptions qu'on fait d'elle sont différentes. Selon certains, il s'agit d'une femme de trois mètres de haut. Pour d'autres, elle aurait plus de quatre-vingt-dix ans, et j'ai même entendu quelqu'un affirmer que c'était un homme déguisé en femme ! Non, je n'ai vraiment aucune idée de la tête qu'elle a !"
+sc4060:202,Chris,"[Chris]Hehehe, I bet you're here to ask about Margoyles, aren't you?","[Chris]Hé, hé, hé ! Je parie que tu es là pour me poser des questions au sujet de Margoyles, je me trompe ?"
+sc4060:203,Chris,"[Chris]It's okay! Everyone loves to gossip! The way I hear it, Margoyles is in the middle of a major slump. What's that? How can you cheer him up? Hmm, well, he's a musician, so I guess maybe you could cheer him up with something musical?","[Chris]Ça ne me dérange pas, tout le monde adore les potins ! D'après ce que j'en sais, Margoyles est en pleine dépression. Comment faire pour lui rendre le sourire ? Ben, c'est un musicien, alors, en lui offrant quelque chose qui soit en rapport avec la musique, peut-être ?"
+sc4060:204,Chris,[Chris]I heard Lavare started a clothing rental service!,[Chris]J'ai entendu dire que Lavare avait mis sur pied un service de location de vêtements.
+sc4060:205,Chris,[Chris]But the only thing they have are clothes for women over 170cm tall! I've never seen a woman that tall. Well not on the Foundation anyway.,"[Chris]Mais on n'y trouve que des vêtements pour femmes de plus de 1,70 m ! Je n'ai jamais vu de femme aussi grande, moi ! Du moins, pas à la Fondation..."
+sc4060:206,Claudia,"[Claudia]A rock-paper-scissors contest? Sure, let's go! ♪ ","[Claudia]Une partie de pierre-papier-ciseaux ? D'accord, avec plaisir ! ♪ "
+sc4060:207,Claudia,"[Claudia]One, two, three, go!","[Claudia]Un, deux, trois, go !"
+sc4060:208,Claudia,[Claudia]I picked rock. Tie!,"[Claudia]J'ai choisi pierre, moi aussi ! Match nul !"
+sc4060:209,Claudia,"[Claudia]I picked scissors. Oh, I lost! ♪","[Claudia]J'ai choisi ciseaux ! Oh, j'ai perdu ! ♪ "
+sc4060:210,Claudia,[Claudia]I picked paper. What?! I won?!,[Claudia]J'ai choisi papier ! Quoi ? J'ai gagné ?
+sc4060:211,Claudia,[Claudia]I picked rock. What?! I won?!,[Claudia]J'ai choisi pierre ! Quoi ? J'ai gagné ?
+sc4060:212,Claudia,[Claudia]I picked scissors. Tie!,"[Claudia]J'ai choisi ciseaux, moi aussi ! Match nul !"
+sc4060:213,Claudia,"[Claudia]I picked paper. Oh, I lost! ♪","[Claudia]J'ai choisi papier ! Oh, j'ai perdu ! ♪ "
+sc4060:214,Claudia,"[Claudia]I picked rock. Oh, I lost! ♪","[Claudia]J'ai choisi pierre ! Oh, j'ai perdu ! ♪ "
+sc4060:215,Claudia,[Claudia]I picked scissors. What?! I won?!,[Claudia]J'ai choisi ciseaux ! Quoi ? J'ai gagné ?
+sc4060:216,Claudia,[Claudia]I picked paper. Tie!,"[Claudia]J'ai choisi papier, moi aussi ! Match nul !"
+sc4060:217,Claudia,"[Claudia]I won! Wait, I have to lose? What?!","[Claudia]J'ai gagné ! Hé, attends ! Il fallait que je perde, non ?"
+sc4060:218,Claudia,[Claudia]I lost!,[Claudia]J'ai perdu !
+sc4060:219,Claudia,[Claudia]It's a tie! It's a tie!,[Claudia]Match nul ! Match nul !
+sc4060:220,Claudia,"[Claudia]It was for a special event at the bakery? If I'd known that, I'd have tried harder!","[Claudia]C'est pour un jeu organisé par la boulangerie ? Si j'avais su, je me serais appliquée !"
+sc4060:221,Claudia,"[Claudia]Hi, Jr.! ♪ Listen to what Dominic at the cleaners said!","[Claudia]Bonjour, Jr.! ♪ Écoute ce que Dominic, de la blanchisserie, a à dire."
+sc4060:222,Claudia,[Claudia]He said his mommy won't pay any attention to him at all! This is why adults are such a pain.,[Claudia]Il dit que sa mère ne s'occupe pas du tout de lui. C'est pour ça que les adultes sont si insupportables.
+sc4060:223,Claudia,[Claudia]Dominic said he's planning a really cool joke!,[Claudia]Dominic a l'intention de faire une super-blague !
+sc4060:224,Claudia,[Claudia]I saw Caito reading a book the other day. Want to know what it was called?,"[Claudia]Il a vu Caito lire un livre, l'autre jour. Tu veux savoir comment il s'appelait ?"
+sc4060:225,talk.menuAddItem,"Please tell me.\nHmm, I don't really need to know.","Dis-le moi, s'il te plaît.\nHmm... ça ne m'intéresse pas vraiment."
+sc4060:226,Claudia,"[Claudia]Um, well, I can't read hard words, so I asked Mommy about it. Mommy told me it's called, ""Rules of High Society.""","[Claudia]Euh... je sais pas lire les mots trop longs, alors, j'ai demandé à Maman. Elle a dit que ça s'appelait ""Règles de la haute société""."
+sc4060:227,Claudia,[Claudia]Oh. Then I'm not telling you!,"[Claudia]Oh. Puisque c'est comme ça, je ne te le dirai pas !"
+sc4060:228,Claudia,[Claudia]You know what? Sheila's place rents out clothes now!,"[Claudia]Tu sais quoi ? Les parents de Sheila louent des habits, maintenant !"
+sc4060:229,Claudia,[Claudia]I want to borrow those clothes that brides wear.,[Claudia]J'ai envie de leur demander une robe de mariée...
+sc4060:230,Buzz,"[Buzz]A Smile Bakery festival? I just gotta play rock-paper-scissors, right?","[Buzz]Une compétition organisée par la boulangerie Smile Bakery ? Et il suffit de jouer à pierre-papier-ciseaux, c'est bien ça ?"
+sc4060:231,Buzz,"[Buzz]Okay, one, two, three, go!","[Buzz]Très bien ! Un, deux, trois, go !"
+sc4060:232,Buzz,[Buzz]I picked rock! It's a tie!,"[Buzz]J'ai choisi pierre, moi aussi ! Match nul !"
+sc4060:233,Buzz,[Buzz]I picked scissors! Guess I lose.,"[Buzz]J'ai choisi ciseaux ! J'ai perdu, on dirait."
+sc4060:234,Buzz,[Buzz]I picked paper! Damn! I won!,[Buzz]J'ai choisi papier ! Flûte ! J'ai gagné !
+sc4060:235,Buzz,[Buzz]I picked rock! Damn! I won!,[Buzz]J'ai choisi pierre ! Flûte ! J'ai gagné !
+sc4060:236,Buzz,[Buzz]I picked scissors! It's a tie!,"[Buzz]J'ai choisi ciseaux, moi aussi ! Match nul !"
+sc4060:237,Buzz,[Buzz]I picked paper! Guess I lose.,"[Buzz]J'ai choisi papier ! J'ai perdu, on dirait. "
+sc4060:238,Buzz,[Buzz]I picked rock! Guess I lose.,"[Buzz]J'ai choisi pierre ! J'ai perdu, on dirait."
+sc4060:239,Buzz,[Buzz]I picked scissors! Damn! I won!,[Buzz]J'ai choisi ciseaux ! Flûte ! J'ai gagné !
+sc4060:240,Buzz,[Buzz]I picked paper! It's a tie!,"[Buzz]J'ai choisi papier, moi aussi ! Match nul !"
+sc4060:241,Buzz,"[Buzz]Dammit, I won!","[Buzz]Bon sang, j'ai gagné !"
+sc4060:242,Buzz,"[Buzz]Hehe, sorry! Looks like I lost!","[Buzz]Hé, hé, hé ! Désolé, mais on dirait bien que j'ai perdu !"
+sc4060:243,Buzz,"[Buzz]Hmm, it's a tie.",[Buzz]Hmm... match nul.
+sc4060:244,Buzz,[Buzz]Johnny has some interesting ideas sometimes.,"[Buzz]Johnny a des idées intéressantes, de temps en temps..."
+sc4060:245,Buzz,"[Buzz]Little Master, please help! You know that cat, Josephine, that King has? It's been acting strange lately!","[Buzz]A l'aide, Petit Maître ! Tu connais Joséphine, le chat de King ? Eh bien, il se comporte vraiment bizarrement, depuis quelque temps !"
+sc4060:246,Buzz,"[Buzz]That's a problem because King is now in a bad mood and harassing everyone! I've known him for a long time, and now every time we run into each other, he won't leave me alone!","[Buzz]C'est vraiment gênant, parce ça met King de mauvaise humeur et qu'il harcèle tout le monde, maintenant ! Je le connais depuis longtemps et, quand je le croise, ces temps-ci, il ne me laisse pas tranquille !"
+sc4060:247,Buzz,"[Buzz]Unfortunately, there's no nanotreatment veterinarian on the Foundation! Do you know anyone, Little Master?","[Buzz]Malheureusement, il n'existe pas de vétérinaire spécialisé dans les nanotraitements à la Fondation ! Tu ne connais personne qui pourrait faire l'affaire, Petit Maître ?"
+sc4060:248,Buzz,[Buzz]Do you know about the job of delivering letters?,[Buzz]Tu sais comment se fait la livraison des lettres ?
+sc4060:249,talk.menuAddItem,"No, I don't!\nOf course I do!","Non, pas du tout.\nEvidemment !"
+sc4060:250,Buzz,"[Buzz]It seems that back in the days before the U.M.N. transport technology existed, some people worked delivering packages and letters by hand! Those delivery people liked to use the catch phrase, ""We deliver sincerity."" It seems there's a delivery agency still around that copies that style and delivers individual packages by hand! If you ask me, I don't really see what the difference is between using that and the U.M.N. Either way, you're having someone else do it for you.","[Buzz]Apparemment, lorsque la technologie de transport de l'U.M.N n'existait pas encore, le métier de certaines consistait à apporter lettres et colis à leur destinataire. Manuellement, je veux dire ! Leur devise était qu'avec eux, la livraison était toujours assurée. Et il semblerait qu'il existe encore une agence qui continue de procéder de la sorte ! Personnellement, je ne vois pas la différence entre eux et l'U.M.N. Dans les deux cas, quelqu'un d'autre s'occupe du transport à notre place !"
+sc4060:251,Buzz,[Buzz]That's a strange thing for someone your age to know.,"[Buzz]C'est étrange, que quelqu'un de ton âge soit au courant..."
+sc4060:252,Buzz,"[Buzz]The Ariadne Flower? Sure, I know about it! Though after what happened to Ariadne, you can't get natural ones anymore.","[Buzz]La fleur d'Ariane ? Bien sûr que je connais ! Mais depuis ce qui est arrivé à Ariane, on n'en trouve plus de naturelles."
+sc4060:253,Buzz,"[Buzz]The Ariadne Flower blooms in the spring. After what happened to Ariadne, seeds known as Spring Seeds have been selling at a tremendous price!",[Buzz]La fleur d'Ariane pousse au printemps. Et le prix des graines de printemps a fortement augmenté depuis ce qui est arrivé à Ariane.
+sc4060:254,Patricia,"[Patricia]Oh, I've heard about that! The Smile Bakery bread festival, right? You have to play rock-paper-scissors?","[Patricia]Oh, j'en ai entendu parler ! C'est bien pour la boulangerie Smile Bakery, pas vrai ? Il faut jouer à pierre-papier-ciseaux, c'est ça ?"
+sc4060:255,Patricia,"[Patricia]Ready? One, two, three, go!","[Patricia]On commence ? Un, deux, trois, go !"
+sc4060:256,Patricia,[Patricia]I pick rock. It's a tie!,"[Patricia]J'ai choisi pierre, moi aussi ! Match nul !"
+sc4060:257,Patricia,[Patricia]I pick scissors. I lose!,[Patricia]J'ai choisi ciseaux ! J'ai perdu !
+sc4060:258,Patricia,[Patricia]I pick paper. I win!,[Patricia]J'ai choisi papier ! Flûte ! J'ai gagné !
+sc4060:259,Patricia,[Patricia]I pick rock. I win!,[Patricia]J'ai choisi pierre ! Flûte ! J'ai gagné !
+sc4060:260,Patricia,[Patricia]I pick scissors. It's a tie!,"[Patricia]J'ai choisi ciseaux, moi aussi ! Match nul !"
+sc4060:261,Patricia,[Patricia]I pick paper. I lose!,[Patricia]J'ai choisi papier ! J'ai perdu !
+sc4060:262,Patricia,[Patricia]I pick rock. I lose!,[Patricia]J'ai choisi pierre ! J'ai perdu !
+sc4060:263,Patricia,[Patricia]I pick scissors. I win!,[Patricia]J'ai choisi ciseaux ! Flûte ! J'ai gagné !
+sc4060:264,Patricia,[Patricia]I pick paper. It's a tie!,"[Patricia]J'ai choisi papier, moi aussi ! Match nul !"
+sc4060:265,Patricia,"[Patricia]Hmm, I won!",[Patricia]Hmm... j'ai gagné.
+sc4060:266,Patricia,[Patricia]I lost!,[Patricia]J'ai perdu !
+sc4060:267,Patricia,[Patricia]Looks like a tie.,"[Patricia]Match nul, on dirait..."
+sc4060:268,Patricia,[Patricia]I love that bakery's special promotions!,[Patricia]J'adore les promotions de cette boulangerie !
+sc4060:269,Patricia,"[Patricia]You might already know about this, but the Foundation has night and day cycles set by adjusting the angles of mirrors.","[Patricia]Tu es peut-être déjà au courant, mais les cycles diurne et nocturne de la Fondation sont déterminés par un ajustement de miroirs."
+sc4060:270,Patricia,"[Patricia]The reason I'm mentioning this is because a friend of mine on Second Miltia told me that she sent a letter regarding night and day on Second Miltia, but it hasn't arrived yet.","[Patricia]Si je t'en parle, c'est parce qu'une amie à moi, qui habite sur la Seconde Miltia, m'a dit qu'elle m'avait envoyée une lettre concernant les jours et les nuits de la Seconde Miltia, mais je ne l'ai pas encore reçue."
+sc4060:271,Patricia,"[Patricia]I bet you're thinking, these days you can just use the U.M.N. transport instead of writing a letter, right? But you're wrong! Those diamond-shaped letters are the proof of our friendship!","[Patricia]Je parie que tu dois te dire que, de nos jours, il est plus pratique d'utiliser le système de transport de l'U.M.N. que de s'écrire des lettres, pas vrai ? Mais tu te trompes ! Ces lettres en forme de carreau sont le symbole de notre amitié !"
+sc4060:272,Patricia,[Patricia]You must be the person from Sincere Deliveries who's delivering the diamond letter from my friend. ♪ Please give it to me!,"[Patricia]Tu travailles pour Livraisons assurées, c'est ça ? C'est toi qui m'apportes la lettre de Carreau écrite par mon amie ? ♪ Donne-la moi, s'il te plaît !"
+sc4060:273,talk.menuAddItem,Hand it over.\nDon't hand it over.,Lui donner la lettre.\nNe pas la lui donner.
+sc4060:274,Patricia,[Patricia]I knew you still had respect in you! Thank you so much. May you find happiness.,"[Patricia]Je savais bien qu'il y a encore des gens à qui il est possible de faire confiance ! Merci beaucoup, et puisses-tu trouver le bonheur !"
+sc4060:275,Patricia,"[Patricia]Oh, fate is such a cruel thing.","[Patricia]Oh, la vie est parfois si cruelle..."
+sc4060:276,Patricia,"[Patricia]Miltia has a natural day and night cycle, unlike the Foundation. My friend always puts her impressions of it into very poetic letters. I'm always looking forward to them.","[Patricia]Contrairement à la Fondation, Miltia a un cycle diurne et nocturne régulier. Mon amie aime m'en parler de manière très poétique. C'est pour cela que c'est toujours un plaisir pour moi de lire ses lettres."
+sc4060:277,Patricia,[Patricia]The letter never got here. Has my friend forgotten about me?,[Patricia]Je n'ai jamais reçu cette lettre. Est-ce que mon amie m'aurait oubliée ?
+sc4060:278,Harold,"[Harold]Ah, this must be that festival Johnny planned, right? I never lose at rock-paper-scissors!","[Harold]Ha ! J'imagine qu'il s'agit de ce que Johnny nous mijotait ! Bon, allons-y ! Mais attention, je ne perds jamais à pierre-papier-ciseaux !"
+sc4060:279,Harold,"[Harold]Ready? One, two, three, go!","[Harold]C'est bon ? Un, deux, trois, go !"
+sc4060:280,Harold,[Harold]I picked rock. It's a tie!,"[Harold]J'ai choisi pierre, moi aussi ! Match nul !"
+sc4060:281,Harold,[Harold]I picked scissors. Oh! I lost!,[Harold]J'ai choisi ciseaux ! Oh ! J'ai perdu !
+sc4060:282,Harold,[Harold]I picked paper. I won?!,[Harold]J'ai choisi papier ! J'ai gagné ?
+sc4060:283,Harold,[Harold]I picked rock. I won?!,[Harold]J'ai choisi pierre ! J'ai gagné ?
+sc4060:284,Harold,[Harold]I picked scissors. It's a tie!,"[Harold]J'ai choisi ciseaux, moi aussi ! Match nul !"
+sc4060:285,Harold,[Harold]I picked paper. Oh! I lost!,[Harold]J'ai choisi papier ! Oh ! J'ai perdu !
+sc4060:286,Harold,[Harold]I picked rock. Oh! I lost!,[Harold]J'ai choisi pierre ! Oh ! J'ai perdu !
+sc4060:287,Harold,[Harold]I picked scissors. I won?!,[Harold]J'ai choisi ciseaux ! J'ai gagné ?
+sc4060:288,Harold,[Harold]I picked paper. It's a tie!,"[Harold]J'ai choisi papier, moi aussi ! Match nul !"
+sc4060:289,Harold,"[Harold]Shoot, I won...","[Harold]Flûte, j'ai gagné !"
+sc4060:290,Harold,[Harold]I lost!,[Harold]J'ai perdu !
+sc4060:291,Harold,[Harold]A tie?,[Harold]Match nul ?
+sc4060:292,Harold,"[Harold]That was fun, man!",[Harold]On s'est bien amusé !
+sc4060:293,Harold,"[Harold]Hey, Little Master! I heard a rumor about that Caito guy who runs the Ironman. Do you know what it is?","[Harold]Hé, Petit Maître ! J'ai eu vent d'une rumeur concernant Caito, le gars qui dirige l'Ironman. Ça t'intéresse ?"
+sc4060:294,talk.menuAddItem,What rumor?\nI'm not really interested.,"De quoi s'agit-il ?\nNon, pas vraiment."
+sc4060:295,Harold,"[Harold]I heard he's really into maids, especially ones in pink outfits! It's so funny to think of a big tough guy like him being like that! Supposedly, he wants all of his waitresses to wear maid outfits!","[Harold]Il paraît qu'il a un faible pour les soubrettes, surtout quand elles ont un uniforme rose bonbon ! Ça fait tout drôle, de penser ça d'un gros costaud comme lui ! Apparemment, il insiste pour que toutes ses serveuses portent une tenue de soubrette !"
+sc4060:296,Harold,[Harold]Really? I think it's pretty funny.,"[Harold]Vraiment ? Moi, je trouve ça rigolo..."
+sc4060:297,Harold,"[Harold]You know that antique book, ""Rules of High Society,"" that everyone's talking about, right? Well, guess what? I found another paper book a lot like it! Want to know about it?","[Harold]Tu sais, ce livre dont tout le monde parle, ""Règles de la haute société"" ? Eh bien, tu ne devineras jamais ! J'en ai trouvé un autre dans le même genre ! Tu veux que je t'en parle ?"
+sc4060:298,talk.menuAddItem,"Yes, I'm interested in old books, too!\nHmm, not really.","Oui. Moi aussi, j'adore les vieux livres !\nPas vraiment, en fait."
+sc4060:299,Harold,"[Harold]I see! Well, the book is titled the ""Entertainment Guide""! Both of the books paint a faithful picture of the daily lives of people long ago. And what's so great about this book is how easy the contents are to understand!","[Harold]Je vois ça ! Eh bien, il s'appelle ""Savoir recevoir"", et lui aussi évoque la vie quotidienne des gens, il y a bien longtemps. Mais ce qui est super, c'est qu'il est très facile à comprendre !"
+sc4060:300,Harold,"[Harold]Oh, well, I certainly wouldn't tell someone who's not interested in listening.","[Harold]Bah ! Si ça ne t'intéresse pas, je ne te le dirai pas, alors."
+sc4060:301,Harold,[Harold]Do you know about the Power Battery that Vector sells?,[Harold]Tu connais le modèle de batterie de Vector ?
+sc4060:302,talk.menuAddItem,No\nYes,Non\nOui
+sc4060:303,Harold,"[Harold]It's a top-of-the-line, long-life rechargeable battery. But it's so expensive and its use is so limited, that they don't sell them just anywhere!",[Harold]C'est une batterie rechargeable d'excellente qualité et à très longue durée de vie. Mais elle est si chère et son usage est si limité qu'on ne la vend pas partout.
+sc4060:304,Harold,"[Harold]Oh. If you know about that battery, you must be a pretty big robot enthusiast! ","[Harold]Si tu as entendu parler de cette batterie, c'est que tu dois adorer les robots !"
+sc4060:305,Darrel,"[Darrel]I'm the architect who built the statue in this district. What? You're investigating the problem with that statue?! I...I'm sorry! I didn't mean to keep it a secret! Here's the blueprint! If you take it to any research facility, they should be able to figure the trick out! Please forgive me!","[Darrel]Je suis l'architecte qui a érigé la statue de ce quartier. Quoi ? Tu t'intéresses au problème lié à la statue ? Je... je suis désolé ! Je ne voulais pas cacher ça, mais... Tiens, voilà le plan ! Apporte-le à une installation de recherche et il devrait être facile de trouver le problème. Je suis vraiment désolé !"
+sc4060:306,talk.smsg,You obtained the Statue Blueprint!,Tu as obtenu le plan de la statue !
+sc4060:307,Darrel,"[Darrel]I gave you the blueprint for the statue! If you check it, you'll be able to figure out the trick to that statue!",[Darrel]Je t'ai donné le plan de la statue. Regarde-le bien et tu devrais pouvoir trouver le problème...
+sc4060:308,Bonny,[Bonny]What? You need somethin' from me?,[Bonny]Quoi ? Qu'est-ce que tu me veux ?
+sc4060:309,talk.menuAddItem,Give back the Captain's log!\nNot really.,"Le journal de bord du capitaine.\nRien, en fait."
+sc4060:310,Bonny,"[Bonny]Oh, the Captain's log from the freighter? I already snuck it back to where I got it from! Man, the security wasn't any better the second time, either! Hmm? You look like you've still got something to say.","[Bonny]Oh, le journal de bord du capitaine du cargo ? Je l'ai déjà remis là où je l'avais pris. Et le service de sécurité ne valait pas mieux la seconde fois que la première, tu peux me croire ! Hmm ? On dirait que tu as autre chose à me dire..."
+sc4060:311,talk.menuAddItem,"Aren't you the one that has something to say?\nNo, I'm done.","Ce ne serait pas plutôt toi qui as quelque chose à me dire ?\nNon, rien du tout."
+sc4060:312,Bonny,"[Bonny]Wh...what? Even if, and I mean if, I had some problem, are you saying you'd listen to me and help me out?","[Bonny]Qu... quoi ? Enfin, je veux dire, en admettant que j'aie des problèmes, tu m'écouterais et tu voudrais bien m'aider ?"
+sc4060:313,talk.menuAddItem,Of course!\nLife isn't that easy.,Bien sûr !\nSi tu crois que c'est si facile que ça...
+sc4060:314,Bonny,[Bonny]Really?,[Bonny]C'est vrai ?
+sc4060:315,Bonny,[Bonny]Man! People are cold these days!,"[Bonny]C'est vraiment dur de trouver des gens gentils, de nos jours !"
+sc4060:316,Bonny,"[Bonny]If you don't have any business with me, then stop staring! I'm tired of people looking at me like I'm garbage!","[Bonny]Si tu n'as rien d'autre à me dire, arrête de me dévisager ! J'en ai marre de tous ces gens qui me regardent comme si j'étais la lie de la société !"
+sc4060:317,Bonny,"[Bonny]Humph! I'm in a bad mood right now, so leave me alone!","[Bonny]Hmph ! Je suis de mauvais poil, aujourd'hui, alors, laisse-moi tranquille !"
+sc4060:318,Bonny,"[Bonny]Well, you might know about this already, but I'm kinda famous as a thief! But do you remember when we first ran into each other? I stole the teddy bear from that girl? I never even thought about stealing things from someone helpless before and certainly not a teddy bear from a little girl! But there was a reason why I stole it! That teddy bear is the same one my Dad gave me! He died when I was little, and it was the last thing he bought me. When I saw it, I just took it without even thinking! Afterwards I spent time thinking about a lot of things, like how if Dad knew I was doing things like this, he'd probably be sad. After that, I decided I was gonna live an honest life! So, now, I'm looking for a job. I'm having a hard time finding one, though, and I'm getting irritated! Well, now that I've told you this embarrassing story, do you think you could help me find a job?","[Bonny]Tu es peut-être déjà au courant, mais je suis une voleuse assez célèbre. Mais tu te souviens le jour de notre première rencontre, quand j'avais volé l'ours en peluche de cette gamine ? Je n'avais jamais rien volé aux gens sans défense, avant, et sûrement pas à une petite fille ! Mais si j'ai pris cet ours, il y a une bonne raison ! C'est le même que mon père m'a offert ! Il est mort quand j'étais petite et, lorsque je l'ai vu, je m'en suis emparée sans réfléchir ! Mais après, j'ai longuement réfléchi, et je me suis dit que mon père serait très triste s'il me voyait faire ça. Alors, j'ai décidé de devenir honnête. Depuis, je cherche un travail, mais j'ai du mal à en trouver un, et ça m'énerve ! Bon, maintenant que je t'ai avoué tout ça, tu crois que tu peux m'aider ?"
+sc4060:319,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc4060:320,Bonny,[Bonny]Seriously?! Thanks!,[Bonny]C'est vrai ?
+sc4060:322,Bonny,"[Bonny]Actually, I already have a place in mind! You know that bar, the Ironman, in the next district? They're hiring waitresses right now! I bet I could do that. I really want this job! But if I'm gonna get it, I'll need a pretty dress and a book on manners! Okay, then, I'm going to go on ahead to the Ironman! When you're ready, come talk to me!","[Bonny]En fait, j'ai déjà un travail en vue. Tu connais l'Ironman, le bar du nouveau quartier ? J'ai appris qu'il cherchait des serveuses. Ça, c'est tout à fait dans mes cordes ! Ce boulot, il me le faut, mais si je veux le décrocher, il va me falloir la tenue adéquate et un livre sur les bonnes manières ! Bon, allez, je vais à l'Ironman. Reviens me voir quand tu seras en mesure de m'aider."
+sc4060:323,Bonny,"[Bonny]Humph! You're just like all the others! You just think of me as some low-life thief, don't you?!","[Bonny]Bah, tu es bien comme les autres ! Pour toi, je ne suis rien d'autre qu'une voleuse, pas vrai ?"
+sc4060:324,Roy,"[Roy]Oh dear! Oh dear! What's the problem, you ask? Well, a long time ago, I put a time capsule in the place where I was working! I was looking forward to opening it decades later, but circumstances have made it impossible for me to get back to where I hid it! To put it simply, I forgot where I hid it! Where in the world did I put it? Oh, I know! Your timing is perfect! How about searching for the time capsule for me?","[Roy]Oh, mon Dieu ! Quel est le problème, dis-tu ? Eh bien, il y a longtemps, j'ai rangé une capsule à l'endroit où je travaillais. J'avais l'intention de l'ouvrir plusieurs décennies plus tard, mais les circonstances de la vie m'ont empêché de retourner la chercher ! Autrement dit, j'ai oublié où je l'avais mise ! Oh, je sais ! Tu arrives pile au bon moment ! Tu veux bien la chercher à ma place ?"
+sc4060:325,Roy,[Roy]Thank you so much! My memory's just not what it used to be.,[Roy]Merci mille fois ! Ma mémoire n'est plus ce qu'elle était !
+sc4060:327,Roy,"[Roy]It was at a factory. That's all I can remember. At any rate, if you find that time capsule and bring the contents to me, I'll give you an unbelievable reward!","[Roy]C'était dans une usine, c'est tout ce que je me rappelle. Si tu retrouves cette capsule et que tu m'apportes son contenu, je te donnerai une récompense incroyable !"
+sc4060:328,Roy,[Roy]What?! How can you be so cold-hearted?!,[Roy]Quoi ? Comment peux-tu faire preuve d'autant de méchanceté ?
+sc4060:330,Roy,"[Roy]Oh! This is it! This is it! This is the item from my memories! Hmm? You want to see it? I'd really rather not show it to you. I mean, it's...well...it's a naughty little book! Here, take this instead!","[Roy]Oh ! C'est bien ça ! Tu veux que je te montre de quoi il s'agit ? Hmm ? Tu le veux vraiment ? Je ne devrais pas te le montrer. Enfin, je veux dire, c'est... c'est un livre polisson ! Tiens, prends plutôt ça !"
+sc4060:331,talk.msgDtl,You obtained Skill Upgrade E x6!,Tu as obtenu Amélioration de compétence E x6 !
+sc4060:332,Roy,"[Roy]If you're done here, would you hurry up and go? I'm going to get a little naughty for the first time in fifty years! Hehehe!","[Roy]Si tu n'as plus rien à faire ici, tu veux bien te dépêcher d'y aller ? J'ai bien envie de lire ce livre pour la première fois depuis cinquante ans ! Hé, hé, hé !"
+sc4060:333,talk.smsg,Return to King's hideout?,Retourner à la planque de King ?
+sc4060:334,Johnny,"[Johnny]Okay, listen to this. I made this Smile Bakery what it is today by putting together countless promotions, and it's all been for my beloved Mina. Anyway, this time, I'm seriously thinking of proposing to her, but to do that I have to prove to Farouk that I'm dependable! So, what I've thought of is the ""Rock-Paper-Scissors Bread Festival."" Cool, huh? In this fabulous festival, a Smile Bakery employee will go out and play rock-paper-scissors with the public, and if the employee wins, we'll give the customer a discount! What? Why does the customer get a discount when they lose? Hey, don't ask stupid questions, all right? Just listen. The concept of this promotion is to see just how much we can please the customer! The problem is, the Smile Bakery only has three employees: Mina, Farouk, and me. Well, there is that idiot Axel, but he doesn't count because he can't do squat. Now, Mina is busy at the cash register, Farouk is busy baking, and I'm busy getting customers. And right as I was wondering who could go out and do the rock-paper-scissors, you guys showed up. So I'm assigning the job to you! Well? Will you give it a try?","[Johnny]Bon, écoutez-moi, vous tous. J'ai fait de la boulangerie Smile Bakery ce qu'elle est aujourd'hui grâce à de nombreuses opérations de promotion, et tout ça, je le fais pour ma Mina bien aimée. Bref, cette fois-ci, j'ai bien l'intention de la demander en mariage, mais pour ça, je dois prouver à son père, Farouk, que je suis digne de confiance ! C'est pour ça que j'ai décidé d'organiser cette manifestation de ""Pierre-papier-ciseaux"" ! Génial, non ? Le principe est le suivant : un employé de notre boulangerie ira jouer à pierre-papier-ciseaux avec les gens et, chaque fois qu'il gagne, nos clients auront droit à une réduction sur le prix du pain. Hein ? Pourquoi les clients doivent perdre pour avoir droit à une réduction ? On écoute et on ne pose pas de questions idiotes, d'accord ? Le but de cette promotion est de satisfaire nos clients. Le problème, c'est qu'il n'y a que trois employés à la boulangerie : Mina, Farouk et moi. Bon, d'accord, il y a aussi ce crétin d'Axel, mais il ne compte pas parce que c'est un bon à rien. Mina tient la caisse, Farouk fait le pain, et moi, je m'occupe des clients. Comme vous êtes là et que je n'ai personne d'autre sous la main, je vous confierais bien cette tâche. Qu'est-ce que vous en dites ?"
+sc4060:335,Johnny,[Johnny]All right! Thanks! ,[Johnny]Merci !
+sc4060:336,Johnny,"[Johnny]Okay then, I'll give you a brief explanation on how this event works. Talk to everyone living in this district! Once you talk to them, you'll begin playing rock-paper-scissors. The game is best out of three. If you lose, this whole project could end in failure, so be careful! Once you've finished playing with everyone, come back and talk to me! Good luck!","[Johnny]Bon, alors, voilà comment ça marche. Il faut aller voir tous les habitants du quartier et leur proposer de jouer à papier-pierre-ciseaux. Une partie se joue en trois manches. Et attention à ne pas trop perdre, ou cette opération de promotion tournera court ! Une fois que vous aurez fini de jouer avec tout le monde, revenez me voir. Bonne chance !"
+sc4060:337,Johnny,[Johnny]Hmm. I'm impressed you weren't mesmerized by my persuasive speech!,[Johnny]Hmm... je suis impressionné que vous n'ayez pas été séduits par mes pouvoirs de persuasion...
+sc4060:338,Johnny,"[Johnny]All right! Looks like you've had a good run of victories! Thanks to you, business at the Smile Bakery is doing great and Farouk now thinks of me as a real man!","[Johnny]Génial ! On dirait que vous avez gagné un grand nombre de parties ! Grâce à vous, la boulangerie Smile Bakery n'a jamais aussi bien tourné et Farouk me considère enfin comme un homme !"
+sc4060:339,Johnny,"[Johnny]It's not much, but please take this!","[Johnny]Ce n'est pas grand-chose, mais prenez ça, je vous prie."
+sc4060:340,talk.msgDtl,"You can now use the Double Attack ""Cross Fist""! Cross Fist is a Double Attack for Ziggy and KOS-MOS.","Tu peux désormais utiliser la double attaque ""Poings croisés"". Poings croisés est une Double attaque pour Ziggy et KOS-MOS."
+sc4060:341,Johnny,"[Johnny]Now I can go out and propose to Mina! Thanks, guys!","[Johnny]Maintenant, je vais pouvoir faire ma demande en mariage à Mina ! Merci, les gars !"
+sc4060:342,Johnny,[Johnny]Hmmm? What the? You've hardly won at all! This project is a failure!,[Johnny]Quoi ? Vous avez à peine gagné ? C'est un désastre !
+sc4060:344,Johnny,"[Johnny]Oh, well. Here's a reward for your efforts.","[Johnny]Bah, voilà quand même votre récompense..."
+sc4060:345,Johnny,"[Johnny]Well, there's no point in blaming this on you. The fact that this project ended in failure just means my idea wasn't interesting. Don't worry, though, there are plenty more ideas where that came from! Thanks anyway!","[Johnny]Bah, je ne vous fais aucun reproche. Si ça n'a pas marché, c'est que mon idée n'était pas bonne. Mais pas grave, j'en aurai d'autres ! Merci quand même !"
+sc4060:347,Important Announcement from Johnny!,[Important Announcement from Johnny!]The Rock-Paper-Scissors Bread Festival is almost here!,[Annonce importante de Johnny !]Le Festival Pierre-Papier-Ciseaux de votre boulangerie va bientôt commencer !
+sc4060:348,Announcement from Johnny!,[Announcement from Johnny!]The Rock-Paper-Scissors Bread Festival is now underway!,[Annonce de Johnny !]Le Festival Pierre-Papier-Ciseaux de votre boulangerie a commencé !
+sc4060:349,Thank You from Johnny,[Thank You from Johnny]Thank you all for your participation in the Rock-Paper-Scissors Bread Festival!,[Remerciements de la part de Johnny]Merci à tous d'avoir participé au Festival Pierre-Papier-Ciseaux de votre boulangerie !
+sc4060:351,Good News from Lavare!,[Good News from Lavare!]We've begun renting costumes! We also have maid outfits! ♪,"[Bonnes nouvelles de Lavare !]Nous louons des vêtements, depuis quelque temps. Nous avons même des uniformes de soubrette ! ♪"
+sc4060:352,talk.msgDtl,The vibration checker is reacting. What would you like to do?,Le capteur de vibrations réagit. Que faire ?
+sc4060:353,talk.menuAddItem,Check the reaction again.\nLeave it alone.\nRegister it as the matching ring and pick it up.,Vérifier encore une fois.\nRien du tout.\nConsidérer que c'est la bonne bague et la ramasser.
+sc4060:354,talk.smsg,Reaction check complete.,Vérification de réaction terminée.
+sc4060:355,talk.smsg,You left the ring alone.,Tu n'as pas ramassé la bague.
+sc4060:356,talk.msgDtl,"Once you pick up a ring, the vibration checker will cease functioning. You will not be able to search for rings anymore. Are you sure?","Une fois que tu auras ramassé cette bague, le capteur de vibrations cessera de fonctionner et tu ne pourras plus chercher d'autres bagues. \nEs-tu sûr ?"
+sc4060:357,talk.menuAddItem,"Yes.\nNo, don't pick it up.","Oui.\nNon, ne pas la ramasser."
+sc4060:358,talk.smsg,You obtained an Engagement Ring!,Tu as obtenu la bague de fiançailles !
+sc4060:359,talk.smsg,Here we give praise to a hero who stood fast in defense of the Foundation. ―Gaignun Kukai,Hommage à un héros qui a vaillamment défendu la Fondation -- Gaignun Kukai
+sc4060:360,talk.smsg,Please enter the unlock code.,Entrer le code de déverrouillage.
+sc4060:361,talk.msgDtl,Correcting the statue.,Correction de la statue.
+sc4060:363,talk.smsg,Unlock code authorization failed.,Echec du code de déverrouillage.

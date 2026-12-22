@@ -1,0 +1,42 @@
+id,context,original,text
+ST1840$Mapunits:13,ST1840$Mapunits.Evt,Residential Area,Zone Résidentielle
+ST1840:93,ST1840.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1840:70,ST1840.<init>,Cancelled destination input.,Annulation de la destination.
+ST1840:92,ST1840.<init>,"Phew, I'm finally done. Now, guess I'll take a shower and have a drink!","Pfiou, j'ai presque fini. Je vais aller me prendre une douche et boire un verre !"
+ST1840:94,ST1840.<init>,Policemen are human too -- we enjoy a drink or two after work!,Les policiers sont aussi des humains -- nous aimons boire un verre ou deux après le boulot !
+ST1840:66,ST1840.<init>,"A girl? I don't know. She hasn't come here. If she had, I'd definitely remember!","Une fille ? Je ne sais pas. Elle n'est pas venue ici. Si elle était passée par ici, je m'en souviendrais !"
+ST1840:83,ST1840.<init>,It's rare to see a girl walking around on this ship!,Il est rare de voir une fille se promener sur ce vaisseau !
+ST1840:106,ST1840.<init>,"Well, I'll let you know if I hear anything!",Je vous préviendrais si j'entends quelque chose à son sujet !
+ST1840:104,ST1840.<init>,That casino is great!,Ce casino est génial !
+ST1840:82,ST1840.<init>,It helps me forget about my exhaustion from work!,Ca m'a un peu aidé à oublier ma fatigue du travail !
+ST1840:69,ST1840.<init>,But is there actually any cheating going on?,Mais est-ce que ce ne serait pas truqué ?
+ST1840:90,ST1840.<init>,"Oh, are you done with work for the day?","Oh, vous avez fini le boulot ?"
+ST1840:85,ST1840.<init>,Lucky you! I'm on my way to my shift now. I have to work hard to make up for what I lost at the casino yesterday.,Vous avez de la chance ! Je vais justement prendre ma garde. Je dois travailler dur pour compenser ce que j'ai perdu au casino hier.
+ST1840:84,ST1840.<init>,"Little Master went so far as to build a casino on the ship. I don't know whether to call it luxurious or what, but I think he is an incredible person.","Petit Maître est même allé jusqu'à construire un casino sur le vaisseau. On ne peut pas dire que le casino soit luxueux, mais c'est incroyable que Petit Maître l'ai construit."
+ST1840:107,ST1840.<init>,"Well, thanks to him, we can have fun and enjoy ourselves.","Grâce à lui, nous pouvons nous amuser."
+ST1840:96,ST1840.<init>,"Shoot! I was so engrossed in gambling, my ship left port.",Merde ! J'étais tellement absorbé par le jeu que mon vaisseau est parti sans moi.
+ST1840:79,ST1840.<init>,I can't get back to the Foundation by myself.,Je ne peux plus retourner à la Fondation.
+ST1840:89,ST1840.<init>,"Oh well, guess I'll just play some more!!","Du coup, je vais jouer encore un peu !!"
+ST1840:87,ST1840.<init>,"Man, was I arrested?! I'm a police officer.",J'étais en état d'arrestation ?! Je suis officier de police.
+ST1840:72,ST1840.<init>,Does Federation law allow for the arrest of innocent people?!,Est-ce qu'une loi de la Fédération autorise l'arrestation de personnes innocentes ?!
+ST1840:67,ST1840.<init>,"Allen? Oh, the guy wearing the Vector uniform!","Allen ? Oh, le type qui porte un uniforme de chez Vector !"
+ST1840:81,ST1840.<init>,"I saw that guy running towards the launch area, crying.","Je l'ai vu courir vers l'aire de décollage, en pleurant."
+ST1840:80,ST1840.<init>,I remember him really well because the way he was running was pretty pathetic.,Je me souviens très bien de lui car sa façon de courir était vraiment pathétique.
+ST1840:86,ST1840.<init>,"Man, that pisses me off! I was on a roll and then those soldiers had to come in and get in the way!",Ca m'énerve ! C'était bien parti pour moi et c'est là que ces soldats ont fait irruption et m'ont gêné !
+ST1840:108,ST1840.<init>,You know what that means? That means I have to go back to the casino and play all over again!,Vous savez ce que ça veut dire ? Je vais devoir retourner au casino pour jouer encore une fois !
+ST1840:63,ST1840.<init>,'Residential Area Station','Station de la Zone Résidentielle'
+ST1840:105,ST1840.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST1840:68,ST1840.KickEvent,"Bridge
+Hangar
+Park
+Isolation Area
+Dock
+Cancel","Pont
+Hangar
+Parc
+Zone de Confinement
+Quai
+Annuler"
+ST1840:95,ST1840.KickEvent,"Read email
+Don't read email","Lire l'email
+Ne pas lire l'email"

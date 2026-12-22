@@ -1,0 +1,13 @@
+id,context,original,text
+8060:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8060:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8060:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8060:113,Professor,[Professor]Hurry up and reverse the thrusters!<f>,[Professeur]Dépêche-toi d'inverser la poussée !<f>
+8060:115,Professor,[Professor]That border surface is nasty! It'll\ngrind this ship to dust!<f>,[Professeur]Cette surface est dangereuse !\nElle va réduire ce vaisseau\nen poussière !<f>
+8060:117,Matthews,[Matthews]Tony!<f>,[Matthews]Tony !<f>
+8060:119,Tony,[Tony]Aaaaaaah!<f>,[Tony]Aaaaaaah !<f>
+8060:120,Hammer,"[Hammer]This ain't happening, this ain't\nhappening.<f>","[Hammer]Namu amida butsu,\nNamu amida butsu.<f>"
+8060:122,Tony,[Tony]Damn it! The logical drive is shot!\nWe don't have any power!<f>,[Tony]Merde ! Le disque logique a été\ntouché ! Nous n'avons plus\nd'énergie !<f>
+8060:124,Tony,[Tony]It's no good. It won't hold.<f>,[Tony]Ca s'annonce mal.\nCa ne va pas tenir.<f>
+8060:126,Tony,[Tony]We're gonna crash!\nBrace yourselves!<f>,[Tony]On va s'écraser !\nAccrochez-vous !<f>
+8060:128,Scott,"[Scott]This ain't happening, this ain't\nhappening.<f>","[Scott]Namu amida butsu,\nNamu amida butsu.<f>"

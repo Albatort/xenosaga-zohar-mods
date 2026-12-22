@@ -1,0 +1,16 @@
+id,context,original,text
+8548:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8548:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8548:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8548:113,Shion,"[Shion]Um, your house is in block B-32,\nright?<f>","[Shion]Hum... ta maison est dans le\nblock B-32, c'est ça ?<f>"
+8548:114,young Shion,[young Shion]...<f>,[jeune Shion]...<f>
+8548:116,Shion,[Shion]What's wrong?<f>,[Shion]Qu'est-ce qui ne va pas ?<f>
+8548:118,young Shion,[young Shion]I don't want to go home yet.<f>,[jeune Shion]Je ne veux pas encore rentrer\nà la maison.<f>
+8548:120,Shion,[Shion]But your Dad's going to be busy\nwith work until late.<f>,[Shion]Mais ton Papa va travailler\njusque tard ce soir.<f>
+8548:122,young Shion,[young Shion]The soldier...<f>,[jeune Shion]Le soldat...<f>
+8548:124,Shion,[Shion]Soldier?<f>,[Shion]Le soldat ?<f>
+8548:126,young Shion,[young Shion]I want to visit the hurt soldier.<f>,[jeune Shion]Je veux aller voir le soldat\nblessé.<f>
+8548:128,Shion,"[Shion]Oh, you want to go to the church?<f>","[Shion]Oh, tu veux retourner à\nl'église ?<f>"
+8548:130,young Shion,[young Shion]Yeah. I'm going to bring him flowers.<f>,[jeune Shion]Ouais. Je vais lui rapporter\ndes fleurs.<f>
+8548:132,Shion,"[Shion]I see. Okay, let's go.<f>","[Shion]Je vois. Ok, c'est parti.<f>"
+8548:134,young Shion,[young Shion]Follow me. There's flowers in the\ngarden outside!<f>,[jeune Shion]Suis-moi. Il y a des fleurs dans\nle jardin à l'extérieur !<f>

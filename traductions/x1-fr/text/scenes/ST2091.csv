@@ -1,0 +1,19 @@
+id,context,original,text
+ST2091:90,ST2091.<init>,"Oh, thanks for what you did earlier. I'm just a part-timer, so I can't really do anything in return. Sorry you didn't get anything out of it.","Oh, merci pour tout. Je ne suis qu'à mi-temps, alors je ne peux rien faire pour vous remercier. Désolé que vous ne puissiez en tirer quelque chose."
+ST2091:84,ST2091.<init>,"For some reason, that family's become quiet all of a sudden. It's good that they're not fighting, but I feel like there's something missing now.","Pour une raison quelconque, cette famille est devenu silence tout à coup. C'est bien qu'ils ne se battent plus, mais j'ai l'impression que quelque chose manque maintenant."
+ST2091:100,ST2091.<init>,"Well, it's only temporary. Another fierce one's bound to start up again! You know, it's the calm before the storm.",Mais c'est seulement temporaire. Un seul pet de travers et c'est reparti. C'est le calme avant la tempête.
+ST2091:87,ST2091.<init>,I think I spoke too harshly to him. I don't think there's anything wrong with him seriously wanting to become a soldier.,Je crois lui avoir parlé trop sévèrement. Je pense qu'il n'y a rien de mal à vouloir devenir un soldat.
+ST2091:86,ST2091.<init>,I think I should listen to what he has to say a little more.,Je devrais écouter un peu plus ce qu'il a à dire.
+ST2091:85,ST2091.<init>,"Huh? A soldier? No, I changed my mind. I'm not gonna become a soldier! I'd be too afraid to fight those monsters!","Hein ? Un soldat ? Non, j'ai changé d'avis. Je ne deviendrai pas un soldat ! J'aurais trop peur d'affronter ces monstres !"
+ST2091:92,ST2091.<init>,"Self-employment is the way to go. Owning a cleaners is the best. As they say, safety comes first!","Travailler à son compte est la voie à suivre. Gérer une teinturerie, c'est ce qu'il y a de mieux. Comme ils disent : ""la sécurité avant tout"" !"
+ST2091:98,ST2091.<init>,There's something in the dryer.,Quelque chose se trouve dans le sèche-linge.
+ST2091:99,ST2091.<init>,There's something inside the pocket.,Il y a quelque chose dans la poche de ce smoking.
+ST2091:83,ST2091.<init>,Discovered Segment Address No. 3.,Vous avez découvert l'Adresse Fragmentaire No. 3.
+ST2091:88,ST2091.<init>,It is marked as Segment Address No. 3.,Il est inscrit Adresse Fragmentaire No. 3.
+ST2091:91,ST2091.<init>,"Segment Address No. 3, decoding complete.","Adresse Fragmentaire No. 3, décodage effectué."
+ST2091:93,ST2091.KickEvent,"Take it
+Don't take it","Le prendre
+Ne pas le prendre"
+ST2091:101,ST2091.yesno,"Yes
+No","Oui
+Non"

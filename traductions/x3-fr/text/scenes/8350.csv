@@ -1,0 +1,21 @@
+id,context,original,text
+8350:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8350:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8350:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8350:113,Jr.,[Jr.]You can't escape?! Why?<f>,[Jr.]Vous ne pouvez pas vous échapper ?\nPourquoi ?<f>
+8350:115,Matthews,"[Matthews]We haven't got a clue. Hey,\nHammer!<f>","[Matthews]On n'en a pas la moindre idée.\nHé, Hammer !<f>"
+8350:117,Hammer,[Hammer]The logical drive isn't responding at\nall.<f>,[Hammer]Le disque logique ne fonctionne\nplus du tout.<f>
+8350:119,Hammer,[Hammer]There should be nothing wrong with\nit since it's fully repaired and\nfunctioning normally.<f>,[Hammer]Ca devrait aller vu qu'il\nfonctionnait normalement depuis\nqu'il avait été réparé.<f>
+8350:121,Hammer,"[Hammer]Anyway, I haven't got a clue.<f>","[Hammer]Bref, je ne sais pas ce qui\ncloche.<f>"
+8350:123,Jr.,"[Jr.]If the logical drive isn't working,<f>","[Jr.]Si le disque logique ne\nfonctionne pas,<f>"
+8350:125,Jr.,[Jr.]there's nothing we can do.<f>,[Jr.]on ne peut rien faire.<f>
+8350:127,Professor,"[Professor]Yes, as things are now, the\nenvironmental bugs will run out\nof resources first,<f>","[Professeur]Oui, au train où vont les choses,\nles bugs environnementaux seront\nà court de ressources en premier,<f>"
+8350:129,Professor,[Professor]and then we'll eventually run out of\nwater and oxygen.<f>,[Professeur]et ensuite nous n'aurons plus\nd'eau ni d'oxygène.<f>
+8350:131,Jr.,[Jr.]Professor...<f>,[Jr.]Professeur...<f>
+8350:133,Professor,[Professor]Something in this strange land must\nbe affecting it.<f>,[Professeur]Quelque chose sur cette étrange\nterre doit l'affecter.<f>
+8350:135,Professor,[Professor]We'll have to go out and have a look.<f>,[Professeur]Nous devons aller voir.<f>
+8350:137,Ziggy,[Ziggy]You're certain that something in\nthis land is causing it?<f>,[Ziggy]Etes-vous sûr que ces perturbations\nsont liées à cette terre ?<f>
+8350:139,Professor,[Professor]It's impossible to be sure. But I think\nit's worth investigating.<f>,"[Professeur]C'est impossible d'en être sûr,\nmais ça vaut le coup d'aller y\njeter un œil.<f>"
+8350:141,Jr.,[Jr.]Gotcha.<f>,[Jr.]Pigé.<f>
+8350:143,Jr.,"[Jr.]Captain, get things ready so you\ncan launch at any time.<f>","[Jr.]Capitaine, veillez à ce que tout\nsoit prêt pour une sortie.<f>"
+8350:145,Jr.,"[Jr.]Don't worry, we'll have you outta\nhere in no time.<f>","[Jr.]Ne vous en faites pas, vous serez\nbientôt loin d'ici.<f>"

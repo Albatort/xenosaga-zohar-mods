@@ -1,0 +1,26 @@
+id,context,original,text
+3750:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3750:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3750:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3750:113,Stingray,"[Stingray]<l4>What a fearsome sight.<w15> What is\nthat man thinking? I'd heard it was\nbig, but I never expected it to be\nthat big.<w45>","[Stingray]<l5>Quel spectacle effrayant.<w15> A quoi\npense-t-il ? J'avais entendu dire\nqu'elle était grosse, mais je ne\nm'attendais pas à ce qu'elle soit\naussi grosse.<w45>"
+3750:114,Stingray,[Stingray]<l4>Abel's Ark...<w15>its mass exceeds\nthat of a planet!<w15> You'd have to\nbe insane to take on something\nlike that.<w45>,[Stingray]<l4>L'Arche d'Abel...<w15> sa masse dépasse\ncelle d'une planète !<w15> Il faudrait\nêtre fou pour affronter un truc\ncomme ça.<w45>
+3750:115,Stingray,[Stingray]<l3>I've heard Assemblyman Yuriev\nhas even more plans in mind.<w15> I do\nnot understand him.<w45>,[Stingray]<l3>Il paraît que le Député Yuriev a\nd'autres projets en tête.<w15> Je ne\nle comprends pas.<w45>
+3750:116,Stingray,"[Stingray]<l3>I intend to escape from here,\nbut before I go, I'll tell you one\nlast bit of <kinformation>.<w45>","[Stingray]<l3>J'ai l'intention de m'échapper,\nmais avant de partir, je vais vous\ndonner une dernière <kinformation>.<w45>"
+3750:118,Stingray,"[Stingray]<l3>There's an item box in the Core Area,\nbut with the security active right now,\nit's hard to even get in there.<w45>","[Stingray]<l4>Il y a un coffre dans le Noyau,\nmais avec la sécurité qu'il y a\nen ce moment, il est difficile\nd'y accéder.<w45>"
+3750:119,Stingray,[Stingray]<l2>You might be able to get it if\nyou come back at a later date.<w45>,[Stingray]<l2>Vous pourrez peut-être y aller\nsi vous revenez plus tard.<w45>
+3750:131,"talk.Msg, talk window",Move?<f>,Utiliser l'ascenseur ?<f>
+3750:132,WARNING,[WARNING]Lock 1 Disengaged,[ATTENTION]Verrou 1 Libéré
+3750:133,WARNING,[WARNING]Lock 2 Disengaged,[ATTENTION]Verrou 2 Libéré
+3750:134,WARNING,[WARNING]Lock 3 Disengaged,[ATTENTION]Verrou 3 Libéré
+3750:135,WARNING,[WARNING]Lock 4 Disengaged,[ATTENTION]Verrou 4 Libéré
+3750:136,WARNING,[WARNING]Lock 5 Disengaged,[ATTENTION]Verrou 5 Libéré
+3750:137,WARNING,[WARNING]Lock 6 Disengaged,[ATTENTION]Verrou 6 Libéré
+3750:138,WARNING,[WARNING]Lock 7 Disengaged,[ATTENTION]Verrou 7 Libéré
+3750:139,WARNING,[WARNING]Lock 8 Disengaged,[ATTENTION]Verrou 8 Libéré
+3750:140,Shion,"[Shion]All right, we've disengaged all the locks.\nNow, all we have to do is hit the stop\nswitch on the fifth floor.","[Shion]Bien, nous avons libéré tous les verrous.\nMaintenant, il ne nous reste plus qu'à appuyer\nsur le bouton d'arrêt au cinquième étage."
+3750:141,KOS-MOS,[KOS-MOS]All locks have been disengaged. We will now\nneed to hit the stop switch on the fifth floor.,[KOS-MOS]Tous les verrous sont libérés. Nous devons\nappuyer sur le bouton d'arrêt du cinquième\nétage.
+3750:142,Jin,[Jin]All the locks are now disengaged. We should\ngo back to the fifth floor to hit the stop switch.,[Jin]Tous les verrous sont maintenant libérés.\nNous devrions retourner au cinquième étage\npour appuyer sur le bouton d'arrêt.
+3750:143,Jr.,"[Jr.]All right! We've disengaged all the locks, so\nlet's go back to the fifth floor and hit the\nstop switch.","[Jr.]Super ! On a libéré tous les verrous, alors\non peut retourner au cinquième étage pour\nappuyer sur le bouton d'arrêt."
+3750:144,chaos,[chaos]We've finished disengaging all the locks. Let's go\nback to the fifth floor and hit the stop switch.,[chaos]Nous avons terminé de libérer tous les\nverrous. Retournons au cinquième étage\npour appuyer sur le bouton d'arrêt.
+3750:145,Ziggy,[Ziggy]All the locks are now disengaged. We should\ngo back to the fifth floor to hit the stop switch.,[Ziggy]Tous les verrous sont maintenant libérés.\nNous devrions retourner au cinquième étage\npour appuyer sur le bouton d'arrêt.
+3750:146,MOMO,[MOMO]All the locks are now disengaged. We should\ngo back to the fifth floor to hit the stop switch.,[MOMO]On a libéré tous les verrous. On devrait\nretourner au cinquième étage pour appuyer\nsur le bouton d'arrêt.

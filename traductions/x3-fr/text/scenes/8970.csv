@@ -1,0 +1,14 @@
+id,context,original,text
+8970:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8970:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8970:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8970:113,Shion,[Shion]Michtam's shining.<f>,[Shion]Michtam brille.<f>
+8970:115,Ziggy,[Ziggy]Yuriev said something is\nsleeping on Michtam.<f>,[Ziggy]Yuriev a dit que quelque chose\nsommeillait sur Michtam.<f>
+8970:117,Jr.,[Jr.]Do you think it's related to the\ndisappearance of the Zohar?<f>,[Jr.]Vous pensez que c'est lié à la\ndisparition du Zohar ?<f>
+8970:119,chaos,"[chaos]Captain, it's Ormus mobile weapons.\nThey're headed this way!<f>","[chaos]Capitaine, des armes mobiles\nd'Ormus. Elles viennent par ici !<f>"
+8970:121,Matthews,[Matthews]What?!<f>,[Matthews]Quoi ?<f>
+8970:123,MOMO,"[MOMO]Ormus mobile fleet confirmed!\nThey're surrounding us at a\ndistance of 20,000 kilometers!<f>",[MOMO]Flotte d'Ormus confirmée ! Ils\nnous encerclent à une distance de\n20.000 kilomètres !<f>
+8970:125,Matthews,"[Matthews]Damn! Tony, take us down to\nMichtam!<f>","[Matthews]Merde ! Tony, emmène-nous sur\nMichtam !<f>"
+8970:127,Tony,[Tony]What?! Are you serious?!<f>,[Tony]Quoi ? Vous êtes sérieux ?<f>
+8970:129,Matthews,[Matthews]It's better than staying here!\nHurry!<f>,[Matthews]Mieux vaut ça que de rester ici !\nVite !<f>
+8970:131,Tony,"[Tony]You're all crazy. Hey, don't blame\nme if something goes wrong!<f>","[Tony]Vous êtes tous dingues. Hé, ne\nm'en veuillez pas si quelque chose\ntourne mal !<f>"

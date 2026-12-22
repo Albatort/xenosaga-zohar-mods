@@ -1,0 +1,5 @@
+id,context,original,text
+1840:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1840:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1840:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1840:124,Demonstration Site Station,[Demonstration Site Station]Board the transporter?<f>,[Station du Site de Démonstration]Monter dans la navette ?<f>

@@ -1,0 +1,5 @@
+id,context,original,text
+sc6000:5,talk.msgDtl,Use the elevator?,Den Fahrstuhl benutzen?
+sc6000:6,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc6000:8,talk.smsg,Forbidden Device initialization complete. Dive out and return to Second Miltia?,Initialisierung des verbotenen Gerätes komplett. Auftauchen und nach Zweit-Miltia zurückkehren?
+sc6000:9,talk.smsg,Canceling dive-out.,Auftauchen abgebrochen.

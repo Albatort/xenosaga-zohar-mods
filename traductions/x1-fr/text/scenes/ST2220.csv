@@ -1,0 +1,25 @@
+id,context,original,text
+ST2220:99,ST2220.<init>,"...Thanks, you saved me.
+","... Merci, vous m'avez sauvé.
+"
+ST2220:116,ST2220.<init>,G-go back there to escape. T-there's a shortcut to get outside...,P-passez par l'arrière pour vous échapper. I-il y a un raccourci pour sortir...
+ST2220:119,ST2220.<init>,"Stay away! Damn it, I won't let you bastards destroy this shop! This place is full of children's dreams!
+","Laisse-moi ! Merde, bande de bâtards, je ne vous laisserai pas détruire ma boulangerie ! Cet endroit est rempli de rêves d'enfant !
+"
+ST2220:107,ST2220.<init>,13 more people left to go!,Encore 13 personnes à sauver !
+ST2220:106,ST2220.<init>,12 more people left to go!,Encore 12 personnes à sauver !
+ST2220:105,ST2220.<init>,11 more people left to go!,Encore 11 personnes à sauver !
+ST2220:104,ST2220.<init>,10 more people left to go!,Encore 10 personnes à sauver !
+ST2220:115,ST2220.<init>,9 more people left to go!,Encore 9 personnes à sauver !
+ST2220:114,ST2220.<init>,8 more people left to go!,Encore 8 personnes à sauver !
+ST2220:113,ST2220.<init>,7 more people left to go!,Encore 7 personnes à sauver !
+ST2220:112,ST2220.<init>,6 more people left to go!,Encore 6 personnes à sauver !
+ST2220:111,ST2220.<init>,5 more people left to go!,Encore 5 personnes à sauver !
+ST2220:110,ST2220.<init>,4 more people left to go!,Encore 4 personnes à sauver !
+ST2220:109,ST2220.<init>,3 more people left to go!,Encore 3 personnes à sauver !
+ST2220:108,ST2220.<init>,2 more people left to go!,Encore 2 personnes à sauver !
+ST2220:103,ST2220.<init>,1 more person left to go!,Encore 1 personne à sauver !
+ST2220:118,ST2220.<init>,Rescued everyone!,Tout le monde est sauvé !
+ST2220:121,ST2220.DefaultMenu,"Yes
+No","Oui
+Non"

@@ -1,0 +1,23 @@
+id,context,original,text
+8095:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8095:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8095:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8095:113,Shion,[Shion]Huh?<f>,[Shion]Heu ?<f>
+8095:115,Shion,[Shion]chaos?! How've you been!<f>,[Shion]chaos ?! Comment vas-tu ?<f>
+8095:117,chaos,[chaos]I'm fine. You're looking well.<f>,[chaos]Je vais bien.\nEt toi aussi on dirait.<f>
+8095:119,Shion,"[Shion]What's with the sudden-- \nWait, that communication code...\nare you on this planet?<f>","[Shion]Qu'y a-t-i... Attends,\nce code de communication...\nTu es sur cette planète ?<f>"
+8095:121,chaos,"[chaos]Yeah, we just arrived.<f>","[chaos]Oui, nous venons d'arriver.<f>"
+8095:123,chaos,[chaos]They made us wait quite a while\nduring entry. It was hard trying\nto calm down Jr.<f>,[chaos]Ils nous ont fait attendre\nun moment à l'entrée. Ca a\nété difficile de calmer Jr.<f>
+8095:125,Shion,[Shion]Jr.'s with you? Then--<f>,[Shion]Jr. est avec toi ? Alors...<f>
+8095:127,chaos,[chaos]Yeah. We're all here. We came\non the Durandal.<f>,[chaos]Oui. Nous sommes tous là. Nous\nsommes venus avec le Durandal.<f>
+8095:129,Shion,[Shion]The Durandal? That's unusual for\nyou. What happened to the Elsa?<f>,[Shion]Avec le Durandal ?\nC'est inhabituel pour toi.\nOù est l'Elsa ?<f>
+8095:131,chaos,[chaos]Umm...<f>,[chaos]Hum...<f>
+8095:133,Shion,[Shion]chaos?<f>,[Shion]chaos ?<f>
+8095:135,chaos,"[chaos]Actually, that's what I need to\ntalk to you about.<f>","[chaos]En fait, c'est de ça dont\nje voulais te parler.<f>"
+8095:137,Shion,[Shion]Hmm?<f>,[Shion]Hein ?<f>
+8095:139,chaos,[chaos]Do you have some free time\nright now?<f>,[chaos]Tu as un peu de temps ?<f>
+8095:141,Shion,"[Shion]Huh? Sure, but is something wrong?<f>",[Shion]Euh ? Bien sûr.\nQuelque chose ne va pas ?<f>
+8095:143,chaos,[chaos]I'll head there now. Where do you\nwant to meet?<f>,[chaos]J'arrive tout de suite.\nOù veux-tu qu'on se rejoigne ?<f>
+8095:145,Shion,[Shion]How about the café near the\nMöbius Hotel?<f>,[Shion]Que dirais-tu du café près\nde l'Hôtel Möbius ?<f>
+8095:147,chaos,[chaos]Okay.<f>,[chaos]Ok.<f>
+8095:149,Shion,"[Shion]See you soon, then.<f>","[Shion]A tout de suite, alors.<f>"

@@ -1,0 +1,10 @@
+id,context,original,text
+8405:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8405:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8405:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8405:113,Shion,[Shion]Jin?<f>,[Shion]Jin ?<f>
+8405:115,Jin,[Jin]Quiet!<f>,[Jin]Silence !<f>
+8405:117,Federation Soldier,[Federation Soldier]Dammit! I can't die before I\nrendezvous with the main unit!<f>,[Soldat de la Fédération]Putain ! Je ne peux pas mourir\navant d'avoir retrouvé mon unité !<f>
+8405:119,Ziggy,[Ziggy]Those are combat Realians.\nLooks like they're against\nFederation soldiers.<f>,[Ziggy]Ce sont des Realians de combat.\nIls combattent les soldats de\nla Fédération.<f>
+8405:121,Jr.,[Jr.]What do you wanna do? He's not\ngoing to last long.<f>,[Jr.]Qu'est-ce que tu vas faire ?\nIl ne va pas faire long feu.<f>
+8405:123,Shion,[Shion]We can't just abandon someone who's\nhurt. Let's help him!<f>,[Shion]On ne peut pas abandonner\nquelqu'un en danger. Allons\nl'aider !<f>

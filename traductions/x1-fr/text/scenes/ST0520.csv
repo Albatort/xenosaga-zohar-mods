@@ -1,0 +1,71 @@
+id,context,original,text
+ST0520:161,Allen,"Hey, Chief!!","Hé, Chef !!"
+ST0520:175,Shion,"Oh, Allen, what's the matter?",Qu'y a-t-il Allen ?
+ST0520:202,Allen,"Uh, um, Chief, I've been thinking a lot since then,","Euh, hum, Chef, j'ai réfléchi à propos de tout ça,"
+ST0520:211,Allen,"and they seem to be pretty good people. So I'm thinking of trying to meet them halfway, bit-by-bit.","et ils ont l'air d'être des gens plutôt sympas. Donc je pense faire des efforts, petit à petit."
+ST0520:206,Shion,"Wow, Allen, I'm surprised.","Waouh, tu me surprends Allen."
+ST0520:210,Shion,"You're usually so hardheaded with your logic and preconceptions, so I was a little worried that you'd become like one of Wells' Aliens.","D'habitude, tu es si borné avec tes idées préconçues, et j'étais un peu inquiète que tu deviennes comme un des aliens d'H.G. Wells."
+ST0520:160,Shion,Good luck. Bye!,"Bonne chance, bye !"
+ST0520:173,Allen,"O-oh, no, that's not it. That is, my efforts...","O-oh, non, vous ne comprenez pas. C'est que, mes efforts..."
+ST0520:183,Allen,"Oh, um, Chief, actually...","Oh, hum, Chef, en fait..."
+ST0520:189,Shion,"Sorry, later, okay?!","Plus tard, ok Allen ?"
+ST0520:177,Allen,"Oh, Chief...","Oh, Chef..."
+ST0520:176,Allen,"Oh, Chief! Uh, um, I...that is, I don't want to make you feel bad...","Oh, Chef ! Euh, hum, je... c'est que, je ne veux pas vous mettre mal à l'aise..."
+ST0520:181,Shion,"Oh, sorry, but I'm in a hurry. Let's talk later.","Oh, désolée, mais je suis pressée. Nous parlerons plus tard."
+ST0520:182,Allen,"Oh, uh, umm...Chief...","Oh, euh, hum... Chef..."
+ST0520:178,chaos,"Oh, Shion, how was it? Anything out of the ordinary?","Oh, Shion, ça a donné quoi ? Quelque chose sortait de l'ordinaire ?"
+ST0520:172,Shion,"Nope, I didn't see any major problems.","Non, je n'ai pas constaté de problème majeur."
+ST0520:185,chaos,"Okay. Well, I hope it was just Hammer and the Captain's imagination then.",Ok. J'espère que c'était juste l'imagination d'Hammer et du Capitaine qui leur joue des tours.
+ST0520:162,Shion,"Hey, chaos, you don't trust me, do you?","Hé, chaos, tu ne me fais pas confiance, n'est-ce pas ?"
+ST0520:197,chaos,That's not true!,Ce n'est pas vrai !
+ST0520:190,chaos,Taking care of a problem or two is a piece of cake for you! Right?,"S'occuper d'un ou deux problèmes, c'est du gâteau pour toi ! Pas vrai ?"
+ST0520:208,Shion,"Yes, that's right, it's a piece of cake!","Oui, c'est vrai, c'est du gâteau !"
+ST0520:142,Shion,"...Hey, wait...you're still making fun of me, aren't you?","... Hé, mais attends... tu te moques encore de moi là, non ?"
+ST0520:141,Cherenkov,"...A 100-Series Realian, and a prototype at that. I never thought I'd meet one in a place like this. Looks like I've got the Devil's own luck.","... Une Realian de Série 100, et un prototype en plus de ça. Je ne pensais jamais pouvoir en recontrer un dans un endroit pareil. On dirait que j'ai une chance du tonnerre."
+ST0520:188,chaos,"Shion, not yet, we have to go get Ziggy first, right?","On ne peut pas encore partir Shion. Nous devons d'abord aller chercher Ziggy, non ?"
+ST0520:179,Shion,"Oh, right. I just freaked out, I'm sorry.","Oh, c'est vrai. J'ai paniqué, je suis désolée."
+ST0520:167,chaos,"I told you, not yet. Hurry up and get Ziggy.",Je t'ai dit qu'il fallait qu'on aille chercher Ziggy. Dépêche-toi.
+ST0520:180,Shion,"Oh, right. What the heck am I doing?","Oh, c'est vrai. Qu'est-ce que je fabrique moi ?"
+ST0520:156,chaos,"Come on, Shion. Wait, are you doing this on purpose?","Allez, Shion. Attend, tu le fais exprès ou quoi ?"
+ST0520:184,Shion,Oh? Aren't you going with Allen?,Oh ? Tu n'y vas pas avec Allen ?
+ST0520:174,Hammer,"Oh, Allen was crying over his food for some reason.","Oh, Allen pleurait sur sa nourriture pour je ne sais quelle raison."
+ST0520:171,Hammer,"No matter what I said, he just blubbered at me. It's really annoying, so I'm leaving him behind.","Peu importe ce que je disais, il ne faisait que baragouinait. C'était vraiment pénible, alors je suis partie sans lui."
+ST0520:204,Ziggy,What's wrong? Isn't Allen with you?,Qu'y a-t-il ? Allen n'est pas avec toi ?
+ST0520:169,Hammer,"Looks like the repairs are done, so we'll be leaving port soon.",Les réparations sont terminées. Nous allons bientôt quitter le port.
+ST0520:198,Hammer,"The Captain's on the bridge, and he's pretty irritated right now. So if you need to take care of shopping, you'd better do it quickly.","Le Capitaine est sur le pont, et il est plutôt de mauvaise humeur. Alors si tu as besoin de faire du shopping, tu devrais vite y aller."
+ST0520:163,ST0520.<init>,"Hey, do you know about that EVS plate there?","Hé, savez-vous ce que signifie cette plaque EVS ?"
+ST0520:199,ST0520.<init>,The EVS is the general term for the Environmental Simulator Service offered by the U.M.N. Administration.,L'EVS est le terme qui définie le Service de Simulation Environnemental offert par l'administration de l'U.M.N..
+ST0520:209,ST0520.<init>,"You probably wouldn't understand a detailed explanation, so I'll explain it in layman terms.","Vous ne voulez sans doute pas que je rentre dans les détails, donc je vais faire simple."
+ST0520:186,ST0520.<init>,"On top of the old save function, it can also activate various Environmental Simulators.","En plus de la sauvegarde, il est possible d'activer différents simulateurs environnementaux."
+ST0520:200,ST0520.<init>,"The U.M.N. Administration currently supports four kinds of game centers. They also have battlefields based on recorded battle data. There are lots of ways to play
+with it, so check it out.","L'Administration de l'U.M.N. soutient actuellement quatre types de salles de jeux. Ils ont également des champs de batailles avec des enregistrements de données.
+Il y a énormément de façon de jouer avec, alors jettes-y un œil."
+ST0520:155,ST0520.<init>,"But in order to use a service, you'll need the passport for that particular service. Good luck getting them all!","Mais pour pouvoir utiliser un service, vous avez besoin du passeport correspondant. Je vous souhaite bonne chance pour tous les obtenir !"
+ST0520:164,ST0520.<init>,"Hey, do you know about that silver plate there?","Hé, savez-vous ce qu'est cette plaque argenté ?"
+ST0520:196,ST0520.<init>,That plate is an online shop terminal provided by the U.M.N. Administration.,Cette plaque est un magasin en ligne fourni par l'Administration de l'U.M.N..
+ST0520:154,ST0520.<init>,"Basically, by touching this plate, you can use the online purchase service any time you want. Of course, you can't buy anything without money.","En touchant cette plaque, vous pourrez utiliser le service en ligne d'achat quand vous le voulez. Bien sûr, vous ne pourrez rien acheter sans argent."
+ST0520:158,ST0520.<init>,Go out there and earn lots of money!,Partez à l'aventure et gagnez beaucoup d'argent !
+ST0520:168,ST0520.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"
+ST0520:148,speaker's name,/[label(Warning)],/[label(Avertissement)]
+ST0520:139,Warning,"'You crazy?!
+","'Tu es dingue ?!
+"
+ST0520:136,Warning," Opening this hatch during
+"," Ouvrir ce sas pendant
+"
+ST0520:137,Warning," flight is strictly prohibited!!
+"," le vol est strictement interdit !!!!
+"
+ST0520:135,Warning, -The Great Matthews', -Le Grand Matthews'
+ST0520:205,ST0520.<init>,Would you like to go to B1?,Voulez-vous aller à l'étage B1 ?
+ST0520:138,ST0520.<init>,"'Ship Map
+","'Plan du Vaisseau
+"
+ST0520:157,ST0520.<init>,Current Location: Entry Corridor',Position actuelle : Couloir d'entrée'
+ST0520:201,ST0520.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST0520:207,ST0520.KickEvent,"Yes
+No","Oui
+Non"
+ST0520:187,ST0520.KickEvent,"Read email
+Don't read email","Lire l'email
+Ne pas lire l'email"

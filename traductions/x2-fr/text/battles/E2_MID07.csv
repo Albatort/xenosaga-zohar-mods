@@ -1,0 +1,6 @@
+id,context,original,text
+E2_MID07:0,bat.msgPut,$col7AF9FB;$zoom15;Normal boost supply +1.,$col7AF9FB;$zoom15;Ravitaillement turbo normal +1.
+E2_MID07:1,bat.namePut,$zoom13;12.7mm Machinegun (Pierce),$zoom13;Mitrailleuse 12.7mm (Perforant)
+E2_MID07:2,bat.namePut,$zoom13;Point Blank Rapid-Fire (Strike/Pierce),$zoom13;Tir rapide à bout portant (Impact/Perforant)
+E2_MID07:3,bat.namePut,$zoom13;Full Auto (Pierce),$zoom13;Automatique (Perforant)
+E2_MID07:4,bat.namePut,$zoom13;Auto Missile (Strike/Fire),$zoom13;Missile auto (Impact/Feu)

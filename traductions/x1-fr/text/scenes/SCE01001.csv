@@ -1,0 +1,113 @@
+id,context,original,text
+SCE01001:215,SCE01001.playSCENE2,"Morning, KOS-MOS.
+How do you feel?","Bonjour KOS-MOS.
+Comment te sens-tu ?"
+SCE01001:180,SCE01001.playSCENE2,"Good morning, Shion.
+All systems are normal.","Bonjour Shion.
+Mes systèmes fonctionnent normalement."
+SCE01001:257,SCE01001.playSCENE2,"Well, how about
+introducing yourself?","Bien, peux-tu te présenter ?"
+SCE01001:190,SCE01001.playSCENE2,"I am an Anti-Gnosis Humanoid
+Fighting System, serial number
+00-00-00-00-1.","Je suis un Système de Combat
+Humanoïde Anti-Gnosis,
+numéro de série 00-00-00-00-1."
+SCE01001:158,SCE01001.playSCENE2,Development name KP-X.,Nom de produit KP-X.
+SCE01001:115,SCE01001.playSCENE2,Abbreviated name KOS-MOS.,Nom abrégé KOS-MOS.
+SCE01001:123,SCE01001.playSCENE2,"As I am currently configured for
+simulated battle, my output is limited
+to 22% of its normal capacity.","Etant donné que je suis configurée
+pour des simulations de combat,
+ma puissance est limitée à 22%."
+SCE01001:217,SCE01001.playSCENE2,"My estimated weapons
+specifications are...","Les spécificités estimées de
+mes armes sont..."
+SCE01001:119,SCE01001.playSCENE2,"All right, that's good enough.","Très bien, ça suffira."
+SCE01001:247,SCE01001.playSCENE2,Thanks.,Merci.
+SCE01001:263,SCE01001.playSCENE2,You are welcome.,De rien.
+SCE01001:117,SCE01001.playSCENE3,"All I have for you today are
+the usual startup tests. Sorry to
+wake you up just for that.","Nous allons seulement faire des
+tests de démarrage. Désolée de
+te réveiller uniquement pour ça."
+SCE01001:264,SCE01001.playSCENE3,"You'll have to go back to sleep
+once everything's checked out.","Tu retourneras dormir une fois
+que tout aura été vérifié."
+SCE01001:193,SCE01001.playSCENE3,I see.,Je vois.
+SCE01001:159,SCE01001.playSCENE3,Do you feel sad...or anything?,Te sens-tu triste... ?
+SCE01001:114,SCE01001.playSCENE3,"A predetermined set of emotions
+has been hard-coded into","Un panel d'émotions prédéterminées
+a été incorporé dans"
+SCE01001:371,SCE01001.playSCENE3,"my emotion module to better facilitate
+interactions with humans.","mon module pour mieux interagir
+avec les humains."
+SCE01001:198,SCE01001.playSCENE3,"In order to better facilitate
+a relationship with you --","Dans le but de faciliter
+ma relation avec vous --"
+SCE01001:152,SCE01001.playSCENE3,"Chief Engineer Shion Uzuki of
+the KOS-MOS Project,","Ingénieur en Chef Shion Uzuki du
+projet KOS-MOS,"
+SCE01001:254,SCE01001.playSCENE3,"Vector Industries
+First R&D Division --","de Vector Industries
+1ère Division R&D --"
+SCE01001:195,SCE01001.playSCENE3,"I will emit an expression such as
+sadness, only when","J'émettrai une expression de
+""tristesse"""
+SCE01001:384,SCE01001.playSCENE3,"that response is deemed necessary.
+However,","lorsque cela sera nécessaire.
+Cependant,"
+SCE01001:386,SCE01001.playSCENE3,"the emotion module of my program
+has determined that this is
+not necessary at this time.","le module d'émotion de mon programme
+a déterminé que ce n'était pas
+nécessaire à cet instant."
+SCE01001:191,SCE01001.playSCENE3,I guess you're right.,Je suppose que tu as raison.
+SCE01001:192,SCE01001.playSCENE3,I of all people should know that.,Je devrais le savoir mieux que quiconque.
+SCE01001:265,SCE01001.playSCENE3,Your understanding is appreciated.,Votre compréhension est appréciée.
+SCE01001:131,SCE01001.playSCENE3,"But you know, KOS-MOS...","Mais tu sais, KOS-MOS..."
+SCE01001:196,SCE01001.playSCENE3,I've got...mixed feelings about all this.,Je suis... partagée à propos de tout cela.
+SCE01001:227,SCE01001.playSCENE4,"Of course, I'm happy that you're
+awake...But the fact that","Bien sûr, je suis heureuse que tu sois
+réveillée, mais le fait que"
+SCE01001:387,SCE01001.playSCENE4,"you'll go back to sleep makes me
+a bit...sad.","tu retournes dormir me rend
+un peu... triste."
+SCE01001:228,SCE01001.playSCENE4,"On the other hand,
+the next time you wake up...","D'un autre côté,
+à ton prochain réveil..."
+SCE01001:344,SCE01001.playSCENE4,it may be a time of much bloodshed.,Ca pourrait être un moment de carnage.
+SCE01001:246,SCE01001.playSCENE4,"So deep down inside,
+I hope that day never comes...","Alors j'espère profondément
+que ce jour n'arrivera jamais..."
+SCE01001:253,SCE01001.playSCENE4,Understand?,Tu comprends ?
+SCE01001:248,SCE01001.playSCENE4,"The algorithms I have been
+programmed with do not support","Les algorithmes avec lesquels je suis
+programmés ne supportent pas"
+SCE01001:385,SCE01001.playSCENE4,"the comprehension of
+illogical human thought.","la compréhension des
+pensées illogiques humaines."
+SCE01001:258,SCE01001.playSCENE5,"Well...I hope you'll be able to...
+understand someday.","Eh bien... j'espère que tu seras capable
+de... comprendre un jour."
+SCE01001:194,SCE01001.playSCENE5,I will do my best.,Je ferai de mon mieux.
+SCE01001:118,SCE01001.playSCENE5,"All right, KOS-MOS,
+shall we get started?","Très bien, KOS-MOS,
+on commence ?"
+SCE01001:120,SCE01001.playSCENE5,"Allen, let's pick up from
+process 277 where we last left off.","Allen, reprenons au processus 277 là où
+nous nous étions arrêtés la dernière fois."
+SCE01001:237,SCE01001.playSCENE5,Roger.,Bien reçu.
+SCE01001:233,SCE01001.playSCENE5,Placing target drones in the Encephalon.,"Placement des drones cibles
+dans l'Encephalon."
+SCE01001:249,SCE01001.playSCENE5,"The drones are set to
+""random movement"" and
+""enemy ambush.""","Les drones sont réglés sur
+""mouvement aléatoire"" et
+""embuscade ennemi""."
+SCE01001:189,SCE01001.playSCENE5,"How about a test run before
+the mission, Chief?","Faisons-nous un test avant
+la mission, Chef ?"
+SCE01001:214,SCE01001.playSCENE5,"Mmm, sure, let's do that.
+Did you get that, KOS-MOS?","Mmm, oui, faisons ça.
+As-tu compris, KOS-MOS ?"
+SCE01001:116,SCE01001.playSCENE5,Affirmative.,Affirmatif.

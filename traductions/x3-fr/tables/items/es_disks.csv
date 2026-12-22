@@ -1,0 +1,45 @@
+id,description
+1,Emplacements : 1\n$col284680;Affiche les donn{e9}es
+2,Emplacements : 1\n$col284680;Charge d'alt{e9}ration
+3,Emplacements : 1\n$col284680;Contre (proche)
+4,Emplacements : 1\n$col284680;Riposte (proche)
+5,Emplacements : 1\n$col284680;Double (proche)
+6,Emplacements : 2\n$col284680;D{e9}g{e2}ts en garde 1/2
+7,Emplacements : 2\n$col284680;Annule Garde ennemie
+8,Emplacements : 2\n$col284680;Annule Contre ennemi
+9,Emplacements : 2\n$col284680;Annule Riposte ennemie
+10,Emplacements : 2\n$col284680;Annule Baisse Att.
+11,Emplacements : 2\n$col284680;Annule Baisse D{e9}f.
+12,Emplacements : 2\n$col284680;Annule Baisse Pr{e9}c+Esq
+13,Emplacements : 2\n$col284680;Objets rares (faible)
+14,Emplacements : 2\n$col284680;PV +2000
+15,Emplacements : 2\n$col284680;R{e9}cup. de charge +
+16,Emplacements : 2\n$col284680;Contre +
+17,Emplacements : 2\n$col284680;Riposte +
+18,Emplacements : 2\n$col284680;Double +
+19,Emplacements : 3\n$col284680;Annule Poison
+20,Emplacements : 3\n$col284680;Annule les baisses
+21,Emplacements : 3\n$col284680;EN +50
+22,Emplacements : 3\n$col284680;Jauge d'Anima +
+23,Emplacements : 4\n$col284680;EXP + (faible)
+24,Emplacements : 4\n$col284680;PC + (faible)
+25,Emplacements : 2\n$col284680;Critique type-B
+26,Emplacements : 2\n$col284680;Critique type-G
+27,Emplacements : 4\n$col284680;Objets rares (fort)
+28,Emplacements : 4\n$col284680;PV +6000
+29,Emplacements : 5\n$col284680;Feu 1/2
+30,Emplacements : 5\n$col284680;Foudre 1/2
+31,Emplacements : 5\n$col284680;Glace 1/2
+32,Emplacements : 5\n$col284680;Laser 1/2
+33,Emplacements : 5\n$col284680;Poison 1/2
+34,Emplacements : 5\n$col284680;Baisse Att. 1/2
+35,Emplacements : 5\n$col284680;Baisse D{e9}f. 1/2
+36,Emplacements : 5\n$col284680;Baisse Pr{e9}c+Esq 1/2
+37,Emplacements : 6\n$col284680;EXP + (fort)
+38,Emplacements : 6\n$col284680;PC + (fort)
+39,Emplacements : 2\n$col284680;Critique type-M
+40,Emplacements : 6\n$col284680;PV +10000
+41,Emplacements : 6\n$col284680;EN +100
+42,Emplacements : 4\n$col284680;Annule Esquive ennemie
+43,Emplacements : 7\n$col284680;Physique 1/2
+44,Emplacements : 8\n$col284680;EN +200

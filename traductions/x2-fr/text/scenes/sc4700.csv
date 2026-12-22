@@ -1,0 +1,15 @@
+id,context,original,text
+sc4700:2,talk.smsg,11Å¸ÇàÂºー·\n表示中,test
+sc4700:3,talk.smsg,{jis}12の人です,test
+sc4700:4,Canaan,[Canaan]This must be Labyrinthos' main terminal.,[Canaan]Cela doit être le terminal principal de Labyrinthos.
+sc4700:5,Jin,"[Jin]So it would seem.\n...\nCanaan, the powerful protection placed on the data within you uses the wave pattern emitted by the Zohar. We should be able to remove it with this terminal.","[Jin]On dirait bien.\n...\nCanaan, la puissante protection des données qui se trouvent en toi utilise la fréquence émise par le Zohar. Nous devrions pouvoir la neutraliser avec ce terminal. "
+sc4700:6,Canaan,[Canaan]You don't have to explain the details. Just hurry up and get it out.,[Canaan]Inutile d'entrer dans les détails. Il faut juste faire vite et sortir d'ici. 
+sc4700:7,Shion,"[Shion]Come on, let's get inside!","[Shion]Allons-y, entrons !"
+sc4700:8,talk.msgDtl,Push the button?,Appuyer sur le bouton ?
+sc4700:9,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc4700:11,talk.msgDtl,Use the elevator?,Utiliser l'ascenseur ?
+sc4700:12,talk.msgDtl,Move the platform?,Déplacer la plate-forme ?
+sc4700:13,【Isolation Area Elevator】,[【Isolation Area Elevator】]Go to the Zohar Isolation Area?,[【Ascenseur de la zone d'isolation】]Aller dans la zone d'Isolation  Zohar ?
+sc4700:14,talk.msgDtl,"The label reads ""Lock A.""","Il est écrit ""Serrure A."""
+sc4700:15,talk.smsg,There appears to be a button on the other side.,Il semble qu'il y ait un bouton de l'autre côté.
+sc4700:16,talk.smsg,"The label reads ""Lock B.""","Il est écrit ""Serrure B."""

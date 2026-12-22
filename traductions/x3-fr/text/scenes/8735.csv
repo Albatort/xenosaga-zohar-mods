@@ -1,0 +1,8 @@
+id,context,original,text
+8735:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8735:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8735:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8735:116,Allen,[Allen]Chief! Is it happening again?<f>,[Allen]Chef ! Ca recommence ?<f>
+8735:118,Shion,[Shion]I-I'm okay. It's not a big deal.<f>,[Shion]Je... je vais bien. Ce n'est pas\ngrave.<f>
+8735:120,Shion,[Shion]We have to hurry to the hospital\nroom and rescue Mom.<f>,[Shion]On doit se dépêcher de rejoindre\nla chambre de ma mère pour la\nsauver.<f>
+8735:122,Shion,"[Shion]Shion, wait! Don't go alone!<f>","[Shion]Shion, attends ! N'y va pas\ntoute seule !<f>"

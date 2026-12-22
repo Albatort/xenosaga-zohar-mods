@@ -1,0 +1,9 @@
+id,context,original,text
+1310:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1310:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1310:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1310:123,Shion,[Shion]<l2>chaos should be waiting for me\nat Café Stream.<w45>,[Shion]<l2>chaos doit m'attendre à\nl'intérieur du Café Stream.<w45>
+1310:124,Quincy's Select Shop,[Quincy's Select Shop]Welcome. Will you be\nshopping today?,[Magasin de Quincy]Bienvenue. Voulez-vous\nacheter quelque chose ?
+1310:125,Quincy's Select Shop,[Quincy's Select Shop]Connecting to the shop...,[Magasin de Quincy]Connexion au magasin...
+1310:126,Quincy's Select Shop,[Quincy's Select Shop]Please come again.,[Magasin de Quincy]A bientôt.
+1310:127,"extalk.Msg, balloon",Press <○>!<f>,Appuyez sur <○> !<f>

@@ -1,0 +1,15 @@
+id,context,original,text
+2410:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2410:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2410:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2410:125,Old Transport Gate,[Old Transport Gate]The gate is open.,[Ancienne Porte]La porte est ouverte.
+2410:126,Old Transport Gate,[Old Transport Gate]The gate is locked.,[Ancienne Porte]La porte est verrouillée.
+2410:127,Jr.,[Jr.]<l2>There's nothing over this way.\nLet's head into the city.<w45>,[Jr.]<l2>Il n'y a rien par ici.\nRetournons en ville.<w45>
+2410:128,Shion,[Shion]<l2>This isn't where we need to go.<w15>\nWe have to head into the city!<w45>,[Shion]<l2>Nous n'avons pas besoin de venir ici.<w15>\nNous devons retourner en ville !<w45>
+2410:129,KOS-MOS,[KOS-MOS]<l2>There is nothing in this direction.<w15>\nIt would be prudent to head into the city.<w45>,[KOS-MOS]<l3>Il n'y a rien dans cette direction.<w15>\nIl serait plus prudent de retourner\nen ville.<w45>
+2410:130,Jin,[Jin]<l3>...Hmm.<w15>\nThis isn't the way.<w15>\nLet's head into the city.<w45>,[Jin]<l3>... Hum.<w15>\nCe n'est pas par ici.<w15>\nRetournons en ville.<w45>
+2410:131,MOMO,[MOMO]<l2>There's nothing over this way.<w15>\nI think we should head into the city.<w45>,[MOMO]<l2>Il n'y a rien par là.<w15>\nNous devrions aller en ville.<w45>
+2410:132,chaos,[chaos]<l2>There won't be anything this way.<w15>\nLet's head into the city.<w45>,[chaos]<l2>Nous ne trouverons rien par là.<w15>\nRetournons en ville.<w45>
+2410:133,Ziggy,[Ziggy]<l2>There's nothing over here.<w15>\nWe need to head into the city.<w45>,[Ziggy]<l2>Il n'y a rien ici.<w15>\nNous devons aller en ville.<w45>
+2410:136,Shion,[Shion]Dad should have headed to Mom's room.\nLet's head to Mom's room.<f>,[Shion]Papa a dû aller dans la chambre de\nMaman. Allons dans la chambre de\nMaman.<f>
+2410:137,Shion,[Shion]It'll be faster to go through the Old Transport Gate\nto get to the Acute Neurosis Treatment Facility.,[Shion]Ca ira plus vite de passer par l'Ancienne Porte pour\nrejoindre le Centre de Traitement des Névroses Aiguës.

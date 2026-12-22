@@ -1,0 +1,4 @@
+id,context,original,text
+sc6305:3,cfe.setMes,Warning.,Avertissement.
+sc6305:4,cfe.setMes,This area is currently off-limits\nto unauthorized personnel.,Le personnel non autorisé n'a pas le droit \nd'accéder à cette zone.
+sc6305:5,cfe.setMes,Please leave immediately.,Veuillez partir immédiatement.

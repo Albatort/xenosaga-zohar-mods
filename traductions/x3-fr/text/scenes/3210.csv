@@ -1,0 +1,23 @@
+id,context,original,text
+3210:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3210:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3210:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3210:113,Realian Calibration Cylinder,[Realian Calibration Cylinder]U-TIC Combat Realian\nModel Number: DS2000895,[Cylindre de Calibration des Realians]Realian de combat de l'U-TIC\nNuméro : DS2000895
+3210:115,Realian Calibration Cylinder,[Realian Calibration Cylinder]U-TIC Combat Realian\nModel Number: DS1001907,[Cylindre de Calibration des Realians]Realian de combat de l'U-TIC\nNuméro : DS1001907
+3210:117,Realian Calibration Cylinder,[Realian Calibration Cylinder]U-TIC Combat Realian\nModel Number: DN1000466,[Cylindre de Calibration des Realians]Realian de combat de l'U-TIC\nNuméro : DN1000466
+3210:119,Realian Calibration Cylinder,[Realian Calibration Cylinder]U-TIC Combat Realian\nModel Number: DN2000345,[Cylindre de Calibration des Realians]Realian de combat de l'U-TIC\nNuméro : DN2000345
+3210:121,Realian Calibration Cylinder,[Realian Calibration Cylinder]U-TIC Combat Realian\nModel Number: DZ2000430,[Cylindre de Calibration des Realians]Realian de combat de l'U-TIC\nNuméro : DZ2000430
+3210:123,Realian Calibration Cylinder,[Realian Calibration Cylinder]U-TIC Combat Realian\nModel Number: DZ1006458,[Cylindre de Calibration des Realians]Realian de combat de l'U-TIC\nNuméro : DZ1006458
+3210:125,Realian Calibration Cylinder,[Realian Calibration Cylinder]U-TIC Combat Realian\nModel Number: DB1007546,[Cylindre de Calibration des Realians]Realian de combat de l'U-TIC\nNuméro : DB1007546
+3210:126,Marky,"[Marky]<l3>I think you should hurry and leave\nthis place.<w15> We don't know when\nit might happen to <kme>, too.",[Marky]<l3>Vous devriez vite partir d'ici.<w15>\nOn ne sait pas quand ça va\n<kme>toucher aussi.
+3210:128,Marky,"[Marky]<l4>Just because they've identified the\nmodel numbers of Realians displaying\nproblems, doesn't mean that we can\nrelax.<w45>",[Marky]<l4>Ce n'est pas parce qu'ils ont\nidentifié les numéros des Realians\ndéfectueux que nous pouvons nous\nrelâcher.<w45>
+3210:129,Deedee,[Deedee]<l3>Yeah.<w15> It would be best to\nassume the number of Realians\nwith this <kproblem> will grow.<w45>,[Deedee]<l3>Ouais.<w15> Il serait préférable de\nsupposer que le nombre de Realians\navec ce <kproblème>va augmenter.<w45>
+3210:130,"extalk.KeyWait, keyword of a <k...> tag",problem,problème
+3210:131,Deedee,[Deedee]<l2>But what is that song they\nwere all talking about?<w45>,[Deedee]<l2>Mais de quelle chanson\nparlent-ils tous ?<w45>
+3210:132,Iggy,[Iggy]<l2>One of them has been showing\nabnormalities <krecently>.<w45>,[Iggy]<l2>L'un d'eux montrait des signes de\ndysfonctionnement <krécemment>.<w45>
+3210:133,"extalk.KeyWait, keyword of a <k...> tag",recently,récemment
+3210:134,Iggy,[Iggy]<l2>It's got to be related\nto this accident.<w45>,[Iggy]<l2>Il doit y avoir un lien\navec ce qui se passe.<w45>
+3210:144,Marky,"[Marky]<l4>What's going on?<w15> Several of\nour comrades began displaying\nabnormalities during calibration,\nand then...<w45>","[Marky]<l4>Que se passe-t-il ?<w15> Plusieurs de\nnos camarades ont commencé à\nmontrer des anomalies pendant le\ncalibrage, et puis...<w45>"
+3210:145,Marky,"[Marky]<l2>At any rate, it looks like you\nsaved us.<w15> Thank you!<w45>","[Marky]<l2>En tout cas, on dirait que vous\nnous avez sauvés.<w15> Merci !<w45>"
+3210:147,Deedee,[Deedee]<l4>The cylinder can't be opened from\nthe inside while undergoing calibration.<w15>\nWe were almost killed by our own\ncomrades!<w15> Thank you!<w45>,[Deedee]<l4>Le cylindre ne peut pas être ouvert\nde l'intérieur pendant le calibrage.<w15>\nNous avons failli être tués par nos\ncamarades !<w15> Merci !<w45>
+3210:148,Iggy,[Iggy]<l3>More and more of our comrades\nare showing abnormalities during\ncalibration!<w15> It's horrible.<w45>,[Iggy]<l3>De plus en plus de nos camarades\nont des anomalies pendant le\ncalibrage !<w15> C'est horrible.<w45>

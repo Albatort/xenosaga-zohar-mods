@@ -1,0 +1,65 @@
+id,context,original,text
+ST1805$Mapunits:24,ST1805$Mapunits.Evt,Dock,Quai
+ST1805:175,ST1805.<init>,This line is currently postponing all transportation except to the Residential Area in order to secure an evacuation route.,Cette ligne reporte actuellement tous les transports exceptés ceux vers la Zone Résidentielle dans le but de sécurisé un chemin d'évacuation.
+ST1805:184,ST1805.<init>,Would you like to go to the Residential Area?,Voulez-vous vous rendre dans la Zone Résidentielle ?
+ST1805:129,ST1805.<init>,Cancelled destination input.,Annulation de la destination.
+ST1805:160,ST1805.<init>,People are not handling the realization that Gnosis exist very well.,Les gens ne réalisent pas que les Gnosis existent vraiment.
+ST1805:138,ST1805.<init>,"I guess the fact that we can stay so calm at a time like
+this shows that we are different from humans after all.","Je pense que le fait que nous restions calme dans un moment pareil
+montre à quel point nous sommes différents des humains."
+ST1805:139,ST1805.<init>,I never thought anything could scare me!,Je n'aurais jamais pensé que quelque chose pourrait m'effrayer !
+ST1805:128,ST1805.<init>,"But...but man, what are those monsters?!",Mais... mais que sont ces monstres ?!
+ST1805:132,ST1805.<init>,Do I want to go back to the Foundation? You've got to be joking!,Est-ce que j'ai envie de retourner à la Fondation ? Vous plaisantez !
+ST1805:151,ST1805.<init>,Like hell I'm going back to where those monsters are!!,"Putain, je retourne là où sont ces monstres !!"
+ST1805:124,ST1805.<init>,"After a huge incident like this, we can't hide it from the civilians anymore.","Après un incident aussi gros, nous ne pouvons plus le cacher aux civils."
+ST1805:145,ST1805.<init>,"I worry about what happened,
+","Je m'inquiète de ce qui nous arrive,
+"
+ST1805:188,ST1805.<init>,but what worries me more is what could potentially happen.,mais ce qui m'inquiète le plus est ce qui pourrait potentiellement arriver.
+ST1805:148,ST1805.<init>,"I-I saw it! The people turned completely white right before my eyes.
+","Je-Je l'ai vu ! Les gens devenaient tout blanc juste devant moi.
+"
+ST1805:125,ST1805.<init>,After that...a-after that...,Après ça... a-après ça...
+ST1805:186,ST1805.<init>,Your friend? How should I know?!,Votre amie ? Comment pourrais-je savoir ?!
+ST1805:142,ST1805.<init>,I was barely able to escape myself!!,J'ai tout juste réussi à m'échapper !!
+ST1805:171,ST1805.<init>,The Foundation used to be so peaceful.,La Fondation était si paisible.
+ST1805:144,ST1805.<init>,I worry about the families that have become separated.,Je suis inquiet pour les familles qui ont été séparées.
+ST1805:141,ST1805.<init>,"I tried to get to my family, but the roads in the shuttle area were closed off, so...","J'ai essayé de rejoindre ma famille, mais les routes dans la zone de décollage ont été fermées, alors..."
+ST1805:174,ST1805.<init>,This area will be sealed off soon. Please hurry to the Residential Area.,Cette zone sera bientôt fermée. Dépêchez-vous d'aller dans la Zone Résidentielle.
+ST1805:157,ST1805.<init>,Me?,Moi ?
+ST1805:140,ST1805.<init>,I plan to lead as many people as I can that are left in the Foundation to safety.,"J'envisage de mettre à l'abri, autant que possible, les gens restés sur la Fondation."
+ST1805:177,ST1805.<init>,Those bastards...t-they came in through the walls...,Ces bâtards... i-ils sont passés à travers les murs...
+ST1805:187,ST1805.<init>,and through the floors and ceilings! I had nowhere to run...and I...I...,et à travers le sol et le plafond ! Je ne pouvais fuir nulle part... et je... je...
+ST1805:173,ST1805.<init>,There's nowhere left to run!!,On ne peut pas s'enfuir !!
+ST1805:176,ST1805.<init>,This shuttle is exclusively for direct flights to the Kukai Foundation.,Cette navette est réservée exclusivement aux vols directs vers la Fondation Kukai.
+ST1805:183,ST1805.<init>,Would you like to go to the Foundation?,Voulez-vous aller à la Fondation ?
+ST1805:178,ST1805.<init>,Understood.,Compris.
+ST1805:126,ST1805.<init>,An evacuation advisory for the Foundation has been officially announced. Please be very careful during your stay.,Une évacuation de la Fondation a été officiellement annoncée. Veuillez faire très attention pendant votre séjour.
+ST1805:179,ST1805.<init>,Understood. We look forward to serving you again soon.,Entendu. Nous espérons vous revoir bientôt.
+ST1805:146,Shion,"I'm worried about MOMO.
+","Je m'inquiète pour MOMO.
+"
+ST1805:180,Shion,We better find her before we go back to the Elsa...,Nous ferions mieux de la retrouver avant de retourner sur l'Elsa...
+ST1805:137,Ziggy,I am worried about MOMO.,Je suis inquiet pour MOMO.
+ST1805:149,chaos,"If we don't bring MOMO back with us, there's no knowing what the Captain might say...","Si nous ne rentrons pas avec MOMO, il est impossible de prévoir ce que dira le Capitaine..."
+ST1805:155,Jr.,"Man, what a pain.",Quelle plaie.
+ST1805:182,Jr.,Where the heck did she go?,Où a-t-elle pu aller ?
+ST1805:172,KOS-MOS,The search for MOMO takes priority...,La recherche de MOMO est une priorité...
+ST1805:114,ST1805.<init>,"'Dock Area Station
+","'Station du Quai
+"
+ST1805:127,ST1805.<init>,Boarding area for direct flights to the Foundation',Zone d'embarquement pour les vols directs vers la Fondation'
+ST1805:147,Shion,I've been worried about MOMO since we left her on the Foundation.,Je suis inquiète pour MOMO depuis que nous sommes partis de la Fondation.
+ST1805:156,Shion,Maybe it'd be better if we went to get her.,Il serait préférable d'aller la chercher.
+ST1805:154,Ziggy,MOMO...should we really have left her alone?,MOMO... devons-nous vraiment la laisser toute seule ?
+ST1805:161,Ziggy,Perhaps we should see how she's doing.,Nous devrions aller voir comment elle va.
+ST1805:153,chaos,MOMO...,MOMO...
+ST1805:143,chaos,I wonder if she's okay on her own? We should go get her!,Je me demande si elle s'en sort toute seule ? Nous devrions la rejoindre !
+ST1805:152,KOS-MOS,MOMO is still on the Foundation.,MOMO est toujours à la Fondation.
+ST1805:162,KOS-MOS,"Strategically, it would be best to go rescue MOMO before the situation deteriorates.","Stratégiquement, il serait préférable de secourir MOMO avant que la situation ne se détériore."
+ST1805:131,Jr.,Damn!!,Merde !!
+ST1805:150,Jr.,It was probably a bad call to leave MOMO on Foundation.,C'était une mauvaise idée de laisser MOMO sur la Fondation.
+ST1805:181,ST1805.<init>,We should go get her!,Allons la chercher !
+ST1805:185,ST1805.KickEvent,"Yes
+No","Oui
+Non"

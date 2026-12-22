@@ -1,0 +1,8 @@
+id,context,original,text
+3510:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3510:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3510:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3510:133,Central Elevator 3,[Central Elevator 3]Move?<f>,[Ascenseur Central  3]Utiliser l'ascenseur ?<f>
+3510:134,Jin,[Jin]It will be difficult to go through the main route.<f>,[Jin]Il va nous être difficile de passer par\nla grande porte.<f>
+3510:135,Jin,[Jin]We should use the elevator to enter\nfrom the back.<f>,[Jin]On devrait utiliser l'ascenseur pour entrer\npar derrière.<f>
+3510:136,Jin,[Jin]Don't worry. I've actually used it before.,[Jin]Ne t'inquiète pas. Je m'en suis déjà servi\npar le passé.

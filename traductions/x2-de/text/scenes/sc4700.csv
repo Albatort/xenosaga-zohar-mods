@@ -1,0 +1,15 @@
+id,context,original,text
+sc4700:2,talk.smsg,11Å¸ÇàÂºー·\n表示中,test
+sc4700:3,talk.smsg,{jis}12の人です,test
+sc4700:4,Canaan,[Canaan]This must be Labyrinthos' main terminal.,[Canaan]Dies muss das Hauptterminal von Labyrinthos sein.
+sc4700:5,Jin,"[Jin]So it would seem.\n...\nCanaan, the powerful protection placed on the data within you uses the wave pattern emitted by the Zohar. We should be able to remove it with this terminal.","[Jin]Sieht ganz danach aus.\n...\nCanaan, die Daten in dir sind mit dem vom Zohar ausgestrahlten Wellenmuster geschützt. Mit diesem Terminal müssten wir den Schutz entfernen können."
+sc4700:6,Canaan,[Canaan]You don't have to explain the details. Just hurry up and get it out.,"[Canaan]Du musst mir nicht alle Einzelheiten erklären, beeil dich einfach, damit ich es hinter mir habe."
+sc4700:7,Shion,"[Shion]Come on, let's get inside!","[Shion]Na, dann lasst uns reingehen!"
+sc4700:8,talk.msgDtl,Push the button?,Den Knopf drücken?
+sc4700:9,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc4700:11,talk.msgDtl,Use the elevator?,Den Fahrstuhl benutzen?
+sc4700:12,talk.msgDtl,Move the platform?,Die Plattform bewegen?
+sc4700:13,【Isolation Area Elevator】,[【Isolation Area Elevator】]Go to the Zohar Isolation Area?,[【Isolationsbereich-Fahrstuhl】]Zum Zohar-Isolationsbereich gehen?
+sc4700:14,talk.msgDtl,"The label reads ""Lock A.""","Auf dem Schild steht ""Türöffner A."""
+sc4700:15,talk.smsg,There appears to be a button on the other side.,Auf der anderen Seite scheint sich ein Knopf zu befinden.
+sc4700:16,talk.smsg,"The label reads ""Lock B.""","Auf dem Schild steht ""Türöffner B."""

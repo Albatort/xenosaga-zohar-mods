@@ -1,0 +1,37 @@
+id,context,original,text
+ST1801$Mapunits:12,ST1801$Mapunits.Evt,Dock,Quai
+ST1801:144,ST1801.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1801:125,ST1801.<init>,Cancelled destination input.,Annulation de la destination.
+ST1801:133,ST1801.<init>,Hmm...? What do you want?,Hum... ? Que voulez-vous ?
+ST1801:150,ST1801.<init>,This is no place for people like you to be wandering around!,Vous n'avez rien à faire ici !
+ST1801:123,ST1801.<init>,"According to communications with HQ, it seems some people on this ship have escaped.","Selon les informations du QG, certains prisonniers de ce vaisseau se sont échappées."
+ST1801:153,ST1801.<init>,You guys must be!!,Mais... c'est vous !!
+ST1801:135,ST1801.<init>,Hmm?! Who the hell are you?!,Hum ?! Mais qui êtes-vous ?!
+ST1801:138,Shion,It seems to be locked from the inside.,Ca a l'air verrouillé de l'intérieur.
+ST1801:137,Shion,I'm pretty sure the Elsa has an elevator for cargo.,Je suis quasiment sûre que l'Elsa possède un monte-charge.
+ST1801:134,Ziggy,Hmm? It's locked from the inside? Where is that other place that can be used to get inside the Elsa...?,Hum ? Ce serait fermé de l'intérieur ? Où pourrait-il y avoir une autre issue pour entrer dans l'Elsa... ?
+ST1801:146,chaos,So it's locked from the inside.,C'est donc verrouillé de l'intérieur.
+ST1801:136,chaos,I'm pretty sure the Captain and I once lowered some cargo from the supplies transfer hangar on the roof.,Je suis quasiment sûr que le Capitaine et moi avons déjà descendu de la cargaison depuis le toit.
+ST1801:151,chaos,We might be able to get inside the Elsa if we use that!,Nous devrions pouvoir entrer dans l'Elsa de la même façon !
+ST1801:142,MOMO,Oh? I can see a deck on the other side that connects to the Elsa's roof!!,Oh ? Je détecte un pont de l'autre côté qui permet d'accéder au toit de l'Elsa !!
+ST1801:139,Jr.,It's locked from the inside?!,C'est fermé de l'intérieur ?!
+ST1801:149,Jr.,There has to be some way to get inside the Elsa!,Il doit bien y avoir un autre moyen d'entrer dans l'Elsa !
+ST1801:140,ST1801.<init>,Looks like you can get to the roof of the Elsa from here. Jump over?,Il semblerait qu'il soit possible d'accéder au toit de l'Elsa. Sauter ?
+ST1801:114,ST1801.<init>,"'Dock Area Station
+","'Station du Quai
+"
+ST1801:124,ST1801.<init>,Boarding area for direct flights to the Foundation',Zone d'embarquement pour les vols directs vers la Fondation'
+ST1801:145,ST1801.KickEvent,"Residential Area
+Bridge
+Hangar
+Park
+Isolation Area
+Cancel","Zone Résidentielle
+Pont
+Hangar
+Parc
+Zone de Confinement
+Annuler"
+ST1801:152,ST1801.KickEvent,"Yes
+No","Oui
+Non"

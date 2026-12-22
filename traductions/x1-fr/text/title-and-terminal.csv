@@ -1,0 +1,126 @@
+id,context,original,text
+memory_card_capacity_warning_text,"the title and the terminal, src/ov02/logo.c","
+
+This game requires a save folder it can write to
+
+in order to save your progress.","
+
+Ce jeu a besoin d'un dossier de sauvegarde
+
+accessible en écriture."
+memory_card_missing_text,"the title and the terminal, src/ov02/logo.c",The save folder cannot be used.,Le dossier de sauvegarde est inutilisable.
+memory_card_slot1_full_text,"the title and the terminal, src/ov02/logo.c","Insufficient space
+
+in the save folder.","Espace insuffisant
+
+dans le dossier de sauvegarde."
+memory_card_slot2_full_text,"the title and the terminal, src/ov02/logo.c","Insufficient space
+
+in the save folder.","Espace insuffisant
+
+dans le dossier de sauvegarde."
+memory_card_both_slots_full_text,"the title and the terminal, src/ov02/logo.c","Insufficient space
+
+in the save folder.","Espace insuffisant
+
+dans le dossier de sauvegarde."
+continue_without_saving_prompt_text,"the title and the terminal, src/ov02/logo.c","
+
+Do you wish to continue without saving?
+
+{0c 80 20 20}○{0c 80 80 80} Button:YES / {0c 20 20 80}×{0c 80 80 80} Button:NO","
+
+Continuer sans sauvegarder ?
+
+{0c 80 20 20}○{0c 80 80 80} : OUI / {0c 20 20 80}×{0c 80 80 80} : NON"
+insert_memory_card_prompt_text,"the title and the terminal, src/ov02/logo.c","Please check that the save folder can be written to
+
+and that the disk has free space.
+
+
+
+{0c 20 20 80}×{0c 80 80 80}Button：Cancel","Vérifiez que le dossier de sauvegarde est accessible
+
+en écriture et qu'il reste de la place sur le disque.
+
+
+
+{0c 20 20 80}×{0c 80 80 80} : Annuler"
+top_menu_plugin_title,"the title and the terminal, src/ov02/task_umn_top_win.c",Plug-in Module,Plug-ins
+top_menu_simulator_title,"the title and the terminal, src/ov02/task_umn_top_win.c",EVS (Environmental Simulator),EVS (Simulateur Environnemental)
+top_menu_database_title,"the title and the terminal, src/ov02/task_umn_top_win.c",Database,Base de données
+top_menu_mail_title,"the title and the terminal, src/ov02/task_umn_top_win.c",Mail,Courrier
+top_menu_plugin_help,"the title and the terminal, src/ov02/task_umn_top_win.c","View list of Plug-ins currently
+equipped.","Voir la liste des Plug-ins
+équipés."
+top_menu_simulator_help,"the title and the terminal, src/ov02/task_umn_top_win.c","Simulate places that you have
+been to previously.","Simuler des lieux
+déjà visités."
+top_menu_database_help,"the title and the terminal, src/ov02/task_umn_top_win.c","View database relating to the
+characters and the Gnosis.","Consulter les données sur les
+personnages et les Gnosis."
+top_menu_mail_help,"the title and the terminal, src/ov02/task_umn_top_win.c","Read and reply to emails.
+Download attachments.","Lire les courriels, y répondre,
+télécharger les pièces jointes."
+install_start_label,"the title and the terminal, src/ov02/title_hdd_install.c",Install Start,Début d'installation
+install_complete_label,"the title and the terminal, src/ov02/title_hdd_install.c",Install Complete,Installation terminée
+mail_path_history_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",/History,/Historique
+mail_path_reply_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",/Reply,/Répondre
+mail_path_read_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",/Read,/Lire
+mail_path_folder_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",/Folder,/Dossier
+mail_path_root_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Mail,Courrier
+tsk_umn_mail_pas_sikaku_1,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",{1e}{00}:Topic Search,{1e}{00}:Par sujet
+mail_old_prefix_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Old/,Anciens/
+mail_new_prefix_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",New/,Nouveaux/
+mail_file_attached_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",File attached.,Pièce jointe.
+mail_no_attachments_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",No attachments.,Aucune pièce jointe.
+mail_from_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Mail from ,Courriel de 
+mail_reply_to_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Reply to ,Répondre à 
+mail_view_mail_help_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",View selected mail.,Lire ce courriel.
+mail_view_history_help_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",View history of selected mail.,Voir l'historique de ce courriel.
+mail_download_attachment_help_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Download attachment.,Télécharger la pièce jointe.
+mail_cancel_help_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Cancel.,Annuler.
+mail_select_reply_prompt_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Select the reply mail to ,Choisir la réponse à 
+mail_reply_confirm_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Will reply with the selected mail.,Répondre avec ce courriel.
+mail_reply_sent_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Sent reply. {1f},Réponse envoyée. {1f}
+mail_attachment_saved_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Saved attachment. {1f},Pièce jointe enregistrée. {1f}
+mail_investment_amount_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Investment amount: ,Montant investi : 
+mail_amount_needed_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Amount needed: ,Montant requis : 
+mail_yes_no_choices,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c","Yes
+No","Oui
+Non"
+mail_confirm_prompt,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Is this okay?,Valider ?
+mail_cancel_label,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Cancel,Annuler
+mail_download_label,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Download,Télécharger
+mail_history_label,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",History,Historique
+mail_read_label,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Read,Lire
+mail_select_tag_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",Select,Choix
+mail_set_cancel_caption,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",{0c}@@@{1e}{01}:Set    {0c 80 80 80}{1e}{03}:Cancel,{0c}@@@{1e}{01}:OK     {0c 80 80 80}{1e}{03}:Annuler
+mail_reply_back_caption,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",{0c}@@@{1e}{01}:Reply  {0c 80 80 80}{1e}{03}:Back,{0c}@@@{1e}{01}:Rép.   {0c 80 80 80}{1e}{03}:Retour
+mail_history_caption,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",{1e}{02}:History,{1e}{02}:Historique
+mail_number_tag_text,"the title and the terminal, src/ov02/tsk_umn_mail_pas.c",{01}Num,{01}Nb
+plugin_title_text,"the title and the terminal, src/ov02/tsk_umn_plugin_pas.c",Plug-ins,Modules
+tsk_umn_plugin_pas_msg00_1_00_a10_c48,"the title and the terminal, src/ov02/tsk_umn_plugin_pas.c",{01}Num,{01}Nb
+plugin_list_title_text,"the title and the terminal, src/ov02/tsk_umn_plugin_pas.c",List,Liste
+tsk_umn_simulation_pas_msg00_0_00_a10888,"the title and the terminal, src/ov02/tsk_umn_simulation_pas.c",Environmental Simulator,Simulateur Environnemental
+sim_song_of_nephilim_name,"the title and the terminal, src/ov02/tsk_umn_simulation_pas.c",Song of Nephilim,Chant de Nephilim
+sim_encephalon_name,"the title and the terminal, src/ov02/tsk_umn_simulation_pas.c",Encephalon,Encéphalon
+sim_cathedral_ship_name,"the title and the terminal, src/ov02/tsk_umn_simulation_pas.c",Cathedral Ship,Vaisseau-Cathédrale
+sim_battleship_name,"the title and the terminal, src/ov02/tsk_umn_simulation_pas.c",U-TIC Battleship,Cuirassé U-TIC
+sim_pleroma_name,"the title and the terminal, src/ov02/tsk_umn_simulation_pas.c",Pleroma,Plérôme
+sim_kosmos_name,"the title and the terminal, src/ov02/tsk_umn_simulation_pas.c",KOS-MOS Simulator,Simulateur de KOS-MOS
+simulate_info_name_simulate,"the title and the terminal, src/ov02/tsk_umn_simulation_pas.c",Simulate ,Simuler 
+umn_guno_data_base_get_data_base_number_tag_text,"the title and the terminal, src/ov02/umn_guno_data_base_get.c",{01}Num,{01}Nb
+umn_guno_data_base_get_msg00_4,"the title and the terminal, src/ov02/umn_guno_data_base_get.c",{1e}{00}Index Search:,{1e}{00}Index :
+data_base_cancel_help_text,"the title and the terminal, src/ov02/umn_guno_data_base_get.c",Cancel.,Annuler.
+data_base_keyword_help_text,"the title and the terminal, src/ov02/umn_guno_data_base_get.c",View keywords that you have come across.,Voir les mots-clés déjà rencontrés.
+data_base_gnosis_help_text,"the title and the terminal, src/ov02/umn_guno_data_base_get.c",View data of all the Gnosis you have encountered.,Voir les données des Gnosis rencontrés.
+data_base_analysis_info_hint_text,"the title and the terminal, src/ov02/umn_guno_data_base_get.c",{1e}{01 a1}{a7}Analysis info,{1e}{01 a1}{a7}Infos d'analyse
+data_base_turn_menu_off_hint_text,"the title and the terminal, src/ov02/umn_guno_data_base_get.c",{1e}{00}：Turn menu off,{1e}{00}：Masquer le menu
+data_base_rotate_hint_text,"the title and the terminal, src/ov02/umn_guno_data_base_get.c",{1e}4：Rotate,{1e}4：Tourner
+data_base_zoom_in_hint_text,"the title and the terminal, src/ov02/umn_guno_data_base_get.c",{1e}5：Zoom in,{1e}5：Zoom avant
+data_base_zoom_out_hint_text,"the title and the terminal, src/ov02/umn_guno_data_base_get.c",{1e}6：Zoom out,{1e}6：Zoom arrière
+database_title_text,"the title and the terminal, src/ov02/umn_guno_data_base_get.c",Database,Base de données
+data_base_row_tag_text,"the title and the terminal, src/ov02/umn_guno_data_base_get.c",No.,N°
+database_cancel_label,"the title and the terminal, src/ov02/umn_guno_data_base_get.c",Cancel,Annuler
+database_keywords_label,"the title and the terminal, src/ov02/umn_guno_data_base_get.c",Keywords,Mots-clés

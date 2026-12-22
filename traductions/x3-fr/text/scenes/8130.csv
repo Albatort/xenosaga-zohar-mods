@@ -1,0 +1,19 @@
+id,context,original,text
+8130:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8130:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8130:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8130:113,Dmitri,[Dmitri]Did you find anything?<f>,[Dmitri]Vous avez découvert\nquelque chose ?<f>
+8130:115,Soldier,"[Soldier]I'm sorry, sir. Nothing besides the\nresume that's been provided.<f>","[Soldier]Je suis désolé, monsieur.\nRien de plus que ce qu'il y a\ndans le rapport.<f>"
+8130:117,Soldier,"[Soldier]We've investigated his supporters\nas well, but it's completely clean.<f>","[Soldier]Nous avons enquêté sur son\nentourage, mais ça n'a rien\ndonné.<f>"
+8130:119,Dmitri,[Dmitri]What about you?<f>,[Dmitri]Et toi ?<f>
+8130:121,Sellers,"[Sellers]I've never seen him before, and\nI know the faces of everyone in\nmy trade.<f>","[Sellers]Je ne l'ai jamais vu, et\nje connais tout le monde\ndans mon domaine.<f>"
+8130:123,Dmitri,[Dmitri]Hmm.<f>,[Dmitri]Hum.<f>
+8130:125,Dmitri,[Dmitri]I can feel their waves from him.<f>,[Dmitri]Je ressens leurs ondes\nà travers lui.<f>
+8130:127,Sellers,"[Sellers]""Their""? You mean the Immigrant\nFleet? You can tell?<f>","[Sellers]""Leurs ondes"" ?\nDe la Flotte des Immigrants ?\nVous pouvez les sentir ?<f>"
+8130:129,Dmitri,[Dmitri]Who do you think I am?<f>,[Dmitri]Pour qui me prends-tu ?<f>
+8130:131,Sellers,[Sellers]My apologies.<f>,[Sellers]Veuillez m'excuser.<f>
+8130:133,Sellers,[Sellers]All members of the Immigrant\nFleet have at least some affinity\nto the waves from the Zohar.<f>,[Sellers]C'est vrai que tous les membres\nde la Flotte des Immigrants\nressentent au moins les ondes\némises par le Zohar.<f>
+8130:135,Sellers,"[Sellers]It's no surprise you can feel that.\nWhat will you do, then?<f>","[Sellers]Il n'est pas surprenant que vous\nles ressentiez vous aussi.\nQu'allez-vous faire, alors ?<f>"
+8130:137,Dmitri,"[Dmitri]We stick to the plan. If he is one of\nthem, we'll merely use that to our\nadvantage.<f>","[Dmitri]On s'en tient au plan. S'il est\nl'un d'eux, nous l'utiliserons\nà notre avantage.<f>"
+8130:139,Dmitri,"[Dmitri]And if he has no use to us, I'll dispose\nof him myself.<f>","[Dmitri]Et s'il nous est inutile,\nje m'en occuperai moi-même.<f>"
+8130:141,Dmitri,[Dmitri]Perhaps during the Michtam invasion\nthat will begin soon.<f>,[Dmitri]Peut-être pendant l'invasion de\nMichtam qui va bientôt débuter.<f>

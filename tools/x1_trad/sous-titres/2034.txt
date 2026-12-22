@@ -1,0 +1,27 @@
+# 2034 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+110 166 Bon retour parmi nous, Petit Maître.
+167 198 Quelle est la situation ?
+218 312 C'est un vaisseau d'attaque standard.\Immatriculation inconnue.
+321 421 Toutes les armes sont en Condition\Zebra, verrous enlevés.
+421 461 Nous attendons les ordres, monsieur.
+1212 1266 Ces gars là ne savent donc pas\s'arrêter ?
+1283 1329 Activez tous les boucliers !
+1335 1427 Arrivée d'une seconde salve d'attaques.\Impact dans 10 secondes !
+1435 1557 A toutes les Séries 100, connectez-vous\au système du Canon à Haute Vitesse !
+1585 1668 Connexion au système du Canon à\Haute Vitesse effectuée.
+1668 1765 Torpille à photon ennemie proche\du port ! Impact imminent !
+1872 1917 Les boucliers tiennent le coup !
+1935 2016 Hé bien... On ne faisait\qu'enquêter sur les lieux.
+2016 2064 J'aurais pensé qu'ils\nous auraient laissés tranquille.
+2084 2124 Alignez notre direction et\notre vitesse à la leur !
+2140 2213 Vitesse et direction modifiées.\Prêts à faire feu !
+2454 2484 Prenez ça !
+3113 3164 Ha, regardez ça, Petit Maître !
+3188 3243 Ils commencent déjà à fuir.
+3270 3354 Le vaisseau mère ennemi\a débuté sa retraite.
+3410 3479 On serait gentils si\on pouvait les laisser s'enfuir...
+3529 3593 Mais on ne peut pas faire ça, n'est-ce pas ?
+3659 3721 Shelley,\donnons leur une petite pichenette.
+3763 3852 Et quand il dit une pichenette,\tu sais ce que ça veut dire !
+3871 3933 Réglez les moteurs à une\vitesse de collision !
+3933 4009 Pénétrez leur port et\préparez-vous au combat !

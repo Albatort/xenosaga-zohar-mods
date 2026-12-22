@@ -1,0 +1,20 @@
+id,context,original,text
+ST2510:204,ST2510.<init>,Try putting a /[color(0x329bbe)]S. Carrot Juice/[color(0x808080)] there?,Poser un pot de /[color(0x329bbe)]Super Jus de Carotte/[color(0x808080)] ici ?
+ST2510:201,ST2510.<init>,"Someone seems to be home, but there's no response.","On dirait qu'il y a quelqu'un à l'intérieur, mais personne ne répond."
+ST2510:191,ST2510.<init>,"A weird rabbit seems to have been drinking something here.
+","Il semblerait qu'un drôle de lapin ait bu quelque chose ici.
+"
+ST2510:196,ST2510.<init>,I win!!! I'm not letting anyone into this room!,J'ai gagné !! Je ne laisserai personne entrer dans ma maison !
+ST2510:203,ST2510.<init>,"That weird rabbit almost seems as though it has eyes on the back of its head.
+","C'est comme si ce drôle de lapin avait des yeux derrière la tête.
+"
+ST2510:195,Bunnie,I lost.,J'ai perdu.
+ST2510:197,Bunnie,"I'm Bunnie. You're the first people to come into this room.
+","Je m'appelle Bunnie. Vous êtes les premiers à venir dans ma maison.
+"
+ST2510:194,Bunnie,"Forests these days are even more dangerous, so be careful!
+","La forêt est devenu plus dangereuse ces derniers temps, alors faites attention !
+"
+ST2510:205,ST2510.yesno,"Yes
+No","Oui
+Non"

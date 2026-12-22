@@ -1,0 +1,29 @@
+id,context,original,text
+ST2050:120,ST2050.<init>,What? A customer? There's nothing worthwhile being sold here. You still want to buy something?,Quoi ? Un client ? Il n'y a rien d'intéressant à acheter. Vous voulez quand même acheter quelque chose ?
+ST2050:108,ST2050.<init>,"See, didn't I tell you? Nothing worthwhile to buy, right?","Je vous l'avait bien dit. Il n'y a rien de bien à acheter, pas vrai ?"
+ST2050:95,ST2050.<init>,"Hey, don't you touch that safe!","Hé, ne touchez pas à ce coffre-fort !"
+ST2050:115,ST2050.<init>,The contents inside are more important to my wife and me than life itself. It's not something for you guys to touch as you please!,Son contenu est bien plus important pour ma femme et moi que la vie elle-même. On ne vous laissera faire comme ça vous chante !
+ST2050:118,ST2050.<init>,Welcome!,Bienvenue !
+ST2050:103,ST2050.<init>,"Oh, you must be Director Gaignun's guests. I have already received payment from Director Gaignun, so please make yourselves at home.","Oh, vous devez être les invités du Directeur Gaignun. Le Directeur Gaignun m'a déjà envoyée le paiement, alors faites comme chez vous."
+ST2050:101,ST2050.<init>,"Oh, Little Master, are you making rounds? If you are tired, please don't hesitate to rest here.","Oh, Petit Maître, vous faites un tour ? Si vous êtes fatigué, n'hésitez pas à venir vous reposer ici."
+ST2050:96,ST2050.<init>,My dad is such a headache. That huge safe is so important to him.,Mon père prend vraiment la tête. Ce coffre énorme est tellement important pour lui.
+ST2050:116,ST2050.<init>,"The safe itself may be big, but we don't have anything to put in it. He's stuck on appearances.","Le coffre est peut-être énorme, mais nous n'avons rien à mettre dedans. Il n'est là que pour faire illusion."
+ST2050:104,ST2050.<init>,Please forgive my father. He's been like that ever since my mother died.,Veuillez pardonner mon père. Il est comme ça depuis que ma mère est morte.
+ST2050:100,ST2050.<init>,"Oh, I'm sorry. That doesn't concern you. Would you like to stay the night?","Oh, je suis désolée. Cela ne vous regarde pas. Voulez-vous prendre une chambre pour la nuit ?"
+ST2050:105,ST2050.<init>,Please make yourselves at home.,Faites comme chez vous.
+ST2050:106,ST2050.<init>,Really? Then please come again.,Vraiment ? Alors revenez quand vous voulez.
+ST2050:99,ST2050.<init>,"Oh, I'm sorry, but please refrain from going back there without permission.","Oh, je suis désolé, mais veuillez vous abstenir d'aller par là sans permission."
+ST2050:97,ST2050.<init>,"My, my, a customer? Rare to see people in this remote area.","Mais, mais, un client ? Il est rare de voir des gens dans cette partie de la ville."
+ST2050:117,ST2050.<init>,There's nothing noteworthy to see here if you're sightseeing.,Il n'y a rien à voir qui en vaut la peine ici.
+ST2050:93,ST2050.<init>,Everyone's been moving to the newly built Sector 36.,Tout le monde est parti dans le nouveau Secteur 36.
+ST2050:119,ST2050.<init>,"Well, as for local specialties, this place is known for the family fights that occur. Just sit back and watch.","Pour les spécialités locales, on est connu ici pour les combats familiaux. Asseyez-vous et regardez."
+ST2050:102,ST2050.<init>,"Oh, a customer?! Don't worry, nothing to be afraid of.","Oh, un client ?! Ne vous inquiétez pas, il n'y a rien d'effrayant."
+ST2050:114,ST2050.<init>,That family's always like that. That's their way of bonding. Nothing to worry about.,Cette famille est toujours comme ça. C'est leur façon de rester unis. Rien de bien inquiétant.
+ST2050:92,Shion,"Ah, I feel much better!
+","Ah, je me sens beaucoup mieux !
+"
+ST2050:98,Shion,"Oh, Allen's probably waiting. I better hurry back to the Elsa and start the maintenance on KOS-MOS.","Oh, Allen doit probablement m'attendre. Je devrais me dépêcher de retourner sur l'Elsa pour commencer la maintenance de KOS-MOS."
+ST2050:94,ST2050.<init>,HP & EP restored!!,HP & EP récupérés !!
+ST2050:107,ST2050.Talk_npc2_1,"Rest
+Don't rest","Oui
+Non"

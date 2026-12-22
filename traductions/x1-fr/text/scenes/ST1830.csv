@@ -1,0 +1,31 @@
+id,context,original,text
+ST1830$Mapunits:12,ST1830$Mapunits.Evt,Isolation Area,Zone de Confinement
+ST1830:85,ST1830.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1830:69,ST1830.<init>,Cancelled destination input.,Annulation de la destination.
+ST1830:82,ST1830.<init>,"Oh, Little Master.
+","Oh, Petit Maître.
+"
+ST1830:81,ST1830.<init>,"Nothing out of the ordinary so far, Sir!","Il n'y a rien d'inhabituel, Monsieur !"
+ST1830:68,ST1830.<init>,Beyond that door is a storage warehouse for important secrets.,Derrière cette porte se trouve un entrepôt secret.
+ST1830:94,ST1830.<init>,You cannot pass through this area without permission from either Master Gaignun or Little Master.,Vous ne pourrez passer sans la permission de Maître Gaignun ou de Petit Maître.
+ST1830:83,ST1830.<init>,"Oh, you are a V.I.P.?! Please excuse me!","Oh, vous êtes un V.I.P. ?! Veuillez m'excuser !"
+ST1830:79,ST1830.<init>,"Little Master, what in the world is inside?","Petit Maître, qu'est-ce qu'il peut bien y avoir là-dedans ?"
+ST1830:91,ST1830.<init>,"The truth is, it bothers me so much, it's hard to concentrate on my guard duties.","La vérité c'est que ça me dérange de ne pas savoir. Dans ce cas, il est difficile de me concentrer sur ma garde."
+ST1830:95,ST1830.<init>,"You're a V.I.P., correct? Please go right ahead.","Vous êtes un V.I.P, pas vrai ? Je vous en prie, vous pouvez avancer."
+ST1830:93,ST1830.<init>,"You are a friend of Little Master, correct?","Vous êtes amis avec Petit Maître, correct ?"
+ST1830:90,ST1830.<init>,The girl that was with you just left on the train.,La fille qui était avec vous vient de prendre le train.
+ST1830:86,ST1830.<init>,She seemed kind of sad.,Elle avait l'air triste.
+ST1830:78,ST1830.<init>,I would be a little concerned about leaving her alone.,Je ne la laisserais pas toute seule à votre place.
+ST1830:65,ST1830.<init>,'Isolation Area Station','Station de la Zone de Confinement'
+ST1830:92,ST1830.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST1830:71,ST1830.KickEvent,"Dock
+Residential Area
+Bridge
+Hangar
+Park
+Cancel","Quai
+Zone Résidentielle
+Pont
+Hangar
+Parc
+Annuler"

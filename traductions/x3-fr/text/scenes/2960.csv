@@ -1,0 +1,8 @@
+id,context,original,text
+2960:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2960:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2960:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2960:125,"talk.Msg, talk window",100G is needed to operate the binoculars.,Il faut payer 100G pour utiliser les jumelles.
+2960:126,"talk.Msg, talk window",Look through the binoculars?\nLeft analog stick: adjusts direction\nRight analog stick: adjusts zoom\n<×> button: cancel <f>,Utiliser les jumelles ?\nAnalogique gauche : direction\nAnalogique droite : zoom\ntouche <×> : annuler <f>
+2960:129,"talk.Sys, system window",There is something inside.,Il y a quelque chose à l'intérieur.
+2960:130,"talk.Sys, system window",It's empty!,C'est vide !

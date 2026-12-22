@@ -1,0 +1,57 @@
+# 1033 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+534 605 Il se promène comme en pays conquis.
+955 1102 Il se déplace de façon aléatoire...\On dirait qu'il est seul.
+1102 1166 C'est insultant.
+1891 1942 Merde !!
+1953 2040 Hé toi !\Qu'est-ce que tu fous ici bordel ?!
+2462 2567 Qu'est-ce que vous faites ?\Vous auriez pu me tuer !
+2574 2617 Qu'est-ce que tu fous à\courir partout comme une idiote ?!
+2617 2700 Qu'est-ce que tu fous à\courir partout comme une idiote ?!
+2700 2753 Nous pensions que tu étais un Gnosis !!
+2753 2817 Ecoutez, j'ai mes propres\problèmes à régler !
+2817 2888 Je me suis fait\attaquer par les Gnosis...
+2888 2950 Je me suis perdue\dans les couloirs, et, et...
+2950 3015 Ne venez pas\me faire la morale maintenant !
+3036 3103 Mais merde ?!\Tu étais perdue ?!
+3110 3182 Tu es l'idiote qui a conçu ce\vaisseau !
+3196 3324 Je ne fais pas partie de\l'équipe de conception ! Je ne\connais rien aux vaisseaux !!
+3324 3382 On est en alerte DefCon 1 !
+3382 3467 Qu'est-ce qu'une civile peut bien foutre\à errer dans les couloirs du vaisseau ?!
+3485 3630 Eh bien, j'ai une urgence à régler !\Je suis inquiète pour KOS-MOS...
+3630 3712 C'est quoi ça, KOS-MOS ?!
+3728 3793 Peu importe ! Tu verras ça plus tard !
+3793 3866 Va dans un abri et ne bouge plus !
+3887 3967 Croyez-moi, si je pouvais, je le ferais !!
+3984 4052 Pourquoi tu ne le fais pas ?!
+4052 4107 Je viens de vous le dire ! KOS-MOS est...
+4107 4149 Gaahh, ferme la !
+4149 4191 H...hé !
+4191 4284 Ils reviennent !\A couvert !
+4360 4396 Lieutenant !!
+4398 4519 Quoi !\Tu crois que je suis sourd ou quoi ?! Tu...
+4527 4563 Q-Quoi...
+4577 4643 H-hé... toi !!\Ecarte-toi du mur !!
+4858 4928 Merde !!
+5168 5202 Tenez vos positions !
+5362 5386 Shion !
+5571 5601 Est-ce que ça va ?
+5635 5665 Oui, merci...
+5677 5773 C'est bien.\Shion, vous allez sortir d'ici.
+5774 5852 Allez au bout de ce couloir,\passez la Section E vers le hangar.
+5852 5918 Vous savez comment faire avec\les capsules de secours, non ?
+5932 5962 Eh bien, elles se trouvent là-bas.
+5967 6050 Veuillez en prendre une et\abandonnez le vaisseau immédiatement.
+6054 6082 Et vous et les autres ?
+6082 6179 On va les retenir ici.\Vous devez vous dépêcher !
+6179 6286 Je ne peux pas faire ça !\Je ne peux pas m'enfuir toute seule !
+6286 6339 Nous devons partir ensemble !
+6397 6452 Reculez !\Reculez !!
+6904 6920 Pas possible... !
+6920 6941 Pas possible... !
+6995 7032 Lieutenant !!!
+7190 7260 Rappelez-vous pourquoi\nous avons été créés !
+7260 7281 Je vous en prie... !
+7292 7385 Ca va aller.\C'est pour ça que nous sommes nés.
+7417 7437 Mais vous allez...
+7451 7589 Toi !! Qu'est-ce que tu fous ?!\Reviens ici et reprends le combat !
+7616 7667 Faites attention à vous.

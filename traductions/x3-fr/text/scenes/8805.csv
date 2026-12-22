@@ -1,0 +1,35 @@
+id,context,original,text
+8805:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8805:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8805:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8805:113,Shion,[Shion]KOS-MOS!<f>,[Shion]KOS-MOS !<f>
+8805:115,KOS-MOS,"[KOS-MOS]Are you all right, Shion?<f>","[KOS-MOS]Est-ce que tu vas bien, Shion ?<f>"
+8805:117,Shion,"[Shion]KOS-MOS, was what Kevin said\ntrue?<f>","[Shion]KOS-MOS, ce qu'a dit Kevin est\nvrai ?<f>"
+8805:119,Shion,[Shion]Are you going to kill me?<f>,[Shion]Est-ce que tu vas causer ma\nmort ?<f>
+8805:121,KOS-MOS,[KOS-MOS]There is no connection between my\ncurrent system and your life\nfunctions.<f>,[KOS-MOS]Il n'y a aucune connexion entre\nmon système et tes fonctions\nvitales.<f>
+8805:123,KOS-MOS,"[KOS-MOS]Nevertheless, given that those are\nwords from Kevin Winnicot, the\nsystem designer,<f>","[KOS-MOS]Néanmoins, étant donné que ce\nsont les mots de Kevin Winnicot,\nle concepteur du système,<f>"
+8805:125,KOS-MOS,[KOS-MOS]we cannot be certain if they should\nbe ignored.<f>,[KOS-MOS]nous ne devrions pas les ignorer.<f>
+8805:127,KOS-MOS,"[KOS-MOS]At the present time, I am restricted\nfrom taking actions that would\njeopardize your life.<f>","[KOS-MOS]Au stade actuel, il m'est interdit\nde prendre des mesures qui\nmettraient en péril ta vie.<f>"
+8805:129,Shion,"[Shion]Why do you protect me,\nKOS-MOS?<f>","[Shion]Pourquoi me protèges-tu,\nKOS-MOS ?<f>"
+8805:131,KOS-MOS,[KOS-MOS]Protecting Vector employees is\nregistered in my program as a\nmatter of high priority.<f>,[KOS-MOS]La protection des employés Vector\nest inscrit dans mon programme\ncomme étant de haute priorité.<f>
+8805:133,Shion,"[Shion]That's not it. You try to protect\nme, specifically.<f>","[Shion]Ca n'a rien à voir. Tu me\nprotèges, spécifiquement.<f>"
+8805:135,Shion,[Shion]I didn't program any priority like\nthat.<f>,[Shion]Je ne t'ai programmée aucune\npriorité de ce genre.<f>
+8805:137,KOS-MOS,"[KOS-MOS]Shion, protecting you is registered\nas my highest priority.<f>","[KOS-MOS]Shion, te protéger est ma priorité\nabsolue.<f>"
+8805:139,Shion,[Shion]Is Kevin the one who\nprogrammed that?<f>,[Shion]Est-ce Kevin qui a programmé ça ?<f>
+8805:141,KOS-MOS,"[KOS-MOS]I do not know. I can determine that\nit is a direct interrupt from my\ncore module,<f>","[KOS-MOS]Je ne sais pas. Je peux établir\nqu'il s'agit d'une interruption\ndirecte de mon module principal,<f>"
+8805:143,KOS-MOS,[KOS-MOS]and independent of my control\nprogram.<f>,[KOS-MOS]et indépendante de mon programme\nde contrôle.<f>
+8805:145,Shion,[Shion]Your core? Are you saying your\nheart wants to protect me?<f>,[Shion]Ton module principal ? Ton cœur\nvoudrait me protéger ?<f>
+8805:147,KOS-MOS,[KOS-MOS]My heart? I am unable to determine\nthat.<f>,[KOS-MOS]Mon cœur ? Je ne suis pas en\nmesure de le dire.<f>
+8805:149,Shion,[Shion]I guess you can't know that. \nI don't know what I should do.<f>,[Shion]Je me doute bien. Je ne sais pas\nce que je devrais faire.<f>
+8805:151,Shion,[Shion]It's not that I want to give Jin a\nhard time.<f>,[Shion]Ce n'est pas que je veuille donner\ndu fil à retordre à Jin.<f>
+8805:153,Shion,[Shion]And it's not that I don't trust my\nfriends.<f>,[Shion]Et je fais confiance en mes amis.<f>
+8805:155,Shion,[Shion]I know that you and Jin and\neveryone on the Elsa...<f>,"[Shion]Je sais que toi, Jin et les autres\nsur l'Elsa...<f>"
+8805:157,Shion,[Shion]are worried about me.<f>,[Shion]sont inquiets pour moi.<f>
+8805:159,Shion,[Shion]But isn't everyone really thinking\nthat I'm a dangerous burden?<f>,[Shion]Mais ne pensez-vous pas que\nje suis un énorme fardeau ?<f>
+8805:161,Shion,"[Shion]I'm the one who led our universe\nto destruction. If I die, the\nGnosis might disappear.<f>","[Shion]C'est moi qui ai mené notre univers\nà la destruction. Si je meurs, les\nGnosis pourraient disparaître.<f>"
+8805:163,Shion,[Shion]Isn't everyone wishing that\nwould happen?<f>,[Shion]N'est-ce pas ce que tout le monde\nvoudrait ?<f>
+8805:165,Shion,[Shion]I'm afraid. I'm so scared. No\none's going to save me.<f>,[Shion]J'ai peur. J'ai tellement peur.\nPersonne ne va me sauver.<f>
+8805:167,Shion,"[Shion]If everyone abandons me, I...<f>","[Shion]Si tout le monde m'abandonne,\nje...<f>"
+8805:169,Shion,[Shion]Will you always stay with me?<f>,[Shion]Resteras-tu toujours à mes\ncôtés ?<f>
+8805:172,Shion,"[Shion]I don't want to be alone,\nKOS-MOS.<f>","[Shion]Je ne veux pas être seule,\nKOS-MOS.<f>"
+8805:174,Shion,"[Shion]Help me, Kevin.<f>","[Shion]Aide-moi, Kevin.<f>"

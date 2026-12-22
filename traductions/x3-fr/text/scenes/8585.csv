@@ -1,0 +1,33 @@
+id,context,original,text
+8585:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8585:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8585:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8585:113,Shion,[Shion]Huh!<f>,[Shion]Huh !<f>
+8585:115,Shion,[Shion]Are you Joachim Mizrahi?<f>,[Shion]Etes-vous Joachim Mizrahi ?<f>
+8585:117,Joachim,[Joachim]Don't you think waves resemble the\nrelationships between people?<f>,[Joachim]Ne crois-tu pas que les vagues\nondulent comme les relations\nentre les gens ?<f>
+8585:119,Joachim,"[Joachim]They ebb and flow, as if feeling the\ndistance between them,<f>","[Joachim]Ils vont et viennent, comme\ns'ils sentaient la distance qui\nles sépare,<f>"
+8585:121,Joachim,[Joachim]and repeat that process eternally.<f>,[Joachim]et répètent ce processus\néternellement.<f>
+8585:125,Joachim,"[Joachim]Young lady, do you love your father?<f>","[Joachim]Jeune fille, aimes-tu ton père ?<f>"
+8585:127,Shion,[Shion]What?<f>,[Shion]Quoi ?<f>
+8585:129,Joachim,"[Joachim]Parents and children, too, could\nbe said to be like waves.<f>","[Joachim]Parents et enfants, eux aussi,\npeuvent être comparés aux vagues.<f>"
+8585:131,Shion,"[Shion]Professor Mizrahi, what was your\nrelationship to my father?<f>","[Shion]Professeur Mizrahi, quelles étaient\nvos relations avec mon père ?<f>"
+8585:133,Joachim,[Joachim]What good will knowing that do?\nI don't think knowing that will\nbe of any benefit to you now.<f>,[Joachim]A quoi bon le savoir ? Je ne pense\npas que le fait de savoir cela te\nsera utile maintenant.<f>
+8585:135,Shion,[Shion]I--<f>,[Shion]Je...<f>
+8585:137,Joachim,[Joachim]Words can completely change their\nmeaning depending on the mind\nof the listener.<f>,[Joachim]Les mots peuvent changer de\nsignification en fonction de\nl'esprit de l'auditeur.<f>
+8585:139,Joachim,[Joachim]They can change into good ones\nor into bad.<f>,[Joachim]Ils peuvent changer en bons\ncomme en mauvais.<f>
+8585:141,Joachim,[Joachim]Some words cannot be conveyed.<f>,[Joachim]Certains mots ne peuvent être\ntransmis.<f>
+8585:143,Joachim,[Joachim]What one thinks is good will not\nalways lead to good results.<f>,[Joachim]Ce que l'on pense être bon ne\nmènera pas toujours à de bons\nrésultats.<f>
+8585:145,Joachim,"[Joachim]You're a scientist, too. Then you\nshould understand.<f>",[Joachim]Tu es aussi une scientifique.\nAlors tu devrez comprendre.<f>
+8585:147,Shion,"[Shion]I still want to know! Without\nknowing,<f>","[Shion]Je veux quand même savoir !\nSans ça,<f>"
+8585:149,Shion,[Shion]how do I know where I stand?<f>,[Shion]comment saurais-je où j'en suis ?<f>
+8585:151,Joachim,[Joachim]That man's words are merely\nshackles.<f>,[Joachim]Les paroles de cet homme ne sont\nque des chaînes.<f>
+8585:153,Shion,[Shion]That man?<f>,[Shion]Cet homme ?<f>
+8585:155,Joachim,[Joachim]He is a man possessed by his own\nnarrow-minded ego.<f>,[Joachim]C'est un homme borné possédé\npar son égo.<f>
+8585:157,Joachim,[Joachim]He brings suffering to all those\nhe comes into contact with. I\ndon't want to see your sad face.<f>,[Joachim]Il apporte la souffrance à tous\nceux avec qui il entre en contact.\nJe ne veux pas voir ton visage\ntriste.<f>
+8585:159,Shion,[Shion]Who are you talking about?\nI don't know anyone like--<f>,[Shion]De qui parlez-vous ?\nJe ne connais personne comme...<f>
+8585:161,Joachim,[Joachim]I promised Sakura.<f>,[Joachim]J'ai promis à Sakura.<f>
+8585:163,Joachim,[Joachim]I would make a world in which all\nwills that have yet to be born can\nlive in happiness.<f>,[Joachim]Je ferai un monde dans lequel tous\nceux qui ne sont pas encore nés\npourront vivre dans le bonheur.<f>
+8585:165,Joachim,"[Joachim]I want you to live in a world like that,\ntoo. That is my wish.<f>",[Joachim]Je veux que tu vives dans ce\ngenre de monde. C'est mon\nsouhait.<f>
+8585:167,Shion,[Shion]Professor Mizrahi...<f>,[Shion]Professeur Mizrahi...<f>
+8585:169,Joachim,[Joachim]Don't do anything you don't want to.\nBe true to your feelings.<f>,[Joachim]Ne fais rien que tu ne veuilles\npas. Reste fidèle à tes\nsentiments.<f>
+8585:171,Joachim,"[Joachim]Do that, and she will answer your\ncall.<f>","[Joachim]Fais-le, et elle répondra à\nton appel.<f>"

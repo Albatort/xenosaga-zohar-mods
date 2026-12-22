@@ -1,0 +1,6 @@
+id,context,original,text
+sc5060:0,talk.msgDtl,Board the E.S.?,Monter à bord de l'E.S. ?
+sc5060:1,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc5060:2,talk.msgDtl,Exit the E.S.?,Quitter l'E.S. ?
+sc5060:5,talk.msgDtl,Use the elevator?,Utiliser l'ascenseur ?
+sc5060:6,talk.msgDtl,Push the button?,Appuyer sur le bouton ?

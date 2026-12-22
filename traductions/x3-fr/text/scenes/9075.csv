@@ -1,0 +1,16 @@
+id,context,original,text
+9075:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9075:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9075:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9075:113,Jin,[Jin]Shion!<f>,[Jin]Shion !<f>
+9075:115,Jr.,"[Jr.]Are you all right, Shion?!<f>","[Jr.]Est-ce que ça va, Shion ?<f>"
+9075:117,Allen,[Allen]Chief...<f>,[Allen]Chef...<f>
+9075:119,Shion,[Shion]I...<f>,[Shion]Je...<f>
+9075:121,KOS-MOS,"[KOS-MOS]Can you stand, Shion?<f>","[KOS-MOS]Peux-tu te lever, Shion ?<f>"
+9075:125,Shion,"[Shion]You've awakened, haven't you?\nInto your real self. You're--<f>","[Shion]Tu t'es éveillée, n'est-ce pas ?\nEn toi-même. Tu es...<f>"
+9075:127,T-elos,[T-elos]Mary!<f>,[T-elos]Marie !<f>
+9075:129,Shion,[Shion]Mary?<f>,[Shion]Marie ?<f>
+9075:131,T-elos,"[T-elos]Mary Magdalene, my will. You've\nfinally awakened.<f>","[T-elos]Marie Madeleine, mon esprit.\nTu t'es enfin réveillée.<f>"
+9075:133,Allen,[Allen]T-elos!<f>,[Allen]T-elos !<f>
+9075:135,T-elos,[T-elos]That is not the vessel in which you\nare meant to dwell!<f>,[T-elos]Ce n'est pas le réceptacle dans\nlequel tu es censée demeurer !<f>
+9075:137,T-elos,"[T-elos]Surrender and become part of me,\nKOS-MOS!<f>","[T-elos]Rends-toi et deviens une part\nde moi, KOS-MOS !<f>"

@@ -1,0 +1,33 @@
+id,context,original,text
+8490:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8490:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8490:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8490:113,Jr.,[Jr.]The Vessels of Anima are gone?!<f>,[Jr.]Les Réceptacles d'Anima ont\ndisparu ?<f>
+8490:115,Shion,[Shion]What's wrong?<f>,[Shion]Qu'est-ce qui se passe ?<f>
+8490:117,Allen,"[Allen]Uh, there's a little bit of a problem.<f>",[Allen]Euh... il y a un petit problème.<f>
+8490:119,Jr.,[Jr.]You'd better explain what's\ngoing on!<f>,[Jr.]Tu ferais mieux de m'expliquer\nce qui se passe !<f>
+8490:121,Professor,"[Professor]Like I said, the Vessels of Anima are\nmissing.<f>","[Professeur]Comme je l'ai dit, les Réceptacles\nd'Anima ne sont plus là.<f>"
+8490:123,Professor,"[Professor]There's nothing wrong with the crafts\nthemselves, but the power cores have\njust disappeared.<f>","[Professeur]Rien ne cloche avec ces engins,\nmais leur source d'énergie a\ntout simplement disparu.<f>"
+8490:125,Jr.,[Jr.]How can that happen?!<f>,[Jr.]Comment c'est possible ?<f>
+8490:127,Jin,[Jin]What caused it?<f>,[Jin]Quelle en est la cause ?<f>
+8490:129,Professor,[Professor]I have no idea.<f>,[Professeur]Je n'en ai aucune idée.<f>
+8490:131,Allen,[Allen]Perhaps it's a negative side-\neffect caused by our time travel.<f>,[Allen]Il s'agit peut-être d'un effet\ncollatéral dû à notre voyage\ndans le temps.<f>
+8490:133,Professor,"[Professor]Yes, yes. Speaking of side-effects,\nthings may get even worse.<f>","[Professeur]Oui, oui. En parlant d'effets\ncollatéraux, les choses\npourraient empirer.<f>"
+8490:135,Jr.,[Jr.]What? Even more stuff is gonna\ngo wrong?<f>,[Jr.]Quoi ? Encore plus de\ndysfonctionnement ?<f>
+8490:137,Professor,"[Professor]Well, we're not really supposed to be\nhere in this world.<f>",[Professeur]Nous ne sommes pas censés être\ndans ce monde.<f>
+8490:139,Professor,[Professor]That contradiction is slowly but\nsurely building up latent heat energy.<f>,[Professeur]Ce paradoxe s'accumule lentement\nmais sûrement en énergie\nthermique latente.<f>
+8490:141,Professor,"[Professor]If we let it keep going, it'll almost\ncertainly end in destruction.<f>","[Professeur]Si on la laisse augmenter, ca va\ncertainement se terminer en\ndestruction.<f>"
+8490:143,Jr.,[Jr.]Destruction of what?<f>,[Jr.]En destruction de quoi ?<f>
+8490:145,Professor,[Professor]This universe.<f>,[Professeur]De cet univers.<f>
+8490:147,Jr.,[Jr.]Whaaat?<f>,[Jr.]Quooiii ?<f>
+8490:149,Professor,"[Professor]Well, that might be an exaggeration,\nbut it'll at least blow away this region\nof space.<f>","[Professeur]C'est peut-être exagéré, mais\nca réduira au moins à néant\ncette région de l'espace.<f>"
+8490:151,Professor,[Professor]That's how dangerous this latent\nheat energy thing is.<f>,[Professeur]Voilà à quel point cette énergie\nthermique latente est dangereuse.<f>
+8490:153,Jr.,[Jr.]What'll we do? That doesn't\nsound good.<f>,[Jr.]Qu'est-ce qu'on va faire ?\nCa ne se présente pas bien.<f>
+8490:155,Ziggy,[Ziggy]Is there anything we can do?<f>,[Ziggy]Pouvons-nous y faire quelque\nchose ?<f>
+8490:157,Professor,"[Professor]Well, there is something.<f>",[Professeur]On peut faire quelque chose.<f>
+8490:159,Professor,[Professor]We may be able to return to our\noriginal time if we contain this latent\nheat energy with a field<f>,[Professeur]Nous pourrions retourner dans notre\nespace temps si nous contenions\ncette énergie thermique latente\navec un champ<f>
+8490:161,Professor,[Professor]and interface with the space-time\ncontinuum.<f>,[Professeur]et que nous la connections au\ncontinuum espace-temps.<f>
+8490:163,Jr.,"[Jr.]No problem, then. Let's get\nstarted.<f>","[Jr.]Pas de problème, alors.\nC'est parti.<f>"
+8490:165,Professor,[Professor]Let me finish! All I'm saying is that it's\ntheoretically possible.<f>,[Professeur]Laisse-moi finir !\nTout ce que j'ai dit n'est que\npure théorie.<f>
+8490:167,Professor,[Professor]We don't have anything capable of\ngenerating a field powerful enough\nto contain it.<f>,[Professeur]Nous n'avons rien qui soit capable\nde générer un champ assez puissant\npour la contenir.<f>
+8490:169,Professor,[Professor]There's nothing we can do.<f>,[Professeur]Il n'y a plus rien à faire.<f>

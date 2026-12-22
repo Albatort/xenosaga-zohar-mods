@@ -1,0 +1,4 @@
+id,context,original,text
+HAK_B05:3,"robo.msgOpen, battle message",Sniper Mode will cease once\ndamage has been inflicted.,Le mode Sniper cessera lorsque\ndes dégâts auront été infligés.
+HAK_B05:4,"robo.msgOpen, battle message",Sniper function is down!,Le mode Sniper est désactivée !
+HAK_B05:10,"robo.dispSkillName, skill name","Speed, Evasion, and Accuracy increased!","Vitesse, Esquive et Précision ont augmenté !"

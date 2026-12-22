@@ -1,0 +1,14 @@
+id,context,original,text
+ST1059:141,ST1059.<init>,"There's a key card slot.
+",Il y a un lecteur de carte.
+ST1059:140,ST1059.<init>,"It looks as though the door will not open without the key card.
+",La porte ne s'ouvrira pas sans la bonne carte.
+ST1059:143,ST1059.<init>,Unless you slide a /[color(0x329bbe)]U-TIC Card/[color(0x808080)] through the card reader...,Sans glisser une /[color(0x329bbe)]Carte de l'U-TIC/[color(0x808080)] dans le lecteur de carte...
+ST1059:142,ST1059.<init>,"There's a key card slot. It looks like the /[color(0x329bbe)]U-TIC Card/[color(0x808080)]
+might work on it.","Il y a un lecteur de carte. La /[color(0x329bbe)]Carte de l'U-TIC/[color(0x808080)]
+devrait fonctionner."
+ST1059:144,ST1059.<init>,"Use the /[color(0x329bbe)]U-TIC Card/[color(0x808080)]?
+",Utiliser la /[color(0x329bbe)]Carte de l'U-TIC/[color(0x808080)] ?
+ST1059:145,ST1059.DefaultMenu,"Yes
+No","Oui
+Non"

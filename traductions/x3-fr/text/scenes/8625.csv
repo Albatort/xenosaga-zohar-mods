@@ -1,0 +1,5 @@
+id,context,original,text
+8625:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8625:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8625:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8625:113,Shion,[Shion]The elevator ahead of here should lead\nto Mom's room.<f>,[Shion]Cet ascenseur devrait me mener à\nla chambre de maman.<f>

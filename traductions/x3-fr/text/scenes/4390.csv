@@ -1,0 +1,7 @@
+id,context,original,text
+4390:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans les E.S. ?<f>
+4390:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+4390:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre des E.S. ?<f>
+4390:126,Zohar Storage Room,[Zohar Storage Room]This gate is currently protected as a security\nmeasure. Please enter the code from the\nconsole on the left and right to enter.,[Entrepôt du Zohar]Cette porte est sécurisée. Veuillez entrer le\ncode sur les panneaux de droite et de gauche\npour l'ouvrir.
+4390:127,Zohar Storage Room,[Zohar Storage Room]End code input and reset?<f>,[Entrepôt du Zohar]Arrêter la saisie du code et réinitialiser ?<f>
+4390:129,Zohar Storage Room,[Zohar Storage Room]Disengaged lock. Entry permitted.,[Entrepôt du Zohar]Déverrouillage enclenché. Entrée autorisée.

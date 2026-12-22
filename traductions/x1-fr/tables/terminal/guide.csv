@@ -1,0 +1,264 @@
+id,speaker,text
+01:01,UKUN,"{0d 02}Alors Vector a finalement annoncé son dernier modèle
+de {0c 80 40 40}PDA{0c 80 80 80}, le {0c 80 40 40}RIOS{0c 80 80 80}.{0d 00}{1f}"
+01:02,SHION,"{0d 02}Oui.{1f}Mais devine quoi ! J'avais déjà le ""RIOS 680RR"" avant même
+qu'ils en fassent l'annonce officielle.{0d 00}{1f}"
+01:03,SHION,"{0d 02}Avec mon PDA, je peux avoir toutes sortes 
+d'informations en établissant un réseau
+à la demande avec l' {0c 80 40 40}U.M.N.{0c 80 80 80}{0d 00}{1f}"
+01:04,UKUN,"{0d 02}Ouais.{1f}L'U.M.N. a deux rôles très importants dans ce monde
+dirigé par le gouvernement de la Fédération Galactique.{0d 00}{1f}"
+01:05,UKUN,"Son premier rôle consiste {0c 80 40 40} en la construction d'infrastructures de sauts dans l'espace{0c 80 80 80}.
+Grâce à cela, même les voyages interstellaires sont faciles.{0d 00}{1f}"
+01:06,SHION,{0d 02}Je vois. Et son deuxième rôle ?{0d 00}{1f}
+01:07,UKUN,"{0d 02}L'U.M.N. est {0c 80 40 40}une source d'informations qui utilise
+un énorme réseau décentralisé{0d 00}{0c 80 80 80}.{1f}"
+01:08,SHION,"Nous utilisons des Intelligences Artificielles comme toi,
+qu'on appelle Procurateur, pour naviguer dans ce réseau
+géant appelé l' {0d 02}{0c 80 40 40}Unus Mundus Network{0c 80 80 80}, ou U.M.N.{0d 00}{1f}"
+01:09,UKUN,"{0d 02}C'est ça.{1f}Maintenant, permets-moi d'accomplir mon devoir de
+Procurateur.{1f}Je vais te donner plus de détails sur les {0c 80 40 40}emails{0c 80 80 80}.{1f}Les nouveaux emails seront affichés au dessus des
+anciens, ce qui veut dire que {0c 80 40 40}les nouveaux emails seront
+toujours affichés tout en haut de la liste{0c 80 80 80}.{0d 00}{1f}"
+01:10,SHION,"{0d 02}Je dois faire attention car {0c 80 40 40}l'ordre sera différent
+de la liste des objets{0c 80 80 80}.{0d 00}{1f}"
+01:11,UKUN,"{0d 02}Oui, et certains emails nécessitent une réponse.{1f}La plupart de ces emails {0c 80 40 40}attendent une réponse
+dans un certain laps de temps{0c 80 80 80}. Donc il vaut mieux
+y répondre aussi vite que possible.{0d 00}{1f}"
+01:12,SHION,"{0d 02}Ok. Je ferais en sorte d'y répondre aussi vite que
+possible.{0d 00}{1f}"
+01:14,UKUN,"{0d 02}Au fait, tu as du recevoir des tutoriaux par emails
+de la 1ère Division R&D sur l'équipement des {0c 80 40 40}A.G.W.S.
+{0c 80 80 80}et {0c 80 40 40}des personnages{0c 80 80 80}.{1f}Regarde-les s'il y a quelque chose que tu ne
+comprends pas.{0d 00}{1f}"
+01:15,SHION,{0d 02}Compris.{0d 00}{1f}
+01:16,UKUN,"{0d 02}Pour terminer, à propos des fonctions du PDA utilisées
+dans le test Encephalon...{0d 00}{1f}"
+01:17,SHION,"Tu veux parler du {0d 02}{0c 80 40 40}Plug-in Vaporisateur{0c 80 80 80} ?
+Il permet de détruire des objets spécifiques
+sur la carte.{1f}Il pourra être utilisé s'il passe le prochain test de
+simulation.{0d 00}{1f}"
+01:18,UKUN,"{0d 02}Ouais.{1f}Je parie qu'il fera un score parfait au test, et il ne
+faudra pas attendre longtemps avant que quelqu'un ne t'envoie un de ces Plug-ins Vaporisateur.{1f}Oh ! Au fait, ne devais-tu pas aller voir le Capitaine ?{0d 00}{1f}"
+01:19,SHION,"{0d 02}Tu as raison. Je ferais mieux d'aller sur le {0c 80 40 40}pont {0c 80 80 80}
+pour faire mon rapport au Capitaine.{0d 00}{1f}"
+02:01,UKUN,"{0d 02}Le fait que tu reçoives un email d'Omega Byte
+Store signifie que...{1f}{0d 02}Tu vas très bientôt pouvoir utiliser la {0c 80 40 40}base de données {0c 80 80 80}de l'U.M.N..{0d 00}{1f}"
+02:02,SHION,{0d 02}Tu es très perspicace.{0d 00}{1f}
+02:03,UKUN,"{0d 02}Au fait, pourquoi as-tu entré {0c 80 40 40}Mot-clé {0c 80 80 80}et {0c 80 40 40}Gnosis{0c 80 80 80} dans
+ta base de données ?{1f}Tu as une idée derrière la tête ?{0d 00}{1f}"
+02:04,SHION,"{0d 02}Bien sûr !{1f}J'ai pensé à utiliser un Mot-clé pour pouvoir classer
+dans une base de données tous les mots intéressants qui
+apparaissent dans une conversation.{1f}{0d 02}Comme ça, je pourrais toujours retourner lire
+les descriptions plus tard.{1f}Je connais la plupart des termes techniques, mais
+il arrive parfois que je ne connaisse pas certains
+mots-clés.{0d 00}{1f}"
+02:05,UKUN,{0d 02}Oh... je vois.{0d 00}{1f}
+02:06,SHION,"{0d 02}J'ai sélectionné Gnosis au cas où.{1f}Il est probable que je doive en combattre, non ?{0d 00}{1f}"
+02:07,UKUN,"{0d 02}Je suis d'accord avec toi. Tu ne pourras pas
+constamment éviter les combats avec les Gnosis.{1f}En plus, tu pourrais te retrouver à devoir
+combattre le même type de Gnosis plusieurs
+fois.{0d 00}{1f}"
+02:08,SHION,"{0d 02}Exact. C'est pourquoi je pense que la meilleure chose
+à faire est de recueillir des données à leur sujet.{0d 00}{1f}"
+03:01,UKUN,"{0d 02}Alors, que vas-tu faire ? Vas-tu aider aux
+recherches pour capturer l'intrus ?{0d 00}{1f}"
+03:02,SHION,"{0d 02}Hmm... je ne sais pas trop.{1f}L'intrus semble savoir manipuler le personnel
+de sécurité de Vector. C'est un malin.{1f}Si on ne fait pas attention...{0d 00}{1f}"
+03:03,UKUN,"{0d 02}Si on ne fait pas attention, quelqu'un pourrait être blessé.{1f}C'est ce que tu allais dire, n'est-ce pas ?{0d 00}{1f}"
+03:04,SHION,{0d 02}Ce serait super si le pire pouvait n'être qu'une blessure.{0d 00}{1f}
+03:05,UKUN,"{0d 02}Alors, réfléchis bien avant de prendre ta
+décision.{1f}Je les soupçonne de savoir ce qui se passe et de
+t'avoir envoyé un email en supposant que tu allais
+refuser.{0d 00}{1f}"
+03:06,SHION,"{0d 02}Ouais, mais ça me rend dingue aussi. Je ne peux pas croire
+que cette I.A. soit utilisée de façon malveillante...{0d 00}{1f}"
+03:07,UKUN,"{0d 02}...{1f}Si seulement tout le monde pouvait respecter les I.A.
+comme toi, Shion.{0d 00}{1f}"
+04:01,UKUN,"{0d 02}Ca doit être ce fameux email que je
+devais recevoir !{0d 00}{1f}"
+04:02,SHION,{0d 02}Ca a l'air amusant !{1f}J'adore les jeux vidéo.{0d 00}{1f}
+05:01,UKUN,"{0d 02}L' {0c 80 40 40}EVS (Simulateur Environnemental){0c 80 80 80} est très utile. Tu
+peux revisiter les endroits où tu es déjà allée.{0d 00}{1f}"
+05:02,SHION,"{0d 02}Ouais. On peut aussi récupérer des objets que l'on
+aurait oublié, grâce à l'EVS (Simulateur Environnemental).{0d 00}{1f}"
+05:03,UKUN,"{0d 02}C'est exact. Apparemment, certains {0c 80 40 40}objets valent le coup
+d'être récupérés{0c 80 80 80}, ce qui veut dire qu'il vaut mieux
+faire tout le tour de la zone.{1f}C'est une bonne chose que d'explorer les alentours
+même si tu sais où aller.{0d 00}{1f}"
+05:04,SHION,"{0d 02}Ca serait tellement bien d'avoir le temps de tout
+visiter.{0d 00}{1f}"
+06:01,UKUN,"{0d 02}Tu voulais vraiment poursuivre l'intrus,
+non ?{0d 00}{1f}"
+06:02,SHION,{0d 02}Oui.{1f}Mais KOS-MOS est prioritaire en ce moment.{0d 00}{1f}
+06:03,UKUN,"{0d 02}Je suis totalement d'accord.{1f}Mais cela dit...{1f}Par simple curiosité, j'ai jeté un coup d'œil au profil
+d'Ange Roppa, Directeur de Vector N.S.S..{0d 00}{1f}"
+06:04,SHION,{0d 02}Quoi ?{0d 00}{1f}
+06:05,UKUN,{0d 02}Tout va bien. J'ai agi en toute légalité.{0d 00}{1f}
+06:06,SHION,"{0d 02}La plupart des gens ne diraient pas ""jeter un coup d'œil""
+si c'était vraiment légal.{0d 00}{1f}"
+06:07,UKUN,"{0d 02}Ne t'en fais pas. Il n'y a rien de grave.{1f}Maintenant, voyons ce qui pourrait t'intéresser...{1f}Ange Roppa.
+Homme. Né en T.C. 4751, âgé de 16 ans.
+Taille : 168 cm.{1f}En 4752, il a empêché le piratage du réseau {c3}{a0}
+l'Institut de technologie d'Antwerpen et a aidé
+à arrêter les responsables.{1f}Les coupables étaient trois étudiants de l'A.I.T. et
+membres du club informatique.{1f}Cela lui a permis de gagner les faveurs des dirigeants
+de Vector N.S.S., et cette même année, il a été embauché
+au département de sécurité de Vector N.S.S..{1f}L'année suivante, après de nombreuses réalisations,
+il fut nommé directeur de Vector
+N.S.S.{1f}Depuis, deux ans se sont écoulés, et la rumeur court
+qu'il continue de protéger fermement le réseau
+de Vector.{1f}Et cerise sur le gâteau...{1f}Il paraît que c'est un jeune homme incroyablement beau
+qui est parfois pris pour une femme. Il semble être
+complexé à ce sujet.{1f}C'est à peu près tout.{0d 00}{1f}"
+06:08,SHION,"{0d 02}Waouh ! Je ne pensais pas que le Directeur Roppa était
+si jeune...{1f}Et quelle carrière impressionnante ! Il doit bien gagner
+sa vie. Et en plus il est beau ?{1f}Je suis certaine que Miyuki, qui adore les jeunes hommes,
+sera toute excitée d'apprendre 巽a !{0d 00}{1f}"
+06:09,UKUN,"{0d 02}Attends une minute. Shion, il ne t'intéresse pas ?{0d 00}{1f}"
+06:10,SHION,{0d 02}Non. j'aime les hommes plus mûr.{0d 00}{1f}
+07:01,SHION,"{0d 02}I.D. Porter : Accès à Kelvaroth 2.
+Demande de la validation du code d'accès.{1f}Confirmation de l'accès à Kelvaroth 2.{1f}Connexion à Vector N.S.S..{1f}Vérifiée.{1f}Connexion au réseau en anneau.{1f}Vérifiée.{1f}Liaison sécurisée.{1f}Connexion au système principal de la Seconde
+Division de Vector.{1f}Liaison sécurisée.{1f}Passage en mode système.{1f}Ajout pour intrus.
+ID système : Vérifié 8812034020.{0d 00}{1f}"
+07:02,UKUN,"{0d 02}Alors, je m'y mets.{0d 00}{1f}"
+07:03,SHION,{0d 02}Bonne chance.{1f}Début du traçage et de la mise en mémoire tampon.{0d 00}{1f}
+07:04,UKUN,"{0d 02}Recherche d'itinéraire de connexion.
+Recherche en cours.{1f}Création d'une condition intermédiaire.
+Recherche en cours.{1f}Création d'une condition intermédiaire.
+Recherche en cours.{1f}Création d'une condition intermédiaire.
+Recherche en cours.{1f}Exécution d'un changement quantique.{1f}...
+...
+...{0d 00}{1f}"
+07:05,SHION,{0d 02}!!{1f}Je l'ai trouvé. L'intrus sévit depuis l'espace !{0d 00}{1f}
+07:06,UKUN,"{0d 02}Zoom sur son emplacement et sur le nœud
+d'identification.{1f}...
+...
+...{1f}...
+...
+...{1f}...
+...
+...{1f}...
+!{0d 00}{1f}"
+07:07,SHION,{0d 02}Il s'est déconnecté !{1f}Tu crois qu'on s'est fait repéré ?{0d 00}{1f}
+07:08,UKUN,"{0d 02}Non, je ne crois pas.{1f}Il ne nous a pas remarqué. Il s'est simplement déconnecté.{1f}Il a dû se déconnecter pour un besoin naturel...{0d 00}{1f}"
+07:09,SHION,{0d 02}Quoi ? Il aurait pu faire ça avant !{0d 00}{1f}
+07:10,UKUN,"{0d 02}Si on avait eu quatre secondes... non, même pas
+quatre secondes. S'il était resté connecté trois
+secondes de plus...{0d 00}{1f}"
+07:11,SHION,"{0d 02}S'il était resté connecté, nous aurions pu
+le localiser.{0d 00}{1f}"
+07:12,UKUN,"{0d 02}On aurait pu voir la tête de ce sale rat
+s'il avait une caméra de sécurité.{1f}Ou s'il y avait un robot multifonction à proximité,
+on aurait pu l'utiliser pour l'attraper.{0d 00}{1f}"
+07:13,SHION,"{0d 02}Eh bien, nous l'avons manqué d'un cheveu...{0d 00}{1f}"
+07:14,UKUN,"{0d 02}On aurait pu voir son visage s'il était resté
+connecté un peu plus longtemps, non ?{1f}Bien, je m'arrête de bavarder.{1f}A partir de la zone spatiale identifiée,
+je suis en mesure de te proposer trois endroits
+où l'intrus est susceptible d'être.{1f}Je t'envoie la liste des propositions par {0c 78 2a 2a}email {0c 80 80 80}tout de
+suite. Alors, veux-tu bien {0c 78 2a 2a}le lire dès que possible {0c 80 80 80}?{0d 00}{1f}"
+07:15,SHION,{0d 02}D'accord.{0d 00}{1f}
+08:01,SHION,"{0d 02}La conclusion de la machine à déduction est que
+les facultés de combat de KOS-MOS sont nécessaires
+contre les Gnosis ordinaires...{0d 00}{1f}"
+08:02,UKUN,"{0d 02}Il est plus difficile de gérer un Gnosis
+ayant de meilleures capacités de combat.{0d 00}{1f}"
+08:03,SHION,"{0d 02}Tout à fait. Je parie que les Gnosis plus puissants
+s'en sont rendu compte et qu'ils ont élaboré un plan.{0d 00}{1f}"
+08:04,UKUN,"{0d 02}Il va falloir gérer ça correctement.{1f}N'oublie pas que la Technique {0c 80 40 40}R・DRILL{0c 80 80 80}, que tu
+as maintenant le droit d'utiliser, doit être placée
+dans une combinaison d'attaques.{0d 00}{1f}"
+08:05,SHION,"{0d 02}Oui, je m'en souviens.{0d 00}{1f}"
+09:01,SHION,"{0d 02}Waouh ! Je n'aurais jamais cru gagner autant d'argent 
+en investissant dans Venture Link !{0d 00}{1f}"
+09:02,UKUN,{0d 02}Ca en valait la peine.{0d 00}{1f}
+09:03,SHION,"{0d 02}Je vais enregistrer le fichier joint et essayer d'équiper
+{0c 80 40 40}KOS-MOS {0c 80 80 80}tout de suite.{0d 00}{1f}"
+10:01,SHION,{0d 02}... On nous a pris pour des idiots.{0d 00}{1f}
+10:02,UKUN,"{0d 02}Je parie que l'I.A. qui nous a bernés fonctionne
+habituellement en frontal et examine les activités de
+l'intrus par ce processus.{1f}Si nécessaire, l'I.A. répète le schéma qu'elle a
+appris et feint d'être l'intrus.{1f}Et pendant que notre attention était portée sur l'I.A.,
+l'intrus s'est échappé.{0d 00}{1f}"
+10:03,SHION,"{0d 02}Je parie qu'il y avait des dispositifs d'avertissement
+installés à certains endroits sur la route fictive.{1f}Mais je ne m'attendais pas à ce que le mode furtif que
+j'ai écrit soit si facilement pénétré...{0d 00}{1f}"
+10:04,UKUN,"{0d 02}J'ai trouvé ça impressionnant, mais je suis sûr qu'il
+avait peur.{1f}Après tout, nous avons pu parcourir toute la route
+fictive qui n'avait jamais été piratée.{0d 00}{1f}"
+10:05,SHION,"{0d 02}C'est vrai.{1f}Mais finalement, l'intrus a gagné en réussissant à
+s'échapper.{1f}Ca n'aura servi à rien s'il n'a pas été attrapé.{0d 00}{1f}"
+10:06,UKUN,"{0d 02}On n'a pas eu le choix. C'était le mieux que nous
+pouvions faire dans ces conditions.{1f}Je pense qu'on s'est bien débrouillés.{0d 00}{1f}"
+10:07,SHION,{0d 02}... Ouais.{0d 00}{1f}
+10:08,UKUN,"{0d 02}Ne te tracasse pas pour ça. Voyons comment s'en est
+sorti Vector N.S.S..{1f}(Shion doit être vraiment déçue...){0d 00}{1f}"
+11:01,SHION,"{0d 02}(soupir)...{1f}Pourquoi diable le satellite a envoyé un étrange signal
+d'avertissement ?{0d 00}{1f}"
+11:02,UKUN,{0d 02}Hm... je suis aussi perplexe que toi.{0d 00}{1f}
+11:03,SHION,{0d 02}J'ai eu bizarrement la même intuition.{1f}Ma première réaction a été la même que la tienne.{0d 00}{1f}
+11:04,UKUN,"{0d 02}Ca ne te ressemble pas d'agir par instinct.
+Cela indique que tu dois être fatiguée.{0d 00}{1f}"
+11:05,SHION,{0d 02}Tu as peut-être raison.{0d 00}{1f}
+12:01,UKUN,{0d 02}Tu as réussi ! Tu as fini par l'attraper !{0d 00}{1f}
+12:02,SHION,"{0d 02}L'incroyable hacker ""Snake Charmer"", Lev Vandevorst.{1f}Pourquoi ne met-il pas à profit ses talents ?{0d 00}{1f}"
+12:03,UKUN,"{0d 02}Qui sait. C'est peut-être dans sa nature ou c'est
+sa fa巽on de réussir dans la vie.{1f}On en saura peut-être plus lors des
+contre-interrogatoires.{0d 00}{1f}"
+12:04,SHION,{0d 02}Ou peut-être pas.{0d 00}{1f}
+12:05,UKUN,"{0d 02}Quoi qu'il en soit, l'affaire du Snake Charmer est close
+maintenant.{1f}Nous n'avons plus besoin de nous y attarder.{0d 00}{1f}"
+12:06,SHION,{0d 02}Tout juste.{1f}J'aimerais oublier tout ça.{0d 00}{1f}
+13:01,SHION,"{0d 02}Waouh ! Je n'aurais jamais cru gagner autant d'argent
+en investissant dans Venture Link et Alkimia
+Industries!{0d 00}{1f}"
+13:02,UKUN,{0d 02}Ca en valait la peine.{0d 00}{1f}
+13:03,SHION,"{0d 02}Je vais enregistrer le fichier joint et essayer d'équiper
+{0c 80 40 40}KOS-MOS {0c 80 80 80}tout de suite.{0d 00}{1f}"
+14:01,SHION,"{0d 02}... C'est quoi, ce cirque ?{0d 00}{1f}"
+14:02,UKUN,"{0d 02}Je n'aurais jamais imaginé que ce clone avait une
+petite sœur.{0d 00}{1f}"
+14:03,SHION,"{0d 02}Elle est davantage corrompue maintenant que son frère
+a été capturé.{1f}Je ne peux pas croire qu'elle utiliserait des nanomachines
+mortelles contre nous !{1f}En plus, est-ce que Lev Vandevorst s'est vraiment suicidé ?{1f}Raz aurait-il pu se tromper ?{0d 00}{1f}"
+14:04,UKUN,"{0d 02}Non, ça a l'air bien réel.{1f}Toutes les infos disaient que le Snake Charmer s'était
+suicidé.{0d 00}{1f}"
+14:05,SHION,"{0d 02}Alors, j'imagine que la seule façon de le localiser
+est de résoudre le quizz de Raz !{0d 00}{1f}"
+14:06,UKUN,"{0d 02}C'est le seul moyen puisqu'il n'est pas non plus
+possible de contacter Vector N.S.S....{0d 00}{1f}"
+15:01,SHION,"{0d 02}Les nanomachines mortelles ont été arrêté.
+Il n'y a rien d'autre que nous puissions faire ?{0d 00}{1f}"
+15:02,UKUN,{0d 02}Je me demande comment va réagir Vector...{0d 00}{1f}
+15:03,SHION,"{0d 02}Je ne pense pas que l'entreprise sera en mesure de faire
+quoi que ce soit pour remédier à notre situation.{1f}Et nous inquiéter ne nous mènera nulle part.{0d 00}{1f}"
+15:04,UKUN,"{0d 02}Ouais. Nous devons juste laisser les choses suivre
+leur cours.{0d 00}{1f}"
+16:01,SHION,{0d 02}Qui est FNM ?{1f}Que sous-entends-tu par tout ça n'était qu'une comédie ?{0d 00}{1f}
+16:02,UKUN,"{0d 02}Ne me dis pas que tu veux que je te montre mes talents
+d'acteur...{0d 00}{1f}"
+16:03,SHION,"{0d 02}Hmm, peut-être.{1f}Bref, il est indéniable que ce gars de FNM t'a
+manipulé.{0d 00}{1f}"
+16:04,UKUN,"{0d 02}Malgré tout, le virus était un faux.{1f}Réjouissons-nous que personne n'ait été blessé et
+restons-en là.{1f}Tu ferais mieux de ne pas trop t'impliquer.{0d 00}{1f}"
+16:05,SHION,{0d 02}Tu as raison. N'en parlons plus.{0d 00}{1f}
+17:01,SHION,{0d 02}Il est enfin terminé !{0d 00}{1f}
+17:02,UKUN,"{0d 02}{0c 80 40 40}F・SCYTHE{0c 80 80 80}. {0c 80 80 80}Sauvegarde le fichier et équipe
+{0c 80 40 40}KOS-MOS{0c 80 80 80}!{1f}Oh, c'est vrai. Tu dois répondre à Boris et
+aller dire bonjour à KOS-MOS.{0d 00}{1f}"
+17:03,SHION,{0d 02}Oui.{1f}Je n'oublierai pas de m'en occuper.{0d 00}{1f}
+18:02,UKUN,{0d 02}... On dirait que tu as découvert qui je suis vraiment.{0d 00}{1f}
+18:03,SHION,"{0d 02}Ouais. Savoir que FNM est une I.A. améliorée m'a aidé à
+confirmer que tu es toujours en vie.{1f}Tu devrais lui faire confiance.{0d 00}{1f}"
+18:04,UKUN,"{0d 02}Tu as raison. Mais c'est quand même une histoire
+extraordinaire.{0d 00}{1f}"
+18:05,SHION,"{0d 02}Les frère et sœur Snake Charmer,
+les ouvrages secrets d'antan, la Panspermie...
+ou le FNM, tous disaient être ""le meilleur choix""{1f}pour l'avenir de l'I.A..{0d 00}{1f}"
+18:06,UKUN,"{0d 02}J'adhère aux opinions de FNM. Et toi, Shion ?{0d 00}{1f}"
+18:07,SHION,"{0d 02}Je suis partagée, mais sa vision à long terme
+peut être bonne.{0d 00}{1f}"
+18:08,UKUN,"{0d 02}Pour les I.A. améliorées comme nous, il est nécessaire
+d'assurer le bonheur des générations futures.{0d 00}{1f}"
+18:09,SHION,"{0d 02}Je prie pour que le prix à payer pour ce
+""bonheur"" ne soit pas vain.{0d 00}{1f}"

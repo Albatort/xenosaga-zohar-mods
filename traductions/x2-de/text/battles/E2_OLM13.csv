@@ -1,0 +1,15 @@
+id,context,original,text
+E2_OLM13:0,bat.namePut,$zoom13;Medeia (Pierce/L Poison),$zoom13;Medeia (Schuss/L Gift)
+E2_OLM13:1,bat.namePut,$zoom13;Ismene (Beam),$zoom13;Ismene (Strahl)
+E2_OLM13:2,bat.namePut,$zoom13;Antigone (Beam),$zoom13;Antigone (Strahl)
+E2_OLM13:4,bat.msgPut,$col7AF9FB;$zoom15;Anti-attribute voltage increases!,$col7AF9FB;$zoom15;Antiattributspannung steigt!
+E2_OLM13:5,bat.msgPut,$col7AF9FB;$zoom15;Anti-attribute voltage at maximum!,$col7AF9FB;$zoom15;Antiattributspannung ist maximal!
+E2_OLM13:6,bat.namePut,$zoom13;Clytemnestra (Pierce/Fire/L Slow),$zoom13;Clytemnestra (Schuss/Feuer/L Langsam)
+E2_OLM13:7,bat.namePut,$zoom13;Elektra (Ice),$zoom13;Elektra (Eis)
+E2_OLM13:8,bat.namePut,$zoom13;Muscle Break (L Heavy),$zoom13;Muskelbruch (L Schwer)
+E2_OLM13:9,bat.namePut,$zoom13;Break Spirit (L Ether PD),$zoom13;Geistbrechen (L Äther PR)
+E2_OLM13:10,bat.namePut,$zoom13;Double Tap (Pierce),$zoom13;Doppelloch (Schuss)
+E2_OLM13:11,bat.namePut,$zoom13;Full Magazine Shot (Pierce),$zoom13;Voller Magazinschuss (Schuss)
+E2_OLM13:13,bat.namePut,$zoom13;Retreat (Fire),$zoom13;Rückzug (Feuer)
+E2_OLM13:15,bat.namePut,$zoom13;Chain Gun (Pierce),$zoom13;Kettenpistole (Schuss)
+E2_OLM13:16,bat.namePut,$zoom13;Energy Bomb (Thunder),$zoom13;Energiebombe (Donner)

@@ -1,0 +1,17 @@
+id,context,original,text
+ST0831:56,speaker's name,/[label(Captain)],/[label(Capitaine)]
+ST0831:69,Captain,"Two enemy entities. An enhanced cyborg and a child-model Realian.
+","Deux ennemis. Un cyborg amélioré et un Realian enfant.
+"
+ST0831:63,Captain,Our mission is to prevent them from getting past this point. Aggressive measures are prohibited. Attacking the Realian is strictly prohibited.,Notre devoir est de les empêcher de passer par cet accès. Les mesures agressives sont prohibés. Attaquer le Realian est strictement interdit.
+ST0831:66,Ziggy,These guys are certainly not idiots. Their response time is quick.,Ils ne sont certainement pas idiots. Ils se sont vite mobilisés.
+ST0831:67,Ziggy,They also change their routes. Looks like I really have my work cut out for me this time.,Ils ont aussi changé leur trajectoire. J'ai vraiment du pain sur la planche cette fois.
+ST0831:68,Ziggy,"Those guys aren't very accommodating. They show no signs of moving.
+","Ces gars ne sont pas vraiment accueillant. Ils ne bougeront pas.
+"
+ST0831:65,MOMO,There is an A.G.W.S. and an infantry unit beyond the bridge. It is completely blocked off.,Il y a un A.G.W.S. et une unité d'infanterie de l'autre côté du pont. C'est complètement bloqué.
+ST0831:64,MOMO,Perhaps we should look for an alternate route.,Nous devrions peut-être trouver un autre passage.
+ST0831:62,MOMO,"As I thought, we can't get through this way. I really think we need to go through another route...","Comme je le pensais, nous ne pourrons pas passer par là. Je pense vraiment que nous devrions trouver un autre passage..."
+ST0831:70,ST0831.yesno,"Yes
+No","Oui
+Non"

@@ -1,0 +1,6 @@
+id,context,original,text
+3740:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3740:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3740:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3740:124,"talk.Msg, talk window",Move?<f>,Utiliser l'ascenseur ?<f>
+3740:128,"talk.Msg, talk window",It seems to be an elevator.,On dirait un ascenseur.

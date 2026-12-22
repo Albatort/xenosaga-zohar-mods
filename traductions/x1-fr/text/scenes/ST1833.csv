@@ -1,0 +1,25 @@
+id,context,original,text
+ST1833$Mapunits:12,ST1833$Mapunits.Evt,Isolation Area,Zone de Confinement
+ST1833:85,ST1833.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1833:70,ST1833.<init>,Cancelled destination input.,Annulation de la destination.
+ST1833:82,ST1833.<init>,"Oh, Little Master.
+","Oh, Petit Maître.
+"
+ST1833:81,ST1833.<init>,"Nothing out of the ordinary so far, Sir!","Il n'y a rien eu qui sort de l'ordinaire jusque ici, Monsieur !"
+ST1833:69,ST1833.<init>,Beyond that door is a storage warehouse for important secrets.,Derrière cette porte se trouve un entrepôt secret.
+ST1833:91,ST1833.<init>,You cannot pass through this area without permission from either Master Gaignun or Little Master.,Vous ne pourrez passer sans la permission de Maître Gaignun ou de Petit Maître.
+ST1833:79,ST1833.<init>,"Little Master, what in the world is inside?","Petit Maître, qu'y a-t-il à l'intérieur ?"
+ST1833:89,ST1833.<init>,"The truth is, it bothers me so much, it's hard to concentrate on my guard duties.",La vérité c'est que ça me travaille beaucoup et j'ai du mal à me concentrer sur mon tour de garde.
+ST1833:90,ST1833.<init>,"You are a V.I.P., correct? Please go right ahead.","Vous êtes un V.I.P, pas vrai ? Je vous en prie, vous pouvez avancer."
+ST1833:65,ST1833.<init>,'Isolation Area Station','Station de la Zone de Confinement'
+ST1833:72,ST1833.KickEvent,"Dock
+Residential Area
+Bridge
+Hangar
+Park
+Cancel","Quai
+Zone Résidentielle
+Pont
+Hangar
+Parc
+Annuler"

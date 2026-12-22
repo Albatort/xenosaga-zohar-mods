@@ -1,0 +1,26 @@
+id,context,original,text
+9060:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9060:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9060:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9060:113,Abel,"[Abel]This form is what you have defined me as.\nIf you call this form Abel, then I am Abel.<f>","[Abel]Tu m'as défini comme étant cette\nforme. Si tu appelles cette forme\nAbel, alors je suis Abel.<f>"
+9060:115,Shion,"[Shion]You're U-DO, aren't you?<f>","[Shion]Vous êtes U-DO, n'est-ce pas ?<f>"
+9060:117,Abel,[Abel]I am just one of the ways that U-DO is perceived.<f>,[Abel]Je ne suis qu'une des façons dont\nU-DO est perçu.<f>
+9060:119,Abel,[Abel]U-DO wants to know.<f>,[Abel]U-DO veut savoir.<f>
+9060:121,Shion,[Shion]Know what?<f>,[Shion]Savoir quoi ?<f>
+9060:123,Abel,[Abel]About the wills that desire a dissipating world.<f>,[Abel]Connaître les âmes qui désirent\nfaire disparaître ce monde.<f>
+9060:125,Abel,[Abel]Everything about you. Everything about this world.<f>,[Abel]Connaître tout sur toi. Tout à\npropos de ce monde.<f>
+9060:127,Shion,[Shion]I don't know any of that.<f>,[Shion]Je ne sais rien de tout ça.<f>
+9060:129,Abel,"[Abel]Shion, are you feeling pain right now?<f>","[Abel]Shion, ressens-tu de la douleur ?<f>"
+9060:131,Abel,[Abel]Is pain a method to recognize yourself?\nWhy do you all seek pain?<f>,[Abel]La douleur est-elle une méthode\npour s'identifier ? Pourquoi\ncherchez-vous tous la douleur ?<f>
+9060:133,Shion,"[Shion]I don't know. I don't know,\neither.<f>",[Shion]Je ne sais pas. Je l'ignore\naussi.<f>
+9060:135,Abel,"[Abel]You don't know. I don't know, as well.<f>",[Abel]Tu ne sais pas. Et moi non plus.<f>
+9060:137,Abel,"[Abel]No matter how much you hurt yourselves,\nno matter how much you hurt others,<f>","[Abel]Peu importe à quel point vous\nvous blessez, peu importe à quel\npoint vous blessez les autres,<f>"
+9060:139,Abel,"[Abel]it won't make you feel better so, why?<f>",[Abel]ça ne vous fera pas vous sentir\nmieux. Alors pourquoi ?<f>
+9060:141,Abel,"[Abel]Shion, why do you exist in this world? What does\nyour heart try to see in the abyss of despair?<f>","[Abel]Shion, pourquoi existes-tu dans ce\nmonde ? Qu'est-ce que ton cœur essaie\nde voir dans l'abîme du désespoir ?<f>"
+9060:143,Abel,[Abel]Where is the real you?<f>,[Abel]Où est la vraie toi ?<f>
+9060:145,Shion,[Shion]The real me? I'm right here.<f>,[Shion]La vraie moi ? Je suis là.<f>
+9060:147,Shion,[Shion]I don't understand. Where am I?<f>,[Shion]Je ne comprends pas. Où suis-je ?<f>
+9060:149,Abel,[Abel]I want to know. What am I? Who will define me?<f>,[Abel]Je veux savoir. Qu'est-ce que\nje suis ? Qui me définira ?<f>
+9060:151,Abel,[Abel]That's right. I'm alone. Only that song heals me.<f>,[Abel]C'est exact. Je suis seul. Seule\ncette chanson m'apaise.<f>
+9060:153,Shion,"[Shion]That's right, he is the only one\nwho heals me.<f>","[Shion]C'est vrai, c'est le seul qui\nm'apaise.<f>"
+9060:155,Shion,[Shion]What I want is--<f>,"[Shion]Ce que je veux, c'est...<f>"

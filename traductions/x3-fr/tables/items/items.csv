@@ -1,0 +1,60 @@
+id,description,name
+1,Redonne une petite\nquantit{e9} de PV.,Medkit P
+2,Redonne une quantit{e9}\nmoyenne de PV.,Medkit M
+3,Redonne tous les PV.,Medkit G
+4,Redonne tous les PV\npour tous les personnages.,Medkit DX
+5,Redonne une petite\nquantit{e9} de PE.,Pack {e9}ther P
+6,Redonne une quantit{e9}\nmoyenne de PE.,Pack {e9}ther M
+7,Redonne tous les PE.,Pack {e9}ther G
+8,Redonne une quantit{e9}\nmoyenne de PV et de PE.,R{e9}novateur M
+9,Redonne tous les PV et\nles PE.,R{e9}novateur G
+10,Redonne tous les PV et\nles PE pour tous les\npersonnages.,R{e9}novateur DX
+11,Ressuscite et redonne\nune quantit{e9} moyenne\nde PV.,R{e9}animateur M
+12,Ressuscite et redonne\ntous les PV.,R{e9}animateur G
+13,D{e9}sactive un effet bonus de\nl'ennemi.,Annulateur
+14,Gu{e9}rit un alli{e9} d'un effet\nexcept{e9} la cristallisation.,Purificateur
+15,Ressuscite et redonne\ntous les PV et les PE.,Seven Moons
+16,Ressuscite et redonne\ntous les PV et les PE.,Seven Sisters
+17,Gu{e9}rit un personnage\nempoisonn{e9}.,Antidote
+18,Gu{e9}rit un personnage\nd'une incapacit{e9}.,Dissolvant
+19,Gu{e9}rit la cristallisation.,Anti-cristal
+20,Rend 5% de R{c9}SIST G.,Vaccin G
+21,Redonne une quantit{e9}\nmoyenne de PV.\n(pour les E.S.),Nanor{e9}paration M
+22,Redonne tous les PV.\n(pour les E.S.),Nanor{e9}paration DX
+23,Redonne une quantit{e9}\nmoyenne de PV pour tous\nles E.S..,Demi-r{e9}paration
+24,Redonne tous les PV pour\ntous les E.S..,R{e9}paration totale
+25,R{e9}g{e9}n{e8}re une capacit{e9}\nr{e9}duite d'un alli{e9} et\nMine F (E.S.).,R{e9}paration alt{e9}rations
+26,Analyse un ennemi.,Analyseur
+27,Augmente PV max\nde 25.,PV Upgrade
+28,Augmente PE max\nde 5.,PE Upgrade
+29,Augmente FOR de 2.,FOR Upgrade
+30,Augmente VIT de 2.,Am{e9}lior. VIT
+31,Augmente EATQ de 2.,EATQ Upgrade
+32,Augmente EDEF de 2.,Am{e9}lior. EDEF
+33,Augmente EVA de 2.,Am{e9}lior. EVA
+34,Augmente DEX de 2.,Am{e9}lior. DEX
+35,Augmente AGI de 2.,Am{e9}lior. AGI
+36,Augmente CHAN de 2.,CHAN Upgrade
+37,Augmente les PC de 10.,Am{e9}lior. comp. A
+38,Augmente les PC de 50.,Am{e9}lior. comp. B
+39,Augmente les PC de 100.,Am{e9}lior. comp. C
+40,Augmente les PC de 500.,Am{e9}lior. comp. D
+41,Redonne une petite\nquantit{e9} de PV.,Glace au citron
+42,Redonne une quantit{e9}\nmoyenne de PV.,Glace aux baies
+43,Redonne tous les PV.,Glace au melon
+44,Redonne tous les PV.,Glace DX
+45,Objet {e0} vendre,Plaque d'identit{e9}
+46,Objet {e0} vendre,Insigne de grade
+47,Objet {e0} vendre,Pilier de sel
+48,Objet {e0} vendre,Fragment blanc
+49,Objet {e0} vendre,Cristal de rancune
+50,Objet {e0} vendre,Canne s{e9}phirotique
+51,Objet {e0} vendre,Morceaux de m{e9}tal
+52,Objet {e0} vendre,Circuit de r{e9}cup.
+53,Objet {e0} vendre,Coeur d'{e9}ther
+54,Objet {e0} vendre,{8c}uf de cornaline
+55,0,PVUP100
+56,Immobilise un ennemi\ndans la zone d'effet.,Pi{e8}ge
+57,"Ouvre quatre groupes de\ncomp{e9}tences EX niveau 1\n(A, B, C, et D).",Cl{e9} comp. EX I
+58,"Ouvre quatre groupes de\ncomp{e9}tences EX niveau 2\n(E, F, G, et H).",Cl{e9} comp. EX II
+59,"Ouvre quatre groupes de\ncomp{e9}tences EX niveau 3\n(I, J, K, et L).",Cl{e9} comp. EX III

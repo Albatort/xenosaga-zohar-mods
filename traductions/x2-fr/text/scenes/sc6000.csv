@@ -1,0 +1,5 @@
+id,context,original,text
+sc6000:5,talk.msgDtl,Use the elevator?,Utiliser l'ascenseur ?
+sc6000:6,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc6000:8,talk.smsg,Forbidden Device initialization complete. Dive out and return to Second Miltia?,Initialisation de la machine interdite terminée. Plonger pour retourner sur Seconde Miltia ?
+sc6000:9,talk.smsg,Canceling dive-out.,Annulation de la plongée virtuelle

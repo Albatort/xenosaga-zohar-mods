@@ -1,0 +1,18 @@
+id,context,original,text
+8685:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8685:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8685:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8685:113,Suou,"[Suou]Now, hurry. This place will turn\ninto a battlefield soon.<f>",[Suou]Allez vite. Ca va bientôt être\nla guerre ici.<f>
+8685:115,Suou,[Suou]Huh?!<f>,[Suou]Hein ?<f>
+8685:117,Pellegri,"[Pellegri]Supervisor Uzuki, do you realize what\nyou're doing?<f>","[Pellegri]Superviseur Uzuki, réalisez-vous\nce que vous êtes en train de\nfaire ?<f>"
+8685:119,Suou,[Suou]Pellegri!<f>,[Suou]Pellegri !<f>
+8685:121,Pellegri,[Pellegri]We still haven't gotten the\ninformation we need from that\nwoman.<f>,[Pellegri]Nous n'avons pas encore soutiré\nles informations que nous voulions\nde cette femme.<f>
+8685:123,Suou,[Suou]Stop it. We have all we need.<f>,[Suou]Arrêtez. Nous avons tout ce dont\nnous avons besoin.<f>
+8685:125,Suou,[Suou]We won't get anything else out of her.<f>,[Suou]Nous n'apprendrons rien de plus\nd'elle.<f>
+8685:127,Pellegri,[Pellegri]That's for us to decide. Or do\nyou intend to betray us again?<f>,[Pellegri]C'est à nous d'en décider. Ou\navez-vous l'intention de nous\ntrahir encore une fois ?<f>
+8685:129,Suou,[Suou]Again? I haven't done any--<f>,[Suou]Encore une fois ?\nJe n'ai jamais...<f>
+8685:131,Pellegri,[Pellegri]Are you going to play ignorant?<f>,[Pellegri]Ne faites pas l'innocent.<f>
+8685:133,Pellegri,[Pellegri]We know you're leaking information\nto the Federation.<f>,[Pellegri]Nous savons que vous divulguez\ndes informations à la Fédération.<f>
+8685:137,Shion,[Shion]Leaking information?<f>,[Shion]Vous êtes une taupe ?<f>
+8685:139,Pellegri,"[Pellegri]Now that the project has gone into\noperation, you no longer have any\nvalue.<f>","[Pellegri]Maintenant que le projet est\nopérationnel, vous n'avez plus\naucune valeur.<f>"
+8685:141,Pellegri,[Pellegri]I'll dispose of you along with her.<f>,[Pellegri]Je vais me débarrasser de vous\ndeux.<f>

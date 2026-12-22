@@ -1,0 +1,26 @@
+id,context,original,text
+ST1820$Mapunits:15,ST1820$Mapunits.Evt1,Bridge,Pont
+ST1820:90,ST1820.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1820:74,ST1820.<init>,Cancelled destination input.,Annulation de la destination.
+ST1820:78,ST1820.<init>,Go to the bridge?,Aller sur le pont ?
+ST1820:71,ST1820.<init>,A girl with pink hair?,Une fille aux cheveux roses ?
+ST1820:86,ST1820.<init>,I saw her board the train heading for the Park!,Je l'ai vu monter dans le train pour aller au Parc !
+ST1820:72,ST1820.<init>,"Anyway, listen to this!",Ecoutez !
+ST1820:87,ST1820.<init>,"I service this information board. But everyone keeps messing with it, so it breaks down!","J'entretien ce panneau d'affichage. Mais tout le monde ne cesse de l'abimer, alors il tombe en panne régulièrement !"
+ST1820:92,ST1820.<init>,"Well, I'm glad that it gets used so much, but still...","Je suis heureux qu'il soit autant utilisé, mais quand même..."
+ST1820:73,ST1820.<init>,"Anyway, this is a big ship, so if you ever get lost, be sure to use it!!","En tout cas, c'est un gros vaisseau, donc si vous vous perdez, utilisez-le !!"
+ST1820:67,ST1820.<init>,'Bridge Station','Station du Pont'
+ST1820:84,ST1820.KickEvent,"Hangar
+Park
+Isolation Area
+Dock
+Residential Area
+Cancel","Hangar
+Parc
+Zone de Confinement
+Quai
+Zone Résidentielle
+Annuler"
+ST1820:93,ST1820.KickEvent,"Yes
+No","Oui
+Non"

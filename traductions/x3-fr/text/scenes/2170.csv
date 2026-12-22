@@ -1,0 +1,23 @@
+id,context,original,text
+2170:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2170:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2170:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2170:127,"talk.Msg, talk window",Move?<f>,Utiliser l'ascenseur ?<f>
+2170:128,"talk.Msg, talk window",Open communications to Jr.?<f>,Contacter Jr. ?<f>
+2170:129,"talk.Msg, talk window",Open communications to Shion?<f>,Contacter Shion ?<f>
+2170:130,"talk.Msg, talk window",Unable to open communications.,Communication impossible.
+2170:131,"talk.Msg, talk window",Place a hand on the pedestal?<f>,Poser une main sur le piédestal ?<f>
+2170:132,"talk.Msg, talk window",No response.,Pas de réponse.
+2170:133,Jr.,[Jr.]Where'd the others go?,[Jr.]Où sont passés les autres ?
+2170:134,Jr.,[Jr.]Shion! Shion! Can you\nhear me?!<f>,[Jr.]Shion ! Shion ! Tu m'entends ?<f>
+2170:135,Jr.,[Jr.]Dammit! It's no good. The transmission\nisn't going through.,[Jr.]Merde ! Ca ne sert à rien. Les communications\nne passent pas.
+2170:136,Jr.,[Jr.]What's that?<f>,[Jr.]Qu'est-ce que c'est ?<f>
+2170:137,Jr.,[Jr.]It looks like our transmissions will get\nthrough if we're near this crystal.,[Jr.]On dirait que les communications passent\nsi on est près de ce cristal.
+2170:138,Jr.,[Jr.]Hey!! Shion!,[Jr.]Hé !! Shion !
+2170:139,Shion,[Shion]It doesn't look like the door is going to open.,[Shion]On dirait bien que la porte ne s'ouvrira plus.
+2170:140,Shion,[Shion]What's that? A weak transmission\npulse is coming from over there.,[Shion]Qu'est-ce que c'est ? Un faible signal de\ncommunication provient de ce truc.
+2170:141,Jr.,[Jr.]Shion!!,[Jr.]Shion !!
+2170:142,Shion,[Shion]Jr.?!,[Shion]Jr. ?
+2170:143,Jr.,[Jr.]Okay. Let's use this crystal to\nstay in periodic contact while\nwe look for an exit.,[Jr.]Ok. Utilisons ce cristal pour\nrester en contact le temps de\nchercher une sortie.
+2170:144,Shion,[Shion]Gotcha.,[Shion]Pigé.
+2170:145,Shion,"[Shion]Who in the world put this\nhere, and why?","[Shion]Qui a bien pu mettre ça ici,\net pourquoi ?"

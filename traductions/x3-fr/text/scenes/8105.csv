@@ -1,0 +1,12 @@
+id,context,original,text
+8105:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8105:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8105:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8105:113,Shion,[Shion]Where am I?<f>,[Shion]Où suis-je ?<f>
+8105:117,Shion,[Shion]These are U-DO's waves?<f>,[Shion]Des ondes d'U-DO ?<f>
+8105:120,"talk.EvtMsg, event message",[]Shion?<f>,[]Shion ?<f>
+8105:122,Shion,[Shion]What? Is it calling me?<f>,[Shion]Quoi ?\nEst-ce qu'il m'appelle ?<f>
+8105:124,Shion,[Shion]Where are you?\nWho's calling me?<f>,[Shion]Où êtes-vous ?\nQui m'appelle ?<f>
+8105:126,"talk.EvtMsg, event message","[]Shion, a word to define an individual.\nAre you Shion?<f>","[]Shion, un mot pour définir un individu.\nEs-tu Shion ?<f>"
+8105:128,Shion,[Shion]That's right. I'm Shion. <f>,[Shion]C'est exact. Je suis Shion. <f>
+8105:130,Shion,[Shion]Who are you?<f>,[Shion]Qui êtes-vous ?<f>

@@ -1,0 +1,10 @@
+id,context,original,text
+2730:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2730:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2730:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2730:112,Crow,[Crow]<l3>Ouch.<w15> \nWho was that girl\nin the orange dress?<w45>,[Crow]<l3>Aïe.<w15> \nC'était qui cette fille\nen robe orange ?<w45>
+2730:113,Crow,[Crow]<l2>She just appeared and attacked\nus. And then she left!<w45>,[Crow]<l2>Elle est apparue d'un coup et nous a\nattaqués. Puis elle est repartie !<w45>
+2730:114,Crow,[Crow]<l3>That <kblue auto-tech> that was\nwith her went on inside\nfollowing her.<w45>,"[Crow]<l2>Cet <kauto-tech bleu>qui était avec\nelle, l'a suivie à l'intérieur.<w45>"
+2730:115,"extalk.KeyWait, keyword of a <k...> tag",blue auto-tech,auto-tech bleu
+2730:116,Crow,[Crow]<l2>Hehehe.<w15> I did do some\ndamage to it.<w45>,[Crow]<l2>Hé hé hé.<w15> Je l'ai\nun petit peu amoché.<w45>
+2730:117,Crow,[Crow]<l2>I'm sure that left arm won't be much\nuse if you hit it a bit more.,[Crow]<l3>Je suis sûr que son bras gauche ne\nfera pas long feu si on le touche\nencore un peu.

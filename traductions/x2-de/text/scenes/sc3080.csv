@@ -1,0 +1,10 @@
+id,context,original,text
+sc3080:4,【Restricted Area - Facility Guide】,"[【Restricted Area - Facility Guide】]<Loading Area>\nElevator Hall, Dock (current position), Warehouse, Conveyor Belt Room, Storage Area\n<Research Block>\nWater Tank, Wind Tunnel Lab, AA Rank Private Dock\n★The passageway to the Research Block is in the Storage Area.","[【Sperrgebiet - Anlagenführer】]<Ladebereich>\nFahrstuhlhalle, Dock (derzeitige Position), Lager, Fließbandraum, Lagerbereich\n<Forschungsblock>\nWassertank, Windtunnel-Labor, Privatdock des Ranges AA\n★Der Durchgang zum Forschungsblock befindet sich im Lagerbereich."
+sc3080:5,talk.msgDtl,Use the elevator?,Den Fahrstuhl benutzen?
+sc3080:6,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc3080:7,talk.msgDtl,Push the button?,Den Knopf drücken?
+sc3080:8,talk.msgDtl,Activate the elevator?,Den Fahrstuhl aktivieren?
+sc3080:9,Allen,"[Allen]I wonder what that button does. Chief, we probably shouldn't touch it.","[Allen]Chief, ich frage mich, wofür dieser Knopf da ist. Vielleicht sollten wir ihn lieber nicht anfassen."
+sc3080:10,talk.menuAddItem,"Oh, be quiet! (Push it!)\nYou may be right. (Don't push it.)","Ach, halt doch den Mund! (Ihn drücken!)\nDa könntest du Recht haben. (Ihn nicht drücken.)"
+sc3080:13,Allen,"[Allen]Oh, ah! No!!","[Allen]Oh, ah! Nein!!"
+sc3080:14,Allen,[Allen]Ahhh! I told you not to!,[Allen]Ahhh! Ich hab's doch gesagt!

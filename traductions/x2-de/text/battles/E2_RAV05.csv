@@ -1,0 +1,22 @@
+id,context,original,text
+E2_RAV05:0,bat.namePut,$zoom13;Maximilian G4 (Pierce),$zoom13;Maximilian G4 (Schuss)
+E2_RAV05:1,bat.namePut,$zoom13;Grenade (Fire),$zoom13;Granate (Feuer)
+E2_RAV05:2,bat.namePut,$zoom13;Hyams P88R (Pierce),$zoom13;Hyams P88R (Schuss)
+E2_RAV05:3,bat.namePut,$zoom13;Flash Grenade (L Blind),$zoom13;Blitzgranate (L Blend)
+E2_RAV05:4,bat.namePut,$zoom13;Double Tap (Pierce),$zoom13;Doppelloch (Schuss)
+E2_RAV05:5,bat.namePut,$zoom13;Full Magazine Shot (Pierce),$zoom13;Voller Magazinschuss (Schuss)
+E2_RAV05:7,bat.namePut,$zoom13;Retreat (Fire),$zoom13;Rückzug (Feuer)
+E2_RAV05:9,bat.namePut,$zoom13;Cover Shot (Pierce),$zoom13;Deckschuss (Schuss)
+E2_RAV05:10,bat.namePut,$zoom13;Quick Shot (Pierce),$zoom13;Schnellschuss (Schuss)
+E2_RAV05:11,bat.namePut,$zoom13;Adjust Reticle,$zoom13;Fadenkreuz anpassen.
+E2_RAV05:12,bat.msgPut,$col7AF9FB;$zoom15;Adjusting gun aim and strength.,$col7AF9FB;$zoom15;Waffentreffsicherheit und -stärke anpassen.
+E2_RAV05:13,bat.namePut,$zoom13;Sniper (Pierce/H Bind),$zoom13;Scharfschütze (Schuss/H Binden)
+E2_RAV05:14,bat.namePut,$zoom13;Weak Point - Visibility (Slash/Thunder/L Blind),$zoom13;Schwachpunkt - Sicht (Hieb/Donner/L Blend)
+E2_RAV05:15,bat.namePut,$zoom13;Weak Point - Immobile (Pierce/Thunder),$zoom13;Schwachpunkt - Unbeweglich (Schuss/Donner)
+E2_RAV05:16,bat.namePut,$zoom13;Jackal (Pierce/Thunder),$zoom13;Schakal (Schuss/Donner)
+E2_RAV05:17,bat.namePut,$zoom13;Point Blank Rapid-Fire (Strike/Pierce),$zoom13;Schneller Nahangriff (Schlag/Schuss)
+E2_RAV05:18,bat.namePut,$zoom13;Full Auto (Pierce),$zoom13;Vollautomatik (Schuss)
+E2_RAV05:19,bat.namePut,$zoom13;Auto Missile (Strike/Fire),$zoom13;Zielsuchrakete (Schlag/Feuer)
+E2_RAV05:20,bat.msgPut,$zoom15;$col7AF9FB;Increased laser output.,$zoom15;$col7AF9FB;Erhöhter Laserausstoß
+E2_RAV05:21,bat.namePut,$zoom13;Penetrating Laser (Beam),$zoom13;Durchdringender Laser (Strahl)
+E2_RAV05:22,bat.namePut,$zoom13;Head Hunt (Strike/Beam),$zoom13;Kopfjagd (Schlag/Strahl)

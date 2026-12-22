@@ -1,0 +1,17 @@
+id,description,name
+0,L'ic{f4}ne dispara{ee}t et l'unit{e9} ne peut pas agir au prochain tour.,Rupture
+1,Devient la cible de tous les ennemis.,Provocation
+2,Inflige 20% des PV maximum {e0} chaque tour.,Poison
+3,R{e9}duit l'attaque physique {e0} 25% de sa valeur initiale.,R{e9}duction Force
+4,R{e9}duit l'attaque {e9}ther {e0} 25% de sa valeur initiale.,R{e9}duction {c9}ther
+5,R{e9}duit la d{e9}fense physique {e0} 25% de sa valeur initiale.,R{e9}duction D{e9}f P
+6,R{e9}duit la d{e9}fense {e9}ther {e0} 25% de sa valeur initiale.,R{e9}duction D{e9}f E
+7,R{e9}duit la pr{e9}cision et l'esquive {e0} 50% de leur valeur initiale.,R{e9}duction {c9}quilibre
+8,R{e9}duit la vitesse {e0} 50% de sa valeur initiale.,Lenteur
+9,Impossible d'utiliser les techniques.,Sceau Tech
+10,Impossible d'utiliser les {e9}thers.,Sceau {c9}ther
+11,Impossible d'utiliser le turbo.,Sceau Turbo
+12,Alt{e9}ration al{e9}atoire {e0} chaque tour. Le corps se cristallise et se brise au dixi{e8}me tour (il dispara{ee}t).,Cristallisation
+13,Toutes les baisses d'{e9}tat sur les ennemis de type M et G.,Hilbert
+14,Bombe qui explose au bout de 4 tours. D{e9}g{e2}ts {e9}gaux {e0} 80% des PV maximum.,Mine F
+15,Renvoie les d{e9}g{e2}ts subis {e0} l'attaquant.,Renvoi des d{e9}g{e2}ts

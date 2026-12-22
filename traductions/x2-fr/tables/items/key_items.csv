@@ -1,0 +1,108 @@
+id,name,description
+1,Décodeur 01,Décodeur pour déverrouiller l'adresse fragmentaire No. 1.
+2,Décodeur 02,Décodeur pour déverrouiller l'adresse fragmentaire No. 2.
+3,Décodeur 03,Décodeur pour déverrouiller l'adresse fragmentaire No. 3.
+4,Décodeur 04,Décodeur pour déverrouiller l'adresse fragmentaire No. 4.
+5,Décodeur 05,Décodeur pour déverrouiller l'adresse fragmentaire No. 5.
+6,Décodeur 06,Décodeur pour déverrouiller l'adresse fragmentaire No. 6.
+7,Décodeur 07,Décodeur pour déverrouiller l'adresse fragmentaire No. 7.
+8,Décodeur 08,Décodeur pour déverrouiller l'adresse fragmentaire No. 8.
+9,Décodeur 09,Décodeur pour déverrouiller l'adresse fragmentaire No. 9.
+10,Décodeur 10,Décodeur pour déverrouiller l'adresse fragmentaire No. 10.
+11,Décodeur 11,Décodeur pour déverrouiller l'adresse fragmentaire No. 11.
+12,Décodeur 12,Décodeur pour déverrouiller l'adresse fragmentaire No. 12.
+13,Décodeur 13,Décodeur pour déverrouiller l'adresse fragmentaire No. 13.
+14,Décodeur 14,Décodeur pour déverrouiller l'adresse fragmentaire No. 14.
+15,Décodeur 15,Décodeur pour déverrouiller l'adresse fragmentaire No. 15.
+16,Décodeur 16,Décodeur pour déverrouiller l'adresse fragmentaire No. 16.
+17,Décodeur 17,Décodeur pour déverrouiller l'adresse fragmentaire No. 17.
+18,Décodeur 18,Décodeur pour déverrouiller l'adresse fragmentaire No. 18.
+19,Lettre d'amour,Lettre d'amour de Jacqueline à Sidney.
+20,Indice n°1 de ZAZA,"Une note laissée par ZAZA,\nle robot de l'Elsa, avec le chiffre 2."
+21,Indice n°2 de ZAZA,"Une note laissée par ZAZA,\nle robot de l'Elsa, avec le chiffre 5."
+22,Indice n°3 de ZAZA,"Une note laissée par ZAZA,\nle robot de l'Elsa, avec le chiffre 8."
+23,Indice n°4 de ZAZA,"Une note laissée par ZAZA,\nle robot de l'Elsa, avec le chiffre 7."
+24,Indice n°5 de ZAZA,"Une note laissée par ZAZA,\nle robot de l'Elsa, avec le chiffre 6."
+25,Indice n°6 de ZAZA,"Une note laissée par ZAZA,\nle robot de l'Elsa, avec le chiffre 4."
+26,Indice n°7 de ZAZA,"Une note laissée par ZAZA,\nle robot de l'Elsa, avec le chiffre 3."
+27,Lettre de Pique,Lettre en forme de Pique qui contient\nun catalogue de vente par correspondance.
+28,Lettre de Coeur,Lettre en forme de Coeur qui contient\ndes documents de travail.
+29,Lettre de Trèfle,Lettre en forme de Trèfle qui semble être\nun message d'une nièce à sa tante.
+30,Lettre de Carreau,Lettre en forme de Carreau qui semble évoquer\nles cycles diurne et nocturne de la Seconde Miltia.
+31,Clé de la centrale,Clé de la centrale de distribution d'énergie de la Seconde \nMiltia.
+32,Chausson de Stella,Chaussons de danse de Stella.
+33,Epingle à cheveux (S),Epingle à cheveux de Stella utilisée\nlors de sa dernière représentation.
+34,Corset de Stella,Costume de scène préféré de Stella.
+35,Clé : réservoir d'eau A,Clé du réservoir d'eau A de la station\nhydraulique de la Seconde Miltia.
+36,Clé : réservoir d'eau B,Clé du réservoir d'eau B de la station\nhydraulique de la Seconde Miltia.
+37,Graine de printemps,Une graine de fleur bleue rayonnante.
+38,Graine d'été,Une graine d'une magnifique fleur.
+39,Graine d'automne,La graine d'une fleur inconnue.
+40,Graine d'hiver,Une graine de fleur à l'aura suspecte.
+41,Batterie,Une batterie rechargeable fabriquée par les Industries Vector.
+42,Séquenceur A,Clé pour débloquer le mécanisme interdit vert.
+43,Séquenceur B,Clé pour débloquer le mécanisme interdit jaune.
+44,Séquenceur C,Clé pour débloquer le mécanisme interdit rouge.
+45,Séquenceur D,Clé pour débloquer le mécanisme interdit final.
+46,Alliance,Un anneau empreint de l'amour de Mickey pour Mallory.
+47,Bague de fiançailles,Un anneau égaré par quelqu'un.
+48,Hyperfertilisant,Fertilisant naturel de la Seconde Miltia qui\naccélère la croissance des plantes.
+49,Clé du coffre,Clé du coffre de l'auberge Our Treasure avec\nle numéro 0813 marqué dessus. 
+50,Boîte secrète,Une boîte remplie de recettes pour souris\nsur le dessus de laquelle est écrit 'Dominic'
+51,Recette du curry,Recette suprême du curry de Chop.
+52,Ours en peluche,Un ours en peluche que le père de Maple\nlui a offert pour son anniversaire.
+53,Médaillon souvenir,Médaillon avec une photo de Kate et Rod.
+54,Boîte à musique,Une vieille boîte à musique jouant\nune mélodie pleine de nostalgie.
+55,Savoir recevoir,Un document antique en papier\ncontenant un programme de divertissement.
+56,Règles de la haute soc.,Un document antique en papier\ncontenant les règles de la bienséance de la haute société.
+57,"Unif. soubrette, bleu",Un charmant uniforme de soubrette de couleur bleue.
+58,"Unif. soubrette, rose",Un scandaleux uniforme de soubrette de couleur rose bonbon.
+59,"Unif. soubrette, noir",Un séduisant uniforme de soubrette de couleur noire.
+60,"Unif. soubrette, océan",Un uniforme de soubrette de couleur bleu océan.
+61,Plan de statue,Plan de la statue de pierre de\nla Fondation que cherchait Janet.
+62,Livre rose,Livre contenant les mémoires de l'adolescence de Roy.
+63,Jeton de partie gratuite,Pour jouer au quiz de la Fondation.
+64,Clé : magasin de jouets,Clé de l'entrepôt de Toy's Universe. Ne peut être utilisée\nqu'une seule fois. Le code est '4949'.
+65,Dessin d'Oeil rouge,Un dessin du poisson géant qui\nravageait les plages de la Fondation.
+66,Partitions d'Iron 4,Partition de la chanson d'Ironman 4 \ncomposée par Margoyles.
+67,Code de déverrouillage,Code pour corriger l'erreur dans la statue de pierre\nde la Fondation. Le numéro 3859 est écrit dessus.
+68,Clé de King,Clé de l'entrepôt secret de King.  \nLe numéro 1857 est écrit dessus.
+69,Tenue vieil homme,Tenue de plongée en biofibres pour éviter de se noyer. \nLe dessin du robot à l'arrière est incroyable !
+70,Lettre de Sidney,"Une lettre pour Jacqueline, assez gênante."
+71,Bras droit de robot,Le bras droit d'un robot géant. \nApporte les deux au professeur pour gagner une comp. Ether.
+72,Bras gauche de robot,Le bras gauche d'un robot géant. \nApporte les deux au professeur pour gagner une comp. Ether.
+73,Jambe droite de robot,La jambe droite d'un robot géant. \nApporte les deux au professeur pour gagner une comp. Ether.
+74,Jambe gauche de robot,La jambe gauche d'un robot géant. \nApporte les deux au professeur pour gagner une comp. Ether.
+75,Tête de robot,La tête d'un robot géant. \nApporte-la au professeur pour gagner une compétence Ether.
+76,Buste de robot,Le buste d'un robot géant. \nApporte-le au professeur pour gagner une compétence Ether.
+77,Clé secrète 1,"Clé ouvrant la comp. de Niv 1 de Catégorie H, Vol psychique."
+78,Clé secrète 2,"Clé ouvrant la compétence de Niv 1 de Catégorie H, \nPercée B10."
+79,Clé secrète 3,"Clé ouvrant la comp. de Niv 1 de Catégorie H, Concentration 1."
+80,Clé secrète 4,"Clé ouvrant la comp. de Niv 1 de Catégorie H, Régénération PE."
+81,Clé secrète 5,"Clé ouvrant la compétence de Niv 2 de Catégorie D, Stock 1."
+82,Clé secrète 6,"Clé ouvrant la compétence de Niv 2 de Catégorie D, \nRare +10."
+83,Clé secrète 7,"Clé ouvrant la comp. de Niv 2 de Catégorie F, \nRayon de recyclage."
+84,Clé secrète 8,"Clé ouvrant la compétence de Niv 2 de Catégorie H, Turbo 1."
+85,Clé secrète 9,"Clé ouvrant la comp. de Niv 2 de Catégorie H, \nPack d'amélioration."
+86,Clé secrète 10,"Clé ouvrant la comp. de Niv 2 de Catégorie H, Paix intérieure."
+87,Clé secrète 11,"Clé ouvrant la comp. de Niv 2 de Catégorie H, Résistance 20."
+88,Clé secrète 12,"Clé ouvrant la compétence de Niv 3 de Catégorie A, Sécurité."
+89,Clé secrète 13,"Clé ouvrant la comp. de Niv 3 de Catégorie A, \nLimite supérieure."
+90,Clé secrète 14,"Clé ouvrant la comp. de Niv 3 de Catégorie C, \nRécupération rapide."
+91,Clé secrète 15,"Clé ouvrant la comp. de Niv 3 de Catégorie C, Dernier sursaut."
+92,Clé secrète 16,"Clé ouvrant la comp. de Niv 3 de Catégorie E, Premier combo."
+93,Clé secrète 17,"Clé ouvrant la compétence de Niv 3 de Catégorie F, \nPercée B15."
+94,Clé secrète 18,"Clé ouvrant la compétence de Niv 3 de Catégorie F, Rare+30."
+95,Clé secrète 19,"Clé ouvrant la comp. de Niv 3 de Catégorie G, \nExplosion d'Ether."
+96,Clé secrète 20,"Clé ouvrant la comp. de Niv 3 de Catégorie H, \nHausse compétence 10."
+97,Clé secrète 21,"Clé ouvrant la comp. de Niv 3 de Catégorie H, \nHausse expérience 10."
+98,Clé secrète 22,"Clé ouvrant la comp. de Niv 3 de Catégorie H, Turbo combo."
+99,Clé secrète 23,"Clé ouvrant la compétence de Niv 3 de Catégorie H, Moitié PE."
+100,Clé secrète 24,"Clé ouvrant la comp. de Niv 4 de Catégorie A, Malédiction."
+101,Clé secrète 25,"Clé ouvrant la comp. de Niv 4 de Catégorie B, Concentration 2."
+102,Clé secrète 26,"Clé ouvrant la compétence de Niv 4 de Catégorie C, \nSurcharge."
+103,Clé secrète 27,"Clé ouvrant la comp. de Niv 4 de Cat. C, \nEffets d'état doublés."
+104,Clé secrète 28,"Clé ouvrant la comp. de Niv 4 de Catégorie H, Meilleur allié"
+105,Clé secrète 29,"Clé ouvrant la comp. de Niv 4 de Cat. H, Hausse comp. 15."
+106,Clé secrète 30,"Clé ouvrant la comp. de Niv 4 de Cat. H, Hausse exp. 15."
+107,Clé secrète 31,"Clé ouvrant la compétence de Niv 4 de Catégorie H, Réaction."

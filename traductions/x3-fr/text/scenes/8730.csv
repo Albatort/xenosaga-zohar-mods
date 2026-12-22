@@ -1,0 +1,14 @@
+id,context,original,text
+8730:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8730:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8730:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8730:114,Shion,[Shion]It's okay. It's okay now.<f>,[Shion]C'est bon. Tout va bien\nmaintenant.<f>
+8730:116,young Shion,[young Shion]Uguh hu hu.<f>,[jeune Shion]Uguh hu hu.<f>
+8730:118,Shion,"[Shion]Wait, where are you going?!<f>","[Shion]Attends, où est-ce que tu vas ?<f>"
+8730:120,young Shion,[young Shion]Mom's in...Daddy and Mom are\nin the hospital.<f>,[jeune Shion]Maman est à... Papa et Maman sont\nà l'hôpital.<f>
+8730:122,young Shion,"[young Shion]Please, save Mom!<f>","[jeune Shion]S'il te plaît, sauve ma maman !<f>"
+8730:124,Shion,[Shion]We will. Let's go save her together.<f>,[Shion]On va s'en occuper. Allons la\nsauver ensemble.<f>
+8730:126,Jr.,[Jr.]Shion?!<f>,[Jr.]Shion ?<f>
+8730:128,Shion,[Shion]We can't leave her alone now like\nthis.<f>,[Shion]On ne peut pas la laisser seule\nmaintenant.<f>
+8730:130,Shion,"[Shion]Besides, no one understands this girl's\nfeelings better than--<f>","[Shion]D'ailleurs, personne ne comprend\nmieux les sentiments de cette\nfille que...<f>"
+8730:132,Shion,"[Shion]No matter what happens, I'll protect\nher.<f>","[Shion]Quoi qu'il arrive, je la\nprotégerai.<f>"

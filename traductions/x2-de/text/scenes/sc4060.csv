@@ -1,0 +1,357 @@
+id,context,original,text
+sc4060:1,Reina,"[Reina]What is it, dear? ♪ Oh, it's Johnny's project? I just need to play rock-paper-scissors, right? Okay!","[Reina]Was gibt es denn? ♪ Oh, es geht um Johnnys Projekt? Ich muss einfach nur Schnick-Schnack-Schnuck spielen, ja? O. K.!"
+sc4060:2,Reina,"[Reina]Ready? One, two, three, go!","[Reina]Bereit? Eins, zwei, drei, los!"
+sc4060:3,talk.menuAddItem,Rock\nScissors\nPaper,Stein\nSchere\nPapier
+sc4060:4,Reina,[Reina]I chose rock! Looks like we tie!,[Reina]Ich habe den Stein! Es steht unentschieden!
+sc4060:5,Reina,[Reina]I chose scissors. Looks like I lose! ♪,[Reina]Ich habe die Schere. Offensichtlich habe ich verloren! ♪
+sc4060:6,Reina,"[Reina]I chose paper. Oh dear, I won!","[Reina]Ich habe Papier. Oje, ich habe gewonnen!"
+sc4060:7,Reina,"[Reina]I chose rock! Oh dear, I won!","[Reina]Ich habe den Stein! Oje, ich habe gewonnen!"
+sc4060:8,Reina,[Reina]I chose scissors. Looks like we tie!,[Reina]Ich habe die Schere. Es steht unentschieden!
+sc4060:9,Reina,[Reina]I chose paper. Looks like I lose! ♪,[Reina]Ich habe Papier. Offensichtlich habe ich verloren! ♪
+sc4060:10,Reina,[Reina]I chose rock! Looks like I lose! ♪,[Reina]Ich habe den Stein!  Offensichtlich habe ich verloren! ♪
+sc4060:11,Reina,"[Reina]I chose scissors. Oh dear, I won!","[Reina]Ich habe die Schere. Oje, ich habe gewonnen!"
+sc4060:12,Reina,[Reina]I chose paper. Looks like we tie!,[Reina]Ich habe Papier. Es steht unentschieden!
+sc4060:13,Reina,[Reina]I won!,[Reina]Ich habe gewonnen!
+sc4060:14,Reina,[Reina]I lost!,[Reina]Ich habe verloren!
+sc4060:15,Reina,[Reina]Looks like we ended in a tie. ♪,[Reina]Das ist ein klares Unentschieden. ♪
+sc4060:16,Reina,[Reina]Looks like Johnny's started another strange project. ♪,[Reina]Offensichtlich hat Johnny ein neues seltsames Projekt begonnen. ♪
+sc4060:17,Reina,"[Reina]Oh, my, it's the Little Master! Say, I heard you like to collect old books.","[Reina]Oh, es ist der Kleine Meister! Sag mal, ich habe gehört, dass du alte Bücher sammelst."
+sc4060:18,Reina,"[Reina]If you really are interested in old books, then how about visiting Kiku on Second Miltia? It seems her hobby is collecting paper books, too.","[Reina]Wenn du dich wirklich für alte Bücher interessierst, dann solltest du mal zu Kiku in Zweit-Miltia gehen. Angeblich sammelt sie ebenfalls Bücher aus Papier."
+sc4060:19,Reina,"[Reina]Kiku might have that ""Rules of High Society"" book that everyone's talking about now. I think you two might get along well!","[Reina]Kiku könnte dieses Buch ""Regeln der High-Society"" haben, vor dem jetzt alle reden. Ich glaube, dass ihr beide euch gut verstehen würdet!"
+sc4060:20,Reina,"[Reina]Have you heard? There's a book called ""Rules of High Society"" that everyone's talking about!","[Reina]Hast du schon gehört? Es gibt ein Buch mit dem Titel ""Regeln der High-Society"", über das jetzt alle reden!"
+sc4060:21,Reina,"[Reina]Although, these days, one doesn't get many opportunities to get a hold of paper books. Those who have them must be pretty obsessed!","[Reina]Obwohl man heutzutage nur noch sehr selten ein Buch aus Papier in die Hände bekommt. Wer eins hat, muss schon sehr verrückt danach sein!"
+sc4060:22,Reina,"[Reina]Would you like to meet Kiku? Then go to Area 40 on Second Miltia! As long as she's in a good mood, I'm sure she'll speak with you. ♪","[Reina]Möchtet ihr Kiku gern kennen lernen? Dann geht zu Area 40 in Zweit-Miltia! Wenn sie gute Laune hat, wird sie sich bestimmt mit euch unterhalten. ♪"
+sc4060:23,Reina,"[Reina]Hmm...Kiku is pretty easily flattered, so if you play your cards right, you might be able to get an old book or two from her!","[Reina]Hmm ... Kiku hört gern Komplimente, wenn ihr es also richtig anstellt, dann gibt sie euch vielleicht ein paar alte Bücher!"
+sc4060:24,Roy,"[Roy]What's that? Johnny's Rock-Paper-Scissors event? Well, I can't skip out on that! So, all I have to do is play rock-paper-scissors? All right, here I go!","[Roy]Was ist das? Johnnys Schnick-Schnack-Schnuck? Also da muss ich aber mitmachen! Man muss also einfach nur einen Stein, eine Schere oder ein Blatt Papier darstellen? Na dann los!"
+sc4060:25,Roy,"[Roy]One, two, three, go!","[Roy]Eins, zwei, drei, los!"
+sc4060:26,Roy,[Roy]I chose rock. We tied!,[Roy]Ich habe den Stein. Unentschieden!
+sc4060:27,Roy,[Roy]I chose scissors. I lose!,[Roy]Ich habe die Schere. Ich habe verloren!
+sc4060:28,Roy,[Roy]I chose paper. I win!,[Roy]Ich habe Papier und gewinne!
+sc4060:29,Roy,[Roy]I chose rock. I win!,[Roy]Ich habe den Stein und gewinne!
+sc4060:30,Roy,[Roy]I chose scissors. We tied!,[Roy]Ich habe die Schere. Unentschieden!
+sc4060:31,Roy,[Roy]I chose paper. I lose!,[Roy]Ich habe Papier. Ich habe verloren!
+sc4060:32,Roy,[Roy]I chose rock. I lose!,[Roy]Ich habe den Stein. Ich habe verloren!
+sc4060:33,Roy,[Roy]I chose scissors. I win!,[Roy]Ich habe die Schere und gewinne!
+sc4060:34,Roy,[Roy]I chose paper. We tied!,[Roy]Ich habe Papier. Unentschieden!
+sc4060:35,Roy,[Roy]I win!,[Roy]Ich gewinne!
+sc4060:36,Roy,[Roy]I lose!,[Roy]Ich habe verloren!
+sc4060:37,Roy,[Roy]We tied.,[Roy]Unentschieden.
+sc4060:38,Roy,"[Roy]Regardless of his crazy ideas, I just love Johnny's enthusiasm!",[Roy]Trotz seiner verrückten Ideen liebe ich Johnnys Enthusiasmus!
+sc4060:39,Roy,[Roy]Hmm...Are you the one that's been trying to sniff out my secret?,"[Roy]Hmm ... Seid ihr diejenigen, die mein Geheimnis lüften wollen?"
+sc4060:40,talk.menuAddItem,Yes indeed!\nNothing of the sort!,"Ja, das stimmt!\nNein, wie kommst du denn darauf?"
+sc4060:41,Roy,[Roy]Well! What are you trying to find?!,[Roy]Also was wollt ihr wissen?!
+sc4060:42,talk.menuAddItem,The secret of Roy's arithmetic lessons.\nStories about Roy's past.,Das Geheimnis von Roys Mathematikaufgaben.\nGeschichten aus Roys Vergangenheit.
+sc4060:43,Roy,"[Roy]""8+5+7-17"" It's simple arithmetic, but it holds the key to an important secret! I don't remember what was important about it, though.","[Roy]""8+5+7-17"" Das ist einfache Mathematik, aber auch der Schlüssel zu einem wichtigen Geheimnis. Ich erinnere mir allerdings nicht mehr, warum es so wichtig ist."
+sc4060:44,Roy,"[Roy]A long time ago, I used to work in a factory. I spent my entire youth there!",[Roy]Vor langer Zeit habe ich in einer Fabrik gearbeitet. Ich habe dort meine gesamte Jugend verbracht!
+sc4060:45,Roy,"[Roy]You don't have a sense of humor, do you?","[Roy]Ihr habt wohl gar keinen Humor, was?"
+sc4060:46,Roy,"[Roy]After fifty years, I'm finally reunited with the naughty little book that supported me in my youth!","[Roy]Nach fünfzig Jahren habe ich endlich das schmutzige kleine Buch wieder, das mir in meiner Jugend so viel Freude bereitet hat!"
+sc4060:47,Roy,[Roy]I'm going to get down tonight! Hehehe!,[Roy]Heute Abend lasse ich mal so richtig die Sau raus! Hehehe!
+sc4060:48,Ed,"[Ed]What?! You're helping Johnny? Then I'll help, too! I'm supposed to play rock-paper-scissors, right?","[Ed]Was?! Ihr helft Johnny? Dann werde ich euch auch helfen! Ich soll mit euch Schmick-Schnack-Schnuck spielen, nicht wahr?"
+sc4060:49,Ed,"[Ed]Okay! One, two, three, go!","[Ed]O. K.! Eins, zwei, drei, los!"
+sc4060:50,Ed,[Ed]I picked rock. We tied!,[Ed]Stein. Es steht unentschieden!
+sc4060:51,Ed,[Ed]I picked scissors. You did it! You win!,[Ed]Schere. Du hast es geschafft! Du hast gewonnen!
+sc4060:52,Ed,[Ed]I picked paper. Oh! I won!,[Ed]Papier. Oh! Ich gewinne!
+sc4060:53,Ed,[Ed]I picked rock. Oh! I won!,[Ed]Stein. Oh! Ich gewinne!
+sc4060:54,Ed,[Ed]I picked scissors. We tied!,[Ed]Schere. Es steht unentschieden!
+sc4060:55,Ed,[Ed]I picked paper. You did it! You win!,[Ed]Papier. Du hast es geschafft! Du hast gewonnen!
+sc4060:56,Ed,[Ed]I picked rock. You did it! You win!,[Ed]Stein. Du hast es geschafft! Du hast gewonnen!
+sc4060:57,Ed,[Ed]I picked scissors. Oh! I won!,[Ed]Schere. Oh! Ich gewinne!
+sc4060:58,Ed,[Ed]I picked paper. We tied!,[Ed]Papier. Es steht unentschieden!
+sc4060:59,Ed,[Ed]I won?,[Ed]Ich habe gewonnen?
+sc4060:60,Ed,[Ed]You win!,[Ed]Du gewinnst!
+sc4060:61,Ed,"[Ed]Oh, we tied.","[Ed]Oh, unentschieden."
+sc4060:62,Ed,[Ed]I love the bread from the Smile Bakery! My friends all like the A.G.W.S. bread!,[Ed]Ich liebe das Brot aus der Smile Bakery! Meine Freunde essen alle lieber das A.G.W.S.-Brot!
+sc4060:63,Ed,"[Ed]Oh, it's you, Little Master! Do you know about Second Class Dive Engineers?","[Ed]Oh du bist es, Kleiner Meister! Weißt du etwas über die Klasse-2-Tauchingenieure?"
+sc4060:64,talk.menuAddItem,"Sorry, what?\nDo you think there's anything I don't know?",Worüber?\nIch weiß alles!
+sc4060:65,Ed,"[Ed]Aww, I guess I'd better tell you then. Encephalon Dive Engineers are generally divided into First and Second classes! First Class engineers don't actually dive, but perform the dive operation control. It's the Second Class engineers that actually dive into the Encephalon and confirm that the simulation is working properly. Both of them are ranked from one to five! Hugo told me about it!","[Ed]Oh, dann sollte ich es dir lieber erzählen. Es gibt Encephalon-Tauchingenieure der ersten und der zweiten Klasse! Ingenieure der ersten Klasse tauchen im Allgemeinen nicht, sondern steuern den Tauchvorgang. Die Ingenieure der zweiten Klasse tauchen tatsächlich ins Encephalon und sorgen dafür, dass die Simulation richtig läuft. Und bei beiden gibt es bis zu fünf Ränge! Das hat mir Hugo erzählt!"
+sc4060:66,Ed,[Ed]Wow! That's our Little Master for you!,[Ed]Wow! Das ist unser Kleiner Meister!
+sc4060:67,Ed,[Ed]There's a guy on the Foundation called Hugo who's an Encephalon dive engineer!,"[Ed]In der Stiftung gibt es einen Typen namens Hugo, der als Tauchingenieur arbeitet!"
+sc4060:68,Ed,"[Ed]If you're looking for Hugo, he should be at the launch boarding area!","[Ed]Wenn ihr Hugo sucht, der ist bestimmt im Abflugbereich!"
+sc4060:69,Ed,"[Ed]The other day, the ground started vibrating while I was running around! When I looked down, I saw a ring on the ground!","[Ed]Neulich hat der Boden gebebt, als ich gerade umherlief! Als ich nach unten sah, habe ich einen Ring am Boden entdeckt!"
+sc4060:70,Ed,"[Ed]It was a pretty ring, so I thought I'd give it to my mother, but she got mad at me for taking someone else's stuff!","[Ed]Es war ein hübscher Ring, und ich wollte ihn meiner Mutter schenken, aber sie war wütend auf mich, weil ich einfach das Eigentum eines anderen genommen hatte!"
+sc4060:71,Johnny,"[Johnny]Who's calling me a chicken?! O...oh, Little Master! Hey, come on. Don't look at me like that. I've changed my ways and I'm working hard now!","[Johnny]Wer nennt mich hier einen Feigling?! Oh...oh, Kleiner Meister! Komm schon. Sieh mich nicht so an, als hätte ich mich nicht geändert! Ich arbeite jetzt sehr hart!"
+sc4060:72,Johnny,[Johnny]Why did I change my ways? I decided to become a baker for my beloved Mina!,"[Johnny]Warum ich mich geändert habe? Ich habe mich entschieden, meiner geliebten Mina zuliebe Bäcker zu werden!"
+sc4060:73,Johnny,"[Johnny]And I've got an event I'm planning so I can show her that I'm a dependable, mature man. Right now, it's a secret, though. I can't even tell you, Little Master!","[Johnny]Und ich habe etwas Großes vor, um ihr zu beweisen, dass ich ein unabhängiger, erwachsener Mann bin. Aber das ist noch geheim. Ich sollte es nicht einmal dir sagen, Kleiner Meister!"
+sc4060:74,Johnny,"[Johnny]Wow, you're cute, girl! But you can't beat my Mina!","[Johnny]Wow, du bist aber ein hübsches Mädchen! Aber gegen meine Mina kommst du nicht an!"
+sc4060:75,Johnny,"[Johnny]I'm planning on holding a big event in the near future to promote the Smile Bakery! I might have something special for a cute girl like you, so come back and see me!","[Johnny]Ich werde sehr bald etwas sehr Bedeutendes tun, um die Smile Bakery bekannter zu machen! Vielleicht gibt es für ein hübsches Mädchen wie dich auch etwas Besonders, also komm mal wieder vorbei!"
+sc4060:76,Johnny,[Johnny]It's such a pleasant day! I'm sure Mina will be in a good mood today!,[Johnny]Es ist so ein schöner Tag! Mina hat heute bestimmt gute Laune!
+sc4060:77,Johnny,"[Johnny]Yo! Welcome! I'm going to be holding a special event soon, so please come help―uh, I mean, please come buy some bread when it starts!","[Johnny]Willkommen! Ich werde bald etwas Großes veranstalten, also kommt bald wieder vorbei und helft -- äh, und kauft Brot, wenn es los geht!"
+sc4060:78,Johnny,[Johnny]Hmm. The promotion seems to be going well! I think maybe it's time to start the bread festival.,[Johnny]Hmm. Die Aktion scheint gut anzukommen! Vielleicht ist es Zeit für das Brotfestival.
+sc4060:79,Johnny,[Johnny] 12 people remaining.,[Johnny] 12 Personen.
+sc4060:80,Johnny,[Johnny] 11 people remaining.,[Johnny] 11 Personen.
+sc4060:81,Johnny,[Johnny] 10 people remaining.,[Johnny] 10 Personen.
+sc4060:82,Johnny,[Johnny] 9 people remaining.,[Johnny] Noch 9 Personen.
+sc4060:83,Johnny,[Johnny] 8 people remaining.,[Johnny] Noch 8 Personen.
+sc4060:84,Johnny,[Johnny] 7 people remaining.,[Johnny] Noch 7 Personen.
+sc4060:85,Johnny,[Johnny] 6 people remaining.,[Johnny] Noch 6 Personen.
+sc4060:86,Johnny,[Johnny] 5 people remaining.,[Johnny] Noch 5 Personen.
+sc4060:87,Johnny,[Johnny] 4 people remaining.,[Johnny] Noch 4 Personen.
+sc4060:88,Johnny,[Johnny] 3 people remaining.,[Johnny] Noch 3 Personen.
+sc4060:89,Johnny,[Johnny] 2 people remaining.,[Johnny] Noch 2 Personen.
+sc4060:90,Johnny,[Johnny] 1 person remaining.,[Johnny] Noch 1 Person.
+sc4060:91,Johnny,[Johnny]Hmm. When's the best time to propose?,[Johnny]Hmm. Wann ist der richtige Zeitpunkt für einen Heiratsantrag?
+sc4060:92,Johnny,"[Johnny]But man, it's hard to picture myself calling Farouk, ""Dad.""","[Johnny]Aber ich kann mir irgendwie nicht vorstellen Farouk ""Papa"" zu nennen."
+sc4060:93,Johnny,"[Johnny]Well, maybe this event ended in failure, but I'm not giving up that easily!","[Johnny]Diese Aktion mag ja gescheitert sein, aber so schnell gebe ich nicht auf!"
+sc4060:94,Johnny,"[Johnny]My next event is called, ""A Rendezvous of Spies and Bread""! Watch out for it! What's it about? Hehehe, I can't tell you that!","[Johnny]Meine nächste Aktion heißt ""Ein Rendezvous von Spionen und Brot""! Achtet darauf! Worum es dabei geht? Hehehe, das kann ich euch nicht sagen!"
+sc4060:95,Jaimie,"[Jaimie]What? Rock-paper-scissors? If I lose, I get bread cheaper? That's kind of weird! Well, okay, let's do it!","[Jaimie]Was? Schnick-Schnack-Schnuck? Wenn ich verliere, bekomme ich das Brot billiger? Das ist ja lustig. Na, dann mal los!"
+sc4060:96,Jaimie,"[Jaimie]One, two, three, go. ♪","[Jaimie]Eins, zwei, drei, los. ♪"
+sc4060:97,Jaimie,"[Jaimie]I picked rock. Hmm, we tied!","[Jaimie]Ich habe den Stein. Hm, unentschieden!"
+sc4060:98,Jaimie,[Jaimie]I picked scissors. I lost!,[Jaimie]Ich habe die Schere und verliere!
+sc4060:99,Jaimie,[Jaimie]I picked paper. I won!,[Jaimie]Ich habe Papier. Gewonnen!
+sc4060:100,Jaimie,[Jaimie]I picked rock. I won!,[Jaimie]Ich habe den Stein. Gewonnen!
+sc4060:101,Jaimie,"[Jaimie]I picked scissors. Hmm, we tied!","[Jaimie]Ich habe die Schere. Hmm, unentschieden!"
+sc4060:102,Jaimie,[Jaimie]I picked paper. I lost!,[Jaimie]Ich habe Papier und verliere!
+sc4060:103,Jaimie,[Jaimie]I picked rock. I lost!,[Jaimie]Ich habe den Stein und verliere!
+sc4060:104,Jaimie,[Jaimie]I picked scissors. I won!,[Jaimie]Ich habe die Schere. Gewonnen!
+sc4060:105,Jaimie,"[Jaimie]I picked paper. Hmm, we tied!","[Jaimie]Ich habe Papier. Hmm, unentschieden!"
+sc4060:106,Jaimie,[Jaimie]Oh no! I won!,[Jaimie]Oh nein! Ich habe gewonnen!
+sc4060:107,Jaimie,"[Jaimie]Okay, I lost!","[Jaimie]O. K., ich habe verloren!"
+sc4060:108,Jaimie,[Jaimie]We tied.♪,[Jaimie]Es gibt keinen Sieger.♪
+sc4060:109,Jaimie,[Jaimie]That rock-paper-scissors was fun! Say hi to Johnny for me! ♪,[Jaimie]Das hat Spaß gemacht! Bitte grüßt Johnny von mir! ♪
+sc4060:110,Jaimie,[Jaimie]I know the secret of this statue! The eyes light up at night! The mayor was so cool!,[Jaimie]Ich kenne das Geheimnis dieser Statue! Die Augen leuchten nachts! Der Bürgermeister war so cool!
+sc4060:111,Jaimie,"[Jaimie]This is a statue of the mayor, right? He used to give me candy!","[Jaimie]Das ist die Statue des Bürgermeisters, nicht wahr? Er hat mir immer Süßigkeiten geschenkt!"
+sc4060:112,Jaimie,[Jaimie]I want to see the mayor again.,[Jaimie]Ich würde den Bürgermeister gern wieder sehen.
+sc4060:113,Jaimie,[Jaimie]Janet came back to the Foundation the other day! She looked at the statue of the mayor and cried! I wonder why?,"[Jaimie]Janet war neulich in der Stiftung! Sie hat sich die Statue des Bürgermeisters angesehen und geweint! Ich frage mich, warum sie das getan hat."
+sc4060:114,Jaimie,"[Jaimie]If Janet comes back, the mayor will come back too, right? And then I can get candies again!","[Jaimie]Wenn Janet zurückkommt, dann kommt der Bürgermeister auch wieder, nicht wahr? Und dann bekomme ich endlich wieder Süßigkeiten!"
+sc4060:115,Jaimie,[Jaimie]The mayor and Janet actually liked each other! You can ask Vimala! She knows all about it!,[Jaimie]Der Bürgermeister und Janet haben sich eigentlich gemocht! Ihr könnt Vimala fragen! Sie weiß alles darüber!
+sc4060:116,Jaimie,[Jaimie]Vimala is at the Ironman!,[Jaimie]Vimala ist im Ironman!
+sc4060:117,Jessica,"[Jessica]Huh? Is Johnny doing crazy things again? What? A bread discount special? I'll help with that! Hmm, so we play rock-paper-scissors, huh?","[Jessica]Hä? Macht Johnny schon wieder verrückte Sachen? Was? Eine Brotangebotsaktion? Da helfe ich doch mit! Hmm, dann spielen wir also Schnick-Schnack-Schnuck?"
+sc4060:118,Jessica,"[Jessica]One, two, three, go!","[Jessica]Eins, zwei, drei, los!"
+sc4060:119,Jessica,[Jessica]I chose rock! We tied!,[Jessica]Ich habe den Stein! Unentschieden!
+sc4060:120,Jessica,[Jessica]I chose scissors! I lost!,[Jessica]Ich habe die Schere! Ich verliere!
+sc4060:121,Jessica,"[Jessica]I chose paper! Oops, I won!","[Jessica]Ich habe Papier. Huch, ich gewinne!"
+sc4060:122,Jessica,"[Jessica]I chose rock! Oops, I won!","[Jessica]Ich habe den Stein! Huch, ich gewinne!"
+sc4060:123,Jessica,[Jessica]I chose scissors! We tied!,[Jessica]Ich habe die Schere! Unentschieden!
+sc4060:124,Jessica,[Jessica]I chose paper! I lost!,[Jessica]Ich habe Papier. Ich verliere!
+sc4060:125,Jessica,[Jessica]I chose rock! I lost!,[Jessica]Ich habe den Stein! Ich verliere!
+sc4060:126,Jessica,"[Jessica]I chose scissors! Oops, I won!","[Jessica]Ich habe die Schere! Huch, ich gewinne!"
+sc4060:127,Jessica,[Jessica]I chose paper! We tied!,[Jessica]Ich habe Papier! Unentschieden!
+sc4060:128,Jessica,"[Jessica]Looks like I win! But if I win, I don't get the cheap bread? What the?!","[Jessica]Anscheinend habe ich gewonnen! Aber wenn ich gewinne, bekomme ich kein billigeres Brot? Was soll denn das?!"
+sc4060:129,Jessica,[Jessica]I lose!,[Jessica]Ich habe verloren!
+sc4060:130,Jessica,[Jessica]We tied? Hmm.,[Jessica]Unentschieden? Hmm.
+sc4060:131,Jessica,[Jessica]Tell Johnny to take his work more seriously!,"[Jessica]Sagt Johnny, dass er seine Arbeit ernster nehmen soll!"
+sc4060:132,Jessica,[Jessica]*Sigh* It's so peaceful.,[Jessica]*Seufz* Es ist so friedlich.
+sc4060:133,Jessica,"[Jessica]You know how those monsters attacked the other day? After that incident, my grandkids added a vaporizer plug-in to my connection gear! Now I've got this brand new feature, but I don't have anything to try it out on, so I'm a bit bored!","[Jessica]Ihr habt doch von den Monstern gehört, die neulich angegriffen haben? Nach diesem Zwischenfall haben meine Enkel einen Zerstäuber an mein Verbindungsgerät angebracht! Jetzt habe ich dieses brandneue Teil und kann es nicht ausprobieren, daher langweile ich mich ein wenig!"
+sc4060:134,Jessica,"[Jessica]It sure did come by! Some weird droid came here and harassed me! I threatened it with my vaporizer plug-in and it ran off at full speed! I think I managed to wound it! It dropped this! I don't have any use for it, so you can have it!","[Jessica]Das ist allerdings passiert! So ein komischer Droide kam hier vorbei und hat mich bedrängt! Ich habe ihn mit meinem Zerstäuber bedroht und er hat sich davongemacht! Ich glaube, ich habe ihn verwundet! Ich brauche das nicht, also könnt ihr es haben!"
+sc4060:135,talk.msgDtl,You obtained ZAZA's Clue 6!,Du hast ZAZAs Hinweis 6 erhalten!
+sc4060:136,Jessica,"[Jessica]You want to know where it ran off to? There's not that many places that can repair droids, so I bet it's either Vector's Second Division or the U.M.N. Control Center.","[Jessica]Ihr wollt wissen, wo er hingelaufen ist? Es gibt nicht viele Orte, wo man Droiden repariert, daher ist er bestimmt in Vectors zweiter Abteilung oder im U.M.N.-Kontrollzentrum."
+sc4060:137,Jessica,[Jessica]I can't believe a droid would dare to harass me! Humph!,"[Jessica]Unglaublich, dass es ein Droide wagt, mich so zu belästigen! Hmpf!"
+sc4060:138,Jessica,[Jessica]A weird droid? I haven't seen one! What's that? It might be dangerous? I'd like to see it try and threaten me! I'll turn it into dust with the vaporizer plug-in on my connection gear!,"[Jessica]Ein komischer Droide? Ich habe keinen gesehen! Wie bitte? Er könnte gefährlich sein? Das möchte ich ja mal sehen, wie der mich bedroht! Den würde ich mit meinem Zerstäuber in Staub verwandeln!"
+sc4060:139,Jessica,"[Jessica]I see, I see. So, that droid was one of yours. Well I'm sorry I broke it, but you can't blame me for defending myself when something like that suddenly attacks!","[Jessica]Ah, ich verstehe. Also war das einer eurer Droiden. Tut mir Leid, dass ich ihn kaputt gemacht habe, aber ich musste mich ja auch gegen seinen plötzlichen Angriff wehren!"
+sc4060:140,Shawna,"[Shawna]You want to play rock-paper-scissors with me? Oh, so it's something Johnny cooked up? All right. Let's do it.","[Shawna]Ihr wollt mit mir Schnick-Schnack-Schnuck spielen? Oh, das hat sich Johnny ausgedacht? In Ordnung, lasst uns spielen."
+sc4060:141,Shawna,"[Shawna]Okay! One, two, three, go!","[Shawna]O. K.! Eins, zwei, drei, los!"
+sc4060:142,Shawna,[Shawna]I chose rock. Tie!,[Shawna]Ich nehme den Stein. Unentschieden!
+sc4060:143,Shawna,"[Shawna]I chose scissors. Haha, looks like I lose.","[Shawna]Ich nehme die Schere. Ha ha, anscheinend habe ich verloren."
+sc4060:144,Shawna,[Shawna]I chose paper. Looks like I win.,[Shawna]Ich nehme Papier. Offensichtlich habe ich gewonnen.
+sc4060:145,Shawna,[Shawna]I chose rock. Looks like I win.,[Shawna]Ich nehme den Stein. Offensichtlich habe ich gewonnen.
+sc4060:146,Shawna,[Shawna]I chose scissors. Tie!,[Shawna]Ich nehme die Schere. Unentschieden!
+sc4060:147,Shawna,"[Shawna]I chose paper. Haha, looks like I lose.","[Shawna]Ich nehme Papier. Ha ha, anscheinend habe ich verloren."
+sc4060:148,Shawna,"[Shawna]I chose rock. Haha, looks like I lose.","[Shawna]Ich nehme den Stein. Ha ha, anscheinend habe ich verloren."
+sc4060:149,Shawna,[Shawna]I chose scissors. Looks like I win.,[Shawna]Ich nehme die Schere. Offensichtlich habe ich gewonnen.
+sc4060:150,Shawna,[Shawna]I chose paper. Tie!,[Shawna]Ich nehme Papier. Unentschieden!
+sc4060:151,Shawna,[Shawna]Haha. Looks like I win.,[Shawna]Haha. Anscheinend habe ich gewonnen.
+sc4060:152,Shawna,[Shawna]I lost!,[Shawna]Ich habe verloren!
+sc4060:153,Shawna,[Shawna]We tied.,[Shawna]Unentschieden.
+sc4060:154,Shawna,"[Shawna]Johnny might not look it, but he works really hard.","[Shawna]Man sieht es Johnny zwar nicht an, aber er arbeitet wirklich hart."
+sc4060:155,Shawna,"[Shawna]Do you know Kate Blondel, the singer who captured the hearts of all the youth in the Miltian system a long time ago? Do you know what she's doing these days?","[Shawna]Kennst du Kate Blondel, die Sängerin, die vor langer Zeit das Herz jedes Menschen im miltianischen System verzaubert hat? Weißt du, was sie heute macht?"
+sc4060:156,Shawna,[Shawna]I learned from a net-mag that she lost her younger brother in the conflict fourteen years ago and hasn't sung since. What a shame.,"[Shawna]Ich habe in einem Netzmagazin gelesen, dass sie im Konflikt vor vierzehn Jahren ihren jüngeren Bruder verloren hat und seitdem nicht mehr gesungen hat. Was für eine Schande."
+sc4060:157,Shawna,[Shawna]I'd love to have the chance to let my heart dance to her voice once more. ,[Shawna]Ich würde ihre Musik nur zu gern noch einmal hören. 
+sc4060:158,Shawna,"[Shawna]Hmm? Someone who collects old books? Now that you mention it, I've heard that there's a strange guy on Second Miltia who runs an antique book store.","[Shawna]Hmm? Jemand, der alte Bücher sammelt? Jetzt, wo du es erwähnst, ich habe gehört, dass es auf Zweit-Miltia einen seltsamen Kauz gibt, der einen Buchladen betreibt."
+sc4060:159,Shawna,"[Shawna]What's that? What does he look like? He's tall, with long hair, and apparently pretty good looking. But I heard he's kind of strange, and over thirty and single.","[Shawna]Wie bitte? Wie er aussieht? Er ist groß, hat langes weißes Haar und soll sehr gut aussehen. Aber er soll auch recht seltsam sein, über dreißig und immer noch Single."
+sc4060:160,Shawna,"[Shawna]Besides him? Hmm. Kiku, who's also on Second Miltia, is supposed to be an avid collector of old books, but she's really narrow-minded. She might not even speak to you!","[Shawna]Außer ihm? Hmm. Kiku, die ist ebenfalls auf Zweit-Miltia und soll Bücher sammeln, aber sie ist ziemlich engstirnig. Vielleicht spricht sie nicht einmal mit dir!"
+sc4060:161,Shawna,"[Shawna]There's another book besides ""Rules of High Society"" that's getting a lot of attention lately. It's called the ""Entertainment Guide."" It's perfect for all of us living on the Foundation.","[Shawna]Es gibt noch ein weiteres Buch außer den ""Regeln der High-Society"", das momentan ziemlich bekannt ist. Es heißt ""Unterhaltungsführer"" und ist perfekt für jeden, der in der Stiftung lebt."
+sc4060:162,Shawna,[Shawna]But it's hard to find someone who actually has it!,"[Shawna]Aber man findet kaum jemanden, der es besitzt!"
+sc4060:163,Lee,[Lee]What? A special campaign to get cheap bread from the Smile Bakery? I'd love to participate!,"[Lee]Was? Eine besondere Aktion, um billigeres Brot aus der Smile Bakery zu kaufen? Da möchte ich gern mitmachen!"
+sc4060:164,Lee,"[Lee]One, two, three, go!","[Lee]Eins, zwei, drei, los!"
+sc4060:165,Lee,[Lee]I chose rock. It's a tie!,[Lee]Ich nehme den Stein. Es steht unentschieden!
+sc4060:166,Lee,[Lee]I chose scissors. I lose. ♪,[Lee]Ich nehme die Schere. Ich verliere. ♪
+sc4060:167,Lee,"[Lee]I chose paper. Oh no, I won?!","[Lee]Ich nehme Papier. Oh nein, habe ich gewonnen?!"
+sc4060:168,Lee,"[Lee]I chose rock. Oh no, I won?!","[Lee]Ich nehme den Stein. Oh nein, habe ich gewonnen?!"
+sc4060:169,Lee,[Lee]I chose scissors. It's a tie!,[Lee]Ich nehme die Schere. Es steht unentschieden!
+sc4060:170,Lee,[Lee]I chose paper. I lose. ♪,[Lee]Ich nehme Papier. Ich verliere. ♪
+sc4060:171,Lee,[Lee]I chose rock. I lose. ♪,[Lee]Ich nehme den Stein. Ich verliere. ♪
+sc4060:172,Lee,"[Lee]I chose scissors. Oh no, I won?!","[Lee]Ich nehme die Schere. Oh nein, habe ich gewonnen?!"
+sc4060:173,Lee,[Lee]I chose paper. It's a tie!,[Lee]Ich nehme Papier. Es steht unentschieden!
+sc4060:174,Lee,[Lee]What?! I won?!,[Lee]Was?! Habe ich gewonnen?!
+sc4060:175,Lee,[Lee]Looks like I lose! ♪,[Lee]Anscheinend habe ich verloren! ♪
+sc4060:176,Lee,[Lee]It's a tie.,[Lee]Unentschieden.
+sc4060:177,Lee,"[Lee]Even without a special festival, I still love the bread there! Tell Johnny he doesn't have to worry so much!","[Lee]Auch ohne diese Aktion liebe ich das Brot von dort! Sagt Johnny, er soll sich nicht so viele Sorgen machen!"
+sc4060:178,Lee,"[Lee]Little Master, could you keep what I'm about to say a secret from Director Gaignun?","[Lee]Kleiner Meister, könntest du das, was ich dir jetzt erzähle, vor Direktor Gaignun geheim halten?"
+sc4060:179,talk.menuAddItem,"Well, all right...\nWhat?! I can't do that!","O. K., das kann ich machen ... \nWas?! Nein, das geht nicht!"
+sc4060:180,Lee,"[Lee]I heard the architect talking, and apparently, they used construction nanomachines to build that statue of the mayor! That's unusual in this district, but well, that in and of itself wasn't a big deal. The thing is, it turns out there was a problem with those nanomachines! Apparently, they made some kind of addition on their own to the statue. The architect should have just told Director Gaignun about it, but he didn't. When the mayor's daughter came back to the Foundation, the architect secretly admitted what happened. I wonder what kind of trick they built into that statue. I guess I could just ask Janet.","[Lee]Ich habe den Architekten belauscht, und er hat offensichtlich Nanomaschinen benutzt, um die Statue des Bürgermeisters zu errichten! Das ist in diesem Bezirk sehr ungewöhnlich, aber das an sich wäre noch kein großes Problem. Die Sache ist die, dass sich herausgestellt hat, dass es ein Problem mit diesen Nanomaschinen gab! Sie haben der Statue offensichtlich etwas eigenes hinzugefügt. Der Architekt hätte es Direktor Gaignun einfach sagen sollen, aber das tat er nicht. Als die Tochter des Bürgermeisters in die Stiftung zurückkam, gab der Architekt zu, was geschehen war. Ich frage mich, was für einen Trick er in die Statue eingebaut hat. Vielleicht sollte ich Janet einfach danach fragen."
+sc4060:181,Lee,"[Lee]Yes, of course. I guess I can't ask you to lie to Director Gaignun.","[Lee]Ja, natürlich. Ich verstehe, dass du Direktor Gaignun nicht anlügen kannst."
+sc4060:182,Lee,[Lee]What? Janet was here? Then I wonder if she went to see Vimala.,"[Lee]Was? Janet war hier? Dann wüsste ich nur zu gern, ob sie bei Vimala gewesen ist."
+sc4060:183,Lee,"[Lee]The previous mayor lost his wife when Janet was very young, so Vimala looked after her.","[Lee]Der frühere Bürgermeister hat seine Frau verloren, als Janet noch sehr jung war, und Vimala hat immer auf sie aufgepasst."
+sc4060:184,Chris,"[Chris]Ah, I get it! Johnny's started something to try and impress Mina, huh? Well, I guess I'll lend him a hand. All I have to do is play rock-paper-scissors, right? Let's go!","[Chris]Ah, verstehe! Johnny versucht, Mina zu beeindrucken, was? Also dann werde ich ihm mal dabei helfen. Ich muss nur Schnick-Schnack-Schnuck spielen, richtig? Dann mal los!"
+sc4060:185,Chris,"[Chris]One, two, three, go!","[Chris]Eins, zwei, drei, los!"
+sc4060:186,Chris,[Chris]I picked rock. A tie!,[Chris]Ich habe den Stein - unentschieden!
+sc4060:187,Chris,[Chris]I picked scissors. I lose!,[Chris]Ich habe die Schere - ich verliere!
+sc4060:188,Chris,[Chris]I picked paper. Looks like I win!,"[Chris]Ich habe Papier. Sieht so aus, als hätte ich gewonnen!"
+sc4060:189,Chris,[Chris]I picked rock. Looks like I win!,"[Chris]Ich habe den Stein. Sieht so aus, als hätte ich gewonnen!"
+sc4060:190,Chris,[Chris]I picked scissors. A tie!,[Chris]Ich habe die Schere - unentschieden!
+sc4060:191,Chris,[Chris]I picked paper. I lose!,[Chris]Ich habe Papier - ich verliere!
+sc4060:192,Chris,[Chris]I picked rock. I lose!,[Chris]Ich habe den Stein - ich verliere!
+sc4060:193,Chris,[Chris]I picked scissors. Looks like I win!,"[Chris]Ich habe die Schere. Sieht so aus, als hätte ich gewonnen!"
+sc4060:194,Chris,[Chris]I picked paper. A tie!,[Chris]Ich habe Papier - unentschieden!
+sc4060:195,Chris,"[Chris]Hmm, looks like I win!","[Chris]Hmm, sieht so aus, als hätte ich gewonnen!"
+sc4060:196,Chris,"[Chris]Damn, I lost!","[Chris]Verdammt, ich habe verloren!"
+sc4060:197,Chris,[Chris]It's a tie!,[Chris]Unentschieden!
+sc4060:198,Chris,[Chris]Tell that doofus Johnny to hang in there!,"[Chris]Sagt diesem Trottel Johnny, er soll sich nicht unterkriegen lassen!"
+sc4060:199,Chris,"[Chris]Oh, Little Master! What's that? Do I know Dreamy Bonny? Sure, I've heard of her. She's that master thief who's been stirring up trouble in Miltian space lately.","[Chris]Oh, Kleiner Meister! Wie bitte? Ob ich die verträumte Bonny kenne? Sicher, ich habe von ihr gehört. Sie ist diese Meisterdiebin, die in letzter Zeit ziemlich viel Ärger im miltianischen Raum macht."
+sc4060:200,Chris,"[Chris]Not that I've seen her with my own eyes or anything. It seems like no one has actually seen her, although there sure are a lot of people talking about her.","[Chris]Aber ich habe sie noch nicht mit eigenen Augen gesehen. Eigentlich scheint sie noch niemand gesehen zu haben, obwohl alle Welt über sie redet."
+sc4060:201,Chris,[Chris]What? What do I think Bonny looks like? That's hard to say. The descriptions of her are all different. Some say she's a huge woman three meters tall. Others say she's a ninety-year-old lady. I've even heard some people say she's really a man dressed as a woman. I can't imagine what she really looks like!,"[Chris]Was? Was ich glaube, wie Bonny aussieht? Das ist schwer zu sagen. Die Beschreibungen von ihr sind alle unterschiedlich. Einige sagen, sie wäre eine riesige Frau und mindestens drei Meter groß, andere halten sie für eine neunzigjährige Dame. Ich habe sogar gehört, dass sie einige Leute für einen als Frau verkleideten Mann halten. Ich kann mir nicht vorstellen, wie sie wirklich aussieht!"
+sc4060:202,Chris,"[Chris]Hehehe, I bet you're here to ask about Margoyles, aren't you?","[Chris]Hehehe, du bist bestimmt hier, um mich nach Margoyles zu fragen, richtig?"
+sc4060:203,Chris,"[Chris]It's okay! Everyone loves to gossip! The way I hear it, Margoyles is in the middle of a major slump. What's that? How can you cheer him up? Hmm, well, he's a musician, so I guess maybe you could cheer him up with something musical?","[Chris]Es ist schon o. k.! Jeder hört gern Klatsch! Ich habe gehört, dass Margoyles mitten in einer Krise stecken soll. Was? Wie du ihn aufheitern kannst? Hmm, also da er Musiker ist, könntest du ihn vielleicht mit etwas Musikalischem aufheitern, meinst du nicht?"
+sc4060:204,Chris,[Chris]I heard Lavare started a clothing rental service!,"[Chris]Ich habe gehört, dass man im Lavare neuerdings auch Kleidung ausleihen kann."
+sc4060:205,Chris,[Chris]But the only thing they have are clothes for women over 170cm tall! I've never seen a woman that tall. Well not on the Foundation anyway.,"[Chris]Aber sie hat nur was für Frauen, die größer sind als 170 cm! Eine so große Frau habe ich noch nie gesehen - zumindest nicht in der Stiftung."
+sc4060:206,Claudia,"[Claudia]A rock-paper-scissors contest? Sure, let's go! ♪ ","[Claudia]Ein Schnick-Schnack-Schnuck-Wettbewerb? Klar, da bin ich dabei! ♪ "
+sc4060:207,Claudia,"[Claudia]One, two, three, go!","[Claudia]Eins, zwei, drei, los!"
+sc4060:208,Claudia,[Claudia]I picked rock. Tie!,[Claudia]Ich habe den Stein. Unentschieden!
+sc4060:209,Claudia,"[Claudia]I picked scissors. Oh, I lost! ♪","[Claudia]Ich habe die Schere. Oh, ich habe verloren! ♪"
+sc4060:210,Claudia,[Claudia]I picked paper. What?! I won?!,[Claudia]Ich habe Papier. Was?! Ich habe gewonnen?!
+sc4060:211,Claudia,[Claudia]I picked rock. What?! I won?!,[Claudia]Ich habe den Stein. Was?! Ich habe gewonnen?!
+sc4060:212,Claudia,[Claudia]I picked scissors. Tie!,[Claudia]Ich habe die Schere. Unentschieden!
+sc4060:213,Claudia,"[Claudia]I picked paper. Oh, I lost! ♪","[Claudia]Ich habe Papier. Oh, ich habe verloren! ♪"
+sc4060:214,Claudia,"[Claudia]I picked rock. Oh, I lost! ♪","[Claudia]Ich habe den Stein. Oh, ich habe verloren! ♪"
+sc4060:215,Claudia,[Claudia]I picked scissors. What?! I won?!,[Claudia]Ich habe die Schere. Was?! Ich habe gewonnen?!
+sc4060:216,Claudia,[Claudia]I picked paper. Tie!,[Claudia]Ich habe Papier. Unentschieden!
+sc4060:217,Claudia,"[Claudia]I won! Wait, I have to lose? What?!","[Claudia]Ich habe gewonnen! Warte, ich muss verlieren? Was?!"
+sc4060:218,Claudia,[Claudia]I lost!,[Claudia]Ich habe verloren!
+sc4060:219,Claudia,[Claudia]It's a tie! It's a tie!,"[Claudia]Unentschieden, unentschieden!"
+sc4060:220,Claudia,"[Claudia]It was for a special event at the bakery? If I'd known that, I'd have tried harder!","[Claudia]Das ist für eine besondere Aktion in der Bäckerei? Wenn ich das gewusst hätte, hätte ich mich mehr angestrengt!"
+sc4060:221,Claudia,"[Claudia]Hi, Jr.! ♪ Listen to what Dominic at the cleaners said!","[Claudia]Hi, Jr.! ♪ Hör dir mal an, was Dominic in der Reinigung gesagt hat!"
+sc4060:222,Claudia,[Claudia]He said his mommy won't pay any attention to him at all! This is why adults are such a pain.,"[Claudia]Er sagt, dass sich seine Mama überhaupt nicht um ihn kümmert! Darum mag er auch keine Erwachsenen."
+sc4060:223,Claudia,[Claudia]Dominic said he's planning a really cool joke!,"[Claudia]Dominic sagt, das er einen ganz tollen Plan hat!"
+sc4060:224,Claudia,[Claudia]I saw Caito reading a book the other day. Want to know what it was called?,"[Claudia]Ich habe neulich gesehen, wie Caito ein Buch gelesen hat. Möchtest du wissen, wie es hieß?"
+sc4060:225,talk.menuAddItem,"Please tell me.\nHmm, I don't really need to know.","Bitte sag es mir.\nHm, eigentlich möchte ich es gar nicht wissen."
+sc4060:226,Claudia,"[Claudia]Um, well, I can't read hard words, so I asked Mommy about it. Mommy told me it's called, ""Rules of High Society.""","[Claudia]Äh, nun, ich kann so etwas nicht lesen, also habe ich Mami danach gefragt. Sie sagte, es hießt ""Regeln der High-Society."""
+sc4060:227,Claudia,[Claudia]Oh. Then I'm not telling you!,[Claudia]Oh. Dann sage ich es dir auch nicht!
+sc4060:228,Claudia,[Claudia]You know what? Sheila's place rents out clothes now!,[Claudia]Wisst ihr was? Bei Sheila kann man jetzt auch Kleidung leihen!
+sc4060:229,Claudia,[Claudia]I want to borrow those clothes that brides wear.,[Claudia]Ich möchte so gern ein Brautkleid ausleihen.
+sc4060:230,Buzz,"[Buzz]A Smile Bakery festival? I just gotta play rock-paper-scissors, right?","[Buzz]Ein Smile-Bakery-Festival? Ich muss nur Schnick-Schnack-Schnuck spielen, ja?"
+sc4060:231,Buzz,"[Buzz]Okay, one, two, three, go!","[Buzz]O. K., eins, zwei, drei, los!"
+sc4060:232,Buzz,[Buzz]I picked rock! It's a tie!,[Buzz]Ich habe den Stein. Es steht unentschieden!
+sc4060:233,Buzz,[Buzz]I picked scissors! Guess I lose.,[Buzz]Ich habe die Schere. Dann habe ich wohl verloren.
+sc4060:234,Buzz,[Buzz]I picked paper! Damn! I won!,[Buzz]Ich habe Papier! Verdammt! Gewonnen!
+sc4060:235,Buzz,[Buzz]I picked rock! Damn! I won!,[Buzz]Ich habe den Stein! Verdammt! Gewonnen!
+sc4060:236,Buzz,[Buzz]I picked scissors! It's a tie!,[Buzz]Ich habe die Schere. Es steht unentschieden!
+sc4060:237,Buzz,[Buzz]I picked paper! Guess I lose.,[Buzz]Ich habe Papier. Dann habe ich wohl verloren.
+sc4060:238,Buzz,[Buzz]I picked rock! Guess I lose.,[Buzz]Ich habe den Stein. Dann habe ich wohl verloren.
+sc4060:239,Buzz,[Buzz]I picked scissors! Damn! I won!,[Buzz]Ich habe die Schere! Verdammt! Gewonnen!
+sc4060:240,Buzz,[Buzz]I picked paper! It's a tie!,[Buzz]Ich habe Papier. Es steht unentschieden!
+sc4060:241,Buzz,"[Buzz]Dammit, I won!","[Buzz]Verdammt, ich habe gewonnen!"
+sc4060:242,Buzz,"[Buzz]Hehe, sorry! Looks like I lost!","[Buzz]Hehe, tut mir Leid! Sieht ganz so aus, als hätte ich verloren!"
+sc4060:243,Buzz,"[Buzz]Hmm, it's a tie.","[Buzz]Hmm, unentschieden."
+sc4060:244,Buzz,[Buzz]Johnny has some interesting ideas sometimes.,[Buzz]Johnny hat zuweilen wirklich interessante Ideen.
+sc4060:245,Buzz,"[Buzz]Little Master, please help! You know that cat, Josephine, that King has? It's been acting strange lately!","[Buzz]Bitte hilf mir, Kleiner Meister! Du kennst doch diese Katze Josephine, die King gehört? Sie benimmt sich in letzter Zeit so merkwürdig!"
+sc4060:246,Buzz,"[Buzz]That's a problem because King is now in a bad mood and harassing everyone! I've known him for a long time, and now every time we run into each other, he won't leave me alone!","[Buzz]Das ist ein Problem, denn King hat jetzt schlechte Laune und ärgert jeden! Ich kenne ihn nun schon sehr lange, und wenn ich ihn jetzt treffe, will er mich gar nicht mehr in Ruhe lassen!"
+sc4060:247,Buzz,"[Buzz]Unfortunately, there's no nanotreatment veterinarian on the Foundation! Do you know anyone, Little Master?","[Buzz]Leider gibt es keinen Nanobehandlungstierarzt in der Stiftung. Kennst du vielleicht einen, Kleiner Meister?"
+sc4060:248,Buzz,[Buzz]Do you know about the job of delivering letters?,"[Buzz]Weißt du, was ein Briefträger ist?"
+sc4060:249,talk.menuAddItem,"No, I don't!\nOf course I do!","Nein, das weiß ich nicht.\nNatürlich weiß ich das!"
+sc4060:250,Buzz,"[Buzz]It seems that back in the days before the U.M.N. transport technology existed, some people worked delivering packages and letters by hand! Those delivery people liked to use the catch phrase, ""We deliver sincerity."" It seems there's a delivery agency still around that copies that style and delivers individual packages by hand! If you ask me, I don't really see what the difference is between using that and the U.M.N. Either way, you're having someone else do it for you.","[Buzz]Anscheinend haben zu der Zeit, als es die U.M.N.-Transporttechnologie noch nicht gab, einige Leute Pakete und Briefe persönlich zugestellt! Diese Lieferanten sagten immer: ""Wir liefern Aufrichtigkeit"". Es soll irgendwo einen Lieferdienst geben, der das ebenso macht und individuelle Päckchen persönlich zustellt! Ich persönlich sehe keinen großen Unterschied zwischen ihnen und dem U.M.N. Bei beiden überlässt man die Arbeit einem anderen."
+sc4060:251,Buzz,[Buzz]That's a strange thing for someone your age to know.,"[Buzz]Es ist schon komisch, dass jemand in deinem Alter so etwas kennt."
+sc4060:252,Buzz,"[Buzz]The Ariadne Flower? Sure, I know about it! Though after what happened to Ariadne, you can't get natural ones anymore.","[Buzz]Die Ariadneblume? Sicher kenne ich die! Aber nachdem, was mit Ariadne geschehen ist, findet man allerdings keine natürlichen mehr."
+sc4060:253,Buzz,"[Buzz]The Ariadne Flower blooms in the spring. After what happened to Ariadne, seeds known as Spring Seeds have been selling at a tremendous price!","[Buzz]Die Ariadneblume blüht im Frühling. Nach dem, was mit Ariadne geschehen ist, werden Frühlingskeime zu einem unglaublich hohen Preis verkauft!"
+sc4060:254,Patricia,"[Patricia]Oh, I've heard about that! The Smile Bakery bread festival, right? You have to play rock-paper-scissors?","[Patricia]Oh, davon habe ich schon gehört! Das Smile-Bakery-Brotfestival, nicht wahr? Man muss Schnick-Schnack-Schnuck spielen?"
+sc4060:255,Patricia,"[Patricia]Ready? One, two, three, go!","[Patricia]Bereit? Eins, zwei, drei, los!"
+sc4060:256,Patricia,[Patricia]I pick rock. It's a tie!,[Patricia]Ich nehme den Stein. Unentschieden!
+sc4060:257,Patricia,[Patricia]I pick scissors. I lose!,[Patricia]Ich nehme die Schere. Ich verliere!
+sc4060:258,Patricia,[Patricia]I pick paper. I win!,[Patricia]Ich nehme Papier. Ich gewinne!
+sc4060:259,Patricia,[Patricia]I pick rock. I win!,[Patricia]Ich nehme den Stein. Ich gewinne!
+sc4060:260,Patricia,[Patricia]I pick scissors. It's a tie!,[Patricia]Ich nehme die Schere. Unentschieden!
+sc4060:261,Patricia,[Patricia]I pick paper. I lose!,[Patricia]Ich nehme Papier. Ich verliere!
+sc4060:262,Patricia,[Patricia]I pick rock. I lose!,[Patricia]Ich nehme den Stein. Ich verliere!
+sc4060:263,Patricia,[Patricia]I pick scissors. I win!,[Patricia]Ich nehme die Schere. Ich gewinne!
+sc4060:264,Patricia,[Patricia]I pick paper. It's a tie!,[Patricia]Ich nehme Papier. Unentschieden!
+sc4060:265,Patricia,"[Patricia]Hmm, I won!","[Patricia]Hmm, ich habe gewonnen!"
+sc4060:266,Patricia,[Patricia]I lost!,[Patricia]Ich habe verloren!
+sc4060:267,Patricia,[Patricia]Looks like a tie.,[Patricia]Sieht nach einem Unentschieden aus.
+sc4060:268,Patricia,[Patricia]I love that bakery's special promotions!,[Patricia]Ich liebe diese besonderen Aktionen der Bäckereien!
+sc4060:269,Patricia,"[Patricia]You might already know about this, but the Foundation has night and day cycles set by adjusting the angles of mirrors.","[Patricia]Ihr wisst das vielleicht schon, aber in der Stiftung gibt es Tag- und Nachtzyklen, die man durch Drehen der Spiegel verändert."
+sc4060:270,Patricia,"[Patricia]The reason I'm mentioning this is because a friend of mine on Second Miltia told me that she sent a letter regarding night and day on Second Miltia, but it hasn't arrived yet.","[Patricia]Ich erwähne das aus dem Grund, weil mir eine Freundin von Zweit-Miltia einen Brief über Tag und Nacht auf Zweit-Miltia geschickt hat, der aber noch nicht angekommen ist."
+sc4060:271,Patricia,"[Patricia]I bet you're thinking, these days you can just use the U.M.N. transport instead of writing a letter, right? But you're wrong! Those diamond-shaped letters are the proof of our friendship!","[Patricia]Ihr denkt jetzt bestimmt, dass man heutzutage einfach den U.M.N.-Transport benutzt, anstatt einen Brief zu schreiben, richtig? Aber da irrt ihr euch! Diese karoförmigen Briefe sind der Beweis unserer Freundschaft!"
+sc4060:272,Patricia,[Patricia]You must be the person from Sincere Deliveries who's delivering the diamond letter from my friend. ♪ Please give it to me!,[Patricia]Ihr seid bestimmt vom Aufrichtigkeitslieferdienst und bringt mir den Karobrief meiner Freundin. ♪ Bitte gebt ihn mir!
+sc4060:273,talk.menuAddItem,Hand it over.\nDon't hand it over.,Den Brief übergeben.\nDen Brief nicht übergeben.
+sc4060:274,Patricia,[Patricia]I knew you still had respect in you! Thank you so much. May you find happiness.,"[Patricia]Ich wusste, dass ihr euch noch respektiert! Vielen Dank. Mögt ihr das Glück finden."
+sc4060:275,Patricia,"[Patricia]Oh, fate is such a cruel thing.","[Patricia]Oh, das Schicksal meint es nicht gut mit mir."
+sc4060:276,Patricia,"[Patricia]Miltia has a natural day and night cycle, unlike the Foundation. My friend always puts her impressions of it into very poetic letters. I'm always looking forward to them.","[Patricia]Miltia hat einen natürlichen Tages- und Nachtzyklus, anders als die Stiftung. Meine Freundin schreibt ihre Eindrücke immer sehr poetisch nieder. Ich freue mich stets sehr auf ihre Briefe."
+sc4060:277,Patricia,[Patricia]The letter never got here. Has my friend forgotten about me?,[Patricia]Der Brief ist nie hier angekommen. Hat mich meine Freundin etwa vergessen?
+sc4060:278,Harold,"[Harold]Ah, this must be that festival Johnny planned, right? I never lose at rock-paper-scissors!","[Harold]Ah, dies muss das Festival sein, dass Johnny geplant hat, ja? Ich verliere nie beim Schnick-Schnack-Schnuck!"
+sc4060:279,Harold,"[Harold]Ready? One, two, three, go!","[Harold]Bereit? Eins, zwei, drei, los!"
+sc4060:280,Harold,[Harold]I picked rock. It's a tie!,[Harold]Ich habe den Stein. Es steht unentschieden!
+sc4060:281,Harold,[Harold]I picked scissors. Oh! I lost!,[Harold]Ich habe die Schere. Oh! Ich habe verloren!
+sc4060:282,Harold,[Harold]I picked paper. I won?!,[Harold]Ich habe  Papier und gewonnen?!
+sc4060:283,Harold,[Harold]I picked rock. I won?!,[Harold]Ich habe  den Stein und gewonnen?!
+sc4060:284,Harold,[Harold]I picked scissors. It's a tie!,[Harold]Ich habe die Schere. Es steht unentschieden!
+sc4060:285,Harold,[Harold]I picked paper. Oh! I lost!,[Harold]Ich habe Papier. Oh! Ich habe verloren!
+sc4060:286,Harold,[Harold]I picked rock. Oh! I lost!,[Harold]Ich habe den Stein. Oh! Ich habe verloren!
+sc4060:287,Harold,[Harold]I picked scissors. I won?!,[Harold]Ich habe  die Schere und gewonnen?!
+sc4060:288,Harold,[Harold]I picked paper. It's a tie!,[Harold]Ich habe Papier. Es steht unentschieden!
+sc4060:289,Harold,"[Harold]Shoot, I won...","[Harold]Mist, ich habe gewonnen ... "
+sc4060:290,Harold,[Harold]I lost!,[Harold]Ich habe verloren!
+sc4060:291,Harold,[Harold]A tie?,[Harold]Unentschieden?
+sc4060:292,Harold,"[Harold]That was fun, man!",[Harold]Das hat Spaß gemacht!
+sc4060:293,Harold,"[Harold]Hey, Little Master! I heard a rumor about that Caito guy who runs the Ironman. Do you know what it is?",[Harold]Kleiner Meister! Ich habe ein Gerücht über diesen Caito aus dem Ironman gehört. Willst du es auch hören?
+sc4060:294,talk.menuAddItem,What rumor?\nI'm not really interested.,"Was für ein Gerücht?\nNein, kein Interesse."
+sc4060:295,Harold,"[Harold]I heard he's really into maids, especially ones in pink outfits! It's so funny to think of a big tough guy like him being like that! Supposedly, he wants all of his waitresses to wear maid outfits!","[Harold]Ich habe gehört, dass er Mädchen mag, besonders welche in rosafarbener Kleidung! Es ist so witzig, dass ein großer Kerl wie er auf so etwas steht! Stell dir nur vor, er würde all seine Kellnerinnen so anziehen!"
+sc4060:296,Harold,[Harold]Really? I think it's pretty funny.,[Harold]Wirklich? Ich finde es ziemlich witzig.
+sc4060:297,Harold,"[Harold]You know that antique book, ""Rules of High Society,"" that everyone's talking about, right? Well, guess what? I found another paper book a lot like it! Want to know about it?","[Harold]Kennst du dieses alte Buch, ""Regeln der High-Society,"" über das alle reden? Weißt du was? Ich habe ein anderes Buch aus Papier gefunden, das ihm sehr ähnlich ist. Willst du mehr darüber erfahren?"
+sc4060:298,talk.menuAddItem,"Yes, I'm interested in old books, too!\nHmm, not really.","Ja, ich interessiere mich auch sehr für alte Bücher!\nHm, eigentlich nicht."
+sc4060:299,Harold,"[Harold]I see! Well, the book is titled the ""Entertainment Guide""! Both of the books paint a faithful picture of the daily lives of people long ago. And what's so great about this book is how easy the contents are to understand!","[Harold]Verstehe. Nun, das Buch heißt ""Unterhaltungsführer""! Beide Bücher beschreiben eindrucksvoll das tägliche Leben vor langer Zeit. Und was so toll daran ist, ist, dass diese Bücher so leicht verstehen kann!"
+sc4060:300,Harold,"[Harold]Oh, well, I certainly wouldn't tell someone who's not interested in listening.","[Harold]Oh, also wenn es dich nicht interessiert, dann werde ich es dir bestimmt nicht erzählen."
+sc4060:301,Harold,[Harold]Do you know about the Power Battery that Vector sells?,"[Harold]Kennst du die Batterie, die Vector verkauft?"
+sc4060:302,talk.menuAddItem,No\nYes,Nein\nJa
+sc4060:303,Harold,"[Harold]It's a top-of-the-line, long-life rechargeable battery. But it's so expensive and its use is so limited, that they don't sell them just anywhere!","[Harold]Das ist eine hervorragende langlebige, wieder aufladbare Batterie. Aber sie ist so teuer und kaum einsetzbar, sodass sie fast nirgendwo mehr verkauft wird!"
+sc4060:304,Harold,"[Harold]Oh. If you know about that battery, you must be a pretty big robot enthusiast! ","[Harold]Oh. Wenn du die Batterie schon kennst, dann begeisterst du dich bestimmt auch für Roboter! "
+sc4060:305,Darrel,"[Darrel]I'm the architect who built the statue in this district. What? You're investigating the problem with that statue?! I...I'm sorry! I didn't mean to keep it a secret! Here's the blueprint! If you take it to any research facility, they should be able to figure the trick out! Please forgive me!","[Darrel]Ich bin der Architekt, der die Statue in diesem Bezirk gebaut hat. Was? Ihr untersucht das Problem mit der Statue. Tut mir Leid, ich wollte das nicht verheimlichen! Hier ist die Blaupause! Wenn ihr sie zu einer Forschungseinrichtung bringt, müsste man den Trick dort entdecken können. Bitte vergebt mir!"
+sc4060:306,talk.smsg,You obtained the Statue Blueprint!,Du hast die Statuenblaupause erhalten!
+sc4060:307,Darrel,"[Darrel]I gave you the blueprint for the statue! If you check it, you'll be able to figure out the trick to that statue!","[Darrel]Ich habe euch die Blaupause für die Statue gegeben! Wenn ihr sie überprüfen lasst, wisst ihr bald, was mit der Statue los ist!"
+sc4060:308,Bonny,[Bonny]What? You need somethin' from me?,[Bonny]Was? Wollt ihr etwas von mir?
+sc4060:309,talk.menuAddItem,Give back the Captain's log!\nNot really.,Gib das Logbuch des Captains zurück!\nEigentlich nicht.
+sc4060:310,Bonny,"[Bonny]Oh, the Captain's log from the freighter? I already snuck it back to where I got it from! Man, the security wasn't any better the second time, either! Hmm? You look like you've still got something to say.","[Bonny]Oh, das Captainlogbuch vom Frachter? Ich habe es bereits wieder dorthin zurückgebracht, von wo ich es gestohlen habe! Mann, beim zweiten Mal war die Sicherheit auch nicht besser! Hmm? Ihr seht aus, als wolltet ihr noch etwas sagen."
+sc4060:311,talk.menuAddItem,"Aren't you the one that has something to say?\nNo, I'm done.","Bist du nicht diejenige, die etwas sagen sollte?\nNein, ich bin fertig."
+sc4060:312,Bonny,"[Bonny]Wh...what? Even if, and I mean if, I had some problem, are you saying you'd listen to me and help me out?","[Bonny]Wa... was? Selbst falls, und ich meine falls, ich ein Problem hätte, dann würdet ihr mich anhören und mir helfen?"
+sc4060:313,talk.menuAddItem,Of course!\nLife isn't that easy.,Natürlich!\nSo läuft das im Leben nicht.
+sc4060:314,Bonny,[Bonny]Really?,[Bonny]Wirklich?
+sc4060:315,Bonny,[Bonny]Man! People are cold these days!,[Bonny]Mann! Die Leute sind heutzutage aber wirklich kaltherzig!
+sc4060:316,Bonny,"[Bonny]If you don't have any business with me, then stop staring! I'm tired of people looking at me like I'm garbage!","[Bonny]Hört auf mich anzustarren, wenn ihr nichts von mir wollt! Ich bin es Leid, dass mich die Leute ansehen, als wäre ich Abfall!"
+sc4060:317,Bonny,"[Bonny]Humph! I'm in a bad mood right now, so leave me alone!","[Bonny]Hmpf! Ich habe jetzt schlechte Laune, also lasst mich lieber in Ruhe!"
+sc4060:318,Bonny,"[Bonny]Well, you might know about this already, but I'm kinda famous as a thief! But do you remember when we first ran into each other? I stole the teddy bear from that girl? I never even thought about stealing things from someone helpless before and certainly not a teddy bear from a little girl! But there was a reason why I stole it! That teddy bear is the same one my Dad gave me! He died when I was little, and it was the last thing he bought me. When I saw it, I just took it without even thinking! Afterwards I spent time thinking about a lot of things, like how if Dad knew I was doing things like this, he'd probably be sad. After that, I decided I was gonna live an honest life! So, now, I'm looking for a job. I'm having a hard time finding one, though, and I'm getting irritated! Well, now that I've told you this embarrassing story, do you think you could help me find a job?","[Bonny]Ihr wisst es vielleicht, aber ich bin eine berühmte Diebin! Aber erinnert ihr euch auch noch, wie wir uns das erste Mal begegnet sind? Als ich diesem Mädchen den Teddy gestohlen habe? Ich hätte nie geglaubt, dass ich mal einen Hilfosen bestehle, und schon gar nicht, dass ich einem kleinen Mädchen den Teddy klaue! Aber ich habe ihn aus einem guten Grund gestohlen! Dieser Teddy sah genauso aus wie der, den mir mein Papa geschenkt hat! Er starb, als ich noch klein war, und es war das letzte, was er mir gekauft hat. Als ich ihn sah, nahm ich ihn ohne nachzudenken! Später habe ich über viele Dinge nachgedacht, beispielsweise dass mein Papa, wenn er wüsste, dass ich so etwas mache, sehr traurig wäre. Danach entschied ich mich, ein ehrliches Leben zu führen! Und jetzt suche ich einen Job. Aber es fällt mir schwer, einen zu finden, und das verwirrt mich! Jetzt, da ich euch das alles erzählt habe, könnt ihr mir vielleicht dabei helfen einen Job zu finden?"
+sc4060:319,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc4060:320,Bonny,[Bonny]Seriously?! Thanks!,[Bonny]Im Ernst?! Danke!
+sc4060:322,Bonny,"[Bonny]Actually, I already have a place in mind! You know that bar, the Ironman, in the next district? They're hiring waitresses right now! I bet I could do that. I really want this job! But if I'm gonna get it, I'll need a pretty dress and a book on manners! Okay, then, I'm going to go on ahead to the Ironman! When you're ready, come talk to me!","[Bonny]Ich habe sogar schon etwas im Sinn! Kennt ihr die Bar Ironman im nächsten Bezirk? Sie suchen gerade eine neue Kellnerin! Ich wette, dass ich das hinbekommen könnte. Ich möchte diesen Job wirklich haben! Aber um ihn zu bekommen brauche ich ein hübsches Kleid und ein Buch über Manieren! O. K., dann werde ich mal gleich zum Ironman gehen! Redet wieder mit mir, wenn ihr bereit seid!"
+sc4060:323,Bonny,"[Bonny]Humph! You're just like all the others! You just think of me as some low-life thief, don't you?!","[Bonny]Hmpf! Ihr seid wie all die anderen! Ihr seht mich als niedrige Lebensform an, nicht wahr?!"
+sc4060:324,Roy,"[Roy]Oh dear! Oh dear! What's the problem, you ask? Well, a long time ago, I put a time capsule in the place where I was working! I was looking forward to opening it decades later, but circumstances have made it impossible for me to get back to where I hid it! To put it simply, I forgot where I hid it! Where in the world did I put it? Oh, I know! Your timing is perfect! How about searching for the time capsule for me?","[Roy]Oje! Oje! Ihr wollt wissen, was das Problem ist? Also vor langer Zeit habe ich an meinem Arbeitsplatz eine Zeitkapsel angebracht! Ich habe mich darauf gefreut, sie Jahrzehnte später wieder zu öffnen, aber aufgrund der Umstände komme ich nicht mehr an das Versteck heran! Ehrlich gesagt, ich habe vergessen, wo ich sie versteckt habe! Wo in aller Welt habe ich sie nur hingetan? Oh, ich weiß! Euer Timing ist perfekt! Wie wäre es, wenn ihr die Zeitkapsel für mich suchen geht?"
+sc4060:325,Roy,[Roy]Thank you so much! My memory's just not what it used to be.,"[Roy]Vielen Dank! Mein Gedächtnis ist auch nicht mehr das, was es mal war."
+sc4060:327,Roy,"[Roy]It was at a factory. That's all I can remember. At any rate, if you find that time capsule and bring the contents to me, I'll give you an unbelievable reward!","[Roy]Es war in einer Fabrik. An mehr erinnere ich mich nicht. Wenn ihr die Zeitkapsel findet und sie mir bringt, bekommt ihr auf jeden Fall eine unglaubliche Belohnung!"
+sc4060:328,Roy,[Roy]What?! How can you be so cold-hearted?!,[Roy]Was?! Wie könnt ihr nur so kaltherzig sein?!
+sc4060:330,Roy,"[Roy]Oh! This is it! This is it! This is the item from my memories! Hmm? You want to see it? I'd really rather not show it to you. I mean, it's...well...it's a naughty little book! Here, take this instead!","[Roy]Oh! Das ist sie! Das ist sie! Das ist der Gegenstand aus meinen Erinnerungen! Hmm? Ihr wollt sie sehen? Ich möchte sie euch eigentlich nicht zeigen. Ich meine, es ist ... also es ist ein unanständiges kleines Buch! Hier, nehmt stattdessen das!"
+sc4060:331,talk.msgDtl,You obtained Skill Upgrade E x6!,Du hast Fähigkeitsaufwertung E x6 erhalten!
+sc4060:332,Roy,"[Roy]If you're done here, would you hurry up and go? I'm going to get a little naughty for the first time in fifty years! Hehehe!","[Roy]Wenn ihr hier fertig seid, könntet ihr euch dann beeilen und gehen? Ich werde zum ersten Mal seit fünfzig Jahren wieder ein klein wenig unanständig werden! Hehehe!"
+sc4060:333,talk.smsg,Return to King's hideout?,Zu Kings Versteck zurückkehren?
+sc4060:334,Johnny,"[Johnny]Okay, listen to this. I made this Smile Bakery what it is today by putting together countless promotions, and it's all been for my beloved Mina. Anyway, this time, I'm seriously thinking of proposing to her, but to do that I have to prove to Farouk that I'm dependable! So, what I've thought of is the ""Rock-Paper-Scissors Bread Festival."" Cool, huh? In this fabulous festival, a Smile Bakery employee will go out and play rock-paper-scissors with the public, and if the employee wins, we'll give the customer a discount! What? Why does the customer get a discount when they lose? Hey, don't ask stupid questions, all right? Just listen. The concept of this promotion is to see just how much we can please the customer! The problem is, the Smile Bakery only has three employees: Mina, Farouk, and me. Well, there is that idiot Axel, but he doesn't count because he can't do squat. Now, Mina is busy at the cash register, Farouk is busy baking, and I'm busy getting customers. And right as I was wondering who could go out and do the rock-paper-scissors, you guys showed up. So I'm assigning the job to you! Well? Will you give it a try?","[Johnny]O. K., hört euch das an. Ich habe die Smile Bakery zu dem gemacht, was sie heute ist, indem ich endlose Aktionen durchgeführt habe, und all das für meine geliebte Mina. Dieses Mal denke ich jedoch ernsthaft daran, ihr einen Heiratsantrag zu machen, aber dazu muss ich Farouk erst beweisen, dass er sich auf mich verlassen kann! Ich habe mir daher das ""Schnick-Schnack-Schnuck-Brotfestival"" ausgedacht. Cool, was? Bei diesem großartigen Festival geht ein Angestellter der Smile Bakery hinaus und spielt Schnick-Schnack-Schnuck mit den Leuten, und wenn der Angestellte gewinnt, bekommt der Kunde einen Rabatt! Was? Warum der Kunde einen Rabatt bekommt, wenn er verliert? Stellt nicht so dumme Fragen, ja? Hört einfach zu. Das Konzept dieser Aktion ist, herauszufinden, wie gut wir den Kunden zufrieden stellen können! Das Problem ist nur, dass die Smile Bakery nur drei Angestellte hat: Mina, Farouk und mich. Also es gibt da noch diesen Idioten Axel, aber der zählt nicht. Mina ist mit der Kasse beschäftigt, Farouk muss backen und ich muss die Kunden bedienen. Und gerade als ich überlegt habe, wer rausgehen und Schnick-Schnack-Schuck spielen kann, taucht ihr auf. Also werdet ihr den Job machen! Na? Versucht ihr es?"
+sc4060:335,Johnny,[Johnny]All right! Thanks! ,[Johnny]In Ordnung! Danke! 
+sc4060:336,Johnny,"[Johnny]Okay then, I'll give you a brief explanation on how this event works. Talk to everyone living in this district! Once you talk to them, you'll begin playing rock-paper-scissors. The game is best out of three. If you lose, this whole project could end in failure, so be careful! Once you've finished playing with everyone, come back and talk to me! Good luck!","[Johnny]O. K., ich werde euch kurz erklären, wie das alles funktioniert. Redet mit allen, die in diesem Bezirk leben! Wenn ihr mit ihnen redet, beginnt Schnick-Schnack-Schnuck zu spielen. Ihr spielt insgesamt dreimal. Wenn ihr verliert, könnte das ganze Projekt scheitern, seid also vorsichtig! Kommt wieder zu mir, wenn ihr mit allen gespielt habt! Viel Glück!"
+sc4060:337,Johnny,[Johnny]Hmm. I'm impressed you weren't mesmerized by my persuasive speech!,"[Johnny]Hmm. Ich bin beeindruckt, dass euch meine überzeugende Rede nicht fasziniert hat!"
+sc4060:338,Johnny,"[Johnny]All right! Looks like you've had a good run of victories! Thanks to you, business at the Smile Bakery is doing great and Farouk now thinks of me as a real man!","[Johnny]O. K.! Das sieht ja ganz so aus, als hättet ihr einige Male gewonnen! Dank euch läuft das Geschäft in der Smile Bakery gut und Farouk hält mich jetzt für einen richtigen Mann!"
+sc4060:339,Johnny,"[Johnny]It's not much, but please take this!","[Johnny]Es ist nur eine Kleinigkeit, aber bitte nehmt das!"
+sc4060:340,talk.msgDtl,"You can now use the Double Attack ""Cross Fist""! Cross Fist is a Double Attack for Ziggy and KOS-MOS.","Du kannst jetzt den Doppelangriff ""Kreuzfaust"" verwenden! Die Kreuzfaust ist ein Doppelangriff für Ziggy und KOS-MOS."
+sc4060:341,Johnny,"[Johnny]Now I can go out and propose to Mina! Thanks, guys!",[Johnny]Jetzt kann ich um Minas Hand anhalten! Vielen Dank!
+sc4060:342,Johnny,[Johnny]Hmmm? What the? You've hardly won at all! This project is a failure!,[Johnny]Hmmm? Was zum? Ihr habt ja fast nie gewonnen! Dieses Projekt ist ein völliger Fehlschlag!
+sc4060:344,Johnny,"[Johnny]Oh, well. Here's a reward for your efforts.","[Johnny]Oh, nun ja. Hier ist eine Belohnung für eure Mühe."
+sc4060:345,Johnny,"[Johnny]Well, there's no point in blaming this on you. The fact that this project ended in failure just means my idea wasn't interesting. Don't worry, though, there are plenty more ideas where that came from! Thanks anyway!","[Johnny]Ich kann euch wohl kaum die Schuld dafür geben. Dieses Projekt ist nur gescheitert, weil meine Idee nicht interessant genug war. Aber macht euch keine Sorgen, ich habe noch unzählige neue Ideen! Trotzdem vielen Dank!"
+sc4060:347,Important Announcement from Johnny!,[Important Announcement from Johnny!]The Rock-Paper-Scissors Bread Festival is almost here!,[Ankündigung von Johnny!]Das Schnick-Schnack-Schnuck-Brotfestival wird bald beginnen!
+sc4060:348,Announcement from Johnny!,[Announcement from Johnny!]The Rock-Paper-Scissors Bread Festival is now underway!,[Ankündigung von Johnny!]Das Schnick-Schnack-Schnuck-Brotfestival hat begonnen!
+sc4060:349,Thank You from Johnny,[Thank You from Johnny]Thank you all for your participation in the Rock-Paper-Scissors Bread Festival!,[Danke von Johnny]Danke für die Teilnahme am Schnick-Schnack-Schnuck-Brotfestival!
+sc4060:351,Good News from Lavare!,[Good News from Lavare!]We've begun renting costumes! We also have maid outfits! ♪,"[Gute Nachricht von Lavare!]Wir haben damit begonnen, Kostüme zu verleihen! Wir haben auch Kellnerinnenuniformen! ♪"
+sc4060:352,talk.msgDtl,The vibration checker is reacting. What would you like to do?,Der Vibrationsprüfer reagiert. Was möchtest du jetzt machen?
+sc4060:353,talk.menuAddItem,Check the reaction again.\nLeave it alone.\nRegister it as the matching ring and pick it up.,Erneut Reaktion prüfen.\nIgnorieren.\nIhn als passenden Ring anerkennen und aufheben.
+sc4060:354,talk.smsg,Reaction check complete.,Reaktionstest beendet.
+sc4060:355,talk.smsg,You left the ring alone.,Du lässt den Ring liegen.
+sc4060:356,talk.msgDtl,"Once you pick up a ring, the vibration checker will cease functioning. You will not be able to search for rings anymore. Are you sure?","Sobald du einen Ring aufhebst, funktioniert der Vibrationsprüfer nicht mehr. Du kannst dann nicht länger nach Ringen suchen. Bist du dir sicher?"
+sc4060:357,talk.menuAddItem,"Yes.\nNo, don't pick it up.","Ja.\nNein, nicht aufheben."
+sc4060:358,talk.smsg,You obtained an Engagement Ring!,Du hast einen Verlobungsring gefunden!
+sc4060:359,talk.smsg,Here we give praise to a hero who stood fast in defense of the Foundation. ―Gaignun Kukai,"Hier preisen wir einen Helden, der die Stiftung standhaft verteidigt hat. - Gaignun Kukai"
+sc4060:360,talk.smsg,Please enter the unlock code.,Bitte den Freischaltkode eingeben.
+sc4060:361,talk.msgDtl,Correcting the statue.,Statue wird korrigiert.
+sc4060:363,talk.smsg,Unlock code authorization failed.,Autorisierung des Freischaltkodes fehlgeschlagen.

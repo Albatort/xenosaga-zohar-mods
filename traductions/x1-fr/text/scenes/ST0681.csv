@@ -1,0 +1,10 @@
+id,context,original,text
+ST0681:139,ST0681.<init>,"The anti-intruder program has been activated. All crew in affected sectors, please evacuate immediately.",Le programme anti-intrusion a été activé. Tous les membres d'équipage sont priés d'évacuer les lieux.
+ST0681:135,ST0681.<init>,"Repeat. Crew in affected sectors, please evacuate immediately.","Je répète. A tous les membres d'équipage, veuillez évacuer les lieux."
+ST0681:133,Shion,"If we use the electromagnetic floor, we might be able to slow down the enemies a bit!","Si nous utilisons le sol électromagnétique, nous serons capable de ralentir un peu les ennemis !"
+ST0681:132,Shion,Here's our chance. We have to get to the hangar right away...,C'est le moment. Nous devons atteindre le hangar...
+ST0681:134,KOS-MOS,"Our priority is to get rid of the mother ship that raided the hangar. Considering the current situation, if we confront the Auto-Techs here, we will waste 2143.15 seconds.","Notre priorité est d'éliminer le vaisseau mère qui a envahi le hangar. Dans la situation actuelle, affronter les Auto-Techs ici nous ferait perdre 2143,15 secondes."
+ST0681:137,KOS-MOS,Successfully prevented enemy Auto-Techs from invading ship. Shifting to primary objective -- eliminating the mother ship.,Invasion des Auto-Techs ennemis empêchée. Passage à l'objectif principal : éliminer le vaisseau mère.
+ST0681:136,chaos,"So this is what the program is for. Good going, Captain.","C'est donc à ça que sert ce programme. Bien joué, Capitaine."
+ST0681:140,chaos,The enemy is in the hangar...,L'ennemi est dans le hangar...
+ST0681:141,chaos,We have to do something quickly!!,Il faut vite faire quelque chose !!

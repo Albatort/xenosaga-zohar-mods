@@ -1,0 +1,10 @@
+id,context,original,text
+8035:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8035:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8035:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8035:113,Shion,"[Shion]So, they've canceled the project.<f>",[Shion]Alors ils ont abandonné le projet.<f>
+8035:115,Shion,[Shion]It's my fault. Kevin would be sad.<f>,[Shion]C'est ma faute.\nKevin ne l'aurait pas voulu.<f>
+8035:117,Shion,[Shion]Everything is unfinished. I'm sure\neven KOS-MOS won't be\nsatisfied.<f>,[Shion]Mais tout n'est pas terminé.\nMême KOS-MOS ne serait pas\nsatisfaite.<f>
+8035:119,Shion,"[Shion]No, I'm the one who's not\nsatisfied.<f>","[Shion]Non, c'est moi qui ne suis pas\nsatisfaite.<f>"
+8035:121,Shion,[Shion]I can't go on leaving things\nunfinished like this.<f>,[Shion]Je ne peux pas rester sans\nrien faire.<f>
+8035:123,Shion,[Shion]I have to go see KOS-MOS.<f>,[Shion]Je dois aller voir KOS-MOS.<f>

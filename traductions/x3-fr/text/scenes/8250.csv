@@ -1,0 +1,14 @@
+id,context,original,text
+8250:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8250:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8250:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8250:114,Jr.,"[Jr.]Hey, Shion! You're looking well!<f>","[Jr.]Hé, Shion ! Tu as l'air en forme !<f>"
+8250:116,Shion,"[Shion]Looks like you're all doing good, too.<f>",[Shion]Vous tous aussi on dirait.<f>
+8250:120,Shion,[Shion]Jin?!<f>,[Shion]Jin !<f>
+8250:122,Shion,[Shion]That's right. I completely forgot\nyou were with them.<f>,"[Shion]Ah, c'est vrai. J'avais oublié\nque tu les avais rejoint.<f>"
+8250:124,Jin,[Jin]Is that any way to greet the brother\nyou haven't seen in a while?<f>,[Jin]Est-ce là ta façon d'accueillir\nton frère que tu n'as pas vu\ndepuis longtemps ?<f>
+8250:126,Jin,[Jin]Everyone else is already here.<f>,[Jin]Tout le monde est déjà là.<f>
+8250:128,Jin,"[Jin]You know, you really should be a\nlittle more punctual--<f>",[Jin]Tu devrais faire attention à\nêtre plus ponctuelle...<f>
+8250:130,Shion,"[Shion]Yes, yes. Everyone's here now,\nright? Let's get started.<f>","[Shion]Oui, oui. Tout le monde est là ?\nAllons-y.<f>"
+8250:132,Jr.,"[Jr.]Ha ha ha! You haven't\nchanged a bit, Shion.<f>","[Jr.]Ah ah ah ! Tu n'as vraiment pas\nchangé, Shion.<f>"
+8250:134,Jr.,[Jr.]Juli and the others are waiting.\nThis way!<f>,[Jr.]Juli et les autres nous attendent.\nPar ici !<f>

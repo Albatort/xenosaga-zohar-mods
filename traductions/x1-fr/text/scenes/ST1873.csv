@@ -1,0 +1,9 @@
+id,context,original,text
+ST1873:37,ST1873.<init>,Get some rest?,Se reposer ?
+ST1873:38,ST1873.<init>,HP & EP restored!!,HP & EP récupérés !!
+ST1873:52,ST1873.<init>,"well, greetings to yoU!",mes salutationS !
+ST1873:50,ST1873.<init>,i heard from directoR gaignuN! to think that you really are the captaiN!,j'ai entendu du directeuR gaignuN que vous étiez vraiment le capitainE !
+ST1873:51,ST1873.<init>,the captaiN's friendS? don't make the captaiN work too harD!,les amiS du capitainE ? ne faites pas trop travailleR le capitainE !
+ST1873:46,ST1873.KickEvent,"Yes
+No","Oui
+Non"

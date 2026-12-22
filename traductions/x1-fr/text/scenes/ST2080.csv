@@ -1,0 +1,18 @@
+id,context,original,text
+ST2080:93,ST2080.<init>,"What is it?
+","C'est pourquoi ?
+"
+ST2080:79,ST2080.<init>,"I'm on break right now. Please don't bother me during my precious time off! I'm the type that just can't sit still when books aren't arranged neatly on bookshelves.
+I tidy up everyday.","Je suis en pause. Veuillez ne pas me déranger et me faire perdre mon précieux temps de repos ! Je suis du genre à ne pas m'assoir tant que les livres ne sont pas correctement classés sur les étagères.
+Je range tous les jours."
+ST2080:92,ST2080.<init>,These books were given to us by Little Master.,Ces livres nous ont été donnés par Petit Maître.
+ST2080:78,ST2080.<init>,"Apparently, they're considered antiques on the market, and I hear you could easily buy a large cruiser with just the books we have here.","Apparemment, ils sont considérés comme antiques sur le marché, et en les revendant, il serait possible d'acheter un grand croiseur uniquement avec les livres que nous avons."
+ST2080:84,ST2080.<init>,"Of course, these books are meant to be read, so I would never let them go.","Bien sûr, ces livres sont faits pour être lus, alors je ne les revendrai pour rien au monde."
+ST2080:81,ST2080.<init>,Little Master! Thank you for all you do for us.,Petit Maître ! Merci de tout ce que vous avez fait pour nous.
+ST2080:82,ST2080.<init>,"Look! Thanks to you, this shelf is almost full.","Regardez ! Grâce à vous, cette étagère est presque pleine."
+ST2080:83,ST2080.<init>,"Man, the boss here uses people like slaves. And then, he says he's too shy and won't even set foot outside the shop. Good grief!","Le patron utilise les gens comme des esclaves. Et après, il dit qu'il est trop timide pour sortir du magasin. Bon sang !"
+ST2080:91,ST2080.<init>,"The boss here says that skill should be learned through observation, but meanwhile, he refuses to teach me anything. That's why I peek at the boss's work from here.","Le patron dit que le savoir-faire s'apprend en observant, mais en même temps, il refuse de nous apprendre quoi que ce soit. C'est pourquoi je jette un coup d'œil au travail du patron d'ici."
+ST2080:85,ST2080.<init>,"Oh, please don't tell anyone about this.","Oh, je vous en prie, ne le dites à personne."
+ST2080:94,ST2080.DefaultMenu,"Yes
+No","Oui
+Non"

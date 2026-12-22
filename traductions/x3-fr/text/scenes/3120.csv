@@ -1,0 +1,51 @@
+id,context,original,text
+3120:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3120:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3120:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3120:113,Rion,[Rion]<l2>The <ktest subject management wing>\nlies ahead.<w45>,[Rion]<l2><kL'aile de gestion des sujets test>\nse trouve ici.<w45>
+3120:114,"extalk.KeyWait, keyword of a <k...> tag",test subject management wing,L'aile de gestion des sujets test
+3120:115,Rion,[Rion]<l2>Special human beings have been\ngathered from various locations.<w45>,[Rion]<l2>Des être humains spéciaux ont été\nrecueillies d'un peu partout.<w45>
+3120:116,Rion,"[Rion]<l3>To be honest, they haven't\ntold us the details of the\nexperiments.<w45>","[Rion]<l3>Pour être honnête, ils ne nous\nont pas donné de détails sur\nles expériences.<w45>"
+3120:117,Rion,"[Rion]<l4>Did you go to the test subject\nmanagement wing?<w15> You're a\n<kconnection experiment> operator,\naren't you? You should hurry.","[Rion]<l4>Vous allez dans l'aile de gestion des\nsujets test ?<w15> Vous êtes l'opératrice\nde <kl'expérience de connexion>,\nc'est ça ? Vous devriez vous dépêcher."
+3120:118,"extalk.KeyWait, keyword of a <k...> tag",connection experiment,l'expérience de connexion
+3120:119,Rion,[Rion]<l4>The female test subject and the Realian\nfor today's experiment are being treated\nvery carefully.<w15> I suppose it's because\nProfessor Mizrahi himself is involved.<w45>,[Rion]<l4>La femme et le Realian de l'expérience\nd'aujourd'hui sont très bien traités.\nJe suppose que c'est parce que le\nProfesseur Mizrahi est lui-même impliqué.<w45>
+3120:120,Rion,"[Rion]<l3><kConnection experiment>, huh?\nThere's no understanding the way\ngeniuses think.<w45>","[Rion]<l3>Une <kexpérience de connexion>,\nhein ? Je ne comprendrais jamais\nles génies.<w45>"
+3120:121,"extalk.KeyWait, keyword of a <k...> tag",Connection experiment,expérience de connexion
+3120:122,Rion,"[Rion]<l4>You understand me don't you?<w15>\nI mean, the guy says that human\nfear holds the key to activating\nthe Zohar.<w45>","[Rion]<l4>Vous me comprenez, n'est-ce pas ?<w15>\nEnfin, ce gars dit que la peur\nhumaine détient la clé pour\nactiver le Zohar.<w45>"
+3120:123,Lydon,[Lydon]<l2>You need special permission to\nopen that <kdoor>.<w30>,[Lydon]<l2>Vous avez besoin d'une autorisation\nspéciale pour ouvrir la <kporte>.<w30>
+3120:124,"extalk.KeyWait, keyword of a <k...> tag",door,porte
+3120:125,Lydon,[Lydon]<l1>The area past there is under special restriction.<w30>,[Lydon]<l2>Le secteur d'après est soumis à\ndes restrictions spéciales.<w30>
+3120:126,Lydon,[Lydon]<l3>Even the staff here can't\neasily get permission to\ngo through there.<w30>,[Lydon]<l3>Même le personnel d'ici n'obtient\npas facilement la permission de\npasser.<w30>
+3120:127,Lydon,[Lydon]<l3>You must be something special\nto get a <kjob> directly from\nProfessor Mizrahi.<w45>,[Lydon]<l4>Vous devez être quelqu'un de\nspécial pour <ktravailler>en\ncollaboration avec le\nProfesseur Mizrahi.<w45>
+3120:128,"extalk.KeyWait, keyword of a <k...> tag",job,travailler
+3120:129,Lydon,[Lydon]<l3>I'll remember your face.<w15>\nYou can open and close \nthat door as you please.<w45>,[Lydon]<l3>Je me souviens de vous.<w15>\nVous pouvez aller et venir\nà votre guise.<w45>
+3120:130,Lydon,[Lydon]<l3>Did the connection experiment go well?<w15>\nThere's a lot of rumors flying about\nhow <kSupervisor Uzuki> does things.<w45>,[Lydon]<l4>L'expérience de connexion s'est bien\npassée ?<w15> Beaucoup de rumeurs circulent\nsur la façon dont le <kSuperviseur Uzuki>\ngère les choses.<w45>
+3120:131,"extalk.KeyWait, keyword of a <k...> tag",Supervisor Uzuki,Superviseur Uzuki
+3120:132,Lydon,[Lydon]<l4>He's using his own wife in the\nexperiments.<w15> It must be\ntearing him up inside.<w15> I doubt\nhe made the decision lightly.<w45>,[Lydon]<l5>Il utilise sa propre femme pour\nles expériences.<w15> Ca doit le\ndéchirer intérieurement.<w15> Je doute\nqu'il ait pris cette décision\nà la légère.<w45>
+3120:133,Simenon,[Simenon]<l3>The elevator that leads to\n<kArea 13> is beyond this\ndoor.<w45>,[Simenon]<l3>L'ascenseur menant à\nla <kZone 13>se trouve\nderrière cette porte.<w45>
+3120:134,"extalk.KeyWait, keyword of a <k...> tag",Area 13,Zone 13
+3120:135,Simenon,[Simenon]<l5>Test subjects that fall into a dangerous\nstate during the connection experiments\nare moved through the Area 13\npassageway to the acute neurosis patient\nfacility.<w45>,[Simenon]<l5>Les sujets test qui tombent dans un\nétat grave au cours des expériences\nde connexion sont transférés par la\nZone 13 dans l'établissement des\npatients atteints de névrose aigüe.<w45>
+3120:136,Blair,"[Blair]<l3>Hey, why don't we need to be\nrecalibrated onboard Proto\nMerkabah?<w45>","[Blair]<l3>Hé, pourquoi n'avons-nous pas\nbesoin d'être recalibrés à bord\ndu Proto Merkabah ?<w45>"
+3120:137,Term,[Term]<l4>Seems like only special Realians get\nrecalibration there.<w15> <kDZ-Series>\nunits like us don't seem to need any\nrecalibration.<w45>,[Term]<l5>Seuls des Realians spéciaux ont\nun recalibrage là-bas.<w15> Les unités\nde la <kSérie DZ>tels que nous ne\nsemblent pas avoir besoin d'un\nrecalibrage.<w45>
+3120:138,"extalk.KeyWait, keyword of a <k...> tag",DZ-Series,Série DZ
+3120:139,Blair,"[Blair]<l3>That reminds me, I heard that\nsome DZ-series units have issues\nwith their control codes.<w45>",[Blair]<l3>Ca me rappelle que certaines unités\nde la Série DZ avaient des problèmes\navec leurs codes de contrôle.<w45>
+3120:140,Term,"[Term]<l4>I've heard that, too.<w15> I can't\nhelp wondering if there's some\nconnection between that and the\nrecalibration on Proto Merkabah.<w45>",[Term]<l5>J'en ai entendu parler aussi.<w15>\nJe ne peux m'empêcher de me\ndemander s'il n'y aurait pas un\nlien entre ça et le recalibrage\nsur le Proto Merkabah.<w45>
+3120:141,Blair,[Blair]<l3>It looks like they're succeeding\nin suppressing the U-TIC opposition\nforces in this area.<w45>,[Blair]<l3>On dirait qu'ils réussissent\nà réprimer les forces de l'U-TIC\ndans cette zone.<w45>
+3120:142,Term,"[Term]<l3>Yes, but I heard there's still some\npeople continuing to resist in\nthe <kDabrye Mine> region.<w45>","[Term]<l3>Oui, il y a encore des gens qui\nrésistent dans les environs de\nla <kMine Dabrye>.<w45>"
+3120:143,"extalk.KeyWait, keyword of a <k...> tag",Dabrye Mine,Mine Dabrye
+3120:144,Blair,[Blair]<l4>I heard they found a suitable\nexperimental test subject\namongst the resistance forces\nin the Dabrye Mine.<w45>,[Blair]<l4>Ils ont apparemment trouvé un\nsujet expérimental approprié\nparmi les forces de résistance\nde la Mine Dabrye.<w45>
+3120:145,Term,"[Term]<l3>Tethlla Magus, I think.<w15> I think\nthere was detailed info about it\nsomewhere.<w45>","[Term]<l3>Il s'appelle Tethlla Magus, je\ncrois.<w15> Il y avait des renseignements\ndétaillés à son sujet quelque part.<w45>"
+3120:146,Blair,[Blair]<l2>This <kdoor> is always\nsealed.<w45>,[Blair]<l2>Cette <kporte> est toujours\nfermée.<w45>
+3120:147,Blair,"[Blair]<l3>Hmm.<w15> You gotta wonder about\nit,<w15> like maybe something might\ncome leaping out, you know?<w45>","[Blair]<l3>Hmm.<w15> Vous ne vous demandez pas\npourquoi ?<w15> Quelque chose doit\nbien pouvoir en sortir, non ?<w45>"
+3120:148,Term,[Term]<l3>I don't understand how Supervisor\nUzuki can use a member of his own\nfamily as a <ktest subject>.<w45>,[Term]<l4>Je ne comprend pas comment le\nSuperviseur Uzuki peut utiliser\nun membre de sa famille pour\n<ksujet test>.<w45>
+3120:149,"extalk.KeyWait, keyword of a <k...> tag",test subject,sujet test
+3120:150,Term,[Term]<l3>I think we Realians have\na set purpose from the\nmoment we're born.<w45>,"[Term]<l2>Je pense que nous, les Realians,\navons un but dès la naissance.<w45>"
+3120:151,Term,"[Term]<l5>The people who are made to link with us\nprobably have some other purpose of their\nown.<w15> The test subjects today, too,\nprobably didn't really want to become tools\nfor experimentation, you know?<w45>","[Term]<l6>Les personnes qui sont mises en\ncontact avec nous ont probablement\nd'autres objectifs.<w15> Les sujets\ntest aussi, ne veulent probablement\npas devenir des outils pour\nl'expérimentation.<w45>"
+3120:165,Information,[Information]Which floor would you like to go to?<f>,[Information]A quel étage voulez-vous aller ?<f>
+3120:166,"talk.Sel, choices",4th\n3rd\n2nd\n1st\nCancel,4e\n3e\n2e\n1er\nAnnuler
+3120:168,Information,[Information]Preparations are underway for the connection\nexperiment. Entry to this floor is restricted.,[Information]Préparatifs en cours pour l'expérience de\nconnexion. L'accès à cet étage est limité.
+3120:169,Security Management,[Security Management]Push the barrier door main power supply switch?<f>,[Sécurité]Appuyer sur l'interrupteur de la porte ?<f>
+3120:171,Security Management,[Security Management]ID check confirmed.\nPermission granted.,[Sécurité]Vérification confirmée.\nPermission accordée.
+3120:172,Security Management,[Security Management]The passage ahead is currently sealed.,[Sécurité]Ce passage est actuellement fermé.
+3120:174,Security Management,[Security Management]ID check at the guard station is required\nto proceed.,[Sécurité]Vérification d'identité obligatoire au poste\nde garde.
+3120:176,Information,[Information]5th floor: Acute Neurosis Special Treatment Area,[Information]5e étage : Zone de traitement spéciale de\nla névrose aiguë.

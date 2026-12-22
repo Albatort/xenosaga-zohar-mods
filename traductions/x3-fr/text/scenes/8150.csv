@@ -1,0 +1,10 @@
+id,context,original,text
+8150:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8150:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8150:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8150:114,Juli,[Juli]Cut the link to the emulator!<f>,[Juli]Coupez la liaison\navec l'émulateur !<f>
+8150:116,Juli,[Juli]Hurry! If it keeps up we'll lose control!<f>,"[Juli]Vite ! Si ça continue, nous\nallons perdre le contrôle !<f>"
+8150:118,Juli,[Juli]How's the pilot?<f>,[Juli]Comment va le pilote ?<f>
+8150:120,Zohar Researcher,[Zohar Researcher]His brain waves have stabilized.<f>,[Scientifique]Ses ondes cérébrales\nse sont stabilisées.<f>
+8150:122,Juli,[Juli]Recover Omega and force-eject the\ncockpit.<f>,[Juli]Récupérez Omega et\néjectez le pilote.<f>
+8150:124,Juli,"[Juli]Get him out of there, now.<f>",[Juli]Sortez-le de là\ntout de suite.<f>

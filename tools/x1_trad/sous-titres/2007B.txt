@@ -1,0 +1,8 @@
+# 2007B : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+11 48 Qu'y a-t-il ?
+146 210 Tu ne peux pas faire mieux que ça ?
+971 1002 Tu es prête ?
+1265 1336 Faites décoller les traqueurs !\Vite !
+1978 2043 Il a pensé à tout...
+2081 2170 Vite, éteignez-moi ce feu avant que\les munitions n'explosent !
+2689 2728 Tu arrives trop tard...

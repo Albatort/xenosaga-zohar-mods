@@ -1,0 +1,12 @@
+id,context,original,text
+3460:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3460:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3460:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3460:132,"talk.Msg, talk window",There's something on top of\nthe console.<w15> Take it?<f>,Il y a quelque chose sur\nla console.<w15> Le prendre ?<f>
+3460:134,Jr.,[Jr.]<l3>A security level B card.<w15>\nNow we can operate the\ncentral hall elevator.<w45>,[Jr.]<l3>Une carte de sécurité de niveau B.<w15>\nNous pouvons maintenant utiliser\nl'ascenseur du hall.<w45>
+3460:135,Shion,[Shion]<l3>A security level B card.<w15> Now we\nhave permission to access the central\nhall elevator.<w45>,[Shion]<l3>Une carte de sécurité de niveau B.<w15>\nMaintenant nous avons accès à\nl'ascenseur central.<w45>
+3460:136,KOS-MOS,"[KOS-MOS]<l3>If we use this card, we will be\ngranted access to activate the\ncentral hall elevator.<w45>","[KOS-MOS]<l3>Si nous utilisons cette carte,\nnous pourrons activer l'ascenseur\ncentral.<w45>"
+3460:137,Jin,"[Jin]<l2>With this access key, we can\noperate the central hall elevator.<w45>","[Jin]<l3>Avec cette clé d'accès, nous\npouvons actionner l'ascenseur\ndu hall.<w45>"
+3460:138,MOMO,[MOMO]<l3>It's a security level B card.<w15>\nWe can operate the central\nhall elevator!<w45>,[MOMO]<l3>C'est une carte de sécurité de\nniveau B.<w15> Nous pouvons maintenant\nactiver l'ascenseur central !<w45>
+3460:139,chaos,[chaos]<l4>This card is the\nSecurity Level B card...<w15>\nWe'll be able to operate the\ncentral hall elevator now.<w45>,[chaos]<l3>C'est la carte de sécurité de\nniveau B...<w15> Nous pourrons désormais\nutiliser l'ascenseur du hall.<w45>
+3460:140,Ziggy,[Ziggy]<l3>It's a security level B card.<w15> This\nis the access key to operate the\ncentral hall elevator.<w45>,[Ziggy]<l4>C'est une carte de sécurité de\nniveau B.<w15> C'est la clé d'accès\npour faire fonctionner l'ascenseur\ncentral.<w45>

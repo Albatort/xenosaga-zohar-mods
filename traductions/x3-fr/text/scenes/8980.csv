@@ -1,0 +1,28 @@
+id,context,original,text
+8980:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8980:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8980:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8980:113,Matthews,"[Matthews]Hey, everyone alive?<f>","[Matthews]Hé, tout le monde est en vie ?<f>"
+8980:115,Tony,"[Tony]Yeah, what's left of us.<f>","[Tony]Ouais, enfin, ce qu'il reste de\nnous.<f>"
+8980:117,Ziggy,[Ziggy]Can you tell where we are?<f>,[Ziggy]Savez-vous où nous sommes ?<f>
+8980:119,Juli,[Juli]Let me connect to the database\nhere. It may still be alive.<f>,[Juli]Laisse-moi me connecter à la base\nde données. Elle est peut-être\nencore fonctionnelle.<f>
+8980:121,Juli,[Juli]We're twelve kilometers from a city.\nThere should be a spaceport nearby.<f>,[Juli]Nous sommes à douze kilomètres\nd'une ville. Il devrait y avoir\nun spatioport à proximité.<f>
+8980:123,Shion,[Shion]Can you detect the Zohar?<f>,[Shion]Peux-tu détecter le Zohar ?<f>
+8980:125,MOMO,[MOMO]There's no sign of it. But there's\nhigh-density Gnosis activity in\nthe center of the city.<f>,[MOMO]Je ne le perçois pas. Mais il y a\nune forte concentration d'activité\nGnosis dans le centre de la ville.<f>
+8980:127,Jin,"[Jin]Gnosis, hmm. Could the source of\nthis planet's anomaly be located\nthere?<f>","[Jin]Gnosis, hmm. L'origine de\nl'anomalie de cette planète\npourrait y être localisée ?<f>"
+8980:129,Jr.,"[Jr.]Probably. Before Albedo went to\nsleep,<f>","[Jr.]Probablement. Avant qu'Albedo\nne s'endorme,<f>"
+8980:131,Jr.,[Jr.]he told me that the Zohar and Abel\nwere transferred to Michtam by\nsomeone's will.<f>,[Jr.]il m'a dit que le Zohar et Abel\navait été transférés sur Michtam\npar quelqu'un.<f>
+8980:133,Jr.,[Jr.]So he told me to go there.<f>,[Jr.]Et il m'a dit de venir ici.<f>
+8980:135,Jr.,"[Jr.]Captain, sorry, but the Elsa better\nwait here.<f>","[Jr.]Capitaine, désolé, mais l'Elsa\nferait mieux d'attendre ici.<f>"
+8980:137,Jr.,[Jr.]Don't wait for us if anything happens.\nFollow Juli's instructions.<f>,[Jr.]Ne nous attendez pas s'il arrive\nquoi que ce soit. Suivez les\ninstructions de Juli.<f>
+8980:139,Matthews,"[Matthews]Are you sure, Little Master?<f>","[Matthews]Vous êtes sûr, Petit Maître ?<f>"
+8980:141,Jr.,[Jr.]You'll all have to look out for yourselves.\nWe won't have any leeway.<f>,[Jr.]Vous allez devoir veiller sur\nvous-même. Nous n'aurons aucune\nmarge de manœuvre.<f>
+8980:143,Jr.,[Jr.]The rest of us will leave the port in\nE.S.s and head for the city.<f>,"[Jr.]Nous, nous partirons vers la\nville en E.S..<f>"
+8980:145,Jr.,"[Jr.]Ormus is here, too, so don't let your\nguard down.<f>","[Jr.]Ormus est là aussi, alors ne\nbaisse pas ta garde.<f>"
+8980:147,Allen,[Allen]What? I'm going too?!<f>,[Allen]Quoi ? Je viens aussi ?<f>
+8980:149,Jr.,[Jr.]You got something to do here?<f>,[Jr.]Tu avais prévu autre chose ?<f>
+8980:151,Jr.,[Jr.]We don't know what we're going to\nrun into.<f>,[Jr.]Nous ne savons pas dans quoi\nnous allons nous retrouver.<f>
+8980:153,Jr.,"[Jr.]And Shion isn't looking good, so\ngive her the support she needs.<f>","[Jr.]Et Shion n'a pas l'air bien,\nalors apporte-lui le soutien dont\nelle a besoin.<f>"
+8980:155,Jr.,"[Jr.]Canaan, you'll support Jin.<f>","[Jr.]Canaan, tu assisteras Jin.<f>"
+8980:158,Jr.,"[Jr.]Hey, Canaan! What's wrong?<f>","[Jr.]Hé, Canaan !\nQu'est-ce qui ne va pas ?<f>"
+8980:160,Canaan,"[Canaan]Hmm? Ah, it's nothing.\nUnderstood.<f>","[Canaan]Hmm ? Ah, ce n'est rien.\nEntendu.<f>"

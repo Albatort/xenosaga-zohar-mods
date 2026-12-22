@@ -1,0 +1,15 @@
+id,context,original,text
+8275:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8275:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8275:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8275:113,Jin,[Jin]How are you feeling?<f>,[Jin]Comment te sens-tu ?<f>
+8275:115,Shion,[Shion]I'm sorry for worrying you.<f>,[Shion]Je ne voulais pas t'inquiéter.<f>
+8275:117,Jin,[Jin]Are you still working with Scientia?<f>,[Jin]Tu travailles toujours avec\nScientia ?<f>
+8275:119,Shion,"[Shion]Oh, you knew.<f>","[Shion]Oh, tu l'as su.<f>"
+8275:121,Jin,[Jin]Allen said you've been busy. I figured\nthat might be it.<f>,[Jin]Allen dit que tu étais fort occupé.\nJ'ai supposé que c'était ça.<f>
+8275:123,Jin,"[Jin]Ever since you were little, you'd rush\nforward without stopping once you've\nset your mind on it.<f>","[Jin]Depuis toute petite, dès que\ntu te lances dans quelque chose,\ntu fonces sans t'arrêter.<f>"
+8275:125,Jin,[Jin]And never heeded my advice.<f>,[Jin]Et tu ne m'écoutes jamais.<f>
+8275:127,Shion,[Shion]You're quite correct.<f>,[Shion]Tu as tout à fait raison.<f>
+8275:129,Jin,"[Jin]Well, it's all right as long as you're\nhealthy.<f>",[Jin]Et ça ne me pose pas de problème\ntant que tu restes en bonne santé.<f>
+8275:131,Shion,[Shion]Herbal remedy?<f>,[Shion]Une herbe médicinale ?<f>
+8275:133,Shion,[Shion]You could have just handed it to\nme you know.<f>,"[Shion]Tu aurais pu simplement me la\ndonner, tu sais.<f>"

@@ -1,0 +1,7 @@
+id,context,original,text
+ST0561:58,Shion,Hmm...everything checks out normal.,Hmm... Tout a l'air normal.
+ST0561:59,Shion,"Hmmm, nothing seems to be wrong.","Hum, il me semble que rien ne cloche."
+ST0561:65,ST0561.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"
+ST0561:55,ST0561.<init>,Discovered Segment Address No. 14.,Vous avez découvert l'Adresse Fragmentaire No. 14.
+ST0561:66,ST0561.<init>,It is marked as Segment Address No. 14.,Il est inscrit Adresse Fragmentaire No. 14.
+ST0561:73,ST0561.<init>,"Segment Address No. 14, decoding complete.","Adresse Fragmentaire No. 14, décodage effectué."

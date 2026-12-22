@@ -1,0 +1,6 @@
+id = "x2-polices-hd"
+name = "Xenosaga Episode II - HD Fonts"
+version = "1.0"
+game = "x2"
+author = "Adaptation for Zohar; letters drawn from the Jost typeface (SIL Open Font License)"
+description = "Sharper letters for the dialogue, subtitle and menu fonts (4x). Needs a higher internal resolution. Works with any Latin-alphabet text mod."

@@ -1,0 +1,45 @@
+id,context,original,text
+sc4080:1,Sheila,[Sheila]Please hurry and catch those mice!,[Sheila]Bitte beeilt euch und fangt diese Mäuse!
+sc4080:2,Sheila,"[Sheila]It's so strange! I do regular pest control, so why am I having problems with mice?","[Sheila]Es ist so seltsam! Ich kümmere mich regelmäßig um die Schädlingsbekämpfung, warum habe ich dann überhaupt Probleme mit Mäusen?"
+sc4080:3,Sheila,"[Sheila]Dominic is going to be a big brother, but he still acts like a little baby. I just don't know what to do with him.","[Sheila]Dominic ist bald ein großer Bruder, aber er benimmt sich noch immer wie ein Baby. Ich weiß einfach nicht, was ich mit ihm machen soll."
+sc4080:4,Dominic,"[Dominic]Mommy has been mean to me lately. She says, ""Act more like a big brother."" I don't have any little brothers or sisters, so how am I supposed to do that?! ","[Dominic]Mami ist in letzter Zeit so gemein zu mir. Sie sagt: ""Benimm dich wie ein großer Bruder"". Ich habe doch gar keine kleineren Brüder oder Schwestern, warum soll ich mich denn dann so benehmen?! "
+sc4080:5,Dominic,[Dominic]M...mice? What are you talking about? I don't know anything about them!,[Dominic]M... Mäuse? Wovon redet ihr denn da? Davon weiß ich ja gar nichts!
+sc4080:6,Dominic,[Dominic]It's Mommy's fault. She always leaves me all by myself.,[Dominic]Das ist Mamis Schuld. Sie lässt mich immer ganz allein.
+sc4080:7,Kagari,"[Kagari]There have been mice in the attic lately! If we had a cat or something, I'm sure they'd keep away.","[Kagari]Seit kurzem sind Mäuse im Keller! Wenn wir eine Katze hätten, würde sie sich bestimmt darum kümmern."
+sc4080:8,Kagari,"[Kagari]Me? I'm Kagari. I help out at Lavare sometimes. Right now I've got those mice in the attic on my mind. I think I'm going to go out and try to find an aggressive, rough-and-tumble kind of cat!","[Kagari]Ich? Ich bin Kagari. Ich helfe manchmal im Lavare aus. Im Moment habe ich nur diese Mäuse im Kopf. Ich denke, ich werde losgehen und mir eine aggressive, brutale Katze suchen!"
+sc4080:9,Kagari,[Kagari]What? You've brought a cat? It's aggressive and should be good at catching mice? All right! I'll take it!,[Kagari]Was? Ihr habt eine Katze mitgebracht? Ist sie aggressiv und kann sie gut Mäuse fangen? In Ordnung! Ich nehme sie!
+sc4080:10,talk.smsg,You found an owner for Rebour!,Du hast einen neuen Besitzer für Rebour gefunden!
+sc4080:11,Kagari,"[Kagari]Ah! He certainly is rough! I'd better tell Grandma Amber in the attic about him, too!",[Kagari]Ah! Das ist aber ein harter Kerl! Ich sollte Oma Amber im Keller vor ihm warnen!
+sc4080:12,Kagari,"[Kagari]But, to tell you the truth, I don't think he's going to be able to get rid of those mice! Oh, well, at least he'll be a lot of fun to play with!","[Kagari]Aber um ehrlich zu sein glaube ich nicht, dass er all die Mäuse beseitigen kann! Oh, nun ja, zumindest kann man gut mit ihm spielen!"
+sc4080:13,Nikita,"[Nikita]Yes, what is it? You want to rent a maid uniform? Did Caito happen to send you? Which one would you like?","[Nikita]Ja, was ist? Ihr wollt eine Kellneruniform mieten? Schickt euch Caito? Welche hättet ihr denn gern?"
+sc4080:14,talk.menuAddItem,Blue Maid Uniform\nPink Maid Uniform\nBlack Maid Uniform\nAqua Maid Uniform\nLet me think about it.,Die blaue Kellneruniform\nDie rosafarbene Kellneruniform\nDie schwarze Kellneruniform\nDie hellblaue Kellneruniform\nLass mich drüber nachdenken.
+sc4080:15,Nikita,"[Nikita]Here you go, a blue maid uniform! Take good care of it! ♪","[Nikita]Bitte sehr, eine blaue Kellneruniform! Passt gut darauf auf! ♪"
+sc4080:16,talk.smsg,You obtained a Blue Maid Uniform!,Du hast eine blaue Kellneruniform erhalten!
+sc4080:17,Nikita,"[Nikita]Here you go, a pink maid uniform! Take good care of it! ♪","[Nikita]Bitte sehr, eine rosafarbene Kellneruniform! Passt gut darauf auf! ♪"
+sc4080:18,talk.smsg,You obtained a Pink Maid Uniform!,Du hast eine rosafarbene Kellnernuniform erhalten!
+sc4080:19,Nikita,"[Nikita]Here you go, a black maid uniform! Take good care of it! ♪","[Nikita]Bitte sehr, eine schwarze Kellneruniform! Passt gut darauf auf! ♪"
+sc4080:20,talk.smsg,You obtained a Black Maid Uniform!,Du hast eine schwarze Kellneruniform erhalten!
+sc4080:21,Nikita,"[Nikita]Here you go, an aqua maid uniform! Take good care of it! ♪","[Nikita]Bitte sehr, eine hellblaue Kellneruniform! Passt gut darauf auf! ♪"
+sc4080:22,talk.smsg,You obtained an Aqua Maid Uniform!,Du hast eine hellblaue Kellneruniform erhalten!
+sc4080:23,Nikita,"[Nikita]The maid uniforms aren't going anywhere, so come back any time. ♪","[Nikita]Die Kellneruniformen laufen nicht weg, kommt einfach wieder, wenn ihr euch entschieden habt. ♪"
+sc4080:24,Nikita,[Nikita]Ah-hah! I bet Caito sent you here! He's wanted to have his waitresses wear maid uniforms for a long time.,"[Nikita]Ah-ha! Ich wette, dass euch Caito schickt! Er wünscht sich schon seit langem, dass seine Kellnerinnen eine Uniform tragen."
+sc4080:25,Nikita,"[Nikita]Well, the Ironman is a pretty drab place. Some waitresses would certainly brighten it up.",[Nikita]Das Ironman ist ein ziemlich trostloser Ort. Einige Kellnerinnen würden ein bisschen Farbe hineinbringen.
+sc4080:26,Nikita,[Nikita]I've come to help Sheila since the baby is due soon. It's been a complete mess!,"[Nikita]Ich bin hier um Sheila zu helfen, da ihr Baby nun bald kommen muss. Hier sah es vielleicht aus!"
+sc4080:27,Nikita,"[Nikita]On top of Dominic's pranks, we've started renting out costumes in addition to the dry cleaning services! The most popular costumes right now are maid uniforms! Caito over at the Ironman is helping our business a lot! ♪","[Nikita]Wir haben damit begonnen, zusätzlich zur Reinigung und Dominics Streichen Kostüme zu verleihen! Am beliebtesten sind momentan die Kellerinnenuniformen! Caito vom Ironman hilft uns sehr! ♪"
+sc4080:28,Rebour,[Rebour]Meow meow.,[Rebour]Miau miau.
+sc4080:29,Sheila,"[Sheila]Lately, we've been having a lot of trouble with mice in the attic storage area! But there isn't any food or anything up there...I know! Could you please go up into the attic and do something about those mice?",[Sheila]In letzter Zeit habe ich ziemlichen Ärger mit Mäusen in meinem Lager auf dem Dachboden! Aber dort oben ist nichts zu essen oder Derartiges ... Könntet ihr bitte mal nach oben gehen und etwas gegen diese Mäuse unternehmen?
+sc4080:30,talk.menuAddItem,Leave it to me!\nI don't really like dealing with mice.,Überlass das nur uns!\nIch möchte mich wirklich nicht mit Mäusen abgeben.
+sc4080:31,Sheila,[Sheila]Really?! Thanks so much!,[Sheila]Wirklich?! Vielen Dank!
+sc4080:33,Sheila,[Sheila]Ask Amber up in the attic for details! ,"[Sheila]Fragt Amber auf dem Dachboden, wenn ihr mehr wissen wollt! "
+sc4080:34,Sheila,"[Sheila]Oh, well.",[Sheila]Na gut.
+sc4080:35,Sheila,[Sheila]Wow! You did a pretty good job! Thank you!,[Sheila]Wow! Das habt ihr aber gut gemacht! Vielen Dank!
+sc4080:37,Sheila,[Sheila]I'll give you a reward!,[Sheila]Ich werde euch eine Belohnung geben!
+sc4080:38,talk.msgDtl,"You obtained Secret Key 6! This key opens the Level 2 Class D skill ""Rare +10.""","Du hast Geheimschlüssel 6 erhalten! Dieser Schlüssel schaltet die Stufe-2-Fähigkeit, Klasse D, ""Selten +10"" frei."
+sc4080:39,Sheila,"[Sheila]Hey, wait a minute! Isn't that box you're holding Dominic's? What? It has a receipt for pet mice inside? That means...\n...\n...\n...\n...\nThat little troublemaker! He's going to get a good scolding for this one!","[Sheila]He, wartet mal! Gehört diese Kiste da nicht Dominic? Was? Darin ist ein Rezept für Mäuse? Das bedeutet ja ...\n...\n...\n...\n...\nDieser kleine Unruhestifter! Dafür bekommt er aber eine ordentliche Tracht Prügel!"
+sc4080:40,talk.msgDtl,The vibration checker is reacting. What would you like to do?,Der Vibrationsprüfer reagiert. Was möchtest du jetzt machen?
+sc4080:41,talk.menuAddItem,Check the reaction again.\nLeave it alone.\nRegister it as the matching ring and pick it up.,Erneut Reaktion prüfen.\nIgnorieren.\nIhn als passenden Ring anerkennen und aufheben.
+sc4080:42,talk.smsg,Reaction check complete.,Reaktionstest beendet.
+sc4080:43,talk.smsg,You left the ring alone.,Du lässt den Ring liegen.
+sc4080:44,talk.msgDtl,"Once you pick up a ring, the vibration checker will cease functioning. You will not be able to search for rings anymore. Are you sure?","Sobald du einen Ring aufhebst, funktioniert der Vibrationsprüfer nicht mehr. Du kannst dann nicht länger nach Ringen suchen. Bist du dir sicher?"
+sc4080:45,talk.menuAddItem,"Yes.\nNo, don't pick it up.","Ja.\nNein, nicht aufheben."
+sc4080:46,talk.smsg,You obtained a Wedding Ring!,Du hast einen Ehering gefunden!

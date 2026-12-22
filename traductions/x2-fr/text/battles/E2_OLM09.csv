@@ -1,0 +1,27 @@
+id,context,original,text
+E2_OLM09:5,bat.namePut,$zoom13;Sentenza (Strike),$zoom13;Sentenza (Impact)
+E2_OLM09:6,bat.namePut,$zoom13;Lacteus Orbis (Thunder),$zoom13;Lacteus Orbis (Foudre)
+E2_OLM09:7,bat.namePut,$zoom13;Fine Ray (Beam),$zoom13;Rayon radieux (Rayon)
+E2_OLM09:8,bat.namePut,$zoom13;Sentenza (Strike/L Slow),$zoom13;Sentenza (Impact/Lenteur L)
+E2_OLM09:9,bat.namePut,$zoom13;Refresh L,$zoom13;Récupération L
+E2_OLM09:10,bat.namePut,$zoom13;Refresh H,$zoom13;Récupération H
+E2_OLM09:11,bat.namePut,$zoom13;Decaying Gas (L Poison),$zoom13;Gaz de décomposition (Poison L)
+E2_OLM09:12,bat.namePut,$zoom13;Medica,$zoom13;Médic
+E2_OLM09:13,bat.namePut,$zoom13;Armor Field,$zoom13;Champ blindé
+E2_OLM09:14,bat.namePut,$zoom13;Lightning's Grace,$zoom13;Elégance de la foudre
+E2_OLM09:15,bat.msgPut,$zoom15;$col7AF9FB;Sentenza is filled with thunder Ether.$colc0c0c0;,$zoom15;$col7AF9FB;Sentenza crépite d'énergie éthérée.$colc0c0c0;
+E2_OLM09:16,bat.namePut,$zoom13;Hero's Shield,$zoom13;Bouclier du Héros
+E2_OLM09:17,bat.msgPut,$zoom15;$colc0c0c0;Absorb half of Richard's damage.$colc0c0c0;,$zoom15;$colc0c0c0;Absorbe la moitié des dégâts de Richard.$colc0c0c0;
+E2_OLM09:19,bat.msgPut,$zoom15;$colc0c0c0;There seems to be something wrong with Richard.$colc0c0c0;,$zoom15;$colc0c0c0;Il semble y avoir quelque chose qui cloche avec \nRichard.$colc0c0c0;
+E2_OLM09:21,bat.msgPut,$zoom15;$col7AF9FB;Madness overcomes Richard!$colc0c0c0;,$zoom15;$col7AF9FB;Richard est submergé par la folie !$colc0c0c0;
+E2_OLM09:24,bat.msgPut,$zoom15;$colc0c0c0;Richard is ecstatic!$colc0c0c0;,$zoom15;$colc0c0c0;Richard est en extase !$colc0c0c0;
+E2_OLM09:26,bat.msgPut,$zoom15;$colc0c0c0;Richard is in a frenzy!$colc0c0c0;,$zoom15;$colc0c0c0;Richard est victime de frénésie !$colc0c0c0;
+E2_OLM09:28,bat.msgPut,$zoom15;$col7AF9FB;Defense attribute reset.$colc0c0c0;,$zoom15;$col7AF9FB;Caractéristique défensive rétablie.$colc0c0c0;
+E2_OLM09:30,bat.msgPut,$zoom15;$col7AF9FB;Defense attribute changed.$colc0c0c0;,$zoom15;$col7AF9FB;Caractéristique défensive modifiée.$colc0c0c0;
+E2_OLM09:31,bat.namePut,$zoom13;Impulsion (Pierce),$zoom13;Impulsion (Perforant)
+E2_OLM09:32,bat.namePut,$zoom13;Raucous Dance (Pierce),$zoom13;Danse tapageuse (Perforant)
+E2_OLM09:33,bat.namePut,$zoom13;Egalite Launcher (Fire),$zoom13;Lanceur Egalite (Feu)
+E2_OLM09:34,bat.namePut,$zoom13;Naglfar Third Portable Weapon (Beam),$zoom13;Troisième arme portable de Naglfar (Rayon)
+E2_OLM09:35,bat.namePut,$zoom13;Impale (Pierce),$zoom13;Empalement (Perforant)
+E2_OLM09:36,bat.namePut,$zoom13;Raucous Dance - Madness (Pierce),$zoom13;Danse tapageuse - Folie (Perforant)
+E2_OLM09:37,bat.namePut,$zoom13;Boost 1,$zoom13;Turbo 1

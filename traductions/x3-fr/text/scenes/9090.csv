@@ -1,0 +1,26 @@
+id,context,original,text
+9090:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9090:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9090:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9090:113,Shion,[Shion]Huh! What? What's going on?<f>,[Shion]Huh ! Quoi ? Que se passe-t-il ?<f>
+9090:115,MOMO,[MOMO]Gnosis are...An incredible\nnumber of Gnosis are\ngathering at Michtam!<f>,[MOMO]Les Gnosis sont... Un nombre\nimpressionnant de Gnosis se\nrassemblent à Michtam !<f>
+9090:117,Jr.,"[Jr.]I see, thanks. The Elsa just\nreported in.<f>","[Jr.]Je vois, merci. L'Elsa vient de\nme faire son rapport.<f>"
+9090:119,Jr.,[Jr.]The Gnosis phenomenon is\nmanifesting throughout the\nentire star cluster.<f>,[Jr.]Le phénomène Gnosis se manifeste\ndans toute la galaxie.<f>
+9090:121,Jr.,[Jr.]They've already lost contact\nwith more than 80% of the\nFederation.<f>,[Jr.]Ils ont déjà perdu le contact\navec plus de 80% de la Fédération.<f>
+9090:123,Shion,[Shion]What?!<f>,[Shion]Quoi ?<f>
+9090:125,KOS-MOS,[KOS-MOS]This planet has restored its original\nfunction with my awakening.<f>,"[KOS-MOS]Avec mon réveil, cette planète a\nrestauré sa fonction initiale.<f>"
+9090:127,Shion,[Shion]And that's effecting the Gnosis?<f>,[Shion]Et cela affecte les Gnosis ?<f>
+9090:129,chaos,[chaos]Yes. Zarathustra is one of the\nrelics of God.<f>,[chaos]Oui. Zarathustra est une des\nreliques de Dieu.<f>
+9090:131,chaos,[chaos]Those who worshipped Mary\nMagdalene brought it with them\nfrom Lost Jerusalem.<f>,[chaos]Ceux qui vénéraient Marie\nMadeleine l'ont apportée avec eux\nde la Jérusalem Perdue.<f>
+9090:133,chaos,"[chaos]God gave Mary a choice, the power\nto change the form of this universe.<f>","[chaos]Dieu a fait don à Marie d'un\nchoix, celui de pouvoir changer\nla forme de cet univers.<f>"
+9090:135,chaos,"[chaos]But in order to call upon the final\npower, a key is needed.<f>","[chaos]Mais pour faire appel à l'ultime\npouvoir, une clé est nécessaire.<f>"
+9090:137,Shion,[Shion]A key?<f>,[Shion]Une clé ?<f>
+9090:139,chaos,[chaos]That pendant you have.<f>,[chaos]Ton pendentif.<f>
+9090:141,chaos,[chaos]He entrusted you with that pendant\nfor this day.<f>,[chaos]Il t'a confié ce pendentif pour\nce jour.<f>
+9090:145,KOS-MOS,"[KOS-MOS]Shion, he is waiting for you up ahead.<f>","[KOS-MOS]Shion, il t'attend là-bas.<f>"
+9090:147,KOS-MOS,"[KOS-MOS]But you are still uncertain. If you\nmeet him as you are now, you may\nlose sight of yourself.<f>","[KOS-MOS]Mais tu es toujours indécise.\nSi tu le retrouves maintenant,\ntu pourrais te perdre.<f>"
+9090:149,Shion,"[Shion]KOS-MOS, I mean Mary. You\nwere able to recover yourself.<f>","[Shion]KOS-MOS, je veux dire Marie.\nTu as pu te retrouver.<f>"
+9090:151,Shion,[Shion]What does that feel like?<f>,[Shion]Comment ça fait ?<f>
+9090:153,Shion,[Shion]You're right. I'm uncertain. I\ndon't even know where I stand.<f>,[Shion]Tu as raison. Je suis indécise.\nJe ne sais même pas où j'en suis.<f>
+9090:155,Shion,[Shion]But that's exactly why I want to\nsee him.<f>,[Shion]Mais c'est exactement pour ça que\nje veux le voir.<f>
+9090:157,KOS-MOS,[KOS-MOS]Let's go. Kevin is waiting.<f>,[KOS-MOS]Allons-y. Kevin attend.<f>

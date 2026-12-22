@@ -1,0 +1,17 @@
+id,context,original,text
+ST0324:226,ST0324.<init>,"Press partition switch?
+","Appuyer sur le bouton de commande de la cloison ?
+"
+ST0324:224,Shion,"KOS-MOS broke the window, so we can't access the Realian Infirmary.","KOS-MOS a fait exploser la vitre, donc nous ne pouvons plus accéder à l'Infirmerie des Realians."
+ST0324:228,KOS-MOS,"The area ahead was destroyed during the earlier battle with Gnosis.
+","La zone suivante a été détruite lors du combat contre les Gnosis.
+"
+ST0324:222,KOS-MOS,I think it would be best if you board an escape pod.,Je pense que vous devriez embarquer dans une capsule de sauvetage.
+ST0324:230,Shion,We wouldn't have had to take the long way around if only the partition was open. ,Nous n'aurions pas à prendre le chemin le plus long si la cloison n'était pas fermée.
+ST0324:229,KOS-MOS,This sealed partition prevented me from reaching you sooner.,Cette cloison fermée m'a empêchée de vous rejoindre plus tôt.
+ST0324:221,ST0324.<init>,Discovered Segment Address No. 18.,Vous avez découvert l'Adresse Fragmentaire No. 18.
+ST0324:223,ST0324.<init>,It is marked as Segment Address No. 18.,Il est inscrit Adresse Fragmentaire No. 18.
+ST0324:227,ST0324.<init>,"Segment Address No. 18, decoding complete.","Adresse Fragmentaire No. 18, décodage effectué."
+ST0324:231,ST0324.KickEvent,"Yes
+No","Oui
+Non"

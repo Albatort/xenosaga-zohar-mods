@@ -1,0 +1,9 @@
+id,context,original,text
+ST2790:81,ST2790.<init>,There's a button. Press it?,Il y a un bouton. Appuyer ?
+ST2790:77,ST2790.<init>,Discovered Segment Address No. 12.,Vous avez découvert l'Adresse Fragmentaire No. 12.
+ST2790:79,ST2790.<init>,It is marked as Segment Address No. 12.,Il est inscrit Adresse Fragmentaire No. 12.
+ST2790:80,ST2790.<init>,"Segment Address No. 12, decoding complete.","Adresse Fragmentaire No. 12, décodage effectué."
+ST2790:78,ST2790.<init>,Exit the EVS (Environmental Simulator)?,Sortir de l'EVS (Simulateur Environnemental) ?
+ST2790:82,ST2790.evsExit,"Yes
+No","Oui
+Non"

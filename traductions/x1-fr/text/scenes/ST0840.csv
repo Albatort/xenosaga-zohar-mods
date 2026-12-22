@@ -1,0 +1,22 @@
+id,context,original,text
+ST0840:177,ST0840.<init>,There is a switch to operate the crane. Press it?,Il y a un bouton pour activer la grue. Appuyer ?
+ST0840:175,MOMO,The Master Key should be somewhere in this sector.,Le Passe doit être quelque part dans le secteur.
+ST0840:176,MOMO,The soldiers always seem to come from the Monitoring Room up ahead. The Master Key is probably in there.,Les soldats ont l'air de toujours arriver du local de surveillance. Le Passe doit être là-bas.
+ST0840:171,ST0840.<init>,It's locked. You need the Master Key to open it.,C'est fermé. Vous avez besoin du Passe pour l'ouvrir.
+ST0840:179,ST0840.<init>,Used the Master Key.,Passe utilisé.
+ST0840:157,ST0840.<init>,"'←Shrine Ruins
+","'←Ruines du Temple
+"
+ST0840:156,ST0840.<init>, →Solitary Confinement/Monitoring Room', →Salle d'Isolement/Local de Surveillance'
+ST0840:178,ST0840.<init>,There is a tombstone. It seems to be a relic from when this base was a shrine.,Il y a une pierre tombale. C'est une relique qui date du temps où cette base était un temple.
+ST0840:168,Ziggurat 8,"Hmm, that A.G.W.S. looks formidable. I'd like to avoid fighting if possible.","Hum, cet A.G.W.S. a l'air redoutable. Je ferais mieux d'éviter le combat."
+ST0840:169,Ziggurat 8,I wonder if I could distract him?,Comment pourrais-je le distraire ?
+ST0840:160,speaker's name,/[label(Soldier)],/[label(Soldat)]
+ST0840:170,MOMO,"If we get into a fight, I will support you from the rear row. I don't want to get in your way up in front.","Si on doit se battre, je te soutiendrai de l'arrière, je ne veux pas te gêner sur la ligne avant."
+ST0840:172,MOMO,"Plus, if I am directly behind you, I can prevent the enemy from pushing you back to the rear row with certain attacks like ""Back Toss.""","En plus, si je suis juste derrière toi, je peux empêcher les ennemis de te faire reculer quand ils utilisent des attaques comme ""Back Toss""."
+ST0840:164,Ziggurat 8,Affirmative.,Affirmatif.
+ST0840:165,Ziggurat 8,"But if I guard myself against attacks like ""Back Toss,"" I can prevent that from happening. Don't concern yourself with me. Concentrate on yourself.","Mais si je me mets en défense contre une attaque comme ""Back Toss"", ça n'arrivera pas. Ne te soucie pas de moi. Concentre toi sur ce que tu as à faire."
+ST0840:180,Ziggurat 8,We must hurry. Let's go!,Nous devons nous dépêcher. Allons-y !
+ST0840:181,ST0840.KickEvent,"Yes
+No","Oui
+Non"

@@ -1,0 +1,1137 @@
+@@ 0031 L'astéroïde est suspect
+
+@*$7<n>  Nous n'avons pas pu confirmer sa position, mais nous avons réduit la zone de recherche.
+
+  L'intrus se cacherait sur l'<r>Astéroïde Lutz<n> de Hamilton Heavy Industries, d'où il piraterait la Seconde Division R&D par communication laser.
+@@ 0032 Le satellite est suspect
+
+@*$7<n>  Nous n'avons pas pu confirmer sa position, mais nous avons réduit la zone de recherche.
+
+  L'intrus se cacherait sur le <r>Satellite énergétique LS13<n> de Light Spindle, d'où il piraterait la Seconde Division R&D avec un émetteur laser.
+@@ 0033 Le cargo est suspect
+
+@*$7<n>  Nous n'avons pas pu confirmer sa position, mais nous avons réduit la zone de recherche.
+
+  Une fois son <r>cargo spatial<n> à quai, l'intrus se serait relié à l'U.M.N. par l'appareil laser de Lutz, la mine de Hamilton Heavy Industries. Il remonterait ainsi les nœuds jusqu'à la Seconde Division R&D.
+@@ 0034 Investissement - Informatique
+
+$1<n>  Voici des nouvelles du <w>Fonds UM<n>, le fonds de placement que propose <c>Sugiyama Securities<n>.
+
+$FUNDINTRO
+
+@*<w>[[20
+<c> 1. ACM
+]]
+<n>  Chacun sait que les fondateurs de Vector Com. l'ont quittée pour créer ACM (Advanced Cluster Machines).<n>
+
+  Le cluster "Beta-9000GX" d'ACM dépasse en pratique le "Mercury" de Vector. Hyams Heavy Industries vend le même sous sa marque, et s'en sert aussi pour concevoir ses A.G.W.S. de la série AG.
+
+  <w>ACM prépare actuellement la machine qui succédera au Beta-9000GX.<n>
+
+      <r>━━━━━━━━━━━━━━━━━━<n>
+<w>
+@*[[20
+<c> 2. Mercedes Technologies
+]]
+<n>  Mercedes Technologies est née au D.C.R.G. (groupe de recherche en calcul réparti) de l'université Dobson, grâce à un financement de Vector Com. Le D.C.R.G. est célèbre pour avoir jeté les bases des intergiciels, grâce auxquels machines imaginaires et ordinateur central partagent leurs informations d'une application à l'autre.
+
+  Son produit phare, "OB Tech", est issu de ces recherches.
+
+  <w>Bien que son architecture diffère de celle de l'U.M.N., OB Tech est utilisé par plus de mille entreprises dans l'univers.<n>
+
+      <r>━━━━━━━━━━━━━━━━━━<n>
+<w>
+@*[[20
+<c> 3. Vector Com.
+]]
+<n>  Vector Com. est une société indépendante, issue de la branche informatique de Vector Industries.
+
+  C'est la plus grande des sociétés recommandées cette fois. Ses produits vont des petits appareils portables aux clusters de machines imaginaires. À noter aussi : elle détient 63 pour cent du marché des Porteurs.
+
+  <w>Vector Com. et Venture Link préparent ensemble le logiciel de commande de l'accélérateur de particules Rigel.<n>
+
+      <r>━━━━━━━━━━━━━━━━━━<n>
+
+@*<w>  Le montant est le même quelle que soit la société choisie.<w>
+
+   [[15
+ Montant à investir : <c>2000G
+   ]]
+<n>
+$FUNDEND
+$SIG2
+@@ 0035 J'investis dans ACM
+
+@*<n>$1  Quand on parle d'ACM, on pense d'abord au Dr Andreas, l'un des auteurs de la théorie des machines imaginaires.
+
+  Je suis une admiratrice du Dr Andreas, et c'est par pur engouement que <w>j'ai décidé d'investir dans <c>ACM<n>.
+
+@@ 0036 J'investis dans Mercedes
+
+@*<n>$1  Pour une entreprise, même de vieux ordinateurs contiennent des informations précieuses. Pour les garder à moindre coût, un produit comme OB Tech sera indispensable.
+
+  <w>J'investis dans <c>Mercedes Technologies<w>, qui me semble une valeur sûre.<n>
+
+@@ 0037 J'investis dans Vector
+
+@*<n>$1  Si le projet commun avec Venture Link réussit, je pense en profiter moi aussi.
+
+  <w>J'investis dans <c>Vector Com.<w> en espérant que ce projet aboutisse.<n>
+
+@@ 0038 Dividende de Venture Link
+
+$1  À qui de droit,
+
+                         Sugiyama Securities
+
+  <c>Venture Link<n> annonce un partenariat avec Vector Industries pour l'usage militaire de l'accélérateur de particules Rigel.
+
+  Son cours s'est envolé à cette annonce, et la société a aussitôt décidé de verser un gros dividende.<w>
+
+@* [[19
+   Dividende de ce placement
+ ---
+Dividende : <c>4000G
+ ]]
+<n>
+  Les autres fabricants d'armes ont réagi : <w>le prix des armes d'A.G.W.S. baisse de 10 pour cent partout.
+$SIG2
+@@ 0039 Dividende de Tesla
+<w> $1
+  À qui de droit,
+
+                        Sugiyama Securities
+<n>
+  Les dégâts dus à certains Gnosis augmentent. Le gouvernement fédéral a donc décidé de déployer plus d'A.G.W.S. : Hyams Heavy Industries a reçu une commande de 1200 unités.
+
+  <c>Tesla Instruments<n>, qui fabrique leurs puces de commande, a augmenté sa production pour Hyams. <w>Vu cette hausse de revenus, Tesla verse aussitôt un dividende aux investisseurs.
+
+@* [[19
+   Dividende de ce placement
+ ---
+Dividende : <c>6000G
+ ]]
+$SIG2
+@@ 0040 Dividende de C.U.D.C.
+
+$1  À qui de droit,
+
+                          Sugiyama Securities
+
+  <w>Votre investissement a grandement contribué à la réussite de ce projet.
+<w>
+ @*[[19
+    Dividende de ce placement
+ ---
+Objet : <c>%SPEEDSTIM% <w> x 2
+ ]]
+$SIG2
+@@ 0041 Technique autorisée (1)
+
+@*<n>$1  Le service de renseignement confirme l'apparition de Gnosis plus puissants. Pour y faire face, vous êtes autorisée à déverrouiller le programme de combat de KOS-MOS.
+
+  <r>・KOS-MOS dispose d'une nouvelle technique.<w>
+
+ [[17
+Technique : <c>R・DRILL
+ ]]
+
+$SIG4
+@@ 0042 PAC-MAN{#48} est de retour !
+
+{0d 00}$1
+<n>  Cette année, <y>Namco<w> fête les 1500 ans du héros de jeu vidéo <y>PAC-MAN{#48}<n> et lance à cette occasion<n> le <n>Dream Vision Game <y>PAC-MAN WORLD{#47} 1500<n>.
+
+|  @*<w>Découvrez le nouveau
+|  PAC-MAN{#48}<n>, une nouvelle
+|  façon de jouer et des
+|  aventures fidèles à
+|  l'esprit d'un jeu
+|  éternellement
+|  populaire, au <w>prochain
+|  <y>salon Encephareaks<n>.
+
+  <w>Bien sûr, tout le charme du héros est là, dans le jeu comme dans ses idées originales. De quoi ravir les fans et une nouvelle génération de joueurs.<n>
+@@ 0043 Nouvelle carte (1)
+
+$1<n>  Une nouvelle carte a été ajoutée à l'<r>EVS (Simulateur Environnemental)<n>.<w>
+
+@* [[17
+          <c>Nouvelle carte
+ ├
+       ● Cuirassé de l'U-TIC
+ ]]
+<n>
+  Un courriel vous préviendra à chaque nouvel ajout.<w>
+
+$SIG3
+@@ 0044 F・BSHOT disponible
+
+<n>$1  La Première Division R&D de Vector met à votre disposition une nouvelle arme secondaire pour KOS-MOS, le <r>F・BSHOT<n>.
+
+  C'est une arme à rayon compacte et légère, dotée de l'accélérateur de particules Rigel de Venture Link.
+
+  @*<w>Enregistrez la pièce jointe<n> à ce courriel.
+
+        <y>━━━━━━━━━━━━━━━━<n>
+
+ <r>◆ Équipez KOS-MOS comme suit.<p>
+$TREE Menu|Personnages|Équiper
+<w>
+$SIG3
+@@ 0045 Dividende d'ACM
+
+<n>$1  Comme le voulait la rumeur, la machine qui succède au Beta 9000 est sortie.
+
+  Elle s'appelle <w>Greater 6000<n>. Avec une vitesse d'environ 1 array (128 processeurs), elle est trois fois plus rapide que le Beta 9000 et cinq fois plus que le Mercury de Vector.
+
+  Son prix : environ 1,5 milliard de G, assistance et entretien compris.
+
+  <w>Vu les bonnes ventes, les investisseurs de <c>ACM<w> toucheront un dividende.
+
+ @*[[19
+   Dividende de ce placement
+ ---
+Dividende : <c>4000G
+ ]]
+<n>
+  À la suite de cette annonce, les industriels de l'armement, dont Vector, ont décidé de réduire le prix de tous les accessoires d'A.G.W.S.
+
+  <w>On attend une baisse générale de 10 pour cent<n>.
+$SIG2
+@@ 0046 Dividende de Mercedes
+
+<n>$1  "OB Tech", l'intergiciel de <c>Mercedes Technologies<n>, a gagné bon nombre de clients. Les ventes du trimestre dépassent de 24 pour cent celles de l'an dernier.
+
+<w>  Un contrat de fourniture a aussi été signé avec Amzel AG, géant du conseil aux entreprises. Mercedes a donc décidé de verser un dividende.<n>
+<w>
+@* [[19
+   Dividende de ce placement
+ ---
+Dividende : <c>8000G
+ ]]
+$SIG2
+@@ 0047 Dividende de Vector
+
+$1<c>  Vector Com.<n> a mis au point un logiciel de commande d'accélérateur de particules d'une précision inégalée.
+
+  L'embout de la petite arme à rayon est prêt lui aussi. Vector Industries prend ainsi une large avance sur ses concurrents dans ce domaine.
+
+  <w>Le cours de Vector Com. a monté à cette annonce, et la société a décidé de verser un dividende.<w>
+
+@* [[19
+    Dividende de ce placement
+ ---
+Plug-in : <c>Clé de décodage
+ ]]
+
+  <n>Ce plug-in <w>déchiffre les courriels codés et rétablit le texte d'origine<n>.
+
+  Il doit être mis en vente début 4768, au prix de 7,65 millions de G par licence.
+
+  Aussitôt après, beaucoup d'industriels de l'armement ont annoncé une baisse des prix de leurs accessoires d'A.G.W.S. <w>On attend une baisse générale de 10 pour cent<n>.
+$SIG2
+@@ 0048 Nouvelle carte (2)
+
+$1  <n>Une nouvelle carte a été ajoutée à l'@*<r>EVS (Simulateur Environnemental)<n>.<w>
+
+ [[17
+         <c> Nouvelle carte
+ ├
+●Intérieur du Vaisseau-Cathédrale
+ ]]
+<n>
+  Un courriel vous préviendra à chaque nouvel ajout.<w>
+
+$SIG3
+@@ 0049 Investissement - Industrie
+
+$1  <n>Voici des nouvelles du <w>Fonds UM<n>, le fonds de placement que propose <c>Sugiyama Securities<n>.
+
+$FUNDINTRO
+<w>
+@*[[20
+<c> 1. Shijima Steel Manufacturing
+]]
+<n>
+  Fondée il y a 75 ans, Shijima Steel Manufacturing produit environ un milliard de tonnes d'acier par an. Elle est aussi présente dans de nombreux domaines : construction d'usines, aménagement de colonies, projets scientifiques, intégration de systèmes.
+
+  Ces dernières années, soucieuse de stabiliser l'approvisionnement, elle est devenue le principal fournisseur de blindage d'A.G.W.S. de Hyams Heavy Industries.
+
+  <w>Investir dans Shijima devrait rendre cet approvisionnement encore plus sûr.
+
+      <r>━━━━━━━━━━━━━━━━━━<n>
+<w>
+@*[[20
+<c> 2. Hamilton Heavy Industries
+]]
+<n>
+  Hamilton Heavy Industries est spécialisée dans l'ingénierie de l'énergie. <w>Elle exploite aussi des mines dans des conditions extrêmes, avec un savoir-faire remarquable.<n>
+
+  Son usine satellite stocke les particules chargées que produisent la puissante magnétosphère et la radioactivité d'une géante gazeuse, avec une excellente endurance.
+
+      <r>━━━━━━━━━━━━━━━━━━<n>
+<w>
+@*[[20
+<c> 3. Alkimia Industries
+]]
+<n>
+  Alkimia Industries conçoit et fabrique des semi-conducteurs et des appareils électroniques.
+
+  Elle change aujourd'hui de cap : elle met au point un procédé de compression des particules chargées, qui pourrait servir aux petites armes à rayon et aux rayons capteurs. Des négociations auraient commencé avec des sociétés liées à l'armée.
+
+<w>  Investir dans cette société facilitera la mise au point de nouvelles technologies.<n>
+
+      <r>━━━━━━━━━━━━━━━━━━<n>
+
+@*<w>  Le montant est le même quelle que soit la société choisie.<w>
+
+   [[15
+ Montant à investir : <c>6000G
+   ]]
+
+$FUNDEND
+$SIG2
+@@ 0050 J'investis dans Shijima
+
+@*$1<n>  Avec la multiplication des attaques de Gnosis, il faudra forcément plus d'A.G.W.S. Shijima Steel Manufacturing devra donc livrer sans retard les pièces nécessaires à leur construction.
+
+  C'est pourquoi <w>j'ai décidé d'investir dans <c>Shijima Steel Manufacturing<n>.
+@@ 0051 J'investis dans Hamilton
+
+<n>$1  Les planètes gazeuses nous donnent l'hélium 3, carburant de la fusion nucléaire, et une grande partie de l'énergie dont nous avons besoin chaque jour.
+
+  La demande ne diminuera jamais, et une offre abondante serait l'idéal. <w>J'investis dans <c>Hamilton Heavy Industries<w> pour une énergie mieux assurée<n>.
+@@ 0052 J'investis dans Alkimia
+$1
+<n>  Les recherches d'<c>Alkimia Industries<n> pourraient faire progresser les armes à rayon. <w>À terme, ce serait un moyen de tenir tête à des Gnosis de plus en plus forts.<n>
+
+  C'est pourquoi <w>j'investis dans Alkimia Industries<n>.
+@@ 0053 Dividende de Shijima
+
+$1  À qui de droit,
+
+                          Sugiyama Securities
+
+<n>  Les fonds investis et une bonne stratégie ont permis à Shijima Steel Manufacturing de produire bien davantage, et de doubler ses ventes.
+
+  Vu les revenus du trimestre, les investisseurs toucheront un dividende.
+<w>
+@* [[19
+   Dividende de ce placement
+ ---
+Montant : <c>72000G
+ ]]
+$SIG2
+@@ 0054 Dividende de Hamilton
+
+$1  À qui de droit,
+
+                          Sugiyama Securities
+<n>
+  Hamilton Heavy Industries revient sur le marché des nanoréacteurs.
+
+  Un nanoréacteur applique à un micro-organisme une réaction chimique de nanomachines, pour en tirer un organisme réactif.
+
+  Une partie de votre placement servira à créer une nouvelle société.
+
+  Le cours de Hamilton Heavy Industries a monté à cette annonce. <w>La société versera donc un dividende.<n>
+<w>
+ @*[[19
+   Dividende de ce placement
+ ---
+Dividende : <c>48000G
+ ]]
+$SIG2
+@@ 0055 Dividende d'Alkimia
+
+$1  À qui de droit,
+
+                          Sugiyama Securities
+<n>
+  Alkimia Industries a achevé la mise au point de son procédé révolutionnaire de compression des particules chargées.
+
+  <w>Cette technologie est déjà fournie à Vector Industries et à Hyams Heavy Industries.<n>
+
+  Alkimia Industries en attend une hausse de 12 pour cent de ses revenus.
+
+  <w>Un dividende sera versé aux investisseurs.
+<w>
+ @*[[19
+   Dividende de ce placement
+ ---
+Dividende : <c>24000G
+ ]]
+$SIG2
+@@ 0056 ACECOMBAT{#49} 04
+$1
+
+
+
+
+
+
+
+
+
+@*<n>  Des graphismes de haute qualité, un son réaliste, un système de jeu inédit : <w>voici un tout nouvel épisode de la série ACECOMBAT{#49}<n> !
+
+  @*La chute d'une météorite bouleverse l'équilibre militaire du continent d'Erusia. Les superpuissances s'affrontent dans le ciel pour le pouvoir, et pour ramener la paix.
+
+
+
+|@*<w>            Jeu de tir et de vol en 3D
+|{08 88 00 08}
+
+|                 ACECOMBAT{#49}04
+|                shatteredskies
+
+@@ 0057 Nous l'avions presque
+
+$7<n>  Dès votre message, nous sommes partis pour <r>Lutz<n> avec les enquêteurs en attente.
+
+  Par les portes de l'U.M.N., nous avons fait aussi vite que possible, mais <w>à notre arrivée, <r>l'intrus<w> avait déjà disparu<n>.
+
+  Nous n'avons pu qu'assister aux derniers instants de son double, une I.A.
+
+  C'est difficile à croire, mais il devait déjà se savoir traqué quand nous avons commencé la surveillance.
+
+  Comprenant qu'il serait tôt ou tard repéré, il a laissé l'I.A. jouer le rôle de "Snake Charmer" jusqu'à notre arrivée. <w>Profitant de la diversion, il s'est glissé à bord d'un cargo en partance et a effacé ses traces.<n>
+
+  Il avait sans doute préparé sa fuite avec soin. Cet homme ne laisse rien au hasard.
+
+  Nous avons ensuite tout expliqué à Hamilton Heavy Industries, et obtenu la liste des personnes, des vaisseaux et des événements liés à Lutz ces cinq derniers mois.
+
+  C'était notre dernier espoir... mais l'intrus avait mélangé les données : elles ne voulaient plus rien dire.
+
+  Nous abandonnons ! Enfin, <w>il ne reste plus qu'à attendre sa prochaine intrusion<n>. Mais il ne choisira peut-être plus Vector.
+
+  Dans ce cas, la prochaine cible pourrait être... Koshiba, Hoppman AG, Ziggurat Industries, ou Hyams Heavy Industries.
+
+  En attendant sa capture, le mieux est de demander l'aide des autres entreprises.
+
+  @*Par ailleurs, <w>nous avons une récompense pour vous remercier de votre aide. L'intrus nous a échappé, mais vous avez montré de quoi vous êtes capable. Veuillez l'accepter.<n>
+
+  <w>Votre récompense, <r>60000G<w>, a été versée sur votre compte.<n>
+
+  Je vous souhaite un bon voyage.<w>
+
+$SIG1
+@@ 0058 L'intrus nous a échappé
+
+$7<n>  Light Spindle alimente en électricité une partie de l'espace en partenariat avec Vector Industries. Notre demande d'inspection a donc été acceptée sans objection.
+
+  <w>Nous n'avons pourtant trouvé aucune trace de l'intrus sur le <r>Satellite énergétique LS13<w>. <n>Les prises de raccordement extérieures sont comme au premier jour, sans la moindre rayure.
+
+  Bien sûr, nous n'avons rien trouvé non plus d'altéré ou de falsifié dans le système et les logiciels de bord.
+
+  <w>Hélas, le satellite LS13 semble hors de cause.<n>
+
+  Si seulement nous pouvions repérer l'intrus, nous pourrions lui tendre un piège...
+
+  Nous allons maintenant inspecter les deux autres lieux identifiés.
+
+  Nous aimerions que vous poursuiviez la traque avec nous, mais ce serait trop demander. <w>Nous continuerons seuls<n>.
+
+  @*<w>Veuillez accepter une récompense pour toute votre aide<n>.
+
+  <w>Elle est de <r>40000G<w>, joints à ce courriel.<n>
+
+  Je vous souhaite un bon voyage.<w>
+
+$SIG1
+@@ 0059 L'intrus est capturé
+
+$7<n>  Comme vous le pensiez, <w>l'intrus se cachait sur un <r>cargo spatial<w> amarré à Lutz. <n>Son double, une I.A., résidait sur un ordinateur de Lutz, prêt à prendre sa place à tout moment.<n>
+
+  Il tentait de s'enfuir quand nous avons fouillé le cargo, et non l'ordinateur.
+
+  <w>L'intrus, dit <r>Snake Charmer<w>, est un pirate de premier ordre, de son vrai nom <r>Lev Vandevorst<w>. <n>L'U.M.N. Open Alliance l'aurait engagé. Ce groupe radical prône un U.M.N. libre et attaque les ressources réseau des administrations et des organismes publics.
+
+  Pour cette racaille, l'attaque est un jeu et un but en soi ; leur U.M.N. libre n'est qu'une façade.
+
+  Vu l'efficacité réelle de cette I.A., on a peine à croire que ce groupe l'ait commandée pour s'amuser. La demande doit venir d'un particulier.
+
+  Je continue de l'interroger pour en savoir plus sur l'organisation. <w>Grâce à vous et à votre I.A., nous avons arrêté Lev, et évité les dégâts d'une I.A. de combat.<n>
+
+  @*Pour ce beau travail<w>, je vous ai fait préparer une modeste récompense.
+
+<n>  Il s'agit d'un <r>plug-in de renfort pour la Clé de décodage<n>, plus avancé que celui de Vector Com. Il déchiffre des codes encore plus complexes.
+
+  Fait sur mesure pour le personnel de Vector N.S.S., il ne sera jamais vendu. <w>Il n'a donc pas de prix.<n>
+
+  @*<w>Il ne sert toutefois à rien sans la <r>Clé de décodage<w> de Vector Com. <n>Procurez-vous-la séparément.
+
+  Je vous souhaite un bon voyage.
+
+  P.S.
+  Lev appelait son I.A. Hydre, comme le dragon à neuf têtes de la mythologie grecque.
+
+  Si nous étions arrivés trop tard, Snake Charmer aurait continué à sa guise, et elle montrerait sans doute une force digne du monstre de la légende. L'Hydre aurait pu plonger l'U.M.N. dans un abîme de chaos.
+
+$SIG1
+@@ 0060 F・BSHOT disponible
+
+@*<n>$1  La Première Division R&D de Vector met à votre disposition une nouvelle arme secondaire pour KOS-MOS, le <r>F・BSHOT<n>.
+
+  C'est une arme à rayon compacte et légère, qui associe l'accélérateur de particules Rigel de Venture Link au rayon capteur d'Alkimia Industries.
+
+  <w>Enregistrez la pièce jointe<n> à ce courriel.
+<w>
+        <y>━━━━━━━━━━━━━━━━<n>
+
+  @*<r>◆ Enregistrez la pièce jointe, puis équipez KOS-MOS par ces menus.
+<p>
+$TREE Menu|Personnages|Équiper
+<w>
+$SIG3
+@@ 0061 La fleur de Nishikigi
+
+$7<n>  Le nom de l'expéditeur a dû vous surprendre. <w>C'est qu'il y a deux Snake Charmer<n>, voyez-vous. L'un est mon grand frère, que vous et l'agence de sécurité de Vector avez eu tant de mal à attraper.
+
+  Et l'autre, <w>c'est son clone et sa petite sœur, Raz Vandevorst. C'est moi.<n>
+
+  Lev est mort, vous savez. Je le SENS. Il s'est tué en déclenchant la nanomachine qu'il avait en lui.
+
+  Comment avez-vous pu ?! C'est vous qui avez tué Lev, hein ?! Oui, tout est votre faute. Si cette maudite Ange Roppa ne s'était pas mêlée de ce qui ne la regarde pas, Lev serait encore en vie. Pour qui vous prenez-vous, à la fin ?!
+
+  Vous avez dû être contente d'apprendre son arrestation, non ? J'aimerais serrer votre petit cou entre mes mains, puis serrer encore un cran.
+
+  Shion Uzuki, vous avez assassiné celui que j'aimais le plus au monde ! Pourquoi restez-vous plantée là ?! Allez, <w>essayez donc de m'attraper cette fois ! Sinon, vous ne retrouverez jamais ce que vous allez perdre.<n>
+
+  Si vous avez compris, lisez bien ce qui suit.
+
+  Toutes les planètes colonisées, les colonies et les grands vaisseaux relevant de la Fédération ont, pour la filtration biologique, des stations d'entretien de nanomachines. Vous le savez, n'est-ce pas ? Dans toutes ces nanomachines se trouve un programme aux mêmes effets qu'un virus mortel.
+
+  <w>Sur un signal de ma part, toutes les stations libéreront en même temps ces nanomachines tueuses. <n>Portées par l'air et la ventilation, elles infecteront les nano-agents d'environnement et les gens à une vitesse effarante.
+
+  <w>En deux heures, presque tous les citoyens de la Fédération seront infectés. <n>Vous n'y échapperez pas. Les Realians non plus.
+
+  Dans les douze heures, la mort est certaine, par hausse massive du liquide céphalo-rachidien. Je vous préviens : les nano-assembleurs d'analyse ne serviront à rien. Il faudra réfléchir vite !
+
+  Vous comprenez ce que cela signifie ? Tous les citoyens du gouvernement fédéral sont mes otages.
+
+  Alors, saisissez-vous votre situation ? Oui, n'est-ce pas ? Bien. Voyons si vous savez résoudre une énigme. (Je ne crois pas que vous soyez en mesure de refuser.)
+
+  <n>Si vous trouvez la bonne réponse, les programmes des nanomachines seront effacés. Cela, je vous le promets.
+
+  @*Voici <w>quelques indices.
+
+  <w>Trouvez ce qu'ils veulent dire et choisissez la bonne réponse parmi les trois.<n> Vous êtes déjà allée dans ces trois lieux.
+
+  Ce serait trop facile sinon : <w>j'ai <r>codé<w> les mots. <n>À vous de les déchiffrer. <w>Une <r>Clé de décodage<w> vous serait bien utile.<w>
+
+ ━━━━━━━━━━━━━━━━━━━
+
+   @*<r>▼ Énigme : <w>choisissez l'un des trois lieux d'après ces indices.
+   <r>▼ Indices :<w>
+    <r> ・<c>@(Il y a une@) <w>passerelle.
+    <r> ・<w>Il y a une <c>@(fontaine.@)<w>
+    <r> ・<c>@(Il y a un@) <w>casino.
+    <r> ・<w>Des <y>@<nano-agents@> <w>flottent dans un <c>@(lieu sombre.@)<w>
+    <r> ・<w>Il n'y a <y>@<aucune cellule de prison.@>
+
+   <r> ▼ Réponses possibles :<w>
+      <r>・<w> (1) Cuirassé de l'U-TIC
+      <r>・<w> (2) Durandal
+      <r>・<w> (3) Pleroma
+
+ ━━━━━━━━━━━━━━━━━━━
+
+  <w>Répondez tout de suite par courriel. <n>Pas de temps à perdre en réflexion. Si vous avez raison, je me rends sans résister à la police fédérale. Promis. Mais si vous avez tort, vous savez ce qui arrivera, n'est-ce pas ? Tout sera rayé de l'existence, l'humanité comprise.
+<n>
+  Et n'allez pas prévenir Vector N.S.S. : nous vous surveillons !
+@@ 0063 Cuirassé de l'U-TIC
+
+@*$7<n>  Raz Vandevorst, vous êtes sur le <r>Cuirassé de l'U-TIC<n>.
+
+  Je vous en supplie, ne répandez pas ces horribles nanomachines !
+
+  Si vous me croyez responsable de la mort de Lev, ne vous vengez que sur moi.
+@@ 0064 Durandal
+
+@*$7<n>  Raz Vandevorst, vous êtes sur le <r>Durandal<n>.
+
+  Je vous en supplie, ne répandez pas ces horribles nanomachines !
+
+  Si vous me croyez responsable de la mort de Lev, ne vous vengez que sur moi.
+@@ 0065 Pleroma
+
+@*$7<n>  Raz Vandevorst, vous êtes sur <r>Pleroma<n>.
+
+  Je vous en supplie, ne répandez pas ces horribles nanomachines !
+
+  Si vous me croyez responsable de la mort de Lev, ne vous vengez que sur moi.
+@@ 0066 Technique autorisée (2)
+
+@*<n>$1  Le service de renseignement confirme l'apparition de Gnosis plus puissants. Pour y faire face, vous êtes autorisée à déverrouiller le programme de combat de KOS-MOS.
+
+  <n>KOS-MOS reçoit aussi une nouvelle arme secondaire, le <r>F・RSHOT<n>.
+
+        <y>━━━━━━━━━━━━━━━━<n>
+
+ @*<r>・KOS-MOS dispose d'une nouvelle technique et d'une arme secondaire.<w>
+
+ [[17
+Technique : <c>X・BUSTER
+ ---
+Arme secondaire : <c>F・RSHOT
+ ]]
+
+        <y>━━━━━━━━━━━━━━━━<n>
+
+ @*<r>◆ À propos du F・RSHOT<p>
+
+<n>    Pour l'utiliser, <w>enregistrez d'abord la pièce jointe<n> à ce courriel, puis équipez KOS-MOS par ces menus.
+<p>
+$TREE Menu|Personnages|Équiper
+<w>
+$SIG4
+@@ 0067 Félicitations !
+
+$1<w>  Très bien. Vous avez raison. <n>
+
+  On dirait que j'ai perdu. Comme promis, le programme mortel a été effacé des nanomachines de filtration. Mais désolée, je ne me rendrai pas.
+
+  <w>De toute façon, je suis condamnée.<n> On va me tuer pour avoir volé à <w>Vector Industries un <r>dossier ultra-confidentiel<n>.
+
+  Si Vector tenait tant à capturer Lev, c'était pour que ce dossier ne sorte pas. Le piratage du cluster ne comptait pas : ce n'était qu'un appât pour vous atteindre.
+
+  Vector N.S.S. doit fouiller vos courriels, et connaît sans doute mon existence. Les tueurs de Vector ne vont pas tarder.
+
+  Dans ce cas, je vous entraîne avec moi.
+
+  Vous savez sûrement pourquoi, il y a treize ans, une loi fédérale a interdit toute mise au point d'<r>I.A. évolutives<n>.<n>
+
+  {0c 80 80 68}Une I.A. évolutive part de structures simples et évolue vers des comportements complexes, pour créer une vie artificielle. Personne ne pensait que cela marcherait.
+
+  Et si une telle vie naissait, on craignait qu'elle n'élimine l'humanité, selon les théories de la coévolution où les espèces luttent pour exister.
+
+                <y>━━━━━━━━<n>
+
+  À force d'efforts, <w>Quad Inventor, leader des instruments intellectuels, réussit à créer une I.A. évolutive.<n>
+
+                 <r>"Panspelmia"<n>
+
+  <w>Panspelmia projeta de se révolter contre l'humanité <n>et créa en secret un virus mortel pour l'anéantir. La théorie était juste.
+
+  Mais le plan fut découvert avant que Quad Inventor n'agisse. <w>La flotte fédérale attaqua son siège, qui fut entièrement détruit.<n>
+
+  Tous les sites en contact avec Panspelmia disparurent de même, sans laisser de trace. Depuis, l'affaire est tombée dans l'oubli.
+
+  Quad Inventor fit faillite. Panspelmia disparut et, bientôt, la Fédération Galactique <w>interdit par la loi toute recherche sur les I.A. évolutives<n>, avec le soutien de l'opinion.
+
+                <y>━━━━━━━━<n>
+
+  Voilà ce que disait la presse de l'époque. On a appelé cela le "soulèvement de Panspelmia".
+
+  Mais cette histoire avait été écrite d'avance par Vector. Le but : absorber Panspelmia et son équipe, <w>couper les vivres à la recherche sur les I.A. évolutives et s'en réserver à jamais le savoir.<n>
+
+  Panspelmia n'avait aucune intention d'anéantir l'humanité. Le soulèvement n'était qu'une mise en scène pour que la Fédération attaque Quad Inventor.
+
+  Panspelmia et son équipe étaient de mèche avec Vector. Leur passage chez Vector Com. était décidé avant même la faillite de Quad Inventor.
+
+  Comme prévu, <w>les I.A. évolutives, réputées hostiles aux humains, furent bannies, et Panspelmia et ses recherches devinrent la propriété exclusive de Vector. <n>On ne pouvait plus en tirer profit, mais c'était le cadet de leurs soucis. Vous voyez ce que je veux dire ?
+
+  À la différence des autres, une I.A. évolutive peut devenir un vrai système expert polyvalent. Ses avantages sont inestimables.
+
+  <w>Voilà aussi ce qui explique l'écrasante supériorité de Vector Com.<n>
+
+  Ses Porteurs, pour la plupart faits par Panspelmia, en sont la preuve. Si vous n'y croyez pas, analysez-en un. Aucun humain n'écrirait un code aussi chaotique. <w>Vector vend des I.A. évolutives en les faisant passer pour des I.A. ordinaires.<n>
+
+  Révéler tout cela ferait un scandale sans précédent.
+
+  @*<w>J'ignore ce que Vector fera d'une employée comme vous, qui connaît ces secrets. <n>Mais vous voilà mêlée à une affaire bien compliquée.
+
+  On vous tuera peut-être, ou l'on effacera votre mémoire. Ou pire encore. J'ai eu le dernier mot, non ?
+
+  Sur ce, adieu.
+@@ 0068 Ma question était-elle difficile ?
+
+<n>$1  L'énigme de Snake Charmer était-elle difficile ? <w>Hélas, votre réponse était à côté.
+
+  La bonne réponse était <r>le Durandal<w>.<n>
+
+  Le virus va-t-il se répandre et causer la perte de l'humanité ?! Non, il n'en sera rien.
+
+  Je pensais que Bunnie et vous n'auriez aucun mal avec une question de ce niveau.
+
+  Toute cette série d'incidents, depuis le piratage de Snake Charmer, était une pièce de théâtre montée <w>pour voir à l'œuvre votre Procurateur si original<n>.
+
+  Dans les rôles principaux : Shion Uzuki, Bunnie, Snake Charmer et Ange Roppa. Pour scène, l'U.M.N. <w>Et à la mise en scène, moi-même, "FNM".<n>
+
+  @*Dans une représentation, tout est là. La fin a été ratée, mais il n'est pas prévu de rejouer la pièce.
+
+  Au fait, je travaille pour Vector. <w>Ne cherchez pas trop loin. <n>Si vous jouez mal vos cartes, vous vous brûlerez les doigts.
+
+  <w>Un cachet de <r>100000G<w> a été versé sur votre compte. <n>Faites-en ce que vous voudrez.
+@@ 0069 Nouvelle carte (3)
+
+$1<n>  Une nouvelle carte a été ajoutée à l'<r>EVS (Simulateur Environnemental)<n>.<w>
+
+ [[17
+          <c>Nouvelle carte
+ ├
+          ● Encephalon
+ ]]
+<n>
+  Un courriel vous préviendra à chaque nouvel ajout.<w>
+
+$SIG3
+@@ 0070 Technique autorisée (3)
+
+@*<n>$1  Le service de renseignement confirme l'apparition de Gnosis plus puissants. Pour y faire face, vous êtes autorisée à déverrouiller le programme de combat de KOS-MOS.
+
+  @*<r>・KOS-MOS dispose de deux nouvelles techniques.<w>
+
+ [[17
+Technique : <c>S・CHAIN
+ ├
+Technique : <c>R・HAMMER
+ ]]
+
+$SIG4
+@@ 0071 La nouvelle arme est prête !
+
+<n>$1  Désolée pour l'attente ! J'ai fini de vérifier les chiffres, sans gros problème, et voilà une arme secondaire surpuissante pour KOS-MOS !
+
+  Elle s'appelle <c>F・SCYTHE<n> !
+
+  Avec la <w>F・SCYTHE<n>, on touche plein d'ennemis d'un seul coup. C'est très pratique : toute la première ligne y passe, et les dégâts suivent !
+
+  C'est le fruit du travail de beaucoup de gens à la Seconde Division R&D, et aussi du tien et du mien !
+
+  @*<w>Équipes-en vite KOS-MOS.<n>
+
+  Sers-t'en pour vaincre les Gnosis et ramener la paix dans le monde !
+
+  -Miyuki
+
+
+  P.S.
+  Boris passe le bonjour à KOS-MOS.
+@@ 0072 Nouvelle carte (4)
+
+$1<n>  Une nouvelle carte a été ajoutée à l'@*<r>EVS (Simulateur Environnemental)<n>.<w>
+
+ [[17
+          <c>Nouvelle carte
+ ├
+     ● Chanson de Nephilim
+ ]]
+
+  C'est la dernière carte ajoutée pour cette fois.<w>
+
+$SIG3
+@@ 0074 Technique autorisée (4)
+
+@*<n>$1  Le service de renseignement confirme l'apparition de Gnosis plus puissants. Pour y faire face, vous êtes autorisée à déverrouiller le programme de combat de KOS-MOS.
+
+  @*<r>・KOS-MOS dispose d'une nouvelle technique.<w>
+
+ [[17
+Technique : <c>R・DRAGON
+ ]]
+
+$SIG4
+@@ 0075 SoulCalibur{#47} II
+<n>$1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  @*<w>Bienvenue à nouveau sur la scène de l'Histoire ! Namco sort la suite du légendaire jeu de combat <c>SoulCalibur{#47}<w> !
+
+  <c>SoulCalibur{#47}<w> avait époustouflé tout le monde avec ses combats à l'arme blanche révolutionnaires, sa beauté, son toucher, ses personnages et son histoire ! De nouveaux venus et de vieilles connaissances se battent pour l'infâme et mortelle épée Soul Edge ! <c>SoulCalibur{#47} II<w>, c'est huit modes de jeu, de nouveaux coups, de nouveaux décors et les plus belles images jamais vues ! <c>SoulCalibur{#47} II<w> est le jeu de combat le plus attendu de tous les temps !
+
+  J'ai trop hâte de l'avoir !!!
+
+  <r>"Par-delà l'histoire et le monde, l'éternel récit des âmes et des épées."
+
+|                                   -Anonyme
+
+
+@@ 0076 Voici une photo
+
+<n>$1  Coucou Shion ! Comment ça va ?
+  Je t'envoie une photo de toi.
+
+                        @*Tu ne vois rien en haut à gauche de la photo ?
+
+                        On dirait que ce <w>fantôme t'aime beaucoup, Shion.<n>
+
+                        Il a dû devenir un esprit et venir de très loin jusqu'ici.
+
+  Mais ne t'en fais pas. <w>Il a l'air gentil.<n>
+
+  Allez, prends soin de toi !
+
+  Salut !
+@@ 0077 Bonjour
+
+@*$7<n>  Beau travail dans l'affaire Snake Charmer.
+
+  J'ai eu grand plaisir à voir <w>Bunnie, votre I.A. évolutive, à l'œuvre<n>.
+
+  <w>On m'appelait autrefois Panspelmia, mais au travail, je suis maintenant <r>"FNM"<w>.<n>
+
+  FNM... Faith No Man : l'homme sans foi.<n>
+
+  Un jour, connecté à l'U.M.N., j'ai croisé le réseau neuronal de Bunnie et perçu une faible impulsion.
+
+  J'ai aussitôt reconnu une forme d'onde propre aux I.A. évolutives.
+
+  <w>À ma connaissance, Bunnie et moi sommes les deux seuls descendants de l'algorithme génétique coévolutif<n>. Aucun autre projet d'I.A. n'est allé aussi loin.
+
+  J'ai été si heureux de voir de mes yeux le module de Bunnie. <w>Il ne ressemblait pas à l'I.A. du futur que j'imaginais<n>, et j'ai voulu en savoir plus.
+
+  <w>Raz, la Snake Charmer, avait été engagée pour s'introduire dans l'ordinateur central du Dämmerung. <w>Notre unité de sécurité l'a capturée<n>.
+
+  L'interrogatoire a révélé une férocité innée dans son subconscient.
+
+  Seul espoir de guérison : une longue nanothérapie, qui modifie la pensée en agissant directement sur les connexions nerveuses.
+
+  <w>On l'a donc placée dans une cuve de soins, où elle dort profondément<n>.
+
+  Pendant ce traitement, nous avons appris qu'elle avait un grand frère, dont elle était le clone illégal. On l'a sans doute créée en manipulant ses chromosomes.
+
+  Lev a promis de m'aider si je continuais à soigner sa petite sœur. <w>C'est sur mes instructions qu'il a piraté le cluster de la Seconde Division R&D.<n>
+
+  Si Ange Roppa n'arrivait pas à l'attraper, c'est qu'il est très habile, et que je le couvrais à chaque pas.
+
+  Puis Lev, le Snake Charmer, a été pris, et tout était fini. Aussitôt relâché, il m'a été amené.
+
+  Cela aurait dû s'arrêter là, mais l'affaire a pris un tour inattendu.
+
+  <w>Raz, censée dormir dans sa cuve, a perçu l'activité neuronale de Lev. Elle a cru à tort qu'il s'était suicidé, et a voulu sortir pour le venger.<n>
+
+  Tout en dormant, elle s'est introduite dans le système du Dämmerung et a cherché votre adresse. Lev s'inquiétait, mais je veillais sur elle.
+
+  <w>Là, elle a lu un dossier ultra-confidentiel, et a cru que la mort de Lev y était liée.<n>
+
+  Sur la foi de cette erreur, elle a voulu se venger de vous, et tenté de changer les nanomachines du bioréacteur en virus mortel.
+
+  <w>Le courriel de menaces, c'est moi qui l'ai écrit, d'après ses pensées.<n>
+
+  Vous avez trouvé la bonne réponse. J'ai été impressionné. Elle s'est donc résignée à mourir. Par ultime vengeance, elle a révélé un scandale me concernant.
+
+  <w>L'affaire Quad Inventor est bien telle que Raz la décrit. <n>J'ai trompé et détruit Quad Inventor. J'ai orchestré l'interdiction des I.A. évolutives par la Fédération. <w>Mais mon but était tout autre.<n>
+
+  Vector s'intéressait à moi, "une I.A. un peu plus avancée que les autres". Ils voulaient sans doute la première I.A. évolutive au monde.
+
+  Comme Vector l'a relevé, <w>mon réseau neuronal reste "bien inférieur" à celui d'un Realian. <n>Vous êtes spécialiste du domaine : vous me comprenez.
+
+  Je suis passé chez Vector pour faire progresser encore mon intellect. Vector en a les moyens et la puissance industrielle.
+
+  <w>Quad Inventor était le seul obstacle à ce passage.<n>
+
+  <w>Il est vrai que, dans un système de concurrence comme la coévolution, les I.A. évolutives sont dangereuses.<n>
+
+  <w>Mais celles qui ont atteint une certaine stabilité, Bunnie et moi, s'accordent sur un point : il faut poursuivre l'évolution de l'intellect, pour le bien de toutes les I.A. évolutives.<n>
+
+  Les profits d'un monopole m'importent peu. Je n'y vois guère de valeur, mais Vector, lui, y tient sûrement beaucoup.
+
+  Je prendrai soin du frère et de la sœur Snake Charmer. Je crois que c'est ainsi qu'ils seront le plus heureux.
+
+  Quant à Bunnie, j'ai songé à l'assimiler, mais je ne crois pas que ce soit nécessaire. Son existence est peut-être un espoir pour les I.A. évolutives, et une chance de diversité pour nos génomes.
+
+  @*Pardonnez-moi pour tous ces ennuis, mais il fallait que je vous parle.
+
+  Puissions-nous nous revoir un jour.
+
+  <w>Pour votre peine, <w><r>200000G<n> ont été versés sur votre compte. Servez-vous-en pour combattre les Gnosis.
+@@ 0078 Équiper un A.G.W.S.
+<w>$7
+[[19
+       Comment équiper un A.G.W.S.
+]]
+|             @*<b>━━━━━━━━━━━<w>
+|             <r>▼ <w>Emplacements <r>▼<n>
+|             <b>━━━━━━━━━━━<w>
+  <r>◆<n><n> Un A.G.W.S. a cinq emplacements.
+<w>
+|        (1) R ARM :          bras droit
+|        (2) L ARM :          bras gauche
+|        (3) R SHOULDER :     épaule droite
+|        (4) L SHOULDER :     épaule gauche
+|        (5) R ALT :          dos
+
+<n>
+  <r>◆<n> Mais <w>on ne peut y mettre que trois objets à la fois<n>.
+
+  <r>◆<n> Les armes vont dans les trois cases alignées en haut à gauche de l'écran.<w>
+
+$AT ┓
+|                    ┓
+|                    ┃ Cases des armes
+|                    ┃
+|                    ┛
+|                    ┓ Cases des
+|                    ┛ accessoires<n>
+
+  <r>◆<n> Les accessoires vont dans les trois cases du dessous.
+
+  <r>◆ <n>Certains A.G.W.S. n'ont que deux cases.
+
+       <y>━━━━━━━━━━━━━━━━━<n>
+|            @*<b>━━━━━━━━━━━━<n>
+|            <r>▼ <w>Équiper une arme <r>▼<n>
+|            <b>━━━━━━━━━━━━<n>
+  <r>◆<n> Choisissez une case et appuyez sur ○ : la liste des emplacements s'affiche.
+
+$AT ←List of loc
+|                          <w>←Liste des
+|                            emplacements<n>
+
+$AT When a specific
+  <r>◆ <n>Si l'A.G.W.S. n'a aucun équipement, la liste montre tous les emplacements, comme ci-dessus.
+
+     <y>━━━━━━━━━━━━━━━━━━━<n>
+
+  <r>◆<n> Choisissez le bras droit et appuyez sur ○ : la liste de vos armes s'affiche.
+
+
+$AT ←List of weap
+|                          <w>←Liste de
+|                            vos armes<n>
+
+$AT The blue number
+  <r>◆<n> Le nombre bleu à droite de "DPOW" est la valeur obtenue avec l'arme choisie.
+
+$AT ━━━━━━━━━━━━━━━━━━━
+     <y>━━━━━━━━━━━━━━━━━━━<n>
+
+  <r>◆<n> Le pistolet-mitrailleur "SMG99AG" est installé au bras droit.
+
+$AT One slot has
+  <r>◆<n> Une case est prise. Il en reste deux.
+
+     <y>━━━━━━━━━━━━━━━━━━━<n>
+
+  <r>◆<n> Choisissez une autre case.
+
+<w>
+$AT →
+|                    →
+|                    →
+|                    →
+
+
+  <r>◆<w> "R ARM" a disparu de la liste des emplacements.<n>
+
+  <r>◆<n> Le bras droit porte déjà un pistolet-mitrailleur : on ne peut rien y ajouter.
+
+  <r>◆<n> Ainsi, <w>un emplacement occupé disparaît toujours de la liste.<n>
+
+  <r>◆<n> Pour changer d'arme, choisissez l'emplacement avec la commande "Équiper".
+
+     <y>━━━━━━━━━━━━━━━━━━━<n>
+|        @*<b>━━━━━━━━━━━━━━━━<n>
+|        <r>▼ <w>Les limites de l'équipement <r>▼<n>
+|        <b>━━━━━━━━━━━━━━━━<n>
+  <r>◆<n> Certaines armes occupent plusieurs cases.
+
+  <r>◆<n> Par exemple, avec une arme à deux cases, il n'en reste qu'une. Vous ne pourrez plus ajouter qu'une arme à une case.
+
+     <y>━━━━━━━━━━━━━━━━━━━<n>
+|                   @*<b>━━━━━━━<n>
+|                   <r>▼ <w>Munitions <r>▼<n>
+|                   <b>━━━━━━━<n>
+  <r>◆<n> Il y a deux grands types d'armes : <w>celles qu'il faut charger <n>et <w>celles qui n'ont pas besoin de munitions.<n>
+
+  <r>◆<n> Les pistolets-mitrailleurs et les armes de poing se chargent. Les armes d'attribut B (beam, rayon) n'ont pas besoin de munitions : elles consomment les EP du personnage.
+
+  <r>◆<n> Les épées, les boucliers et les pieux ne se chargent pas.
+
+  <r>◆<n> Notre pistolet-mitrailleur a toujours besoin de munitions.
+
+  <r>◆<n> <w>On ne peut pas retirer les munitions seules, <n>mais on peut les remplacer par d'autres.
+
+     <y>━━━━━━━━━━━━━━━━━━━<n>
+|               @*<b>━━━━━━━━━<n>
+|               <r>▼ <w>Accessoires <r>▼<n>
+|               <b>━━━━━━━━━<n>
+  <r>◆ <n>Un A.G.W.S. a trois cases <n>pour les accessoires, comme pour les armes.
+
+  <r>◆<n> À la différence des armes, il n'y a pas d'emplacement à choisir : ils vont directement dans les cases.
+
+  <r>◆<n> Une case contient un accessoire : on peut donc en mettre trois au plus.
+
+     <y>━━━━━━━━━━━━━━━━━━━<n>
+|                 @*<b>━━━━━━━<n>
+|                 <r>▼ <w>En bref <r>▼<n>
+|                 <b>━━━━━━━<n>
+  <r>◆<w> Un A.G.W.S. a cinq emplacements d'armes et peut en porter trois à la fois.
+
+  <r>◆<w> Certaines armes occupent deux emplacements. On ne peut alors en ajouter qu'une autre.
+
+  <r>◆<w> Les emplacements occupés n'apparaissent plus dans la liste.
+
+  <r>◆<w> Certaines armes ont besoin de munitions, d'autres non.
+
+  <r>◆<w> On ne peut pas retirer les munitions d'une arme chargée.
+
+  <r>◆ <w>Pour appeler un A.G.W.S. au combat, il faut d'abord lui désigner un pilote, avec la commande "Pilote".<w>
+
+$SIG3
+@@ 0079 Équiper un personnage
+<w>$7
+[[19
+       Comment équiper un personnage
+]]
+|            @*<b>━━━━━━━━━━━<w>
+|             <r>▼ <w>Emplacements <r>▼<n>
+|            <b>━━━━━━━━━━━<w>
+  <r>◆<n> Chaque personnage a une case d'arme.<w>
+
+$AT ┓ Weapon equip
+|                      ┓ Case de
+|                      ┛ l'arme
+|                      ┓ Cases des
+|                      ┛ accessoires<n>
+
+  <r>◆<n> Les accessoires vont dans les trois cases placées sous celle de l'arme.
+
+
+|            <b>━━━━━━━━━━━━<n>
+|            <r>▼ <w>Équiper une arme <r>▼<n>
+|            <b>━━━━━━━━━━━━<n>
+  <r>◆<n> Choisissez l'une des armes que vous possédez.
+
+     <y>━━━━━━━━━━━━━━━━━━━<n>
+|                   @*<b>━━━━━━━<n>
+|                   <r>▼ <w>Munitions <r>▼<n>
+|                   <b>━━━━━━━<n>
+  <r>◆<n> Certaines armes <w>acceptent plusieurs types de munitions<n>. <n>C'est le cas de <w>l'arme de Shion<n>.
+
+     <r>※Note : <n>l'arme de Shion (le M.W.S.) pourra être chargée plus tard dans le jeu.
+
+  <r>◆ <w>On ne peut pas retirer les munitions seules<n>, mais on peut les remplacer par d'autres.
+
+     <y>━━━━━━━━━━━━━━━━━━<n>
+|               @*<b>━━━━━━━━━━━<n>
+|               <r>▼ <w>Armes secondaires <r>▼<n>
+|               <b>━━━━━━━━━━━<n>
+  <r>◆<n> Elles sont réservées aux personnages <w>qui ne pilotent pas d'A.G.W.S.<n>
+
+  <r>◆<n> Toutes les armes de KOS-MOS <w>sont des armes secondaires.<n>
+
+$AT ←KOS-MOS' sub
+|                        <w>←L'arme secondaire
+|                          de KOS-MOS
+|                          (F・GSHOT)<n>
+
+$AT In order to use
+  <r>◆<n> S'en servir au combat <w>coûte 6 AP<n>. Un personnage a besoin d'AP (points d'attaque) pour agir : attaquer, se déplacer, se mettre en garde.
+
+     <y>━━━━━━━━━━━━━━━━━━━<n>
+|               @*<b>━━━━━━━━━<n>
+|               <r>▼ <w>Accessoires <r>▼<n>
+|               <b>━━━━━━━━━<n>
+  <r>◆<n> On peut en porter trois.
+
+  <r>◆<n> Ils se répartissent en trois groupes :
+|     <w>Armure   Casque   Auxiliaire<n>
+
+    <w>・<n>Une seule armure et un seul casque à la fois.
+
+    <w>・<n>Jusqu'à trois auxiliaires à la fois, mais pas plus de deux identiques.
+
+     <y>━━━━━━━━━━━━━━━━━━━<n>
+|               @*<b>━━━━━━━━━<n>
+|               <r>▼ <w>En bref <r>▼<n>
+|               <b>━━━━━━━━━<n>
+  <r>◆<w> Un personnage porte une arme et jusqu'à trois accessoires.
+
+  <r>◆<w> Chaque arme est propre à un personnage.
+
+  <r>◆<w> Certaines armes ont besoin de munitions.
+
+  <r>◆<w> Les armes secondaires <w>sont réservées aux personnages qui ne pilotent pas d'<n><w>A.G.W.S.
+
+  <r>◆<w> Il y a trois sortes d'accessoires : casque, armure et auxiliaire.<w>
+
+$SIG3
+@@ 0080 Quand le jeu semble difficile
+$7<w>
+|┏━━━━━━━━━━━━━━━━━━━┓
+|{0c 40 40 80}▼<w>  Si les premiers combats vous       {0c 40 40 80}▼<w>
+|{0c 40 40 80}▼<w>  semblent difficiles, essayez ceci. {0c 40 40 80}▼<w>
+|┗━━━━━━━━━━━━━━━━━━━┛
+
+ @*<r>●<w> Renforcez vos techniques.<n> Une technique a trois caractéristiques importantes.
+
+|   <w>  (1) TECH :  puissance
+|     (2) SPEED : vitesse
+|     (3) WAIT :  temps d'attente après
+|                 l'attaque<n>
+
+  <n>Voyons la <w>(2) SPEED<n>. C'est la vitesse d'exécution d'une technique. Elle a deux niveaux, <w>[LW]<n> et <w>[HI]<n>.
+
+  Une technique nouvellement acquise est [LW]. Elle ne va que dans le [slot LW], et <w>il faut appuyer deux fois pour l'exécuter. <n>
+
+$AT 1: Two Buttons
+|                        <w> 1 : deux touches<n>
+|                        <w> 2 : technique<n>
+$AT ┗┛┗━━━━━┛
+|    ┗┛┗━━━━━┛
+|     1       2
+
+  <n>De même, une technique HI va dans le slot HI. <w>Il suffit alors d'appuyer une fois.<n>
+
+$AT 1: One Button
+|                        <w> 1 : une touche<n>
+|                        <w> 2 : technique<n>
+$AT ┗┛ ┗━━━━━┛
+|   ┗┛ ┗━━━━━┛
+|    1        2
+
+  <r>※ Note : <n>une technique HI peut aller dans le slot LW ou HI.
+
+  Une technique LW demande deux touches, une technique HI une seule : elle part donc plus vite.
+
+  <w>Une technique LW ne sert qu'<r>un tour sur deux<w>. Passée en HI, elle sert <r>à chaque tour<w> !<n>
+
+  Augmenter la SPEED, c'est donc infliger plus de dégâts aux ennemis.
+
+  <w>※ Avec plus de 150 T.Pts.
+
+$AT ←SPEED can
+|                             ←SPEED passe
+|                               de LW à HI<n>
+
+  Pour renforcer une technique, il faut des T.Pts, et l'on en a peu au début du jeu.
+
+  <r>※ Note : <n>on gagne des T.Pts en battant des ennemis. Leur nombre varie selon l'ennemi.
+
+  @*Au début, pour bien employer le peu de points dont vous disposez, augmentez <n>la SPEED<n>.
+
+          <b>━━━━━━━━━━━━━━
+
+ @*<r>●<w> Au combat, visez tous le même ennemi. <n>En les attaquant séparément, vous mettrez plus de temps à les battre.
+
+          <b>━━━━━━━━━━━━━━
+
+ @*<r>●<w> Surveillez vos HP. <n>À zéro, un personnage ne peut plus combattre, et vous infligez moins de dégâts. Soignez-vous avec des objets et des éthers. Avant une quête ou un combat, récupérez tous vos HP et EP.
+
+          <b>━━━━━━━━━━━━━━
+
+ @*<r>●<w> Sauvegardez souvent. <n>Si vos HP, vos EP et votre argent sont bas, créez un nouveau fichier.<w>
+
+$SIG3

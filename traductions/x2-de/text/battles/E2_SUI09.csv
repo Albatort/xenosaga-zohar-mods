@@ -1,0 +1,12 @@
+id,context,original,text
+E2_SUI09:0,bat.msgPut,$zoom15;$col7AF9FB;Charging power.$colc0c0c0;,$zoom15;$col7AF9FB;Energieaufladung.$colc0c0c0;
+E2_SUI09:1,bat.namePut,$zoom13;Furka Sal (Pierce),$zoom13;Furka Sal (Schuss)
+E2_SUI09:2,bat.namePut,$zoom13;Exemplar 88 (Strike/Fire/L Weak),$zoom13;Exemplar 88 (Schlag/Feuer/L Schwach)
+E2_SUI09:3,bat.namePut,$zoom13;Launch Pod,$zoom13;Kapsel starten
+E2_SUI09:4,bat.namePut,$zoom13;Octo Ray (Beam),$zoom13;Achtstrahl (Strahl)
+E2_SUI09:5,bat.namePut,$zoom13;ASM 0615 (Strike/Fire),$zoom13;ASM 0615 (Schlag/Feuer)
+E2_SUI09:6,bat.namePut,$zoom13;Sonic Boom (Strike/L Blind),$zoom13;Überschallknall (Schlag/L Blend)
+E2_SUI09:7,bat.namePut,$zoom13;Homing Laser (Beam),$zoom13;Ziellaser (Strahl)
+E2_SUI09:8,bat.namePut,$zoom13;Break Armor (L Weak),$zoom13;Panzerbruch (L Schwach)
+E2_SUI09:9,bat.namePut,$zoom13;Self-Annihilation Mode (Strike/Fire),$zoom13;Selbstvernichtungsmodus (Schlag/Feuer)
+E2_SUI09:10,bat.namePut,$zoom13;Self-Destruct Mode (Beam),$zoom13;Selbstzerstörungsmodus (Strahl)

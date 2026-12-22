@@ -1,0 +1,54 @@
+id,context,original,text
+ST0570:81,Shion,"Morning, KOS-MOS. How do you feel?","Bonjour KOS-MOS.
+Comment te sens-tu ?"
+ST0570:68,KOS-MOS,"Good morning, Shion. All systems are normal.","Bonjour Shion.
+Mes systèmes fonctionnent normalement."
+ST0570:70,Shion,Good. I'm glad you're well.,Bien. Je suis contente que tu ailles bien.
+ST0570:82,KOS-MOS,My systems are simply functioning within their specified parameters. Being well is not a phrase that is applicable to me.,"Mes systèmes fonctionnent simplement dans les limites prévues. ""Aller bien"" est une expression qui ne s'applique pas à moi."
+ST0570:87,Shion,"Oh, you could at least play along with the morning greetings!","Oh, tu pourrais au moins jouer le jeu quand on se dit bonjour !"
+ST0570:101,KOS-MOS,"What is the matter, Shion?","Il y a un problème, Shion ?"
+ST0570:83,Shion,"Oh, no, it's nothing. Something's not right with the catapult, so I came to check it out.","Oh, non, ce n'est rien. Quelque chose cloche avec la catapulte, donc je vais la vérifier."
+ST0570:90,KOS-MOS,"Shion, I believe you already realize this, but this is not the catapult.","Shion, je crois que tu le sais déjà, mais tu n'es pas venue ici pour la catapulte."
+ST0570:78,KOS-MOS,"If you are to going to inspect it, shouldn't you go to the catapult deck at the bow?","Si tu dois aller l'inspecter, ne devrais-tu pas te rendre sur le pont de catapultage qui se trouve à l'avant du vaisseau ?"
+ST0570:98,Shion,"Thanks, I know that already. You didn't have to tell me.","Merci, mais je le savais déjà. Tu n'avais pas besoin de me le dire."
+ST0570:72,Shion,I came here because I was worried about you.,Je suis venu ici parce que je suis inquiète pour toi.
+ST0570:88,Shion,"Really, why can't you understand my parental concerns for you?",Pourquoi ne comprends-tu pas les soucis que je peux avoir à ton égard ?
+ST0570:71,KOS-MOS,I am grateful for your concern for me.,Je te suis reconnaissante pour ça.
+ST0570:63,KOS-MOS,"But right now, I believe inspecting the catapult has a higher priority.","Mais pour le moment, je crois qu'inspecter la catapulte relève d'une priorité supérieure."
+ST0570:91,KOS-MOS,"Shion, have you finished inspecting the catapult?","Shion, as-tu fini d'inspecter la catapulte ?"
+ST0570:104,Shion,"What? Yes, I'm done. There doesn't seem to be any problems.","Quoi ? Oui, j'ai fini. Il n'y a pas l'air d'avoir de problème."
+ST0570:74,KOS-MOS,I see.,Je vois.
+ST0570:79,KOS-MOS,"In that case, I think you should hurry and report your findings to the Captain, rather than wander around here.","Dans ce cas, je pense que tu dois te dépêcher de faire ton rapport au Capitaine plutôt que de trainer par ici."
+ST0570:52,Shion,...I know that.,... Je le sais.
+ST0570:100,Shion,"This used to be a vacant room, but I'm borrowing it to use as a maintenance lab for KOS-MOS.","C'est normalement une salle vide, mais je l'utilise comme labo de maintenance pour KOS-MOS."
+ST0570:80,MOMO,Is that KOS-MOS' maintenance bed?,C'est le lit de maintenance de KOS-MOS ?
+ST0570:105,Shion,"Yes, after being active for a set amount of time, she sleeps there and her data is uploaded to the company Headquarters. I can also feedback the activity data to update the O.S.","Oui, après un certain temps d'activité, elle dort là et ses données sont transmises au Q.G.. Je peux aussi récupérer les données pour mettre à jour son Système d'Exploitation."
+ST0570:92,MOMO,"So KOS-MOS sleeps too?
+","Alors KOS-MOS dort aussi ?
+"
+ST0570:106,Shion,"Yes. Even if I disconnect her from the outside world, her central systems remain active.","Oui. Même si je la déconnecte du monde extérieur, ses systèmes centraux restent actifs."
+ST0570:76,MOMO,I wonder what kind of dreams she sees?,Quel genre de rêves peut-elle faire ?
+ST0570:67,Shion,Dreams...hmm...,Des rêves... hum...
+ST0570:99,Shion,That's probably something only KOS-MOS would know.,KOS-MOS doit être la seule à le savoir.
+ST0570:73,MOMO,"I hope she has sweet dreams.
+","J'espère qu'elle fait de beaux rêves.
+"
+ST0570:93,Shion,So do I.,Moi aussi.
+ST0570:102,KOS-MOS,"What is the matter, Shion? Is there an emergency?","Il y a un problème, Shion ? Y a-t-il une urgence ?"
+ST0570:103,KOS-MOS,"What is the matter? If you are looking for Commander Cherenkov, he is not here.","Il y a un problème ? Si tu cherches le Commandant Cherenkov, il n'est pas ici."
+ST0570:64,SHION,Commander Cherenkov has been missing. I'm going to go look for him.,Le Commandant Cherenkov a disparu. Je vais aller le chercher.
+ST0570:89,KOS-MOS,Shall I join you in your search?,Puis-je me joindre aux recherches ?
+ST0570:86,Shion,"Oh, that's okay. It's in the city, so we can't do anything flashy anyway. I'll call you if I need you, so get some rest.","Non, ça ira. On va dans la ville, donc il faut rester discret. Je t'appellerai si besoin. Repose-toi en attendant."
+ST0570:62,KOS-MOS,Affirmative.,Affirmatif.
+ST0570:85,Cherenkov,"Oh, that curry was well...it was very good.",Ce curry était bon... vraiment délicieux.
+ST0570:66,Shion,"Commander, just say ""thank-you-for-dinner.""","Commandant, tu peux juste dire ""Merci pour le diner""."
+ST0570:84,Cherenkov,"Oh, right, t-thank you for...dinner.","Oh, oui, m-merci pour le... diner."
+ST0570:107,Shion,You're welcome. I hope you really liked it!,Pas de quoi. J'espère que tu l'as apprécié !
+ST0570:65,Shion,"Commander, I know what happened on the Woglinde was truly horrific. But this is a civilian passenger freighter, and we are simply here as guests. I don't think you
+need to be such a stickler to the ways of the military.","Commandant, je sais que ce qui s'est passé sur le Woglinde fut vraiment horrible. Mais c'est un vaisseau cargo civil et nous ne sommes que des invités. Je ne pense pas que tu ais besoin de garder tes manières de l'armée."
+ST0570:75,Cherenkov,I see...That's true. I'll try to be more careful.,Je vois... C'est vrai. Je ferai plus attention.
+ST0570:77,ST0570.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"
+ST0570:50,Shion,"(She's sleeping soundly.)
+","(Elle dort profondément.)
+"
+ST0570:69,Shion,"Good night, KOS-MOS.","Bonne nuit, KOS-MOS."

@@ -1,0 +1,28 @@
+id,context,original,text
+E2_EVE69:0,bat.namePut,$zoom13;Sealed Throne (Vaccine),$zoom13;Versiegelter Thron (Serum)
+E2_EVE69:1,bat.msgPut,$zoom15;$colc0c0c0;You are unable to move under\nOrgulla's menacing glare!\n$col0fd0e0;Boost count stolen!$colc0c0c0;,$zoom15;$colc0c0c0;Du kannst dich unter Orgullas drohendem Blick nicht \nmehr bewegen!\n$col0fd0e0;Turbozähler gestohlen!$colc0c0c0;
+E2_EVE69:3,bat.msgPut,$zoom15;$col0fd0e0;Orgulla's eyes shine $cola05050;blue$col0fd0e0;.$colc0c0c0;,$zoom15;$col0fd0e0;Orgullas Augen strahlen $cola05050;blau$col0fd0e0;.$colc0c0c0;
+E2_EVE69:5,bat.msgPut,$zoom15;$col7AF9FB;Increased effectiveness of Poison.$colc0c0c0;,$zoom15;$col7AF9FB;Gesteigerte Wirksamkeit von Gift.$colc0c0c0;
+E2_EVE69:8,bat.msgPut,$zoom15;$colc0c0c0;Orgulla's eyes flash $cola05050;blue$colc0c0c0;.,$zoom15;$colc0c0c0;Orgullas Augen blitzen $cola05050;blau$colc0c0c0;.
+E2_EVE69:9,bat.msgPut,$zoom15;$colc0c0c0;Orgulla's eyes flash $col00c050;green$colc0c0c0;.,$zoom15;$colc0c0c0;Orgullas Augen blitzen $col00c050;grün$colc0c0c0;.
+E2_EVE69:10,bat.namePut,$zoom13;Byron's Cain (Slash/L Poison),$zoom13;Byrons Kain (Hieb/L Gift)
+E2_EVE69:12,bat.namePut,$zoom13;Byron's Cain Shot (Slash/Pierce/L Poison),$zoom13;Byrons Kain-Schuss (Hieb/Schuss/L Gift)
+E2_EVE69:15,bat.namePut,$zoom13;Scatter Shot (Pierce),$zoom13;Streuschuss (Schuss)
+E2_EVE69:16,bat.namePut,$zoom13;Manes Awakens,$zoom13;Manes erwacht
+E2_EVE69:18,bat.namePut,$zoom13;Quick,$zoom13;Schnell
+E2_EVE69:19,bat.namePut,$zoom13;Refresh L,0
+E2_EVE69:20,bat.namePut,$zoom13;Refresh H,0
+E2_EVE69:22,bat.namePut,$zoom13;Eve of the Assassination (Vaccine + Poison Up),$zoom13;Vorabend des Attentats (Serum + Gift Hoch)
+E2_EVE69:24,bat.msgPut,$zoom15;$colc0c0c0;Second virus is launched.\n$col7AF9FB;Manes' stats decreased.$colc0c0c0;,$zoom15;$colc0c0c0;Zweites Virus wurde in Umlauf gebracht.\n$col7AF9FB;Manes' Status wird schwächer.$colc0c0c0;
+E2_EVE69:25,bat.namePut,$zoom13;Manes Restraint - Second Virus,$zoom13;Manes Zügelung - Zweiter Virus
+E2_EVE69:27,bat.msgPut,$zoom15;$colc0c0c0;Orgulla flashes a sinister grin.,$zoom15;$colc0c0c0;Orgulla grinst unheilvoll.
+E2_EVE69:29,bat.namePut,$zoom13;Kiss of Death,$zoom13;Kuss des Todes
+E2_EVE69:30,bat.namePut,$zoom13;Vigrid (Slash/Ice/L Weak),$zoom13;Vigrid (Hieb/Eis/L Schwach)
+E2_EVE69:32,bat.namePut,$zoom13;Valhalla (Slash/Ice),$zoom13;Walhalla (Hieb/Eis)
+E2_EVE69:34,bat.namePut,$zoom13;Einherjar (Slash/Ice),$zoom13;Einherjar (Hieb/Eis)
+E2_EVE69:36,bat.namePut,$zoom13;Manes Restraint Program,$zoom13;Manes Zügelungsprogramm
+E2_EVE69:39,bat.namePut,$zoom13;Ice Blast,$zoom13;Eisdetonation
+E2_EVE69:40,bat.namePut,$zoom13;Blood Oath,$zoom13;Blutschwur
+E2_EVE69:41,bat.msgPut,$zoom15;$colc0c0c0;Increased physical attack power\n$col7AF9FB;by sacrificing HP.$colc0c0c0;,$zoom15;$colc0c0c0;Erhöhte physikalische Angriffskraft\n$col7AF9FB;durch Opfern von HP.$colc0c0c0;
+E2_EVE69:42,bat.namePut,$zoom13;A Pound of Flesh,$zoom13;Ein Pfund Fleisch
+E2_EVE69:43,bat.msgPut,$zoom15;$colc0c0c0;Increased Boost count\n$col7AF9FB;by sacrificing HP.$colc0c0c0;,$zoom15;$colc0c0c0;Erhöhter Turbozähler\n$col7AF9FB;durch Opfern von HP.$colc0c0c0;

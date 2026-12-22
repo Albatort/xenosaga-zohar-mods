@@ -1,0 +1,19 @@
+id,context,original,text
+8925:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8925:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8925:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8925:115,Jr.,[Jr.]The emulators vanished.<f>,[Jr.]Les émulateurs ont disparu.<f>
+8925:117,Jin,[Jin]The room's resonation seems to\nhave stopped as well. MOMO?<f>,[Jin]La résonance semble s'être\narrêtée. MOMO ?<f>
+8925:119,MOMO,"[MOMO]Yes, the spatial distortion is steadily\nreturning to normal.<f>","[MOMO]Oui, la distorsion spatiale\nrevient à la normale.<f>"
+8925:121,Jr.,[Jr.]Okay. Let's go stop all the\nremaining emulators.<f>,[Jr.]Ok. Allons arrêter les émulateurs\nrestants.<f>
+8925:124,Jr.,[Jr.]What is this? Did they start resonating\nagain?<f>,[Jr.]Qu'est-ce que c'est ?\nIls résonnent à nouveau ?<f>
+8925:126,chaos,"[chaos]No, this is...They're not resonating\nwith us.<f>","[chaos]Non, c'est... Ils ne résonnent\npas avec nous.<f>"
+8925:128,chaos,[chaos]They're resonating with the original\nZohar that lies ahead.<f>,[chaos]Ils résonnent avec le Zohar\noriginal qui nous attend.<f>
+8925:130,Jr.,[Jr.]Resonating with the original\nZohar? You sure this is safe?<f>,[Jr.]Ils résonnent avec le Zohar\noriginal ? Tu es sûr que c'est\nsans danger ?<f>
+8925:132,chaos,[chaos]I don't know. But the waves\nfrom the Zohar are definitely\ngetting stronger.<f>,[chaos]Je ne sais pas. Mais les ondes\ndu Zohar sont de plus en plus\nfortes.<f>
+8925:134,chaos,[chaos]This phenomenon is probably\nbeing caused by--<f>,[chaos]Ce phénomène est probablement\ncausé par...<f>
+8925:136,Jr.,[Jr.]My damn father.<f>,[Jr.]Mon foutu père.<f>
+8925:138,Ziggy,"[Ziggy]In other words, we should assume\nthat the Zohar has fallen into\nDmitri Yuriev's hands.<f>","[Ziggy]En somme, nous devrions supposer\nque le Zohar est tombé entre les\nmains de Dmitri Yuriev.<f>"
+8925:140,chaos,[chaos]The planetary disappearance\nseems to be accelerating as the\nZohar's power is released.<f>,[chaos]La disparition des planètes\nsemble s'accélérer à mesure que\nla puissance du Zohar se libére.<f>
+8925:142,chaos,[chaos]It will eventually cover the entire\nGalaxy Federation. We have to\nstop him before that happens!<f>,[chaos]Elle finira par couvrir toute la\nFédération Galactique. Nous devons\nl'arrêter avant que ça n'arrive !<f>
+8925:144,Jr.,"[Jr.]Yeah, we'll stop him. And we'll\nget Gaignun back, too!<f>","[Jr.]Ouais, nous allons l'arrêter.\nEt nous allons récupérer Gaignun !<f>"

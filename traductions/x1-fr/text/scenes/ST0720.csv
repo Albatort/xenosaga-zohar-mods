@@ -1,0 +1,13 @@
+id,context,original,text
+ST0720:67,Cherenkov,"You're finally here. Listen, the enemy mother ship is back there.","Vous voilà enfin. Ecoutez, vous devez passer par le hangar des A.G.W.S. pour rejoindre le vaisseau mère ennemi."
+ST0720:62,Cherenkov,Don't let your guard down!,Ne baissez pas votre garde !
+ST0720:65,Cherenkov,Who the hell are you...?,"Vous êtes qui, vous... ?"
+ST0720:57,Cherenkov,"Ah, you must be a crewman from that cruiser the Captain just rescued.","Ah, vous devez être de l'équipage du croiseur que le Capitaine vient de secourir."
+ST0720:64,Cherenkov,The enemy mother ship back there is your guest. Go give it a warm welcome.,"Le vaisseau mère ennemi, là-bas, c'est votre invité. Allez lui réserver un accueil chaleureux."
+ST0720:59,ST0720.<init>,Deactivate electromagnetic floor?,Désactiver le sol électromagnétique ?
+ST0720:60,ST0720.<init>,Deactivating electromagnetic floor.,Désactivation du sol électromagnétique.
+ST0720:55,ST0720.<init>,Activate electromagnetic floor?,Activer le sol électromagnétique ?
+ST0720:56,ST0720.<init>,Activating electromagnetic floor.,Activation du sol électromagnétique.
+ST0720:66,ST0720.KickEvent,"Yes
+No","Oui
+Non"

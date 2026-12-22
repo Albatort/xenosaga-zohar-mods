@@ -1,0 +1,463 @@
+@@ 9081 Générateur
+ Dans le jeu, il s'agit du moteur principal de l'Elsa.
+@@ 9082 Structure géodésique
+ Le dôme géodésique a été inventé par l'ingénieur et mathématicien Richard Buckminster Fuller, et breveté en 1951, afin de bâtir des logements efficaces avec moins de ressources.
+
+ Le terme décrit ici la représentation visuelle de la structure de base de l'U.M.N., qui évoque la forme d'un tel dôme.
+@@ 9083 GFG (gouvernement de la Fédération Galactique)
+ République interplanétaire d'environ un demi-million de planètes. Chaque système planétaire se gouverne lui-même dans le cadre des lois fédérales.
+
+ Sa planète-capitale est Cinquième Jérusalem.
+@@ 9084 Gnosis
+ Entités enveloppées de mystère, dont on ne connaît que l'hostilité envers l'humanité.
+
+ Les Gnosis existent dans une dimension à part, distincte du plan physique. En temps normal, il est donc impossible d'entrer en contact avec eux.
+
+ Leur apparence étant très variée, l'usage est de leur donner le nom de créatures mythiques.
+@@ 9085 Tombe
+ Image tirée des souvenirs d'Allen, dont il parle lors d'une conversation à l'observatoire du Durandal.
+
+ On y voit Shion en deuil sur la tombe de Kevin, il y a deux ans. La tombe se trouve au cimetière central du Dämmerung. On lit sur la pierre :
+
+   Kevin Winnicot
+   4739 - 4765
+   ecce universa terra coram te est recede a me obsecro
+
+ Le texte latin est tiré de la Bible. Ce sont les paroles d'Abram à Lot :
+
+   {15 02 05 07}Tout le pays n'est-il pas devant toi ? Sépare-toi donc de moi : si tu vas à gauche, j'irai à droite ; si tu vas à droite, j'irai à gauche.
+   (Genèse 13, 9){15 02 05 00}
+
+ L'emblème de la Fédération Galactique s'inspire de ces mêmes mots.
+@@ 9086 Hammer
+ NAISSANCE : T.C. 4740
+ ÂGE : 27 ans
+
+ Navigateur du cargo à passagers Elsa.
+
+ Cela ne se voit pas, mais adolescent, c'était un pirate informatique de génie. Un jour, il a piraté la base de données d'une organisation criminelle : l'affaire l'a dépassé, et il est en fuite depuis.
+
+ Sauvé par Matthews, il travaille avec lui depuis lors. Il connaît Tony, le pilote, depuis l'enfance.
+
+ C'est un pitre, mais aussi un excellent navigateur et mécanicien.
+@@ 9087 Casque
+ L'objet que son épouse a lancé à la tête de Cherenkov.
+
+ Relié aux sens par l'U.M.N., il permet de vivre chez soi des expériences virtuelles. Il ressemble aux lunettes dont Shion et son équipe se servent pour la maintenance de KOS-MOS.
+
+ Quand elle dit que ce casque lui donne tout l'amour qu'il lui faut, elle parle de sa "liaison" virtuelle avec un autre homme. Si l'on y ajoute sa demande de clonage, on comprend qu'elle ne cherche aucun contact direct avec autrui.
+
+ Quoi qu'il en soit, nous sommes de tout cœur avec ce pauvre Cherenkov, utilisé et maltraité.
+@@ 9088 Helmer
+ NAISSANCE : T.C. 4711
+ ÂGE : 56 ans
+
+ Représentant du gouvernement actuel de l'État autonome de Miltia.
+
+ Cet ancien militaire est un allié bienveillant de Jr. et de Gaignun, et il a contribué à créer la Fondation Kukai.
+
+ Il redoute la montée en puissance de l'Organisation U-TIC et le réveil d'U-DO.
+@@ 9089 Effet Hilbert
+ Dispositif qui crée un domaine fini (un domaine "sensoriel", plus exactement) où l'on peut croiser le domaine imaginaire.
+
+ Certaines énergies ondulatoires existent à la fois dans le domaine des nombres réels et dans celui des nombres imaginaires. Le dispositif les "traduit" dans un "langage commun", ce qui permet au monde physique d'interagir avec le domaine imaginaire (celui de l'échelle de Planck).
+
+ En clair, les Gnosis, qui échappent à nos lois physiques, peuvent dès lors être combattus par des moyens physiques bien réels.
+@@ 9090 Voyous
+ La bande qui s'en prend à Cherenkov dans la colonie portuaire.
+
+ En voulaient-ils aux soldats, ou cherchaient-ils simplement la bagarre ? Dans tous les cas, Cherenkov, hors de lui, les a tous roués de coups.
+@@ 9091 Hyperespace
+ Espace parallèle que traversent les vaisseaux lors d'un saut de porte.
+
+ Il a la forme d'un tube et serait de même nature que ce qu'on appelle les trous de ver.
+@@ 9092 Diffusion de l'identité
+ L'une des issues psychologiques de l'adolescence, selon le psychologue du développement Erik Erikson.
+
+ L'individu n'a qu'une conscience incomplète de lui-même, faute d'avoir pu résoudre à l'adolescence ses conflits d'identité.
+@@ 9093 Illusion et réalité
+ L'homme traite dans son esprit toutes les informations qu'il reçoit : il n'y a donc pas de frontière nette entre réalité et hallucination. Vous l'avez sûrement vécu : un instant de pur bonheur où, pour une raison ou une autre, tout autour de vous paraissait soudain plus lumineux.
+
+ Autrement dit, tout ce que l'observateur perçoit comme "réel" ne l'est que dans son esprit. Et rien ne prouve que le monde que nous connaissons ne soit pas, tout entier, le fruit de notre imagination.
+
+ C'est ce que Shion essayait d'expliquer.
+@@ 9094 Interconnexion
+ Interaction mutuelle.
+
+ Dans le jeu, il s'agit d'établir une connexion non locale à l'aide du VR-2000. Le transfert de données s'affranchit ainsi des limites de la physique : l'échange est instantané, même à des millions d'années-lumière.
+
+ Elle repose sur le paradoxe EPR, qui est au cœur de l'U.M.N.
+@@ 9095 Interliaison
+ Échange de pensées entre deux personnes physiquement reliées par un appareil.
+
+ On y parvient d'ordinaire en se branchant sur le réseau U.M.N. par un dispositif implanté dans le corps.
+@@ 9096 Zone d'isolement
+ Zone du Durandal où le Zohar est tenu en quarantaine.
+
+ Les Émulateurs de Zohar émettent des ondes qui attirent les Gnosis. Tous ceux qui ont été récupérés sont donc gardés dans un conteneur de protection spécial.
+@@ 9097 Il faisait très sombre, et le vent...
+ "Il faisait très sombre, et le vent hurlait horriblement autour d'elle..."
+
+ L. Frank Baum, {15 02 05 07}Le Magicien d'Oz{15 02 05 00} (1900)
+@@ 9098 Jin
+ NAISSANCE : T.C. 4732
+ ÂGE : 35 ans
+
+ De son nom complet Jin Uzuki, c'est le frère aîné de Shion, par le sang.
+
+ Difficile de le cerner à sa seule apparence, mais il semble bien cacher quelque chose derrière cet air ahuri.
+
+ C'est un maître du sabre... peut-être.
+
+ Hélas, son heure de gloire n'arrivera que dans le prochain épisode (toutes nos excuses à ceux qui meurent d'envie de le voir à l'œuvre).
+@@ 9099 Joachim Mizrahi
+ NAISSANCE : T.C. 4701
+ ÂGE : 52 ans à sa mort
+
+ Promoteur des unités d'observation de Série 100, il est en quelque sorte le père de MOMO.
+
+ Ce scientifique au génie reconnu est mort en T.C. 4753, l'année où a commencé le Conflit Miltian. La Fédération lui doit beaucoup : ses nombreuses découvertes ont largement contribué à son essor.
+
+ C'était aussi l'ex-mari de Juli Mizrahi.
+@@ 9100 Jr.
+ Gaignun Kukai Jr., directeur de la Fondation Kukai.
+
+ Il collectionne les textes et la littérature anciens, ainsi que les armes anciennes (par rapport à son époque).
+
+ Officiellement, il est né en T.C. 4755 et Gaignun Kukai l'a adopté.
+@@ 9101 Jr. (2)
+ NAISSANCE : T.C. 4740
+ ÂGE : 26 ans
+
+ L'un des U.R.T.V. survivants : un humain spécialement "créé" comme antithèse d'U-DO, la conscience vivante qui a jadis mis en péril la Fédération Galactique.
+
+ Ses liens avec Albedo et Gaignun Sr. seront révélés plus en détail dans les prochains épisodes.
+@@ 9102 Les pouvoirs de Jr. et d'Albedo
+ L'aura qui entoure Jr. et Albedo est l'une de leurs facultés spéciales, issues de la mutation provoquée qu'ils ont subie à la naissance.
+@@ 9103 Juli Mizrahi
+ NAISSANCE : T.C. 4723
+ ÂGE : 44 ans
+
+ Membre influente du Sous-Comité de Contact de la Fédération Galactique (S.O.C.E.) et veuve de Joachim Mizrahi.
+
+ En T.C. 4754, inquiète de la multiplication des phénomènes Gnosis, elle a fondé le S.O.C.E. Elle est la tutrice légale de MOMO, l'une des unités d'observation de Série 100 qu'elle avait conçues avec son mari Joachim.
+
+ Son nom de jeune fille est Niwashiro.
+@@ 9104 Keltia
+ Planète membre de la Fédération Galactique, où a lieu le concert des Seraphim Sisters.
+@@ 9105 Kevin
+ NAISSANCE : T.C. 4739
+ ÂGE : 26 ans
+
+ Ancien ingénieur en chef du projet KOS-MOS, à la Première Division R&D de Vector Industries.
+
+ Supérieur direct et petit ami de Shion, il a été tué il y a deux ans, quand KOS-MOS est devenue incontrôlable.
+
+ Il s'occupait des logiciels de KOS-MOS, mais aussi de la conception et du développement du matériel. Le matériel de la KOS-MOS actuelle a été développé plus tard par la Seconde Division.
+@@ 9106 Embrasement
+ Quand des décharges électriques se répètent dans le cerveau et que l'influx nerveux parcourt sans cesse le système limbique, certaines connexions neuronales s'accélèrent définitivement, ou de nouvelles voies s'ouvrent.
+
+ On appelle embrasement ("kindling") tout processus qui modifie durablement l'état émotionnel du sujet.
+@@ 9107 Kirschwasser
+ "Eau-de-vie de cerise", en allemand.
+
+ Realian d'observation créée par Joachim Mizrahi pour recueillir des données en vue du prototype MOMO.
+@@ 9108 KOS-MOS
+ Androïde de combat féminine créée par le conglomérat interstellaire Vector Industries.
+
+ Elle est entièrement mécanique, une rareté à l'ère des Realians. Elle obéit à la logique, aux probabilités et à l'accomplissement de sa mission avant tout. Elle protège aussi sans condition Shion, sa créatrice.
+
+ Un "OS de personnalité simulée" facilite la communication. Son langage est bien celui d'une androïde au service des humains, mais sa manie de placer logique et probabilités en tête la rend parfois difficile à gérer.
+
+ KOS-MOS est le sigle d'un système tactique anti-Gnosis : "Kosmos Obey Strategic Multiple Operation Systems".
+@@ 9109 L'équipement principal de KOS-MOS, par la Seconde Division
+ L'équipement qu'aurait KOS-MOS une fois prête au déploiement.
+
+ Les hauts gradés s'impatientant de la lenteur du projet, Allen a voulu les rassurer en remettant à Shion une liste d'équipements fournie par la Seconde Division.
+@@ 9110 Fondation Kukai
+ Fondation singulière, dont Matthews et son équipage sont également membres.
+
+ Elle a son siège dans une colonie spatiale en orbite libre.
+@@ 9111 Fondation Kukai (2)
+ Organisation spéciale créée peu après la fin du Conflit Miltian, dans le seul but de soumettre l'Organisation U-TIC.
+
+ Depuis, l'essentiel de ses forces militaires a été dissous, et ses autres divisions sont devenues des entreprises civiles indépendantes : c'est la base de sa structure actuelle.
+
+ Vector en est l'un des principaux investisseurs. C'est pourquoi la majeure partie des équipements du Durandal sort de ses usines.
+@@ 9112 Labyrinthos
+ Selon la légende, Dédale construisit à Cnossos, en Crète, un grand labyrinthe pour y enfermer le Minotaure, mi-homme, mi-bête.
+
+ On ignore pourquoi un site de l'Organisation U-TIC porte ce nom.
+
+ Il viendrait du grec {15 02 05 07}labrys{15 02 05 00}, la hache à double tranchant.
+@@ 9113 Lac Turkana
+ Lac de la pointe nord du Kenya, d'une superficie de 7000 km2 et d'une profondeur maximale de 73 m.
+
+ On y a découvert de nombreux fossiles d'hominidés.
+
+ Aussi appelé lac Rodolphe.
+@@ 9114 Lieutenant Commandant
+ NAISSANCE : T.C. 4734
+ ÂGE : 33 ans
+
+ Membre de l'Organisation U-TIC, subordonné de Cherenkov.
+
+ Il s'est infiltré à bord du Woglinde pour s'emparer du Zohar.
+
+ Il cache mal ses émotions, mais il prend son devoir très à cœur et ne plaisante ni avec le règlement, ni avec l'heure.
+
+ Il a un frère aîné, dont il a été séparé à la naissance.
+@@ 9115 Lieutenant Commandant Vanderkam
+ Officier de l'Organisation U-TIC.
+
+ Il se serait trouvé à bord du Woglinde pour s'emparer du Zohar.
+
+ On ignore encore s'il s'agit de l'officier qui a réprimandé Shion.
+@@ 9116 Capsule de sauvetage
+ Engin de survie utilisé en cas d'urgence.
+
+ Le Woglinde en comptait beaucoup, mais il n'en restait qu'une quand Shion et Allen se sont enfuis.
+
+ Elle peut accueillir deux personnes au plus, et son système de survie fonctionne 500 heures. D'après l'oxygène restant, celle de Shion devait toutefois avoir un problème dès le départ, ou même avant.
+@@ 9117 Loi sur le Recyclage de la Vie
+ Déposée en T.C. 4590, elle a été adoptée avec une rapidité inhabituelle l'année suivante, en 4591.
+
+ La technologie des cyborgs était alors à son apogée et les ressources humaines s'amenuisaient : la loi visait leur "utilisation efficace".
+
+ Avec le temps, elle a été interprétée de plus en plus largement, au point d'admettre le clonage humain, l'ingénierie génétique et neuronale et d'autres pratiques jusque-là interdites.
+
+ On soupçonne divers intérêts privés d'avoir été derrière cette évolution.
+
+ Elle est restée en vigueur 160 ans, jusqu'à son abrogation en T.C. 4754.
+@@ 9118 Variant du Recyclage de la Vie
+ Désigne les personnes dont l'ADN, la structure neuronale ou d'autres éléments biologiques ont été fortement modifiés, ainsi que leurs descendants. Selon l'ampleur des modifications, certains montrent des capacités physiques extraordinaires ou des pouvoirs surhumains, mais beaucoup en souffrent mentalement.
+
+ Cherenkov, lui, est issu d'un programme de supersoldats mené par "une certaine branche de l'armée". Né par insémination artificielle, il a été modifié plusieurs fois avant d'être envoyé au combat.
+@@ 9119 Expérience de liaison
+ Expérience dirigée par Cherenkov pour activer l'Émulateur de Zohar.
+
+ Le mot "liaison" indique qu'il s'agit de relier le Zohar à une autre entité.
+@@ 9120 Lion's Heart
+ Maison de ventes aux enchères qui propose des œuvres d'art et des armes anciennes obtenues par le réseau U.M.N.
+@@ 9121 Logic Drive
+ Dispositif de propulsion logique.
+
+ Ce nouveau type de propulsion a remplacé les systèmes classiques à réaction. Il agit en reconfigurant la phase de l'espace dans la direction du déplacement.
+
+ Il demande énormément d'énergie. Mais comme sa source se miniaturise assez facilement, on envisage d'en équiper des flottes à générateur par transfert ainsi que les A.G.W.S.
+@@ 9122 Lost Jerusalem
+ Le berceau de l'humanité, perdu il y a des milliers d'années : la Terre.
+
+ À cette époque, on ne sait même plus où elle se trouve.
+@@ 9123 LPS
+ Abréviation de "Local Positioning System", système de positionnement local.
+
+ Il suit la position et l'état physique de chaque membre d'équipage à bord d'un vaisseau et transmet le tout au CIC (Centre d'information de combat).
+
+ Celui du Woglinde, dont la capacité dépassait pourtant de loin les données recueillies, aurait été débordé par l'usage incessant du D.S.S.S. par les A.G.W.S.
+
+ Sans les unités d'observation de Série 100 pour repérer et fixer les Gnosis, les A.G.W.S. doivent calculer seuls le moment de l'interférence. Le D.S.S.S., très sollicité, a donc surchargé l'ordinateur central du CIC, qui épaule en permanence celui de chaque A.G.W.S.
+@@ 9124 Laboratoire de maintenance
+ Salle équipée pour l'entretien des A.G.W.S.
+
+ À bord de l'Elsa, c'est une pièce dans un coin du hangar des A.G.W.S. KOS-MOS y a tiré une dérivation depuis le cogénérateur, pour alimenter son unité de maintenance.
+@@ 9125 Unité de maintenance
+ Unité mobile servant à l'entretien régulier de KOS-MOS. Elle vérifie aussi ses systèmes lorsqu'elle est à l'arrêt.
+@@ 9126 Margulis
+ NAISSANCE : T.C. 4723
+ ÂGE : 44 ans
+
+ Personnage clé de l'Organisation U-TIC et commandant de Pleroma, l'une de ses bases principales.
+
+ Il est étroitement lié à l'incident survenu il y a 14 ans et au Conflit Miltian.
+
+ Sa forte carrure et la balafre qui lui barre la joue laissent penser que c'est un ancien soldat.
+
+ Maître du sabre, il est froid et sans pitié.
+@@ 9127 L'homme à la cape écarlate
+ Un individu qui semble être le conseiller de Wilhelm.
+
+ On ignore qui il est vraiment, mais il donnait des ordres au Lieutenant Virgil : il doit donc être très haut placé.
+
+ On ne sait pas encore s'il est lié à Vector.
+@@ 9128 Marienkind
+ {15 02 05 07}L'Enfant de Marie{15 02 05 00}, conte des frères Grimm : une fillette reçoit de la Vierge Marie les clés des treize portes du ciel.
+@@ 9129 La marque sur le front
+ Marque apparue sur le front de Cherenkov.
+
+ La portent tous ceux qui ont subi la procédure de correction de la personnalité.
+
+ On modifie la peau à l'échelle moléculaire, puis on relie cette zone à la partie corrigée du cerveau. La marque apparaît donc quand les émotions du sujet dépassent un certain seuil.
+@@ 9130 Mary
+ NAISSANCE : T.C. 4747
+ ÂGE : 20 ans
+
+ Chef de la division stratégique de la Fondation Kukai.
+
+ Elle seconde Jr. et Gaignun, et commande le Durandal avec sa grande sœur Shelley.
+
+ Bien que née à Miltia, elle a l'accent d'une planète inconnue. C'est le boute-en-train de la Fondation.
+
+ De son nom complet Mary Godwin ; elle a pris ce nom après avoir été recueillie par la Fondation.
+@@ 9131 Matthews
+ NAISSANCE : T.C. 4727
+ ÂGE : 40 ans
+
+ Capitaine du cargo à passagers Elsa.
+
+ Dépensier incorrigible, il est toujours endetté. Il doit surtout une grosse somme à la Fondation Kukai : son beau vaisseau lui sert de garantie.
+
+ Après sa retraite, il a fait commerce des épaves qu'il ramassait dans l'univers, mais depuis quelques années il travaille surtout pour la Fondation Kukai.
+
+ Il a rencontré chaos plusieurs années avant le début de cet épisode. Depuis, ils voyagent ensemble.
+@@ 9132 Cérémonie commémorative
+ Rite bouddhiste : on honore le défunt tous les sept jours pendant 49 jours, puis à la date anniversaire de sa mort.
+
+ Jin, le frère de Shion, a dû lire cela dans un livre et tentait de le reproduire. Rien ne dit qu'il soit lui-même bouddhiste pratiquant. (À notre avis, non.)
+@@ 9133 Miltia
+ La planète où a eu lieu la guerre connue sous le nom de Conflit Miltian.
+
+ C'est aussi la planète natale de Shion.
+@@ 9134 Charte de Miltia
+ Ensemble de lois fédérales adoptées après le Conflit Miltian.
+@@ 9135 Conflit Miltian
+ Guerre sans cesse évoquée au cours de l'épisode.
+
+ Les hostilités ont éclaté il y a 14 ans et ont fini par y entraîner toute la Fédération.
+
+ Elle doit son nom au territoire de Miltia, où Shion est née et où se sont déroulés les combats les plus acharnés.
+
+ Quant à ce qui s'est vraiment passé à Miltia, il faudra attendre pour le savoir.
+@@ 9136 Miyuki
+ NAISSANCE : T.C. 4747
+ ÂGE : 20 ans
+
+ Programmeuse système à la Première Division R&D de Vector.
+
+ Cette jeune collègue de Shion est une vraie mordue de mécanique. Elle dépose des brevets par passe-temps et invente sans arrêt, avec Shion et les autres pour cobayes.
+
+ Shion, sa supérieure, est harcelée par ses demandes de remboursement de frais.
+
+ De son nom complet Miyuki Itsumi, c'est, à sa manière, une femme très fidèle à ses ambitions.
+@@ 9137 Centre de recherche Mizrahi en sciences cérébrales
+ L'institut où Joachim Mizrahi était directeur scientifique, avant la création de l'Organisation U-TIC.
+
+ Cet institut unique associe neurosciences et phénoménologie. On n'en sait guère plus, sinon qu'il était financé par Vector Industries.
+@@ 9138 MOMO
+ Abréviation de "Multiple Observative Mimetic Organicus". Date d'activation inconnue.
+
+ Prototype des Realians de Série 100, conçue pour observer et contacter les Gnosis, que seul un "sens spécial" peut détecter.
+
+ Créée par Joachim Mizrahi, elle ressemble à sa fille disparue, Sakura Mizrahi. Elle a l'apparence d'une enfant de 12 ans.
+@@ 9139 Aire MT
+ L'aire MT du lobe temporal.
+
+ Une lésion de cette zone du cerveau provoque une "cécité au mouvement" : on voit, mais sans pouvoir suivre un objet qui bouge (une personne qui court, une voiture qui roule). Il apparaît comme une suite d'instantanés.
+
+ Pour ces personnes, une conversation normale ressemblerait à une visioconférence sur une liaison très lente.
+@@ 9140 ...mutations du génome
+ L'idée que le génome, c'est-à-dire l'information héréditaire, finit toujours par contourner les obstacles pour se transmettre.
+@@ 9141 M.W.S.
+ Abréviation de "Multiple Weapons System", système d'armes multiples.
+
+ Unité portable de stockage d'armes, conçue et construite par Miyuki, la jeune collègue de Shion.
+
+ Elle contient toutes sortes d'armes : poings de combat, tige à décharge, lance-rayon anti-Gnosis... Son bouclier intégré, par décalage de phase, offre une excellente défense en plus de l'attaque. Un Logic Drive de fortune équilibre les coups et les renforce.
+
+ Même le plus faible peut ainsi tenir tête à une arme tactique blindée (en théorie).
+@@ 9142 Nanomachine
+ Nano vient du grec "nain". Un nanomètre est un milliardième de mètre.
+
+ Dans le jeu, ce sont des machines de la taille d'un atome, qui servent à tout, de la réparation des cellules à la terraformation. Il en existe de nombreux types, faits de protéines complexes comme de pièces mécaniques classiques.
+
+ On en trouve dans les objets de soin et dans certains éthers de Shion et des autres personnages.
+@@ 9143 Nanotraitement
+ Technique médicale utilisant des nanomachines.
+
+ Dans ce monde, on soigne maladies et blessures par nanotraitement comme nous le faisons avec des médicaments.
+
+ MOMO a voulu soigner Cherenkov avec des nanomachines qui restaurent les cellules. Mais il a refusé obstinément, de peur d'une réaction violente avec la substance qui régule ses émotions.
+@@ 9144 NATARAJA
+ Forme de Shiva, représenté en danseur aux bras multiples.
+
+ Il est intéressant de noter que ce système porte le nom de Shiva, dieu de la création et de la destruction.
+
+ C'est Kevin qui l'a conçu.
+@@ 9145 Nephilim
+ Selon la Bible, les fils des anges déchus.
+
+ L'Ancien Testament les mentionne :
+
+  {15 02 05 07}Les Nephilim étaient sur la terre en ces temps-là, et aussi après que les fils de Dieu furent venus vers les filles des hommes, et qu'elles leur eurent donné des enfants. Ce sont les héros qui furent fameux dans l'Antiquité.
+ (Genèse 6, 4){15 02 05 00}
+@@ 9146 Néron
+ Le cinquième empereur de Rome.
+
+  "Néron pêche à la ligne dans le lac des ténèbres..." William Shakespeare, {15 02 05 07}Le Roi Lear{15 02 05 00}, III, 6 (1605)
+@@ 9147 Nexus 6
+ Numéro de série du chien artificiel que Ziggy a offert à son beau-fils.
+
+ Son regret de n'avoir pu lui en offrir un vrai montre à quel point les chiens de race étaient alors rares. Ziggy, simple policier, n'en avait pas les moyens. Les chiens artificiels, moins chers, s'étaient donc répandus.
+
+ "Nexus" est le nom du fabricant. Ces chiens vivent bien plus de quatre ans.
+@@ 9148 Nigredo
+ Dans {15 02 05 07}Psychologie et alchimie{15 02 05 00} (1944), C. G. Jung évoque le nigredo, ou "noircissement", première étape de l'individuation de l'homme, symbolisée en termes alchimiques.
+
+ C'est le surnom de l'U.R.T.V. numéro 669 (Gaignun), aux cheveux d'un noir de jais.
+
+ Son nom d'emprunt, "Gaignun", était celui d'un chaton qu'il avait avec Rubedo. C'est aussi le cheval du roi Marsile dans {15 02 05 07}La Chanson de Roland{15 02 05 00}, épopée française du XIe siècle.
+@@ 9149 Avis de fin de clonage
+ Document envoyé à l'épouse de Cherenkov par le service de santé de la Fédération.
+
+ Depuis l'abrogation de la Loi sur le Recyclage de la Vie, le clonage à des fins personnelles est très restreint. Au terme d'une longue procédure, il n'est accordé qu'aux personnes jugées saines de corps et d'esprit, et dont la contribution au gouvernement fédéral est reconnue.
+
+ L'épouse de Cherenkov a toujours fui l'intimité, physique comme affective. Pour elle, se cloner afin d'avoir une descendance allait sans doute de soi.
+
+ Mais pour Cherenkov, qui rêvait (ou croyait rêver) de nouer un lien avec autrui, cette décision fut un coup insupportable : elle niait son existence et sa raison d'être.
+@@ 9150 Ancienne Miltia
+ Autre nom de Miltia.
+
+ Zone de la galaxie fermée depuis le Conflit Miltian, il y a 14 ans.
+@@ 9151 Pêche
+ Le fruit, en français.
+@@ 9152 Péché
+ La faute, en français.
+@@ 9153 Pellegri
+ NAISSANCE : T.C. 4732
+ ÂGE : 35 ans
+
+ Commandante au sein de l'Organisation U-TIC.
+
+ Elle seconde Margulis à Pleroma.
+@@ 9154 Carte de Penfield
+ Carte du cerveau montrant les différentes régions fonctionnelles du cortex cérébral.
+
+ Dans le jeu, c'est la procédure numérique qui relie les régions du cerveau de Shion à celles de KOS-MOS.
+@@ 9155 Centre de correction de la personnalité
+ L'établissement où Cherenkov a été interné.
+
+ On y corrige littéralement la personnalité, par exemple en modifiant les réseaux neuronaux ou en posant des implants qui règlent la production d'hormones.
+
+ À cette époque, les grands criminels y passent sans exception. Une fois leur programme de rééducation mené à bien, ils retrouvent la société.
+@@ 9156 Canon à transition de phase
+ Arme fondée sur le principe de la transition de phase du vide.
+
+ Son corps principal, compacté à l'échelle de Planck, se déploie dans l'espace réel dès que la cartouche lui transmet la clé d'activation.
+
+ Ce qui ressemble à une arme de poing n'est qu'une partie du canon ; une fois celui-ci activé, elle sert de viseur laser et de détente.
+
+ Dans l'histoire, la "masse" dont on parle en limitant la transition de phase est celle du vide, et l'ampleur de la fluctuation de sa phase.
+@@ 9157 Cartouche PT
+ Cartouche de "transition de phase" (Phase Transfer).
+
+ Cartouche d'énergie du canon à transition de phase ; elle sert aussi de clé d'activation.
+@@ 9158 ...des phénomènes comme celui-ci...
+ Des Gnosis ont parfois été aperçus au cours de l'histoire, mais les attaques étaient limitées et les dégâts minimes : la plupart de ces rencontres se sont perdues parmi les rapports officieux.
+
+ Joachim Mizrahi fut l'un des rares scientifiques à les étudier.
+@@ 9159 Torpille à photons
+ Malgré son nom, elle utilise en fait la réaction entre matière et antimatière. Toutes deux sont isolées dans un champ protecteur, supprimé juste avant l'impact, ce qui libère leur force destructrice.
+
+ Les "photons" sont la lumière vive que dégage ce champ après le lancement. L'antimatière étant extrêmement difficile à produire, la réaction d'une seule torpille reste minime.
+@@ 9160 Pietà
+ Superordinateur central de l'Institut Yuriev, un centre de recherche bâti par un autre géant des affaires, rival de Vector : le groupe Hyams.

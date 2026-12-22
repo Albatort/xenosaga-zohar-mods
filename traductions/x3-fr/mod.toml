@@ -1,0 +1,6 @@
+id = "x3-fr"
+name = "Xenosaga Episode III - Français"
+version = "0.3"
+game = "x3"
+author = "Traduction : Noug (patch v1.00) ; adaptation pour Zohar"
+description = "Textes français d'après le patch de Noug, complétés par nos traductions (menus, narrations, base de données, puzzle), images redessinées (noms de lieux, menu titre, combat, fin de partie). Pour la version NTSC-U (SLUS-21389/21417)."

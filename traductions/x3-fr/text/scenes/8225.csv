@@ -1,0 +1,99 @@
+id,context,original,text
+8225:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8225:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8225:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8225:113,Doctus,[Doctus]I watched that footage. It's\ncertainly astonishing.<f>,[Doctus]J'ai regardé la vidéo.\nC'est stupéfiant.<f>
+8225:115,Shion,"[Shion]So, did you find out anything?<f>","[Shion]Alors, tu as trouvé quelque\nchose ?<f>"
+8225:117,Doctus,"[Doctus]We did some research on T-elos,\nbut we found no relevant\ninformation in any database.<f>","[Doctus]Nous avons fait des recherches\nsur T-elos, mais nous n'avons\nrien trouvé.<f>"
+8225:119,Doctus,[Doctus]Everything from its official\nproject proposal to the budget is\na complete blank.<f>,"[Doctus]Tout, depuis l'annonce officielle\ndu projet jusqu'au budget, est\nvide.<f>"
+8225:121,Shion,[Shion]What about his supporters? Did\nhe erase everything about him\nin order to preserve secrecy?<f>,[Shion]Et pour ses donateurs ? Il aurait\ntout effacé le concernant pour\npréserver son anonymat ?<f>
+8225:123,Doctus,"[Doctus]No, no records ever existed in the\nfirst place.<f>","[Doctus]Non, il n'y a jamais rien eu.<f>"
+8225:125,Shion,[Shion]How is that possible?<f>,[Shion]Comment est-ce possible ?<f>
+8225:127,Shion,[Shion]It's being used by the military.<f>,[Shion]Elle est utilisée par l'armée.<f>
+8225:129,Doctus,"[Doctus]Beats me, but that's the truth.<f>","[Doctus]Désolée, mais c'est la vérité.<f>"
+8225:131,Doctus,"[Doctus]But, you know, if he's clean on\nthe surface, he's probably dirty\nas hell deep down.<f>","[Doctus]Mais, tu sais, si on ne voit rien\nen apparence, c'est qu'il doit y\navoir anguille sous roche.<f>"
+8225:133,Doctus,"[Doctus]Hey, is it possible to transfer\nKOS-MOS directly through the\nU.M.N.?<f>","[Doctus]Hé, ce serait possible de\ntransférer KOS-MOS directement\npar l'U.M.N. ?<f>"
+8225:135,Shion,"[Shion]No, all advanced AI devices,\nincluding KOS-MOS, need a\nU.M.N. tube for transport.<f>","[Shion]Non, toutes les IA avancées,\ncomme KOS-MOS, ont besoin d'un\ntube de transport U.M.N..<f>"
+8225:137,Shion,"[Shion]Basically, they have to go\nthrough the hyperspace or it will \ndamage their functions.<f>","[Shion]En gros, ils doivent passer par\nl'hyperespace sinon ils seront\nendommagés.<f>"
+8225:139,Shion,"[Shion]In other words, some sort of ship\nis necessary when moving one.\nWhy do you ask?<f>","[Shion]En d'autres termes, il est\nnécessaire d'utiliser une sorte\nde vaisseau pour les transporter.\nPourquoi ?<f>"
+8225:141,Doctus,"[Doctus]Well, about a week ago, a\nDominic transport ship affiliated\nwith the Hyams company,<f>","[Doctus]Eh bien, il y a environ une semaine,\nun vaisseau de transport nommé\nDominic affilié à la société Hyams,<f>"
+8225:143,Doctus,[Doctus]docked at Fifth Jerusalem's 47th\nport.<f>,[Doctus]s'est accosté au port 47 de\nla Cinquième Jérusalem.<f>
+8225:145,Doctus,"[Doctus]When I checked its cargo records,\nI found something interesting.<f>","[Doctus]Quand j'ai vérifié le registre\nde sa cargaison, j'y ai trouvé\nune chose intéressante.<f>"
+8225:147,Doctus,"[Doctus]At the time of docking, the port's\nmass detectors recorded a total\nmass of 3751 tons.<f>","[Doctus]Quand il est arrivé, les\ndétecteurs de masse ont\nenregistré 3751 tonnes.<f>"
+8225:149,Doctus,"[Doctus]But at the time it left port, it was\n3750.79 tons.<f>","[Doctus]Mais au moment du départ,\nil y avait 3750.79 tonnes.<f>"
+8225:151,Doctus,[Doctus]The Dominic has a regular crew\nof three. This weight difference\nwasn't caused by people.<f>,[Doctus]Le Dominic comporte 3 membres\nd'équipage. Cette différence de\npoids n'est pas dû à une personne.<f>
+8225:153,Doctus,"[Doctus]In other words, these records\nshow that something must have\nbeen taken off the ship.<f>","[Doctus]En d'autres termes, ces\nenregistrements montrent que\nquelque chose a été retiré du\nvaisseau.<f>"
+8225:155,Doctus,"[Doctus]Normally, any cargo unloaded\ninto the container terminal,<f>","[Doctus]Habituellement, n'importe quelle\ncargaison déchargée dans le\nterminal est enregistrée,<f>"
+8225:157,Doctus,"[Doctus]even if it's a government secret,\nhas some sort of record registered.<f>",[Doctus]même s'il s'agit d'un secret\nd'état.<f>
+8225:159,Doctus,[Doctus]But this time--<f>,[Doctus]Mais cette fois...<f>
+8225:161,Shion,[Shion]There was no record.<f>,[Shion]Il n'y a pas eu d'enregistrement.<f>
+8225:163,Doctus,[Doctus]Right. What's the mass of the\nbare minimum equipment required\nto maintain KOS-MOS?<f>,[Doctus]Exact. Combien pèse l'équipement\nau strict minimum pour conserver\nKOS-MOS ?<f>
+8225:165,Shion,"[Shion]Hmm. It depends on the type of\nframe she's using, but probably\naround 200kg--<f>","[Shion]Hmm. Ca dépend de son type de\nchâssis, mais certainement autour\ndes 200kg...<f>"
+8225:167,Shion,[Shion]Ah!<f>,[Shion]Ah !<f>
+8225:169,Doctus,[Doctus]That may be the missing piece.\nAssuming it wasn't constructed\non Fifth Jerusalem.<f>,[Doctus]Ca pourrait être la pièce manquante.\nEn considérant qu'elle n'a pas été\nfabriquée sur la Cinquième\nJérusalem.<f>
+8225:171,Shion,[Shion]Then Ormus is involved in T-elos's\ndevelopment?<f>,[Shion]Alors Ormus serait impliqué dans\nle développement de T-elos ?<f>
+8225:173,Shion,"[Shion]But, why would they do that?<f>",[Shion]Mais pourquoi ferait-il ça ?<f>
+8225:175,Doctus,[Doctus]Who knows? But it's disturbingly\nobvious.<f>,[Doctus]Qui sait ? Mais c'est\nhonteusement évident.<f>
+8225:177,Doctus,[Doctus]They may be deliberately\ndrawing attention to it to cover\nup something else.<f>,[Doctus]Ils ont peut-être délibérément\nattiré l'attention là-dessus\npour cacher autre chose.<f>
+8225:179,Miyuki,[Miyuki]What's up?!<f>,[Miyuki]Quoi de neuf ?<f>
+8225:181,Miyuki,[Miyuki]Hey! You guys already started!<f>,[Miyuki]Hé ! Vous avez déjà commencé !<f>
+8225:183,Miyuki,"[Miyuki]You could have invited me, you\nknow!<f>",[Miyuki]Vous auriez pu me prévenir !<f>
+8225:185,Doctus,"[Doctus]You haven't missed a thing. By the\nway, have you already taken care\nof what I asked for?<f>","[Doctus]Tu n'as rien râté. A propos,\nt'es-tu déjà occupé de ce que\nje t'ai demandé ?<f>"
+8225:187,Miyuki,[Miyuki]You betcha!<f>,[Miyuki]Et comment !<f>
+8225:189,Doctus,"[Doctus]Shion, we've pretty much finished\nresearching your father.<f>","[Doctus]Shion, nous avons presque terminé\nles recherches sur ton père.<f>"
+8225:191,Doctus,[Doctus]There are some things in life one\nis better off not knowing. Do you\nstill want to know?<f>,[Doctus]Il y a des choses dans la vie\nqu'il ne vaut mieux pas savoir.\nTu y tiens toujours ?<f>
+8225:193,Shion,[Shion]Yes. I have to know the truth.<f>,[Shion]Oui. Je dois connaître la vérité.<f>
+8225:195,Doctus,[Doctus]This record is in regards to the\nU-TIC Organization fifteen years\nago.<f>,[Doctus]Cet enregistrement montre\nl'Organisation U-TIC il y a\nquinze ans.<f>
+8225:197,Shion,[Shion]The Federal Advanced Technology\nSpecial Inspection Bureau.<f>,[Shion]Le Bureau Fédéral des Inspections\ndes Technologies de Pointe.<f>
+8225:199,Shion,[Shion]That's the name of the\ngovernment office that was\nobserving U-TIC at the time.<f>,[Shion]C'est le nom du service qui\nsurveillait l'U-TIC.<f>
+8225:201,Miyuki,[Miyuki]Yes. And...<f>,[Miyuki]Oui. Et...<f>
+8225:203,Miyuki,[Miyuki]the person who was appointed\nto Miltia as the Federation\ngovernment's inspector was--<f>,[Miyuki]la personne nommée à Miltia en\ntant qu'inspecteur de la\nFédération était...<f>
+8225:205,Miyuki,[Miyuki]Uh...<f>,[Miyuki]Euh...<f>
+8225:207,Shion,"[Shion]I was right, wasn't I?<f>","[Shion]J'avais raison, n'est-ce pas ?<f>"
+8225:209,Miyuki,[Miyuki]Yes. It's just like you said.<f>,[Miyuki]Oui. Tu avais raison.<f>
+8225:211,Shion,[Shion]Dad was the U-TIC Organization\ninspector.<f>,[Shion]Papa était l'inspecteur de\nl'Organisation U-TIC.<f>
+8225:213,Shion,[Shion]He must have had some kind of\ncontact with Professor Mizrahi.<f>,[Shion]Il a dû connaître le Professeur\nMizrahi.<f>
+8225:217,Miyuki,[Miyuki]But that doesn't mean he\nconspired with Professor Mizrahi\nand summoned the Gnosis.<f>,[Miyuki]Mais ça ne signifie pas qu'il\nconspirait avec le Professeur\nMizrahi et qu'il a invoqué les\nGnosis.<f>
+8225:219,Miyuki,"[Miyuki]Th-this sort of thing happens all\nthe time, you know?<f>","[Miyuki]Ce... ce genre de choses arrivent\ntout le temps, tu sais ?<f>"
+8225:221,Miyuki,"[Miyuki]An incompetent government\nbureaucrat fails to stop a crisis,\nand it turns into a catastrophe.<f>",[Miyuki]Un bureaucrate incompétent du\ngouvernement n'arrive pas à arrêter\nune crise et ça tourne à la\ncatastrophe.<f>
+8225:223,Shion,[Shion]What?<f>,[Shion]Quoi ?<f>
+8225:225,Doctus,[Doctus]What kind of example is that?<f>,[Doctus]C'est quoi cet exemple ?<f>
+8225:227,Miyuki,"[Miyuki]It, uh, I mean...<f>",[Miyuki]C'est... euh... je...<f>
+8225:229,Shion,"[Shion]It's okay, don't worry about it. I\nsuspected it all along. <f>","[Shion]Ca va, ne t'en fais pas. Je m'en\ndoutais depuis le début.<f>"
+8225:231,Shion,"[Shion]Even if he was just an incompetent\nbureaucrat like you said,<f>","[Shion]Même s'il n'était qu'un bureaucrate\nincompétent comme tu le dis,<f>"
+8225:233,Shion,[Shion]he's still guilty of standing by\nand letting something like that\nhappen.<f>,[Shion]il est coupable de n'avoir rien\nfait pour empêcher ce qu'il s'est\npassé.<f>
+8225:237,Shion,[Shion]I finally know why Jin doesn't like\nthe idea of me getting involved\nas well.<f>,[Shion]Je comprend mieux pourquoi Jin\nn'aimait pas trop que je m'en\nmêle.<f>
+8225:239,Shion,[Shion]I feel better now that I don't\nhave to wonder anymore.<f>,[Shion]Je me sens mieux maintenant\nque je connais la vérité.<f>
+8225:243,Shion,[Shion]That's right. I suspected it all\nalong. That's why I--<f>,[Shion]C'est vrai. Je m'en doutais depuis\nle début. C'est pourquoi je...<f>
+8225:245,Miyuki,"[Miyuki]Oh, it's from Allen.<f>","[Miyuki]Oh, c'est Allen.<f>"
+8225:247,Shion,[Shion]I'll take it over here.<f>,[Shion]Je vais le prendre.<f>
+8225:250,Miyuki,[Miyuki]Sh-Shion!<f>,[Miyuki]Sh... Shion !<f>
+8225:252,Doctus,[Doctus]Shion!<f>,[Doctus]Shion !<f>
+8225:254,Allen,[Allen]Hello! Huh?<f>,[Allen]Salut ! Hein ?<f>
+8225:256,Allen,"[Allen]Ch-Ch-Ch-Chief, what's wrong?!<f>","[Allen]Ch... Ch... Ch... Chef,\nqu'est-ce qui se passe ?<f>"
+8225:259,Allen,[Allen]Chief! Are you all right?!\nChief!<f>,[Allen]Chef ! Vous allez bien ? Chef !<f>
+8225:263,Allen,"[Allen]Are you all right, Chief?<f>","[Allen]Ca va, Chef ?<f>"
+8225:265,Allen,[Allen]You scared me. You collapsed right\nas the connection went through.<f>,[Allen]Vous m'avez fait peur. Vous vous\nêtes évanouie dès que j'ai été\nconnecté.<f>
+8225:267,Shion,[Shion]You came to check on me?<f>,[Shion]Tu es venu voir comment j'allais ?<f>
+8225:269,Allen,"[Allen]Well, I was the closest.<f>","[Allen]Eh bien, c'est moi qui étais\nle plus près.<f>"
+8225:271,Shion,[Shion]I see.<f>,[Shion]Je vois.<f>
+8225:273,Allen,"[Allen]Of course, even if we were a million\nlight years apart, I'd still be here in\na flash.<f>","[Allen]Mais même si j'avais été à un\nmillion d'années-lumière, je\nserais arrivé en un instant.<f>"
+8225:275,Shion,[Shion]Eh heh heh heh...<f>,[Shion]Hé hé hé hé...<f>
+8225:277,Allen,[Allen]Want something to drink?<f>,[Allen]Vous voulez à boire ?<f>
+8225:279,Allen,"[Allen]I had an MC here a few minutes ago,\nbut he said it was probably\noverexertion.<f>","[Allen]J'ai eu un médecin il y a quelques\nminutes, mais il a dit que c'était\nsans doute lié à du surmenage.<f>"
+8225:281,Allen,[Allen]Have you been pushing yourself\nlately?<f>,[Allen]Vous étiez fatiguée ?<f>
+8225:283,Shion,[Shion]Yeah. I'm sorry for worrying you.<f>,[Shion]Oui. Je suis désolée de t'avoir\ninquiété.<f>
+8225:285,Allen,"[Allen]Wait, you need to stay in bed.<f>","[Allen]Attendez, vous devez rester allongé.<f>"
+8225:287,Shion,[Shion]I'm fine now.<f>,[Shion]Je vais bien.<f>
+8225:289,Shion,[Shion]A lot happened today. I'm sure\nthat's the reason.<f>,[Shion]Il s'est passé beaucoup de choses\naujourd'hui. Ca doit être pour\nça.<f>
+8225:291,Allen,"[Allen]Chief, I, uh, have a message for you\nfrom Committee Member Mizrahi.<f>","[Allen]Chef, je... euh... j'ai un message\npour vous de la part de Madame\nMizrahi.<f>"
+8225:293,Shion,[Shion]From Juli?<f>,[Shion]De Juli ?<f>
+8225:295,Allen,"[Allen]Yes, she says she wants to talk to you,\nso she'd like to meet with you on the\nDurandal tomorrow.<f>","[Allen]Oui, elle veut vous parler, elle\na demandé à ce que vous la\nretrouviez sur le Durandal demain.<f>"
+8225:297,Allen,"[Allen]But if you're not feeling well, I'll ask\nher to postpone it.<f>","[Allen]Mais si vous ne vous sentez pas\nbien, je lui demanderai de remettre\nça à plus tard.<f>"
+8225:299,Shion,[Shion]You worry too much. I'm fine\nnow.<f>,[Shion]Tu t'inquiètes trop.\nJe vais bien.<f>
+8225:301,Shion,"[Shion]Oh, but, tomorrow we were--<f>",[Shion]Oh mais... demain nous devions...<f>
+8225:303,Allen,"[Allen]Ah, it's okay.<f>","[Allen]Ah, ne vous en faites pas.<f>"
+8225:305,Allen,[Allen]Talking with Member Mizrahi is much\nmore important. Don't worry about\ncanceling our plans.<f>,[Allen]Parler à Madame Mizrahi est bien\nplus important. Ce n'est pas grave\nsi on annule notre rendez-vous.<f>
+8225:307,Allen,[Allen]We don't have time to be going out\nto eat dinner.<f>,[Allen]Nous n'avons pas le temps d'aller\ndîner.<f>
+8225:309,Shion,"[Shion]Allen, let's go out for a bit.<f>","[Shion]Allen, allons nous promener\nun moment.<f>"
+8225:311,Allen,"[Allen]What? Sure, if you like, that's fine\nwith me.<f>","[Allen]Quoi ? Oui, si c'est ce que vous\nvoulez, ça me va.<f>"

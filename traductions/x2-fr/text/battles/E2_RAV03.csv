@@ -1,0 +1,16 @@
+id,context,original,text
+E2_RAV03:0,bat.namePut,$zoom13;Maximilian G4 (Pierce),$zoom13;Maximilian G4 (Perforant)
+E2_RAV03:1,bat.namePut,$zoom13;Grenade (Fire),$zoom13;Grenade (Feu)
+E2_RAV03:2,bat.namePut,$zoom13;Hyams P88R (Pierce),$zoom13;Hyams P88R (Perforant)
+E2_RAV03:3,bat.namePut,$zoom13;Flash Grenade (L Blind),$zoom13;Grenade flash (Aveuglement L)
+E2_RAV03:4,bat.namePut,$zoom13;Double Tap (Pierce),$zoom13;Double frappe(Perforant)
+E2_RAV03:5,bat.namePut,$zoom13;Full Magazine Shot (Pierce),$zoom13;Vider le chargeur (Perforant)
+E2_RAV03:6,bat.namePut,$zoom13;Operation A,$zoom13;Opération A
+E2_RAV03:7,bat.namePut,$zoom13;Retreat (Fire),$zoom13;Retraite (Feu)
+E2_RAV03:8,bat.namePut,$zoom13;Medica,$zoom13;Médic
+E2_RAV03:9,bat.namePut,$zoom13;Point Blank Rapid-Fire (Strike/Pierce),$zoom13;Tir rapide à bout portant (Impact/Perforant)
+E2_RAV03:10,bat.namePut,$zoom13;Full Auto (Pierce),$zoom13;Automatique (Perforant)
+E2_RAV03:11,bat.namePut,$zoom13;Auto Missile (Strike/Fire),$zoom13;Missile automatique (Impact/Feu)
+E2_RAV03:12,bat.msgPut,$zoom15;$col7AF9FB;Increased laser output.,$zoom15;$col7AF9FB;Laser à rendement accru.
+E2_RAV03:13,bat.namePut,$zoom13;Penetrating Laser (Beam),$zoom13;Laser perforant (Rayon)
+E2_RAV03:14,bat.namePut,$zoom13;Head Hunt (Strike/Beam),$zoom13;Chasse tête (Impact/Rayon)

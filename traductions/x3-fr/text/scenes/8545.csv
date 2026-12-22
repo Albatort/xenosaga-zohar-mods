@@ -1,0 +1,19 @@
+id,context,original,text
+8545:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8545:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8545:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8545:113,young Shion,[young Shion]Daddy?<f>,[jeune Shion]Papa ?<f>
+8545:115,Shion,[Shion]Huh?<f>,[Shion]Huh ?<f>
+8545:117,Suou,"[Suou]Shion! How many times do I have\nto tell you, you need permission\nto come here?<f>",[Suou]Shion ! Combien de fois dois-je\nte dire que tu n'as pas à venir\nici sans permission ?<f>
+8545:119,young Shion,[young Shion]Um...<f>,[jeune Shion]Um...<f>
+8545:121,young Shion,[young Shion]But I'm worried about Mom's sickness.<f>,[jeune Shion]Mais ça m'inquiète que Maman soit\nmalade.<f>
+8545:123,Suou,"[Suou]Today isn't a visitation day. You\nknow that. Now, hurry home.\nLeave Mom to us.<f>",[Suou]Ce n'est pas une journée de visite\naujourd'hui. Tu le sais. Retourne\nà la maison. Laisse-nous nous\noccuper de Maman.<f>
+8545:125,young Shion,[young Shion]But--<f>,[jeune Shion]Mais...<f>
+8545:127,Suou,[Suou]Shion!<f>,[Suou]Shion !<f>
+8545:129,Shion,[Shion]I'll escort her out.<f>,[Shion]Je vais la raccompagner.<f>
+8545:131,Suou,[Suou]You?<f>,[Suou]Vous ?<f>
+8545:133,Shion,[Shion]Yes. I'm sorry for how I acted.\nI'm fatigued and a little emotional\nright now.<f>,[Shion]Oui. Veuillez excuser mon\ncomportement. Je suis fatiguée\net un peu bouleversée.<f>
+8545:135,Suou,"[Suou]Hmm. I see. Yes, please take care of\nher.<f>","[Suou]Hmm. Je vois. Oui, prenez soin\nd'elle.<f>"
+8545:137,Shion,"[Shion]Come on, Shion. Let's go home.<f>","[Shion]Viens, Shion. Rentrons à la\nmaison.<f>"
+8545:139,Shion,[Shion]I'm sure your Mom will get better\nsoon. See all these doctors with\nher?<f>,[Shion]Je suis sûre que ta Maman va\nbientôt aller mieux. Tu vois tous\nces docteurs avec elle ?<f>
+8545:141,young Shion,[young Shion]Yeah.<f>,[jeune Shion]Ouais.<f>

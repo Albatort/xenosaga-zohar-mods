@@ -1,0 +1,7 @@
+id,context,original,text
+ST1510:175,ST1510.<init>,Go up a level?,Monter d'un étage ?
+ST1510:176,ST1510.<init>,Operate elevator?,Utiliser l'ascenseur ?
+ST1510:177,ST1510.<init>,There's a button. Press it?,Il y a un bouton. Appuyer dessus ?
+ST1510:178,ST1510.yesno,"Yes
+No","Oui
+Non"

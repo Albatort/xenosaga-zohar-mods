@@ -1,0 +1,11 @@
+id,context,original,text
+2970:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2970:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2970:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2970:113,"extalk.Msg, balloon",Press <○>!<f>,Appuyez sur <○> !<f>
+2970:125,Miltia City Planning Corp.,[Miltia City Planning Corp.]This is the sector 584 information board.\nPlease choose the region for which\nyou wish to acquire information.<f>,[Office de Tourisme de Miltia]Panneau d'information du secteur 584.\nVeuillez choisir une zone sur laquelle\nvous voulez des informations.<f>
+2970:126,"talk.Sel, choices",North Area\nWest Area\nEast Area\nSouth Area\nCancel,Zone Nord\nZone Ouest\nZone Est\nZone Sud\nAnnuler
+2970:127,Miltia City Planning Corp.,[Miltia City Planning Corp.]This area is a special security area under\nthe jurisdiction of the U-TIC Organization.\n\nOnly those of officer-class Galaxy Federation\nsoldiers and Rank B+ or higher civilians are\npermitted in.,[Office de Tourisme de Miltia]C'est une zone sécurisée sous la\njuridiction de l'Organisation U-TIC.\n\nSeuls les officiers de la Fédération\nGalactique ainsi que les civils de Rang B+\nou supérieurs y sont autorisés.
+2970:128,Miltia City Planning Corp.,"[Miltia City Planning Corp.]Your current area. You have permission\nto move freely, but body searches may\nbe performed, depending on the situation.","[Office de Tourisme de Miltia]Votre position actuelle. Vous pouvez circuler\nlibrement, mais vous pouvez faire l'objet de\nfouilles corporelles selon les situations."
+2970:129,Miltia City Planning Corp.,"[Miltia City Planning Corp.]It is divided into lower and upper regions.\nThe lower region, like the south area, has\nno special restrictions.","[Office de Tourisme de Miltia]Elle est divisée en régions, inférieure et\nsupérieure. La région inférieure n'a pas de\nrestriction particulière."
+2970:130,Miltia City Planning Corp.,[Miltia City Planning Corp.]The business district. Civilians of all ranks\nmay move about freely.,[Office de Tourisme de Miltia]C'est le quartier des affaires. Les civils de\ntous rangs y sont libres de circuler.

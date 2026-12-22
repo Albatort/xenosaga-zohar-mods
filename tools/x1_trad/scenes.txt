@@ -1,0 +1,1652 @@
+// Répliques de scènes laissées en anglais par Noug. Anglais, puis « = » et la traduction.
+
+Allen...
+=Allen...
+
+KOS-MO...
+=KOS-MO...
+
+Shion.
+=Shion.
+
+Joachim Mizrahi...
+=Joachim Mizrahi...
+
+Juli Mizrahi...
+=Juli Mizrahi...
+
+MOMO.
+=MOMO.
+
+Gaignun Kukai.
+=Gaignun Kukai.
+
+Oh...
+=Oh...
+
+Dr. Mizrahi...
+=Dr. Mizrahi...
+
+Mary,
+=Mary,
+
+Shion...
+=Shion...
+
+Kevin...
+=Kevin...
+
+MOMO...
+=MOMO...
+
+Gaignun Kukai...
+=Gaignun Kukai...
+
+Ahh, KOS-MOS...
+=Ahh, KOS-MOS...
+
+Miltia...
+=Miltia...
+
+Jr...
+=Jr...
+
+Febronia...
+=Febronia...
+
+chaos...
+=chaos...
+
+Nephilim...
+=Nephilim...
+
+No. 0097...
+=Numéro 0097...
+
+chaos,
+=chaos,
+
+Oh, hey Chief. Allen just left to take care of some errands.
+=Oh, Chef. Allen vient de partir faire quelques courses.
+
+Oh? I guess we just missed each other. Thanks, I'll go look for him.
+=Ah ? On a dû se croiser, alors. Merci, je vais aller le chercher.
+
+Did Allen mention what his errands were?
+=Allen a-t-il dit ce qu'il avait à faire ?
+
+Uh...n, no. Maybe you should ask him yourself. Yep, I think that's the ticket...
+=Euh... n-non. Vous devriez peut-être le lui demander vous-même. Oui, c'est sûrement le mieux...
+
+Hmm...that's was weird...
+=Hum... c'était bizarre, ça...
+
+...Hey, Togashi, are you hiding something from me?
+=... Dis, Togashi, tu ne me cacherais pas quelque chose ?
+
+Huh? N-no. No way! I would never!
+=Hein ? N-non. Pas du tout ! Je n'oserais jamais !
+
+Chief, you're still here?
+=Chef, vous êtes encore là ?
+
+Oh, Chief, did you run into Allen?
+=Oh, Chef, avez-vous croisé Allen ?
+
+Not yet. Why? Was there something important?
+=Pas encore. Pourquoi ? C'était important ?
+
+Oh, never mind if you haven't seen him yet.
+=Oh, ce n'est rien, si vous ne l'avez pas encore vu.
+
+Chief, I can see you're going to have your work cut out for you.
+=Chef, je sens que vous allez avoir du pain sur la planche.
+
+There's a reason behind everything that happens in this world. Take for example, that experiment we conducted earlier. The fact that the accident occurred at all, was because we needed to experience it.
+=Rien n'arrive sans raison en ce monde. Prenez l'expérience que nous venons de mener : si l'accident a eu lieu, c'est parce qu'il nous fallait le vivre.
+
+Wow, I've never thought of it that way. Who said that?
+=Eh bien, je n'avais jamais vu les choses ainsi. Qui a dit ça ?
+
+I did.
+=Moi.
+
+Hey Chief? Allen here would like to ask you out on a da...
+=Dites, Chef ? Allen, ici présent, aimerait vous inviter à un rend...
+
+Hey! John Bell!
+=Hé ! John Bell !
+
+Umm...Oh! The Hilbert FAPP...give me the one that takes the Turek function into account!
+=Euh... Ah ! La FAPP de Hilbert... donne-moi celle qui tient compte de la fonction de Turek !
+
+What?! Right now? Why?
+=Quoi ?! Maintenant ? Pourquoi ?
+
+Cause I said so! Just do it!
+=Parce que je te le dis ! Allez !
+
+Oh, hey Chief, sorry about that, he's gotta go.
+=Oh, pardon, Chef, il doit y aller.
+
+(Is something going on here?)
+=(Que se passe-t-il, ici ?)
+
+Chieeef! Chief! John Bell is really busy right now! You're busy, right?! RIGHT, Johnny?!
+=Cheeef ! Chef ! John Bell est très occupé, là ! Tu es occupé, hein ?! HEIN, Johnny ?!
+
+N-no, not really.
+=N-non, pas vraiment.
+
+You're busy, right?! You must be busy! Or rather, you SHOULD be busy!
+=Tu es occupé, hein ?! Tu dois l'être ! Ou plutôt, tu DEVRAIS l'être !
+
+Apparently, I'm supposed to be busy right now.
+=Apparemment, je suis censé être occupé en ce moment.
+
+Chief, shouldn't you hurry and report to the bridge?
+=Chef, ne devriez-vous pas vite aller faire votre rapport sur le pont ?
+
+Chief, I think you'd better hurry.
+=Chef, je crois que vous feriez mieux de vous dépêcher.
+
+Still dawdling? Well, I suppose it's important to stop and smell the flowers once in a while.
+=Vous traînez encore ? Enfin, il est bon de prendre son temps de temps en temps.
+
+You really ought to go and report to the bridge.
+=Vous devriez vraiment aller faire votre rapport sur le pont.
+
+After all, it isn't just the Captain you'll be reporting to.
+=Après tout, il n'y aura pas que le Capitaine pour vous écouter.
+
+Anyway, right now, I think you should hurry and present the report to the Captain. Good luck!
+=En attendant, je pense que vous devriez vite aller présenter le rapport au Capitaine. Bonne chance !
+
+Oh, Chief! Perfect timing.
+=Oh, Chef ! Vous tombez bien.
+
+I think I've tracked down the cause of that abnormality in the Encephalon...
+=Je crois avoir trouvé la cause de l'anomalie dans l'Encephalon...
+
+Let me see...A forcible external interference?
+=Voyons voir... Une interférence extérieure forcée ?
+
+Yes, it was very brief as the interference only lasted 0.002 nanoseconds. It doesn't seem to be from a local source, so it's probably from the U.M.N.
+=Oui, très brève : elle n'a duré que 0,002 nanoseconde. Elle ne semble pas venir d'ici, sans doute donc de l'U.M.N.
+
+Wait a minute.
+=Attends un peu.
+
+KOS-MOS' simulator is supposed to be an isolated system.
+=Le simulateur de KOS-MOS est censé être un système isolé.
+
+I know. Theoretically, this should be impossible.
+=Je sais. En théorie, c'est impossible.
+
+I'm going to investigate further, but I may not be able to find anything.
+=Je vais poursuivre les recherches, mais je ne trouverai peut-être rien.
+
+I can't wait to see KOS-MOS awaken! Then I'll be recognized and honored for my part in her development.
+=J'ai hâte de voir KOS-MOS s'éveiller ! On reconnaîtra enfin ma part dans sa conception, et on me félicitera.
+
+An alabaster angel with a strong nanotube frame, powerful and flexible tetracytose muscles, and kevlar tendons all wrapped up in a slender form!
+=Un ange d'albâtre à la robuste ossature de nanotubes, aux muscles de tétracytose souples et puissants, aux tendons de kevlar, le tout dans une silhouette élancée !
+
+I can't wait to see her elegance in action!
+=J'ai hâte de voir son élégance en action !
+
+By the way, what did you think of Miyuki's M.W.S.?
+=Au fait, qu'avez-vous pensé du M.W.S. de Miyuki ?
+
+What did I think? Well, it might be useful for self-defense, but ultimately, it's just data inside a simulator -- who knows what will happen in actual combat situations?
+=Ce que j'en ai pensé ? Eh bien, il peut servir à se défendre, mais ce ne sont que des données dans un simulateur. Qui sait ce que ça donnera en vrai combat ?
+
+I agree.
+=Je suis d'accord.
+
+Maybe she thought so too, because she just emailed me saying she'd send the real thing.
+=Elle doit se dire la même chose : elle vient de m'écrire qu'elle allait envoyer le vrai.
+
+What's wrong Chief...?
+=Qu'y a-t-il, Chef... ?
+
+I-it's nothing. Just a little headache.
+=C-ce n'est rien. Juste un petit mal de tête.
+
+Commence Encephalon Dive [Imaginary Space]?
+=Commencer la plongée dans l'Encephalon [Espace imaginaire] ?
+
+Go for it\nNo
+=Allons-y\nNon
+
+Oh, you didn't see the Assistant Chief? He walked by just a minute ago.
+=Oh, vous n'avez pas vu le Chef Assistant ? Il est passé il y a une minute à peine.
+
+Don't you think the Assistant Chief has a weak presence? I don't think I would notice him even if I passed him.
+=Vous ne trouvez pas que le Chef Assistant manque de présence ? Je pourrais le croiser sans le remarquer.
+
+There are no lines for the 2nd time yet.
+=Pas encore de texte pour la 2e fois.
+
+Oh, thanks. But it would have been even better if you could have listened more enthusiastically.
+=Oh, merci. Mais j'aurais préféré que vous m'écoutiez avec plus d'enthousiasme.
+
+There are no lines for the 2nd time yet!
+=Pas encore de texte pour la 2e fois !
+
+Whoa! What the heck happened?! Someone, let me outta here!
+=Oh là ! Qu'est-ce qui s'est passé ?! Quelqu'un, sortez-moi de là !
+
+No! I don't want to die yet! Help me!
+=Non ! Je ne veux pas encore mourir ! À l'aide !
+
+Oh, if I leave the bulkhead closed, there's no way to go through it.
+=Oh, si je laisse la cloison fermée, on ne pourra pas passer.
+
+Is there anything that feels wrong?
+=Sentez-vous quelque chose d'anormal ?
+
+Hey, are you okay?
+=Hé, ça va ?
+
+...zzz
+=... zzz
+
+Oh, dear, he's fast asleep. We'll give him some peace and quiet for now.
+=Oh, il dort à poings fermés. Laissons-le tranquille pour l'instant.
+
+I'm sorry,
+=Désolé,
+
+I'll add it later!
+=je l'ajouterai plus tard !
+
+......zzz
+=...... zzz
+
+He really seems to be sleeping comfortably.
+=Il a l'air de dormir comme un bienheureux.
+
+Oh, god, she is still asleep.
+=Mon Dieu, elle dort encore.
+
+zzz...
+=zzz...
+
+I wonder if Realians dream, too...?
+=Je me demande si les Realians rêvent, eux aussi... ?
+
+I'll add text in later!
+=J'ajouterai le texte plus tard !
+
+Really, why are so many pilots such simpletons?
+=Vraiment, pourquoi tant de pilotes sont-ils aussi simplets ?
+
+I'll add it in later!
+=Je l'ajouterai plus tard !
+
+Why do people install doors? Is it to show a rejection of things that are different, or is it to create anticipation of the unknown space?
+=Pourquoi installe-t-on des portes ? Pour montrer qu'on rejette ce qui est différent, ou pour faire désirer l'espace inconnu ?
+
+Besides, are we going to see any action during a large space battle between fleets?
+=Et puis, aurons-nous seulement l'occasion de nous battre dans une grande bataille spatiale entre flottes ?
+
+Besides, what are Gnosis anyway? Are they mobile weapons like these guys? You're a scientist, right? Don't you know anything about them?
+=Et puis, c'est quoi, au juste, les Gnosis ? Des armes mobiles comme ces engins ? Vous êtes une scientifique, non ? Vous n'en savez rien ?
+
+Oh, Chief Uzuki, you want to get on an A.G.W.S. again? You're a hard worker. Study it all you like, though it's just a simulation.
+=Oh, Chef Uzuki, vous voulez remonter dans un A.G.W.S. ? Vous êtes une bosseuse. Étudiez-le tant que vous voulez, mais ce n'est qu'une simulation.
+
+There's something to be said about women and machines. Give them a little daily attention, and they'll respond in the right way.
+=Les femmes et les machines, c'est tout un art. Un peu d'attention chaque jour, et elles vous le rendent bien.
+
+But they'll still let you down occasionally, anyway. Oops, I didn't mean that.
+=Mais elles vous laissent quand même tomber de temps en temps. Oups, ce n'est pas ce que je voulais dire.
+
+The 2nd lines are not ready yet.
+=Le 2e texte n'est pas encore prêt.
+
+I see. No go, huh? Well, I guess that isn't much of a surprise. No reason why you'd want to keep company with a drill and a middle-aged guy like me.
+=Je vois. C'est non, hein ? Bah, ce n'est pas une surprise. Pourquoi voudriez-vous de la compagnie d'une foreuse et d'un type d'âge mûr comme moi ?
+
+After all, it isn't fair to expect a girl to understand my passion for drills.
+=Après tout, on ne peut pas demander à une jeune fille de comprendre ma passion pour les foreuses.
+
+Well, the best way to learn is by doing. If you're uneasy about it, I'll explain it to you again.
+=Bah, c'est en forgeant qu'on devient forgeron. Si vous n'êtes pas sûre de vous, je vais vous réexpliquer.
+
+...Ah.
+=... Ah.
+
+All right, that's the spirit! Do you remember how to work the drill? Want me to explain it again?
+=Très bien, voilà la bonne attitude ! Vous vous souvenez du maniement de la foreuse ? Voulez-vous que je vous réexplique ?
+
+Acquired pattern D results.
+=Résultat du motif D obtenu.
+
+This pattern was not anticipated.
+=Ce motif n'était pas prévu.
+
+Please check the source.
+=Veuillez vérifier la source.
+
+Ending Driller Game.
+=Fin du Jeu du Forage.
+
+Welcome to the Driller Game!! It's your first time, right? Let me check your /[color(0x329bbe)]Drill Passport/[color(0x808080)].
+=Bienvenue au Jeu du Forage !! C'est votre première fois, hein ? Montrez-moi votre /[color(0x329bbe)]Passeport de Forage/[color(0x808080)].
+
+Okay! Everything checks out. Now, you're our customers. Go talk to Hollyanna over there for instructions on the Driller Game. Come talk to me whenever you want to\nplay the game.
+=Parfait ! Tout est en règle. Vous voilà clients. Allez voir Hollyanna, là-bas, elle vous expliquera le Jeu du Forage. Et venez me parler quand vous voudrez jouer.
+
+Want me to explain Free Mode?
+=Voulez-vous que j'explique le Mode libre ?
+
+Want me to explain this mission?
+=Voulez-vous que j'explique cette mission ?
+
+You've already cleared this mission. You still want to retry it?
+=Vous avez déjà réussi cette mission. La refaire quand même ?
+
+What's this? Just wandering around, huh? You can't win prizes just by watching.
+=Alors, on se promène ? On ne gagne rien en regardant, vous savez.
+
+There's no time limit. You can move the drill 5 times.
+=Pas de limite de temps. Vous pouvez déplacer la foreuse 5 fois.
+
+An item will appear when you break a box. Pick them up as you wish after you finish the game.
+=Un objet apparaît quand vous brisez une caisse. Ramassez-les à votre guise une fois la partie finie.
+
+You won't always find an item inside, but once in a while, you'll find a /[color(0x329bbe)]Drill Key/[color(0x808080)].
+=Il n'y a pas toujours d'objet dedans, mais de temps en temps, vous trouverez une /[color(0x329bbe)]Clé de Forage/[color(0x808080)].
+
+Time limit is 80 seconds, but you can move the drill as many times as you want. The mission is to destroy all the boxes in that time.
+=Vous avez 80 secondes, mais vous déplacez la foreuse autant de fois que vous voulez. La mission : détruire toutes les caisses dans ce délai.
+
+Even if you destroy all the boxes, you won't clear the mission until the drill's strut is back at its starting position, so be careful. A true driller will make sure to completely finish the task.
+=Même toutes les caisses détruites, la mission n'est réussie qu'une fois le bras de la foreuse revenu à son point de départ : attention. Un vrai foreur finit toujours son travail.
+
+If you succeed, you'll get a special present! The mission's not too difficult if you use your noggin.
+=Si vous réussissez, vous aurez un cadeau spécial ! La mission n'est pas trop dure, si vous faites marcher vos méninges.
+
+Time limit is 120 seconds, but you can move the drill as many times as you want.
+=Vous avez 120 secondes, mais vous déplacez la foreuse autant de fois que vous voulez.
+
+The mission is to destroy all the boxes in that time. Even if you destroy all the boxes, you won't clear the mission until the drill's strut is back at its starting position,\nso be careful. A true driller will make sure to completely finish the task.
+=La mission : détruire toutes les caisses dans ce délai. Même alors, elle n'est réussie qu'une fois le bras de la foreuse revenu à son point de départ : attention. Un vrai foreur finit toujours son travail.
+
+If you succeed, you'll get a special present. Accuracy is essential -- misses are detrimental. Errors will cost you.
+=Si vous réussissez, vous aurez un cadeau spécial. La précision est essentielle : chaque erreur vous coûtera cher.
+
+Time limit is 90 seconds, but you can move the drill as many times as you want. During that time, get the moving white demons...
+=Vous avez 90 secondes, mais vous déplacez la foreuse autant de fois que vous voulez. Pendant ce temps, attrapez les démons blancs qui bougent...
+
+Its name is Bunnie!!
+=Ils s'appellent Bunnie !!
+
+Uh...umm...yeah...I like to call them white demons, but anyway, destroy them all to clear the mission.
+=Euh... hum... oui... Moi, je les appelle démons blancs. Bref, détruisez-les tous pour réussir la mission.
+
+Even if you destroy all the white demons, you won't clear the mission until the drill's strut is back at its starting position, so be careful. A true driller will make sure to completely finish the task.
+=Même tous les démons blancs détruits, la mission n'est réussie qu'une fois le bras de la foreuse revenu à son point de départ : attention. Un vrai foreur finit toujours son travail.
+
+These white demons are our state-of-the-art mechanical dolls. I highly doubt anyone will be able to destroy all of them.
+=Ces démons blancs sont nos poupées mécaniques dernier cri. Je doute que quiconque puisse les détruire toutes.
+
+Time limit is 50 seconds, but you can move the drill as many times as you want. During that time, get the moving white demon...
+=Vous avez 50 secondes, mais vous déplacez la foreuse autant de fois que vous voulez. Pendant ce temps, attrapez le démon blanc qui bouge...
+
+It's name is Bunnie!!
+=Il s'appelle Bunnie !!
+
+It is three times better than the ones in Mission 3, so only those with true passion for drillin' will be able to take it down.
+=Il est trois fois plus fort que ceux de la Mission 3 : seuls les vrais passionnés du forage pourront l'abattre.
+
+Oh, right, even if you destroy the white demon, you won't clear the mission until the drill's strut is back at its starting position, so be careful. Basically, the meal ain't over 'til you put down the fork.
+=Ah oui, même le démon blanc détruit, la mission n'est réussie qu'une fois le bras de la foreuse revenu à son point de départ : attention. En gros, le repas n'est fini que quand on pose la fourchette.
+
+Welcome! One game costs 200G. How about it?
+=Bienvenue ! Une partie coûte 200G. Ça vous dit ?
+
+Really?! You will?! What mode do you want to play?
+=C'est vrai ?! Vous jouez ?! Quel mode voulez-vous ?
+
+You're not playing?! And here I thought you had a passion for drillin'. Well, come back whenever you feel like playing!
+=Vous ne jouez pas ?! Moi qui vous croyais passionnés de forage. Enfin, revenez quand vous voudrez !
+
+Uh-oh, looks like you don't have enough money. Man! If only you had 200G, you might have gotten incredibly rare items up the wazoo!
+=Oh oh, on dirait que vous n'avez pas assez d'argent. Dommage ! Avec 200G, vous auriez pu avoir des objets rarissimes à la pelle !
+
+Awww, it's a real shame. Come back again when you have some more money, will ya?
+=Oh, c'est vraiment dommage. Revenez quand vous aurez plus d'argent, d'accord ?
+
+Welcome to the Driller Game!! You're a first time customer, correct? Please have your /[color(0x329bbe)]Drill Passport/[color(0x808080)] verified at the counter to your left.
+=Bienvenue au Jeu du Forage !! C'est votre première visite, n'est-ce pas ? Veuillez faire vérifier votre /[color(0x329bbe)]Passeport de Forage/[color(0x808080)] au comptoir sur votre gauche.
+
+Welcome to the Driller Game!!
+=Bienvenue au Jeu du Forage !!
+
+What would you like me to explain?
+=Que souhaitez-vous que j'explique ?
+
+This is a sophisticated, intense, and exhilarating game. The object is to move a drill and destroy various objects.
+=C'est un jeu raffiné, intense et grisant. Le but est de déplacer une foreuse et de détruire divers objets.
+
+Of course, this game isn't simply about destroying things. We have various items and rare prizes waiting for you! We eagerly await people with a serious passion\nfor drilling to give this game a try! One game costs 200G.
+=Bien sûr, il ne s'agit pas seulement de détruire. Toutes sortes d'objets et de lots rares vous attendent ! Nous invitons tous les passionnés de forage à tenter leur chance ! Une partie coûte 200G.
+
+This concludes the explanation of the Driller Game. Would you like me to explain it again?
+=Voilà pour la présentation du Jeu du Forage. Voulez-vous la réentendre ?
+
+When the Driller Game starts, use the □ Button to move the drill strut. It will continue to move while you are holding down the □ Button.
+=Quand le Jeu du Forage commence, déplacez le bras de la foreuse avec la touche □. Il avance tant que vous maintenez la touche □.
+
+Release the button when the drill strut reaches your desired location to make it stop.
+=Relâchez la touche quand le bras atteint l'endroit voulu pour l'arrêter.
+
+Next, you will move the drill itself. You will also move this with the □ Button. When you are done moving the drill strut and the drill, the drill bit will drop. This will\nhappen automatically.
+=Déplacez ensuite la foreuse elle-même, toujours avec la touche □. Une fois le bras et la foreuse en place, le foret descend. Cela se fait tout seul.
+
+If there is a box below it, it will be destroyed. If nothing is there, you have failed. When you are not moving the drill, you can change your view freely with the Left Analog Stick.
+=S'il y a une caisse dessous, elle est détruite. S'il n'y a rien, c'est raté. Quand vous ne déplacez pas la foreuse, le stick analogique gauche change librement la vue.
+
+Furthermore, the R2 Button allows you to switch between three viewpoints quickly. You will be more successful if you learn how to utilize this feature.
+=De plus, la touche R2 passe rapidement entre trois points de vue. Apprenez à bien vous en servir, vous réussirez mieux.
+
+To discontinue the Driller Game, press the Ｘ Button. Please note that you cannot replay a Driller Game that you quit.
+=Pour abandonner la partie, appuyez sur la touche Ｘ. Notez qu'on ne peut pas reprendre une partie abandonnée.
+
+This concludes the explanation of the controls. Would you like me to explain it again?
+=Voilà pour les commandes. Voulez-vous les réentendre ?
+
+There are two modes in the Driller Game.
+=Le Jeu du Forage a deux modes.
+
+The first one is Free Mode. In this mode, you will aim for randomly placed boxes and destroy them. This is a very popular mode -- drillers constantly play this\nmode in order to get the items that come out of the broken boxes.
+=Le premier est le Mode libre. Vous y visez des caisses placées au hasard pour les détruire. C'est un mode très prisé : les foreurs y jouent sans arrêt pour les objets que contiennent les caisses.
+
+This is where you can obtain the /[color(0x329bbe)]Drill Key/[color(0x808080)] that allows you access to rare prizes.
+=C'est là que vous pouvez obtenir la /[color(0x329bbe)]Clé de Forage/[color(0x808080)], qui donne accès aux lots rares.
+
+The second one is Mission Mode. In this mode, you can get a special, one-of-a-kind prize if you fulfill the conditions within the time limit. These highly difficult Driller Game missions are very popular among our veteran patrons.
+=Le second est le Mode Mission. Vous y gagnez un lot spécial, unique en son genre, si vous remplissez les conditions dans le temps imparti. Ces missions très difficiles plaisent beaucoup à nos habitués.
+
+Some missions may be added later on, so come back and play periodically to see if we added any more games!
+=D'autres missions pourront s'ajouter plus tard : revenez de temps en temps voir s'il y a du nouveau !
+
+This concludes the explanation of the game modes. Would you like me to explain it again?
+=Voilà pour les modes de jeu. Voulez-vous les réentendre ?
+
+Here at the Driller Game, we are proud to offer a large assortment of rare items!!
+=Le Jeu du Forage est fier de vous offrir un grand choix d'objets rares !!
+
+If you have a real passion for drilling, all of our prizes are yours for the taking!
+=Si vous avez la passion du forage, tous nos lots sont à vous !
+
+In Free Mode, there are some boxes with a /[color(0x329bbe)]Drill Key/[color(0x808080)] hidden inside. If you are lucky enough to get a /[color(0x329bbe)]Drill Key/[color(0x808080)], please use it at the prize exhibit under the\nstar-shaped, neon "DRILL" sign.
+=En Mode libre, certaines caisses cachent une /[color(0x329bbe)]Clé de Forage/[color(0x808080)]. Si vous avez la chance d'obtenir une /[color(0x329bbe)]Clé de Forage/[color(0x808080)], utilisez-la à la vitrine des lots, sous l'étoile au néon "DRILL".
+
+You may exchange one /[color(0x329bbe)]Drill Key/[color(0x808080)] for one prize. We also have deluxe prizes when you clear a game in Mission Mode. Please give it a try!
+=Une /[color(0x329bbe)]Clé de Forage/[color(0x808080)] s'échange contre un lot. Des lots de luxe vous attendent aussi en Mode Mission. Tentez votre chance !
+
+This concludes the explanation on prizes. Would you like me to explain it again?
+=Voilà pour les lots. Voulez-vous réentendre l'explication ?
+
+This will conclude the explanations. Will that be all?
+=Les explications sont terminées. Ce sera tout ?
+
+Then please enjoy the Driller Game!
+=Alors, amusez-vous bien au Jeu du Forage !
+
+...There's a mysterious button. Press it?
+=... Il y a un bouton mystérieux. Appuyer ?
+
+The Drill Angel has been destroyed.
+=L'Ange de la Foreuse a été détruit.
+
+Would you like to quit the Driller Game?
+=Voulez-vous quitter le Jeu du Forage ?
+
+Mission 1, complete.
+=Mission 1 réussie.
+
+Swift and precise. You guys have all the qualities of a good driller! Hollyanna! Give them their prize!
+=Rapide et précis. Vous avez toutes les qualités d'un bon foreur ! Hollyanna ! Donne-leur leur lot !
+
+Yes, Sir. Here's your prize. Please enjoy.
+=Oui, Monsieur. Voici votre lot. Profitez-en bien.
+
+Mission 2, complete.
+=Mission 2 réussie.
+
+That was amazing! You guys have a great passion for Drilling. Hollyanna! Give them their prize! And make it a special rare one at that!!
+=C'était incroyable ! Vous avez une sacrée passion pour le forage. Hollyanna ! Donne-leur leur lot ! Et un lot rare, avec ça !!
+
+Yes, Sir. Here's your special rare prize. Please enjoy.
+=Oui, Monsieur. Voici votre lot rare. Profitez-en bien.
+
+Mission 3, complete!
+=Mission 3 réussie !
+
+You destroyed all 5 Bunnies?! Hollyanna, give them their prize...
+=Vous avez détruit les 5 Bunnies ?! Hollyanna, donne-leur leur lot...
+
+That's i-impossible...m-my Bunnies...
+=C'est i-impossible... m-mes Bunnies...
+
+Oh! Pardon me! Congratulations. Here's your prize. Please enjoy.
+=Oh ! Pardonnez-moi ! Félicitations. Voici votre lot. Profitez-en bien.
+
+Mission 4, complete.
+=Mission 4 réussie.
+
+An absolute defeat! Hollyanna, satisfied now? Give them their prize!
+=Une défaite totale ! Hollyanna, contente, maintenant ? Donne-leur leur lot !
+
+How could my Bunnie lose...? I guess using those old circuits were...
+=Comment ma Bunnie a-t-elle pu perdre... ? Je n'aurais pas dû garder ces vieux circuits...
+
+*mutter, mutter, mutter*
+=*Grommelle, grommelle*
+
+Hollyanna!
+=Hollyanna !
+
+Oh! Pardon me! Congratulations. B-but what should I give them...?
+=Oh ! Pardonnez-moi ! Félicitations. M-mais que dois-je leur donner... ?
+
+We have that thing, remember?
+=On a ce truc, tu te souviens ?
+
+B-by that, do you mean what we acquired just the other day at the Drilling Championship...?!
+=V-vous voulez dire ce que nous venons de gagner au Championnat de Forage... ?!
+
+That's right, these people have a passion for drilling worthy of it.
+=Exactement. Ces gens ont une passion du forage qui en est digne.
+
+But...that's...
+=Mais... c'est...
+
+That's enough. The customers are waiting. Hurry up and give it to them!
+=Ça suffit. Les clients attendent. Dépêche-toi de le leur donner !
+
+Yes, Sir, pardon me. Congratulations. Here's your prize. Please enjoy.
+=Oui, Monsieur, pardon. Félicitations. Voici votre lot. Profitez-en bien.
+
+You cleared it again?! You guys are really something. Hollyanna, give them their pri...
+=Encore réussie ?! Vous êtes vraiment forts. Hollyanna, donne-leur leur l...
+
+Oops, I'd love to give you one, but we're out of prizes for that mission. Hollyanna, give them something else instead!
+=Oups, j'aimerais bien, mais nous n'avons plus de lot pour cette mission. Hollyanna, donne-leur autre chose !
+
+Yes, Sir. Here's your prize. It's a Card Game set that is popular right now. Please enjoy.
+=Oui, Monsieur. Voici votre lot : un paquet du Jeu de Cartes à la mode. Profitez-en bien.
+
+These people have now cleared all of the missions.
+=Ces personnes ont maintenant réussi toutes les missions.
+
+Really?! So they finally did it! I knew you guys were the real deal! This item is a bit worn out from use, but take it with you. This is the most powerful drill in the world!
+=C'est vrai ?! Vous y voilà enfin ! Je savais que vous étiez des vrais ! Cet objet est un peu usé, mais emportez-le. C'est la foreuse la plus puissante du monde !
+
+Back in my day, I used this to wreck anything I saw. From now on, you can choose from either "Most powerful drill" or "Normal drill" to play with.
+=De mon temps, je démolissais tout avec. Désormais, vous pouvez jouer avec la "Foreuse ultime" ou la "Foreuse normale".
+
+Which drill are you going to play with?
+=Avec quelle foreuse voulez-vous jouer ?
+
+As you wish. Setting the most powerful drill.
+=À vos ordres. J'installe la foreuse ultime.
+
+As you wish. Setting the normal drill.
+=À vos ordres. J'installe la foreuse normale.
+
+What...?! Pardon me! I mistakenly attached the weakest drill!
+=Quoi... ?! Pardonnez-moi ! J'ai installé la foreuse la plus faible par erreur !
+
+What?! Urg, i-it...w-won't come off...
+=Quoi ?! Argh, e-elle... n-ne veut pas partir...
+
+Sorry, but you gotta play with the weakest drill this time.
+=Désolé, mais cette fois, il faudra jouer avec la foreuse la plus faible.
+
+What's wrong? Did you lose your passion for the drill? If it were me, I would...uh, I'm sorry, got carried away.
+=Eh bien ? Vous avez perdu la passion de la foreuse ? Moi, à votre place, je... euh, pardon, je m'emballe.
+
+Here's your consolation prize, a Med Kit. Next time, show me that passion you had for the drill, okay?
+=Voici votre lot de consolation, un Medkit. La prochaine fois, montrez-moi cette passion du forage, d'accord ?
+
+You haven't used the /[color(0x329bbe)]Drill Key/[color(0x808080)] that you got! Press the ○ Button in front of any DRILL door!
+=Vous n'avez pas utilisé votre /[color(0x329bbe)]Clé de Forage/[color(0x808080)] ! Appuyez sur la touche ○ devant l'une des portes DRILL !
+
+The box with a ribbon on it is marked, "Spectacular prize inside!"
+=La caisse à ruban porte l'inscription : "Lot spectaculaire à l'intérieur !"
+
+That door won't open without a /[color(0x329bbe)]Drill Key/[color(0x808080)]! The prize is yours if you have a /[color(0x329bbe)]Drill Key/[color(0x808080)]!
+=Cette porte ne s'ouvre qu'avec une /[color(0x329bbe)]Clé de Forage/[color(0x808080)] ! Avec une /[color(0x329bbe)]Clé de Forage/[color(0x808080)], le lot est à vous !
+
+Well? Did you hit your targets? Pick up any items that came out, because they'll get cleared away before the next game.
+=Alors ? Vous avez touché vos cibles ? Ramassez les objets tombés, ils seront enlevés avant la prochaine partie.
+
+Hey, hey, you quitting?! I guess being passionate about drilling isn't cool anymore, huh? Come play again...
+=Hé, hé, vous abandonnez ?! La passion du forage n'est plus à la mode, il faut croire... Revenez jouer...
+
+Pardon me. That one is not ready yet. Please select a different mission.
+=Pardonnez-moi. Celle-ci n'est pas encore prête. Veuillez choisir une autre mission.
+
+Ho ho ho, this child can't get items in the Driller Game, so she's asking me to buy them. If you people have any extra items, won't you sell them to me?
+=Ho ho ho, cette petite n'arrive pas à gagner d'objets au Jeu du Forage, alors elle me demande de les acheter. Si vous en avez en trop, voulez-vous me les vendre ?
+
+Ho ho ho, I'll buy your items. If you're going to sell me some items, sell me a lot. Tam will be happier that way.
+=Ho ho ho, je vous achète vos objets. Tant qu'à faire, vendez-m'en beaucoup. Tam sera plus contente.
+
+Ho ho ho. I'll buy any extra items that you have.
+=Ho ho ho. J'achète tous les objets que vous avez en trop.
+
+Grandpa, buy lots, okay?
+=Papi, achètes-en plein, d'accord ?
+
+We're buying!
+=On achète !
+
+I can't get any items!
+=J'arrive pas à gagner d'objets !
+
+It's no fun!
+=C'est pas drôle !
+
+I want items!
+=Je veux des objets !
+
+Gimme!
+=Donne !
+
+Looks like it's your first time here. Why don't you check in first? The check-in counter is near the entrance.
+=C'est votre première fois ici, on dirait. Allez d'abord vous inscrire. Le comptoir est près de l'entrée.
+
+Damn, damn, damn! Where is the /[color(0x329bbe)]Drill Key/[color(0x808080)]?!
+=Zut, zut, zut ! Où est cette /[color(0x329bbe)]Clé de Forage/[color(0x808080)] ?!
+
+Hmm? You wanna know what a /[color(0x329bbe)]Drill Key/[color(0x808080)] is? You must be a first-timer. Go check in first.
+=Hein ? Ce qu'est une /[color(0x329bbe)]Clé de Forage/[color(0x808080)] ? Vous devez être nouveaux. Allez d'abord vous inscrire.
+
+Never seen you around here. If you want to use the drill, you should get checked in first.
+=Je ne vous ai jamais vus ici. Pour utiliser la foreuse, il faut d'abord s'inscrire.
+
+What mode do you like to play? I'm all about the Free Mode. It's so exciting to see what comes out. If you're lucky enough to get a /[color(0x329bbe)]Drill Key/[color(0x808080)], you can even get\nprizes. I really recommend the Free Mode.
+=Quel mode préférez-vous ? Moi, c'est le Mode libre. C'est tellement excitant de voir ce qui sort. Avec de la chance, on a une /[color(0x329bbe)]Clé de Forage/[color(0x808080)], et même des lots. Je vous recommande vraiment le Mode libre.
+
+The box contents in Free Mode seem to have a pattern to them. There are all sorts of boxes, but for instance, there are some boxes that always have money in them. If you can figure out what box has what, it'll be easy to consistently get things.
+=En Mode libre, le contenu des caisses semble suivre une logique. Il y en a de toutes sortes, mais certaines, par exemple, contiennent toujours de l'argent. Si vous trouvez laquelle contient quoi, vous gagnerez à tous les coups.
+
+Damn, damn, damn! I can't get any /[color(0x329bbe)]Drill Key/[color(0x808080)]! If only I had a /[color(0x329bbe)]Drill Key/[color(0x808080)], I could open this door! The prizes here are all one of a kind.
+=Zut, zut, zut ! Pas moyen d'avoir une /[color(0x329bbe)]Clé de Forage/[color(0x808080)] ! Si seulement j'avais une /[color(0x329bbe)]Clé de Forage/[color(0x808080)], j'ouvrirais cette porte ! Les lots d'ici sont tous uniques.
+
+Grr, I don't want someone else to get it! Hey, you better not swipe them!
+=Grr, je ne veux pas qu'un autre les ait ! Hé, n'allez pas me les chiper !
+
+Damn, damn, damn! I'm so worried. Someone else might make off with the prize while I'm looking for a /[color(0x329bbe)]Drill Key/[color(0x808080)]. Hey, you better not swipe them!
+=Zut, zut, zut ! Je suis si inquiet. Quelqu'un pourrait filer avec le lot pendant que je cherche une /[color(0x329bbe)]Clé de Forage/[color(0x808080)]. Hé, n'allez pas me les chiper !
+
+Humph. Missions are what the DG is about. Oops, sorry, sorry, it's the Driller Game, to be correct. Veterans like me call it DG.
+=Hmpf. Le JF, c'est avant tout les missions. Oups, pardon, le Jeu du Forage, pour être exact. Les anciens comme moi disent JF.
+
+Well, you seem like a total newbie, so you should just stick to calling it the Driller Game.
+=Enfin, vous avez l'air de parfaits débutants : tenez-vous-en à Jeu du Forage.
+
+Tell you the secret to clearing missions?! Humph! What a lame thing to ask. A true driller has his own method of conquest. I can't just tell you so easily.
+=Vous dire le secret pour réussir les missions ?! Hmpf ! Quelle question. Un vrai foreur a sa propre méthode. Je ne vais pas vous la donner comme ça.
+
+I'm beginning to understand what's in the boxes in Free Mode. You know those thin, green boxes?
+=Je commence à comprendre ce qu'il y a dans les caisses du Mode libre. Vous voyez les caisses vertes et minces ?
+
+You always seem to get money when you break them. The amount varies, but I'm sure of it.
+=On dirait qu'elles donnent toujours de l'argent quand on les brise. La somme varie, mais j'en suis sûr.
+
+It seems the /[color(0x329bbe)]Drill Key/[color(0x808080)] is always in the same type of box as well. It's just a rumor, though.
+=La /[color(0x329bbe)]Clé de Forage/[color(0x808080)] serait elle aussi toujours dans le même type de caisse. Mais ce n'est qu'une rumeur.
+
+I'm friends with Hollyanna, but she still refuses to tell me. No matter how many times I ask her, all she talks about is her Bunnie. She's got some serious\nattachment issues with her Bunnie.
+=Hollyanna est une amie, mais elle refuse toujours de me le dire. J'ai beau insister, elle ne parle que de sa Bunnie. Elle y est vraiment trop attachée.
+
+Someone finally found a /[color(0x329bbe)]Drill Key/[color(0x808080)]...! I wonder what was in there. It bothers me so much, I can't sleep at night...
+=Quelqu'un a fini par trouver une /[color(0x329bbe)]Clé de Forage/[color(0x808080)]... ! Je me demande ce qu'il y avait là-dedans. Ça me travaille tellement que je n'en dors plus...
+
+Two of the doors have been opened...There's only three left.
+=Deux des portes ont été ouvertes... Il n'en reste que trois.
+
+What's with you?! Grinning so happily...
+=Qu'est-ce que vous avez ?! À sourire comme ça...
+
+Wait a minute, it's you, isn't it?! You're the one who got the /[color(0x329bbe)]Drill Key/[color(0x808080)], aren't you?!
+=Attendez, c'est vous, hein ?! C'est vous qui avez eu la /[color(0x329bbe)]Clé de Forage/[color(0x808080)], pas vrai ?!
+
+Only one door left...I've been looking for a long time. I have to get at least one. The other four probably didn't have anything great in them. I'm certain of it.
+=Plus qu'une porte... Je cherche depuis si longtemps. Il m'en faut au moins une. Les quatre autres ne devaient rien cacher d'intéressant. J'en suis certain.
+
+Ha ha...all the doors are open. You opened all of them, right? I was right. If only my drilling skills matched yours...
+=Ha ha... toutes les portes sont ouvertes. C'est vous, n'est-ce pas ? J'avais raison. Si seulement je forais aussi bien que vous...
+
+I hear a new mission was added to the Mission Mode. The targets are moving this time. Now that's too much, even for me.
+=Il paraît qu'il y a une nouvelle mission. Cette fois, les cibles bougent. Là, c'est trop, même pour moi.
+
+I've heard that if you clear all the missions, Holgar plans to give that person an awesome reward. Hmmm...he has the most powerful drill. Could he possibly...
+=On dit que Holgar réserve une récompense géniale à celui qui réussira toutes les missions. Hum... Il a la foreuse la plus puissante. Se pourrait-il que...
+
+Oh, forget what I was saying...after all, it has nothing to do with you.
+=Oh, oubliez ce que j'ai dit... Après tout, ça ne vous regarde pas.
+
+Um, Sir, it isn't ready yet...
+=Euh, Monsieur, ce n'est pas encore prêt...
+
+What?! How long is it going to take?
+=Quoi ?! Il y en a pour combien de temps ?
+
+A while, Sir. I feel terrible for our customers, but I hope that they will return later.
+=Un moment, Monsieur. J'en suis navrée pour nos clients, mais j'espère qu'ils reviendront plus tard.
+
+Hmm...sorry. You heard her. Come back later, okay?
+=Hum... désolé. Vous l'avez entendue. Revenez plus tard, d'accord ?
+
+Obtained result of pattern D. This pattern was not anticipated. Please check the source.
+=Résultat du motif D obtenu. Ce motif n'était pas prévu. Veuillez vérifier la source.
+
+Slow rotation\nNormal rotation\nFast rotation\nSuper fast rotation
+=Rotation lente\nRotation normale\nRotation rapide\nRotation très rapide
+
+Obtained 5 /[color(0x329bbe)]Card Pack {#82}2/[color(0x808080)]./[waitkey(64)]/[close()]
+=5 /[color(0x329bbe)]Paquets de cartes {#82}2/[color(0x808080)] obtenus./[waitkey(64)]/[close()]
+
+Obtained 5 /[color(0x329bbe)]Card Pack {#82}1/[color(0x808080)]./[waitkey(64)]/[close()]
+=5 /[color(0x329bbe)]Paquets de cartes {#82}1/[color(0x808080)] obtenus./[waitkey(64)]/[close()]
+
+Obtained Speed Stim DX!/[waitkey(64)]/[close()]
+=Stim vitesse DX obtenu !/[waitkey(64)]/[close()]
+
+Obtained Yamato Belt!/[waitkey(64)]/[close()]
+=Ceinture Yamato obtenue !/[waitkey(64)]/[close()]
+
+Obtained Hunter Goggle!/[waitkey(64)]/[close()]
+=Lunettes chasseur obtenues !/[waitkey(64)]/[close()]
+
+Obtained Swimsuit!/[waitkey(64)]/[close()]
+=Maillot de bain obtenu !/[waitkey(64)]/[close()]
+
+Free Mode\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\nMISSION 2\nMISSION 3\nMISSION 4
+=Mode libre\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\nMISSION 2\nMISSION 3\nMISSION 4
+
+Free Mode\nMISSION 1\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\nMISSION 3\nMISSION 4
+=Mode libre\nMISSION 1\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\nMISSION 3\nMISSION 4
+
+Free Mode\nMISSION 1\nMISSION 2\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\nMISSION 4
+=Mode libre\nMISSION 1\nMISSION 2\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\nMISSION 4
+
+Free Mode\nMISSION 1\nMISSION 2\nMISSION 3\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]
+=Mode libre\nMISSION 1\nMISSION 2\nMISSION 3\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]
+
+Free Mode\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\nMISSION 3\nMISSION 4
+=Mode libre\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\nMISSION 3\nMISSION 4
+
+Free Mode\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\nMISSION 2\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\nMISSION 4
+=Mode libre\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\nMISSION 2\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\nMISSION 4
+
+Free Mode\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\nMISSION 2\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]
+=Mode libre\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\nMISSION 2\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]
+
+Free Mode\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\nMISSION 2\nMISSION 3\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]
+=Mode libre\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\nMISSION 2\nMISSION 3\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]
+
+Free Mode\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\nMISSION 4
+=Mode libre\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\nMISSION 4
+
+Free Mode\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\nMISSION 3\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]
+=Mode libre\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\nMISSION 3\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]
+
+Free Mode\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]
+=Mode libre\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]
+
+Free Mode\nMISSION 1\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\nMISSION 4
+=Mode libre\nMISSION 1\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\nMISSION 4
+
+Free Mode\nMISSION 1\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\nMISSION 3\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]
+=Mode libre\nMISSION 1\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\nMISSION 3\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]
+
+Free Mode\nMISSION 1\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]
+=Mode libre\nMISSION 1\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]
+
+Free Mode\nMISSION 1\nMISSION 2\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]
+=Mode libre\nMISSION 1\nMISSION 2\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]
+
+Free Mode\nMISSION 1\nMISSION 2\nMISSION 3\nMISSION 4
+=Mode libre\nMISSION 1\nMISSION 2\nMISSION 3\nMISSION 4
+
+Start game\nHear instructions\nForget it
+=Jouer\nÉcouter les instructions\nLaisser tomber
+
+Normal drill\nMost powerful drill
+=Foreuse normale\nForeuse ultime
+
+Free Mode\n/[color(0xfa3232)]MISSION 1/[color(0x808080)] \nMISSION 2\nUnder Construction\nUnder Construction
+=Mode libre\n/[color(0xfa3232)]MISSION 1/[color(0x808080)] \nMISSION 2\nEn construction\nEn construction
+
+Free Mode\nMISSION 1\n/[color(0xfa3232)]MISSION 2/[color(0x808080)] \nUnder Construction\nUnder Construction
+=Mode libre\nMISSION 1\n/[color(0xfa3232)]MISSION 2/[color(0x808080)] \nEn construction\nEn construction
+
+Free Mode\n/[color(0xfa3232)]MISSION 1/[color(0x808080)] \n/[color(0xfa3232)]MISSION 2/[color(0x808080)] \nUnder Construction\nUnder Construction
+=Mode libre\n/[color(0xfa3232)]MISSION 1/[color(0x808080)] \n/[color(0xfa3232)]MISSION 2/[color(0x808080)] \nEn construction\nEn construction
+
+Free Mode\nMISSION 1\nMISSION 2\nUnder Construction\nUnder Construction
+=Mode libre\nMISSION 1\nMISSION 2\nEn construction\nEn construction
+
+Start game\nHear explanation\nForget it
+=Jouer\nÉcouter les explications\nLaisser tomber
+
+Explain the Driller Game\nOperating the drill\nAbout the game modes\nAbout the prizes\nEnd instructions
+=Le Jeu du Forage\nManier la foreuse\nLes modes de jeu\nLes lots\nFin des explications
+
+obtained!/[waitkey(64)]/[close()]
+=obtenu !/[waitkey(64)]/[close()]
+
+Chief.
+=Chef.
+
+The Target drones have been changed.
+=Les drones cibles ont changé.
+
+The next target responds only to sound. It will approach you if you make a loud noise, but it won't notice you if you're merely in its field of vision!
+=La prochaine cible ne réagit qu'au bruit. Elle s'approchera si vous en faites trop, mais ne vous remarquera pas si vous êtes simplement dans son champ de vision !
+
+The next target responds only to sound. It will approach you if you make a loud noise, but it won't notice you if you're just in its field of vision! I believe you can walk if you hold down the R2 Button while moving!
+=La prochaine cible ne réagit qu'au bruit. Elle s'approchera si vous en faites trop, mais ne vous remarquera pas si vous êtes juste dans son champ de vision ! Je crois qu'on peut marcher en maintenant la touche R2 !
+
+The area ahead was destroyed during the earlier battle with Gnosis.
+=La zone suivante a été détruite lors du combat contre les Gnosis.
+
+I think it would be best if you board an escape pod.
+=Je pense que vous devriez embarquer dans une capsule de sauvetage.
+
+This sealed partition prevented me from reaching you sooner.
+=Cette cloison fermée m'a empêchée de vous rejoindre plus tôt.
+
+Take it\nLeave it
+=Prendre\nLaisser
+
+Looks like just a corpse...
+=Ce n'est qu'un cadavre, on dirait...
+
+There's a key. Pick it up?
+=Il y a une clé. La ramasser ?
+
+He's dead...
+=Il est mort...
+
+It is locked.
+=C'est verrouillé.
+
+The door opened.
+=La porte s'est ouverte.
+
+There's a switch. Pressing it?
+=Il y a un interrupteur. Appuyer ?
+
+Opening airlock.
+=Ouverture du sas.
+
+Canceling opening of airlock.
+=Ouverture du sas annulée.
+
+Damn it!! I can't believe I forgot something in a place like that!!
+=Bon sang !! Oublier quelque chose dans un endroit pareil !!
+
+If only I could stop that monster, I could get that thing I forgot.
+=Si seulement je pouvais arrêter ce monstre, je récupérerais ce que j'ai oublié.
+
+A key is required to
+=Il faut une clé pour
+
+get into the subroute.
+=accéder à la voie secondaire.
+
+I want to move on ahead, but
+=Je veux avancer, mais
+
+the car is in the way.
+=le véhicule bloque le passage.
+
+O-oh, you're t-the one we played tag with! L-listen, there's a Connection Gear Plug-in in the A.G.W.S. hangar! You can fire small amounts of destructive agents with\nit using the Connection Gear's transmission function! If we destroy the car in our way, we can escape! C-can you get it for me?! I-if you don't hurry, they'll come! I-I'll hold them off here!
+=O-oh, vous êtes c-celle avec qui on a joué à chat ! É-écoutez, il y a un Plug-in pour PDA dans le hangar des A.G.W.S. ! Il envoie de petites charges destructrices par la fonction de transmission du PDA ! En détruisant le véhicule qui nous bloque, on pourra s'enfuir ! V-vous pouvez aller me le chercher ?! V-vite, ou ils vont arriver ! J-je les retiens ici !
+
+I don't know what might happen, so I better leave it alone.
+=Je ne sais pas ce qui pourrait arriver, mieux vaut ne pas y toucher.
+
+If I charge straight in, I will definitely die...
+=Si je fonce droit dedans, je vais mourir, c'est sûr...
+
+Isn't there another way...?
+=N'y a-t-il pas un autre moyen... ?
+
+Holgar...
+=Holgar...
+
+If we can draw their attention away somehow, maybe we could get past them.
+=Si nous pouvions détourner leur attention, nous pourrions peut-être passer.
+
+I might be able to slip by without having to fight.
+=Je pourrais peut-être me faufiler sans avoir à me battre.
+
+Turning back now isn't going to get me anywhere. I better find another way.
+=Faire demi-tour maintenant ne me mènera nulle part. Mieux vaut trouver un autre chemin.
+
+What do you think of this ship? Impressive, isn't it?
+=Que dis-tu de ce vaisseau ? Impressionnant, hein ?
+
+It's comparable to a military cruiser. And needless to say,
+=Il vaut un croiseur militaire. Et bien sûr,
+
+since I am the pilot of this ship, this is, without a doubt,
+=comme c'est moi qui le pilote, c'est sans aucun doute
+
+the most comfortable ship in all the Federation.
+=le vaisseau le plus confortable de toute la Fédération.
+
+But then again, it's close to being repossessed because of all the Captain's debts.
+=Cela dit, il est à deux doigts d'être saisi, avec toutes les dettes du Capitaine.
+
+Yo, glad you're safe.
+=Yo, content de te voir en un seul morceau.
+
+Hmm? Where's the Commander?
+=Hein ? Où est le Commandant ?
+
+The thing is...
+=En fait...
+
+I see, don't let it bother you. Some guys just aren't lucky. And they say, you never know if it might be you tomorrow. Come on, no point in staying here any longer. Let's get out of here.
+=Je vois. Ne t'en fais pas. Certains n'ont pas de chance. Et demain, ce sera peut-être notre tour. Allez, inutile de rester ici plus longtemps. Filons.
+
+Damn, how the heck did you survive being swallowed up by a Gnosis? You must have Lady Luck on your side or something.
+=Bon sang, comment as-tu survécu dans le ventre d'un Gnosis ? Tu dois avoir une sacrée bonne étoile.
+
+I'm so glad! I thought I'd never see you again! When you suddenly disappeared, I didn't know what to do.
+=Je suis si content ! J'ai cru ne jamais vous revoir ! Quand vous avez disparu d'un coup, je ne savais plus quoi faire.
+
+Oh, I never thought of abandoning you and running. Honest!
+=Oh, je n'ai jamais pensé à m'enfuir en vous abandonnant. Juré !
+
+If this shows up, it's a mistake!
+=Si ceci s'affiche, c'est une erreur !
+
+I'll just get in the way, so I'm not going to go with you. Please rescue MOMO though, all right? You have to!
+=Je ne ferais que vous gêner, alors je ne viens pas. Mais sauvez MOMO, d'accord ? Il le faut !
+
+Leave the fort to me. You know backup support is my forte. If you're going to do it, do it to the end, okay? Doing something halfway is the worst thing you could do!
+=Je garde la maison. Le soutien à l'arrière, c'est mon fort. Quitte à le faire, allez jusqu'au bout, d'accord ? Faire les choses à moitié, il n'y a rien de pire !
+
+Hmm,
+=Hum,
+
+Oh, KOS-MOS! It's finally your chance to kick butt! We're counting on you!
+=Oh, KOS-MOS ! C'est enfin l'occasion de leur botter les fesses ! On compte sur toi !
+
+Come on now, go out there and show us you're not all talk!
+=Allez, vas-y, montre-nous que tu ne fais pas que parler !
+
+I'm counting on you to protect the Chief. If something were to happen to the Chief, I'd...
+=Je compte sur toi pour protéger le Chef. S'il lui arrivait quelque chose, je...
+
+Yo, glad you're safe. Hmm? Where's the Commander?
+=Yo, content de te voir en un seul morceau. Hein ? Où est le Commandant ?
+
+What's wrong? Isn't Allen with you?
+=Qu'y a-t-il ? Allen n'est pas avec toi ?
+
+Hey Ms. Vector, I don't know what happened to you guys, and I have no interest in finding out. But we're not a charity. You better be able to pay up.
+=Hé, Melle Vector, je ne sais pas ce qui vous est arrivé, et je m'en fiche. Mais on n'est pas une œuvre de charité. Tu as intérêt à pouvoir payer.
+
+Oh, yes, of course. You have a guarantee from Vector.
+=Ah oui, bien sûr. Vector se porte garant.
+
+But you know, you seem so preoccupied with money. Are you in some kind of trouble?
+=Mais dites, l'argent a l'air de beaucoup vous préoccuper. Auriez-vous des ennuis ?
+
+Grr...t-that's none of your business! It's my prerogative whether I be knee-deep in quicksand or up to my ears in debt!
+=Grr... Ç-ça ne te regarde pas ! J'ai bien le droit d'être dans la panade ou endetté jusqu'au cou !
+
+Listen, Ms. Vector. Right now, you're a customer of mine, but if you stick your nose where it doesn't belong, I won't hesitate to toss you off this ship. Got it?!
+=Écoute, Melle Vector. Pour l'instant, tu es ma cliente, mais si tu fourres ton nez où il ne faut pas, je n'hésiterai pas à te jeter par-dessus bord. Compris ?!
+
+Um, Captain? Please let me know if there is anything I can do.
+=Euh, Capitaine ? Dites-moi si je peux faire quelque chose.
+
+Well, for starters, keep that puppet of yours in check. I can't afford to have her running around freely and wrecking the Elsa again.
+=Pour commencer, surveille ta poupée. Je n'ai pas les moyens de la laisser se balader et démolir encore l'Elsa.
+
+Good morning, Shion.
+=Bonjour, Shion.
+
+Shion, you're always so energetic.
+=Shion, tu es toujours si pleine d'énergie.
+
+Is that weird?
+=C'est bizarre ?
+
+No, not at all. I think it's great. I like that about you.
+=Non, pas du tout. Je trouve ça très bien. C'est ce qui me plaît chez toi.
+
+Then chaos, you should be more energetic too. After all, you're younger than I am!
+=Alors toi aussi, chaos, montre un peu plus d'énergie. Après tout, tu es plus jeune que moi !
+
+I suppose you're right.
+=Tu as sans doute raison.
+
+There seems to be a lot of commotion this morning. Is there something wrong?
+=Il y a beaucoup d'agitation ce matin. Quelque chose ne va pas ?
+
+looks like something's wrong with the catapult. I'm going to check on it right now.
+=on dirait que la catapulte a un problème. Je vais y jeter un œil.
+
+the Captain and Tony really abuse the catapult, so it's probably falling apart.
+=le Capitaine et Tony la malmènent vraiment, elle doit tomber en morceaux.
+
+No, I'll be fine. I may not look it, but I did develop KOS-MOS after all! A problem or two on a passenger-\ncargo ship should be a piece of cake, you know?
+=Non, ça ira. Je n'en ai pas l'air, mais c'est moi qui ai conçu KOS-MOS, après tout ! Un ou deux pépins sur un cargo, ce devrait être du gâteau, tu sais ?
+
+*Smile*
+=*Sourire*
+
+Well, it's a little early for gratitude. There are still some enemies onboard the ship. What exactly are they?
+=Il est un peu tôt pour les remerciements. Il reste des ennemis à bord. Qui sont-ils, au juste ?
+
+That's not good news. If we don't do anything about it, this ship will be swarming with enemies and we'll be taken down.
+=Ce n'est pas bon signe. Si on ne fait rien, le vaisseau va grouiller d'ennemis et on se fera abattre.
+
+Oh, don't let it bother you. It isn't your fault. More importantly, we have to do something about that mother ship!
+=Oh, ne t'en fais pas. Ce n'est pas ta faute. Il faut surtout s'occuper de ce vaisseau mère !
+
+Right. We will help, too.
+=Oui. Nous allons t'aider.
+
+We have to meet up with KOS-MOS quickly. Umm, the maintenance lab is...
+=Nous devons vite rejoindre KOS-MOS. Voyons, le labo de maintenance est...
+
+We don't have much time. We must hurry to the maintenance lab.
+=Nous n'avons pas beaucoup de temps. Vite, au labo de maintenance.
+
+Good morning, Commander!
+=Bonjour, Commandant !
+
+Really, Commander!
+=Franchement, Commandant !
+
+Don't you think even a soldier could give a decent morning greeting?
+=Même un soldat pourrait dire bonjour convenablement, vous ne croyez pas ?
+
+Ah, yes.
+=Ah, oui.
+
+You're right.
+=Vous avez raison.
+
+Go-od mor-ning.
+=Bon-jour.
+
+G-good...morning.
+=B-bon... jour.
+
+Good morning!
+=Bonjour !
+
+Chief! Are you all right?! Are you hurt anywhere?! Thank goodness! You're always so reckless. What in the world happened?
+=Chef ! Vous allez bien ?! Vous êtes blessée ?! Dieu merci ! Vous êtes toujours si imprudente. Que s'est-il passé ?
+
+I don't know. When I came to, I'd been swallowed by a Gnosis.
+=Je ne sais pas. Quand j'ai repris connaissance, un Gnosis m'avait avalée.
+
+What?! You were eaten by a Gnosis?!
+=Quoi ?! Un Gnosis vous a mangée ?!
+
+Yes, and I found Commander Cherenkov at its center. But I wasn't able to save him. I don't know. I just don't understand how that all happened.
+=Oui, et au centre, j'ai trouvé le Commandant Cherenkov. Mais je n'ai pas pu le sauver. Je ne sais pas. Je ne comprends pas comment tout ça a pu arriver.
+
+Umm...Let's get you upstairs for now. The Captain and the others are waiting for you on the bridge!
+=Euh... Remontons, pour commencer. Le Capitaine et les autres vous attendent sur le pont !
+
+Good. I'm glad you're well.
+=Bien. Je suis contente que tu ailles bien.
+
+My systems are simply functioning within their specified parameters. Being well is not a phrase that is applicable to me.
+=Mes systèmes fonctionnent simplement dans les limites prévues. "Aller bien" est une expression qui ne s'applique pas à moi.
+
+Oh, you could at least play along with the morning greetings!
+=Oh, tu pourrais au moins jouer le jeu quand on se dit bonjour !
+
+Oh, Chief?!
+=Oh, Chef ?!
+
+See, they are weird! Look at the strange powers that they used! There's no way a human being could go up against a Gnosis!
+=Vous voyez, ils sont bizarres ! Ces étranges pouvoirs qu'ils ont utilisés ! Aucun humain ne peut affronter un Gnosis !
+
+But there's one right here. chaos is a real flesh and blood human being, no matter how you look at it.
+=Il y en a pourtant un ici même. chaos est un être humain en chair et en os, ça se voit.
+
+And I'm saying that's the weird part.
+=Et moi, je dis que c'est justement ça qui est bizarre.
+
+Oh, give it up! It'll be okay! Trust me!
+=Oh, laisse tomber ! Tout ira bien ! Fais-moi confiance !
+
+Well, that's what worries me the most.
+=Eh bien, c'est ce qui m'inquiète le plus.
+
+This still isn't a good idea. You saw the Captain's face, didn't you?
+=Ce n'est toujours pas une bonne idée. Vous avez vu la tête du Capitaine, non ?
+
+Don't you think that he looks pretty dangerous? That Captain has definitely killed people before.
+=Vous ne trouvez pas qu'il a l'air dangereux ? Ce Capitaine a déjà tué des gens, c'est sûr.
+
+Oh, you're so uptight. Girls won't like you if you're so annoying!
+=Oh, que tu es coincé. Tu ne plairas pas aux filles en étant aussi pénible !
+
+Sheesh, why are we always getting into these dangerous situations?! At this rate, no amount of lives are going to help us.
+=Pff, pourquoi se met-on toujours dans des situations si dangereuses ?! À ce train-là, même plusieurs vies n'y suffiront pas.
+
+MOMO, have you seen Ziggy?
+=MOMO, as-tu vu Ziggy ?
+
+Thank you. You really are amazing, MOMO.
+=Merci. Tu es vraiment formidable, MOMO.
+
+Not at all, nothing wrong with that. I'm sure the Captain and the others will be happy.
+=Pas du tout, il n'y a pas de mal à ça. Je suis sûre que le Capitaine et les autres seront contents.
+
+Good! I'll work hard!
+=Chouette ! Je vais bien travailler !
+
+I'll be very happy if it makes everyone happy!
+=Si ça fait plaisir à tout le monde, je serai très heureuse !
+
+MOMO, what are you doing?
+=MOMO, que fais-tu ?
+
+Oh, are you all going out?
+=Oh, vous sortez tous ?
+
+Then I will clean your rooms while you are gone.
+=Alors, je ferai le ménage dans vos chambres pendant votre absence.
+
+Intruders? Damn, I never thought they'd get in this far.
+=Des intrus ? Bon sang, je ne pensais pas qu'ils arriveraient jusqu'ici.
+
+I'll hold them off here. You guys take care of the enemy down there.
+=Je les retiens ici. Vous, occupez-vous de l'ennemi en bas.
+
+This is the men's cabin.
+=Voici la cabine des hommes.
+
+As you can see, this men's cabin holds true to the universal law; it's quite messy.
+=Comme vous le voyez, elle obéit à la loi universelle : c'est un beau désordre.
+
+Oh, MOMO!
+=Oh, MOMO !
+
+Have you seen Ziggy?
+=As-tu vu Ziggy ?
+
+MOMO,
+=MOMO,
+
+have you seen Ziggy?
+=as-tu vu Ziggy ?
+
+Commander Cherenkov has gone missing. Will you help me look for him?
+=Le Commandant Cherenkov a disparu. Veux-tu m'aider à le chercher ?
+
+The Commander should be okay. I do not think you need to worry so much.
+=Le Commandant doit aller bien. Je ne crois pas qu'il faille vous inquiéter autant.
+
+But there is a chance something did happen. I would feel more secure if you were here.
+=Mais il lui est peut-être arrivé quelque chose. Je serais plus rassurée si tu étais là.
+
+I'll help you look for him. We cannot have him delaying our departure.
+=Je vous aiderai à le chercher. Il ne doit pas retarder notre départ.
+
+Our priority is to get rid of the mother ship that raided the hangar. Considering the current situation, if we confront the Auto-Techs here, we will waste 2143.15 seconds.
+=Notre priorité est d'éliminer le vaisseau mère qui a envahi le hangar. Dans la situation actuelle, affronter les Auto-Techs ici nous ferait perdre 2143,15 secondes.
+
+Successfully prevented enemy Auto-Techs from invading ship. Shifting to primary objective -- eliminating the mother ship.
+=Invasion des Auto-Techs ennemis empêchée. Passage à l'objectif principal : éliminer le vaisseau mère.
+
+So this is what the program is for. Good going, Captain.
+=C'est donc à ça que sert ce programme. Bien joué, Capitaine.
+
+The enemy is in the hangar...
+=L'ennemi est dans le hangar...
+
+We have to do something quickly!!
+=Il faut vite faire quelque chose !!
+
+Who the hell are you...?
+=Vous êtes qui, vous... ?
+
+Ah, you must be a crewman from that cruiser the Captain just rescued.
+=Ah, vous devez être de l'équipage du croiseur que le Capitaine vient de secourir.
+
+The enemy mother ship back there is your guest. Go give it a warm welcome.
+=Le vaisseau mère ennemi, là-bas, c'est votre invité. Allez lui réserver un accueil chaleureux.
+
+'→Command Room'
+='→Salle de Commandement'
+
+(It would be best not to run in order to avoid alerting the enemy.)
+=(Mieux vaut ne pas courir, pour ne pas alerter l'ennemi.)
+
+Cannot be operated.
+=Impossible à utiliser.
+
+Pitiful, isn't it? Those guys would never have gotten me if I hadn't leapt out there so carelessly...owww.
+=Pitoyable, hein ? Ils ne m'auraient jamais eu si je n'avais pas foncé tête baissée... aïe.
+
+It looks like he passed out.
+=On dirait qu'il s'est évanoui.
+
+It looks like there was a battle here. U-TIC Organization soldiers must have been laying in wait.
+=On dirait qu'on s'est battu ici. Des soldats de l'Organisation U-TIC devaient être en embuscade.
+
+Unless you slide a /[color(0x329bbe)]U-TIC Card/[color(0x808080)] through the card reader...
+=Sans glisser une /[color(0x329bbe)]Carte de l'U-TIC/[color(0x808080)] dans le lecteur de carte...
+
+It says
+=Il est écrit
+
+Um, please don't let it get to you. Marines killed her family during the Miltian Conflict.
+=Euh, ne le prenez pas pour vous. Des marines ont tué sa famille pendant le Conflit Miltian.
+
+Everyone related to this facility was branded as traitors and got taken away by the Federation. After the war, we demanded compensation, but they said it was one\nrogue unit's fault, and that was the end of it.
+=Tous ceux qui avaient un lien avec cet endroit ont été traités de traîtres et emmenés par la Fédération. Après la guerre, nous avons demandé réparation, mais on nous a dit que c'était la faute d'une unité isolée, et l'affaire en est restée là.
+
+That's why she gets like that when she hears about soldiers and public officials.
+=C'est pour ça qu'elle réagit ainsi quand elle entend parler de soldats et de fonctionnaires.
+
+All the people here either hate or are dissatisfied with the Federation government to some extent.
+=Ici, tout le monde déteste plus ou moins le gouvernement de la Fédération, ou s'en plaint.
+
+Recently, more spaceships have been coming to this dock due to the battles against the Gnosis.
+=Depuis les combats contre les Gnosis, de plus en plus de vaisseaux viennent à ce dock.
+
+Nowadays, even civilian ships must equip weapons if they hope to get around at all. It's become an unpleasant world.
+=De nos jours, même les vaisseaux civils doivent s'armer pour pouvoir circuler. Le monde est devenu bien désagréable.
+
+I don't really care, but how long do you suppose that lady's going to stay there?
+=Ça m'est égal, mais combien de temps cette dame va-t-elle rester là, à votre avis ?
+
+She's in my way...it's really difficult to get my work done if she stays there.
+=Elle me gêne... J'ai vraiment du mal à travailler si elle reste là.
+
+Um, could you also move out of my way please? You're in the way of my work.
+=Euh, pourriez-vous vous pousser aussi, s'il vous plaît ? Vous me gênez dans mon travail.
+
+Say, do you know about the planetary disappearance incident?
+=Dites, vous avez entendu parler de la disparition de la planète ?
+
+A planet called Ariadne completely disappeared. The Federation government still doesn't know the cause of it, and the people who disappeared with the planet are still missing too. Some think it's the work of Gnosis. In any case, it's a terrible incident.
+=Une planète, Ariadne, a complètement disparu. Le gouvernement de la Fédération n'en connaît toujours pas la cause, et ses habitants sont toujours introuvables. Certains y voient l'œuvre des Gnosis. En tout cas, c'est une terrible affaire.
+
+Guess what? He has a crush on Luty! That's why he's always messing with her.
+=Devine quoi ? Il a le béguin pour Luty ! C'est pour ça qu'il l'embête tout le temps.
+
+T-that's not true. It isn't like that! Why would I like her!!
+=C-c'est pas vrai. C'est pas du tout ça ! Pourquoi elle me plairait !!
+
+Heh heh, the way you get all worked up...it's awfully suspicious...nya-nya-nya-nya-nya!
+=Hé hé, tu t'énerves drôlement... c'est très louche, ça... nananananère !
+
+What? You got a problem? The lines for the email are being modified. Leave me alone.
+=Quoi ? Un problème ? Le texte du courriel est en cours de modification. Laissez-moi tranquille.
+
+You the one the shopkeeper told me about? I see...you do look like a bad person.
+=C'est de toi que le marchand m'a parlé ? Je vois... T'as bien une tête de méchant.
+
+You got the money ready? ○○○○G in cash. I won't take anything less.
+=T'as l'argent ? ○○○○G en liquide. Pas un sou de moins.
+
+Man, that's sad. Get the hell outta here if you don't got the cash!
+=Eh ben, c'est triste. Si t'as pas le fric, dégage d'ici !
+
+Okay, it's all there. Here you go!
+=OK, le compte y est. Voilà !
+
+Obtained "Key to Hidden Corridor."
+="Clé du Couloir secret" obtenue.
+
+You can open the corridor in the back of the shop with that key. The goods are in there.
+=Cette clé ouvre le couloir au fond du magasin. La marchandise est là-bas.
+
+What? You want to go back to the Dock Colony? Well, I'll take you anywhere as long as I get paid.
+=Quoi ? Tu veux retourner sur la Colonie ? Bah, je t'emmène où tu veux, tant qu'on me paie.
+
+Hey, it's you! Glad you made it.
+=Hé, te voilà ! Content que tu aies réussi.
+
+Oh, the tuning room's safe for now.
+=Oh, la salle de réglage est sûre pour l'instant.
+
+What? You wanna go somewhere?
+=Quoi ? Tu veux aller quelque part ?
+
+Just let me know
+=Dis-le-moi
+
+and I'll take you anywhere.
+=et je t'emmène où tu veux.
+
+You're going to the Song, right?
+=Tu vas à la Chanson, c'est ça ?
+
+I'm ready!
+=Je suis prêt !
+
+Pay\nDon't pay
+=Payer\nNe pas payer
+
+Yes please\nNo, I'm fine right now
+=Oui, merci\nNon, ça va pour l'instant
+
+I want to go to the Dock Colony\nNo, I'm fine right now
+=Je veux aller sur la Colonie\nNon, ça va pour l'instant
+
+Go to the Song of Nephilim\nGo to the Durandal\nI'm staying put
+=Aller à la Chanson de Nephilim\nAller au Durandal\nJe reste ici
+
+Go straight to Proto Merkabah\nGo to the Dock Colony\nNo, I'm okay for now
+=Aller droit à Proto Merkabah\nAller sur la Colonie\nNon, ça va pour l'instant
+
+Go to the Dock Colony\nGo to the Durandal\nNo, I'm okay for now
+=Aller sur la Colonie\nAller au Durandal\nNon, ça va pour l'instant
+
+(Crash!)
+=(Crac !)
+
+What? Have I seen a Commander around? Hey, this is the wrong place to be talking about the military! Don't you know anything? They came and destroyed everything without discrimination, just because this was a Realian nursery.
+=Quoi ? Si j'ai vu un Commandant ? Hé, ce n'est pas l'endroit pour parler de l'armée ! Vous n'êtes au courant de rien ? Ils sont venus et ont tout détruit sans distinction, juste parce que c'était une pouponnière de Realians.
+
+All the people here either hates or are dissatisfied with the Federation government to some extent.
+=Ici, tout le monde déteste plus ou moins le gouvernement de la Fédération, ou s'en plaint.
+
+Um, could you also move out of my way please? You're in the way.
+=Euh, pourriez-vous vous pousser aussi, s'il vous plaît ? Vous me gênez.
+
+Hey, did you go to that suspicious-looking parts shop? There's something weird about that shopkeeper. You see, it's an embarrassing story, but I just asked the shopkeeper about "○○○."
+=Dites, vous êtes allés dans ce magasin de pièces louche ? Le marchand est bizarre. C'est un peu gênant, mais je lui ai juste demandé s'il avait des "○○○".
+
+Then the shopkeeper suddenly got this fierce look and started asking who I heard it from and if I've got money. I got scared so I ran away.
+=Là, il a pris un air féroce et m'a demandé qui m'en avait parlé, et si j'avais de l'argent. J'ai eu peur et je me suis sauvé.
+
+What's with that shopkeeper? I wonder if he hates "○○○?"
+=Qu'est-ce qu'il a, ce marchand ? Il n'aime peut-être pas les "○○○" ?
+
+What? You got a problem? Leave me alone. I want to be alone.
+=Quoi ? Un problème ? Laissez-moi. Je veux être seul.
+
+Oh, I'm healthy! I'm so happy!
+=Oh, je suis en pleine forme ! Je suis si contente !
+
+Man, this is stupid.
+=Pff, c'est idiot.
+
+Hey, did you hear? A soldier apparently started a fight in the alley there, and I heard his opponents are in critical condition. Isn't that terrible?
+=Dites, vous êtes au courant ? Un soldat aurait déclenché une bagarre dans la ruelle, là, et ses adversaires seraient dans un état critique. C'est affreux, non ?
+
+Why do they allow such dangerous soldiers to run around doing as they please?
+=Pourquoi laisse-t-on des soldats aussi dangereux se promener et faire ce qu'ils veulent ?
+
+I'm so sorry, I'm so sorry. People from the Federation probably got mad because I kept messing up.
+=Pardon, pardon, pardon. Les gens de la Fédération se sont sûrement fâchés parce que je fais tout le temps des bêtises.
+
+What? That isn't it?
+=Quoi ? Ce n'est pas ça ?
+
+My failures have nothing to do with it? Then my elder sisters won't scold me even if I make mistakes?!
+=Mes bêtises n'y sont pour rien ? Alors mes grandes sœurs ne me gronderont pas, même si je me trompe ?!
+
+Proto Merkabah.
+=Proto Merkabah.
+
+Maybe I'll ask one of the bridge's 100-Series.
+=Je devrais peut-être demander à l'une des Séries 100 du pont.
+
+Having a Realian girlfriend is pretty trendy after all.
+=Avoir une petite amie Realian, c'est plutôt à la mode, après tout.
+
+This room is located at the tip of the battering ram.
+=Cette salle se trouve à la pointe de l'éperon.
+
+After ramming the enemy ship, we then charge in through that hatch.
+=Après avoir éperonné le vaisseau ennemi, nous donnons l'assaut par cette écoutille.
+
+Structurally, the hatch leads directly outside.
+=De par sa structure, l'écoutille donne directement sur l'extérieur.
+
+It's dangerous, so please stay away from the hatch.
+=C'est dangereux, alors veuillez vous en tenir à l'écart.
+
+What do you think of the Durandal's equipment? We're as good as any Federation battleship!
+=Que pensez-vous de l'équipement du Durandal ? Il vaut n'importe quel cuirassé de la Fédération !
+
+Well, in the beginning, the Kukai Foundation was established under the leadership of the Second Miltian government as a special armed organization.
+=À l'origine, la Fondation Kukai a été créée sous la direction du gouvernement de Seconde Miltia, comme organisation armée spéciale.
+
+So it isn't at all strange for it to have all this equipment.
+=Il n'y a donc rien d'étonnant à ce qu'elle ait tout cet équipement.
+
+Oh!!
+=Oh !!
+
+Well if it isn't Little Master!
+=Mais c'est le Petit Maître !
+
+How do you stay so young like that? I wish you'd share your secret with me.
+=Comment faites-vous pour rester si jeune ? J'aimerais que vous me donniez votre secret.
+
+I will return to the service module on the Elsa for my regular data update.
+=Je retourne au module de service de l'Elsa pour ma mise à jour régulière.
+
+Maybe I'll try staying at the Foundation's hotel after all.
+=Et si j'essayais l'hôtel de la Fondation, finalement ?
+
+The Foundation's hotel? Shall we head out there and see it?
+=L'hôtel de la Fondation ? Si on allait y jeter un œil ?
+
+The Foundation's hotel? Since I'm here and all, maybe I should stay at the hotel?
+=L'hôtel de la Fondation ? Tant que je suis là, je devrais peut-être y dormir ?
+
+We are here at the Foundation, and I'd like to go to the hotel since we're here already.
+=Puisque nous sommes à la Fondation, j'aimerais bien aller à l'hôtel.
+
+Durandal's bedrooms, huh? They're not bad. But since it's been a while since I've stayed there, wanna go to the Foundation's hotel?
+=Les chambres du Durandal, hein ? Elles ne sont pas mal. Mais ça fait un moment que je n'y suis pas allé : si on essayait l'hôtel de la Fondation ?
+
+This ship is currently traveling through space neighboring the Kukai Foundation.
+=Ce vaisseau se trouve actuellement dans l'espace voisin de la Fondation Kukai.
+
+Please wait a few moments to use the shuttle to the Foundation.
+=Veuillez patienter quelques instants avant d'emprunter la navette pour la Fondation.
+
+Ooooooh...
+=Ooooooh...
+
+We should go get her!
+=Allons la chercher !
+
+Hangar
+=Hangar
+
+you again, squirT? You're the captaiN of this shiP?
+=encore toI, minuS ? c'est toI, le capitainE de ce vaisseaU ?
+
+you think i believe rubbish like thaT?
+=tu me croiS assez bêtE pour avaler çA ?
+
+I lost...
+=J'ai perdu...
+
+I let my guard down, but still, that was some gunmanship. You're a man worthy of calling a friend.
+=J'ai baissé ma garde, mais quand même, quel tir. Tu es digne d'être appelé mon ami.
+
+I give this to you, as a token of our friendship.
+=Je te donne ceci, en gage de notre amitié.
+
+Farewell, my friend. I'll entrust that "Swimsuit" to you for now.
+=Adieu, mon ami. Je te confie ce "Maillot de bain" pour l'instant.
+
+Learned Tech Attack, "Soul Rhapsody."
+=Vous avez appris la Technique, "Rhapsodie d'âme".
+
+Learned Ether, "Magnum Joe."
+=Vous avez appris l'Ether, "Magnum Joe".
+
+Oh, Mr. Jr.?! N-Nice to meet you! I-I'm member {#93} 143 in the Shelley & Mary Fan Club!
+=Oh, Monsieur Jr. ?! E-enchanté ! J-je suis le membre {#93} 143 du club des Fans de Shelley & Mary !
+
+This month's fan club bulletin was really interesting. I particularly liked the specially made hologram of Shelley. It was the best! You certainly have good taste.!
+=Le bulletin du fan club de ce mois-ci était passionnant. J'ai surtout aimé l'hologramme spécial de Shelley. C'était le meilleur ! Vous avez vraiment bon goût !
+
+Professor, just hang in there. I promise I will save you!
+=Professeur, tenez bon. Je vous promets de vous sauver !
+
+All the rooms have been opened up for the townspeople, so please feel free to get some rest!
+=Toutes les chambres sont ouvertes aux habitants de la ville, alors n'hésitez pas à vous y reposer !
+
+Can I help you with something?
+=Puis-je vous aider ?
+
+Help you? You're going to make us do more work?!
+=Vous aider ? Vous allez encore nous faire travailler ?!
+
+Roger!!
+=Bien reçu !!
+
+Here goes the Rising Sun!!
+=Et voici le Soleil Levant !!
+
+Hey!! Where are you going?! You're not done cleaning yet!
+=Hé !! Où allez-vous ?! Vous n'avez pas fini le ménage !
+
+You can also view the lyrics to the songs that the professor stayed up all night composing.
+=Vous pouvez aussi lire les paroles des chansons que le professeur a composées en une nuit blanche.
+
+Flag ON (for debugging)
+=Flag ON (débogage)
+
+Hey, get away from there! We're taking off really soon, so get out of the way. I won't be able to escape if the enemy comes! Move!
+=Hé, éloignez-vous de là ! On décolle bientôt, alors dégagez. Si l'ennemi arrive, je ne pourrai plus m'enfuir ! Bougez !
+
+...zzz...zzz. Mmm... zzzzzz.
+=... zzz... zzz. Mmm... zzzzzz.
+
+Question 1
+=Question 1
+
+Question 2
+=Question 2
+
+Question 3
+=Question 3
+
+Question 4
+=Question 4
+
+Question 5
+=Question 5
+
+TAKE TO ME\nTALK TO ME\nSOCK IT TO ME
+=TAKE TO ME\nTALK TO ME\nSOCK IT TO ME
+
+Swaine\nSvaine\nSwine\nHolder\nHolgar
+=Swaine\nSvaine\nSwine\nHolder\nHolgar
+
+Bunnie\nPink Bug\nLuty\nKing\nLovely MOMO
+=Bunnie\nPink Bug\nLuty\nKing\nLovely MOMO
+
+Oh, how can this be...? You guys better run quickly. I will remain here. I will share the fate of this city.
+=Oh, comment est-ce possible... ? Fuyez vite, vous autres. Moi, je reste. Je partagerai le sort de cette ville.
+
+What did you say?! You found him? Oh, I'm so relieved. Thank you!
+=Comment ?! Vous l'avez retrouvé ? Oh, quel soulagement. Merci !
+
+Let's see, when you can select from two or more targets, you can use the L1/R1 Buttons to select.
+=Voyons, quand il y a plusieurs cibles, on choisit avec les touches L1/R1.
+
+Well,
+=Eh bien,
+
+// Noms de locuteurs
+/[label(Assistant Scott's Voice)]
+=/[label(Voix de l'Assistant Scott)]
+
+/[label(Captain)]
+=/[label(Capitaine)]
+
+/[label(Driller Fan)]
+=/[label(Fan de Forage)]
+
+/[label(Durandal Crew Member 1)]
+=/[label(Équipage du Durandal 1)]
+
+/[label(Durandal Crew Member 2)]
+=/[label(Équipage du Durandal 2)]
+
+/[label(Hardcore Driller)]
+=/[label(Foreur acharné)]
+
+/[label(Information)]
+=/[label(Renseignements)]
+
+/[label(Lieutenant Commander)]
+=/[label(Lieutenant Commandant)]
+
+/[label(Mr. Holgar)]
+=/[label(M. Holgar)]
+
+/[label(Remote Activation Unit)]
+=/[label(Unité d'activation)]
+
+/[label(Researcher)]
+=/[label(Chercheur)]
+
+/[label(Retired Old Man)]
+=/[label(Vieux retraité)]
+
+/[label(Sailor (E))]
+=/[label(Matelot (E))]
+
+/[label(Sailor (F))]
+=/[label(Matelot (F))]
+
+/[label(Ship Broadcast)]
+=/[label(Annonce de bord)]
+
+/[label(Ship Intercom)]
+=/[label(Intercom de bord)]
+
+/[label(Shopkeeper)]
+=/[label(Marchand)]
+
+/[label(Soldier)]
+=/[label(Soldat)]
+
+/[label(Soldier A)]
+=/[label(Soldat A)]
+
+/[label(Soldier B)]
+=/[label(Soldat B)]
+
+/[label(Soldier C)]
+=/[label(Soldat C)]
+
+/[label(Soldier D)]
+=/[label(Soldat D)]
+
+/[label(Unlucky Man)]
+=/[label(Homme malchanceux)]
+
+/[label(Warning)]
+=/[label(Avertissement)]

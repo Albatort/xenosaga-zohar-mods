@@ -1,0 +1,17 @@
+id,context,original,text
+8852:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8852:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8852:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8852:113,Shelley,[Shelley]Little Master!<f>,[Shelley]Petit Maître !<f>
+8852:115,Jr.,[Jr.]Shelley! Are you okay?<f>,[Jr.]Shelley ! Est-ce que ça va ?<f>
+8852:117,Shelley,"[Shelley]I'm fine, but the Arbiter code has\nfallen into enemy hands.<f>","[Shelley]Je vais bien, mais le code\nArbiter est tombé aux mains de\nl'ennemi.<f>"
+8852:119,Canaan,[Canaan]I'm sorry. I failed to stop them.<f>,[Canaan]Je suis désolé. Je n'ai pas\nréussi à les arrêter.<f>
+8852:121,Jr.,[Jr.]Don't blame yourself. None of\nyou did anything wrong.<f>,[Jr.]Vous n'avez rien à vous reprocher.\nVous n'avez rien fait de mal.<f>
+8852:123,Shelley,[Shelley]Yuriev is likely headed to the isolated\nhangar to release the seals on the\nemulators.<f>,[Shelley]Yuriev va probablement au hangar\nde confinement pour libérer les\nsceaux des émulateurs.<f>
+8852:125,Shelley,"[Shelley]I overwrote the gate ID, but it's\nonly a matter of time before it's\nbroken.<f>","[Shelley]J'ai réécrit l'Identifiant de la\nporte, mais ce n'est qu'une\nquestion de temps avant qu'il ne\nle casse.<f>"
+8852:127,Jr.,[Jr.]Don't worry. I'll stop them.<f>,[Jr.]Ne t'en fais pas.\nJe vais les arrêter.<f>
+8852:129,Jr.,[Jr.]The Elsa's in the dock.<f>,[Jr.]L'Elsa est à quai.<f>
+8852:131,Jr.,"[Jr.]Canaan, escape and take her\nthere.<f>","[Jr.]Canaan, emmène-la là-bas.<f>"
+8852:133,Canaan,[Canaan]Understood.<f>,[Canaan]Entendu.<f>
+8852:135,Shelley,"[Shelley]Be careful, Little Master.<f>","[Shelley]Soyez prudent, Petit Maître.<f>"
+8852:137,Jr.,[Jr.]Right. Don't worry.<f>,[Jr.]Oui. Ne t'inquiète pas.<f>

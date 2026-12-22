@@ -1,0 +1,50 @@
+# 2032 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+53 192 Nous l'avons sous-estimé car nous pensions\qu'il était une relique du passé.
+223 284 Concernant les fuites d'informations,
+284 376 nous avons remonté la piste jusqu'au Bureau\de Renseignement des Opérations Spéciales.
+408 513 Nous sommes en train de chercher comment\ils ont trouvé le chemin pour Pleroma.
+547 597 Je m'excuse des problèmes causés.
+645 712 C'est inévitable.\Il y aura toujours de la vermine.
+712 769 Je vous laisse vous\charger de leur extermination.
+804 833 Très bien.
+869 960 Alors, vous pensez vraiment\qu'ils vont se montrer ?
+991 1037 Oui, ils vont venir.
+1037 1118 Après tout, c'est la raison\de leur existence.
+1143 1224 Il se trouve qu'il s'agit aussi\du talon d'Achille de Miltia.
+1305 1384 Je m'occupe des négociations\avec les militaires.
+1390 1433 Je vous laisse vous occuper du reste.
+1565 1584 Commandant...
+1618 1688 Cherenkov...\Qu'y a-t-il ?
+1725 1824 Le Zohar a été...\volé par les Gnosis...
+1869 1978 M-Mais j'ai réussi à\récupérer le Realian de Série 100.
+2017 2083 Elle se trouve à bord d'un vaisseau cargo...
+2147 2215 ... qui se dirige vers le\système solaire de Miltia.
+2254 2347 Je crois que c'est la même que celle\que vous aviez récupérée sur Pleroma.
+2373 2394 Qu'est-ce que...
+2414 2462 Contente-toi de faire ce que je te dis.
+2488 2512 Quoi ?
+2514 2598 Suis les ordres que\je te donne, un point c'est tout.
+2619 2701 Nous avons déjà\vérifié toutes les variables.
+2721 2809 La situation\évolue comme prévu.
+2814 2853 M-mais, Chef...
+2864 2971 Retourne immédiatement au Q.G.\Je m'occuperai de toi plus tard.
+2971 3001 C'est compris ?
+3043 3129 Trouvez l'immatriculation du\vaisseau d'où provenait ce signal.
+3129 3171 Suivez l'émetteur de Cherenkov.
+3187 3208 Oui, Chef !
+3254 3371 Tu aimes toujours autant\donner des ordres, hein, Margulis.
+3398 3520 Tu ferais bien d'être plus gentil\avec tes sbires, si tu ne veux\pas qu'ils te trahissent un jour.
+3620 3682 Le prototype m'appartient.
+3717 3800 J'en ai marre de ces\Kirschwassers.
+3837 3867 Alors tu t'en vas ?
+3891 4004 Je crois que j'ai plus de chances\de réussir que tes sous-fifres.
+4066 4122 Ah, ouuuiiii...
+4122 4257 Jette-moi toute ton hostilité...\Toute ta haine...
+4415 4440 Non, attends !
+4478 4566 Ne t'inquiète pas. Je ne me mettrai\pas en travers de ton chemin.
+4590 4656 Nous avons le même\objectif...
+4656 4686 N'est-ce pas ?
+5506 5554 Ah, MOMO...
+5576 5639 Mon adorable petite pêche...
+6063 6142 Est-ce que c'est sage\de le laisser s'occuper de ça ?
+6197 6302 Ce n'est pas ce que je fais.\Je me sers de lui, c'est tout.

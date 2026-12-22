@@ -1,0 +1,793 @@
+id,context,original,text
+Message:0,message 0,"First, let's start with the basics.","D'abord, commençons par les bases."
+Message:1,message 1,"Before a character appears, an\nindicator will appear, like this.","Avant qu'un personnage apparaisse,\nun indicateur s'affiche, comme ceci."
+Message:2,message 2,The indicator is the same\ncolor as the character.,L'indicateur est de la même\ncouleur que le personnage.
+Message:3,message 3,"After a few moments,\nthe character will appear.","Au bout de quelques instants,\nle personnage apparaît."
+Message:4,message 4,Press <R1> or <R2> to make the\ncharacter appear immediately.,Appuyez sur <R1> ou <R2> pour faire\napparaître le personnage tout de suite.
+Message:5,message 5,"Once characters appear, they will\nbegin walking forward on their own.","Une fois apparus, les personnages\navancent tout seuls."
+Message:6,message 6,Here's the starting point.,Voici le point de départ.
+Message:7,message 7,Here's the goal.,Voici l'arrivée.
+Message:8,message 8,"When characters reach the goal, they\ndisappear into another dimension.","Quand les personnages atteignent l'arrivée,\nils disparaissent dans une autre dimension."
+Message:9,message 9,"In this retro game, all you have to do is\nlead the characters from the starting\npoint to the goal!","Dans ce jeu rétro, il vous suffit de\nmener les personnages du point de\ndépart jusqu'à l'arrivée !"
+Message:10,message 10,Press the START button\nand select Next Stage\nto begin the next stage.,Appuyez sur START\net choisissez Niveau suivant\npour passer au niveau suivant.
+Message:11,message 11,"You want to lead the characters\nto the goal, but there are\nholes blocking the way.","Vous voulez mener les personnages\njusqu'à l'arrivée, mais des\ntrous bloquent le chemin."
+Message:12,message 12,That's where gimmicks come in.,C'est là qu'interviennent les mécanismes.
+Message:13,message 13,This is a gimmick.,Voici un mécanisme.
+Message:14,message 14,It moves when you press <○>.,Il bouge quand vous appuyez sur <○>.
+Message:15,message 15,Now you can cross.,"Maintenant, on peut traverser."
+Message:16,message 16,"When you release the button,\nthe gimmick returns to its\noriginal position.","Quand vous relâchez la touche,\nle mécanisme revient à sa\nposition d'origine."
+Message:17,message 17,Basic play consists of filling in the holes\nand getting the characters through.,Le principe : combler les trous\net faire passer les personnages.
+Message:18,message 18,"You can find a basic explanation\nin the Help section\nof the SELECT menu,","Vous trouverez une explication des bases\ndans la rubrique Aide\ndu menu SELECT,"
+Message:19,message 19,so keep that in the\nback of your mind.,alors gardez-le\nen tête.
+Message:20,message 20,Practice by pressing and\nreleasing <○> before you\nget to the goal.,Entraînez-vous à appuyer sur <○>\net à le relâcher avant\nd'arriver au but.
+Message:21,message 21,"We've been keeping it a secret,\nbut there are actually four types\nof gimmicks.","On vous l'avait caché,\nmais il existe en fait quatre types\nde mécanismes."
+Message:22,message 22,Let's take this opportunity\nto try out gimmicks besides <○>.,Profitons-en pour essayer\nd'autres mécanismes que <○>.
+Message:23,message 23,"Hold it down until the\ncharacter passes.\nOtherwise, it'll go back.","Maintenez la touche jusqu'au\npassage du personnage.\nSinon, il reviendra."
+Message:24,message 24,Pressing <×> makes the\n<×> gimmick move.,Appuyer sur <×> fait bouger\nle mécanisme <×>.
+Message:25,message 25,Pressing <△> makes the\n<△> gimmick move.,Appuyer sur <△> fait bouger\nle mécanisme <△>.
+Message:26,message 26,Pressing <□> makes the\n<□> gimmick move.,Appuyer sur <□> fait bouger\nle mécanisme <□>.
+Message:27,message 27,"It was a long journey,\nbut we made it.","Le voyage a été long,\nmais nous y sommes."
+Message:28,message 28,GOOD!,BIEN !
+Message:29,message 29,GREAT!,SUPER !
+Message:30,message 30,WONDERFUL!!,MAGNIFIQUE !!
+Message:31,message 31,"Now, we'll explain the basics\nof how characters move.",Voyons maintenant comment\nse déplacent les personnages.
+Message:32,message 32,"Characters walk forward,\nfollowing the path.",Les personnages avancent\nen suivant le chemin.
+Message:33,message 33,"When the path turns, they\nturn to follow the path.","Quand le chemin tourne,\nils tournent avec lui."
+Message:34,message 34,"At T-intersections, they always\nturn right. Remember that.","Aux intersections en T, ils tournent\ntoujours à droite. Retenez-le."
+Message:35,message 35,They'll make a U-turn\nat dead-ends.,"Dans les impasses,\nils font demi-tour."
+Message:36,message 36,"It's annoying waiting for them to\nwalk long distances, so press <L1> or <L2>\nto make them run.","Attendre qu'ils parcourent de longues\ndistances, c'est pénible : appuyez sur <L1>\nou <L2> pour les faire courir."
+Message:37,message 37,"If you press <L1> and <L2> at the same\ntime, they'll run even faster.","Si vous appuyez sur <L1> et <L2> en même\ntemps, ils courent encore plus vite."
+Message:38,message 38,"Even at branches, they won't\nchange their path. They will\nalways go straight.","Même aux embranchements, ils ne\nchangent pas de chemin. Ils vont\ntoujours tout droit."
+Message:39,message 39,Our theme this time is slopes.,Le thème cette fois : les pentes.
+Message:40,message 40,"This game is actually 3D,\nso it has ups and downs.","Ce jeu est en fait en 3D,\nil y a donc des montées et des descentes."
+Message:41,message 41,Characters can't go up slopes.,Les personnages ne peuvent pas monter les pentes.
+Message:42,message 42,But they can go down.,Mais ils peuvent les descendre.
+Message:43,message 43,"When there's nothing beyond a slope,\nthey just fall right into the abyss.","Quand il n'y a rien au bout d'une pente,\nils tombent tout droit dans l'abîme."
+Message:45,message 45,"That one's gone, so the\nnext one comes out.","Celui-là est perdu,\nalors le suivant arrive."
+Message:46,message 46,Let's make sure this\none doesn't fall.,Veillons à ce que celui-ci\nne tombe pas.
+Message:47,message 47,Let's speed up.,Accélérons.
+Message:48,message 48,"Block the way with gimmicks,\nand avoid the dangerous path.",Bloquez le passage avec les mécanismes\net évitez le chemin dangereux.
+Message:49,message 49,"That's all for this world's tutorial.\nNext, get ready for a real challenge!",C'est tout pour le tutoriel de ce monde.\nPréparez-vous à un vrai défi !
+Message:50,message 50,"If they get caught in a gimmick,\nthey'll get squished.\nLet's be careful.","S'ils se font prendre dans un mécanisme,\nils se font écraser.\nFaites attention."
+Message:51,message 51,"If you move an upward-facing\ngimmick while a character is\non it, it will make them jump.","Si vous bougez un mécanisme tourné\nvers le haut pendant qu'un personnage\nest dessus, il le fait sauter."
+Message:52,message 52,Let's try pressing <×>.,Essayons d'appuyer sur <×>.
+Message:53,message 53,"Gimmicks can also\nknock characters\nfrom the side,\nlike a pinball.","Les mécanismes peuvent\naussi pousser les\npersonnages de côté,\ncomme un flipper."
+Message:54,message 54,Let's try pressing <△>.,Essayons d'appuyer sur <△>.
+Message:55,message 55,"Plus, they can also\ncarry characters\nto the other side.",Et ils peuvent aussi\ntransporter les personnages\nde l'autre côté.
+Message:56,message 56,Let's try pressing <□>.,Essayons d'appuyer sur <□>.
+Message:57,message 57,"They have a variety of other \napplications, as well so see\nif you can find them.","Ils ont bien d'autres usages,\nà vous de voir si vous\npouvez les trouver."
+Message:58,message 58,Characters can only enter\nthe goal that matches\ntheir color.,Les personnages n'entrent que\ndans l'arrivée de\nleur couleur.
+Message:59,message 59,They'll pass right through\ngoals of other colors.,Ils traversent les arrivées\ndes autres couleurs.
+Message:60,message 60,The colors of the goals are\nthe same as the objects over\nthe characters' heads.,La couleur des arrivées est\ncelle des objets au-dessus\nde la tête des personnages.
+Message:61,message 61,Lead red characters\nto red goals...,Menez les personnages rouges\naux arrivées rouges...
+Message:62,message 62,...and blue characters\nto blue goals.,...et les personnages bleus\naux arrivées bleues.
+Message:63,message 63,Same goes for green...,Pareil pour le vert...
+Message:64,message 64,...and purple.,...et le violet.
+Message:65,message 65,"Now, we'll explain the display and\nstage completion requirements.",Voyons maintenant l'affichage et les\nconditions pour finir un niveau.
+Message:66,message 66,"If you run out of characters and\nare unable to meet the quota,\nit's game over.","Si vous n'avez plus de personnages et\nne pouvez plus atteindre le quota,\nla partie est perdue."
+Message:67,message 67,This is how many characters are left.,Voici le nombre de personnages restants.
+Message:68,message 68,"When a character appears,\nit decreases by one, like this.","Quand un personnage apparaît,\nil diminue de un, comme ceci."
+Message:69,message 69,"When a character reaches a\ngoal, your stock increases.","Quand un personnage atteint une\narrivée, votre réserve augmente."
+Message:70,message 70,"Once you meet the quota,\nthe stage is complete.","Une fois le quota atteint,\nle niveau est terminé."
+Message:71,message 71,This is your quota.,Voici votre quota.
+Message:72,message 72,This is how many characters\nhave reached their goals.,Voici le nombre de personnages\nqui ont atteint leur arrivée.
+Message:73,message 73,When a character reaches a goal...,Quand un personnage atteint une arrivée...
+Message:74,message 74,"...the number increases, like this.","...le nombre augmente, comme ceci."
+Message:75,message 75,"In this case, we need to get two characters\nto their goals. When one more arrives, the\nstage will be completed.","Ici, il faut mener deux personnages\nà leur arrivée. Encore un, et le\nniveau sera terminé."
+Message:76,message 76,"By the way, you can view the field\nwith the START button.","Au fait, la touche START permet\nd'observer le terrain."
+Message:77,message 77,"And if you press the SELECT button\nwhile the game is paused, you'll see\na few tips.","Et si vous appuyez sur SELECT\npendant la pause, vous verrez\nquelques astuces."
+Message:78,message 78,"Looks like the second character's arrived.\nThat makes 2/2, and the stage is complete.",Le deuxième personnage est arrivé.\nÇa fait 2/2 : le niveau est terminé.
+Message:79,message 79,Farewell for now.,À bientôt.
+Message:80,message 80,"If you score consecutive goals,\nyou'll get a combo.","Si vous enchaînez les arrivées,\nvous obtenez un combo."
+Message:81,message 81,"If characters go in one at a time,\nthis is all that happens...","Si les personnages entrent un par un,\nil ne se passe que ça..."
+Message:82,message 82,"But if you slow them down\nlike this, and get as many\nas you can together...","Mais si vous les ralentissez\ncomme ceci, et en regroupez\nle plus possible..."
+Message:83,message 83,"You'll get a combo, and\nyour stock will increase\nmore than usual.","Vous obtenez un combo, et\nvotre réserve augmente\nplus que d'habitude."
+Message:84,message 84,You'll have to use this to clear stages where\nthe quota is higher than the initial stock.,C'est indispensable pour les niveaux où\nle quota dépasse la réserve de départ.
+Message:85,message 85,"By the way, any\ncharacter can enter\nthis yellow goal.","Au fait, tous les\npersonnages peuvent\nentrer dans l'arrivée jaune."
+Message:86,message 86,"There are also yellow start\npoints, but unlike the others,\nyou can't tell which\ncharacter will come out.","Il y a aussi des départs jaunes,\nmais contrairement aux autres,\nimpossible de savoir quel\npersonnage va en sortir."
+Message:87,message 87,You can achieve new records by\ngoing over your quota even\nafter you clear the game.,"Vous pouvez battre des records en\ndépassant votre quota, même\naprès avoir fini le jeu."
+Message:88,message 88,But you won't get more stock.,Mais votre réserve n'augmentera pas.
+Message:89,message 89,Here's a test of what you've learned.,Voici un test de ce que vous avez appris.
+Message:90,message 90,"If you don't understand something,\ngo back and review.","Si vous ne comprenez pas quelque chose,\nrevenez en arrière pour réviser."
+Message:91,message 91,"In three-dimensional stages like this,\nyou'll need to move the camera to\nget a feel for the entire area.","Dans les niveaux en trois dimensions comme\ncelui-ci, il faut bouger la caméra pour\nbien voir toute la zone."
+Message:92,message 92,You can move the camera position\nwith the left analog stick.\nPressing the L3 button will\nreturn it to the default position.,Le stick analogique gauche déplace\nla caméra. La touche L3\nla remet à sa position\nd'origine.
+Message:93,message 93,You can change the camera angle\nwith the right analog stick.\nPressing R3 while moving the\nright analog stick up or down will\nchange the camera distance.,Le stick analogique droit change\nl'angle de la caméra.\nAppuyez sur R3 en poussant le stick\ndroit vers le haut ou le bas pour\nchanger la distance de la caméra.
+Message:94,message 94,"But in this stage,\nthe camera will move automatically.","Mais dans ce niveau,\nla caméra bouge toute seule."
+Message:95,message 95,"Pressing the START button\nwill pause the action,\nallowing you to consider your strategy. ","La touche START\nmet l'action en pause,\npour réfléchir à votre stratégie. "
+Message:96,message 96,"In cases like this, where a long-jump\nis required, characters will have to dash\nto reach the other side. Walking quickly\nwill be enough here, however.","Dans les cas comme celui-ci, où il faut un\nlong saut, les personnages doivent courir\npour atteindre l'autre côté. Ici, marcher\nvite suffira, cependant."
+Message:97,message 97,"Once you beat all the stages, edit your own\nand trade them with your friends!","Une fois tous les niveaux battus, créez les\nvôtres et échangez-les avec vos amis !"
+Message:98,message 98,Unused,Inutilisé
+Message:99,message 99,Basic Rules,Règles de base
+Message:100,message 100,Basic Character Controls,Déplacements des personnages
+Message:101,message 101,Stage Completion & Game Over,Fin de niveau et Game Over
+Message:102,message 102,Gimmicks,Mécanismes
+Message:103,message 103,Slopes,Pentes
+Message:104,message 104,Apartment,Immeuble
+Message:105,message 105,Railway Bridges,Ponts ferroviaires
+Message:107,message 107,Spinning Corridor,Couloir tournant
+Message:108,message 108,Dual Towers,Tours jumelles
+Message:110,message 110,Starting Points & Goals,Départs et arrivées
+Message:111,message 111,Using Gimmicks,Utiliser les mécanismes
+Message:112,message 112,Camera Controls & Jumping,Caméra et sauts
+Message:113,message 113,Combos,Combos
+Message:114,message 114,Basic Distribution,Répartition de base
+Message:115,message 115,Floating Noodles,Nouilles flottantes
+Message:116,message 116,Confetti,Confettis
+Message:117,message 117,Broken Keyboard,Clavier cassé
+Message:119,message 119,Maze,Labyrinthe
+Message:120,message 120,Worm,Ver de terre
+Message:121,message 121,Trash Chute,Vide-ordures
+Message:122,message 122,Applied Distribution,Répartition avancée
+Message:123,message 123,Siege,Siège
+Message:125,message 125,Jump Platform,Tremplin
+Message:128,message 128,Switchback,Lacets
+Message:129,message 129,Dam,Barrage
+Message:130,message 130,Long and Winding Road,Long et sinueux chemin
+Message:131,message 131,South Pacific,Pacifique Sud
+Message:132,message 132,Seesaw,Balançoire
+Message:133,message 133,Manhole,Bouche d'égout
+Message:134,message 134,Palm,Palmier
+Message:135,message 135,Rainbow,Arc-en-ciel
+Message:136,message 136,Sewer,Égout
+Message:137,message 137,Frying Pan,Poêle à frire
+Message:138,message 138,The Great Wall,La Grande Muraille
+Message:139,message 139,Starbase,Base stellaire
+Message:140,message 140,Sorted Garbage,Tri sélectif
+Message:142,message 142,Mosquito Coil,Serpentin antimoustique
+Message:143,message 143,Resistance,Résistance
+Message:144,message 144,Trash Can,Poubelle
+Message:145,message 145,Block Robot,Robot en blocs
+Message:146,message 146,Ladder Lottery,Loterie des échelles
+Message:147,message 147,Side Shot,Tir latéral
+Message:149,message 149,Tower of Light,Tour de lumière
+Message:150,message 150,Castle Walls,Remparts
+Message:151,message 151,Chicken,Poulet
+Message:152,message 152,Cross,Croix
+Message:153,message 153,Purple is Difficult,"Le violet, c'est dur"
+Message:154,message 154,Intersection,Carrefour
+Message:156,message 156,Jumping,Sauts
+Message:158,message 158,Pinball,Flipper
+Message:159,message 159,Special Flag,Drapeau spécial
+Message:160,message 160,Pyramid,Pyramide
+Message:161,message 161,Basket,Panier
+Message:162,message 162,Stand,Présentoir
+Message:163,message 163,Smart Ball,Smart Ball
+Message:164,message 164,Athletic,Parcours sportif
+Message:165,message 165,Water Staircase,Escalier d'eau
+Message:166,message 166,Hidden Room,Pièce cachée
+Message:167,message 167,Pressure,Pression
+Message:169,message 169,Circuit,Circuit
+Message:170,message 170,Evil Presence,Présence maléfique
+Message:171,message 171,Flash,Éclair
+Message:172,message 172,Festival of the Gods,Fête des dieux
+Message:173,message 173,Relay,Relais
+Message:174,message 174,Emblem,Emblème
+Message:175,message 175,Stone Circle,Cercle de pierres
+Message:176,message 176,Year 2006,Année 2006
+Message:177,message 177,Master Hole,Trou maître
+Message:178,message 178,Impulse Current,Courant d'impulsion
+Message:179,message 179,Edit 1,Édition 1
+Message:180,message 180,Edit 2,Édition 2
+Message:181,message 181,Edit 3,Édition 3
+Message:182,message 182,Edit 4,Édition 4
+Message:183,message 183,Edit 5,Édition 5
+Message:184,message 184,Edit 6,Édition 6
+Message:185,message 185,Edit 7,Édition 7
+Message:186,message 186,Edit 8,Édition 8
+Message:187,message 187,Edit 9,Édition 9
+Message:188,message 188,Edit 10,Édition 10
+Message:192,message 192,Sample 0,Exemple 0
+Message:193,message 193,Sample 1,Exemple 1
+Message:194,message 194,Sample 2,Exemple 2
+Message:195,message 195,Sample 3,Exemple 3
+Message:196,message 196,Sample 4,Exemple 4
+Message:199,message 199,Introducing the\nbasic game rules.,Présentation des\nrègles de base.
+Message:200,message 200,Characters act\naccording to a\nset of rules.,Les personnages agissent\nselon des règles\nprécises.
+Message:201,message 201,This is what the parts\nof the screen mean.,Voici ce que signifient\nles parties de l'écran.
+Message:202,message 202,A gimmick is a\ndevice or trick.,Un mécanisme est un\ndispositif ou une astuce.
+Message:203,message 203,Watch out for slopes!\nYou can't climb them.,Attention aux pentes !\nOn ne peut pas les monter.
+Message:204,message 204,Just lead them\nso that they don't fall.,Guidez-les simplement\npour qu'ils ne tombent pas.
+Message:205,message 205,"Falling is fast, but...","Tomber, c'est rapide, mais..."
+Message:206,message 206,The Zohar?\nDon't be fooled.,Le Zohar ?\nNe vous y fiez pas.
+Message:207,message 207,There's a\nshortcut.,Il y a un\nraccourci.
+Message:208,message 208,It takes time\nfor them to come out.,Ils mettent du temps\nà sortir.
+Message:209,message 209,There are four types\nof gimmicks in all.,Il existe quatre types\nde mécanismes en tout.
+Message:210,message 210,The secret of the start\ncolor becomes clear.,Le secret de la couleur\ndes départs se dévoile.
+Message:211,message 211,You must understand\ngimmicks to proceed.,Il faut comprendre les\nmécanismes pour avancer.
+Message:212,message 212,"Lights, camera, action!","Lumière, caméra, action !"
+Message:213,message 213,A patient explanation of\nthe basics of combos.,Une explication patiente\ndes bases des combos.
+Message:214,message 214,Each to one's own goal.,À chacun son arrivée.
+Message:215,message 215,Catch it as quickly\nas you can.,Attrapez-le aussi vite\nque possible.
+Message:216,message 216,Who heads for\nwhich goal?,Qui va vers\nquelle arrivée ?
+Message:217,message 217,It's still possible\nto play it.,On peut encore\nle jouer.
+Message:218,message 218,Make good use of\ndashing.,Servez-vous bien\nde la course.
+Message:219,message 219,Look over the whole screen.,Regardez tout l'écran.
+Message:220,message 220,Jump once.\nHave you learned\nyour technique?,Sautez une fois.\nAvez-vous appris\nla technique ?
+Message:221,message 221,Sorted garbage.,Tri sélectif.
+Message:222,message 222,You won't have enough\nif you don't use combos.,Vous n'en aurez pas assez\nsans les combos.
+Message:223,message 223,Hit them and knock them down.,Frappez-les et faites-les tomber.
+Message:224,message 224,Look behind you.,Regardez derrière vous.
+Message:225,message 225,Drop them in\nthe secret goal.,Faites-les tomber dans\nl'arrivée secrète.
+Message:226,message 226,The return point is the key.,Le point de retour est la clé.
+Message:227,message 227,You mustn't\nthrow them all away.,Il ne faut pas\ntous les jeter.
+Message:228,message 228,There's a way to\nnot loop back...,Il y a un moyen de\nne pas faire demi-tour...
+Message:229,message 229,Learn the intersections.,Apprenez les carrefours.
+Message:230,message 230,It's just long.,C'est juste long.
+Message:231,message 231,Like an assembly line.,Comme une chaîne de montage.
+Message:232,message 232,"Up, down, up down!","Haut, bas, haut, bas !"
+Message:233,message 233,An old\nelectronic game.,Un vieux\njeu électronique.
+Message:234,message 234,It's the left hand.,C'est la main gauche.
+Message:235,message 235,Trick question.,Question piège.
+Message:236,message 236,Move the covers.,Bougez les couvercles.
+Message:237,message 237,"If you don't let them fall,\nyou'll get through it eventually.","Si vous ne les laissez pas tomber,\nvous finirez par y arriver."
+Message:238,message 238,Have you learned how fast\nthe characters move?,Connaissez-vous la vitesse\ndes personnages ?
+Message:239,message 239,Move it aside.,Poussez-le sur le côté.
+Message:240,message 240,Divide them between inside and outside.,Séparez-les entre l'intérieur et l'extérieur.
+Message:241,message 241,Controlling the\ncamera is a pain.,"Diriger la caméra,\nquelle plaie."
+Message:242,message 242,Looks like a shortcut hunt.,On dirait une chasse aux raccourcis.
+Message:243,message 243,Jumping is\nfaster.,Sauter est\nplus rapide.
+Message:244,message 244,Just keep on throwing them away.,Continuez simplement à les jeter.
+Message:245,message 245,Don't hit unnecessary\ncharacters.,Ne frappez pas les personnages\ninutiles.
+Message:246,message 246,The wrong route\nleads to a quick death.,Le mauvais chemin\nmène à une mort rapide.
+Message:247,message 247,You'll have to take a shortcut\nand try for combos.,Il faut prendre un raccourci\net tenter des combos.
+Message:248,message 248,Move the goods\nand head for the goal.,Bougez les marchandises\net filez vers l'arrivée.
+Message:249,message 249,It's a bit rough\non the eyes!,C'est un peu dur\npour les yeux !
+Message:250,message 250,No need to\nchange the angle.,Inutile de\nchanger l'angle.
+Message:251,message 251,You'll have to pay attention\nto the entire screen.,Il faut surveiller\ntout l'écran.
+Message:252,message 252,The door closes.,La porte se ferme.
+Message:253,message 253,Did you say they're all difficult?,Vous trouvez qu'ils sont tous durs ?
+Message:254,message 254,Obey traffic lights.,Respectez les feux.
+Message:255,message 255,A standard\nchaotic stage.,Un niveau chaotique\nclassique.
+Message:256,message 256,Timing the jump\nbutton is key.,Le bon moment pour sauter\nest la clé.
+Message:257,message 257,Inspired by\npizza.,Inspiré par\nla pizza.
+Message:258,message 258,Timing is everything.,Tout est question de timing.
+Message:259,message 259,The key is not to\nlet them pass each other.,Le secret : ne pas les\nlaisser se croiser.
+Message:260,message 260,"Check inside, too.",Regardez aussi à l'intérieur.
+Message:261,message 261,Consider the strength.,Pensez à la force.
+Message:262,message 262,It's just a display stand.,Ce n'est qu'un présentoir.
+Message:263,message 263,There're no nails.,Il n'y a pas de clous.
+Message:264,message 264,Is there a shortcut?\nMaybe not.,Un raccourci ?\nPeut-être pas.
+Message:265,message 265,Water doesn't\nflow backwards.,L'eau ne remonte\npas son cours.
+Message:266,message 266,You just can't see it.,Vous ne le voyez simplement pas.
+Message:267,message 267,"Here, just crush them\nand have fun.","Ici, écrasez-les\net amusez-vous."
+Message:268,message 268,"Precise,\ndiagonal jumps.","Des sauts précis,\nen diagonale."
+Message:269,message 269,Let's begin the\nfinal world!,Commençons le\ndernier monde !
+Message:270,message 270,Challenge the\nevil contraptions.,Défiez les engins\nmaléfiques.
+Message:271,message 271,Objects go through\neach other at the\nspeed of light.,Les objets se traversent\nà la vitesse\nde la lumière.
+Message:272,message 272,Jump to the other side.,Sautez de l'autre côté.
+Message:273,message 273,Consecutive simultaneous button pressing.,Appuis simultanés à la chaîne.
+Message:274,message 274,Press three buttons\nat once!,Appuyez sur trois touches\nà la fois !
+Message:275,message 275,Go between the\nrows of pillars.,Passez entre les\nrangées de piliers.
+Message:276,message 276,"Oh, it's the new year\nalready.","Oh, c'est déjà\nle nouvel an."
+Message:277,message 277,Super difficult.,Super difficile.
+Message:278,message 278,The Final Challenge,Le défi final
+Message:279,message 279,Stage for editing.,Niveau à éditer.
+Message:280,message 280,Stage for editing.,Niveau à éditer.
+Message:281,message 281,Stage for editing.,Niveau à éditer.
+Message:282,message 282,Stage for editing.,Niveau à éditer.
+Message:283,message 283,Stage for editing.,Niveau à éditer.
+Message:284,message 284,Stage for editing.,Niveau à éditer.
+Message:285,message 285,Stage for editing.,Niveau à éditer.
+Message:286,message 286,Stage for editing.,Niveau à éditer.
+Message:287,message 287,Stage for editing.,Niveau à éditer.
+Message:288,message 288,Stage for editing.,Niveau à éditer.
+Message:289,message 289,Character select stage..\nNo fun to be had here.,Niveau de choix des personnages.\nRien d'amusant ici.
+Message:290,message 290,Character select stage..\nNo fun to be had here.,Niveau de choix des personnages.\nRien d'amusant ici.
+Message:291,message 291,Character select stage..\nNo fun to be had here.,Niveau de choix des personnages.\nRien d'amusant ici.
+Message:292,message 292,Background demonstration behind the main title.\nA stage.\nYou can't play it.,Démonstration de fond de l'écran titre.\nUn niveau.\nInjouable.
+Message:293,message 293,Background demonstration behind the main title.\nA stage.\nYou can't play it.,Démonstration de fond de l'écran titre.\nUn niveau.\nInjouable.
+Message:294,message 294,Background demonstration behind the main title.\nA stage.\nYou can't play it.,Démonstration de fond de l'écran titre.\nUn niveau.\nInjouable.
+Message:295,message 295,Background demonstration behind the main title.\nA stage.\nYou can't play it.,Démonstration de fond de l'écran titre.\nUn niveau.\nInjouable.
+Message:296,message 296,Background demonstration behind the main title.\nA stage.\nYou can't play it.,Démonstration de fond de l'écran titre.\nUn niveau.\nInjouable.
+Message:297,message 297,Background demonstration behind the main title.\nA stage.\nYou can't play it.,Démonstration de fond de l'écran titre.\nUn niveau.\nInjouable.
+Message:298,message 298,Initialization stage.\nFor debug use.\nMay crash if you select it.,Niveau d'initialisation.\nPour le débogage.\nPeut planter si vous le choisissez.
+Message:299,message 299,No Hint...,"Non, pas d'indice..."
+Message:300,message 300,No Hint...,"Non, pas d'indice..."
+Message:301,message 301,No Hint...,"Non, pas d'indice..."
+Message:302,message 302,No Hint...,"Non, pas d'indice..."
+Message:303,message 303,No Hint...,"Non, pas d'indice..."
+Message:304,message 304,"Hint: if you go\nforward on two\npaths, you can\ncombo.","Indice : si vous avancez\nsur deux chemins,\nvous pouvez faire\nun combo."
+Message:305,message 305,"Hint: if you move\na gimmick the\nmoment characters\nget on, they'll fall.","Indice : si vous bougez\nun mécanisme dès que\nles personnages montent\ndessus, ils tombent."
+Message:306,message 306,Hint: note the fact\nthat there's two goals.,Indice : remarquez qu'il\ny a deux arrivées.
+Message:307,message 307,No Hint...,"Non, pas d'indice..."
+Message:308,message 308,"Hint: if you just\nwant to beat it,\nignore the\nisolated island.","Indice : si vous voulez\njuste le finir,\nignorez l'île\nisolée."
+Message:309,message 309,No Hint...,"Non, pas d'indice..."
+Message:310,message 310,No Hint...,"Non, pas d'indice..."
+Message:311,message 311,No Hint...,"Non, pas d'indice..."
+Message:312,message 312,No Hint...,"Non, pas d'indice..."
+Message:313,message 313,No Hint...,"Non, pas d'indice..."
+Message:314,message 314,No Hint...,"Non, pas d'indice..."
+Message:315,message 315,No Hint...,"Non, pas d'indice..."
+Message:316,message 316,Hint: combos are\nrequired.,Indice : les combos\nsont indispensables.
+Message:317,message 317,No Hint...,"Non, pas d'indice..."
+Message:318,message 318,No Hint...,"Non, pas d'indice..."
+Message:319,message 319,"Hint: if you simulate\nthe route before you\nbegin, you'll\nunderstand quickly.","Indice : simulez le\nparcours avant de\ncommencer, vous\ncomprendrez vite."
+Message:320,message 320,No Hint...,"Non, pas d'indice..."
+Message:321,message 321,No Hint...,"Non, pas d'indice..."
+Message:322,message 322,No Hint...,"Non, pas d'indice..."
+Message:323,message 323,Hint: move the\ngimmick from the\nside where you\nwant to make\nthem jump.,Indice : bougez le\nmécanisme du côté\noù vous voulez\nles faire\nsauter.
+Message:324,message 324,No Hint...,"Non, pas d'indice..."
+Message:325,message 325,No Hint...,"Non, pas d'indice..."
+Message:326,message 326,Hint: put them on\nthe small platform\nand reverse it.,Indice : posez-les sur\nla petite plateforme\net retournez-la.
+Message:327,message 327,No Hint...,"Non, pas d'indice..."
+Message:328,message 328,No Hint...,"Non, pas d'indice..."
+Message:329,message 329,No Hint...,"Non, pas d'indice..."
+Message:330,message 330,No Hint...,"Non, pas d'indice..."
+Message:331,message 331,Hint: Confirm\nwhere everyone\nis going.,Indice : vérifiez\noù va chacun.
+Message:332,message 332,Hint: coming and\ngoing with an\nindented gimmick.,Indice : aller et venir\navec un mécanisme\nen creux.
+Message:333,message 333,No Hint...,"Non, pas d'indice..."
+Message:334,message 334,"Hint: this time, the\ngimmick is a hole.","Indice : cette fois, le\nmécanisme est un trou."
+Message:335,message 335,"Hint: if they\nget caught in\na gimmick,\nyou can make\nthem fall.","Indice : s'ils se\nfont prendre dans\nun mécanisme,\nvous pouvez les\nfaire tomber."
+Message:336,message 336,Hint: use <×> to pick\nup characters up\nabove with <△>.,"Indice : avec <×>, attrapez\nles personnages\nlancés en l'air par <△>."
+Message:337,message 337,Hint: hit them so\nthey go clockwise.,Indice : frappez-les pour\nqu'ils tournent dans\nle sens horaire.
+Message:338,message 338,Hint: if you can\nfind a good\ncamera angle...,Indice : si vous trouvez\nun bon angle\nde caméra...
+Message:339,message 339,No Hint...,"Non, pas d'indice..."
+Message:340,message 340,No Hint...,"Non, pas d'indice..."
+Message:341,message 341,No Hint...,"Non, pas d'indice..."
+Message:342,message 342,No Hint...,"Non, pas d'indice..."
+Message:343,message 343,No Hint...,"Non, pas d'indice..."
+Message:344,message 344,No Hint...,"Non, pas d'indice..."
+Message:345,message 345,No Hint...,"Non, pas d'indice..."
+Message:346,message 346,No Hint...,"Non, pas d'indice..."
+Message:347,message 347,No Hint...,"Non, pas d'indice..."
+Message:348,message 348,Hint: moving just\none won't work.,Indice : en bouger\nun seul ne suffit pas.
+Message:349,message 349,No Hint...,"Non, pas d'indice..."
+Message:350,message 350,No Hint...,"Non, pas d'indice..."
+Message:351,message 351,No Hint...,"Non, pas d'indice..."
+Message:352,message 352,No Hint...,"Non, pas d'indice..."
+Message:353,message 353,No Hint...,"Non, pas d'indice..."
+Message:354,message 354,No Hint...,"Non, pas d'indice..."
+Message:355,message 355,No Hint...,"Non, pas d'indice..."
+Message:356,message 356,No Hint...,"Non, pas d'indice..."
+Message:357,message 357,No Hint...,"Non, pas d'indice..."
+Message:358,message 358,No Hint...,"Non, pas d'indice..."
+Message:359,message 359,No Hint...,"Non, pas d'indice..."
+Message:360,message 360,No Hint...,"Non, pas d'indice..."
+Message:361,message 361,No Hint...,"Non, pas d'indice..."
+Message:362,message 362,Hint: get them all\nto double back at\nthe same timing.,Indice : faites-les tous\nrepartir en arrière\nau même moment.
+Message:363,message 363,No Hint...,"Non, pas d'indice..."
+Message:364,message 364,No Hint...,"Non, pas d'indice..."
+Message:365,message 365,No Hint...,"Non, pas d'indice..."
+Message:366,message 366,No Hint...,"Non, pas d'indice..."
+Message:367,message 367,No Hint...,"Non, pas d'indice..."
+Message:368,message 368,Hint: where are you\nflying to and from?,Indice : d'où à où\nvolent-ils ?
+Message:369,message 369,No Hint...,"Non, pas d'indice..."
+Message:370,message 370,No Hint...,"Non, pas d'indice..."
+Message:371,message 371,Hint: gimmicks go\nthrough characters\nat their fastest!,Indice : les mécanismes\ntraversent les personnages\nà leur vitesse maximale !
+Message:372,message 372,Hint: diagonal jump!,Indice : saut en diagonale !
+Message:373,message 373,No Hint...,"Non, pas d'indice..."
+Message:374,message 374,Hint: create a\nbarricade!,Indice : faites\nune barricade !
+Message:375,message 375,No Hint...,"Non, pas d'indice..."
+Message:376,message 376,No Hint...,"Non, pas d'indice..."
+Message:377,message 377,No Hint...,"Non, pas d'indice..."
+Message:378,message 378,No Hint...,"Non, pas d'indice..."
+Message:379,message 379,No Hint...,"Non, pas d'indice..."
+Message:380,message 380,No Hint...,"Non, pas d'indice..."
+Message:381,message 381,No Hint...,"Non, pas d'indice..."
+Message:382,message 382,No Hint...,"Non, pas d'indice..."
+Message:383,message 383,No Hint...,"Non, pas d'indice..."
+Message:384,message 384,No Hint...,"Non, pas d'indice..."
+Message:385,message 385,No Hint...,"Non, pas d'indice..."
+Message:386,message 386,No Hint...,"Non, pas d'indice..."
+Message:387,message 387,No Hint...,"Non, pas d'indice..."
+Message:388,message 388,No Hint...,"Non, pas d'indice..."
+Message:389,message 389,No Hint...,"Non, pas d'indice..."
+Message:390,message 390,No Hint...,"Non, pas d'indice..."
+Message:391,message 391,No Hint...,"Non, pas d'indice..."
+Message:392,message 392,No Hint...,"Non, pas d'indice..."
+Message:393,message 393,No Hint...,"Non, pas d'indice..."
+Message:394,message 394,No Hint...,"Non, pas d'indice..."
+Message:395,message 395,No Hint...,"Non, pas d'indice..."
+Message:396,message 396,No Hint...,"Non, pas d'indice..."
+Message:397,message 397,No Hint...,"Non, pas d'indice..."
+Message:398,message 398,No Hint...,"Non, pas d'indice..."
+Message:399,message 399,You can learn the\nbasics here. Play\nthis first.,Vous apprendrez les\nbases ici. Jouez-y\nen premier.
+Message:400,message 400,Now it's becoming\na puzzle game.,Ça devient un\nvrai jeu de réflexion.
+Message:401,message 401,"It's acting like an\naction game, now.\nIf you have trouble,\ndo it with a friend.","Ça devient un\njeu d'action, maintenant.\nSi c'est trop dur,\njouez avec un ami."
+Message:402,message 402,"Your brain should\nbe wilting by now.\nIf you get stuck,\ndo some aerobics\nand rest your head.","Votre cerveau doit\ncommencer à fondre.\nSi vous bloquez,\nfaites de la gym\net reposez-vous."
+Message:403,message 403,Only play games\nfor one hour a day.\nView difficult\nstages by pausing.,Ne jouez qu'une heure\npar jour. Observez les\nniveaux difficiles\nen faisant pause.
+Message:404,message 404,"For advanced players.\nDon't worry. Theoretically,\nit's beatable.","Pour joueurs confirmés.\nPas d'inquiétude. En théorie,\nc'est faisable."
+Message:405,message 405,Hidden world.\nHigh difficulty.,Monde caché.\nTrès difficile.
+Message:406,message 406,"Hidden world.\nMaximum difficulty,","Monde caché.\nDifficulté maximale,"
+Message:407,message 407,You can play\nuser-created\nstages.,Vous pouvez jouer\naux niveaux créés\npar les joueurs.
+Message:408,message 408,This is for titles and\ncharacter selection.\nYou can't beat it.,Pour les titres et le\nchoix des personnages.\nImpossible à finir.
+Message:409,message 409,This is a dummy.,Ceci est un leurre.
+Message:410,message 410,You can't play\nthis world yet.,Vous ne pouvez pas encore\njouer à ce monde.
+Message:411,message 411,You still can't play\nthis world yet.,Vous ne pouvez toujours\npas jouer à ce monde.
+Message:412,message 412,You won't be able\nto play this world\nfor a while.,Vous ne pourrez pas\njouer à ce monde\navant un moment.
+Message:413,message 413,You won't be able\nto play this world\nfor a long while.,Vous ne pourrez pas\njouer à ce monde\navant longtemps.
+Message:414,message 414,You may not ever\nbe able to play\nthis world.,Vous ne pourrez peut-être\njamais jouer\nà ce monde.
+Message:415,message 415,You'll never be able\nto play this world.,Vous ne pourrez jamais\njouer à ce monde.
+Message:416,message 416,You'll never be able\nto play this world.,Vous ne pourrez jamais\njouer à ce monde.
+Message:417,message 417,You'll never be able\nto play this world.\nJust kidding.,Vous ne pourrez jamais\njouer à ce monde.\nJe plaisante.
+Message:418,message 418,You'll never be able\nto play this world.,Vous ne pourrez jamais\njouer à ce monde.
+Message:419,message 419,"<s0>                Game [Part 1 - Rules 1]\n\nCharacters suddenly appear from the starting\npoint. Lead them to the goal and reach the quota\nto beat the stage.\n\nIf you run out of remaining characters and are\nunable to reach the quota, the game will end.\n\nIf characters fall off the stage or get squished\ninside gimmicks, they die. \n\nSquare objects called gimmicks have  <○>, <×>, <△>, or <□>\nwritten on them. Use them to carry, push, flip, and\notherwise guide the characters to the goal. ","<s0>                Jeu [Partie 1 - Règles 1]\n\nDes personnages surgissent soudain du point de\ndépart. Menez-les à l'arrivée et atteignez le quota\npour finir le niveau.\n\nSi vous n'avez plus de personnages et ne pouvez\nplus atteindre le quota, la partie est perdue.\n\nSi les personnages tombent du niveau ou se font\nécraser dans un mécanisme, ils meurent. \n\nDes objets carrés, les mécanismes, portent <○>, <×>, <△> ou <□>.\nServez-vous-en pour transporter, pousser, retourner\net guider les personnages jusqu'à l'arrivée. "
+Message:420,message 420,"<s0>                Game [Part 1 - Rules 2]\n\nIf you don't do anything, characters walk along\nthe path, but they can't go up those sharp\n45-degree slopes.\n\nA mysterious symbol glows over the characters'\nheads and they can only enter goals of this same\ncolor. However, anyone can enter yellow goals. \n\nIf you get characters into goals consecutively, it\nbecomes a combo, and your remaining characters\nwill increase based on the combo count. In this\nway, you can make up for insufficient characters.","<s0>                Jeu [Partie 1 - Règles 2]\n\nSi vous ne faites rien, les personnages suivent\nle chemin, mais ils ne peuvent pas monter\nles pentes raides à 45 degrés.\n\nUn mystérieux symbole brille au-dessus de leur\ntête : ils n'entrent que dans les arrivées de\ncette couleur. Mais tous entrent dans les jaunes. \n\nSi des personnages entrent coup sur coup dans les\narrivées, c'est un combo : vos personnages restants\naugmentent selon le nombre du combo. Vous\npouvez ainsi compenser un manque de personnages."
+Message:421,message 421,<s0>                Game [Part 2 - Basic Controls]\n\n<○><×><△><□> -- Gimmick controls\nMaintained for as long as you hold the button.\nThey go back when you release the button.\n\n<L1><L2> -- Fast walking (press together to dash).\n<R1><R2> -- Cancel indicator.\nRight analog stick -- Camera angle control\nR3 button -- Hold it down and push up or down\n                       on the right analog stick to zoom.\nLeft analog stick -- Camera position control\nL3 button -- Camera position reset\nSTART button -- View (check) mode\nSELECT button -- Game menu,<s0>                Jeu [Partie 2 - Commandes de base]\n\n<○><×><△><□> -- Commande des mécanismes\nTenue tant que vous maintenez la touche.\nIls reviennent quand vous la relâchez.\n\n<L1><L2> -- Marche rapide (ensemble : course).\n<R1><R2> -- Annuler l'indicateur.\nStick analogique droit -- Angle de la caméra\nTouche R3 -- La maintenir et pousser le stick\n                       droit vers le haut ou le bas pour zoomer.\nStick analogique gauche -- Position de la caméra\nTouche L3 -- Réinitialiser la caméra\nTouche START -- Mode observation\nTouche SELECT -- Menu du jeu
+Message:422,message 422,"<s0>                Game [Part 3 - Recommended Holding Style]\n\nThis game makes use of all four buttons, <○>, <×>, <△>,\nand <□>. If you grip the controller with both hands like\nnormal, there may be parts of some stages where\npressing buttons simultaneously will be difficult.\n\nSo! What we recommend is, grip the controller with\nyour left hand normally, but instead of gripping the\ncontroller with your right hand, hold it ready above\nthe buttons.","<s0>                Jeu [Partie 3 - Tenue conseillée]\n\nCe jeu utilise les quatre touches <○>, <×>, <△>\net <□>. Si vous tenez la manette à deux mains\ncomme d'habitude, certains passages exigeant des\nappuis simultanés risquent d'être difficiles.\n\nAlors ! Nous vous conseillons de tenir la manette\nnormalement de la main gauche, mais au lieu de\nla tenir de la main droite, de garder celle-ci\nprête au-dessus des touches."
+Message:423,message 423,<s0>Quota -- Get at least this\nmany out.,<s0>Quota -- En faire sortir\nau moins autant.
+Message:424,message 424,<s0>Remainder -- How many\ncharacters are left.,<s0>Restants -- Nombre de\npersonnages restants.
+Message:425,message 425,<s0>Escaped -- How many\ncharacters have\nalready escaped..,<s0>Sauvés -- Nombre de\npersonnages déjà\nsortis.
+Message:426,message 426,<s0>Time -- Play time for time\nattack.,<s0>Temps -- Temps de jeu pour\nle contre-la-montre.
+Message:427,message 427,<s0>Tips Window -- Shows various hints.\nYou can turn it off if it's annoying.,<s0>Fenêtre d'astuces -- Divers conseils.\nVous pouvez la masquer si elle gêne.
+Message:428,message 428,"<s0>                Edit [Prologue - Basics]\n\nEdit Mode allows you to create stages.\n\nStages are built by placing parts called chips.\nThere are a variety of different chips, such as\nblocks and start points. You can get a feel for\nthem in the tutorial. \n\nThe basic controls consist merely of moving\nthe cursor up, down, left, right, forward, or\nbackward and pressing <○> to place a chip. \n\nIf you place one by mistake, you can erase\nit with <×>.","<s0>                Édition [Prologue - Les bases]\n\nLe mode Édition permet de créer des niveaux.\n\nLes niveaux se construisent en plaçant des pièces,\nles puces. Il en existe toutes sortes, comme\nles blocs et les points de départ. Le tutoriel\nvous permettra de vous familiariser avec elles. \n\nLes commandes de base consistent à déplacer le\ncurseur en haut, en bas, à gauche, à droite, en\navant ou en arrière, et à appuyer sur <○> pour\nplacer une puce. \n\nSi vous en placez une par erreur, <×> l'efface."
+Message:429,message 429,"<s0>                Edit [Chapter 1 - Applied Techniques]\n\nTo select the type of chip, you move through\nthe chips in order using <R1> and <R2>.\nHowever, you can also place the cursor over a\npre-existing chip and press <△>.\n\nIf you move the cursor over an already-placed\ngimmick and hold <□>, you can move it to a new\ndestination with the directional buttons.","<s0>                Édition [Chapitre 1 - Techniques]\n\nPour choisir le type de puce, faites défiler\nles puces dans l'ordre avec <R1> et <R2>.\nVous pouvez aussi placer le curseur sur une\npuce déjà posée et appuyer sur <△>.\n\nSi vous placez le curseur sur un mécanisme déjà\nposé et maintenez <□>, les touches directionnelles\nlui donnent une nouvelle destination."
+Message:430,message 430,"<s0>                Edit [Chapter 2 - Refinement]\n\nPressing the SELECT button will bring up the\nEdit menu, where you can reset the map, slide\nthe map around, and erase characters on the spot. \n\nAlso, don't forget that you can move the camera\nwith the analog sticks.\n\nIf you hold R3, you can zoom by pushing up or down\non the right analog stick. Use it when you want to\ncheck on a part in detail or to look over the entire\nmap. \n\nOnce the map is complete, don't forget to save it.","<s0>                Édition [Chapitre 2 - Finitions]\n\nLa touche SELECT ouvre le menu Édition, qui\npermet d'effacer la carte, de la décaler et\nd'éliminer les personnages présents. \n\nN'oubliez pas non plus que les sticks analogiques\ndéplacent la caméra.\n\nEn maintenant R3, poussez le stick droit vers le\nhaut ou le bas pour zoomer. Pratique pour examiner\nune partie en détail ou voir toute la carte. \n\nUne fois la carte terminée, pensez à la sauvegarder."
+Message:431,message 431,"<s0>                Edit [Chapter 3 - Limitations]\n\nThe field is built from 7 layers of size 17x17.\nYou can save up to 10 edited stages.\nThe combined total of square blocks, slope blocks\nand goals can't exceed 150.\nYou can place up to 20 goals.\nYou can place up to 4 starting points.\nYou can set up to 10 gimmicks.\nYou can set the initial character stock from 1 to 99.\nYou can set the quota from 1 to 99.","<s0>                Édition [Chapitre 3 - Limites]\n\nLe terrain compte 7 couches de 17x17.\nVous pouvez sauvegarder jusqu'à 10 niveaux.\nLe total des blocs carrés, blocs en pente\net arrivées ne peut dépasser 150.\nVous pouvez placer jusqu'à 20 arrivées.\nVous pouvez placer jusqu'à 4 points de départ.\nVous pouvez installer jusqu'à 10 mécanismes.\nLa réserve de départ va de 1 à 99 personnages.\nLe quota va de 1 à 99."
+Message:432,message 432,"<s0>                Edit [Final Chapter - Controls]\nDirectional buttons -- Move the cursor\n<L1><L2> -- Move the cursor up and down\n<R1><R2> -- Select chip\n<○> -- Place chip\n<×> -- Erase chip\n<△> -- Pen (select the chip from that spot)\n<□> -- Choose gimmick destination\n     (Move the cursor onto the gimmick, then press\n      and hold <□> while moving.)\nR3 button + <L1><L2> -- Increase/Decrease initial\n                                  character value (1-99)\nR3 button + <R1><R2> -- Change quota (1-99)\n*You will be informed on-the-fly about editing\n  restrictions so you won't ruin things.","<s0>                Édition [Chapitre final - Commandes]\nTouches directionnelles -- Déplacer le curseur\n<L1><L2> -- Monter et descendre le curseur\n<R1><R2> -- Choisir la puce\n<○> -- Placer la puce\n<×> -- Effacer la puce\n<△> -- Pipette (reprend la puce de cet endroit)\n<□> -- Destination du mécanisme\n     (Placez le curseur sur le mécanisme, puis\n      maintenez <□> en le déplaçant.)\nR3 + <L1><L2> -- Augmenter/diminuer la réserve\n                                  de départ (1-99)\nR3 + <R1><R2> -- Changer le quota (1-99)\n*Les limites d'édition vous sont signalées\n  au fur et à mesure, pour ne rien gâcher."
+Message:433,message 433,"<s0>Ch = number of CHARACTERS remaining\nGQ = remaining characters to fulfill GOAL QUOTA\nBLs=remaining BLOCKS placeable\nGLs = remaining GOALS placeable\nSTs = remaining STARTING POINTS placeable\nGMs = remaining GIMMICKS placeable\n\nX,Y,Z-coordinates are in the top-left. (xx,yy,zz)\nChip Description located in the top-middle.\nStage Name located in the lower-right.","<s0>Ch = nombre de personnages (CHARACTERS) restants\nGQ = personnages restants pour le quota (GOAL QUOTA)\nBLs = BLOCS encore plaçables\nGLs = ARRIVÉES (GOALS) encore plaçables\nSTs = POINTS DE DÉPART (STARTS) encore plaçables\nGMs = MÉCANISMES (GIMMICKS) encore plaçables\n\nCoordonnées X, Y, Z en haut à gauche. (xx,yy,zz)\nDescription de la puce en haut au centre.\nNom du niveau en bas à droite."
+Message:434,message 434,"<s0>Cursor coordinates\nFrom the left: X, Y, and Z.","<s0>Coordonnées du curseur\nDe gauche à droite : X, Y et Z."
+Message:435,message 435,<s0>Initial character count.,<s0>Réserve de départ.
+Message:436,message 436,<s0>Quota -- The minimum number of characters to get to safety.,<s0>Quota -- Nombre minimum de personnages à sauver.
+Message:437,message 437,"<s0>Remaining block placement count.\nNormal blocks, slopes, goals.","<s0>Blocs encore plaçables.\nBlocs normaux, pentes, arrivées."
+Message:438,message 438,<s0>Remaining starting point placement count.,<s0>Points de départ encore plaçables.
+Message:439,message 439,<s0>Remaining goal placement count.,<s0>Arrivées encore plaçables.
+Message:440,message 440,<s0>Remaining gimmick placement count.,<s0>Mécanismes encore plaçables.
+Message:441,message 441,<s0>Chip description -- About the\nselected chip.,<s0>Description -- La puce\nchoisie.
+Message:442,message 442,<s0>Stage Name,<s0>Nom du niveau
+Message:443,message 443,Welcome to the world of HaKox!,Bienvenue dans le monde de HaKox !
+Message:444,message 444,Hold R3 and use the right analog stick to zoom.,Maintenez R3 et le stick droit pour zoomer.
+Message:445,message 445,Press the START Button to initiate View Mode.,Touche START : mode observation.
+Message:446,message 446, Combo Goal!, Combo !
+Message:447,message 447,Welcome to the world of HaKox!,Bienvenue dans le monde de HaKox !
+Message:448,message 448,"Welcome, HaKox Master.","Bienvenue, Maître HaKox."
+Message:449,message 449,You've already completed all stages.,Vous avez déjà fini tous les niveaux.
+Message:450,message 450,"Currently, only world one is unlocked.","Pour l'instant, seul le monde un est débloqué."
+Message:451,message 451,"To play more, proceed further in the main game.","Pour jouer davantage, avancez dans le jeu principal."
+Message:452,message 452,You've unlocked up to world two.,Mondes débloqués jusqu'au deuxième.
+Message:453,message 453,You've unlocked up to world three.,Mondes débloqués jusqu'au troisième.
+Message:454,message 454,You've unlocked up to world four.,Mondes débloqués jusqu'au quatrième.
+Message:455,message 455,You've unlocked up to world five.,Mondes débloqués jusqu'au cinquième.
+Message:456,message 456,You've unlocked every world.,Tous les mondes sont débloqués.
+Message:457,message 457,"Shion, Jr., MOMO, Ziggy, Jin, and chaos!","Shion, Jr., MOMO, Ziggy, Jin et chaos !"
+Message:458,message 458,"KOS-MOS, Allen, Matthews, Tony, and Hammer!","KOS-MOS, Allen, Matthews, Tony et Hammer !"
+Message:459,message 459,"The Professor, Assistant Scott, and Miyuki!","Le Professeur, son assistant Scott et Miyuki !"
+Message:460,message 460,"KOS-MOS 2, Albedo, and 100-Series!","KOS-MOS 2, Albedo et la Série 100 !"
+Message:461,message 461,"Gaignun, Canaan, Mary, and Shelley!","Gaignun, Canaan, Mary et Shelley !"
+Message:462,message 462,HaKox is a real-time puzzle game.,HaKox est un jeu de réflexion en temps réel.
+Message:463,message 463,The rules are simple:,Les règles sont simples :
+Message:464,message 464,Guide the characters to the goals.,menez les personnages à l'arrivée.
+Message:465,message 465,You can play cooperatively with another player.,Vous pouvez jouer à deux en coopération.
+Message:466,message 466,If you forget how to play...,Si vous oubliez comment jouer...
+Message:467,message 467,"...bring up ""Help"" from the menu.","...ouvrez l'""Aide"" du menu."
+Message:468,message 468,Press the SELECT button while the game is paused...,Appuyez sur SELECT pendant la pause...
+Message:469,message 469,...to view various hints.,...pour voir diverses astuces.
+Message:470,message 470,Create and play your own stages!,Créez vos propres niveaux et jouez-y !
+Message:471,message 471,Press the START button to start the game.,Appuyez sur START pour commencer.
+Message:472,message 472,Press the SELECT button to show hints.,Appuyez sur SELECT pour les astuces.
+Message:473,message 473,Tip: Gimmicks can hold multiple characters!,Astuce : un mécanisme peut porter plusieurs personnages !
+Message:474,message 474,Tip: Quick consecutive goals form combos!,Astuce : des arrivées rapprochées forment des combos !
+Message:475,message 475,Tip: Some stages you need to combo to clear.,Astuce : certains niveaux exigent des combos.
+Message:476,message 476,Tip: Look around the map!,Astuce : observez bien la carte !
+Message:477,message 477,Tip: Jump distance depends on gimick acceleration!,Astuce : la longueur du saut dépend du mécanisme !
+Message:478,message 478,Tip: Unlock all of the hidden characters!,Astuce : débloquez tous les personnages cachés !
+Message:479,message 479,Tip: Try to beat your time for an extra challenge.,Astuce : battez votre temps pour plus de défi.
+Message:480,message 480,Tip: Enjoy life!,Astuce : profitez de la vie !
+Message:481,message 481,"Tip: Brush and floss daily, at least!",Astuce : brossez-vous les dents tous les jours !
+Message:482,message 482,Tip: Create music with the gimmicks!,Astuce : faites de la musique avec les mécanismes !
+Message:483,message 483,Tip: Move a gimmick while the character dashes.,Astuce : bougez un mécanisme pendant une course.
+Message:484,message 484,Tip: Exercise your body and mind every day.,Astuce : exercez votre corps et votre esprit.
+Message:485,message 485,Tip: Press the L3 button to reset the camera position!,Astuce : L3 remet la caméra en place !
+Message:486,message 486,Tip: Zoom in and out with the R3 button depresed!,Astuce : zoomez en maintenant R3 !
+Message:487,message 487,Tip: Be ready to press any button at any time.,Astuce : soyez prêt à appuyer à tout moment.
+Message:488,message 488,Tip: Make sure you can see everything.,Astuce : assurez-vous de tout voir.
+Message:489,message 489,"Tip: If you get stuck, select Restart from the menu!",Astuce : bloqué ? Choisissez Recommencer !
+Message:490,message 490,Tip: Make characters fall down to shortcuts!,Astuce : faites tomber les personnages vers des raccourcis !
+Message:491,message 491,Tip: Prizes are awarded every time you beat a world!,Astuce : chaque monde fini rapporte un prix !
+Message:492,message 492,Tip: Characters go to the center of moving gimmicks.,Astuce : les personnages vont au centre des mécanismes.
+Message:493,message 493,Tip: Characters turn right at T-intersections!,Astuce : à droite aux intersections en T !
+Message:494,message 494,Tip: Characters U-turn at dead ends!,Astuce : demi-tour dans les impasses !
+Message:495,message 495,Tip: Characters can appear without delay,Astuce : on peut faire apparaître les personnages sans attendre
+Message:496,message 496,Tip: You are what you repeatedly do.,Astuce : on devient ce que l'on fait chaque jour.
+Message:497,message 497,Tip: You can only go down inclines!,Astuce : les pentes ne se descendent que !
+Message:498,message 498,Tip: Have you tried a 4-character combo?,Astuce : avez-vous tenté un combo de 4 ?
+Message:499,message 499,Tip: Continue scoring after clearing the level!,Astuce : continuez à marquer après le niveau !
+Message:500,message 500,Tip: Gaze at the stars when your eyes get tired!,Astuce : yeux fatigués ? Regardez les étoiles !
+Message:501,message 501,Tip: A witty saying proves nothing.,Astuce : un bon mot ne prouve rien.
+Message:502,message 502,Welcome to Edit Mode!,Bienvenue dans le mode Édition !
+Message:503,message 503,Goal quota increased.,Quota augmenté.
+Message:504,message 504,Goal quota decreased.,Quota diminué.
+Message:505,message 505,Initial character count increased.,Réserve de départ augmentée.
+Message:506,message 506,Initial character count decreased.,Réserve de départ diminuée.
+Message:507,message 507,Moved the world back.,Monde précédent.
+Message:508,message 508,Moved the world forward.,Monde suivant.
+Message:509,message 509,Increased the difficulty rating.,Difficulté augmentée.
+Message:510,message 510,Decreased the difficulty rating.,Difficulté diminuée.
+Message:511,message 511,Choose the gimmick's movement destination.,Choisissez la destination du mécanisme.
+Message:512,message 512,<s0>Space: empty space,<s0>Espace : case vide
+Message:513,message 513,<s0>Square block: characters can walk on,<s0>Bloc carré : les personnages marchent dessus
+Message:514,message 514,<s0>Triangle block ↑: downhill only,<s0>Bloc triangle ↑ : descente seulement
+Message:515,message 515,<s0>Triangle block →: downhill only,<s0>Bloc triangle → : descente seulement
+Message:516,message 516,<s0>Triangle block ↓: downhill only,<s0>Bloc triangle ↓ : descente seulement
+Message:517,message 517,<s0>Triangle block ←: downhill only,<s0>Bloc triangle ← : descente seulement
+Message:518,message 518,<s0>Gimmick (○) : a gimmick that moves with <○>,<s0>Mécanisme (○) : bouge avec <○>
+Message:519,message 519,<s0>Gimmick (×): a gimmick that moves with <×>,<s0>Mécanisme (×) : bouge avec <×>
+Message:520,message 520,<s0>Gimmick (△): a gimmick that moves with <△>,<s0>Mécanisme (△) : bouge avec <△>
+Message:521,message 521,<s0>Gimmick (□): a gimmick that moves with <□>,<s0>Mécanisme (□) : bouge avec <□>
+Message:522,message 522,<s0>Gimmick (○) movement destination: : <○> Gimmick movement destination,<s0>Destination du mécanisme (○) : où va le mécanisme <○>
+Message:523,message 523,<s0>Gimmick (×) movement destination: : <×> Gimmick movement destination,<s0>Destination du mécanisme (×) : où va le mécanisme <×>
+Message:524,message 524,<s0>Gimmick (△) movement destination: : <△> Gimmick movement destination,<s0>Destination du mécanisme (△) : où va le mécanisme <△>
+Message:525,message 525,<s0>Gimmick (□) movement destination: : <□> Gimmick movement destination,<s0>Destination du mécanisme (□) : où va le mécanisme <□>
+Message:526,message 526,<s0>Start (red): red character start point,<s0>Départ (rouge) : départ des personnages rouges
+Message:527,message 527,<s0>Start (blue): blue character start point,<s0>Départ (bleu) : départ des personnages bleus
+Message:528,message 528,<s0>Start (green): green character start point,<s0>Départ (vert) : départ des personnages verts
+Message:529,message 529,<s0>Start (purple): purple character start point,<s0>Départ (violet) : départ des personnages violets
+Message:530,message 530,<s0>Start (yellow): all characters starting point,<s0>Départ (jaune) : départ de tous les personnages
+Message:531,message 531,<s0>Goal (red): red character goal,<s0>Arrivée (rouge) : arrivée des personnages rouges
+Message:532,message 532,<s0>Goal (blue): blue character goal,<s0>Arrivée (bleu) : arrivée des personnages bleus
+Message:533,message 533,<s0>Goal (green): green character goal,<s0>Arrivée (vert) : arrivée des personnages verts
+Message:534,message 534,<s0>Goal (purple): purple character goal,<s0>Arrivée (violet) : arrivée des personnages violets
+Message:535,message 535,<s0>Goal (yellow): all characters goal,<s0>Arrivée (jaune) : arrivée de tous les personnages
+Message:536,message 536,<s0>Gimmick route: the path the gimmick takes,<s0>Trajet du mécanisme : le chemin qu'il parcourt
+Message:537,message 537,Problem: there are no starting points.,Problème : il n'y a aucun point de départ.
+Message:538,message 538,"So, we've moved to Edit Mode. Fix it up.",Retour au mode Édition. Corrigez ça.
+Message:539,message 539,Starts must have 2 blocks of space above them!,Il faut 2 blocs libres au-dessus d'un départ !
+Message:540,message 540,Goals must have 2 blocks of space above them!,Il faut 2 blocs libres au-dessus d'une arrivée !
+Message:541,message 541,Slopes cannot be blocked with physical objects!,Une pente ne peut pas être bloquée par un objet !
+Message:542,message 542,You can't place a slope when something's in the way!,Impossible de placer une pente : quelque chose gêne !
+Message:543,message 543,Total number of blocks and goals can't exceed 150!,Blocs et arrivées ne peuvent dépasser 150 en tout !
+Message:544,message 544,You can only have four starting points!,Quatre points de départ au maximum !
+Message:545,message 545,You can only have 20 goals!,20 arrivées au maximum !
+Message:546,message 546,You can only place 10 gimmicks!,10 mécanismes au maximum !
+Message:547,message 547,You can't place it closer to the edge than that!,Impossible de le placer plus près du bord !
+Message:548,message 548,You can't move it closer to the edge than that!,Impossible de le déplacer plus près du bord !
+Message:549,message 549,You can't move a gimmick more than five spots!,Un mécanisme ne peut pas bouger de plus de cinq cases !
+Message:550,message 550,There's a block in the path of the gimmick!,Un bloc est sur le trajet du mécanisme !
+Message:551,message 551,A gimmick's path can't cross above the starting point!,Le trajet d'un mécanisme ne peut pas passer au-dessus d'un départ !
+Message:552,message 552,A gimmick can't go above the goal!,Un mécanisme ne peut pas passer au-dessus d'une arrivée !
+Message:553,message 553,A gimmick can't turn midway through!,Un mécanisme ne peut pas tourner en chemin !
+Message:554,message 554,The quota can't go higher than 99!,Le quota ne peut pas dépasser 99 !
+Message:555,message 555,The quota can't go lower than 1!,Le quota ne peut pas descendre sous 1 !
+Message:556,message 556,The initial character count can't go higher than 99!,La réserve de départ ne peut pas dépasser 99 !
+Message:557,message 557,The initial character count can't go lower than 1!,La réserve de départ ne peut pas descendre sous 1 !
+Message:558,message 558,"If you shift more than this, you'll go off the map!",Décaler davantage ferait sortir de la carte !
+Message:559,message 559,"But, oh, well...",Mais bon...
+Message:560,message 560,Chip can't be placed on a gimmick route!,Impossible de placer une puce sur le trajet d'un mécanisme !
+Message:561,message 561,You can't suck up a gimmick route!,Impossible d'aspirer le trajet d'un mécanisme !
+Message:562,message 562,You can't delete a gimmick route!,Impossible d'effacer le trajet d'un mécanisme !
+Message:566,message 566,Unlock all stages and make them playable.,Débloquer tous les niveaux et les rendre jouables.
+Message:567,message 567,Remove edit placement limits.,Supprimer les limites d'édition.
+Message:568,message 568,Place edit placement limits.,Rétablir les limites d'édition.
+Message:569,message 569,Hidden world unlocked!,Monde caché débloqué !
+Message:570,message 570,Didn't make it...,Raté...
+Message:571,message 571,Not even one was enough...,Pas même un seul de sauvé...
+Message:572,message 572,Remaining characters needed to clear level:,Personnages encore nécessaires pour finir le niveau :
+Message:574,message 574,You broke 100 quota! You've just begun.,Quota de 100 dépassé ! Ce n'est qu'un début.
+Message:575,message 575,You broke 200 quota! Is that all you've got?!,Quota de 200 dépassé ! C'est tout ce que vous savez faire ?!
+Message:576,message 576,You broke 300 quota! Keep going!,Quota de 300 dépassé ! Continuez !
+Message:577,message 577,You broke 400 quota! There you go!,Quota de 400 dépassé ! Voilà !
+Message:578,message 578,"You broke 500 quota! Don't get bored, now!",Quota de 500 dépassé ! Ne vous lassez pas !
+Message:579,message 579,You broke 600 quota! Is that as far as you go?!,Quota de 600 dépassé ! Vous vous arrêtez là ?!
+Message:580,message 580,You broke 700 quota! Keep it up!,Quota de 700 dépassé ! Continuez comme ça !
+Message:581,message 581,You broke 800 quota! A stunning record.,Quota de 800 dépassé ! Un record stupéfiant.
+Message:582,message 582,You broke 900 quota! Give it all you've got!,Quota de 900 dépassé ! Donnez tout !
+Message:583,message 583,You broke 1000 quota! Incredible...,Quota de 1000 dépassé ! Incroyable...
+Message:584,message 584,You broke 3000 quota! Memorable!,Quota de 3000 dépassé ! Mémorable !
+Message:585,message 585,You broke 5000 quota! Infamous!,Quota de 5000 dépassé ! Légendaire !
+Message:586,message 586,You broke 9999 quota! You've gone as far as you can go.,Quota de 9999 dépassé ! Vous êtes allé au bout.
+Message:588,message 588,Sorry!\nThe password function was abolished.,Désolé !\nLa fonction de mot de passe a été supprimée.
+Message:601,message 601,---- Main Menu ----,---- Menu principal ----
+Message:602,message 602,       Challenge       ,          Défi         
+Message:603,message 603,  Character Select  ,    Personnages     
+Message:604,message 604,         Edit         ,       Édition        
+Message:605,message 605,       Settings       ,       Réglages       
+Message:606,message 606,         Help         ,         Aide         
+Message:607,message 607,     Exit to Title     ,    Retour au titre    
+Message:608,message 608,Return to Main Game,Retour au jeu principal
+Message:609,message 609,Challenge a sequence of\nstages in order. The main\ncontent of this game.,Enchaînez les niveaux\ndans l'ordre. Le cœur\nde ce jeu.
+Message:610,message 610,"You can choose the\ncharacters who will\nappear. As you proceed\nthrough the main game,\nmore will join!","Choisissez les\npersonnages qui\napparaissent. En avançant\ndans le jeu principal,\nd'autres vous rejoindront !"
+Message:611,message 611,You can create stages.\nYou can save up to\n10 stages.,Créez des niveaux.\nVous pouvez en\nsauvegarder 10.
+Message:612,message 612,Adjust game settings.\nYou can also adjust\nPlayer 2's settings.,Réglez le jeu.\nVous pouvez aussi régler\ncelui du joueur 2.
+Message:613,message 613,Display the help menu\nfor HaKox.,Affiche l'aide\nde HaKox.
+Message:614,message 614,Return to the\nHaKox title screen.,Retour à l'écran\ntitre de HaKox.
+Message:615,message 615,"Exit HaKox and return to\nthe main game. By the way,\nmini-game settings are\nsaved together with the\nmain game save, so be\nsure to save when you get\na new record.","Quitte HaKox et revient\nau jeu principal. Au fait,\nles réglages du mini-jeu\nsont enregistrés avec la\nsauvegarde du jeu, alors\npensez à sauvegarder après\nun nouveau record."
+Message:616,message 616,---- Character Selection ----,---- Choix des personnages ----
+Message:617,message 617,   Fire Red   ,  Rouge feu   
+Message:618,message 618,  Deep Blue  , Bleu profond
+Message:619,message 619, Leaf Green ,Vert feuille
+Message:620,message 620,Potato Purple,Violet patate
+Message:621,message 621,Up/down directional buttons -- Select color\nLeft/right directional buttons -- Select character,Haut/bas -- Choisir la couleur\nGauche/droite -- Choisir le personnage
+Message:622,message 622,---- World Selection ----,---- Choix du monde ----
+Message:623,message 623,---- Stage Selection ----,---- Choix du niveau ----
+Message:624,message 624,---- Help Manual ----,---- Manuel d'aide ----
+Message:625,message 625,Game [Part 1 - Rules 1],Jeu [Partie 1 - Règles 1]
+Message:626,message 626,Game [Part 1 - Rules 2],Jeu [Partie 1 - Règles 2]
+Message:627,message 627,Game [Part 2 - Basic Controls],Jeu [Partie 2 - Commandes de base]
+Message:628,message 628,Game [Part 3 - Recommended Holding Style],Jeu [Partie 3 - Tenue conseillée]
+Message:629,message 629,Edit [Prologue - The Basics],Édition [Prologue - Les bases]
+Message:630,message 630,Edit [Chapter 1 - Applied Techniques],Édition [Chapitre 1 - Techniques]
+Message:631,message 631,Edit [Chapter 2 - Refinement],Édition [Chapitre 2 - Finitions]
+Message:632,message 632,Edit [Chapter 3 - Limitations],Édition [Chapitre 3 - Limites]
+Message:633,message 633,Edit [Final Chapter - Controls],Édition [Chapitre final - Commandes]
+Message:634,message 634,Explains the basic\nrules of HaKox.,Explique les règles\nde base de HaKox.
+Message:635,message 635,Explains the basic\ncharacter controls.,Explique les déplacements\ndes personnages.
+Message:636,message 636,Displays a control\noverview.,Résumé des\ncommandes.
+Message:637,message 637,How to hold the\ncontroller for\nease of use.,Comment tenir la\nmanette pour plus\nde confort.
+Message:638,message 638,Explaining editing\nconcepts.,Les principes\nde l'édition.
+Message:639,message 639,Some extra\ninformation.,Quelques informations\nsupplémentaires.
+Message:640,message 640,About the edit menu\nin Edit Mode.,Le menu Édition\ndu mode Édition.
+Message:641,message 641,Overview of stage\nconstruction limitations.,Les limites de\nconstruction des niveaux.
+Message:642,message 642,Displays Edit\ncontrols.,Affiche les commandes\nd'édition.
+Message:643,message 643,---- Stage Clear!! ----,---- Niveau terminé !! ----
+Message:644,message 644,Next Stage,Niveau suivant
+Message:645,message 645,Stage Select,Choix du niveau
+Message:646,message 646,Return to Title,Retour au titre
+Message:647,message 647,To go on to the next stage.,Passer au niveau suivant.
+Message:648,message 648,Prefer a different stage.,Choisir un autre niveau.
+Message:649,message 649,Go back to the title.,Revenir au titre.
+Message:650,message 650,Completed Level,Niveau terminé
+Message:651,message 651,Congratulations!,Félicitations !
+Message:652,message 652,Rank in!,Classé !
+Message:653,message 653,---- GAME OVER ----,---- GAME OVER ----
+Message:654,message 654,Retry,Réessayer
+Message:655,message 655,Stage Select,Choix du niveau
+Message:656,message 656,Return to Title,Retour au titre
+Message:657,message 657,Hint,Indice
+Message:658,message 658,Try just once more?,On réessaie une fois ?
+Message:659,message 659,Let's go with a\ndifferent stage.,Passons à un\nautre niveau.
+Message:660,message 660,To the title screen.,Vers l'écran titre.
+Message:661,message 661,---- PAUSE ----,---- PAUSE ----
+Message:662,message 662,    Continue    ,   Continuer    
+Message:663,message 663,     Retry     ,   Réessayer   
+Message:664,message 664, Stage Select ,Choix du niveau
+Message:665,message 665,    Settings    ,    Réglages    
+Message:666,message 666,      Help      ,      Aide      
+Message:667,message 667,Return to Title,Retour au titre
+Message:668,message 668,   Edit Mode   ,  Mode Édition 
+Message:669,message 669,"Yeah, I'll keep going.","Oui, je continue."
+Message:670,message 670,I want to start the stage over.,Je veux recommencer le niveau.
+Message:671,message 671,I give up!\nI'm going back to the stage select screen.,J'abandonne !\nRetour au choix du niveau.
+Message:672,message 672,Change settings.,Changer les réglages.
+Message:673,message 673,A brief explanation\nof how to play.,Une brève explication\ndu jeu.
+Message:674,message 674,I want to return to the title screen.,Je veux revenir à l'écran titre.
+Message:675,message 675,"I'm going to make my own, now.","Je vais créer les miens, maintenant."
+Message:676,message 676,---- PAUSE ----,---- PAUSE ----
+Message:677,message 677,      Continue      ,     Continuer      
+Message:678,message 678,       Retry       ,     Réessayer     
+Message:679,message 679,      Settings      ,      Réglages      
+Message:680,message 680,        Help        ,        Aide        
+Message:681,message 681,Return to edit mode,Retour au mode Édition
+Message:682,message 682,"Yeah, I'll keep going.","Oui, je continue."
+Message:683,message 683,I want to start the stage over.,Je veux recommencer le niveau.
+Message:684,message 684,Change settings.,Changer les réglages.
+Message:685,message 685,A brief explanation\nof how to play.,Une brève explication\ndu jeu.
+Message:686,message 686,Returns to Edit Mode.,Retour au mode Édition.
+Message:687,message 687,---- Settings ----,---- Réglages ----
+Message:688,message 688,Confirm your\nselections using\nthe execute button.\n<△> restores the\ndefault settings.,Confirmez vos\nchoix avec la\ntouche de validation.\n<△> rétablit les\nréglages par défaut.
+Message:689,message 689,Reverse camera (horizontal),Caméra inversée (horizontale)
+Message:690,message 690,Reverse camera (vertical),Caméra inversée (verticale)
+Message:691,message 691,Camera movement speed,Vitesse de la caméra
+Message:692,message 692,Confirmation button,Touche de validation
+Message:693,message 693,Directional button use,Touches directionnelles
+Message:694,message 694,Tips window,Fenêtre d'astuces
+Message:695,message 695,Player in charge of <○>.,Joueur chargé de <○>.
+Message:696,message 696,Player in charge of <×>.,Joueur chargé de <×>.
+Message:697,message 697,Player in charge of <△>.,Joueur chargé de <△>.
+Message:698,message 698,Player in charge of <□>.,Joueur chargé de <□>.
+Message:699,message 699,Exchanges left and right camera controls.\nTry it with the right analog stick now.,Inverse la gauche et la droite de la caméra.\nEssayez avec le stick droit.
+Message:700,message 700,Exchanges up and down camera controls.\nTry it with the right analog stick now.,Inverse le haut et le bas de la caméra.\nEssayez avec le stick droit.
+Message:701,message 701,Changes camera movement speed.,Change la vitesse de la caméra.
+Message:702,message 702,Changes the confirmation button.,Change la touche de validation.
+Message:703,message 703,Cancel Indicator -- Same as <R1><R2>\nQuick Camera -- Rotates camera 90-degrees.,Annuler l'indicateur -- Comme <R1><R2>\nCaméra rapide -- Tourne la caméra de 90 degrés.
+Message:704,message 704,Toggles the tips window display.,Affiche ou masque la fenêtre d'astuces.
+Message:705,message 705,Changes the player in charge of <○>.,Change le joueur chargé de <○>.
+Message:706,message 706,Changes the player in charge of <×>.,Change le joueur chargé de <×>.
+Message:707,message 707,Changes the player in charge of <△>.,Change le joueur chargé de <△>.
+Message:708,message 708,Changes the player in charge of <□>.,Change le joueur chargé de <□>.
+Message:709,message 709,OFF,NON
+Message:710,message 710,ON,OUI
+Message:711,message 711,Slow,Lenteur
+Message:713,message 713,Fast,Rapide
+Message:714,message 714,<○> = Execute <×> = Cancel,<○> = Valider <×> = Annuler
+Message:715,message 715,<×> = Execute <○> = Cancel,<×> = Valider <○> = Annuler
+Message:716,message 716,Quick Camera,Caméra rapide
+Message:717,message 717,Quick Spawn,Apparition rapide
+Message:718,message 718,Display,Affichée
+Message:719,message 719,Translucent Display,Transparente
+Message:720,message 720,Off,Masquée
+Message:721,message 721,1P,J1
+Message:722,message 722,2P,J2
+Message:723,message 723,Here's what the tips window will look like.,Voici à quoi ressemble la fenêtre d'astuces.
+Message:724,message 724,---- Edit Mode ----,---- Mode Édition ----
+Message:725,message 725,   Test Play   ,     Essai     
+Message:726,message 726,    Download    ,  Télécharger   
+Message:727,message 727,     Upload     ,    Envoyer     
+Message:728,message 728,    Settings    ,    Réglages    
+Message:729,message 729,      Help      ,      Aide      
+Message:730,message 730, To Title Menu ,   Menu titre  
+Message:731,message 731, Password View ,Voir le mot de passe
+Message:732,message 732,Password Entry,Entrer un mot de passe
+Message:733,message 733,Try out the stage.,Essayer le niveau.
+Message:734,message 734,Download previously uploaded\nHaKox data from connection gear.,Télécharger les données HaKox\nenvoyées auparavant au périphérique.
+Message:735,message 735,Upload all current HaKox\ndata to connection gear.,Envoyer toutes les données HaKox\nactuelles au périphérique.
+Message:736,message 736,Change settings.,Changer les réglages.
+Message:737,message 737,Display some\nsimple outline help.,Afficher une aide\nsommaire.
+Message:738,message 738,I'm bored with making stages.,J'en ai assez de créer des niveaux.
+Message:739,message 739,Display the password for\nthe stage you're currently editing.,Afficher le mot de passe\ndu niveau en cours d'édition.
+Message:740,message 740,Enter a password\nand restore a stage.,Entrer un mot de passe\npour restaurer un niveau.
+Message:741,message 741,---- Edit Edit ----,---- Menu Édition ----
+Message:742,message 742,      Stage Name      ,    Nom du niveau     
+Message:743,message 743,        Clear All        ,       Tout effacer      
+Message:744,message 744,Destroy All Characters,Détruire les personnages
+Message:745,message 745,        Slide X-        ,       Décaler X-       
+Message:746,message 746,        Slide X+        ,       Décaler X+       
+Message:747,message 747,        Slide Z-        ,       Décaler Z-       
+Message:748,message 748,        Slide Z+        ,       Décaler Z+       
+Message:749,message 749,        Slide Y+        ,       Décaler Y+       
+Message:750,message 750,        Slide Y-        ,       Décaler Y-       
+Message:751,message 751,Give the stage a name.,Donner un nom au niveau.
+Message:752,message 752,Wipe the board clean.,Tout effacer.
+Message:753,message 753,Obliterate all characters.,Éliminer tous les personnages.
+Message:754,message 754,Slide X- (left).\nIn the direction of the\nred arrow.,Décaler X- (gauche).\nDans le sens de la\nflèche rouge.
+Message:755,message 755,Slide X+ (right).\nIn the opposite direction\nfrom the red arrow.,Décaler X+ (droite).\nDans le sens opposé\nà la flèche rouge.
+Message:756,message 756,Slide Z- (in).\nIn the direction of the\nblue arrow.,Décaler Z- (fond).\nDans le sens de la\nflèche bleue.
+Message:757,message 757,Slide Z+ (out).\nIn the opposite direction\nfrom the blue arrow.,Décaler Z+ (avant).\nDans le sens opposé\nà la flèche bleue.
+Message:758,message 758,Slide Y+ (up).\nIn the direction of the\ngreen arrow.,Décaler Y+ (haut).\nDans le sens de la\nflèche verte.
+Message:759,message 759,Slide Y- (down).\nIn the opposite direction\nfrom the green arrow.,Décaler Y- (bas).\nDans le sens opposé\nà la flèche verte.
+Message:760,message 760,---- State Name ----,---- Nom du niveau ----
+Message:761,message 761,<○> -- Input  <△> -- Delete  <×> -- Cancel\nSTART button -- Execute,<○> -- Saisir  <△> -- Effacer  <×> -- Annuler\nTouche START -- Valider
+Message:763,message 763,---- A Simple Explanation of Edit Mode ----,---- Le mode Édition en bref ----
+Message:764,message 764,---- A Simple Explanation of the Game ----,---- Le jeu en bref ----
+Message:765,message 765,---- Password ----,---- Mot de passe ----
+Message:766,message 766,---- Password Entry ----,---- Saisie du mot de passe ----
+Message:767,message 767,The stage is too complicated! A password can't be generated!,Niveau trop compliqué ! Impossible de créer un mot de passe !
+Message:768,message 768,Please write it down or take a screen capture.,Notez-le ou faites une capture d'écran.
+Message:769,message 769,Password correct!,Mot de passe correct !
+Message:770,message 770,Professor! You've got the password wrong!,Professeur ! Votre mot de passe est faux !
+Message:771,message 771,<s0>CONGRATULATIONS!\n\nAll worlds completed.\nPlease enjoy Edit Mode\nand Two-Player Mode.\nThank you for playing!,<s0>FÉLICITATIONS !\n\nTous les mondes sont finis.\nProfitez du mode Édition\net du mode deux joueurs.\nMerci d'avoir joué !
+Message:772,message 772,"<s0>All worlds completed!\nOh, wait. World 6 (Master) has appeared.\nHang in there!","<s0>Tous les mondes sont finis !\nOh, attendez. Le monde 6 (Maître) est apparu.\nAccrochez-vous !"
+Message:773,message 773,"<s0>World Cleared!!\nBut, there are still worlds\nyou haven't cleared.",<s0>Monde terminé !!\nMais il reste des mondes\nque vous n'avez pas finis.
+Message:774,message 774,"<s0>You've completed every world that's currently\navailable! To unlock the worlds you haven't seen,\nproceed further in the main game.","<s0>Vous avez fini tous les mondes disponibles pour\nl'instant ! Pour débloquer les autres, avancez\ndans le jeu principal."
+Message:775,message 775,"<s0>There are still stages in this world you haven't beaten,\nso hop to it!","<s0>Il reste des niveaux de ce monde que vous n'avez pas battus,\nalors au travail !"
+Message:776,message 776,<s0>Unlock any worlds you haven't seen by\nproceeding further in the main game.,<s0>Débloquez les mondes inconnus en avançant\ndans le jeu principal.
+Message:777,message 777,"<s0>The world ends here.\nOr, rather, there are stages you haven't beaten.","<s0>Le monde s'arrête ici.\nOu plutôt, il reste des niveaux à battre."
+Message:778,message 778,<s0>You beat the player-edited world.\nCongratulations!\nGo make some more!,<s0>Vous avez battu le monde des joueurs.\nFélicitations !\nAllez en créer d'autres !
+Message:844,message 844,Professor,Professeur
+Message:848,message 848,100-Series,Série 100
+Message:874,message 874,Decoder 02 + Skill Upgrade A,Décodeur 02 + Amélior. comp. A
+Message:877,message 877,Ziggy's Swimsuit,Maillot de bain de Ziggy
+Message:880,message 880,Special Item + Item,Objet spécial + Objet
+Message:881,message 881,Item,Objet
+Message:882,message 882,Item,Objet
+Message:883,message 883,Armor,Armure
+Message:884,message 884,Weapon,Arme
+Message:885,message 885,Accessory,Accessoire
+Message:890,message 890,PRESS START BUTTON!,APPUYEZ SUR START !
+Message:891,message 891,NOW LOADING!?,CHARGEMENT !?
+Message:892,message 892,MODE SELECT,CHOIX DU MODE
+Message:893,message 893,EDIT MODE,MODE EDITION
+Message:894,message 894,TUTORIAL,TUTORIEL
+Message:896,message 896,SEE YOU AGAIN!,A BIENTOT !
+Message:897,message 897,FATAL ERROR!,ERREUR FATALE !
+Message:898,message 898,YES!,OUI !
+Message:899,message 899,GOOD!,BIEN !
+Message:900,message 900,NICE!,JOLI !
+Message:901,message 901,GREAT!,SUPER !
+Message:902,message 902,AMAZING!,INCROYABLE !
+Message:903,message 903,AWESOME!,GENIAL !
+Message:904,message 904,FANTASTIC!,FANTASTIQUE !
+Message:905,message 905,PRESS,APPUI
+Message:906,message 906,START,SUR
+Message:907,message 907,BUTTON,START
+Message:911,message 911,CONGRATULATIONS!,FELICITATIONS !
+Message:912,message 912,EDIT WORLD CLEARED!,MONDE EDITION FINI !
+Message:913,message 913,CONGRATULATIONS!,FELICITATIONS !
+Message:914,message 914,EXCELLENT JOB!,EXCELLENT TRAVAIL !
+Message:915,message 915,CONGRATULATIONS!,FELICITATIONS !
+Message:916,message 916,TRY THE BONUS WORLD.,ESSAYEZ LE MONDE BONUS.
+Message:917,message 917,WORLD FINISHED!,MONDE ACHEVE !
+Message:918,message 918,SEE YOU AGAIN!,A BIENTOT !
+Message:919,message 919,WORLD CLEARED!!,MONDE TERMINE !!
+Message:920,message 920,TRY ANOTHER WORLD.,ESSAYEZ UN AUTRE MONDE.
+Message:921,message 921,WORLD CLEARED!!,MONDE TERMINE !!
+Message:922,message 922,PLAY XENOSAGA III!,JOUEZ A XENOSAGA III !
+Message:923,message 923,ALL CLEARED!!,TOUT EST FINI !!
+Message:924,message 924,TRY OTHER WORLDS.,TENTEZ UN AUTRE MONDE.
+Message:925,message 925,WORLD CLEARED!!,MONDE TERMINE !!
+Message:926,message 926,TRY OTHER STAGES.,TENTEZ UN AUTRE NIVEAU.
+Message:927,message 927,WORLD CLEARED!!,MONDE TERMINE !!
+Message:928,message 928,TRY OTHER STAGES.,TENTEZ UN AUTRE NIVEAU.
+Message:929,message 929,WORLD CLEARED!!,MONDE TERMINE !!
+Message:930,message 930,PLAY XENOSAGA III!,JOUEZ A XENOSAGA III !
+Message:931,message 931,WORLD CLEARED!!,MONDE TERMINE !!
+Message:932,message 932,SEE YOU AGAIN!,A BIENTOT !

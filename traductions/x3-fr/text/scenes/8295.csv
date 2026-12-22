@@ -1,0 +1,33 @@
+id,context,original,text
+8295:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8295:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8295:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8295:114,Miyuki,"[Miyuki]Shion! Over here! Come on, hurry!<f>","[Miyuki]Shion ! Par ici ! Viens, vite !<f>"
+8295:116,Allen,"[Allen]Hey, hey, not so loud. Do you want them\nto find us?<f>","[Allen]Hé, hé, pas si fort. Tu as envie\nqu'ils nous tombent dessus ?<f>"
+8295:118,Allen,"[Allen]So, is everything ready?<f>","[Allen]Alors, tout est pret ?<f>"
+8295:120,Miyuki,"[Miyuki]Yep, all set! I tweaked the security,\nso you've got a free pass inside.<f>","[Miyuki]Oui, tout est pret ! J'ai contourné\nla sécurité, alors vous avez un\nlaissez-passer gratuit pour entrer.<f>"
+8295:122,Shion,[Shion]I hope you didn't make any\nmistakes this time.<f>,[Shion]J'espère que tu n'as commis\naucune erreur cette fois.<f>
+8295:124,Miyuki,"[Miyuki]Oh, come on, you can trust me!<f>","[Miyuki]Oh, allez, fais moi confiance !<f>"
+8295:126,Miyuki,[Miyuki]You're the one who told me not to do\nanything dangerous and then asked\nme to help you.<f>,[Miyuki]C'est toi qui as demandé mon aide\nalors que tu m'avais dit de ne\nrien faire de dangereux.<f>
+8295:128,Shion,[Shion]There wasn't anyone else I could\nask.<f>,[Shion]Parce que je n'avais personne\nd'autre à qui demander.<f>
+8295:130,Miyuki,[Miyuki]What about Doctus?<f>,[Miyuki]Et Doctus ?<f>
+8295:132,Miyuki,[Miyuki]You could have asked Scientia!<f>,[Miyuki]Tu aurais pu demander l'aide\nde Scientia !<f>
+8295:134,Shion,[Shion]They're busy with something else.<f>,[Shion]Ils sont occupés à autre chose.<f>
+8295:136,Shion,"[Shion]Besides, this is our own problem. I\ncan't ask them to help with this.<f>","[Shion]En plus, ça ne les concerne pas.\nJe ne pouvais pas leur demander.<f>"
+8295:138,Miyuki,"[Miyuki]Ah-hah, I knew it! You're only using me\nbecause there's no one else!<f>","[Miyuki]Ah ah, je le savais !\nTu ne fais que m'utiliser !<f>"
+8295:140,Allen,[Allen]Tch-ha ha ha ha.<f>,[Allen]Ah ah ah ah ah.<f>
+8295:142,Miyuki,[Miyuki]Hey! Stop laughing!<f>,[Miyuki]Hé ! Arrête de rire !<f>
+8295:144,Jr.,"[Jr.]So, how do we get in?<f>","[Jr.]Alors, comment on entre ?<f>"
+8295:146,chaos,"[chaos]The main gate is sealed, isn't it?<f>","[chaos]La porte principale est bien\nfermée, n'est-ce pas ?<f>"
+8295:148,Allen,[Allen]Don't worry. We can get in by\nusing the mono-carrier below.<f>,[Allen]Ne vous en faites pas.\nNous pouvons utiliser le\nmonorail pour entrer.<f>
+8295:150,Allen,[Allen]We'll also use the transporters\nwithin the facility.<f>,[Allen]Nous utiliserons aussi les\nnavettes du bâtiment.<f>
+8295:152,Allen,"[Allen]As for the route, first we'll head\nfrom deck number two to the\nexercise area.<f>","[Allen]En ce qui concerne le trajet,\nnous irons du pont numéro deux\nvers la zone d'exercice.<f>"
+8295:154,Allen,[Allen]Past that is a transporter on deck\nnumber five.<f>,"[Allen]Après, nous prendrons une navette\ndepuis le pont numéro cinq.<f>"
+8295:156,Allen,[Allen]That'll take us to the research\nwing where KOS-MOS is.<f>,[Allen]Elle devrait nous emmener jusque\nl'aile de recherche où se trouve\nKOS-MOS.<f>
+8295:158,Miyuki,[Miyuki]Right! Just leave the rest to me! I've\ngot something up my sleeve just in\ncase we get caught.<f>,[Miyuki]C'est ça ! Et je m'occupe du\nreste ! J'ai même prévu quelque\nchose au cas où on se ferait\nprendre.<f>
+8295:160,Miyuki,[Miyuki]And I'll even help fight against any\nguards we may happen to run into.<f>,[Miyuki]je vous aiderai même à combattre\nles gardes que l'on pourrait\nrencontrer.<f>
+8295:162,Shion,[Shion]Your job is to make sure we don't\nget caught.<f>,[Shion]Ton boulot est de t'assurer\nqu'on ne se fasse pas prendre.<f>
+8295:164,Shion,"[Shion]Please don't screw this up,\nMiyuki.<f>","[Shion]Ne fais tout foirer cette fois,\nMiyuki.<f>"
+8295:165,Jr.,[Jr.]Heh heh heh...<f>,[Jr.]Hé hé hé...<f>
+8295:167,Miyuki,[Miyuki]Hey! I said stop laughing!<f>,[Miyuki]Hé ! Je vous ai demandé\nd'arrêter de rire !<f>
+8295:169,chaos,[chaos]Nch-ha ha ha ha ha...<f>,[chaos]Ah ah ah ah ah...<f>

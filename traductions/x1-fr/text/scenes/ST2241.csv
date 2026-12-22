@@ -1,0 +1,61 @@
+id,context,original,text
+ST2241:108,ST2241.<init>,Press the switch?,Appuyer sur le bouton ?
+ST2241:85,ST2241.<init>,"Damn those Gnosis bastards, they destroy everything in their paths! We'll never be able to repair things at this rate.","Maudits soient ces bâtards de Gnosis, ils ont tout détruit sur leur passage ! Nous ne pourrons jamais tout réparer à ce train là."
+ST2241:109,ST2241.<init>,"Sheesh, they destroy everything in their paths! Couldn't they be a bit more considerate of the people doing the repairs?","Pfff, ils ont tout détruit sur leur passage ! Ils ne pourraient pas être un peu plus compréhensifs pour les gens qui réparent ?"
+ST2241:88,ST2241.<init>,François! Shake!,François ! Ebroue-toi !
+ST2241:110,ST2241.<init>,Sit!,Assis !
+ST2241:123,ST2241.<init>,This cat is uncool. She doesn't do any tricks!,Cette chatte n'est pas cool. Elle ne sait rien faire !
+ST2241:86,ST2241.<init>,Dance! Dance! Forget all the bad things by dancing! Ha ha ha!,Danse ! Danse ! Oublie toutes les mauvaises choses en dansant ! Ah ah ah !
+ST2241:87,ST2241.<init>,"Dance, dance, dance!","Danse, danse, danse !"
+ST2241:111,ST2241.<init>,"So does this make you want to dance too? Once you've seen it, it's a dance you'll never forget! Hah! Hah! Hah!","Alors est-ce que ça te donne envie de danser ? Une fois que tu l'auras vue, c'est une danse que tu n'oubliera pas ! Ah ! Ah ! Ah !"
+ST2241:89,ST2241.<init>,"Ha ha ha ha ha, dance, dance! What a weird dude! But this is fun!","Ah ah ah ah ah, danse, danse ! Quel gars bizarre ! Mais c'est marrant !"
+ST2241:91,King,"Hey, kid! Don't pick on little François!","Hé, gamin ! Ne t'en prend pas au petit François !"
+ST2241:90,King,"Ha ha ha, King is mad!","Ah ah ah, King est fou !"
+ST2241:105,King,"Oh, nooo, that's not how I meant it. I'm not mad.","Oh, nonnn, ce n'est pas ce que je voulais dire. Je ne suis pas fou."
+ST2241:93,King,"I just felt sorry for my darling little kitty. Stay out of trouble now, you hear?","Je suis juste désolé pour ma petite kitty chérie. Evitez les ennuis maintenant, entendu ?"
+ST2241:84,King,Aaaaah! King's acting like a woman! He's scary!,Aaaaah ! King agit comme une femme ! Il est effrayant !
+ST2241:128,ST2241.<init>,"You know, sandbags aren't free. I'm gonna bill you. I'm serious!",Vous savez que les sacs de sable ne sont pas gratuits ?! Je vais vous la facturer. Je suis sérieux !
+ST2241:92,ST2241.<init>,Hiss!,"Ksss !
+"
+ST2241:97,Pink Bug,I wanna see Tom.,Je veux voir Tom.
+ST2241:99,Pink Bug,I wonder if Tom's doing okay. I wanna go back to the Dock Colony.,Est-ce Tom va bien ? J'aimerais retourner sur la Colonie...
+ST2241:129,Pink Bug,"You're not going to destroy me? You're...talking to me? You wouldn't happen to be Tom's friend, would you?!",Vous ne me cassez pas ? Vous... me parlez ? Vous ne seriez pas un ami de Tom par hasard ?!
+ST2241:83,Pink Bug,A friend of Tom's is a friend of mine! How is Tom?,L'ami de Tom est aussi mon ami ! Comment va Tom ?
+ST2241:95,Pink Bug,I see. I'm glad Tom's doing okay! It was really bothering me that I didn't get to say goodbye to Tom.,Je vois. Je suis heureux que Tom aille bien ! Cela m'a vraiment ennuyé de ne pas pouvoir dire au revoir à Tom.
+ST2241:94,Pink Bug,"I know! As a token of our friendship, I'll tell you something interesting!
+","Je sais ! En signe de notre amitié, je vais te raconter quelque chose d'intéressant !
+"
+ST2241:125,Pink Bug,What kind of story would you like to hear?,Quel genre d'histoire aimeriez-vous entendre ?
+ST2241:100,Pink Bug,"In the Durandal's observation room, there's a Segment Key on the ground shaded by a potted tree. You'll need to look very carefully for it.","Dans la salle d'observation du Durandal, il y a un décodeur Fragmentaire, sur le sol, cachée par un arbre en pot. Tu dois chercher très minutieusement pour la trouver."
+ST2241:121,Pink Bug,The bartender robot on the Elsa has the Passport you need to play the Card Game.,Le robot barman de l'Elsa possède le Passeport pour jouer au Jeu de Cartes.
+ST2241:122,Pink Bug,"There's something that Shion and Miyuki are working on together, right? It's a weapon for KOS-MOS, right? But it seems they won't be able to complete that weapon. It's a real shame...","Shion et Miyuki travaillent ensemble sur quelque chose, n'est-ce pas ? Sur une arme pour KOS-MOS, c'est ça ? Mais elles ne pourront finaliser cette arme. C'est vraiment dommage..."
+ST2241:124,Pink Bug,"Well, to commemorate us becoming friends, I'll take a picture. Are you ready?","Pour célébrer notre amitié, je vais prendre une photo. Tu es prêt ?"
+ST2241:106,Pink Bug,"Okay, say cheese!","Ok, dis cheese !"
+ST2241:126,Pink Bug,"When the photo's ready, I'll send it to you. Say hi to Tom for me!","Lorsque la photo sera prête, je te l'enverrai. Passe le bonjour à Tom de ma part !"
+ST2241:102,Pink Bug,Is there something else you want me to tell you about?,Veux-tu que je te raconte autre chose ?
+ST2241:101,Pink Bug,"Is that it? Well then, say hi to Tom for me!","C'est tout ? Eh bien, faites le bonjour à Tom de ma part !"
+ST2241:103,Pink Bug,It seems that specific enemies sometimes have Segment Keys too.,Il semblerait que des ennemis particuliers peuvent avoir un Décodeur Fragmentaire sur eux.
+ST2241:127,Pink Bug,You can get a lot out of reading your email often.,Vous pouvez obtenir beaucoup de choses en lisant souvent vos emails.
+ST2241:107,ST2241.KickEvent,"Press
+Don't press
+","Appuyer
+Ne pas appuyer
+"
+ST2241:113,ST2241.TALK_ME,"Somewhat interesting story
+Pretty good story
+Good story
+Great story
+Not really interested","Une histoire assez intéressante
+Une sacrée bonne histoire
+Une bonne histoire
+Une grande histoire
+Ca ne m'intéresse pas"
+ST2241:112,ST2241.TALK_ME2,"Somewhat interesting story
+Pretty good story
+Good story
+Great story
+","Une histoire assez intéressante
+Une sacrée bonne histoire
+Une bonne histoire
+Une grande histoire
+"

@@ -1,0 +1,16 @@
+id,context,original,text
+E2_KML06:0,bat.namePut,$zoom13;5.66mm U-TIC Shell (Pierce),$zoom13;5.66 mm U-TIC-Hülse (Schuss)
+E2_KML06:1,bat.namePut,$zoom13;Hyams M87R (Pierce),$zoom13;Hyams M87R (Schuss)
+E2_KML06:2,bat.namePut,$zoom13;EAP Shell (Beam),$zoom13;EAP-Hülse (Strahl)
+E2_KML06:3,bat.msgPut,$zoom15;$colc0c0c0;Read the target's vitality.\n$col7AF9FB;Physical attack power increased.,$zoom15;$colc0c0c0;Vitalität des Ziels lesen.\n$col7AF9FB;Physikalische Angriffskraft gesteigert.
+E2_KML06:4,bat.msgPut,$zoom15;$colc0c0c0;Read the target's mind.\n$col7AF9FB;Ether attack power increased.,$zoom15;$colc0c0c0;Gedanken des Ziels lesen.\n$col7AF9FB;Ätherangriffskraft gesteigert.
+E2_KML06:5,bat.msgPut,$zoom15;$colc0c0c0;Power of telepathy weakened.,$zoom15;$colc0c0c0;Telepathiekraft geschwächt.
+E2_KML06:6,bat.namePut,$zoom13;Grips Claw (Slash),$zoom13;Greifenklaue (Hieb)
+E2_KML06:7,bat.namePut,$zoom13;Fire Breath (Fire),$zoom13;Feueratem (Feuer)
+E2_KML06:8,bat.namePut,$zoom13;Evil Glare (H Stop),$zoom13;Böser Blick (H Stopp)
+E2_KML06:9,bat.namePut,$zoom13;Evil Eye (L Stun),$zoom13;Böses Auge (L Betäubung)
+E2_KML06:10,bat.namePut,$zoom13;Refresh L,$zoom13;Auffrischen L
+E2_KML06:11,bat.namePut,$zoom13;Refresh H,$zoom13;Auffrischen H
+E2_KML06:12,bat.namePut,$zoom13;Telepathy (HP Drain),$zoom13;Telepathie (HP-Entzug)
+E2_KML06:13,bat.namePut,$zoom13;Telepathy (EP Drain),$zoom13;Telepathie (ÄP-Entzug)
+E2_KML06:14,bat.namePut,$zoom13;Flame Blast,$zoom13;Flammendetonation

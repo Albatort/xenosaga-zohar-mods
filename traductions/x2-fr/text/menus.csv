@@ -1,0 +1,184 @@
+id,context,original,text
+battle_result_clear_time_label,"the main program, src/main/battle_result.c",ClearTime,Tps total
+explanation_label_text,"the main program, src/main/battle_result.c",EXPLANATION,EXPLICATION
+battle_result_title,"the main program, src/main/battle_result.c",RESULT,BILAN
+status_label_text,"the main program, src/main/battle_result.c",STATUS,ÉTAT
+w_ether_label_text,"the main program, src/main/battle_result.c",W ETHER,ARM.ETH
+menu_draw_level,"the main program, src/main/menu_draw.c",Level,Niv.
+menu_draw_class,"the main program, src/main/menu_draw.c",Class,Cat.
+menu_draw_list,"the main program, src/main/menu_draw.c",  List,  Liste
+menu_draw_ep,"the main program, src/main/menu_draw.c",  EP,  PE
+menu_draw_pow,"the main program, src/main/menu_draw.c",Pow,Pui
+menu_draw_str,"the main program, src/main/menu_draw.c",Str,For
+menu_draw_eva,"the main program, src/main/menu_draw.c",Eva,Esq
+menu_draw_agl,"the main program, src/main/menu_draw.c",Agl,Agi
+menu_draw_eatk,"the main program, src/main/menu_draw.c",Eatk,AttE
+menu_draw_edef,"the main program, src/main/menu_draw.c",Edef,DéfE
+menu_draw_next_lv,"the main program, src/main/menu_draw.c",Next Lv,Niv suiv
+menu_draw_equip,"the main program, src/main/menu_draw.c",  Equip,  Équiper
+menu_category_title_text,"the main program, src/main/menu_draw.c",  Category,  Catégorie
+menu_draw_sort,"the main program, src/main/menu_draw.c", Sort, Trier
+normal_attack_title_text,"the main program, src/main/menu_draw.c",  Normal Attack,  Attaque normale
+menu_single_title_text,"the main program, src/main/menu_draw.c",  Single,  Simple
+menu_command_title_text,"the main program, src/main/menu_draw.c",  Command,  Commande
+special_attack_title_text,"the main program, src/main/menu_draw.c",  Special Attack,  Attaque spéciale
+menu_partner_title_text,"the main program, src/main/menu_draw.c",  Partner,  Partenaire
+menu_details_title_text,"the main program, src/main/menu_draw.c",  Details,  Détails
+menu_attribute_text,"the main program, src/main/menu_draw.c",Attribute,Carac.
+menu_draw_name,"the main program, src/main/menu_draw.c",  Name,  Nom
+menu_draw_command,"the main program, src/main/menu_draw.c",Command,Comm.
+menu_draw_target,"the main program, src/main/menu_draw.c",Target,Cible
+menu_draw_range,"the main program, src/main/menu_draw.c",Range,Portée
+menu_draw_effect,"the main program, src/main/menu_draw.c",Effect,Effet
+menu_draw_partner,"the main program, src/main/menu_draw.c",Partner,Partenaire
+menu_draw_copilot,"the main program, src/main/menu_draw.c",Copilot,Copilote
+menu_draw_none,"the main program, src/main/menu_draw.c",None,Aucun
+class_level_text,"the main program, src/main/menu_draw.c",Class Lv,Niv cat.
+learned_skills_text,"the main program, src/main/menu_draw.c",Learned S :,C apprises :
+menu_draw_c_pt,"the main program, src/main/menu_draw.c",C.Pt :,P.Ca :
+menu_draw_s_pt,"the main program, src/main/menu_draw.c",S.Pt :,P.Co :
+skill_board_title_text,"the main program, src/main/menu_draw.c",  License,  Licence
+menu_draw_c_pt_2,"the main program, src/main/menu_draw.c",  C.Pt,  P.Ca
+menu_draw_s_pt_2,"the main program, src/main/menu_draw.c",  S.Pt,  P.Co
+menu_draw_pass,"the main program, src/main/menu_draw.c",PASS,OK
+controller_title_text,"the main program, src/main/menu_draw.c",  Controller,  Contrôles
+menu_draw_time,"the main program, src/main/menu_draw.c",  Time,  Temps
+seg_addr_on_found_text,"the main program, src/main/talk_natives.c",You found Segment Address No. %d!,Tu as trouvé l'adresse fragmentaire No. %d !
+seg_addr_on_door_text,"the main program, src/main/talk_natives.c","""Segment Address No. %d"" is written on the door.","""Adresse fragmentaire No. %d"" est inscrit sur la porte."
+seg_addr_on_decoded_text,"the main program, src/main/talk_natives.c",Segment Address No. %d decoded!,Adresse fragmentaire No. %d décodée !
+game_disk_insert_text,"the main program, src/main/game_disk_change.c","Disc 2 data is not converted yet.
+Convert Disc 2 in the launcher to continue.","Disque 2 pas encore converti.
+Convertis-le dans le lanceur pour continuer."
+game_disk_incorrect_text,"the main program, src/main/game_disk_change.c","Disc 2 data is not converted yet.
+Convert Disc 2 in the launcher to continue.","Disque 2 pas encore converti.
+Convertis-le dans le lanceur pour continuer."
+game_disk_missing_text,"the main program, src/main/game_disk_change.c","Disc 2 data is not converted yet.
+Convert Disc 2 in the launcher to continue.","Disque 2 pas encore converti.
+Convertis-le dans le lanceur pour continuer."
+game_disk_checking_text,"the main program, src/main/game_disk_change.c",Checking disc data...,Vérification du disque...
+game_end_save_question,"the main program, src/main/game_over.c","{0b}{0e 01 01 00 00 00}{0d 03}{19 03}Save Xenosaga Episode II clear data?
+
+{0c 80 20 20}○{0c 80 80 80} button: Yes
+
+{0c 20 20 80}{a1 df}{0c 80 80 80} button: No","{0b}{0e 01 01 00 00 00}{0d 03}{19 03}Sauvegarder les données de fin de Xenosaga Episode II ?
+
+{0c 80 20 20}○{0c 80 80 80} : Oui
+
+{0c 20 20 80}{a1 df}{0c 80 80 80} : Non"
+game_end_question,"the main program, src/main/game_over.c","{0b}{0e 01 01 00 00 00}{0d 03}{19 03}Ending without saving.
+
+Is this okay?
+
+{0c 80 20 20}○{0c 80 80 80} button: Yes
+
+{0c 20 20 80}{a1 df}{0c 80 80 80} button: No","{0b}{0e 01 01 00 00 00}{0d 03}{19 03}Quitter sans sauvegarder.
+
+Continuer ?
+
+{0c 80 20 20}○{0c 80 80 80} : Oui
+
+{0c 20 20 80}{a1 df}{0c 80 80 80} : Non"
+intermission_save_question,"the main program, src/main/game_over.c","{0b}{0e 01 01 00 00 00}{0d 03}{19 03}Save game data?
+
+{0c 80 20 20}○{0c 80 80 80} button: Yes
+
+{0c 20 20 80}{a1 df}{0c 80 80 80} button: No","{0b}{0e 01 01 00 00 00}{0d 03}{19 03}Sauvegarder la partie ?
+
+{0c 80 20 20}○{0c 80 80 80} : Oui
+
+{0c 20 20 80}{a1 df}{0c 80 80 80} : Non"
+intermission_no_save_question,"the main program, src/main/game_over.c","{0b}{0e 01 01 00 00 00}{0d 03}{19 03}Continuing without saving.
+
+Is this okay?
+
+{0c 80 20 20}○{0c 80 80 80} button: Yes
+
+{0c 20 20 80}{a1 df}{0c 80 80 80} button: No","{0b}{0e 01 01 00 00 00}{0d 03}{19 03}Continuer sans sauvegarder.
+
+Confirmer ?
+
+{0c 80 20 20}○{0c 80 80 80} : Oui
+
+{0c 20 20 80}{a1 df}{0c 80 80 80} : Non"
+pause_skip_hint_text,"the main program, src/main/game_pause_disp.c",{0b}{0d 03}{0c 20 80 20}△{0b}{0d 03}{0c 80 80 80}{19 03} button: Skip and proceed,{0b}{0d 03}{0c 20 80 20}△{0b}{0d 03}{0c 80 80 80}{19 03} : Passer et continuer
+pause_cancel_hint_text,"the main program, src/main/game_pause_disp.c",{0b}{0d 03}{19 03}START button: Cancel Pause{19 00},{0b}{0d 03}{19 03}Touche START : Reprendre{19 00}
+ysegf_scroll_help_text,"the main program, src/main/ysegf.c",Scroll with the directional buttons or the left analog stick.\nPress &03 for details. Press &04 to go back.,Défiler : touches directionnelles ou stick gauche.\n&03 pour les détails. &04 pour revenir.
+ysegf_location_title_text,"the main program, src/main/ysegf.c",Location,Lieu
+ysegf_treasure_title_text,"the main program, src/main/ysegf.c",Treasure,Trésor
+ysegf_explanation_title_text,"the main program, src/main/ysegf.c",Explanation,Explication
+ysegf_page_switch_help_text,"the main program, src/main/ysegf.c",Use the L1 and R1 buttons to switch pages.\nPress &04 to go back.,Touches L1 et R1 pour changer de page.\n&04 pour revenir.
+ysegf_no_data_shadow_text,"the main program, src/main/ysegf.c",NO DATA,VIDE
+ysegf_address_title_text,"the main program, src/main/ysegf.c",Address,Adresse
+ysegf_decoder_title_text,"the main program, src/main/ysegf.c",Decoder,Décod.
+sell_acquired_text,"the main program, src/main/msg_text_draw.c",Acquired ,Acquis 
+sell_remaining_debt_text,"the main program, src/main/msg_text_draw.c",Remaining Debt: ,Dette restante : 
+sell_action_sell,"the main program, src/main/msg_text_draw.c",:Sell,:Vendre
+sell_action_close,"the main program, src/main/msg_text_draw.c",:Close,:Fermer
+item_label_text,"the main program, src/main/text_marker.c",ITEM,OBJET
+ether_label_text,"the main program, src/main/text_marker.c",ETHER,ÉTHER
+analyze_title_text,"the main program, src/main/text_marker.c",ANALYZE,ANALYSE
+analyze_hp_label_text,"the main program, src/main/text_marker.c",HP,PV
+analyze_weak_attack_label_text,"the main program, src/main/text_marker.c",W.ATK.,AT/A
+analyze_weak_attribute_label_text,"the main program, src/main/text_marker.c",W.ATR.,AT/A.D
+analyze_exp_label_text,"the main program, src/main/text_marker.c",EXP,Px
+analyze_skill_point_label_text,"the main program, src/main/text_marker.c",S.Pt,P.Co
+analyze_class_point_label_text,"the main program, src/main/text_marker.c",C.Pt,P.Ca
+movie_seek_error_text,"the main program, src/main/game_movie.c","{0b}{15 02 01 10}{0d 03}{19 01}A seek error has occured.
+
+
+{0c 80 20 20}○{0c 80 80 80}button: Replay
+
+{0c 20 80 20}△{0c 80 80 80}button: Skip","{0b}{15 02 01 10}{0d 03}{19 01}Erreur de lecture.
+
+
+{0c 80 20 20}○{0c 80 80 80} : Relire
+
+{0c 20 80 20}△{0c 80 80 80} : Passer"
+save_progress_saving_text,"the main program, src/main/save_screen.c",Saving...,Sauvegarde en cours...
+save_select_title_text,"the main program, src/main/save_screen.c",  Select,  Sélectionner
+map_list_title_text,"the main program, src/main/menu_scene.c",  Map,Carte
+yg2_path_achievement_help_text,"the main program, src/main/yg2path.c",Look at your achievements. ♪\nPress &03 to view achievements.\nPress &04 to go back.,Voir tes réussites. ♪\n&03 pour voir les réussites.\n&04 pour revenir.
+yg2_path_location_title_text,"the main program, src/main/yg2path.c",Location,Lieu
+yg2_path_profile_help_text,"the main program, src/main/yg2path.c",Find out who you've met. ♪\nPress &03 to view profiles.\nPress &04 to go back.,Voir les gens rencontrés. ♪\n&03 : profils.\n&04 : retour.
+yg2_path_page_switch_help_text,"the main program, src/main/yg2path.c",Use the L1 and R1 buttons to switch pages.\nPress &04 to go back.,Touches L1 et R1 pour changer de page.\n&04 pour revenir.
+yg2_path_number_text,"the main program, src/main/yg2path.c",Path No. 01 achievement level. ♪\nGray = In Progress   Blue = Success   Red = Failed\nPress &03 for details. Press &04 to go back.,Voie No. 01 : niveau de réussite. ♪\nGris = En cours   Bleu = Réussi   Rouge = Échoué\n&03 pour les détails. &04 pour revenir.
+yg2_path_subject_title_text,"the main program, src/main/yg2path.c",Subject,Sujet
+yg2_path_data_title_text,"the main program, src/main/yg2path.c",Data,Infos
+yg2_path_profile_title_text,"the main program, src/main/yg2path.c",Profile,Profil
+yg2_path_name_label_text,"the main program, src/main/yg2path.c",Name:,Nom :
+yg2_path_sex_label_text,"the main program, src/main/yg2path.c",Sex:,Sexe :
+yg2_path_age_label_text,"the main program, src/main/yg2path.c",Age:,Âge :
+yg2_path_hobby_label_text,"the main program, src/main/yg2path.c",Hobby:,Goûts:
+autosave_slot_label,"the main program, src/main/yg2path.c",AUTOSAVE,SAUVEGARDE AUTO
+autosave_slot_empty,"the main program, src/main/yg2path.c",No autosave yet,Aucune sauvegarde auto
+autosave_slot_locked,"the main program, src/main/yg2path.c",Autosave: load only,Sauvegarde auto : chargement seul
+autosave_age_now,"the main program, src/main/yg2path.c",just now,à l'instant
+autosave_age_minutes,"the main program, src/main/yg2path.c",%d min ago,il y a %d min
+autosave_age_hours,"the main program, src/main/yg2path.c",%d h ago,il y a %d h
+autosave_age_days,"the main program, src/main/yg2path.c",%d days ago,il y a %d jours
+save_anywhere_menu_help,"the main program, src/main/yg2path.c",Save the game where you stand.,Sauvegarder la partie sur place.
+save_pc_audio_output,"the main program, src/main/yg2path.c",Set audio output to mono or stereo.,Sortie audio en mono ou en stéréo.
+save_pc_folder_unusable,"the main program, src/main/yg2path.c",The save folder cannot be used.,Le dossier de sauvegarde est inutilisable.
+save_pc_folder_not_ready,"the main program, src/main/yg2path.c",The save folder is not ready.,Le dossier de sauvegarde n'est pas prêt.
+save_pc_check_folder,"the main program, src/main/yg2path.c",Please check the save folder.,Vérifie le dossier de sauvegarde.
+save_pc_checking_short,"the main program, src/main/yg2path.c",Checking save data.,Vérification des sauvegardes.
+save_pc_do_not_close,"the main program, src/main/yg2path.c",Please do not close the game.,Ne ferme pas le jeu.
+save_pc_checking,"the main program, src/main/yg2path.c",Checking save data. Please do not close the game.,Vérification des sauvegardes. Ne ferme pas le jeu.
+save_pc_preparing,"the main program, src/main/yg2path.c",Preparing the save folder. Please do not close the game.,Préparation du dossier de sauvegarde. Ne ferme pas le jeu.
+save_pc_prepare_failed,"the main program, src/main/yg2path.c",The save folder could not be prepared.,Le dossier de sauvegarde n'a pas pu être préparé.
+save_pc_prepare_question,"the main program, src/main/yg2path.c",The save folder is not ready. Do you want to prepare it?,Le dossier de sauvegarde n'est pas prêt. Le préparer ?
+save_pc_no_access,"the main program, src/main/yg2path.c",Unable to access the save folder.,Impossible d'accéder au dossier de sauvegarde.
+save_pc_no_space,"the main program, src/main/yg2path.c","Insufficient space in the save folder. Xenosaga Episode II requires 34KB of
+free space to save data.","Espace insuffisant dans le dossier de sauvegarde. Xenosaga Episode II
+a besoin de 34 Ko libres pour sauvegarder."
+save_pc_creating,"the main program, src/main/yg2path.c",Creating Xenosaga Episode II game data.,Création des données de Xenosaga Episode II.
+save_pc_saving,"the main program, src/main/yg2path.c",Saving. Please do not close the game.,Sauvegarde en cours. Ne ferme pas le jeu.
+save_pc_save_failed,"the main program, src/main/yg2path.c",Save failed. Check the save folder and try again.,Échec de la sauvegarde. Vérifie le dossier et réessaie.
+save_pc_loading,"the main program, src/main/yg2path.c",Loading. Please do not close the game.,Chargement en cours. Ne ferme pas le jeu.
+save_pc_load_failed,"the main program, src/main/yg2path.c",Load failed. Check the save folder and try again.,Échec du chargement. Vérifie le dossier et réessaie.
+save_pc_vibration,"the main program, src/main/yg2path.c",Set controller vibration.,Réglage des vibrations de la manette.
+save_slot_level_label_text,"the main program, src/main/save_screen.c",/ Lv ,/ Niv 
+save_slot_time_label_text,"the main program, src/main/save_screen.c",Time  /,Temps /
+save_slot_no_data_text,"the main program, src/main/save_screen.c",NO DATA,VIDE
+yg2_path_no_data_text,"the main program, src/main/yg2path.c",NO  DATA,AUCUNE DONNÉE
+menu_scene_selection,"the main program, src/main/menu_scene.c",  Selection,  Sélection

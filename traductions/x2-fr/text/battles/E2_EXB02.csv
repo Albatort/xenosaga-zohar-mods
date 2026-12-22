@@ -1,0 +1,16 @@
+id,context,original,text
+E2_EXB02:0,bat.msgPut,$zoom15;$colc0c0c0;Big Waaaaaaaave!,$zoom15;$colc0c0c0;Grosse vvvaaaague !
+E2_EXB02:1,bat.msgPut,$zoom15;$colc0c0c0;Seems unhappy.,$zoom15;$colc0c0c0;Il n'a pas l'air content.
+E2_EXB02:2,bat.namePut,$zoom13;Knuckle Crush (Strike),$zoom13;Brise-articulation (Impact)
+E2_EXB02:3,bat.namePut,$zoom13;Air Riding (Strike/L Stun),$zoom13;Raid aérien (Impact/Etourdissement L)
+E2_EXB02:4,bat.msgPut,$zoom15;$colc0c0c0;Deion starts to sniff around!,$zoom15;$colc0c0c0;Deion commence à renifler partout !
+E2_EXB02:5,bat.msgPut,$zoom15;$colc0c0c0;Charging towards the smell!,$zoom15;$colc0c0c0;Se précipite vers l'odeur!
+E2_EXB02:6,bat.namePut,$zoom13;Tail Slash (Slash),$zoom13;Coup de queue (Tranchant)
+E2_EXB02:7,bat.namePut,$zoom13;Heave (Strike),$zoom13;Projection (Impact)
+E2_EXB02:8,bat.namePut,$zoom13;Seed Bomb (Aura),$zoom13;Bombe psychique (Aura)
+E2_EXB02:9,bat.namePut,$zoom13;Quick,$zoom13;Célérité
+E2_EXB02:10,bat.namePut,$zoom13;Down Force (L Heavy),$zoom13;Réduction Force (Masse L)
+E2_EXB02:11,bat.namePut,$zoom13;Down Ether (L Ether PD),$zoom13;Réduction éther (Ether PD L)
+E2_EXB02:12,bat.namePut,$zoom13;Down P Def (L Weak),$zoom13;Réduction déf P (Faiblesse L)
+E2_EXB02:13,bat.namePut,$zoom13;Down E Def (L Ether DD),$zoom13;Réduction déf E (Ether DD L)
+E2_EXB02:14,bat.namePut,$zoom13;Medica,$zoom13;Médic

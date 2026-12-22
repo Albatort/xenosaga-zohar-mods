@@ -1,0 +1,20 @@
+id,context,original,text
+1920:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1920:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1920:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1920:127,Vector Section Station,[Vector Section Station]Board the transporter?<f>,[Station Vector]Monter dans la navette ?<f>
+1920:128,"talk.Msg, talk window",Move?<f>,Utiliser l'ascenseur ?<f>
+1920:129,"talk.Msg, talk window",Call the elevator?<f>,Appeler l'ascenseur ?<f>
+1920:130,"talk.Msg, talk window",Press the switch?<f>,Appuyer sur le bouton ?<f>
+1920:131,"talk.Msg, talk window",The elevator door is locked.,La porte de l'ascenseur est verrouillée.
+1920:132,"talk.Msg, talk window","Due to special nighttime security measures,\nentering the A.G.W.S. gate is prohibited.","En raison des mesures de sécurité nocturnes,\nl'entrée par le passage des A.G.W.S. est\ninterdite."
+1920:133,MOMO,[MOMO]I never thought we'd end up fighting them.\nIt feels rather strange.,[MOMO]Je n'aurais jamais pensé que nous finirions\npar les combattre. Ca me fait tout drôle.
+1920:134,Jr.,[Jr.]It's only an A.G.W.S. The pilots pick\nwhich side they're on. Don't get\nemotional about it.,[Jr.]Ce n'est qu'un A.G.W.S. Les pilotes\nchoisissent leur camp. Ne te laisse\npas envahir par tes émotions.
+1920:135,Shion,[Shion]I guess it all depends on who's piloting\nthem. But it's not something you can easily\nforget.,[Shion]Ca dépend de qui est le pilote. Mais\nce n'est pas quelque chose que tu peux\nfacilement mettre de côté.
+1920:136,MOMO,[MOMO]You didn't do anything wrong.\nI'm sorry.,[MOMO]Tu n'as rien à te reprocher.\nJe suis désolée.
+1920:137,Miyuki,"[Miyuki]See, look! The elevator is functional!\nJust look at it!","[Miyuki]Tu vois, regarde ! L'ascenseur fonctionne !\nRegarde !"
+1920:138,Shion,"[Shion]What do you mean, look at it? If\nthe elevator worked earlier, we \ncould have avoided unnecessary\nbattles.","[Shion]De quoi : ""Regarde !"" ? Si l'ascenseur\navait fonctionné tout à l'heure, nous\naurions pu éviter des combats inutiles."
+1920:139,Miyuki,"[Miyuki]That's true, but...see? Now we\ncan go to the research ward!","[Miyuki]C'est vrai, mais... tu vois ? Maintenant\non peut se rendre à l'aile de recherche !"
+1920:140,Shion,[Shion]Are you sure?,[Shion]Tu en es sûre ?
+1920:141,Miyuki,"[Miyuki]Of course! Come on. Let's hurry\nup. I'm sure KOS-MOS is\nwaiting, too!",[Miyuki]Bien sûr ! Allez. Viens vite. Je suis\ncertaine que KOS-MOS nous attend !
+1920:143,"extalk.Msg, balloon",Press <○>!<f>,Appuyer sur <○> !<f>

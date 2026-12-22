@@ -1,0 +1,32 @@
+id,context,original,text
+ST1250:37,speaker's name,/[label(Shopkeeper)],/[label(Marchand)]
+ST1250:59,Shopkeeper,"What is it? If you want something, talk to the clerk upstairs.","Que voulez-vous ? Si vous cherchez quelque chose, demandez au vendeur là-haut."
+ST1250:35,Shopkeeper,...Where did you hear about that?,...Où en avez-vous entendu parler ?
+ST1250:52,Shopkeeper,"Never mind, business is business. There's a man outside the shop. You'll know right away who I'm talking about because he's been watching you.","Peu importe, les affaires sont les affaires. Il y a un homme à l'extérieur du magasin. Vous savez de qui je veux parler car il vous surveille."
+ST1250:61,Shopkeeper,You should give that man some money.,Vous devriez donner un peu d'argent à cet homme.
+ST1250:50,Shopkeeper,"If you get what I'm talkin' about, get the hell out of here! You're keeping me from my work.","Si vous voyez de quoi je parle, dégagez d'ici ! Vous m'empêchez de travailler."
+ST1250:41,ST1250.<init>,Discovered Segment Address No. 2.,Vous avez découvert l'Adresse Fragmentaire No. 2.
+ST1250:51,ST1250.<init>,It is marked as Segment Address No. 2.,Il est inscrit Adresse Fragmentaire No. 2.
+ST1250:53,ST1250.<init>,"Segment Address No. 2, decoding complete.","Adresse Fragmentaire No. 2, décodage effectué."
+ST1250:46,Jank,"Hmm? You must really want to hear what I have to say for you to come all this way. Heh heh heh. Very well, if you want, I'll tell you some juicy inside info.","Hum ? Vous devez vraiment vouloir entendre ce que j'ai à dire si vous avez fait tout ce chemin. Hé hé hé. Très bien, je vais vous donner quelques infos croustillantes."
+ST1250:42,Jank,"Heh heh heh heh heh...
+","Hé hé hé hé hé...
+"
+ST1250:49,Jank,"I see, you are interested. Well then, first tell me your email address.","Je vois, vous êtes intéressé. Eh bien, premièrement, donnez-moi votre email."
+ST1250:60,Jank,"You never know who might be listening out there, so it's best to exchange valuable information by email.",On ne sait jamais qui pourrait écouter. Il est donc préférable d'utiliser les emails pour s'échanger des informations précieuses.
+ST1250:45,Jank,Heh heh heh...,Hé hé hé...
+ST1250:44,Jank,"Heh heh heh. Oh, don't worry. You won't regret it. Heh heh heh heh heh...","Hé hé hé. Oh, ne vous inquiétez pas. Vous n'allez pas le regretter. Hé hé hé hé hé..."
+ST1250:57,Jank,"Then, I'll send you email later. Enjoy it at your leisure. Heh heh heh...",Je vous enverrai un email plus tard. Profitez-en. Hé hé hé...
+ST1250:56,Jank,"That's too bad. You don't want to know about this juicy tidbit, huh?","C'est vraiment dommage. Vous ne voulez pas connaitre mon tuyau, hein ?"
+ST1250:43,Jank,Heh heh heh heh...,Hé hé hé hé...
+ST1250:48,Jank,"I see, so you've changed your mind. The curiosity is eating away at you, isn't it?","Je vois, alors vous avez changé d'avis. La curiosité vous ronge, n'est-ce pas ?"
+ST1250:40,Jank,Are you enjoying life? Heh heh heh heh heh...,Profitez-vous de la vie ? Hé hé hé hé hé...
+ST1250:58,ST1250.Talk_npc2_1,"Uh, if it's quick
+I'm sorry, I'm in a hurry","Euh, si c'est rapide
+Je suis désolé, je suis pressé"
+ST1250:54,ST1250.Talk_npc2_1,"Sure, that's fine
+No, I don't think so","Bien sûr, pas de problème
+Non, je ne pense pas"
+ST1250:47,ST1250.Talk_npc2_2,"I really want to know
+No thank you","Je veux vraiment savoir
+Non merci"

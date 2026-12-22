@@ -1,0 +1,10 @@
+id,context,original,text
+8745:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8745:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8745:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8745:115,Ziggy,[Ziggy]They've already attacked.<f>,[Ziggy]Ils sont déjà passés à l'attaque.<f>
+8745:117,Shion,[Shion]No...<f>,[Shion]Non...<f>
+8745:119,Shion,"[Shion]KOS-MOS, can you detect Shion?<f>","[Shion]KOS-MOS, détectes-tu Shion ?<f>"
+8745:121,KOS-MOS,[KOS-MOS]I detect life signs inside the room.\nOne matches those of Shion.<f>,[KOS-MOS]Je détecte des signes de vie à\nl'intérieur de cette chambre.\nIl y en a un qui correspond à\ncelui de Shion.<f>
+8745:123,KOS-MOS,"[KOS-MOS]In addition, there are three\nRealians of an unidentified type.<f>","[KOS-MOS]D'autre part, il y a trois Realians\nd'un type non identifié.<f>"
+8745:125,Shion,[Shion]Shion!<f>,[Shion]Shion !<f>

@@ -1,0 +1,17 @@
+id,context,original,text
+8515:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8515:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8515:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8515:113,Security Guard,"[Security Guard]ID, please.<f>","[Agent de Sécurité]Identifiant, s'il vous plaît.<f>"
+8515:115,Security Guard,[Security Guard]Wait a minute. You're with the 34th\nSpecial Transport Team?<f>,[Agent de Sécurité]Vous êtes de l'Equipe de Transport\nspécial numéro 34 ?<f>
+8515:117,Security Guard,[Security Guard]There was a report that your team\nwas attacked and destroyed.<f>,[Agent de Sécurité]Un rapport stipule que votre équipe\na été attaquée et détruite.<f>
+8515:119,Allen,"[Allen]Ah, um, yeah, we got lucky and\npassed out,<f>","[Allen]Ah, euh, ouais, nous avons eu de\nla chance car nous nous sommes\névanouis,<f>"
+8515:121,Allen,[Allen]so we escaped danger.<f>,[Allen]alors nous avons évité le pire.<f>
+8515:123,Security Guard,"[Security Guard]Glad to hear it. So, what happened\nto the cargo?<f>","[Agent de Sécurité]Heureux de l'entendre. Alors,\nqu'est-il arrivé à la cargaison ?<f>"
+8515:125,Shion,[Shion]The cargo?<f>,[Shion]La cargaison ?<f>
+8515:127,Security Guard,[Security Guard]The Realians.<f>,[Agent de Sécurité]Les Realians.<f>
+8515:129,Allen,"[Allen]Oh, they were all destroyed.<f>","[Allen]Oh, ils ont tous été détruits.<f>"
+8515:131,Security Guard,[Security Guard]I hope that doesn't delay the project.<f>,[Agent de Sécurité]J'espère que ça ne va pas\nretarder le projet.<f>
+8515:133,Security Guard,[Security Guard]A connection experiment using the\ntest subject is going to begin soon.\nYou should hurry.<f>,[Agent de Sécurité]Une tentative de connexion avec le\nsujet test va bientôt commencer.\nDépêchez-vous.<f>
+8515:135,Security Guard,[Security Guard]Supervisor Uzuki isn't going to be\nhappy if you keep Professor Mizrahi\nwaiting.<f>,[Agent de Sécurité]Le superviseur Uzuki ne sera pas\ntrès content si vous faites\nattendre le Professeur Mizrahi.<f>
+8515:137,Security Guard,[Security Guard]Professor Mizrahi's on the fourth\nfloor.<f>,[Agent de Sécurité]Le Professeur Mizrahi est au\nquatrième étage.<f>

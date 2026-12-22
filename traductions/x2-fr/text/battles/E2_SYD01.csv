@@ -1,0 +1,72 @@
+id,context,original,text
+E2_SYD01:1,bat.namePut,$zoom13;Memory of Time,$zoom13;Mémoire du temps
+E2_SYD01:2,bat.msgPut,$zoom15;$col7AF9FB;The end is here!,$zoom15;$col7AF9FB;C'est la fin !
+E2_SYD01:3,bat.msgPut,$zoom15;$col7AF9FB;Jammed weapon.,$zoom15;$col7AF9FB;Arme enrayée.
+E2_SYD01:4,bat.namePut,$zoom13;Alone in the Dark (Pierce/L Blind),$zoom13;Seul dans l'obscurité (Perforant/Aveuglement L)
+E2_SYD01:5,bat.namePut,$zoom13;Chilling Wind (Pierce/Ice/L Slow),$zoom13;Vent glacial (Perforant/Glace/Lenteur L)
+E2_SYD01:6,bat.namePut,$zoom13;Immolation (Fire),$zoom13;Immolation (Feu)
+E2_SYD01:7,bat.msgPut,$zoom15;$col7AF9FB;The end has come! There is no escape!,$zoom15;$col7AF9FB;C'est la fin ! Nulle fuite n'est possible !
+E2_SYD01:8,bat.namePut,$zoom13;Buried Alive (Strike),$zoom13;Enterré vivant (Impact)
+E2_SYD01:9,bat.namePut,$zoom13;Rotting Flesh (Pierce/HP Drain/L Weak),$zoom13;Chair pourrissante (Perforant/Absorption PV/Faiblesse L)
+E2_SYD01:10,bat.msgPut,$zoom15;$col7AF9FB;Checking how many rounds are left...,$zoom15;$col7AF9FB;Vérification du nombre de tours restant...
+E2_SYD01:11,bat.msgPut,$zoom21;$col7AF9FB;   1,$zoom21;$col7AF9FB; 1
+E2_SYD01:12,bat.msgPut,$zoom21;$col7AF9FB;   2,$zoom21;$col7AF9FB; 2
+E2_SYD01:13,bat.msgPut,$zoom21;$col7AF9FB;   3,$zoom21;$col7AF9FB; 3
+E2_SYD01:14,bat.msgPut,$zoom21;$col7AF9FB;   4,$zoom21;$col7AF9FB; 4
+E2_SYD01:15,bat.msgPut,$zoom21;$col7AF9FB;   5,$zoom21;$col7AF9FB; 5
+E2_SYD01:16,bat.msgPut,$zoom21;$col7AF9FB;   6,$zoom21;$col7AF9FB; 6
+E2_SYD01:17,bat.msgPut,$zoom21;$col7AF9FB;   7,$zoom21;$col7AF9FB; 7
+E2_SYD01:18,bat.msgPut,$zoom21;$col7AF9FB;   8,$zoom21;$col7AF9FB; 8
+E2_SYD01:19,bat.msgPut,$zoom21;$col7AF9FB;   9,$zoom21;$col7AF9FB; 9
+E2_SYD01:20,bat.msgPut,$zoom15;$col7AF9FB;Magazine empty.,$zoom15;$col7AF9FB;Chargeur vide.
+E2_SYD01:21,bat.namePut,$zoom13;Horror,$zoom13;Horreur
+E2_SYD01:22,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 1\n$col7AF9FB;The smell of fear strengthens his offense.$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 1\n$col7AF9FB;L'odeur de la peur renforce ses attaques.$colc0c0c0;
+E2_SYD01:23,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 2\n$col7AF9FB;The smell of fear strengthens his offense.$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 2\n$col7AF9FB;L'odeur de la peur renforce ses attaques.$colc0c0c0;
+E2_SYD01:24,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 3\n$col7AF9FB;The smell of fear strengthens his offense.$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 3\n$col7AF9FB;L'odeur de la peur renforce ses attaques.$colc0c0c0;
+E2_SYD01:25,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 4\n$col7AF9FB;The smell of fear strengthens his offense.$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 4\n$col7AF9FB;L'odeur de la peur renforce ses attaques.$colc0c0c0;
+E2_SYD01:26,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 5\n$col7AF9FB;The smell of fear strengthens his offense.$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 5\n$col7AF9FB;L'odeur de la peur renforce ses attaques.$colc0c0c0;
+E2_SYD01:27,bat.namePut,$zoom13;Terror,$zoom13;Terreur
+E2_SYD01:28,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 1\n$col7AF9FB;The smell of fear improves his dexterity.$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 1\n$col7AF9FB;L'odeur de la peur augmente sa dextérité.$colc0c0c0;
+E2_SYD01:29,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 2\n$col7AF9FB;The smell of fear improves his dexterity.$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 2\n$col7AF9FB;L'odeur de la peur augmente sa dextérité.$colc0c0c0;
+E2_SYD01:30,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 3\n$col7AF9FB;The smell of fear improves his dexterity.$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 3\n$col7AF9FB;L'odeur de la peur augmente sa dextérité.$colc0c0c0;
+E2_SYD01:31,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 4\n$col7AF9FB;The smell of fear improves his dexterity.$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 4\n$col7AF9FB;L'odeur de la peur augmente sa dextérité.$colc0c0c0;
+E2_SYD01:32,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 5\n$col7AF9FB;The smell of fear improves his dexterity.$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 5\n$col7AF9FB;L'odeur de la peur augmente sa dextérité.$colc0c0c0;
+E2_SYD01:33,bat.namePut,$zoom13;Panic,$zoom13;Panique
+E2_SYD01:34,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 1\n$col7AF9FB;The smell of fear increases his speed.$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 1\n$col7AF9FB;L'odeur de la peur augmente sa vitesse.$colc0c0c0;
+E2_SYD01:35,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 2\n$col7AF9FB;The smell of fear increases his speed.$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 2\n$col7AF9FB;L'odeur de la peur augmente sa vitesse.$colc0c0c0;
+E2_SYD01:36,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 3\n$col7AF9FB;The smell of fear increases his speed.$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 3\n$col7AF9FB;L'odeur de la peur augmente sa vitesse.$colc0c0c0;
+E2_SYD01:37,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 4\n$col7AF9FB;The smell of fear increases his speed.$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 4\n$col7AF9FB;L'odeur de la peur augmente sa vitesse.$colc0c0c0;
+E2_SYD01:38,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 5\n$col7AF9FB;The smell of fear increases his speed.$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 5\n$col7AF9FB;L'odeur de la peur augmente sa vitesse.$colc0c0c0;
+E2_SYD01:39,bat.namePut,$zoom13;Frenzy,$zoom13;Frénésie
+E2_SYD01:40,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 1\n$col7AF9FB;Now impervious to any frontal attack!$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 1\n$col7AF9FB;Désormais invulnérable aux attaques frontales !$colc0c0c0;
+E2_SYD01:41,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 2\n$col7AF9FB;Now impervious to any frontal attack!$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 2\n$col7AF9FB;Désormais invulnérable aux attaques frontales !$colc0c0c0;
+E2_SYD01:42,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 3\n$col7AF9FB;Now impervious to any frontal attack!$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 3\n$col7AF9FB;Désormais invulnérable aux attaques frontales !$colc0c0c0;
+E2_SYD01:43,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 4\n$col7AF9FB;Now impervious to any frontal attack!$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 4\n$col7AF9FB;Désormais invulnérable aux attaques frontales !$colc0c0c0;
+E2_SYD01:44,bat.msgPut,$zoom15;$colFAB2AA;Fear - Level 5\n$col7AF9FB;Now impervious to any frontal attack!$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Niveau 5\n$col7AF9FB;Désormais invulnérable aux attaques frontales !$colc0c0c0;
+E2_SYD01:45,bat.namePut,$zoom13;Soothing Words,$zoom13;Mots apaisants
+E2_SYD01:46,bat.msgPut,$zoom15;$colc0c0c0;The smell of fear has worn off\nand he has returned to normal.$colc0c0c0;,$zoom15;$colc0c0c0;L'odeur de la peur a disparu et il est redevenu normal.$colc0c0c0;
+E2_SYD01:47,bat.msgPut,$zoom15;$colFAB2AA;Fear - Maximum\n$col0fd0e0;He is overwhelmed!$colc0c0c0;\nFrenzy has worn off!$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Maximum\n$col0fd0e0;Il est submergé !$colc0c0c0;\nLa frénésie a cessé !$colc0c0c0;
+E2_SYD01:48,bat.msgPut,$zoom15;$colFAB2AA;Fear - Maximum\n$col0fd0e0;He is overwhelmed!$colc0c0c0;,$zoom15;$colFAB2AA;Peur - Maximum\n$col0fd0e0;Il est submergé !$colc0c0c0;
+E2_SYD01:49,bat.namePut,$zoom13;Reload >> Despair,$zoom13;Recharge >> Désespoir
+E2_SYD01:50,bat.namePut,$zoom13;Reload >> Misery,$zoom13;Recharge >> Douleur
+E2_SYD01:51,bat.namePut,$zoom13;Reload >> Sorrow,$zoom13;Recharge >> Tristesse
+E2_SYD01:52,bat.namePut,$zoom13;Reload >> Woe,$zoom13;Recharge >> Malheur
+E2_SYD01:53,bat.namePut,$zoom13;Single Shot (Pierce),$zoom13;Tir unique (Perforant)
+E2_SYD01:54,bat.namePut,$zoom13;Single Shot I (Pierce),$zoom13;Tir unique I (Perforant)
+E2_SYD01:55,bat.namePut,$zoom13;Single Shot II (Pierce),$zoom13;Tir unique II (Perforant)
+E2_SYD01:56,bat.namePut,$zoom13;Single Shot III (Pierce),$zoom13;Tir unique III (Perforant)
+E2_SYD01:57,bat.namePut,$zoom13;Single Shot IV (Pierce),$zoom13;Tir unique IV (Perforant)
+E2_SYD01:58,bat.namePut,$zoom13;Single Shot V (Pierce),$zoom13;Tir unique V (Perforant)
+E2_SYD01:59,bat.namePut,$zoom13;Single Shot VI (Pierce),$zoom13;Tir unique VI (Perforant)
+E2_SYD01:60,bat.namePut,$zoom13;Single Shot VII (Pierce),$zoom13;Tir unique VII (Perforant)
+E2_SYD01:61,bat.namePut,$zoom13;Single Shot VIII (Pierce),$zoom13;Tir unique VIII (Perforant)
+E2_SYD01:62,bat.namePut,$zoom13;Single Shot IX (Pierce),$zoom13;Tir unique IX (Perforant)
+E2_SYD01:63,bat.namePut,$zoom13;Rapid Fire I (Pierce),$zoom13;Tir rapide I (Perforant)
+E2_SYD01:64,bat.namePut,$zoom13;Rapid Fire II (Pierce),$zoom13;Tir rapide II (Perforant)
+E2_SYD01:65,bat.namePut,$zoom13;Rapid Fire III (Pierce),$zoom13;Tir rapide III (Perforant)
+E2_SYD01:66,bat.namePut,$zoom13;Rapid Fire IV (Pierce),$zoom13;Tir rapide IV (Perforant)
+E2_SYD01:67,bat.namePut,$zoom13;Rapid Fire V (Pierce),$zoom13;Tir rapide V (Perforant)
+E2_SYD01:68,bat.namePut,$zoom13;Rapid Fire VI (Pierce),$zoom13;Tir rapide VI (Perforant)
+E2_SYD01:69,bat.namePut,$zoom13;Rapid Fire VII (Pierce),$zoom13;Tir rapide VII (Perforant)
+E2_SYD01:70,bat.namePut,$zoom13;Rapid Fire VIII (Pierce),$zoom13;Tir rapide VIII (Perforant)
+E2_SYD01:71,bat.namePut,$zoom13;Rapid Fire - Final (Pierce),$zoom13;Tir rapide - Dernier (Perforant)

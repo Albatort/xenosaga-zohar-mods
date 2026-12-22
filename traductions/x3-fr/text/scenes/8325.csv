@@ -1,0 +1,12 @@
+id,context,original,text
+8325:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8325:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8325:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8325:113,Jr.,"[Jr.]Geez, what the hell is the military\nthinking keeping things like that\naround?<f>","[Jr.]Bon sang, qu'est-ce que l'armée\navait en tête pour conserver une\nchose pareille dans le coin ?<f>"
+8325:115,Jin,"[Jin]Yes, it's definitely not an admirable\nhobby.<f>","[Jin]Oui, ce n'est de toute évidence\npas recommandé.<f>"
+8325:117,Shion,"[Shion]Anyway, it looks like everyone's okay.<f>","[Shion]Quoi qu'il en soit,\ntout le monde va bien.<f>"
+8325:119,Allen,[Allen]Well we were able to recover\nKOS-MOS.<f>,[Allen]Et nous avons pu récupérer\nKOS-MOS.<f>
+8325:121,chaos,[chaos]Then there's no reason for us to\nstay here.<f>,[chaos]Alors nous n'avons plus de raison\nde rester là.<f>
+8325:123,chaos,[chaos]Let's return to the Durandal and\nhurry to the Elsa's rescue.<f>,[chaos]Retournons sur le Durandal\net allons secourir l'Elsa.<f>
+8325:125,Shion,[Shion]Yes.<f>,[Shion]Oui.<f>
+8325:127,Jr.,[Jr.]Yeah.<f>,[Jr.]Ouais.<f>

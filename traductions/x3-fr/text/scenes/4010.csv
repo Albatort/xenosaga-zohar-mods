@@ -1,0 +1,5 @@
+id,context,original,text
+4010:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+4010:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+4010:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+4010:127,"talk.Msg, talk window",Return to the Elsa?<f>,Retourner sur l'Elsa ?<f>

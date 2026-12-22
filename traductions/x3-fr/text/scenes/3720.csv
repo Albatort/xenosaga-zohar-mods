@@ -1,0 +1,25 @@
+id,context,original,text
+3720:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans les E.S. ?<f>
+3720:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3720:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre des E.S. ?<f>
+3720:127,Core Maintenance Lift,[Core Maintenance Lift]Go to the first floor?<f>,[Ascenseur de Maintenance]Aller au premier étage ?<f>
+3720:128,Core Maintenance Lift,[Core Maintenance Lift]Go to the fifth floor?<f>,[Ascenseur de Maintenance ]Aller au cinquième étage ?<f>
+3720:129,Core Maintenance Lift,[Core Maintenance Lift]Go to the second floor?<f>,[Ascenseur de Maintenance]Aller au deuxième étage ?<f>
+3720:130,"talk.Msg, talk window",Move?<f>,Utiliser l'ascenseur ?<f>
+3720:131,Shaft Elevator Control Panel,[Shaft Elevator Control Panel]Turn the shaft elevator on?<f>,[Panneau de Commande de l'Arbre]Démarrer l'ascenseur ?<f>
+3720:132,CAUTION,"[CAUTION]To stop the shaft, please press the console stop\nswitch after disengaging all eight locks inside\nthe shaft.","[ATTENTION]Pour arrêter l'arbre, appuyez sur l'interrupteur\nd'arrêt de la console après avoir libéré les\nhuit verrous à l'intérieur de l'arbre."
+3720:133,Shaft Control Panel,[Shaft Control Panel]Press the shaft stop switch?<f>,[Panneau de Commande de l'Arbre]Appuyer sur le bouton d'arrêt ?<f>
+3720:134,Shaft Control Panel,[Shaft Control Panel]The shaft is currently stopped.,[Panneau de Commande de l'Arbre]L'arbre est arrêté.
+3720:138,Shion,[Shion]The connecting passage to the Core Area\nshould be opened. Let's return to the\nfirst floor.,[Shion]L'accès menant au Noyau devrait être\nouvert. Retournons au premier étage.
+3720:139,Jin,[Jin]The connecting passage to the Core Area\nseems to be opened. Let's return to the\nfirst floor.,[Jin]L'accès menant au Noyau a l'air d'être\nouvert. Retournons au premier étage.
+3720:140,Jr.,[Jr.]The connecting passage to the Core Area\nis now open. Let's get back to the first floor.,[Jr.]L'accès menant au Noyau est ouvert.\nRetournons au premier étage.
+3720:141,MOMO,[MOMO]The connecting passage to the Core Area\nis now open. Let's get back to the first floor.,[MOMO]L'accès menant au Noyau du Merkabah est\nmaintenant ouvert. Retournons au premier\nétage.
+3720:142,Shaft Elevator,[Shaft Elevator]Please turn on the power of the control panel\non the fifth floor to use the shaft elevator.,[Ascenseur de l'Arbre]Veuillez mettre le panneau de commande du\ncinquième étage sous tension pour utiliser\nl'ascenseur.
+3720:143,Jr.,[Jr.]Where are we? And what's this huge cylinder?\nMOMO can you analyze the structure?,"[Jr.]Où sommes-nous ? Et c'est quoi cet énorme\ncylindre ? MOMO, peux-tu analyser la structure ?"
+3720:144,MOMO,[MOMO]Yes.<w20> This block seems to control\nthe Merkabah's power.,[MOMO]Oui.<w20> Cet endroit semble contrôler\nl'alimentation du Merkabah.
+3720:145,MOMO,[MOMO]The Core Area where Dr. Dmitri Yuriev is believed\nto be is north of this block.<f>,[MOMO]La Zone Centrale où est censé se trouver le\nDr. Dmitri Yuriev se trouve au nord d'ici.<f>
+3720:146,MOMO,[MOMO]To get to the Core Area we will need to stop\nthe shaft in the center of the cylinder from\nrotating and open the connecting passage.,"[MOMO]Pour accéder au Cœur du Merkabah, nous devons\narrêter l'arbre au centre du cylindre et ouvrir\nl'accès."
+3720:147,Jr.,"[Jr.]So, first we need to stop this huge shaft.<f>",[Jr.]Donc nous devons d'abord arrêter cet énorme\narbre.<f>
+3720:148,Jr.,[Jr.]Let's go!,[Jr.]Allons-y !
+3720:149,MOMO,[MOMO]That's it! That door is the connecting\npassage to the Core Area.,[MOMO]C'est là ! Cette porte est l'accès\nmenant au Noyau.
+3720:150,Jr.,[Jr.]Great! But how do we get there?,[Jr.]Super ! Mais comment on fait pour\ny arriver ?

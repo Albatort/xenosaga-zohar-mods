@@ -1,0 +1,13 @@
+id,context,original,text
+1900:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1900:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1900:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1900:131,"talk.Msg, talk window",Move?<f>,Utiliser l'ascenseur ?<f>
+1900:132,"talk.Msg, talk window",Call the elevator?<f>,Appeler l'ascenseur ?<f>
+1900:134,Jr.,[Jr.]<l3>Damn!<w15> A Gnosis breeding\narea.<w15> What the hell is my\nold man thinking?<w45>,[Jr.]<l3>Merde !<w15> C'est une zone de reproduction\npour Gnosis.<w15> Qu'est-ce que mon\nvieux peut bien avoir en tête ?<w45>
+1900:135,Shion,[Shion]<l3>This block was a Gnosis breeding\narea.<w15> I think we just made a\nmistake.<w45>,[Shion]<l3>Ce bloc servait de zone de reproduction\npour Gnosis.<w15> Je pense qu'on vient de\nfaire une boulette.<w45>
+1900:136,KOS-MOS,[KOS-MOS]<l3>This area is a Gnosis breeding\narea.<w15> We should leave this\narea quickly.<w45>,[KOS-MOS]<l3>Cet endroit est une zone de reproduction\npour Gnosis.<w15> Nous devrions évacuer\nrapidement.<w45>
+1900:137,Jin,[Jin]<l3>Hmm.<w15> It's a Gnosis\nbreeding area.<w15> Let's\nhurry onward.<w45>,[Jin]<l2>Hmm.<w15> C'est une zone de reproduction\npour Gnosis.<w15> Ne trainons pas.<w45>
+1900:138,MOMO,[MOMO]<l3>This block was a Gnosis\nbreeding area.<w15> We\nhave to hurry!<w45>,[MOMO]<l3>Ce bloc servait de zone de\nreproduction pour Gnosis.<w15>\nNous devons nous dépêcher !<w45>
+1900:139,chaos,[chaos]<l2>A Gnosis breeding area?<w15>\nWhere did that Gnosis go?<w45>,[chaos]<l2>Un élevage de Gnosis ?<w15>\nOù est-il parti ?<w45>
+1900:140,Ziggy,[Ziggy]<l4>It looks like this was a Gnosis breeding\narea.<w15> I'm concerned about\nwhere that Gnosis went.<w15> Let's\nhurry.<w45>,[Ziggy]<l4>On dirait qu'ils faisaient un\nélevage de Gnosis ici.<w15> Où est\nparti ce Gnosis d'ailleurs ?<w15>\nDépêchons-nous.<w45>

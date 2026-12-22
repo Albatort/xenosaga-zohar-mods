@@ -1,0 +1,124 @@
+id,context,original,text
+1270:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1270:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1270:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1270:112,Theodore,[Theodore]<l3>How's it going? Is that\n<ksegment file> proving\nuseful?<w45>,[Theodore]<l3>Comment ça va ? Ce\n<kfichier fragmentaire>\ns'est avéré utile ?<w45>
+1270:113,"extalk.KeyWait, keyword of a <k...> tag",segment file,fichier fragmentaire
+1270:114,Theodore,[Theodore]<l2>What is it? You want me to\nexplain segment files to you?<f>,[Theodore]<l3>Qu'y a-t-il ? Vous voulez\ndes explications sur les\nfichiers fragmentaires ?<f>
+1270:115,Theodore,"[Theodore]<l3>All right. If there's any part\nyou don't understand, come\nsee me anytime!<w45>","[Theodore]<l2>Très bien. Mais si vous voulez\nen savoir plus, revenez me voir !<w45>"
+1270:116,Theodore,[Theodore]<l1>Which explanation do you want to hear?<f>,[Theodore]<l1>Que voulez-vous savoir ?<f>
+1270:117,"talk.Sel, choices",Segment Files\nSegment Addresses\nDecoders\nGold Treasure Chests\nThere's nothing I want to hear.,Les Fichiers Fragmentaires\nLes Adresses Fragmentaires\nLes Décodeurs\nLes coffres en Or\nJe ne veux rien savoir.
+1270:118,Theodore,[Theodore]<l4>A segment file is a compact terminal\nthat stores and displays information\nabout the segment addresses which\nare found throughout the world.<w45>,[Theodore]<l4>Un fichier fragmentaire est un petit\ndispositif qui contient des informations\nsur une adresse fragmentaire qu'on peut\ntrouver un peu partout dans l'univers.<w45>
+1270:119,Theodore,"[Theodore]<l3>You can look up locations where\nyou've discovered addresses,<w20>\nwhat decoders you've obtained,<w20>","[Theodore]<l4>Vous pouvez voir les lieux où vous\navez découvert des adresses,<w20>\nquels décodeurs est en votre\npossession,<w20>"
+1270:120,Theodore,[Theodore]<l3>and information about the\nitems you've obtained from\nthe address.<w45>,[Theodore]<l3>et des informations sur\nles objets que vous avez\nobtenus par adresse.<w45>
+1270:121,Theodore,"[Theodore]<l3>""Segment address"" is a phrase used to\nrefer to passages constructed due to\nbugs in construction nanomachines.<w45>","[Theodore]<l4>""Les adresses fragmentaires"" est un terme\nqui fait référence aux zones créées\npar des bugs dans les constructions\nfaites par les nanomachines.<w45>"
+1270:122,Theodore,"[Theodore]<l2>The passages are normally blocked\nby locked, red doors.<w45>",[Theodore]<l2>Ces zones sont fermées par\ndes portes rouges.<w45>
+1270:123,Theodore,"[Theodore]<l3>Rumor has it some of them\nhave gold doors, but I've\nnever seen one of those.<w45>","[Theodore]<l3>La rumeur dit que certaines\nzones ont une porte en or,\nmais je n'en ai jamais vu.<w45>"
+1270:124,Theodore,[Theodore]<l3>They're special keys\nused for unlocking\nsegment address locks.<w45>,[Theodore]<l3>Ce sont des clés pour\ndéverrouiller  les portes\ndes adresses fragmentaires.<w45>
+1270:125,Theodore,"[Theodore]<l2>Each address has its\nown number,<w45>",[Theodore]<l2>Chaque adresse possède\nun numéro<w45>
+1270:126,Theodore,[Theodore]<l3>and can only be unlocked\nby using the decoder with\nthe corresponding number.<w45>,[Theodore]<l2>qui correspond à un décodeur\nunique.<w45>
+1270:127,Theodore,[Theodore]<l2>What's inside is different for\nevery treasure chest.<w45>,[Theodore]<l2>Ce qu'il y a à l'intérieur varie\nd'un coffre à trésor à l'autre. <w45>
+1270:128,Theodore,[Theodore]<l3>You can bet they've got\nreally useful items you\nwon't find anywhere else!<w45>,[Theodore]<l3>Mais vous pensez bien que vous y\ntrouverez des objets très pratiques\nque vous n'aurez pas ailleurs !<w45>
+1270:129,Theodore,"[Theodore]<l3>If you're lucky enough to\nget an item from a gold\ntreasure chest,<w45>","[Theodore]<l3>Si vous êtes chanceuse et\nque vous obtenez un objet\nd'un coffre en or,<w45>"
+1270:130,Theodore,[Theodore]<l2>you should check the contents\nwith your segment file!<w45>,[Theodore]<l2>vous devriez vérifier son contenu\navec votre fichier fragmentaire !<w45>
+1270:131,Jason,[Jason]<l1>Man...<w15>He did it again.<w45>,[Jason]<l1>Hé...<w15> Il a recommencé.<w45>
+1270:132,Guinness,[Guinness]<l2>I'm tired of dealing\nwith his screw-ups!<w45>,[Guinness]<l2>J'en ai assez de\nses bêtises !<w45>
+1270:133,Jason,[Jason]<l3>What are we supposed\nto tell our customers when\nhe does this?!<w45>,[Jason]<l3>Qu'est-ce qu'on est censé\ndire à nos clients quand\nça arrive ?<w45>
+1270:134,Guinness,[Guinness]<l1>All of this is <kSwaine>'s fault!<w45>,"[Guinness]<l2>Tout ça, c'est la faute de\n<kSwaine> !<w45>"
+1270:136,Jason,[Jason]<l4>Hmm? You want to know\nabout that guy? His name is\nTheodore Swaine. He's always\nscrewing up!<w45>,[Jason]<l4>Hum ? Vous voulez savoir\nson nom ? Il s'appelle\nTheodore Swaine. Et il\nn'arrête pas de merder !<w45>
+1270:137,Guinness,"[Guinness]<l4>Yeah, and he comes from a\nfamily of weird collectors! He's\nalways staring at some sort of\nnotepad thing!<w45>","[Guinness]<l4>Ouais, il fait partie d'une drôle\nde famille de collectionneurs !\nIl a toujours les yeux rivés\nsur une sorte de bloc-note !<w45>"
+1270:138,Jason,[Jason]<l1>I mean you helped us out but...<w45>,[Jason]<l1>C'est gentil de vouloir nous aider mais...<w45>
+1270:139,Guinness,[Guinness]<l1>Yeah...<w45>,[Guinness]<l1>Ouais...<w45>
+1270:140,Jason,[Jason]<l2>What the hell are we gonna\ndo without a carrier?<w45>,[Jason]<l2>Que va-t-on faire sans\ntransporteur maintenant ?<w45>
+1270:141,Guinness,[Guinness]<l1>Man. What should we do?<w45>,[Guinness]<l2>Hé ouais. Qu'est-ce\nqu'on va faire ?<w45>
+1270:142,Jason,[Jason]<l1>Maybe we should make a run for it?<w45>,[Jason]<l1>On devrait peut-être s'enfuir ?<w45>
+1270:143,Guinness,[Guinness]<l1>Let's go!<w45>,[Guinness]<l1>Allons-y !<w45>
+1270:144,Jason,[Jason]<l4>I guess the Zohar Project is\nentering its final stage now\nthat the integrated weapon\nsystems are complete.<w45>,[Jason]<l4>Je pense que le Projet Zohar\ndoit se terminer maintenant\nque l'intégration des systèmes\nd'armement est achevé.<w45>
+1270:145,Guinness,"[Guinness]<l4>Yeah, that's probably why there's been\nan increase in <kterrorist activity> by\ngroups that oppose the way Vector\nand the Federation do things.<w45>","[Guinness]<l5>Ouais, c'est probablement pour ça\nqu'il y a une augmentation de l'activité\ndes <kgroupes terroristes> qui sont\ncontre les agissements de Vector et\nde la Fédération.<w45>"
+1270:146,"extalk.KeyWait, keyword of a <k...> tag",terrorist activity,groupes terroristes
+1270:147,Jason,"[Jason]<l3>You mean Scientia?<w15> Just\nwhat is their problem with the\nFederation, anyway?<w45>",[Jason]<l3>Tu veux parler de Scientia ?<w15>\nMais qu'est-ce qu'il reproche\nà la Fédération ?<w45>
+1270:148,Guinness,"[Guinness]<l4>First of all, does Scientia even\nreally exist?<w15> I thought it was\njust a bunch of thugs who met\neach other through the U.M.N.<w45>","[Guinness]<l4>Est-ce que Scientia existe vraiment,\nd'abord ?<w15> Je pensais que c'était\njuste une bande de voyous qui\ns'étaient rencontrés sur l'U.M.N..<w45>"
+1270:149,Jason,[Jason]<l4>The Contact Subcommittee\nmanages the Zohar Project\nnow. Do you know who\nused to manage it before?<w45>,"[Jason]<l4>Désormais, C'est le Sous-comité\nde Contact qui dirige le Projet\nZohar. Sais-tu qui le dirigeait\navant ?<w45>"
+1270:150,Guinness,"[Guinness]<l5>Yeah.<w15> It was U-TIC.<w15> They\nused to be this grand group that\nsearched for Lost Jerusalem, but\nthe next thing you know, they're\na bunch of <kmilitant groups>.<w45>","[Guinness]<l5>Ouais.<w15> C'était l'U-TIC,\n<w15>l'organisation qui cherchait la\nJérusalem Perdue et qui, tout à\ncoup, est devenue un ramassis\n<kd'activistes>.<w45>"
+1270:151,"extalk.KeyWait, keyword of a <k...> tag",militant groups,d'activistes
+1270:152,Jason,"[Jason]<l3>You mean the Miltian Conflict, right?<w15>\nThe U-TIC Organization went into hiding\nafter that.<w45>","[Jason]<l3>Au moment du Conflit Miltian, c'est\nça ?<w15> Et après, l'U-TIC est devenue\nune organisation clandestine.<w45>"
+1270:153,Guinness,[Guinness]<l4>I'll never forget that tragedy.<w15>\nA lot of refugees came to this\nplanet as well as Second\nMiltia.<w45>,[Guinness]<l4>Je n'oublierai jamais cette tragédie.\n<w15>Un grand nombre de réfugiés sont venus\nsur cette planète ainsi que sur la\nSeconde Miltia.<w45>
+1270:154,Jason,[Jason]<l1>This is bad! Real bad!<w45>,[Jason]<l2>C'est pas bon !\nVraiment pas bon !<w45>
+1270:155,Guinness,"[Guinness]<l3>What are you so worried about?<w15>\nWe've always lived <kdangerously>,\nright?<w45>","[Guinness]<l3>Qu'est-ce qui te chagrine ?<w15>\nCa a toujours été <krisqué>,\nnon ?<w45>"
+1270:156,"extalk.KeyWait, keyword of a <k...> tag",dangerously,risqué
+1270:157,Jason,[Jason]<l3>Destroying the stuff that was\nhere attracted more attention\nthan we expected!<w45>,[Jason]<l4>La destruction de la marchandise\nqui était ici à attirer davantage\nl'attention que nous ne l'avions\nprévu !<w45>
+1270:158,Guinness,"[Guinness]<l4>Oh, really?<w15> Well, I guess\nwe'd better not hang around\nhere too long.<w15> Let's get going\nwith our next job!<w45>","[Guinness]<l4>Oh, tu crois ?<w15> Eh bien, nous\nferions mieux de déguerpir.<w15>\nPartons faire notre prochaine\nlivraison !<w45>"
+1270:159,Helen,[Helen]<l1>I'm glad I came here!<w45>,[Helen]<l1>Je suis heureuse d'être venue !<w45>
+1270:160,Gabriel,[Gabriel]<l2>Why are you saying that\nall of a sudden?<w45>,[Gabriel]<l2>Pourquoi tu dis ça\ntout d'un coup ?<w45>
+1270:161,Helen,[Helen]<l4>All the news is talking about the\nFederation and the Immigrant\nFleet fighting and the expansion\nof the Gnosis phenomenon.<w45>,[Helen]<l4>Tous les médias parlent du conflit\nentre la Fédération et la Flotte\ndes Immigrants ou de l'accroissement\ndu phénomène Gnosis.<w45>
+1270:162,Helen,"[Helen]<l5>I was worried that the whole\nstar cluster might be falling\ninto chaos, but now I see\nthey're still working to get\nrid of the Gnosis.<w45>","[Helen]<l4>J'ai craint que tout le système\nsoit tombé dans le chaos, mais je\nvois maintenant qu'ils font tout\npour nous protéger des Gnosis.<w45>"
+1270:163,Gabriel,"[Gabriel]<l4>Yeah, with the future of the human\nrace at stake, maybe this isn't the\ntime to be having petty squabbles\nwith the <kImmigrant Fleet>.<w45>","[Gabriel]<l4>Oui, avec l'avenir de la race humaine\nen jeu, il vaut peut-être mieux\nmettre de côté les petites querelles\navec la <kFlotte des Immigrants>.<w45>"
+1270:164,"extalk.KeyWait, keyword of a <k...> tag",Immigrant Fleet,Flotte des Immigrants
+1270:165,Helen,"[Helen]<l4>They may have had differences\nwith the Federation in the past,\nbut we all originally came from\nLost Jerusalem.<w45>","[Helen]<l4>Ils ont peut-être eu des différents\navec la Fédération dans le passé,\nmais nous venons tous de la\nJérusalem Perdue en fin de compte.<w45>"
+1270:166,Gabriel,[Gabriel]<l4>I think it's up to us now\nto make sure that we\ndon't repeat the mistakes\nof the past.<w45>,[Gabriel]<l3>C'est désormais à nous de\nne pas répéter les erreurs\ndu passé.<w45>
+1270:167,Helen,"[Helen]<l3>Lately, I've had this vague\nanxiousness and I haven't\nbeen able to sleep well.<w45>",[Helen]<l3>J'étais tellement inquiète\nque je n'ai pas réussi à\ndormir cette nuit.<w45>
+1270:168,Gabriel,[Gabriel]<l3>Anxious?<w15> About the future?<w15>\nOr about the <kpolitical situation>\nover the past year?<w45>,[Gabriel]<l3>Inquiète ?<w15> A propos de l'avenir ?<w15>\nOu à cause de la <ksituation politique>\nde ces dernières années ?<w45>
+1270:169,"extalk.KeyWait, keyword of a <k...> tag",political situation,situation politique
+1270:170,Helen,"[Helen]<l5>I try not to pay attention, but I\nkeep hearing about the U-TIC\nOrganization.<w15> Weren't they\nsupposed to have perished in the\nMiltian Conflict fifteen years ago?<w45>","[Helen]<l5>J'essaie de ne pas y prêter attention,\nmais je ne cesse d'entendre parler\nde l'Organisation U-TIC.<w15> Ne sont-ils\npas censés avoir péri pendant le\nConflit Miltian il y a quinze ans ?<w45>"
+1270:171,Gabriel,"[Gabriel]<l2>Oh, that.<w15> Yeah, officially,\nthat's what happened.<w45>","[Gabriel]<l3>Ah, c'est pour ça.<w15> Ouais,\nofficiellement, c'est ce qui\ns'est passé.<w45>"
+1270:172,Gabriel,"[Gabriel]<l5>But if you start to dig a little, the current\nsituation is very similar to Miltia fifteen\nyears ago with the Zohar activation\nexperiments and the appearance of\nan unknown organization.<w45>","[Gabriel]<l5>Et si tu y réfléchis un peu, la situation\nactuelle est similaire à celle de Miltia il y\na quinze ans avec les expériences sur\nl'activation du Zohar et l'émergence d'une\norganisation inconnue.<w45>"
+1270:173,Helen,"[Helen]<l4>Member Juli Mizrahi of the\nContact Subcommittee was\nProfessor Joachim Mizrahi's\nwife, right?<w45>",[Helen]<l3>Juli Mizrahi du Sous-Comité de\nContact était bien la femme du\nProfesseur Joachim Mizrahi ?<w45>
+1270:174,Gabriel,[Gabriel]<l2>That's what they say.<w15> She's\none <ktough> woman.<w45>,[Gabriel]<l2>A ce qu'il paraît.<w15> C'est\nune femme <kcourageuse>.<w45>
+1270:175,"extalk.KeyWait, keyword of a <k...> tag",tough,courageuse
+1270:176,Helen,"[Helen]<l4>True.<w15> It sounds good to\nsay you're carrying on your late\nhusband's will, but he was aiding\nU-TIC, you know?<w45>","[Helen]<l4>C'est vrai.<w15> C'est une bonne chose\nde perpétrer la volonté de son\nmari, mais tu savais qu'il\ncollaborait avec l'U-TIC ?<w45>"
+1270:177,Gabriel,[Gabriel]<l4>I wouldn't be so sure about that.<w15>\nI can't imagine a genius like Professor\nMizrahi cooperating with a group of\nfanatics without a good reason.<w45>,[Gabriel]<l4>Je n'en suis pas si sûr.<w15> J'ai peine\nà imaginer un tel génie coopérer avec\nce groupe de fanatique sans une bonne\nraison.<w45>
+1270:178,Helen,[Helen]<l3>It sounds like the joint demonstration\nended successfully without any terrorist\nactivities.<w45>,[Helen]<l3>On dirait bien qu'aucun\ngroupe terroriste n'a\nperturbé la démonstration.<w45>
+1270:179,Gabriel,[Gabriel]<l4>Yeah.<w15> But Scientia and the\nothers only appear on the net.<w15>\nI wonder <kwhat they do> the\nrest of the time.<w45>,[Gabriel]<l4>Oui.<w15> Mais Scientia et les autres\nn'agissent que sur le net.<w15> Que\npeuvent-ils <kfaire>le reste\ndu temps ?<w45>
+1270:180,"extalk.KeyWait, keyword of a <k...> tag",what they do,faire
+1270:181,Helen,"[Helen]<l5>You mean their day jobs?<w15> Since\nthey can even hack into Vector's main\nserver, it wouldn't be too surprising if\nthey had someone working on the\ninside.<w45>","[Helen]<l5>Tu veux parler de leur vrai travail ?<w15>\nVu qu'ils ont réussi à pirater le\nserveur principal de Vector, ça ne\nm'étonnerai pas qu'ils aient un\nmembre qui y travaille.<w45>"
+1270:182,Gabriel,"[Gabriel]<l4>Right.<w15> We call them terrorists,\nbut they're still normal people.\nThey might live and work right\nnext to us.<w45>","[Gabriel]<l4>C'est vrai.<w15> Ce sont des terroristes,\nmais ce sont aussi des personnes.\nIl est possible qu'ils vivent et\ntravaillent juste à côté de nous.<w45>"
+1270:183,Arthur,[Arthur]<l2>You've seen that <kbig building> on\nthe coast?<w45>,[Arthur]<l2>Vous avez vu ce <kgros bâtiment>\nsur la côte ?<w45>
+1270:184,"extalk.KeyWait, keyword of a <k...> tag",big building,gros bâtiment
+1270:185,Arthur,[Arthur]<l3>I heard it's a place that studies\nan infinite energy source!<w15> I\nwonder if that's really true.<w45>,[Arthur]<l3>Il parait qu'ils y étudient\nune source d'énergie infinie !<w15>\nJe me demande si c'est vrai.<w45>
+1270:186,Arthur,"[Arthur]<l2>If it is, I want to go\nsee it sometime!<w45>","[Arthur]<l2>Si c'est le cas, j'aimerais\naller voir ça !<w45>"
+1270:187,Arthur,[Arthur]<l2>Hey!<w15> Was Miltia\nkind of like Second Miltia?<w45>,[Arthur]<l2>Hé !<w15> Est-ce que Miltia\nressemblait à la Seconde Miltia ?<w45>
+1270:188,Marie,"[Marie]<l5>It was a beautiful planet, filled with life.<w15>\nIf only that <kconflict> hadn't occurred,\nit might have been the second most\nprosperous planet in the Federation,\nonly behind this one.<w45>","[Marie]<l5>C'était une planète magnifique, pleine de vie.<w15>\nSi seulement ce <kconflit> n'était pas arrivé,\nelle aurait été la deuxième planète la plus\nprospère de la Fédération après la Cinquième\nJérusalem.<w45>"
+1270:189,"extalk.KeyWait, keyword of a <k...> tag",conflict,conflit
+1270:190,Arthur,[Arthur]<l2>Why did the war on\nMiltia happen?<w45>,[Arthur]<l2>Pourquoi il y a eu la\nguerre sur Miltia ?<w45>
+1270:191,Marie,[Marie]<l5>Some say it was a civilian\nuprising. Others say it was\nsparked by terrorist acts.\nNo one knows what really\nhappened.<w45>,"[Marie]<l5>Certains disent qu'il y a eu\nune révolte, d'autres que c'est\nà cause d'actes terroristes.\nPersonne ne sait ce qui s'est\nréellement passé.<w45>"
+1270:192,Arthur,"[Arthur]<l2>Hey!<w15> Realians never\n<kbreak down>, right?<w45>",[Arthur]<l2>Hé !<w15> C'est vrai que les Realians\nne se <kdétraquent>jamais ?<w45>
+1270:193,"extalk.KeyWait, keyword of a <k...> tag",break down,détraquent
+1270:194,Arthur,"[Arthur]<l5>I heard that once, a long,\nlong time ago, a whole lot\nof Realians broke down.\nBut that doesn't happen\nanymore, right?<w45>","[Arthur]<l5>On m'a dit qu'une fois, il y\na très, très longtemps, tout\nun groupe de Realians s'étaient\ndétraqués. Mais ça ne peut plus\narriver, hein ?<w45>"
+1270:195,Arthur,"[Arthur]<l4>I heard about the joint\ndemonstration!<w15> A robot\neven cooler than <kA.G.W.S.s>\nwas there, right?<w45>","[Arthur]<l4>J'ai entendu parler de la\ndémonstration !<w15> Il y avait un\nrobot encore plus cool que des\n<kA.G.W.S.>, pas vrai ?<w45>"
+1270:196,"extalk.KeyWait, keyword of a <k...> tag",A.G.W.S.s,A.G.W.S.
+1270:197,Arthur,"[Arthur]<l3>If they have a new weapon, does\nthat mean A.G.W.S.s are going\naway? But I wanted to become a pilot!<w45>","[Arthur]<l5>S'ils produisent une nouvelle\narme, est-ce que ça veut dire\nqu'ils ne vont plus avoir besoin\ndes A.G.W.S. ? Mais je voulais\ndevenir pilote moi !<w45>"
+1270:198,Marie,[Marie]<l2>The <kpark> up ahead is\na popular spot for couples.<w45>,"[Marie]<l2>Le <kparc>, là-bas, est connu\ndes couples d'amoureux.<w45>"
+1270:199,"extalk.KeyWait, keyword of a <k...> tag",park,parc
+1270:200,Marie,[Marie]<l2>The view is wonderful. You\nshould go at least once.<w45>,[Marie]<l2>La vue est magnifique. Vous devriez\ny aller au moins une fois.<w45>
+1270:201,Marie,"[Marie]<l3>Wouldn't it be nice to take\na trip together, now that our\nchildren are grown?<w45>","[Marie]<l3>Ca serait bien de voyager\ntous les deux, maintenant\nque nos enfants ont grandi.<w45>"
+1270:202,Nick,"[Nick]<l2>Hmm, yes.<w15> But, you know,<w15>\nI really don't like those <kgate jumps>!<w45>","[Nick]<l2>Hum, oui.<w15> Mais<w15> je n'aime pas\ntrop ces <ksauts de porte>!<w45>"
+1270:203,"extalk.KeyWait, keyword of a <k...> tag",gate jumps,sauts de porte
+1270:204,Marie,[Marie]<l4>What are you talking about?<w15>\nDon't you love that sudden\nlurching feeling at the\nmoment of the jump?<w45>,[Marie]<l3>Qu'est-ce que tu racontes ?\n<w15>Tu n'aimes pas les secousses\nau moment du saut ?<w45>
+1270:205,Nick,"[Nick]<l3>Well, yeah, but just think about it!\nThe space outside the hyper-tube\nis filled with weird material!<w45>","[Nick]<l4>Eh bien, oui, mais essaie de\ncomprendre ! L'espace situé à\nl'extérieur de l'hyper-tube est\nplein de matériaux étranges !<w45>"
+1270:206,Nick,"[Nick]<l4>And on top of that, they say\nthat the chance of encountering\nGnosis inside hyperspace has\nincreased lately!<w45>","[Nick]<l4>Et pour couronner le tout,\nles chances de rencontrer\ndes Gnosis en hyperespace\nont augmenté dernièrement !<w45>"
+1270:207,Marie,[Marie]<l3>It seems some young folks\nthese days are suspicious\nabout what Vector is doing.<w45>,[Marie]<l3>Il parait qu'en ce moment\ndes jeunes se méfieraient\ndes activités de Vector.<w45>
+1270:208,Nick,[Nick]<l4>That's utterly ridiculous!<w15>\nWe're able to live in <kcomfort>\nthanks to Vector! What are\nthose kids complaining about?!<w45>,[Nick]<l4>C'est aberrant !<w15> Nous vivons\n<kconfortablement>grâce à\nVector ! Qu'est-ce qu'ils peuvent\nbien leur reprocher ?<w45>
+1270:209,"extalk.KeyWait, keyword of a <k...> tag",comfort,confortablement
+1270:210,Marie,"[Marie]<l3>That's true.<w15> If Vector disappeared, \nwe wouldn't be able to do\nanything in our lives.<w45>","[Marie]<l3>C'est bien vrai.<w15>\nSans Vector, nous ne\npourrions plus vivre.<w45>"
+1270:211,Nick,"[Nick]<l4>Although, I do think they're \nspreading more information\nthan necessary through the\nU.M.N.<w45>","[Nick]<l4>Cependant, je pense vraiment\nqu'ils diffusent bien plus\nd'informations que nécessaire\npar l'U.M.N.<w45>"
+1270:212,Nick,"[Nick]<l3>Well, what do you think of\nmy <kfashion>?<w15> Don't I have\na cool, modern look?<w45>",[Nick]<l3>Que pensez-vous de mon <klook>?\n<w15>N'ai-je pas l'air cool et moderne\ncomme ça ?<w45>
+1270:213,"extalk.KeyWait, keyword of a <k...> tag",fashion,look
+1270:214,Nick,"[Nick]<l4>There's a lot of different fashion\ntrends throughout the star cluster,\nbut information through the U.M.N.\nkeeps it all current.<w45>","[Nick]<l4>Il y a beaucoup de modes différentes\ndans le système, mais l'U.M.N. met\nconstamment les informations à\njour.<w45>"
+1270:215,Nick,[Nick]<l2>My <kback>'s been hurting\nso much lately.<w45>,[Nick]<l2>Mon <kdos> me fait souffrir\nhorriblement depuis peu.<w45>
+1270:216,"extalk.KeyWait, keyword of a <k...> tag",back,dos
+1270:217,Nick,"[Nick]<l4>An elderly lady in my neighborhood\nhad her back pain cured with nano-\ntreatment, but I just can't bring\nmyself to trust it.<w45>",[Nick]<l4>Une vieille dame de mon quartier\na été guérie grâce un nano-\ntraitement. Mais je ne fais\npas confiance à ces choses.<w45>
+1270:218,Void,"[Void]<l4>You can listen to an explanation\nabout that thing floating in the sky.<w15>\nYou wonder about <kthat thing> too,\nright?<w60>","[Void]<l4>Je peux vous dire ce qu'est cette\nchose qui flotte dans le ciel.<w15>\nVous vous demandez ce qu'est\n<kcette chose>, n'est-ce pas ?<w60>"
+1270:219,"extalk.KeyWait, keyword of a <k...> tag",that thing,cette chose
+1270:220,Void,"[Void]<l4>There's a lot of rumors lately\nabout that giant thing, but it's\nactually an anti-Gnosis weapon\ncalled the Merkabah!<w45>","[Void]<l4>Beaucoup de rumeurs circulent\nà propos de ce gros truc, mais\nc'est en réalité une arme\nanti-Gnosis du nom de Merkabah !<w45>"
+1270:221,Void,"[Void]<l2>Maybe you already know, but\nthis is the <kMerkabah showroom>!<w45>","[Void]<l2>La <ksalle d'exposition> du Merkabah est\nici, mais vous le savez peut-être déjà !<w45>"
+1270:222,"extalk.KeyWait, keyword of a <k...> tag",Merkabah showroom,salle d'exposition
+1270:223,Void,"[Void]<l4>If for some reason you wind\nup going to the facility on the\ncoast, you might want to study\nup about it here first!<w45>","[Void]<l4>Si pour quelque raison que ce\nsoit vous risquez d'aller dans\nle bâtiment sur la côte, vous\ndevriez aller y jeter un œil !<w45>"
+1270:224,Void,"[Void]<l4>I heard you're friends with the\npeople in Vector!<w15> So, you\nprobably know a lot about\nthe <kjoint demonstration>, huh?<w45>","[Void]<l5>J'ai su que vous étiez amis avec\nles gars de Vector ! <w15>Alors vous\ndevez être au courant de beaucoup\nde choses sur la <kdémonstration>,\nhein ?<w45>"
+1270:225,"extalk.KeyWait, keyword of a <k...> tag",joint demonstration,démonstration
+1270:226,Void,"[Void]<l3>Well, I heard, too!<w15> The Federation's\nnew weapon isn't something huge\nlike the Rhine Maiden!<w45>","[Void]<l4>Moi aussi, je sais un truc !\n<w15>La nouvelle arme de la Fédération\nn'est pas aussi énorme que la\nVierge du Rhin !<w45>"
+1270:227,Void,"[Void]<l4>Well, well.<w15> You went to\nsee the joint demonstration?<w45>\nI guess it's goodbye for that\n<kold android>.<w45>","[Void]<l4>Alors, alors ?<w15> Vous avez vu\nla démonstration ?<w45> Je crois\nqu'on peut dire au revoir à\nce <kvieil androïde>.<w45>"
+1270:228,"extalk.KeyWait, keyword of a <k...> tag",old android,vieil androïde
+1270:229,Void,[Void]<l3>They're going to dispose of it.<w15>\nThe people who worked on its\ndevelopment must be pretty sad.<w45>,[Void]<l3>Ils vont l'envoyer à la casse.<w15>\nLes ingénieurs qui ont travaillé\ndessus doivent être triste.<w45>
+1270:230,Theodore,[Theodore]<l4>Oh! I'd just been wondering\nwhat to do about all these \npackages scattered all over\nthe place!<w15> Thank you!<w45>,[Theodore]<l3>Oh ! Je me demandais justement\ncomment j'allais faire avec\ntous ces paquets !<w15> Merci !<w45>
+1270:231,Theodore,"[Theodore]<l2>It's not much, but let\nme give you this file!<w45>","[Theodore]<l3>Ce n'est pas grand chose, mais\npermettez-moi de vous donner\nce fichier !<w45>"
+1270:232,"talk.Sys, system window",You obtained a segment file.,Vous avez obtenu un fichier fragmentaire.

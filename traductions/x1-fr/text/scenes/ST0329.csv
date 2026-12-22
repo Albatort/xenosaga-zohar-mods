@@ -1,0 +1,12 @@
+id,context,original,text
+ST0329:218,ST0329.<init>,"Press partition switch?
+","Appuyer sur le bouton ?
+"
+ST0329:217,ST0329.<init>,No response.,Pas de réponse.
+ST0329:214,ST0329.<init>,Discovered Segment Address No. 18.,Vous avez découvert l'Adresse Fragmentaire No. 18.
+ST0329:216,ST0329.<init>,It is marked as Segment Address No. 18.,Il est inscrit Adresse Fragmentaire No. 18.
+ST0329:219,ST0329.<init>,"Segment Address No. 18, decoding complete.","Adresse Fragmentaire No. 18, décodage effectué."
+ST0329:215,ST0329.<init>,Exit the EVS (Environmental Simulator)?,Sortir de l'EVS (Simulateur Environnemental) ?
+ST0329:220,ST0329.KickEvent,"Yes
+No","Oui
+Non"

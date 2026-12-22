@@ -1,0 +1,146 @@
+id,context,original,text
+ST0010:221,Allen,"Uh-oh...A summons to the bridge is never a good sign. You better hurry or you'll never hear the end of it, if the report is late.","Oh-oh... Une convocation sur le pont n'est jamais bon signe. Vous feriez mieux de vous dépêcher ou vous n'en finirez jamais, si vous arrivez en retard."
+ST0010:213,Allen,"The Captain is an easygoing guy, but the Commander on the other hand...","Le Capitaine est un type bien, par contre le Commandant c'est une autre histoire..."
+ST0010:117,Allen,"Cherenkov, was it? He's not exactly the nicest guy...","Cherenkov, c'est ça ? Il n'est pas vraiment très agréable..."
+ST0010:249,Allen,"You should hurry to the bridge. You'll never hear the end of it, if the report is late.","Vous devriez vous dépêcher d'aller sur le pont. Vous n'en finirez jamais, si vous faites votre rapport en retard."
+ST0010:137,Togashi,"Enlighten those jarheads, will ya? Tell them that developmental research is a living, breathing thing.","Eclairez ces têtes brûlées, voulez-vous ? Dites-leur que la recherche expérimentale est une chose vivante, qui respire."
+ST0010:179,Togashi,"No matter how you slice it, those military guys are just a rough bunch.","Peu importe ce que vous en pensez, ces militaires sont vraiment une bande de brutes."
+ST0010:128,Togashi,"Chief, just what did they expect to gain by assigning us to this fleet?","Chef, qu'espéraient-ils obtenir en nous assignant à cette flotte ?"
+ST0010:147,Togashi,"How are we supposed to function as escorts, anyway? Surely they're not counting on a weapon that's still in development.",Comment sommes-nous censés servir d'escorte de toute façon ? Ils ne comptaient certainement pas sur une arme encore en développement.
+ST0010:123,Basil,"Chief, I've been meaning to ask you, but why are you so devoted to KOS-MOS' aesthetic sensitivity system? I think we should be focusing our research on KOS-MOS' outlying systems in order to develop her weaponry.","Chef, je voulais vous demander, mais pourquoi
+êtes-vous si dévouée au système de sensibilité esthétique de KOS-MOS ? Je pense que nous devrions concentrer nos recherches sur les systèmes périphériques de KOS-MOS pour développer son armement."
+ST0010:127,Basil,"Chief, it seemed as though you intentionally caused the last test to fail...I can't tell if you want KOS-MOS to be functional or not, but remember that KOS-MOS
+doesn't exist for you alone.","Chef, c'était comme si vous aviez intentionnellement causé l'échec du dernier test... Je ne saurais dire si vous voulez que KOS-MOS soit fonctionnelle ou non,
+mais souvenez-vous qu'elle n'a pas été créée uniquement pour vous."
+ST0010:162,Basil,I'd really like to see our research make more definitive and substantial progress.,J'aimerais vraiment que nos recherches progressent plus vite de manière définitive.
+ST0010:223,Karol Hadji,"Umm...Chief, there was a strange interference earlier. Did anything unusual happen during the dive?","Hum... Chef, il y a eu une drôle interférence tout à l'heure. S'est-il passé quelque chose d'inhabituelle pendant la plongée ?"
+ST0010:218,Karol Hadji,There's no record of it in our log. I don't know what to make of it.,Il n'y a pas eu d'enregistrement dans notre registre. J'ignore pourquoi.
+ST0010:159,Karol Hadji,I think developing psychological algorithms might be a job more suited for psychics...,Je pense que le développement des algorithmes psychologiques doit être un boulot plus adapté pour les médiums...
+ST0010:124,Karol Hadji,"Chief, do you think KOS-MOS will really be effective against them? I'm worried.","Chef, pensez-vous vraiment que KOS-MOS sera efficace contre eux ? Je suis inquiète."
+ST0010:122,John Bell,"Chief, I understand you have your reasons, but a machine is only as meaningful as the functional goals it fulfills. Perhaps KOS-MOS would be happiest if she was able to demonstrate her full capabilities?","Chef, je comprend que vous ayez vos raisons, mais une machine n'a d'intérêt que dans des objectifs à accomplir. KOS-MOS ne serait-elle pas plus heureuse si elle pouvait nous montrer toutes ses capacités ?"
+ST0010:133,John Bell,"Chief, your actions make me feel as though you're running away from your responsibilities as an engineer.","Chef, vos agissements me donnent l'impression que vous fuyez vos responsabilités en tant qu'ingénieur."
+ST0010:151,Evelyn,I can't wait to see KOS-MOS actually get up and around.,Je suis impatiente de voir KOS-MOS se lever.
+ST0010:173,Evelyn,"KOS-MOS' motor control system was designed so that her motions are more graceful than those of humans. Simulations are useful, but I'd like to get her in action, and check the load on her actuator and frame.","Le système de contrôle moteur de KOS-MOS a été réalisé pour qu'elle ait des mouvements plus
+élégants que ceux des humains. Les simulations sont utiles, mais j'aimerais la voir en action, afin de vérifier son déclencheur et son châssis. "
+ST0010:104,Evelyn,"A humanoid machine, more graceful than any human. Isn't that incredible?","Un androïde, plus élégante que n'importe quel humain. N'est-ce pas incroyable ?"
+ST0010:138,Shion,"Evelyn, is it just me, or are you starting to sound like Miyuki?","Evelyn, c'est moi ou tu commences à parler comme Miyuki ?"
+ST0010:227,Evelyn,W-what?! No way! I am NOT like Miyuki at all!,Q-quoi ?! Pas du tout ! Je ne suis PAS du tout comme Miyuki !
+ST0010:219,Shion,"Uh, umm...which way was the bridge again?","Euh, hum... De quel côté se trouve le pont déjà ?"
+ST0010:238,Allen,"What? Not again, Chief! You really need to do something about your bad sense of direction.","Quoi ? Pas encore, Chef ! Vous devriez vraiment faire quelque chose en ce qui concerne votre mauvais sens de l'orientation."
+ST0010:195,Allen,"Okay, there's a map posted on the information board just outside of the lab. You can check out how to get to the bridge from there.",Il y a une carte sur le panneau d'affichage juste à la sortie du labo. Vous pouvez la consulter pour savoir comment aller vers le pont.
+ST0010:168,Allen,"If you get lost, just use the information boards to reorient yourself. Okay, Chief?","Si jamais vous vous perdez, retournez voir le panneau d'affichage. D'accord, Chef ?"
+ST0010:187,Togashi,"Oh, hey Chief. Allen just left to take care of some errands.","Oh, Chef. Allen vient de partir faire quelques courses."
+ST0010:193,Shion,"Oh? I guess we just missed each other. Thanks, I'll go look for him.","Ah ? On a dû se croiser, alors. Merci, je vais aller le chercher."
+ST0010:135,Shion,Did Allen mention what his errands were?,Allen a-t-il dit ce qu'il avait à faire ?
+ST0010:222,Togashi,"Uh...n, no. Maybe you should ask him yourself. Yep, I think that's the ticket...","Euh... n-non. Vous devriez peut-être le lui demander vous-même. Oui, c'est sûrement le mieux..."
+ST0010:146,Shion,Hmm...that's was weird...,"Hum... c'était bizarre, ça..."
+ST0010:90,Shion,"...Hey, Togashi, are you hiding something from me?","... Dis, Togashi, tu ne me cacherais pas quelque chose ?"
+ST0010:148,Togashi,Huh? N-no. No way! I would never!,Hein ? N-non. Pas du tout ! Je n'oserais jamais !
+ST0010:132,Basil,"Chief, you're still here?","Chef, vous êtes encore là ?"
+ST0010:183,Evelyn,"Oh, Chief, did you run into Allen?","Oh, Chef, avez-vous croisé Allen ?"
+ST0010:180,Shion,Not yet. Why? Was there something important?,Pas encore. Pourquoi ? C'était important ?
+ST0010:190,Evelyn,"Oh, never mind if you haven't seen him yet.","Oh, ce n'est rien, si vous ne l'avez pas encore vu."
+ST0010:120,Evelyn,"Chief, I can see you're going to have your work cut out for you.","Chef, je sens que vous allez avoir du pain sur la planche."
+ST0010:216,Karol Hadji,"There's a reason behind everything that happens in this world. Take for example, that experiment we conducted earlier. The fact that the accident occurred at all, was because we needed to experience it.","Rien n'arrive sans raison en ce monde. Prenez l'expérience que nous venons de mener : si l'accident a eu lieu, c'est parce qu'il nous fallait le vivre."
+ST0010:241,Shion,"Wow, I've never thought of it that way. Who said that?","Eh bien, je n'avais jamais vu les choses ainsi. Qui a dit ça ?"
+ST0010:154,Karol Hadji,I did.,Moi.
+ST0010:144,John Bell,Hey Chief? Allen here would like to ask you out on a da...,"Dites, Chef ? Allen, ici présent, aimerait vous inviter à un rend..."
+ST0010:145,Togashi,Hey! John Bell!,Hé ! John Bell !
+ST0010:224,Togashi,Umm...Oh! The Hilbert FAPP...give me the one that takes the Turek function into account!,Euh... Ah ! La FAPP de Hilbert... donne-moi celle qui tient compte de la fonction de Turek !
+ST0010:239,John Bell,What?! Right now? Why?,Quoi ?! Maintenant ? Pourquoi ?
+ST0010:116,Togashi,Cause I said so! Just do it!,Parce que je te le dis ! Allez !
+ST0010:186,Togashi,"Oh, hey Chief, sorry about that, he's gotta go.","Oh, pardon, Chef, il doit y aller."
+ST0010:87,Shion,(Is something going on here?),"(Que se passe-t-il, ici ?)"
+ST0010:118,Togashi,"Chieeef! Chief! John Bell is really busy right now! You're busy, right?! RIGHT, Johnny?!","Cheeef ! Chef ! John Bell est très occupé, là ! Tu es occupé, hein ?! HEIN, Johnny ?!"
+ST0010:178,John Bell,"N-no, not really.","N-non, pas vraiment."
+ST0010:250,Togashi,"You're busy, right?! You must be busy! Or rather, you SHOULD be busy!","Tu es occupé, hein ?! Tu dois l'être ! Ou plutôt, tu DEVRAIS l'être !"
+ST0010:242,John Bell,Yeah...,Ouais...
+ST0010:111,John Bell,"Apparently, I'm supposed to be busy right now.","Apparemment, je suis censé être occupé en ce moment."
+ST0010:130,Allen,"Chief, shouldn't you hurry and report to the bridge?","Chef, ne devriez-vous pas vite aller faire votre rapport sur le pont ?"
+ST0010:121,Allen,"Chief, I think you'd better hurry.","Chef, je crois que vous feriez mieux de vous dépêcher."
+ST0010:202,Togashi,"Still dawdling? Well, I suppose it's important to stop and smell the flowers once in a while.","Vous traînez encore ? Enfin, il est bon de prendre son temps de temps en temps."
+ST0010:248,Togashi,You really ought to go and report to the bridge.,Vous devriez vraiment aller faire votre rapport sur le pont.
+ST0010:106,Togashi,"After all, it isn't just the Captain you'll be reporting to.","Après tout, il n'y aura pas que le Capitaine pour vous écouter."
+ST0010:110,Basil,"Anyway, right now, I think you should hurry and present the report to the Captain. Good luck!","En attendant, je pense que vous devriez vite aller présenter le rapport au Capitaine. Bonne chance !"
+ST0010:182,Karol Hadji,"Oh, Chief! Perfect timing.","Oh, Chef ! Vous tombez bien."
+ST0010:158,Karol Hadji,I think I've tracked down the cause of that abnormality in the Encephalon...,Je crois avoir trouvé la cause de l'anomalie dans l'Encephalon...
+ST0010:175,Shion,Let me see...A forcible external interference?,Voyons voir... Une interférence extérieure forcée ?
+ST0010:244,Karol Hadji,"Yes, it was very brief as the interference only lasted 0.002 nanoseconds. It doesn't seem to be from a local source, so it's probably from the U.M.N.","Oui, très brève : elle n'a duré que 0,002 nanoseconde. Elle ne semble pas venir d'ici, sans doute donc de l'U.M.N."
+ST0010:228,Shion,"Wait a minute.
+","Attends un peu.
+"
+ST0010:174,Shion,KOS-MOS' simulator is supposed to be an isolated system.,Le simulateur de KOS-MOS est censé être un système isolé.
+ST0010:156,Karol Hadji,"I know. Theoretically, this should be impossible.","Je sais. En théorie, c'est impossible."
+ST0010:164,Karol Hadji,"I'm going to investigate further, but I may not be able to find anything.","Je vais poursuivre les recherches, mais je ne trouverai peut-être rien."
+ST0010:152,John Bell,I can't wait to see KOS-MOS awaken! Then I'll be recognized and honored for my part in her development.,"J'ai hâte de voir KOS-MOS s'éveiller ! On reconnaîtra enfin ma part dans sa conception, et on me félicitera."
+ST0010:107,Evelyn,"An alabaster angel with a strong nanotube frame, powerful and flexible tetracytose muscles, and kevlar tendons all wrapped up in a slender form!","Un ange d'albâtre à la robuste ossature de nanotubes, aux muscles de tétracytose souples et puissants, aux tendons de kevlar, le tout dans une silhouette élancée !"
+ST0010:153,Evelyn,I can't wait to see her elegance in action!,J'ai hâte de voir son élégance en action !
+ST0010:115,Evelyn,"By the way, what did you think of Miyuki's M.W.S.?","Au fait, qu'avez-vous pensé du M.W.S. de Miyuki ?"
+ST0010:234,Shion,"What did I think? Well, it might be useful for self-defense, but ultimately, it's just data inside a simulator -- who knows what will happen in actual combat situations?","Ce que j'en ai pensé ? Eh bien, il peut servir à se défendre, mais ce ne sont que des données dans un simulateur. Qui sait ce que ça donnera en vrai combat ?"
+ST0010:150,Evelyn,I agree.,Je suis d'accord.
+ST0010:177,Evelyn,"Maybe she thought so too, because she just emailed me saying she'd send the real thing.",Elle doit se dire la même chose : elle vient de m'écrire qu'elle allait envoyer le vrai.
+ST0010:236,Evelyn,What's wrong Chief...?,"Qu'y a-t-il, Chef... ?"
+ST0010:166,Shion,I-it's nothing. Just a little headache.,C-ce n'est rien. Juste un petit mal de tête.
+ST0010:184,Allen,"Oh, Chief. H-how was it?","Oh, Chef. C-Comment c'était ?"
+ST0010:191,Shion,"Oh, nothing to worry about, Allen. It went perfectly! The entire bridge was blown away!","Oh, rien d'inquiétant, Allen. Ca s'est passé parfaitement bien ! Le pont entier était en extase !"
+ST0010:194,Allen,"Okay, so what really happened?","Ok, que s'est-il vraiment passé ?"
+ST0010:215,Shion,The complete antithesis. Maybe they're just not interested.,L'antithèse complète. Peut-être qu'ils ne sont pas intéressés.
+ST0010:196,Shion,"On the other hand, I'd have mixed feelings about it too, if the military really valued her as a weapon.","D'un autre côté, j'avais des sentiments partagés aussi, si les militaires ne la voit que comme une arme."
+ST0010:131,Togashi,"Chief, welcome back.","Chef, bon retour parmi nous."
+ST0010:155,Togashi,I know how talking in front of others is a tough thing to do.,Je sais que parler devant tout le monde n'est pas facile.
+ST0010:108,Togashi,"And the Captain was his usual self, with that noncommital smile on his face, right?","Et le Capitaine était comme à son habitude, avec son sourire évasif sur le visage, hein ?"
+ST0010:139,Togashi,"Geez, I'd wager our assignment here was on the whim of another bigwig, too.","Mince, je parierais que notre mission est dû au caprice d'une autre personne importante."
+ST0010:235,Basil,What was the result of your report?,Quel a été le résultat de votre rapport ?
+ST0010:160,Basil,I think the Commander is really restless because of the way this development is handled.,Je pense que le Commandant est vraiment agité à cause de la tournure que prend le développement.
+ST0010:201,Karol Hadji,So the Captain was his usual self?,Alors le Capitaine était égal à lui-même ?
+ST0010:143,Karol Hadji,He's an intelligent man...surely he knows that KOS-MOS currently can't be counted on for combat use yet.,C'est un homme intelligent... Il sait sûrement qu'ils ne peuvent pas encore compter sur KOS-MOS pour le combat.
+ST0010:165,Karol Hadji,"I've got a feeling that there's something going on, if he put us onboard knowing that.","J'ai le sentiment que quelque chose se trame, vu qu'ils nous ont pris à bord en sachant cela."
+ST0010:119,John Bell,Chief! Welcome back! So how did it go? What was the military's reaction? What did they think of my KOS-MOS?!,Chef ! Heureux de vous revoir ! Comment ça s'est passé ? Quelle a été la réaction des militaires ? Que pensent-ils de KOS-MOS ?!
+ST0010:226,Shion,"W-well, i-it was good. I think it went well.","E-Eh bien, ç-ça a été. Je pense que ça s'est bien passé."
+ST0010:169,John Bell,"It did?! Of course it did! After all, I developed KOS-MOS!","C'est vrai ?! Mais bien sûr ! Après tout, je développe KOS-MOS !"
+ST0010:125,Evelyn,"Chief, don't let it get you down.","Chef, ne vous laissez pas abattre."
+ST0010:149,Shion,Huh? What?,Hein ? Quoi ?
+ST0010:171,Evelyn,It'll go better next time...,Ca ira mieux la prochaine fois...
+ST0010:237,Shion,"What? No, they didn't treat me THAT badly...","Quoi ? Non, ils ne m'ont pas traitée AUSSI mal que ça..."
+ST0010:98,speaker's name,/[label(Researcher)],/[label(Chercheur)]
+ST0010:129,Researcher,"Chief, shall we try the start-up experiment again?","Chef, voulez-vous recommencer les tests de démarrage ?"
+ST0010:167,Researcher,"If there are any items you didn't get last time, I suggest you go get them now. I'm sure they'll be useful in the real world too!","Si vous avez manqué des objets la dernière fois, vous pouvez aller les récupérer. Je suis sûr qu'ils vous seront aussi utiles dans la réalité !"
+ST0010:199,Researcher,"Roger. Please take your place on the dive seat. Opening interconnection. Assistant Chief, please verify the protocol.","Bien reçu. Veuillez vous asseoir dans le siège de plongée. Ouverture d'une interconnexion. Chef Assistant, veuillez vérifier le protocole."
+ST0010:200,Researcher,"Roger. Please take your place on the dive seat. Opening interconnection. Assistant Chief...whoops, he isn't here. Togashi, please verify the protocol.","Bien reçu. Veuillez vous asseoir dans le siège de plongée. Ouverture d'une interconnexion. Chef Assistant... Oups, il n'est pas là. Togashi, veuillez vérifier le protocole."
+ST0010:188,Shion,"Oh, hey Janice. Taking a break?","Oh, hé Janice. Tu te reposes ?"
+ST0010:189,Janice,"Oh, hi Chief, how are you?","Oh, salut Chef, vous allez bien ?"
+ST0010:240,Janice,Why don't you take a break too? You won't hold up if you keep pushing yourself so hard.,Pourquoi ne pas vous reposer aussi ? Vous ne tiendrez pas si vous continuez à travailler autant.
+ST0010:212,Shion,Thanks. But we're almost done. I'll be okay. No need to worry about me.,Merci. Mais nous avons presque terminé. Ca ira. Tu n'as pas besoin de t'inquièter pour moi.
+ST0010:112,Janice,"Are you sure? All right, if you say so.","Vous êtes sûre ? D'accord, si vous le dites."
+ST0010:192,Janice,"Oh, that's right! There's some valuable info that I wanted to share with you.",Ah oui ! J'ai une information importante que je voulais partager avec vous.
+ST0010:161,Janice,"I was actually keeping it quiet, hoping you'd notice on your own. But since it doesn't look like you will, I guess I'll have to tell you.","J'allais la garder pour moi en espérant que vous la découvriez par vous-même. Mais comme ça n'a pas l'air d'être le cas, je pense que je dois vous mettre
+au courant."
+ST0010:225,Shion,Valuable info?,Une information importante ?
+ST0010:220,Janice,"Uh-huh. You know that there is a ""red Vector box"" inside the Encephalon, right?","Hu hu. Vous savez qu'il y a une ""boîte rouge de Vector"" dans l'Encephalon, n'est-ce pas ?"
+ST0010:247,Shion,"You mean the ""red Vector box"" where all the equipment is kept?","Tu veux dire la ""boîte rouge de Vector"" dans laquelle se trouve tout l'équipement ?"
+ST0010:245,Janice,"Yes, that's the one. We put a little something in there for you, to show our appreciation for all your hard work.","Oui, c'est celle-là. Nous y avons mis un petit quelque chose pour vous, en récompense de votre excellent travail."
+ST0010:231,Janice,"We were hoping you would pick it up during the last experiment. But considering how things went, you definitely didn't have the time to find it.","Nous espérions que vous le ramasseriez durant la dernière expérience. Mais vu comment les choses ont tourné, vous n'en avez pas eu le temps."
+ST0010:109,Janice,"Anyway, I think you'll like it.","De toute façon, vous allez l'apprécier."
+ST0010:136,Janice,"Don't forget Chief, it's the ""red Vector box."" Make sure you pick it up the next time you Encephalon dive.","N'oubliez pas Chef, c'est la ""boîte rouge de Vector"". Prenez-la la prochaine fois que vous plongerez dans l'Encephalon."
+ST0010:217,ST0010.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST0010:114,Allen,"By the way, Chief, what did you think of the M.W.S. and the A.G.W.S.?","Au fait, Chef, que pensez-vous du M.W.S. et des A.G.W.S. ?"
+ST0010:172,Allen,"It's just dummy data created inside the Encephalon, but it was pretty exciting stuff, wasn't it? If neither had problems during this test, all that remains are the functionality tests using actual models.","Ce sont des données factices créées dans l'Encephalon, mais ils sont assez intéressants, n'est-ce pas ? S'il n'y a aucun problème pendant ce test, il ne restera seulement que les tests des modèles réels à faire."
+ST0010:170,Shion,It worked pretty well.,Ils fonctionnaient plutôt bien.
+ST0010:214,Shion,"The M.W.S. in particular felt right to me. I sense something contrived in that, though.","Le M.W.S en particulier me semblait intéressant. Cependant, je sens que ça cache quelque chose."
+ST0010:233,Allen,"Well, I hear Miyuki is closely involved with the M.W.S. I'm sure she's up to something again.","Eh bien, j'ai entendu dire que Miyuki était très impliquée dans le M.W.S. Elle doit encore nous préparer quelque chose."
+ST0010:185,Shion,"Oh, by the way, could you send the Connection Gear data to Headquarters for me?","Oh, à propos, pourrais-tu envoyer les données du matériel de connexion au Q.G. ?"
+ST0010:246,Shion,You know the Vaporizer Plug-in that we used to destroy obstacles? I wonder if they're also going to manufacture it based on our test data?,"Tu sais, le plug-in vaporisateur avec lequel on détruit des obstacles ? Je me demande s'ils vont aussi le fabriquer à partir de nos données ?"
+ST0010:157,Shion,"I swear, they pile everything they can on us, under the pretext of testing KOS-MOS...","Ils nous en rajoutent toujours plus, sous prétexte que nous testons KOS-MOS..."
+ST0010:232,Allen,"Well it's inevitable, considering they have a lot of other concerns, like the budget.","C'est inévitable, en considérant qu'ils ont d'autres préoccupations, comme le budget."
+ST0010:198,ST0010.KickEvent,"Read email
+Don't read email","Lire l'email
+Ne pas lire l'email"
+ST0010:134,ST0010.Talk_chr1_1,"Commence Encephalon Dive [Imaginary Space]?
+","Commencer la plongée dans l'Encephalon [Espace imaginaire] ?
+"
+ST0010:140,ST0010.Talk_chr1_1,"Go for it
+No","Allons-y
+Non"
+ST0010:243,ST0010.Talk_npc7_1,"Yes
+No","Oui
+Non"

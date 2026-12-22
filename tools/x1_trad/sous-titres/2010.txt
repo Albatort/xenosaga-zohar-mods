@@ -1,0 +1,12 @@
+# 2010 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+0 159 --- Pendant ce temps, dans la Zone 66 ---\Secteur Rupen
+197 260 On dirait qu'on les a semés.
+272 399 Oui, grâce à ta liaison directe\aux commandes principales.
+443 474 Pas de problème.
+497 579 Je viens de recevoir une impulsion U.M.N.
+587 706 Préparation du saut longue distance\vers la Cinquième Jérusalem,\capitale de la Fédération.
+887 981 MOMO, on ne va pas retourner\au Q.G. du Sous-comité.
+1007 1080 Pourquoi pas ?
+1103 1223 On m'a demandé de t'escorter\jusqu'au gouvernement\autonome de la Seconde Miltia.
+1301 1375 Je suis désolé,\ce sont mes ordres.
+1421 1605 Très bien... Destination : le\système solaire de Miltia.

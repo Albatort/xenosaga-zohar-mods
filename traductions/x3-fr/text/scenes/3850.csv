@@ -1,0 +1,34 @@
+id,context,original,text
+3850:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3850:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3850:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3850:113,Jr.,[Jr.]<l2>Hmm?<w15> Is he telling\nus something's here?<w45>,[Jr.]<l2>Hmm ?<w15> Tu veux dire qu'il y a\nquelque chose ici ?<w45>
+3850:114,Shion,[Shion]<l2>Huh?<w15> Does he mean\nsomething's here?<w45>,[Shion]<l2>Huh ?<w15> Il veut nous montrer\nquelque chose ici ?<w45>
+3850:115,KOS-MOS,[KOS-MOS]<l1>Is there something here?<w45>,[KOS-MOS]<l1>Y a-t-il quelque chose ici ?<w45>
+3850:116,Jin,"[Jin]<l2>Well, now.<w15> Apparently,\nthere's something here.<w45>","[Jin]<l2>Bon.<w15> Apparemment, il y a\nquelque chose là.<w45>"
+3850:117,MOMO,[MOMO]<l2>What?<w15> Is there\nsomething here?<w45>,[MOMO]<l2>Quoi ?<w15> Quelque chose\nest là ?<w45>
+3850:118,chaos,[chaos]<l2>What?<w15> Is there\nsomething here?<w45>,[chaos]<l2>Quoi ?<w15> Il y a quelque\nchose là ?<w45>
+3850:119,Ziggy,[Ziggy]<l2>It would seem there's\nsomething here.<w45>,[Ziggy]<l2>On dirait qu'il y a\nquelque chose ici.<w45>
+3850:120,Alby,[Alby]<l1>Woof woof!<w45>,[Alby]<l1>Ouaf ouaf !<w45>
+3850:121,Jr.,"[Jr.]<l2>What's this?<w15> Hey, it's\nthe Heaven's Door I lost.<w45>","[Jr.]<l2>Qu'est-ce que c'est ?<w15> Hé, c'est le\nPorte du paradis que j'avais perdu.<w45>"
+3850:122,Jr.,"[Jr.]<l3>I left it behind because I didn't\nthink it'd be useful!<w15> You came\nhere for this?<w15> Thanks, Alby!<w45>","[Jr.]<l4>Je m'en suis débarrassé car je ne\npensais pas que ce serait utile !<w15>\nTu es venu ici pour ça ?<w15> Merci,\nAlby !<w45>"
+3850:123,Shion,[Shion]<l2>Hmm?<w15> This belonged\nto Jr.<w45>,[Shion]<l2>Hmm ?<w15> Ca appartenait\nà Jr.<w45>
+3850:124,Shion,[Shion]<l3>I remember him saying it was\nuseless.<w15> I get it. Alby must have\nthought this was important to Jr.<w45>,[Shion]<l3>Il disait que c'était inutile.<w15>\nJ'ai compris. Alby a dû penser\nque c'était important pour Jr.<w45>
+3850:125,KOS-MOS,[KOS-MOS]<l1>This belonged to Jr.,[KOS-MOS]<l1>C'est à Jr..
+3850:126,KOS-MOS,[KOS-MOS]<l3>I believe it has no known use.<15>\nIt can be assumed that this dog\ncame to retrieve this.<w45>,[KOS-MOS]<l2>Nous ne connaissons pas son utilité.<15>\nCe chien est venu pour le récupérer.<w45>
+3850:127,Jin,[Jin]<l2>What's this?<w15> I believe\nthis is Jr.'s.<w45>,[Jin]<l2>Qu'est-ce que c'est ?<w15> Je crois\nque c'est à Jr..<w45>
+3850:128,Jin,[Jin]<l3>I see.<w15> Alby must have\nthought this was important to\nJr. and came to retrieve it.<w45>,[Jin]<l3>Je vois.<w15> Alby a dû penser que\nc'était important pour Jr. et\nil est venu le récupérer.<w45>
+3850:129,MOMO,[MOMO]<l2>What's this?<w15>\nIs this Jr.'s?<w45>,[MOMO]<l2>C'est quoi ?<w15>\nC'est à Jr. ?<w45>
+3850:130,MOMO,[MOMO]<l2>Alby must have come\nto get this!<w45>,[MOMO]<l2>Alby a dû venir\npour ça !<w45>
+3850:131,chaos,[chaos]<l2>Hmm?<w15> Didn't\nJr. have this?<w45>,[chaos]<l2>Hmm ?<w15> N'était-ce pas\nà Jr. ?<w45>
+3850:132,chaos,[chaos]<l2>I get it.<w15> Alby came here\nto get this for Jr.<w45>,[chaos]<l2>J'ai saisi.<w15> Alby est venu\nchercher ça pour Jr..<w45>
+3850:133,Ziggy,[Ziggy]<l2>Hmm?<w15>\nThis is Jr.'s.<w45>,[Ziggy]<l2>Hmm ?<w15>\nC'est à Jr..<w45>
+3850:134,Ziggy,[Ziggy]<l2>I see.<w15> You came\nto get this.<w45>,[Ziggy]<l2>Je vois.<w15> Tu es venu\nchercher ça.<w45>
+3850:135,Jr.,"[Jr.]<l3>Thanks.<w15> I'd like\nto stay here longer, but it's\ntime to get going!<w45>","[Jr.]<l3>Merci.<w15> J'aurais aimé rester\nplus longtemps, mais il est\ntemps d'y aller !<w45>"
+3850:136,Shion,"[Shion]<l2>Okay,<w15> shall we\nget going?<w45>","[Shion]<l1>Ok,<w15> on y va ?<w45>"
+3850:137,KOS-MOS,[KOS-MOS]<l2>Let's leave this area\nat once!<w45>,[KOS-MOS]<l1>Partons immédiatement !<w45>
+3850:138,Jin,"[Jin]<l2>Hmm.<w15> Well, shall we\nreturn to the Elsa?<w45>","[Jin]<l2>Hmm.<w15> Bon, on retourne\nsur l'Elsa ?<w45>"
+3850:139,MOMO,"[MOMO]<l2>Okay, let's return\nto the Elsa!<w45>","[MOMO]<l2>Ok, retournons\nsur l'Elsa !<w45>"
+3850:140,chaos,[chaos]<l2>Okay. <w15>Let's get back\nto the Elsa.<w45>,[chaos]<l2>Ok. <w15>Retournons\nsur l'Elsa.<w45>
+3850:141,Ziggy,[Ziggy]<l1>We should return to the Elsa.<w45>,[Ziggy]<l2>Nous devrions retourner\nsur l'Elsa.<w45>
+3850:155,"talk.Msg, talk window",Acquired EK Dark Device. Learned the \n$col509030;ether skill$colc0c0c0;: $col404080;Dark Erde Kaiser$colc0c0c0;.,Appareil EK Dark Obtenu. Acquisition de\n$col509030;l'ether $colc0c0c0;: $col404080;Erde Kaiser Sombre$colc0c0c0;.

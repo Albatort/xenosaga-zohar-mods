@@ -1,0 +1,15 @@
+id,context,original,text
+E2_EXB03:0,bat.msgPut,$zoom15;$colc0c0c0;Big Waaaaaaaave!,$zoom15;$colc0c0c0;Große Weeelleeee!
+E2_EXB03:1,bat.msgPut,$zoom15;$colc0c0c0;Seems unhappy.,$zoom15;$colc0c0c0;Scheint unglücklich zu sein.
+E2_EXB03:2,bat.namePut,$zoom13;Knuckle Crush (Strike),$zoom13;Knöchelstoß (Schlag)
+E2_EXB03:3,bat.namePut,$zoom13;Air Riding (Strike/L Stun),$zoom13;Luftreiten (Schlag/L Betäubung)
+E2_EXB03:4,bat.msgPut,$zoom15;$colc0c0c0;Deion starts to sniff around!,$zoom15;$colc0c0c0;Deion beginnt herumzuschnüffeln!
+E2_EXB03:5,bat.msgPut,$zoom15;$colc0c0c0;Charging towards the smell!,$zoom15;$colc0c0c0;Geht auf den Geruch zu!
+E2_EXB03:6,bat.namePut,$zoom13;Tail Slash (Slash),$zoom13;Schweifschlag (Hieb)
+E2_EXB03:7,bat.namePut,$zoom13;Heave (Strike),$zoom13;Heben (Schlag)
+E2_EXB03:8,bat.namePut,$zoom13;Seed Bomb (Aura),$zoom13;Keimbombe (Aura)
+E2_EXB03:9,bat.namePut,$zoom13;Quick,$zoom13;Schnell
+E2_EXB03:10,bat.namePut,$zoom13;Down Force (L Heavy),$zoom13;Kraft Runter (L Schwer)
+E2_EXB03:11,bat.namePut,$zoom13;Down Ether (L Ether PD),$zoom13;Äther Runter (L Äther PR)
+E2_EXB03:12,bat.namePut,$zoom13;Down P Def (L Weak),$zoom13;Pabw Runter (L Schwach)
+E2_EXB03:13,bat.namePut,$zoom13;Down E Def (L Ether DD),$zoom13;Äabw Runter (L Ether VR)

@@ -1,0 +1,315 @@
+id,context,original,text
+MainMenu:0,entry 0,chaos,Chaos
+MainMenu:17,entry 17,chaos,Chaos
+MainMenu:54,entry 54,Level 1,Klassenstufe 1
+MainMenu:55,entry 55,Level 2,Klassenstufe 2
+MainMenu:56,entry 56,Level 3,Klassenstufe 3
+MainMenu:57,entry 57,Level 4,Klassenstufe 4
+MainMenu:58,entry 58,Class A,Klasse A
+MainMenu:59,entry 59,Class B,Klasse B
+MainMenu:60,entry 60,Class C,Klasse C
+MainMenu:61,entry 61,Class D,Klasse D
+MainMenu:62,entry 62,Class E,Klasse E
+MainMenu:63,entry 63,Class F,Klasse F
+MainMenu:64,entry 64,Class G,Klasse G
+MainMenu:65,entry 65,Class H,Klasse H
+MainMenu:66,entry 66,Required C.Pt:,Benötigte K-Pkt.:
+MainMenu:67,entry 67,Required S.Pt:,Benötigte F-Pkt.:
+MainMenu:68,entry 68,Learn ?,Lernen?
+MainMenu:69,entry 69,Yes,Ja
+MainMenu:70,entry 70,No,Nein
+MainMenu:71,entry 71,completed.,abgeschlossen.
+MainMenu:72,entry 72,classes are now available.,-Klassen sind jetzt verfügbar.
+MainMenu:73,entry 73,Warning: Unable to launch.,Warnung: Start nicht möglich.
+MainMenu:74,entry 74,Select a copilot.,Einen Copiloten wählen.
+MainMenu:75,entry 75,Class Bonus:,Klass.bonus:
+MainMenu:76,entry 76,points earned.,Punkte verdient.
+MainMenu:80,entry 80,Spirit Touch,Geisterhauch
+MainMenu:81,entry 81,Angel Blast,Engelsdetonation
+MainMenu:82,entry 82,Divine Seal,Göttliches Siegel
+MainMenu:83,entry 83,Spirit Cross,Geisterkreuz
+MainMenu:84,entry 84,Spirit Strike,Geisterschlag
+MainMenu:85,entry 85,Angel Shot,Engelsschuss
+MainMenu:86,entry 86,Heaven's Wrath,Himmelszorn
+MainMenu:94,entry 94,Electro Shot,Elektroschuss
+MainMenu:95,entry 95,Electro Ray,Elektrostrahl
+MainMenu:96,entry 96,Electro Blast,Elektrodetonation
+MainMenu:101,entry 101,Tempest Blade,Sturmklinge
+MainMenu:102,entry 102,Wind Blade,Windklinge
+MainMenu:103,entry 103,Spinning Blade,Drehklinge
+MainMenu:104,entry 104,Rising Blade,Steigklinge
+MainMenu:105,entry 105,Tornado Strike,Tornadoschlag
+MainMenu:106,entry 106,Soaring Blade,Fliegende Klinge
+MainMenu:107,entry 107,Raptor,Raubtier
+MainMenu:108,entry 108,Combo One,Combo 1
+MainMenu:109,entry 109,Combo Two,Combo 2
+MainMenu:110,entry 110,Combo Three,Combo 3
+MainMenu:111,entry 111,Combo Four,Combo 4
+MainMenu:112,entry 112,Burst Blow,Explosionsstoß
+MainMenu:113,entry 113,Burst Blade,Explosionsklinge
+MainMenu:115,entry 115,Robin,Rotkehlchen
+MainMenu:116,entry 116,Lark,Lerche
+MainMenu:117,entry 117,Sparrow,Spatz
+MainMenu:122,entry 122,Quick Draw,Schnell
+MainMenu:123,entry 123,Quick Turn,Schnelle Drehung
+MainMenu:124,entry 124,Quick Drop,Schnelles Ducken
+MainMenu:125,entry 125,Quick Shot,Schnelles Packen
+MainMenu:126,entry 126,Cross Hand,Kreuzhand
+MainMenu:128,entry 128,Killing Sky,Tötender Himmel
+MainMenu:129,entry 129,Hand-to-hand,Nahkampf
+MainMenu:130,entry 130,Beam Blaster,Strahlenpistole
+MainMenu:131,entry 131,Beam Blaster,Strahlenpistole
+MainMenu:132,entry 132,Spiral Fist,Spiralfaust
+MainMenu:133,entry 133,Tornado Fist,Tornadofaust
+MainMenu:134,entry 134,Twin Dragons,Doppeldrachen
+MainMenu:135,entry 135,Chained Blast,Kettendetonation
+MainMenu:136,entry 136,Meteor Storm,Meteorsturm
+MainMenu:137,entry 137,X-BUSTER,X-ZERSTÖRER
+MainMenu:138,entry 138,Iron Blade,Eisenklinge
+MainMenu:139,entry 139,Kick,Tritt
+MainMenu:140,entry 140,Archery,Bogenschütze
+MainMenu:141,entry 141,Archery,Bogenschütze
+MainMenu:142,entry 142,Rain Arrow,Regenpfeil
+MainMenu:143,entry 143,Starlight Arrow,Sternenpfeil
+MainMenu:144,entry 144,Golden Bow,Goldener Bogen
+MainMenu:145,entry 145,Ice Rondo,Eisrondo
+MainMenu:146,entry 146,Power Kick,Energietritt
+MainMenu:148,entry 148,Meteor Blast,Meteordetonation
+MainMenu:149,entry 149,Shield Lancer,Schildlanzer
+MainMenu:150,entry 150,Gatling Gun,Schnellfeuergewehr
+MainMenu:151,entry 151,Gatling Gun,Schnellfeuergewehr
+MainMenu:152,entry 152,Shot Buster,Schusszerstörer
+MainMenu:153,entry 153,Gatling Blast,Schnellfeuerdetonation
+MainMenu:154,entry 154,Wings of Light,Lichtflügel
+MainMenu:155,entry 155,Ice Storm,Eissturm
+MainMenu:156,entry 156,Corona Buster,Koronazerstörer
+MainMenu:157,entry 157,Odin Buster,Odinzerstörer
+MainMenu:158,entry 158,Moonlight Blade,Mondklinge
+MainMenu:159,entry 159,Ice Brand,Eisbrand
+MainMenu:160,entry 160,Burst Veil,Explosionsschleier
+MainMenu:161,entry 161,Elemental Nocturne,Elementarnocturne
+MainMenu:162,entry 162,Archangel's Requiem,Erzengelrequiem
+MainMenu:163,entry 163,Dual Spell Ray,Dualzauberstrahl
+MainMenu:164,entry 164,Cross Fist,Kreuzfaust
+MainMenu:165,entry 165,Gravity Bomb,Gravitationsbombe
+MainMenu:166,entry 166,Silver Duet,Silberduett
+MainMenu:167,entry 167,Power Strike,Energieschlag
+MainMenu:168,entry 168,Lion Heart,Löwenherz
+MainMenu:169,entry 169,Cross Hilbert,Kreuzhilbert
+MainMenu:170,entry 170,Blessed Miracle,Gesegnetes Wunder
+MainMenu:171,entry 171,Twin Buster,Zwillingszerstörer
+MainMenu:172,entry 172,Grand Ronde,Große Runde
+MainMenu:173,entry 173,Fiery Ritornelle,Feuriges Ritornell
+MainMenu:174,entry 174,Phoenix Blade,Phönixklinge
+MainMenu:175,entry 175,MINIGUN,MINIKANONE
+MainMenu:176,entry 176,MICRO MISSILE,MIKRORAKETE
+MainMenu:177,entry 177,DRAGON BLADE,DRACHENKLINGE
+MainMenu:178,entry 178,X-BUSTER,X-ZERSTÖRER
+MainMenu:180,entry 180,Items,Objekte
+MainMenu:181,entry 181,Key Items,Schlüsselobjekte
+MainMenu:182,entry 182,Equipped Skills,Ausgerüst. Fähigk.
+MainMenu:183,entry 183,Ether Skills,Ätherfähigk.
+MainMenu:184,entry 184,Mastered Skills,Vollend. Fähigk.
+MainMenu:185,entry 185,Class,Klasse
+MainMenu:186,entry 186,Battle Party,Kampfgruppe
+MainMenu:187,entry 187,Leader Select,Anführerauswahl
+MainMenu:188,entry 188,Single Attacks,Einzelangriffe
+MainMenu:189,entry 189,Double Attacks,Doppelangriffe
+MainMenu:190,entry 190,Normal Attacks,Normale Angriffe
+MainMenu:191,entry 191,Special Attacks,Spezialangriffe
+MainMenu:192,entry 192,Equip Accessories,Extras ausrüsten
+MainMenu:193,entry 193,Skills,Fähigkeiten
+MainMenu:195,entry 195,Character Select,Charakterauswahl
+MainMenu:196,entry 196,Ether,Äther
+MainMenu:212,entry 212,$rx60;Earned Swimsuit for Ziggy and KOS-MOS.,$rx60;Badeanzug für Ziggy und KOS-MOS erhalten.
+MainMenu:213,entry 213,$rx100;Earned Geriatric Swimsuit.,$rx100;Geriatrischen Badeanzug erhalten.
+MainMenu:214,entry 214,End setup?,Konfiguration beenden?
+MainMenu:218,entry 218,Checking memory card (8MB) (for PlayStation®2) in\nMEMORY CARD slot ０.,Überprüft Memory Card (8MB) (für PlayStation®2) in\nMEMORY CARD-Steckplatz ０.
+MainMenu:219,entry 219,Please do not remove memory card (8MB) (for PlayStation®2)\nor switch off the console.,Bitte die Memory Card (8MB) (für PlayStation®2)\nnicht entfernen und die Konsole nicht neu starten oder ausschalten.
+MainMenu:220,entry 220,No memory card (8MB) (for PlayStation®2) found in\nMEMORY CARD slot 1.,Keine Memory Card (8MB) (für PlayStation®2) in\nMEMORY CARD-Steckplatz 1 gefunden.
+MainMenu:221,entry 221,Memory card (8MB) (for PlayStation®2) in MEMORY CARD\nslot 1 is unformatted.,Die Memory Card (8MB) (für PlayStation®2) in MEMORY CARD-Steckplatz 1 ist nicht formatiert.
+MainMenu:222,entry 222,No memory card (8MB) (for PlayStation®2) found in\nMEMORY CARD slot 2.,Keine Memory Card (8MB) (für PlayStation®2) in\nMEMORY CARD-Steckplatz 2 gefunden.
+MainMenu:223,entry 223,Memory card (8MB) (for PlayStation®2) in MEMORY CARD\nslot 2 is unformatted.,Die Memory Card (8MB) (für PlayStation®2) in MEMORY CARD-Steckplatz 2 ist nicht formatiert.
+MainMenu:224,entry 224,Please insert a memory card (8MB) (for PlayStation®2),Bitte eine Memory Card (8MB) (für PlayStation®2)\neinlegen mit den Daten für
+MainMenu:226,entry 226,:  End Setup,: Beenden
+MainMenu:227,entry 227,:  Back,: Zurück
+MainMenu:229,entry 229,Acquired item.,Objekt erhalten.
+MainMenu:231,entry 231,You already have 99 of this item.,Du hast bereits 99 dieser Objekte.
+MainMenu:232,entry 232,:  End,: Ende
+MainMenu:233,entry 233,:  Next,: Weiter
+MainMenu:239,entry 239,None,Keine
+MainMenu:240,entry 240,Bm,Str
+MainMenu:242,entry 242,Th,Do
+MainMenu:243,entry 243,Fi,Fe
+MainMenu:244,entry 244,Ic,Ei
+MainMenu:245,entry 245,Pc,Ss
+MainMenu:246,entry 246,Sl,Hi
+MainMenu:247,entry 247,St,Sg
+MainMenu:262,entry 262,Equip,Ausrüsten
+MainMenu:263,entry 263,Remove,Entfernen
+MainMenu:264,entry 264,Remove,Entfernen
+MainMenu:265,entry 265,Remove all,Alle entfernen
+MainMenu:274,entry 274,Single,Einzel
+MainMenu:275,entry 275,All,Alle
+MainMenu:277,entry 277,Straight,Direkt
+MainMenu:294,entry 294,Physical,Physisch
+MainMenu:295,entry 295,Ether,Äther
+MainMenu:297,entry 297,S. Atk,S.-Angr.
+MainMenu:300,entry 300,Short,Kurz
+MainMenu:301,entry 301,Long,Lang
+MainMenu:304,entry 304,Slash,Hieb
+MainMenu:305,entry 305,Pierce,Schuss
+MainMenu:306,entry 306,Strike,Schlag
+MainMenu:307,entry 307,Fire,Feuer
+MainMenu:308,entry 308,Ice,Eis 
+MainMenu:309,entry 309,Thunder,Donner
+MainMenu:311,entry 311,Beam,Strahl
+MainMenu:312,entry 312,Special,Spezial
+MainMenu:316,entry 316,Down only,"Nur ""Boden"""
+MainMenu:319,entry 319,Conditions,Bedingungen
+MainMenu:320,entry 320,Stock {a1 df},Vorrat X
+MainMenu:321,entry 321,Air,Luft
+MainMenu:322,entry 322,Down,Boden
+MainMenu:323,entry 323,Clear Status\nEffects,Statuseffekte löschen
+MainMenu:324,entry 324,"$zoom10,13;Burst Veil$zoom13;","$zoom10,13;Explosionsschleier$zoom13;"
+MainMenu:325,entry 325,L Slow,L Langsam
+MainMenu:326,entry 326,H Lost,H Verloren
+MainMenu:327,entry 327,Best Ally,Bester Verbündeter
+MainMenu:331,entry 331,"$zoom12,12;Special$zoom12;","$zoom12,12;Spezial$zoom12;"
+MainMenu:338,entry 338,Weak vs. Physical Attacks.,Schwach geg. physik. Angriffe
+MainMenu:339,entry 339,Weak vs. Ether Attacks.,Schwach gegen Ätherangriffe
+MainMenu:340,entry 340,Unable to analyze.,Analysieren unmöglich.
+MainMenu:342,entry 342,Cursor memory,Cursorspeicher
+MainMenu:343,entry 343,Menu controls,Menüsteuerung
+MainMenu:344,entry 344,Audio output,Audioausgabe
+MainMenu:345,entry 345,Vibration,Vibrationsfunktion
+MainMenu:346,entry 346,Subtitles,Untertitel
+MainMenu:347,entry 347,Screen adjustment,Bildschirmanpassung
+MainMenu:348,entry 348,Default,Standard
+MainMenu:349,entry 349,Optical digital output,Optische Digit.-Ausg.
+MainMenu:350,entry 350,Game controls,Spielsteuerung
+MainMenu:351,entry 351,Radar display,Radaranzeige
+MainMenu:355,entry 355,OFF,AUS
+MainMenu:356,entry 356,ON,EIN
+MainMenu:361,entry 361,Basic,Anfänger
+MainMenu:362,entry 362,Expert,Experte
+MainMenu:363,entry 363,2ch,2-Kanal
+MainMenu:365,entry 365,OFF,AUS
+MainMenu:366,entry 366,ON,EIN
+MainMenu:367,entry 367,English,Englisch
+MainMenu:368,entry 368,German,Deutsch
+MainMenu:369,entry 369,French,Französisch
+MainMenu:370,entry 370,Italian,Italienisch
+MainMenu:371,entry 371,Spanish,Spanisch
+MainMenu:378,entry 378,Set cursor position memory.,Cursorpositionsspeicher festlegen.
+MainMenu:379,entry 379,Set menu controls to basic or expert (expert mode has\nshortened menu controls).,"Menüsteuerung auf ""Anfänger"" oder ""Experte"" stellen.\n(Im Expertenmodus gibt es eine verkürzte Menüsteuerung)."
+MainMenu:380,entry 380,"Set audio output to mono, stereo, or Dolby Pro Logic II.","Audioausgabe auf Mono, Stereo oder Dolby Pro Logic II stellen."
+MainMenu:381,entry 381,Set analog controller (DUALSHOCK®2) vibration.,Vibrationsfunktion des Analog Controllers (DUALSHOCK®2)\neinstellen.
+MainMenu:382,entry 382,Set subtitle display for the event movies.,Anzeige der Untertitel für Filme einstellen.
+MainMenu:383,entry 383,Adjust screen position.,Bildschirmposition anpassen.
+MainMenu:384,entry 384,Return to default settings.,Alles zurück auf Standardeinstellung setzen.
+MainMenu:385,entry 385,Set optical digital output to 5.1 or 2ch.,Optische Digital-Ausgabe auf 2-Kanal oder 5.1 festlegen.
+MainMenu:386,entry 386,Display game controls.,Spielsteuerung anzeigen.
+MainMenu:390,entry 390,Set audio output to mono or stereo.,Audioausgabe auf Mono oder Stereo stellen.
+MainMenu:391,entry 391,Set optical digital output to 5.1 or 2ch.\nPlease make sure to connect the optical digital cable.,"Optische Digital-Ausgabe auf 5.1 oder 2-Kanal stellen.\nBitte nicht vergessen, das optische Digitalkabel anzuschließen."
+MainMenu:402,entry 402,Use items.\nUse the left and right directional buttons to switch pages.,Objekte benutzen. Blättere mit den Richtungstasten\nLinks und Rechts durch die Seiten.
+MainMenu:403,entry 403,Select character.,Charakter auswählen.
+MainMenu:410,entry 410,Use items.,Objekte benutzen.
+MainMenu:411,entry 411,Use Ether.,Äther benutzen.
+MainMenu:412,entry 412,Learn skills.,Fähigkeiten erlernen.
+MainMenu:413,entry 413,View Tech.,Technik anzeigen
+MainMenu:414,entry 414,View character stats and equip skills.,Charakterstatus anzeigen und Fähigkeiten ausrüsten.
+MainMenu:415,entry 415,Change battle party and leader.,Kampfgruppe und Anführer ändern.
+MainMenu:416,entry 416,Access U.M.N. simulator.,Zugriff auf U.M.N.-Simulator.
+MainMenu:417,entry 417,View GS info.,GS-Info anzeigen.
+MainMenu:418,entry 418,View Segment File info.,Segmentdateiinfo anzeigen.
+MainMenu:419,entry 419,Change settings.,Einstellungen ändern.
+MainMenu:420,entry 420,View Key Items.\nUse the left and right directional buttons to switch pages.,Schlüsselobjekte anzeigen. Blättere mit den\nRichtungstasten Links und Rechts durch die Seiten.
+MainMenu:421,entry 421,Change display order.,Anzeigereihenfolge ändern.
+MainMenu:422,entry 422,View Tech.,Technik anzeigen
+MainMenu:423,entry 423,View Double Tech.,Doppel-Technik anzeigen
+MainMenu:424,entry 424,Press &03 to set Equipped Skills and press &01 to remove.\nUse the left and right directional buttons to switch pages.,&03: Ausgerüst. Fähigk. festlegen &01: entfernen.\nMit Richtungstasten Links und Rechts blättern.
+MainMenu:425,entry 425,View Ether Skills.\nUse the left and right directional buttons to switch pages.,Ätherfähigkeiten ansehen. Blättere mit den\nRichtungstasten Links und Rechts durch die Seiten.
+MainMenu:426,entry 426,View Mastered Skills.\nUse the left and right directional buttons to switch pages.,Beherrschte Fähigkeiten ansehen. Blättere mit den\nRichtungstasten Links und Rechts durch die Seiten.
+MainMenu:427,entry 427,View all skills.\nUse the left and right directional buttons to switch pages.,Alle Fähigkeiten ansehen. Blättere mit den\nRichtungstasten Links und Rechts durch die Seiten.
+MainMenu:428,entry 428,Change combatants and reserves.\nPress the START button to change the leader.,"Kämpfer und Reserven ändern.\nDrücke die START-Taste, um den Anführer zu ändern."
+MainMenu:429,entry 429,Change the on-screen character. It is also possible to\nchange the leader by pressing the START button.,Bildschirmcharakter ändern. Anführer kann\nauch mit der START-Taste geändert werden.
+MainMenu:431,entry 431,"Change combatants, reserves, and copilots.\nPress &01 to send all copilots to standby.","Kämpfer, Reserven und Copiloten ändern.\nDrücke &01, um alle Copiloten in Bereitschaft zu versetzen."
+MainMenu:432,entry 432,Change the on-screen character. It is also possible to\nchange the leader by pressing the START button.,Bildschirmcharakter ändern. Anführer kann\nauch mit der START-Taste geändert werden.
+MainMenu:433,entry 433,View stats and equip accessories.,Status ansehen und Zubehör ausrüsten.
+MainMenu:434,entry 434,Press &03 to equip accessories.\nPress &01 to remove equipped accessories.,&03: Zubehör ausrüsten.\n&01: ausgerüstetes Zubehör entfernen.
+MainMenu:435,entry 435,Learn skills.\nUse the left and right directional buttons to switch pages.,Fähigkeiten erlernen. Blättere mit den\nRichtungstasten Links und Rechts durch die Seiten.\n
+MainMenu:436,entry 436,Class level qualifications not met.\nUnable to unlock class or learn skills.,Qualifikationen für Klassenstufe nicht erfüllt. Klasse kann nicht \nfreigeschaltet und Fähigkeit nicht erlernt werden.
+MainMenu:437,entry 437,Explains how to learn skills.,"Erklärung, wie Fähigkeiten erlernt werden."
+MainMenu:440,entry 440,"Learned Jr. and MOMO's Double Attack,\n""Silver Duet"".","Jr.s und MOMOs Doppelangriff \n""Silberduett"" erlernt."
+MainMenu:441,entry 441,"Learned Shion and KOS-MOS' Double Attack,\n""Gravity Bomb"".","Shions und KOS-MOSs Doppelangriff \n""Gravitationsbombe"" erlernt."
+MainMenu:442,entry 442,"Learned Jin and Shion's Double Attack,\n""Phoenix Blade"".","Jins und Shions Doppelangriff \n""Phönixklinge"" erlernt."
+MainMenu:443,entry 443,"Learned chaos and MOMO's Double Attack,\n""Blessed Miracle"".","Chaos' und MOMOs Doppelangriff \n""Gesegnetes Wunder"" erlernt."
+MainMenu:446,entry 446,$rx75;$ry30;Exit U.M.N.?,$rx60;$ry30;U.M.N. verlassen?
+MainMenu:450,entry 450,Next,Weiter
+MainMenu:451,entry 451,Back,Zurück
+MainMenu:452,entry 452,End,Ende
+MainMenu:469,entry 469,$rx47;for Centerlink,$rx47;für Zentralverbindung
+MainMenu:470,entry 470,$rx43;Old Miltia (14 years ago),$rx37;Alt-Miltia (vor 14 Jahren)
+MainMenu:471,entry 471,$rx20;Subconscious Domain (Summer),$rx54;Unterbewu./Sommer
+MainMenu:472,entry 472,$rx20;Subconscious Domain (Winter),$rx56;Unterbewu./Winter
+MainMenu:473,entry 473,$rx20;Dämmerung Restricted Area,"$rx34;Dämmerung, Sperrgebiet"
+MainMenu:474,entry 474,$rx55;Ormus Stronghold,$rx67;Ormus-Festung
+MainMenu:475,entry 475,$rx60;Submerged City,$rx58;Versunkene Stadt
+MainMenu:476,entry 476,$rx80;Labyrinthos,$rx78;Labyrinthos
+MainMenu:477,entry 477,$rx80;Ω System,$rx77;Ω-System
+MainMenu:480,entry 480,$zoom15;Old Miltia (14 years ago)$zoom13;,$zoom15;Alt-Miltia (vor 14 Jahren)$zoom13;
+MainMenu:481,entry 481,$zoom15;Subconscious Domain (Summer)$zoom13;,$zoom15;Unterbewu./Sommer$zoom13;
+MainMenu:482,entry 482,$zoom15;Subconscious Domain (Winter)$zoom13;,$zoom15;Unterbewu./Winter$zoom13;
+MainMenu:483,entry 483,$zoom15;Dämmerung Restricted Area$zoom13;,$zoom15;Dämmerung-Sperrgebiet$zoom13;
+MainMenu:484,entry 484,$zoom15;Ormus Stronghold$zoom13;,$zoom15;Ormus-Festung$zoom13;
+MainMenu:485,entry 485,$zoom15;Submerged City$zoom13;,$zoom15;Versunkene Stadt$zoom13;
+MainMenu:487,entry 487,$zoom15;Ω System$zoom13;,$zoom15;Ω-System$zoom13;
+MainMenu:490,entry 490,$rx52;Select start type.,$rx58;Starttyp wählen
+MainMenu:491,entry 491,Character,Charakter
+MainMenu:493,entry 493,Launch,Starten
+MainMenu:494,entry 494,Launch,Starten
+MainMenu:495,entry 495,$rx83;Character,$rx83;Charakter
+MainMenu:496,entry 496,$rx100;E.S.,$rx103;E.S.
+MainMenu:512,entry 512,Save,Speichern
+MainMenu:513,entry 513,Load,Laden
+MainMenu:514,entry 514,MEMORY CARD slot 1,MEMORY CARD-Steckplatz 1
+MainMenu:515,entry 515,MEMORY CARD slot 2,MEMORY CARD-Steckplatz 2
+MainMenu:516,entry 516,Cancel,Abbrechen
+MainMenu:520,entry 520,Yes,JA
+MainMenu:521,entry 521,No,Nein
+MainMenu:522,entry 522,Is this okay?,Ist das o. k.?
+MainMenu:523,entry 523,"$zoom11,13;Format?$zoom12,13;","$zoom11,13;Formatieren?$zoom12,13;"
+MainMenu:524,entry 524,Overwrite?,Überschreiben?
+MainMenu:525,entry 525,Exit?,Verlassen?
+MainMenu:527,entry 527,Checking...,Überprüft ... 
+MainMenu:528,entry 528,New save,Neuer Spielstand
+MainMenu:529,entry 529,No data found.,Keine Daten gefunden.
+MainMenu:531,entry 531,Select MEMORY CARD slot to save.,MEMORY CARD-Steckplatz zum Speichern auswählen.
+MainMenu:532,entry 532,Select MEMORY CARD slot to load.,MEMORY CARD-Steckplatz zum Laden auswählen.
+MainMenu:533,entry 533,Select save location.,Speicherort wählen.
+MainMenu:534,entry 534,Select data to load.,Zu ladende Daten wählen.
+MainMenu:535,entry 535,Overwriting selected data.,Zu überschreibende Daten wählen.
+MainMenu:536,entry 536,Loading selected data.,Ausgewählte Daten laden.
+MainMenu:539,entry 539,Formatting memory card (8MB) (for PlayStation®2) in\nMEMORY CARD slot ０. Please do not remove\nmemory card (8MB) (for PlayStation®2) or switch off the console.,Formatiert Memory Card (8MB) (für PlayStation®2) in MEMORY \nCARD-Steckplatz ０. Bitte die Memory Card (8MB) (für PlayStation®2) \nnicht entfernen und die Konsole nicht neu starten oder ausschalten.
+MainMenu:540,entry 540,Format completed.,Formatierung abgeschlossen.
+MainMenu:541,entry 541,Format failed! Check memory card (8MB) (for PlayStation®2)\nin MEMORY CARD slot ０ and try again.,Formatierung gescheitert! Bitte Memory Card (8MB) (für PlayStation®2) \nin MEMORY CARD-Steckplatz ０ überprüfen und erneut versuchen.
+MainMenu:543,entry 543,No memory card (8MB) (for PlayStation®2) found\nin MEMORY CARD slot ０.,Keine Memory Card (8MB) (für PlayStation®2) \nin MEMORY CARD-Steckplatz ０ gefunden.
+MainMenu:544,entry 544,Checking memory card (8MB) (for PlayStation®2) in\nMEMORY CARD slot ０. Please do not remove\nmemory card (8MB) (for PlayStation®2) or switch off the console.,Überprüft Memory Card (8MB) (für PlayStation®2) in MEMORY \nCARD-Steckplatz ０. Bitte Memory Card (8MB) (für PlayStation®2) \nnicht entfernen und die Konsole nicht neu starten oder ausschalten.
+MainMenu:545,entry 545,Unable to access memory card (8MB) (for PlayStation®2) in\nMEMORY CARD slot ０.,Zugriff auf Memory Card (8MB) (für PlayStation®2) in\nMEMORY CARD-Steckplatz ０ nicht möglich.
+MainMenu:546,entry 546,Memory card (8MB) (for PlayStation®2) in MEMORY CARD slot ０\nis unformatted. Do you want to format it?,Die Memory Card (8MB) (für PlayStation®2) in MEMORY \nCARD-Steckplatz ０ ist nicht formatiert. Soll sie formatiert werden?
+MainMenu:547,entry 547,Insufficient space on memory card (8MB) (for PlayStation®2) in\nMEMORY CARD slot ０. Xenosaga Episode II requires 34KB of\nfree space to save data.,Ungenügend Speicherplatz auf Memory Card (8MB) (für\nPlayStation®2) in MEMORY CARD-Steckplatz ０. Xenosaga\nEpisode II benötigt 34 KB freien Speicherplatz.
+MainMenu:548,entry 548,Creating Xenosaga Episode II game data on\nmemory card (8MB) (for PlayStation®2) in MEMORY CARD slot ０.,"Erstellt ""Xenosaga Episode II""-Spieldaten auf der Memory Card\n(8MB) (für PlayStation®2) in MEMORY CARD-Steckplatz ０."
+MainMenu:549,entry 549,Saving. Please do not remove memory card (8MB) (for PlayStation®2)\nor switch off the console.,Speichert. Bitte die Memory Card (8MB) (für PlayStation®2) in\nMEMORY CARD-Steckplatz ０ nicht entfernen und die Konsole\nnicht neu starten oder ausschalten.
+MainMenu:550,entry 550,Save completed.,Speichern erfolgreich.
+MainMenu:551,entry 551,Save failed. Check memory card (8MB) (for PlayStation®2)\nin MEMORY CARD slot ０ and try again.,Speichern gescheitert. Bitte die Memory Card (8MB) (für PlayStation®2)\nin MEMORY CARD-Steckplatz ０ überprüfen und erneut versuchen.
+MainMenu:552,entry 552,There is a previous Xenosaga Ep. II game data.\nPrevious data will be lost if the game data is overwritten.,"Dies sind frühere Spieldaten von Xenosaga Ep. II.\nDiese Daten gehen verloren, wenn die Spieldaten überschrieben werden."
+MainMenu:553,entry 553,Memory card (8MB) (for PlayStation®2) in MEMORY CARD slot ０\nis unformatted.,Die Memory Card (8MB) (für PlayStation®2) in MEMORY \nCARD-Steckplatz ０ ist nicht formatiert.
+MainMenu:556,entry 556,No Xenosaga Ep. II game data found.,"Keine ""Xenosaga Ep. II""-Spieldaten gefunden."
+MainMenu:557,entry 557,Loading. Please do not remove memory card (8MB) (for PlayStation®2)\nor switch off the console.,Lädt. Bitte die Memory Card (8MB) (für PlayStation®2) in\nMEMORY CARD-Steckplatz ０ nicht entfernen und die\nKonsole nicht zurücksetzen oder ausschalten.
+MainMenu:558,entry 558,Load completed.,Laden erfolgreich.
+MainMenu:559,entry 559,Load failed. Check memory card (8MB) (for PlayStation®2)\nin MEMORY CARD slot ０ and try again.,Laden gescheitert. Bitte Memory Card (8MB) (für PlayStation®2) in\nMEMORY CARD-Steckplatz ０ überprüfen und erneut versuchen.
+MainMenu:565,entry 565,Unable to access the HDD.,Zugriff auf HDD nicht möglich.
+MainMenu:566,entry 566,Clear data,Gesicherte Daten
+MainMenu:567,entry 567,Old data.,Alte Daten.
+MainMenu:568,entry 568,Data is corrupted.,Die Daten sind beschädigt.

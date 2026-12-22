@@ -1,0 +1,34 @@
+id,context,original,text
+logo_save_space_header_text,"the title, src/ov02/logo.c","
+
+{19 03}Xenosaga Episode II requires 34KB of free space to
+save data.","
+
+{19 03}Xenosaga Episode II benötigt 34 KB freien
+Speicherplatz."
+logo_no_card_text,"the title, src/ov02/logo.c",{19 03}The save folder cannot be used.,{19 03}Der Speicherordner ist nicht nutzbar.
+logo_no_space_slot1_text,"the title, src/ov02/logo.c","{19 03}Insufficient space
+in the save folder.","{19 03}Nicht genug Platz
+im Speicherordner."
+logo_no_space_slot2_text,"the title, src/ov02/logo.c","{19 03}Insufficient space
+in the save folder.","{19 03}Nicht genug Platz
+im Speicherordner."
+logo_no_space_both_text,"the title, src/ov02/logo.c","{19 03}Insufficient space
+in the save folder.","{19 03}Nicht genug Platz
+im Speicherordner."
+logo_start_game_prompt_text,"the title, src/ov02/logo.c","
+
+{19 03}Start game?
+
+{0c 80 20 20}{19 00}○{19 03}{0c 80 80 80} button: Yes/{0c 20 20 80}{19 00}{a1 df}{19 03}{0c 80 80 80} button: No","
+
+{19 03}Spiel starten?
+
+{0c 80 20 20}{19 00}○{19 03}{0c 80 80 80}: Ja/{0c 20 20 80}{19 00}{a1 df}{19 03}{0c 80 80 80}: Nein"
+logo_insert_card_text,"the title, src/ov02/logo.c","{19 03}Please check that the save folder can be written to
+and that the disk has free space.
+
+{0c 20 20 80}{a1 df}{0c 80 80 80} button: Cancel","{19 03}Bitte prüfen, ob der Speicherordner beschreibbar ist
+und das Laufwerk freien Platz hat.
+
+{0c 20 20 80}{a1 df}{0c 80 80 80}: Abbrechen"

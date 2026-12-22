@@ -1,0 +1,15 @@
+id,context,original,text
+E2_OMG19:0,bat.msgPut,$zoom15;$colc0c0c0;Proto Ω is silent.,$zoom15;$colc0c0c0;Proto Ω schweigt.
+E2_OMG19:1,bat.namePut,$zoom15;U.M.N. Phase Cannon - Scatter (Beam),$zoom15;U.M.N.-Phasenkanone - Streuung (Strahl)
+E2_OMG19:2,bat.namePut,$zoom15;U.M.N. Phase Cannon - Direct (Beam),$zoom15;U.M.N.-Phasenkanone - Direkt (Strahl)
+E2_OMG19:8,bat.namePut,$zoom13;Death to the Wicked (Aura/L Blind),$zoom13;Tod den Böswilligen (Aura/L Blend)
+E2_OMG19:9,bat.namePut,$zoom13;Invitation to Death (Aura/L Slow),$zoom13;Todeseinladung (Aura/L langsam)
+E2_OMG19:10,bat.namePut,$zoom13;Sublime Blast (Aura),$zoom13;Läuternde Detonation (Aura)
+E2_OMG19:12,bat.namePut,$zoom13;Crossroads of Dimensions (Strike/Aura),$zoom13;Kreuzungen der Dimensionen (Schlag/Aura)
+E2_OMG19:13,bat.namePut,$zoom13;Fool's Punishment (Aura/L Blind),$zoom13;Bestrafung des Narren (Aura/L Blend)
+E2_OMG19:14,bat.namePut,$zoom13;Rite of Initiation (Aura/L Slow),$zoom13;Initiationsritus (Aura/L langsam)
+E2_OMG19:16,bat.namePut,$zoom13;Gravestone Lock (H Boost Lock),$zoom13;Grabsteinsperre (H Turbosperre)
+E2_OMG19:17,bat.namePut,$zoom13;Quick,$zoom13;Schnell
+E2_OMG19:18,bat.namePut,$zoom13;Refresh H,$zoom13;G-Wiederherstellung
+E2_OMG19:19,bat.namePut,$zoom13;Refresh L,$zoom13;L-Wiederherstellung
+E2_OMG19:20,bat.namePut,$zoom13;Curse of Gartes (Curse),$zoom13;Fluch von Gartes (Fluch)

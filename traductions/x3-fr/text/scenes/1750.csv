@@ -1,0 +1,17 @@
+id,context,original,text
+1750:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1750:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1750:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1750:113,Evita,[Evita]<l2>I get nervous when that\n<kgirl> from Vector is here.<w45>,[Evita]<l2>Je deviens nerveuse quand\ncette <kfille> de Vector est là.<w45>
+1750:114,"extalk.KeyWait, keyword of a <k...> tag",girl,fille
+1750:115,Evita,[Evita]<l2>Oh!<w15> I don't mean that I don't\nget along with her or anything!<w45>,[Evita]<l2>Oh !<w15> Je ne dis pas que je\nveux être avec elle !<w45>
+1750:116,Evita,[Evita]<l2>This elevator goes down to\n<kVector's laboratory>.<w45>,[Evita]<l2>Cet ascenseur vous emmène au\n<klaboratoire de Vector>.<w45>
+1750:117,"extalk.KeyWait, keyword of a <k...> tag",Vector's laboratory,laboratoire de Vector
+1750:118,Evita,"[Evita]<l2>What? Why am I here?<w15>\nI don't know, either!<w45>",[Evita]<l2>Quoi ? A quoi je sers ?<w15>\nJe me le demande moi aussi !<w45>
+1750:119,Prel,"[Prel]<l2>If you take that elevator down,\nyou can go to <kVector's laboratory>!<w45>","[Prel]<l3>Si vous descendez avec cet\nascenseur, vous arriverez au\n<klaboratoire de Vector>!<w45>"
+1750:120,Prel,[Prel]<l3>What's below that?<w15> What are\nyou talking about?<w15> I've never\nheard of anything further down!<w45>,[Prel]<l3>Qui a-t-il en dessous ?<w15> De quoi\nparlez-vous ?<w15> Je n'ai jamais rien\nentendu de tel !<w45>
+1750:121,Prel,[Prel]<l3>I get nervous when that\n<kwoman> from the Zohar\nProject is here.<w45>,[Prel]<l3>Je deviens nerveuse quand\ncette <kfemme> du Projet\nZohar est là.<w45>
+1750:122,"extalk.KeyWait, keyword of a <k...> tag",woman,femme
+1750:123,Prel,[Prel]<l2>Oh!<w15> I don't mean that I don't\nget along with her or anything!<w45>,[Prel]<l2>Oh !<w15> Je ne dis pas que je\nveux être avec elle !<w45>
+1750:135,"talk.Msg, talk window",Move to the Vector Second R&D\nDivision lab?,Aller au laboratoire de la Seconde\nDivision R&D de Vector ?
+1750:136,Security Management Room,[Security Management Room]Passage to Section 9 is currently locked.,[Service de sécurité]Le passage vers la Section 9\nest actuellement fermé.

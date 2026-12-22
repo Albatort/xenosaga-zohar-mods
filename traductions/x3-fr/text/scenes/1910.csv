@@ -1,0 +1,15 @@
+id,context,original,text
+1910:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1910:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1910:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1910:127,Special Weapon Development Division Station,[Special Weapon Development Division Station]Board the transporter?<f>,[Secteur de Développement des Armes Spéciales]Monter dans la navette ?<f>
+1910:128,Special Weapon Development Division,[Special Weapon Development Division]Weapon Development Area Key is\nrequired to open the barrier door.,[Secteur de Développement des Armes Spéciales]La Clé de la Section de Développement des Armes\nest requise pour ouvrir la porte.
+1910:129,Special Weapon Development Division,[Special Weapon Development Division]Weapon Development Area Key\nconfirmed. Disengaging lock.,[Secteur de Développement des Armes Spéciales]Clé de la Section de Développement des Armes\nintroduite. Déverrouillage en cours...
+1910:130,Special Weapon Development Division,[Special Weapon Development Division]The barrier lock is already disengaged.,[Secteur de Développement des Armes Spéciales]La porte a déjà été déverrouillée.
+1910:131,Special Weapon Development Division,[Special Weapon Development Division]The Weapon Development Area Key is\nneeded beyond this point.,[Secteur de Développement des Armes Spéciales]La Clé de la Section de Développement des Armes\nest nécessaire pour entrer.
+1910:132,Special Weapon Development Division,[Special Weapon Development Division]You can simulate a battle with\nOmega Universitas.<w15>\nInitiate battle simulation?<f>,[Secteur de Développement des Armes Spéciales]Vous pouvez simuler un combat\navec Omega Universitas.<w15>\nCommencer la simulation ?<f>
+1910:133,"talk.Sel, choices",YES\nE.S. Menu\nNO,OUI\nMenu E.S.\nNON
+1910:134,Special Weapon Development Division,[Special Weapon Development Division]Initiating battle simulation.,[Secteur de Développement des Armes Spéciales]Démarrage de la simulation de combat.
+1910:135,Special Weapon Development Division,[Special Weapon Development Division]Battle simulation canceled.,[Secteur de Développement des Armes Spéciales]Simulation de combat annulée.
+1910:136,Special Weapon Development Division,[Special Weapon Development Division]Omega Universitas has transformed\ninto Omega Id.,[Secteur de Développement des Armes Spéciales]Omega Universitas s'est transformé\nen Omega Id.
+1910:137,"extalk.Msg, balloon",Press <○>!<f>,Appuyer sur <○> !<f>

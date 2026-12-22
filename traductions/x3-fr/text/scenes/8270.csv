@@ -1,0 +1,10 @@
+id,context,original,text
+8270:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8270:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8270:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8270:115,Jin,[Jin]You look tired. I'll take over now.\nPlease get some rest.<f>,[Jin]Tu as l'air fatigué. Je prends\nle relai. Va te reposer.<f>
+8270:117,Allen,"[Allen]No, I'm fine. I'm more interested\nin hearing the results of her\nexamination.<f>","[Allen]Non, ça va. Je suis impatient de\nconnaître les résultats de son\nexamen.<f>"
+8270:119,Jin,[Jin]Even the medical staff here doesn't\nknow what caused her collapse.<f>,[Jin]Même le personnel médical ne sait\npourquoi elle s'est effondrée.<f>
+8270:121,Jin,[Jin]They say it's probably exhaustion or\nsomething.<f>,[Jin]Ils pensent qu'elle est\nsimplement épuisée.<f>
+8270:123,Allen,"[Allen]She collapsed once at the hotel,\ntoo. She seems to have been\nbusy lately, so maybe that's it.<f>","[Allen]Elle s'est aussi évanouie à\nl'hôtel. Elle avait l'air fort\noccupé ces derniers temps, alors\nc'est peut-être vrai.<f>"
+8270:125,Jin,[Jin]I see.<f>,[Jin]Je vois.<f>

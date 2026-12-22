@@ -1,0 +1,16 @@
+id,context,original,text
+3350:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3350:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3350:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3350:112,Kevin,[Kevin]<l2>Please tell Professor Mizrahi\nthat I will be there <ksoon>.<w45>,[Kevin]<l2>Allez dire au Professor Mizrahi\nque j'arrive <ktout de suite>.<w45>
+3350:113,"extalk.KeyWait, keyword of a <k...> tag",soon,tout de suite
+3350:114,Kevin,[Kevin]<l2>I have something that I must\ntake care of.<w45>,[Kevin]<l2>J'ai juste quelque chose\nà finir.<w45>
+3350:115,Kevin,[Kevin]<l2>Professor Mizrahi is a busy man.<w15>\nI won't let him wait too long.<w45>,[Kevin]<l3>Le Professor Mizrahi est un homme\ntrès occupé.<w15> Je ne le ferai pas\nattendre trop longtemps.<w45>
+3350:116,Kevin,[Kevin]<l2>What is it?<w15> Did you\nalready deliver the <kdata>?<w45>,[Kevin]<l2>Qu'y a-t-il ?<w15> Vous avez\ndéjà livré les <kdonnées>?<w45>
+3350:117,"extalk.KeyWait, keyword of a <k...> tag",data,données
+3350:118,Kevin,[Kevin]<l3>What? He asked you to take it to the\ntest subject management wing?<w15>\nThat's on the fifth floor.<w45>,[Kevin]<l4>Quoi ? Il vous a demandé de les\nemmener à l'aile de gestion des\nsujets test ?<w15> C'est au cinquième\nétage.<w45>
+3350:119,Observer Communications Console,[Observer Communications Console]Check data?<f>,[Console de Communication du Superviseur]Consulter les données ?<f>
+3350:120,Observer Communications Console,[Observer Communications Console]The business district gate entrance\npassword is 5150.,[Console de Communication du Superviseur]Le mot de passe de la porte du quartier\ncommercial est 5150.
+3350:121,Supervisor Communications Console,[Supervisor Communications Console]Data check canceled.,[Console de Communication du Superviseur]Consultation des données annulée.
+3350:122,"extalk.Msg, balloon",Press <○>!<f>,Appuyer sur <○> !<f>
+3350:134,Security Management,[Security Management]This is a private room. It is locked\nwith retina scan by the owner.,[Sécurité]C'est une salle privée. Elle est fermée\npar un verrou à reconnaissance rétinienne.

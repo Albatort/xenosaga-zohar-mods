@@ -1,0 +1,7 @@
+# 1011_2 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+0 49 Ne prends pas cet air surpris.
+49 144 Tu n'aurais pas oublié quelque chose\d'important ?
+165 296 C'est dangereux de marcher en\étant dans les vappes, comme ça.
+327 493 Désolée.\Je pensais juste à autre chose...
+671 724 Tu vas bien ?
+756 916 Hein ? Oui... Je ne suis pas\dans mes baskets, aujourd'hui.

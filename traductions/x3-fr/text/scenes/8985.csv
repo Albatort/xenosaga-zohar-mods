@@ -1,0 +1,11 @@
+id,context,original,text
+8985:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8985:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8985:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8985:113,Jr.,"[Jr.]So, this is Michtam.<f>","[Jr.]Alors, voici Michtam.<f>"
+8985:115,Jin,[Jin]It is a land of atonement for\nmankind. This entire world is\nlike a tombstone.<f>,[Jin]C'est une terre d'expiation pour\nl'humanité. Ce monde entier n'est\nplus qu'un tombeau.<f>
+8985:118,Jr.,"[Jr.]What is it, old man? Getting\nscared?<f>","[Jr.]Qu'y a-t-il, mon vieux ?\nTu as peur ?<f>"
+8985:120,Ziggy,"[Ziggy]No, it's nothing.<f>","[Ziggy]Non, ce n'est rien.<f>"
+8985:122,Ziggy,[Ziggy]There's a lot of noise. The sensors\ndon't seem to be working well.<f>,[Ziggy]Il y a beaucoup de bruit. Les\ndétecteurs ne fonctionnent pas\ntrès bien.<f>
+8985:124,Jr.,"[Jr.]What's with you guys? You and\nCanaan are both acting weird.\nGet a grip, okay?<f>","[Jr.]Qu'est-ce qui vous arrive les\ngars ? Toi et Canaan agissez\nbizarrement. Ressaisissez-vous,\nok ?<f>"
+8985:126,Ziggy,"[Ziggy]Sorry, I'm fine.<f>","[Ziggy]Désolé, ça va aller.<f>"

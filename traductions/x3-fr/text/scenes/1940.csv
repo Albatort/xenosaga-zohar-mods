@@ -1,0 +1,9 @@
+id,context,original,text
+1940:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1940:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1940:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1940:126,"talk.Msg, talk window",Climb up the ladder?<f>,Monter à l'échelle ?<f>
+1940:127,"talk.Msg, talk window",Climb down the ladder?<f>,Descendre à l'échelle ?<f>
+1940:128,"talk.Msg, talk window",Press the switch?<f>,Appuyer sur le bouton ?<f>
+1940:129,"talk.Msg, talk window",Lock disengaged.,Porte déverrouillée.
+1940:130,"talk.Msg, talk window","Due to special nighttime security measures,\nmovement within Sections 7 and 9 is restricted.","En raison des mesures de sécurité nocturnes,\nles déplacements dans les Sections 7 et 9\nsont limités."

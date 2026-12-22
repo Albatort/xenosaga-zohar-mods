@@ -1,0 +1,85 @@
+id,context,original,text
+SegmentFileData:0:0.1,"block 0, SEG record 0, door number",No. 1,N° 1
+SegmentFileData:0:0.2,"block 0, SEG record 0, place",Dabrye Mine,Mine Dabrye
+SegmentFileData:0:0.5,"block 0, SEG record 0, short text",Information on Segment Address 1.,Informations sur l'Adresse Fragmentaire 1.
+SegmentFileData:0:0.6,"block 0, SEG record 0, detail text",HP +300\nEP +50\nBL +50\nAlluring ring said to harness the\npower of a witch.,PV +300\nPE +50\nLR +50\nAnneau envoûtant qui renfermerait\nle pouvoir d'une sorcière.
+SegmentFileData:0:0.7,"block 0, SEG record 0, prize text",Information on Witch's Eye.,Informations sur Witch's Eye.
+SegmentFileData:0:1.1,"block 0, SEG record 1, door number",No. 2,N° 2
+SegmentFileData:0:1.2,"block 0, SEG record 1, place, shared by 2 places",Abel's Ark,Arche d'Abel
+SegmentFileData:0:1.5,"block 0, SEG record 1, short text",Information on Segment Address 2.,Informations sur l'Adresse Fragmentaire 2.
+SegmentFileData:0:1.6,"block 0, SEG record 1, detail text",Max EN: 990\nLatest generator from\nIgnis Corporation.,EN max : 990\nDernier générateur de la\nsociété Ignis.
+SegmentFileData:0:1.7,"block 0, SEG record 1, prize text",Information on G-Ignis III.,Informations sur G-Ignis III.
+SegmentFileData:0:2.1,"block 0, SEG record 2, door number",No. 3,N° 3
+SegmentFileData:0:2.2,"block 0, SEG record 2, place",Pedea Island,Île Pedea
+SegmentFileData:0:2.5,"block 0, SEG record 2, short text",Information on Segment Address 3.,Informations sur l'Adresse Fragmentaire 3.
+SegmentFileData:0:2.6,"block 0, SEG record 2, detail text","Transfer device for Erde Kaiser Σ,\nthe über-robot manufactured by\nthe Dark Professor.","Dispositif de transfert d'Erde Kaiser Σ,\nle super-robot construit par\nle Professeur maléfique."
+SegmentFileData:0:2.7,"block 0, SEG record 2, prize text",Information on EK Σ Device.,Informations sur Appareil EK Σ.
+SegmentFileData:0:3.1,"block 0, SEG record 3, door number",No. 4,N° 4
+SegmentFileData:0:3.2,"block 0, SEG record 3, place, shared by 2 places",CAT Testing Ground,Bâtiment des TP
+SegmentFileData:0:3.5,"block 0, SEG record 3, short text",Information on Segment Address 4.,Informations sur l'Adresse Fragmentaire 4.
+SegmentFileData:0:3.6,"block 0, SEG record 3, detail text",STR: 29  EATK: 16\nVIT: 10  EDEF: 10\nA short-range weapon unit for\nKOS-MOS developed in secret by\nVector Industries.,"FOR: 29  EATQ: 16\nVIT: 10  EDEF: 10\nArme de courte portée pour\nKOS-MOS, mise au point en secret\npar Vector Industries."
+SegmentFileData:0:3.7,"block 0, SEG record 3, prize text",Information on KWP-XI.,Informations sur KWP-XI.
+SegmentFileData:0:4.1,"block 0, SEG record 4, door number",No. 5,N° 5
+SegmentFileData:0:4.5,"block 0, SEG record 4, short text",Information on Segment Address 5.,Informations sur l'Adresse Fragmentaire 5.
+SegmentFileData:0:4.6,"block 0, SEG record 4, detail text",Transfer device for Erde Kaiser Fury\ndeveloped by the Professor. It is the\nErde Kaiser that surpasses the\noriginal Erde Kaiser.,"Dispositif de transfert d'Furie Erde Kaiser,\nmis au point par le Professeur. C'est\nl'Erde Kaiser qui surpasse\nl'Erde Kaiser d'origine."
+SegmentFileData:0:4.7,"block 0, SEG record 4, prize text",Information on EK Fury Device.,Informations sur Appareil EK Furie.
+SegmentFileData:0:5.1,"block 0, SEG record 5, door number",No. 6,N° 6
+SegmentFileData:0:5.5,"block 0, SEG record 5, short text",Information on Segment Address 6.,Informations sur l'Adresse Fragmentaire 6.
+SegmentFileData:0:5.6,"block 0, SEG record 5, detail text",Transfer device for\nDark Erde Kaiser.,Dispositif de transfert de\nErde Kaiser Sombre.
+SegmentFileData:0:5.7,"block 0, SEG record 5, prize text",Information on EK Dark Device.,Informations sur Appareil EK Sombre.
+SegmentFileData:0:6.1,"block 0, SEG record 6, door number",No. 7,N° 7
+SegmentFileData:0:6.2,"block 0, SEG record 6, place",ANT Facility,Bâtiment ANT
+SegmentFileData:0:6.5,"block 0, SEG record 6, short text",Information on Segment Address 7.,Informations sur l'Adresse Fragmentaire 7.
+SegmentFileData:0:6.6,"block 0, SEG record 6, detail text",Nullify enemy counterattack and\nrevenge. Symbol of conviction\nthat only the courageous can\nwear.,Annule les contre-attaques et\nripostes ennemies. Symbole de\nconviction que seuls les braves\npeuvent porter.
+SegmentFileData:0:6.7,"block 0, SEG record 6, prize text",Information on Ring of Coercion.,Informations sur Ring of Coercion.
+SegmentFileData:0:7.1,"block 0, SEG record 7, door number",No. 8,N° 8
+SegmentFileData:0:7.2,"block 0, SEG record 7, place",S-Line Division,Division S-Line
+SegmentFileData:0:7.5,"block 0, SEG record 7, short text",Information on Segment Address 8.,Informations sur l'Adresse Fragmentaire 8.
+SegmentFileData:0:7.6,"block 0, SEG record 7, detail text",Small increase in acquired G.\nLegendary necklace said to be\nblessed by the god of fortune\nand glory.,"Augmente un peu les G obtenus.\nPendentif légendaire, qui serait\nbéni par le dieu de la fortune\net de la gloire."
+SegmentFileData:0:7.7,"block 0, SEG record 7, prize text",Information on Tears River.,Informations sur Tears River.
+SegmentFileData:0:8.1,"block 0, SEG record 8, door number",No. 9,N° 9
+SegmentFileData:0:8.5,"block 0, SEG record 8, short text",Information on Segment Address 9.,Informations sur l'Adresse Fragmentaire 9.
+SegmentFileData:0:8.6,"block 0, SEG record 8, detail text","Transfer device for the original\nErde Kaiser, the symbol of love,\ncourage, friendship, and justice.","Dispositif de transfert de l'Erde\nKaiser d'origine, symbole d'amour,\nde courage, d'amitié et de justice."
+SegmentFileData:0:8.7,"block 0, SEG record 8, prize text",Information on EK Device.,Informations sur Appareil EK.
+SegmentFileData:0:9.1,"block 0, SEG record 9, door number",No. 10,N° 10
+SegmentFileData:0:9.5,"block 0, SEG record 9, short text",Information on Segment Address 10.,Informations sur l'Adresse Fragmentaire 10.
+SegmentFileData:0:9.6,"block 0, SEG record 9, detail text","VIT: 30  EDEF: 28\nSTR: 10  BL: 40\nStrengthened armor for KOS-MOS\nthat is engraved with ""Narcissus"".","VIT: 30  EDEF: 28\nFOR: 10  LR: 40\nArmure renforcée de KOS-MOS,\ngravée du mot ""Narcissus""."
+SegmentFileData:0:9.7,"block 0, SEG record 9, prize text",Information on KAP-NAR.,Informations sur KAP-NAR.
+SegmentFileData:0:10.1,"block 0, SEG record 10, door number",No. 11,N° 11
+SegmentFileData:0:10.2,"block 0, SEG record 10, place",Merkabah,Merkabah
+SegmentFileData:0:10.5,"block 0, SEG record 10, short text",Information on Segment Address 11.,Informations sur l'Adresse Fragmentaire 11.
+SegmentFileData:0:10.6,"block 0, SEG record 10, detail text",Increase maximum boost value by 1.\nIncrease recovery Ether effect.\nAlluring pendant that invigorates\nthe wearer.,Turbo maximum +1.\nAméliore les Ethers de soin.\nPendentif envoûtant qui revigore\nson porteur.
+SegmentFileData:0:10.7,"block 0, SEG record 10, prize text",Information on Sweet Pain.,Informations sur Sweet Pain.
+SegmentFileData:0:11.1,"block 0, SEG record 11, door number",No. 12,N° 12
+SegmentFileData:0:11.2,"block 0, SEG record 11, place",Floating Landmass,Morceau Terrestre
+SegmentFileData:0:11.5,"block 0, SEG record 11, short text",Information on Segment Address 12.,Informations sur l'Adresse Fragmentaire 12.
+SegmentFileData:0:11.6,"block 0, SEG record 11, detail text",STR: 36  EATK: 35\nVIT: 6  LUCK: 4\nHighly tuned M.W.S. developed by\nimproving a mass-produced M.W.S.,"FOR: 36  EATQ: 35\nVIT: 6  CHAN: 4\nM.W.S. de haute précision, issu\nd'un M.W.S. de série amélioré."
+SegmentFileData:0:11.7,"block 0, SEG record 11, prize text",Information on Guardian.,Informations sur Guardian.
+SegmentFileData:0:12.1,"block 0, SEG record 12, door number",No. 13,N° 13
+SegmentFileData:0:12.5,"block 0, SEG record 12, short text",Information on Segment Address 13.,Informations sur l'Adresse Fragmentaire 13.
+SegmentFileData:0:12.6,"block 0, SEG record 12, detail text",Large increase in rare item drop rate.\nDisplay simple enemy data. EP +50.\nNecklace modeled after a dragon's\neye. It can detect enemy's hidden\nitem.,Beaucoup plus d'objets rares.\nDonnées simples sur l'ennemi. PE +50.\nPendentif en forme d'œil de dragon.\nIl détecte les objets cachés\ndes ennemis.
+SegmentFileData:0:12.7,"block 0, SEG record 12, prize text",Information on Dragon's Eye.,Informations sur Dragon's Eye.
+SegmentFileData:0:13.1,"block 0, SEG record 13, door number",No. 14,N° 14
+SegmentFileData:0:13.5,"block 0, SEG record 13, short text",Information on Segment Address 14.,Informations sur l'Adresse Fragmentaire 14.
+SegmentFileData:0:13.6,"block 0, SEG record 13, detail text",Increase maximum boost value by 2.\nSmall increase in acquired EXP.\nIncrease acquired SP.\nNecklace that houses the soul of\nOur Lady.,Turbo maximum +2.\nAugmente un peu l'EXP obtenue.\nAugmente les PC obtenus.\nPendentif qui abrite l'âme de\nNotre-Dame.
+SegmentFileData:0:13.7,"block 0, SEG record 13, prize text",Information on Iron Maiden.,Informations sur Iron Maiden.
+SegmentFileData:0:14.1,"block 0, SEG record 14, door number",No. 15,N° 15
+SegmentFileData:0:14.5,"block 0, SEG record 14, short text",Information on Segment Address 15.,Informations sur l'Adresse Fragmentaire 15.
+SegmentFileData:0:14.6,"block 0, SEG record 14, detail text",STR: 36  EATK: 28\nEVA: 10  LUCK: 10\nDemonic sword that houses the\npower of an Eastern god from the\ntime of Lost Jerusalem.,FOR: 36  EATQ: 28\nEVA: 10  CHAN: 10\nÉpée démoniaque qui abrite la\npuissance d'un dieu oriental du\ntemps de la Jérusalem Perdue.
+SegmentFileData:0:14.7,"block 0, SEG record 14, prize text",Information on Hinoka Kagura.,Informations sur Hinoka Kagura.
+SegmentFileData:1:0,"block 1, text 0",Segment File,Fragment F
+SegmentFileData:1:1,"block 1, text 1",Switch,Changer
+SegmentFileData:1:2,"block 1, text 2",Details,Détails
+SegmentFileData:1:3,"block 1, text 3",Back,Retour
+SegmentFileData:1:4,"block 1, text 4",Close,Fermer
+SegmentFileData:1:5,"block 1, text 5",LOCATION,LIEU
+SegmentFileData:1:6,"block 1, text 6",TREASURE,TRÉSOR
+SegmentFileData:1:7,"block 1, text 7",ADDRESS,ADRESSE
+SegmentFileData:1:8,"block 1, text 8",DECODER,DÉCODEUR
+SegmentFileData:1:9,"block 1, text 9",NO DATA,AUCUNE DONNÉE
+SegmentFileData:1:10,"block 1, text 10",IN PROGRESS,EN COURS
+SegmentFileData:1:11,"block 1, text 11",COMPLETE,TERMINÉ
+SegmentFileData:1:12,"block 1, text 12",DETAILS,DÉTAILS
+SegmentFileData:1:13,"block 1, text 13",PAGE,PAGE
+SegmentFileData:1:15,"block 1, text 15",CONGRATULATIONS!,FÉLICITATIONS !
+SegmentFileData:1:16,"block 1, text 16",You've completed the Segment File.,Vous avez complété le Fragment F.

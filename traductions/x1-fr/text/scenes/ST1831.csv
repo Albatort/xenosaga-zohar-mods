@@ -1,0 +1,20 @@
+id,context,original,text
+ST1831$Mapunits:12,ST1831$Mapunits.Evt,Isolation Area,Zone de Confinement
+ST1831:106,ST1831.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1831:94,ST1831.<init>,Cancelled destination input.,Annulation de la destination.
+ST1831:107,ST1831.<init>,"Security Alert level AAA.
+","Niveau d'Alerte de Sécurité AAA.
+"
+ST1831:97,ST1831.<init>,Entry beyond this point is prohibited.,L'accès par cette porte est interdite.
+ST1831:92,ST1831.<init>,'Isolation Area Station','Station de la Zone de Confinement'
+ST1831:96,ST1831.KickEvent,"Dock
+Residential Area
+Bridge
+Hangar
+Park
+Cancel","Quai
+Zone Résidentielle
+Pont
+Hangar
+Parc
+Annuler"

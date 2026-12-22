@@ -1,0 +1,7 @@
+id,context,original,text
+4370:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans les E.S. ?<f>
+4370:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+4370:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre des E.S. ?<f>
+4370:127,Research Resource Transport Elevator Switch,[Research Resource Transport Elevator Switch]Call the research resource transport elevator?<f>,[Interrupteur de l'ascenseur de transport]Appeler l'ascenseur de transport ?<f>
+4370:128,Research Resource Transport Elevator,[Research Resource Transport Elevator]Go to the side hall of the cathedral?<f>,[Ascenseur de transport]Rejoindre le hall de la cathédrale ?<f>
+4370:129,"talk.Msg, talk window",Move?<f>,Utiliser l'ascenseur ?<f>

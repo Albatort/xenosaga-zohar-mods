@@ -1,0 +1,11 @@
+id,context,original,text
+1350:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1350:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1350:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1350:114,"talk.Msg, talk window",Something is stuck.,Quelque chose est coincé.
+1350:115,"talk.Msg, talk window",Kick it?<f>,Donner un coup de pied ?<f>
+1350:116,C.A.T. Testing Ground Information Board,[C.A.T. Testing Ground Information Board]Display the information?<f>,[Panneau d'Affichage du Terrain d'Essai des T.P.]Afficher les informations ?<f>
+1350:117,C.A.T. Testing Ground Information Board,[C.A.T. Testing Ground Information Board]The Consolidated Advanced Technology\nTesting Ground is located east of the\ncity area.,[Panneau d'Affichage du Terrain d'Essai des T.P.]Le Terrain d'Essai des Technologies de Pointe\nest situé à l'Est de la ville.
+1350:118,C.A.T. Testing Ground Information Board,[C.A.T. Testing Ground Information Board]Canceled information display.,[Panneau d'Affichage du Terrain d'Essai des T.P.]Annulation de l'affichage des informations.
+1350:140,"talk.Msg, talk window",Go to room 701?,Aller dans la chambre 701 ?
+1350:141,"extalk.Msg, balloon",Press <○>!<f>,Appuyez sur <○> !<f>

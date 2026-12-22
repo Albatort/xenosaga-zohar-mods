@@ -1,0 +1,16 @@
+id,context,original,text
+9095:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9095:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9095:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9095:113,Shion,[Shion]Kevin!<f>,[Shion]Kevin !<f>
+9095:117,Kevin,"[Kevin]And Mary, too. Welcome.<f>",[Kevin]Et Marie aussi. Bienvenue.<f>
+9095:119,Shion,"[Shion]Kevin, I--<f>","[Shion]Kevin, je...<f>"
+9095:121,Kevin,"[Kevin]I know. You're scared, aren't you?<f>","[Kevin]Je sais. Tu es effrayée,\nn'est-ce pas ?<f>"
+9095:123,Kevin,[Kevin]You don't know what you should do\nor even who you are. You don't\nknow where you belong.<f>,[Kevin]Tu ne sais pas ce que tu dois\nfaire ni même qui tu es. Tu ne\nsais pas où est ta place.<f>
+9095:125,Kevin,[Kevin]You don't need to be afraid any\nlonger. I'll give you those answers.<f>,[Kevin]Tu n'as plus à avoir peur.\nJe vais t'apporter ces réponses.<f>
+9095:129,Kevin,[Kevin]I once felt the same way as you do.<f>,[Kevin]J'ai ressenti la même chose que\ntoi.<f>
+9095:131,Kevin,"[Kevin]When this planet was destroyed, I\nlost everything, even my sense of\nwho I was.<f>","[Kevin]Lorsque cette planète a été\ndétruite, j'ai tout perdu,\njusqu'à ma propre identité.<f>"
+9095:133,Kevin,[Kevin]It was at then that he appeared\nbefore me.<f>,[Kevin]C'est alors qu'il est apparu\ndevant moi.<f>
+9095:135,chaos,"[chaos]Wilhelm, you mean.<f>",[chaos]Tu parles de Wilhelm.<f>
+9095:137,Jr.,[Jr.]Wilhelm?! Vector's CEO?!<f>,[Jr.]Wilhelm ? le PDG de Vector ?<f>
+9095:139,Kevin,[Kevin]This is what he said to me:<f>,[Kevin]Voilà ce qu'il m'a dit :<f>

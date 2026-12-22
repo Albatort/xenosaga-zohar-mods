@@ -1,0 +1,1749 @@
+id,context,original,text
+card_view_proc_finished_opening_cards,"the card game, src/ov10/card_view_proc.c",{19 03}{0d 00}Finished opening cards?{00},{19 03}{0d 00}Fini d'ouvrir ?{00}
+card_view_proc_you_don_t_have_any,"the card game, src/ov10/card_view_proc.c",{0b}{19 03}{0d 00}You don't have any card packs to open.,{0b}{19 03}{0d 00}Vous n'avez aucun paquet à ouvrir.
+card_view_proc_open,"the card game, src/ov10/card_view_proc.c",{19 03}{0d 00}Open,{19 03}{0d 00}Ouvrir
+card_view_proc_okay,"the card game, src/ov10/card_view_proc.c",　　　　　　　　　　{0c 80 40 40}○ {0b}{19 03}{0d 00}Okay,　　　　　　　　　　{0c 80 40 40}○ {0b}{19 03}{0d 00}OK
+card_view_proc_number_of_packs,"the card game, src/ov10/card_view_proc.c",{0b}{19 03}{0d 00}Number of packs: ,{0b}{19 03}{0d 00}Paquets : 
+card_view_proc_open_2,"the card game, src/ov10/card_view_proc.c",{19 03}{0d 00}Open ,{19 03}{0d 00}Ouvrir 
+card_view_proc_you_can_only_hold_up,"the card game, src/ov10/card_view_proc.c",{0b}{19 03}{0d 00}You can only hold up to 3 identical cards.,{0b}{19 03}{0d 00}Vous pouvez garder 3 cartes identiques au plus.
+card_view_proc_cards_sold_at,"the card game, src/ov10/card_view_proc.c",{0b}{19 03}{0d 00} cards sold at ,{0b}{19 03}{0d 00} cartes vendues à 
+card_deck_chk_card_prompt_accept_cancel,"the card game, src/ov10/card_deck_chk.c",{0d 04}{0c 80 40 40}○ {0b}{19 03}{0d 00}Accept　{0d 04}{0c 40 40 80}× {0b}{19 03}{0d 00}Cancel,{0d 04}{0c 80 40 40}○ {0b}{19 03}{0d 00}Valider　{0d 04}{0c 40 40 80}× {0b}{19 03}{0d 00}Annuler
+card_deck_chk_please_select_a_deck_to,"the card game, src/ov10/card_deck_chk.c",{0b}{19 03}{0d 00}Please select a deck to load.,{0b}{19 03}{0d 00}Choisissez un deck à charger.
+card_deck_chk_is_this_deck_okay,"the card game, src/ov10/card_deck_chk.c",{0b}{19 03}{0d 00}Is this deck okay?,{0b}{19 03}{0d 00}Ce deck vous convient ?
+card_deck_chk_select_deck_to_save_in,"the card game, src/ov10/card_deck_chk.c",{0b}{19 03}{0d 00}Select deck to save in.,{0b}{19 03}{0d 00}Sauvegarder dans quel deck ?
+card_deck_chk_select_deck_to_load,"the card game, src/ov10/card_deck_chk.c",{0b}{19 03}{0d 00}Select deck to load.,{0b}{19 03}{0d 00}Charger quel deck ?
+card_convert_name_lst_pm_card_a,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card A,{19 03}Carte PM A
+card_convert_name_lst_pm_card_b,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card B,{19 03}Carte PM B
+card_convert_name_lst_pm_card_c,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card C,{19 03}Carte PM C
+card_convert_name_lst_pm_card_d,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card D,{19 03}Carte PM D
+card_convert_name_lst_pm_card_e,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card E,{19 03}Carte PM E
+card_convert_name_lst_pm_card_f,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card F,{19 03}Carte PM F
+card_convert_name_lst_pm_card_g,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card G,{19 03}Carte PM G
+card_convert_name_lst_pm_card_h,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card H,{19 03}Carte PM H
+card_convert_name_lst_pm_card_i,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card I,{19 03}Carte PM I
+card_convert_name_lst_pm_card_j,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card J,{19 03}Carte PM J
+card_convert_name_lst_pm_card_k,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card K,{19 03}Carte PM K
+card_convert_name_lst_pm_card_l,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card L,{19 03}Carte PM L
+card_convert_name_lst_pm_card_m,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card M,{19 03}Carte PM M
+card_convert_name_lst_pm_card_n,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card N,{19 03}Carte PM N
+card_convert_name_lst_pm_card_o,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card O,{19 03}Carte PM O
+card_convert_name_lst_pm_card_p,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card P,{19 03}Carte PM P
+card_convert_name_lst_pm_card_q,"the card game, src/ov10/card_deck_chk.c",{19 03}PM Card Q,{19 03}Carte PM Q
+card_convert_name_lst_starter_set,"the card game, src/ov10/card_deck_chk.c",{19 03}Starter Set,{19 03}Pack initial
+card_convert_name_lst_card_pack_821,"the card game, src/ov10/card_deck_chk.c",{19 03}Card Pack {#82}1,{19 03}Paquet {#82}1
+card_convert_name_lst_card_pack_822,"the card game, src/ov10/card_deck_chk.c",{19 03}Card Pack {#82}2,{19 03}Paquet {#82}2
+cgp_cards_to_be_discarded,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Cards to be discarded:,{0b}{19 03}{0d 00}Cartes à défausser :
+cgp_where_do_you_want_to,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Where do you want to put it?,{0b}{19 03}{0d 00}Où voulez-vous la poser ?
+perm_mess001_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} Please select a Lv10 Shion.,{0b}{19 03}{0d 00} Choisissez une Shion Nv10.
+perm_mess002_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} Please select a card to be returned to the hand.,{0b}{19 03}{0d 00} Choisissez une carte à reprendre en main.
+perm_mess003_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} Please select a card to be added to the hand.,{0b}{19 03}{0d 00} Choisissez une carte à prendre en main.
+perm_mess004_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} Please select a card to discard from the hand.,{0b}{19 03}{0d 00} Choisissez une carte de la main à défausser.
+perm_mess005_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} Please select a card to be returned to the hand.,{0b}{19 03}{0d 00} Choisissez une carte à reprendre en main.
+perm_mess006_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} Please select a card to be replaced.,{0b}{19 03}{0d 00} Choisissez la carte à remplacer.
+perm_mess007_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} Please select a card to recover its HP.,{0b}{19 03}{0d 00} Choisissez la carte à soigner.
+perm_mess008_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} Please select a card to double its ATK.,{0b}{19 03}{0d 00} Choisissez la carte dont doubler l'ATQ.
+perm_mess009_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} Please select a card to attack.,{0b}{19 03}{0d 00} Choisissez la carte à attaquer.
+perm_mess010_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} Please select a card to down.,{0b}{19 03}{0d 00} Quelle carte mettre à terre ?
+perm_mess011_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} Please select a card to remove down status.,{0b}{19 03}{0d 00} Choisissez la carte à terre à relever.
+perm_mess012_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} Please select a card to be discarded.,{0b}{19 03}{0d 00} Choisissez la carte à défausser.
+perm_mess013_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} Please select a weapon card to be discarded.,{0b}{19 03}{0d 00} Choisissez la carte Arme à défausser.
+perm_mess014_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} Please select a card to return to the standby area.,{0b}{19 03}{0d 00} Choisissez une carte à ramener en zone d'attente.
+cgp_ol_mess0010_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} １P will draw a card.,{0b}{19 03}{0d 00} １P pioche une carte.
+cgp_ol_mess0011_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} １P can exchange a card in their hand.,{0b}{19 03}{0d 00} １P peut échanger une carte en main.
+cgp_ol_mess0020_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} １P can move the battle cards on the field.,{0b}{19 03}{0d 00} １P peut déplacer ses cartes Combat.
+cgp_ol_mess0030_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} １P can use a battle or situation card.,{0b}{19 03}{0d 00} １P peut poser Combat ou Situation.
+cgp_ol_mess0040_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} １P can use an event card or the card text.,{0b}{19 03}{0d 00} １P peut jouer un Événement ou un effet.
+cgp_ol_mess0041_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} １P can use an event card.,{0b}{19 03}{0d 00} １P peut jouer un Événement.
+cgp_ol_mess0042_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} ２P can use an event card.,{0b}{19 03}{0d 00} ２P peut jouer un Événement.
+cgp_ol_mess0050_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} Engaging in battle.,{0b}{19 03}{0d 00} Le combat commence.
+cgp_ol_mess0060_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} ２P will draw a card.,{0b}{19 03}{0d 00} ２P pioche une carte.
+cgp_ol_mess0061_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} ２P can exchange a card in their hand.,{0b}{19 03}{0d 00} ２P peut échanger une carte en main.
+cgp_ol_mess0070_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} ２P can move the battle cards on the field.,{0b}{19 03}{0d 00} ２P peut déplacer ses cartes Combat.
+cgp_ol_mess0080_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} ２P can use a battle or situation card.,{0b}{19 03}{0d 00} ２P peut poser Combat ou Situation.
+cgp_ol_mess0090_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00} ２P can use an event card or the card text.,{0b}{19 03}{0d 00} ２P peut jouer un Événement ou un effet.
+em_title00_txt,"the card game, src/ov10/cgp.c",{19 03}{0c 80 40 40}Phase Error,{19 03}{0c 80 40 40}Erreur phase
+em_title01_txt,"the card game, src/ov10/cgp.c",{19 03}{0c 80 40 40}Placement Error,{19 03}{0c 80 40 40}Erreur de pose
+em_title02_txt,"the card game, src/ov10/cgp.c",{19 03}{0c 80 40 40}Move Error,{19 03}{0c 80 40 40}Erreur dépl.
+em_title03_txt,"the card game, src/ov10/cgp.c",{19 03}{0c 80 40 40}Command Error,{19 03}{0c 80 40 40}Erreur ordre
+em_title04_txt,"the card game, src/ov10/cgp.c",{19 03}{0c 80 40 40}Placement/Usage Error,{19 03}{0c 80 40 40}Erreur pose/usage
+em_title90_txt,"the card game, src/ov10/cgp.c",{19 03}{0c 40 40 80}End of Phase,{19 03}{0c 40 40 80}Fin de phase
+em_title91_txt,"the card game, src/ov10/cgp.c",{19 03}{0c 40 40 80}Event Block,{19 03}{0c 40 40 80}Blocage
+em_title92_txt,"the card game, src/ov10/cgp.c",{19 03}{0c 40 40 80}Use Card Effect,{19 03}{0c 40 40 80}Effet de carte
+em_title93_txt,"the card game, src/ov10/cgp.c",{19 03}{0c 40 40 80}Select Card,{19 03}{0c 40 40 80}Choix carte
+em_title94_txt,"the card game, src/ov10/cgp.c",{19 03}{0c 40 40 80}Exchange Cards,{19 03}{0c 40 40 80}Echange cartes
+em_title95_txt,"the card game, src/ov10/cgp.c",{19 03}{0c 40 40 80}Use Text Effect,{19 03}{0c 40 40 80}Effet du texte
+em_title99_txt,"the card game, src/ov10/cgp.c",{0c 80 40 80}Congratulations!,{0c 80 40 80}Bravo !
+em_mess000_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}You can't use this card,{0b}{19 03}{0d 00}Cette carte ne peut pas
+em_mess001_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}in this phase.,{0b}{19 03}{0d 00}servir ici.
+em_mess002_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}You can't put this card on,{0b}{19 03}{0d 00}On ne peut pas la poser
+em_mess003_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}the field in this phase.,{0b}{19 03}{0d 00}dans cette phase.
+em_mess010_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}You already have a battle,{0b}{19 03}{0d 00}Il y a déjà une carte
+em_mess011_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}card on the field.,{0b}{19 03}{0d 00}Combat en jeu.
+em_mess012_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}This battle card is limited,{0b}{19 03}{0d 00}Cette carte Combat : une
+em_mess013_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}to one per turn.,{0b}{19 03}{0d 00}seule par tour.
+em_mess014_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}You already have a situation,{0b}{19 03}{0d 00}Il y a déjà une carte
+em_mess015_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}card on the field.,{0b}{19 03}{0d 00}Situation.
+em_mess016_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}This situation card is,{0b}{19 03}{0d 00}Carte Situation : une
+em_mess017_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}limited to one per turn.,{0b}{19 03}{0d 00}seule par tour.
+em_mess018_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}There is no open space,{0b}{19 03}{0d 00}Il n'y a pas de place
+em_mess019_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}to put the card.,{0b}{19 03}{0d 00}pour la carte.
+em_mess020_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}You have no playable cards.,{0b}{19 03}{0d 00}Aucune carte jouable.
+em_mess022_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}End of phase.,{0b}{19 03}{0d 00}Fin de phase.
+em_mess030_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}There are cards still,{0b}{19 03}{0d 00}Il reste des cartes
+em_mess031_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}available to play.,{0b}{19 03}{0d 00}jouables.
+em_mess040_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}The requirements to use,{0b}{19 03}{0d 00}Les conditions de cette
+em_mess041_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}this card are not met.,{0b}{19 03}{0d 00}carte manquent.
+em_mess050_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}You can't move any cards,{0b}{19 03}{0d 00}Déplacement impossible :
+em_mess051_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}due to a card effect.,{0b}{19 03}{0d 00}effet de carte.
+em_mess052_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}You can't use this card's text.,{0b}{19 03}{0d 00}L'effet est inutilisable.
+em_mess053_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}You can't use this card's,{0b}{19 03}{0d 00}L'effet est inutilisable
+em_mess054_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}text at this time.,{0b}{19 03}{0d 00}pour l'instant.
+em_mess055_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Skipping battle phase,{0b}{19 03}{0d 00}Pas de combat :
+em_mess056_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}due to a card effect.,{0b}{19 03}{0d 00}effet de carte.
+em_mess060_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}You can't put two of these,{0b}{19 03}{0d 00}On ne peut pas en poser
+em_mess061_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}cards on the field.,{0b}{19 03}{0d 00}deux sur le terrain.
+em_mess062_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}You can only exchange cards,{0b}{19 03}{0d 00}Échange possible seulement
+em_mess063_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}inside the battlefield.,{0b}{19 03}{0d 00}en zone de combat.
+em_mess070_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Block your opponent's,{0b}{19 03}{0d 00}Bloquer l'Événement
+em_mess071_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}event card?,{0b}{19 03}{0d 00}adverse ?
+em_mess072_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Using this card's effect.,{0b}{19 03}{0d 00}Effet de cette carte.
+em_mess073_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Is this card okay?,{0b}{19 03}{0d 00}Cette carte ?
+em_mess074_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Throw away this card?,{0b}{19 03}{0d 00}Défausser la carte ?
+em_mess075_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Add this card to your hand?,{0b}{19 03}{0d 00}Prendre cette carte en main ?
+em_mess077_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}You don't have any cards,{0b}{19 03}{0d 00}Vous n'avez aucune carte
+em_mess078_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}to play in this phase.,{0b}{19 03}{0d 00}à jouer ici.
+em_mess080_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Event successful.,{0b}{19 03}{0d 00}Effet réussi.
+em_mess081_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}You can use this card's effect.,{0b}{19 03}{0d 00}L'effet de la carte agit.
+em_mess082_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Event blocked.,{0b}{19 03}{0d 00}Effet bloqué.
+em_mess083_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}This event has been blocked.,{0b}{19 03}{0d 00}Cet Événement est bloqué.
+em_mess084_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}This card has been discarded.,{0b}{19 03}{0d 00}Carte défaussée.
+em_mess090_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Is this hand okay?,{0b}{19 03}{0d 00}Cette main va ?
+em_mess091_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}You have 3 more chances to,{0b}{19 03}{0d 00}Encore 3 essais pour
+em_mess092_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}You have 2 more chances to,{0b}{19 03}{0d 00}Encore 2 essais pour
+em_mess093_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}You have 1 more chance to,{0b}{19 03}{0d 00}Encore 1 essai pour
+em_mess094_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}exchange your initial hand.,{0b}{19 03}{0d 00}échanger votre main.
+em_mess100_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Executing this card's text.,{0b}{19 03}{0d 00}Effet de la carte en cours.
+em_mess102_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}The text effect has been lost.,{0b}{19 03}{0d 00}L'effet du texte est perdu.
+em_mess110_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}You can't use a card's text,{0b}{19 03}{0d 00}Pas d'effet pour une carte
+em_mess111_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}while it is down.,{0b}{19 03}{0d 00}à terre.
+em_mess900_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}End this phase?,{0b}{19 03}{0d 00}Finir la phase ?
+em_mess901_txt,"the card game, src/ov10/cgp.c",　　{0c 80 40 40}○ {0b}{19 03}{0d 00}Yes　{0d 00}{0c 40 40 80}× {0b}{19 03}{0d 00}No,　　{0c 80 40 40}○ {0b}{19 03}{0d 00}Oui　{0d 00}{0c 40 40 80}× {0b}{19 03}{0d 00}Non
+em_mess902_txt,"the card game, src/ov10/cgp.c",　　　　　　　　　{0c 80 40 40}○ {0b}{19 03}{0d 00}Okay,　　　　　　　　　{0c 80 40 40}○ {0b}{19 03}{0d 00}OK
+em_mess903_txt,"the card game, src/ov10/cgp.c",　{0c 80 40 40}○ {0b}{19 03}{0d 00}Keep　{0c 40 40 80}× {0b}{19 03}{0d 00}Exchange,　{0c 80 40 40}○ {0b}{19 03}{0d 00}Garder　{0c 40 40 80}× {0b}{19 03}{0d 00}Changer
+em_mess910_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Ending this phase.,{0b}{19 03}{0d 00}Fin de la phase.
+em_mess990_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 01}P wins.,{0b}{19 03}{0d 01}P gagne.
+em_mess991_txt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 02}P wins.,{0b}{19 03}{0d 02}P gagne.
+cgp_discard_two_prompt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Cards to be discarded: ２,{0b}{19 03}{0d 00}Cartes à défausser : ２
+cgp_discard_one_prompt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Cards to be discarded: １,{0b}{19 03}{0d 00}Cartes à défausser : １
+cgp_block_event_prompt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Block this event?,{0b}{19 03}{0d 00}Bloquer l'effet ?
+cgp_block_further_prompt,"the card game, src/ov10/cgp.c",{0b}{19 03}{0d 00}Event blocked. Block further?,{0b}{19 03}{0d 00}Bloqué. Bloquer encore ?
+cgp_block_select_card_hint,"the card game, src/ov10/cgp.c","{0b}{19 03}{0d 00}If yes, select card: {0d 04}{0c 80 40 40}○ {0b}{19 03}{0d 00}No: {0d 04}{0c 40 40 80}×","{0b}{19 03}{0d 00}Si oui, choisir : {0d 04}{0c 80 40 40}○ {0b}{19 03}{0d 00}Non : {0d 04}{0c 40 40 80}×"
+card_disp_help_index,"the card game, src/ov10/card_disp.c",Help Index,Index
+card_disp_topics,"the card game, src/ov10/card_disp.c",Topics,Sujets
+card_disp_help1_01_txt,"the card game, src/ov10/card_disp.c","This is a trading card game
+based on the Xenosaga world.
+
+There are more than 140 cards
+from which to create your
+own 40-card set (referred to
+as a ""deck""), and you and an
+opponent will use these decks
+to battle.
+
+Be sure to play this card game
+to explore the Xenosaga world
+further!","Un jeu de cartes à collectionner
+tiré de l'univers de Xenosaga.
+
+Avec plus de 140 cartes, créez
+votre série de 40 (un ""deck"") et
+affrontez un adversaire muni du
+sien.
+
+Jouez-y pour explorer encore
+l'univers de Xenosaga !"
+card_disp_help1_02_txt,"the card game, src/ov10/card_disp.c","{0c c8 08 08}○ {0b}{19 03}{0d 00}Button: Select, hold card,
+                  place card, use
+                  card's power.
+{0c 28 08 ff}× {0b}{19 03}{0d 00}Button: Cancel.
+{0c 40 ff 40}△ {0b}{19 03}{0d 00}Button: View details of the
+                  selected card.
+{0c c0 28 68}□ {0b}{19 03}{0d 00}Button: End phase.
+
+{0c 58 58 c0}START {0b}{19 03}{0d 00}Button: Open menu.
+{0c 58 58 c0}SELECT {0b}{19 03}{0d 00}Button: View help.","{0c c8 08 08}○ {0b}{19 03}{0d 00}: choisir, prendre ou poser
+une carte, utiliser son pouvoir.
+{0c 28 08 ff}× {0b}{19 03}{0d 00}: annuler.
+{0c 40 ff 40}△ {0b}{19 03}{0d 00}: détails de la carte choisie.
+{0c c0 28 68}□ {0b}{19 03}{0d 00}: finir la phase.
+
+{0c 58 58 c0}START {0b}{19 03}{0d 00}: ouvrir le menu.
+{0c 58 58 c0}SELECT {0b}{19 03}{0d 00}: ouvrir l'aide."
+card_disp_help1_03_txt,"the card game, src/ov10/card_disp.c","The cards are divided up into
+three major groups.
+
+{0c 58 58 c0}Battle card{0b}{19 03}{0d 00}: This card is used in
+                   the actual battles.
+{0c 58 58 c0}Event card{0b}{19 03}{0d 00}: Recover your cards
+                   or interfere with
+                   your opponent.
+{0c 58 58 c0}Situation card{0b}{19 03}{0d 00}: Same as the
+                   event card, except
+                   the effect stays
+                   on the field.","Il y a trois grands groupes de
+cartes.
+
+{0c 58 58 c0}Carte Combat{0b}{19 03}{0d 00} : elle livre les
+combats.
+
+{0c 58 58 c0}Carte Événement{0b}{19 03}{0d 00} : elle aide vos
+cartes ou gêne l'adversaire.
+
+{0c 58 58 c0}Carte Situation{0b}{19 03}{0d 00} : même rôle,
+mais son effet reste sur le
+terrain."
+card_disp_help1_04_txt,"the card game, src/ov10/card_disp.c","The game progresses in
+phases and turns.
+
+Moreover, the type of card
+dictates where the card can
+be used. The first player to
+run out of cards in their
+deck loses.
+
+
+
+
+
+
+
+
+
+                                   1/3","Le jeu avance par phases et
+par tours.
+
+Le type d'une carte dit où la
+jouer. Le premier joueur à court
+de cartes dans son deck perd.
+
+
+
+
+
+
+
+
+
+
+
+                                   1/3"
+card_disp_help1_05_txt,"the card game, src/ov10/card_disp.c","Xeno Card is played in terms
+of phases.
+
+A phase refers to a step in
+the game, such as draw a card,
+move a card, play a card, and
+battle.
+
+The current phase is displayed
+during the game. Blue-colored
+phases are for Player 1
+(P1 phase), and red-colored
+phases are for Player 2
+(P2 phase).
+
+
+
+                                   2/3","Une phase est une étape du jeu :
+piocher, déplacer, poser,
+combattre...
+
+La phase en cours est affichée
+pendant la partie. En bleu,
+celles du joueur 1 (phase P1) ;
+en rouge, celles du joueur 2
+(phase P2).
+
+
+
+
+
+
+
+
+                                   2/3"
+card_disp_help1_06_txt,"the card game, src/ov10/card_disp.c","A turn refers to one full cycle
+of phases.
+
+Your turn and the opponent's
+turn make up one turn.
+
+
+
+
+
+
+
+
+
+
+
+
+                                   3/3","Un tour est un cycle complet de
+phases.
+
+Votre tour et celui de
+l'adversaire en forment un.
+
+
+
+
+
+
+
+
+
+
+
+
+                                   3/3"
+card_disp_help2_01_txt,"the card game, src/ov10/card_disp.c","There are many places where a
+card can be placed on the play
+mat, but each card is required
+to be placed in a specific
+area.
+
+Both sides of the play mat are
+identical.
+
+From here on, directions will be
+given based on the P1 side. The
+game progresses by placing
+cards onto the field according
+to each phase.","Le tapis offre bien des places,
+mais chaque carte a sa zone.
+
+Les deux côtés du tapis sont
+identiques.
+
+Les explications qui suivent
+valent pour le côté P1. On joue
+en posant des cartes sur le
+terrain selon la phase."
+card_disp_help2_02_txt,"the card game, src/ov10/card_disp.c","The deck is shuffled and
+placed faced down where it
+says DECK.
+
+Normally, one card is drawn
+from the deck per turn. If the
+deck takes a direct hit, the
+same number of cards as the
+damage points must be taken
+from the deck and moved to
+the lost pile.
+
+The object of the game is to
+make the opponent use up all
+of the cards in their deck.","Le deck, mélangé, est posé
+face cachée sur DECK.
+
+On pioche en principe une carte
+par tour. Si le deck est touché,
+autant de cartes que de points
+de dégâts passent dans la pile
+LOST.
+
+Le but : épuiser le deck de
+l'adversaire."
+card_disp_help2_03_txt,"the card game, src/ov10/card_disp.c","The discard area is marked as
+LOST. Cards are discarded
+from the deck as a result of
+attacks by opponents or to
+pay the cost of an action.
+Those cards are placed face
+down in this area.
+
+When using a card's effect
+to recover the deck, cards
+from the lost pile are returned
+to the deck.","La zone LOST reçoit, face
+cachée, les cartes que le deck
+perd sous les attaques
+adverses ou pour payer le coût
+d'une action.
+
+Quand un effet regarnit le deck,
+les cartes viennent de cette
+pile."
+card_disp_help2_04_txt,"the card game, src/ov10/card_disp.c","The player's cards in hand are
+placed where it says HAND.
+The hand starts with six cards.
+Cards are played from this
+area. Normally, one card is
+drawn from the deck and
+added to the hand every turn.
+Then, the game is played with
+the cards in hand.
+
+At the end of a turn, the
+player can have a maximum
+of six cards in hand.
+
+If a player has more than six
+cards, they must discard the
+extra cards.","Votre main est placée sur HAND.
+Elle compte six cartes au
+départ.
+
+À chaque tour, vous piochez
+une carte, puis jouez avec
+celles de votre main.
+
+À la fin du tour, la main est
+limitée à six cartes : il faut
+défausser celles qui sont en
+trop."
+card_disp_help2_05_txt,"the card game, src/ov10/card_disp.c","The discarded cards are
+placed where it says JUNK.
+
+Cards destroyed by the
+opponent, used event cards,
+and extra cards in hand are
+placed face up in this area.","La zone JUNK reçoit les cartes
+défaussées.
+
+S'y placent, face visible, les
+cartes détruites, les
+Événements joués et le surplus
+de la main."
+card_disp_help2_06_txt,"the card game, src/ov10/card_disp.c","The standby area is where the
+battle cards are first moved
+to from the hand.
+
+A regular battle card can only
+be placed in the standby area.
+
+You can only put up to four
+cards in this area, so choose
+your placement wisely.","La zone d'attente est la
+première étape des cartes
+Combat au sortir de la main.
+
+Une carte Combat normale ne
+se pose que là.
+
+Quatre cartes au plus y tiennent :
+choisissez bien."
+card_disp_help2_07_txt,"the card game, src/ov10/card_disp.c","The situation area is where
+the situation cards are placed.
+
+You can only put up to four
+cards in this area, so choose
+your placement wisely.","Les cartes Situation se posent
+ici.
+
+Quatre cartes au plus y tiennent :
+choisissez bien."
+card_disp_help2_08_txt,"the card game, src/ov10/card_disp.c","The battlefield is where the
+battle cards go into action.
+Cards that are placed here will
+automatically go into battle.
+
+Status information of the
+battle cards such as HP and
+ATK, as well as counters for
+cards that attack once every
+other turn, are displayed here.","Les cartes Combat agissent
+dans la zone de combat. Toute
+carte posée ici se bat
+automatiquement.
+
+On y voit leurs HP, leur ATQ et
+un compteur pour celles qui
+attaquent un tour sur deux."
+card_disp_help2_09_txt,"the card game, src/ov10/card_disp.c","Except for the hand, junk pile,
+deck, and lost area, the
+entire play mat is called the
+field. Placing a card down from
+the hand is referred to as,
+""putting the card on the field.""","Hors main, JUNK, deck et LOST,
+tout le tapis forme le ""terrain"".
+
+Y placer une carte de sa main,
+c'est la ""poser sur le terrain""."
+card_disp_help3_01_txt,"the card game, src/ov10/card_disp.c","There are three major types of
+cards. Each type of card is
+used in different ways.
+
+Let's look at the details.","Il y a trois types de cartes,
+chacun avec son usage.
+
+Voyons cela en détail."
+card_disp_help3_02_txt,"the card game, src/ov10/card_disp.c","The battle cards are the cards
+used in the actual battles.
+
+The number of battle cards on
+the field affect what cards
+can be used.
+
+{0c ff 40 40}(See: Card: Requirements)
+
+{0b}{19 03}{0d 00}They are used by placing them
+on the standby area and the
+battlefield. You are able to
+move these cards around.
+
+Xeno Card cannot be played
+without the battle cards.","Les cartes Combat livrent les
+combats.
+
+Leur nombre sur le terrain
+décide des cartes jouables.
+
+{0c ff 40 40}(Voir Carte : Conditions)
+
+{0b}{19 03}{0d 00}Elles vont en zone d'attente ou
+de combat, et peuvent se
+déplacer.
+
+Sans elles, impossible de jouer
+à Xeno Card."
+card_disp_help3_03_txt,"the card game, src/ov10/card_disp.c","The event card is a vital card
+that lets you do various things
+such as recover your cards'
+HP and interfere with your
+opponent.
+
+There are many different ways
+of using this card. Once this
+card is used, the card will be
+placed in the junk pile.","Précieuse, la carte Événement
+peut rendre des HP à vos cartes
+ou gêner l'adversaire.
+
+Ses usages sont nombreux.
+Une fois jouée, elle va dans la
+pile JUNK."
+card_disp_help3_04_txt,"the card game, src/ov10/card_disp.c","Like the event card, the
+situation card has many uses
+such as recovering your cards'
+HP and interfering with your
+opponent. When this card is
+used, it is placed on the
+situation area. While the event
+card gets moved to the junk
+pile immediately after use, the
+situation card stays on the
+field.","Comme l'Événement, la carte
+Situation peut soigner vos
+cartes ou gêner l'adversaire.
+
+Elle se pose en zone Situation.
+L'Événement part aussitôt en
+pile JUNK ; la Situation, elle,
+reste sur le terrain."
+card_disp_help3_05_txt,"the card game, src/ov10/card_disp.c","Let's go over the information
+written on the cards.
+
+All cards display the following:
+{0c 58 58 c0}Type
+Name
+Requirement
+Cost
+Text
+
+{0b}{19 03}{0d 00}In addition, the battle cards
+display:
+{0c 58 58 c0}Attribute
+HP
+ATK
+Attack Type","Voici ce qui est écrit sur les
+cartes.
+
+Toutes indiquent :
+{0c 58 58 c0}Type
+Nom
+Condition
+Coût
+Texte
+
+{0b}{19 03}{0d 00}Les cartes Combat ont aussi :
+{0c 58 58 c0}Attribut
+HP
+ATQ
+Type d'attaque"
+card_disp_help3_06_txt,"the card game, src/ov10/card_disp.c","This shows the card type.
+There are three types of cards:
+Battle, event, and situation.
+
+{0c ff 40 40}(See: Card: Battle card)
+(See: Card: Event card)
+(See: Card: Situation card)","Le type de la carte : Combat,
+Événement ou Situation.
+
+{0c ff 40 40}(Voir Carte : Combat)
+(Voir Carte : Événement)
+(Voir Carte : Situation)"
+card_disp_help3_07_txt,"the card game, src/ov10/card_disp.c","This is the name of the card.
+Only three cards with the
+same name can be put in the
+deck.
+
+Also, when the battle cards
+have proper nouns such as
+Ziggy and Shion, you can only
+place one of those cards on
+the field at one time.
+
+If the card is destroyed or
+moved off the field, you are
+able to put another card down
+again.","Le nom de la carte. Un deck
+contient trois cartes du même
+nom au plus.
+
+Si une carte Combat porte un
+nom propre (Ziggy, Shion...),
+une seule peut être sur le
+terrain.
+
+Détruite ou retirée du terrain,
+elle peut être remplacée."
+card_disp_help3_08_txt,"the card game, src/ov10/card_disp.c","Each battle card has an
+attribute, marked by an icon:
+   ＝{0c 58 58 c0}""H"" {0b}{19 03}{0d 00}Human
+    Shion and other people.
+   ＝{0c 58 58 c0}""M"" {0b}{19 03}{0d 00}Mech
+    A.G.W.S. and battleships.
+   ＝{0c 58 58 c0}""G"" {0b}{19 03}{0d 00}Gnosis
+    The Gnosis.
+   ＝{0c 58 58 c0}""R"" {0b}{19 03}{0d 00}Realian
+    MOMO and other Realians.
+   ＝{0c 58 58 c0}""W"" {0b}{19 03}{0d 00}Weapon
+    You can use these cards
+    together with other cards.
+   ＝{0c 58 58 c0}""U"" {0b}{19 03}{0d 00}Unknown
+    Something unknown.","Chaque carte Combat a un
+attribut, signalé par une icône :
+   ＝{0c 58 58 c0}""H"" {0b}{19 03}{0d 00}Humain
+    Shion et les autres.
+   ＝{0c 58 58 c0}""M"" {0b}{19 03}{0d 00}Mécanique
+    A.G.W.S. et vaisseaux.
+   ＝{0c 58 58 c0}""G"" {0b}{19 03}{0d 00}Gnosis
+    Les Gnosis.
+   ＝{0c 58 58 c0}""R"" {0b}{19 03}{0d 00}Realian
+    MOMO et les Realians.
+   ＝{0c 58 58 c0}""W"" {0b}{19 03}{0d 00}Arme
+    S'ajoute à une
+    autre carte.
+   ＝{0c 58 58 c0}""U"" {0b}{19 03}{0d 00}Inconnu
+    Nature inconnue."
+card_disp_help3_09_txt,"the card game, src/ov10/card_disp.c","There are certain conditions
+that need to be met prior to
+playing a card.
+
+Those conditions are
+indicated with attribute marks.
+You need to have cards with
+the required attributes on your
+own battlefield or standby
+area.
+
+For example, when putting
+down a Lv 10 Shion card on the
+field, three ""H"" cards must be
+on the battlefield or the
+standby area.
+
+                                   1/2","Une carte exige certaines
+conditions pour être jouée.
+
+Des attributs les indiquent : il
+faut des cartes de ces attributs
+dans votre zone de combat ou
+d'attente.
+
+Ainsi, une Shion Nv 10
+demande trois cartes ""H"" dans
+ces zones.
+
+
+
+
+
+
+                                   1/2"
+card_disp_help3_10_txt,"the card game, src/ov10/card_disp.c","There are some special
+requirements. For example,
+the Bunnie card on the right
+shows an attribute condition
+that looks like this:
+
+This means that any attribute
+will meet the condition. In this
+case, there must be two
+battle cards on the field,
+regardless of the attribute.
+Some cards have the
+conditions written in the
+text, so read carefully.
+
+
+
+                                   2/2","Il y a des cas spéciaux.
+
+La carte Bunnie, à droite,
+montre une condition
+présentée ainsi :
+
+N'importe quel attribut convient.
+Il faut ici deux cartes Combat
+sur le terrain, quelles qu'elles
+soient. Parfois, la condition est
+dans le texte : lisez bien.
+
+
+
+
+
+
+                                   2/2"
+card_disp_help3_11_txt,"the card game, src/ov10/card_disp.c","You need to pay a cost to
+play your cards on the field.
+
+The number next to ""cost""
+indicates the number of cards
+to be moved from the deck to
+the lost pile. You need to be
+careful here, because if you
+run out of cards in the deck,
+you lose.","Jouer une carte a un coût.
+
+Le chiffre à côté de ""cost"" est
+le nombre de cartes qui
+passent du deck à la pile LOST.
+Prudence : à court de cartes,
+vous perdez."
+card_disp_help3_12_txt,"the card game, src/ov10/card_disp.c","The strength of the battle
+cards is shown next to ""HP.""
+
+The number decreases after
+each attack. Once it runs out,
+the card is destroyed and
+moved to the junk pile.
+
+It is a good idea to maintain
+the cards' HP by using cards
+that recover HP. The HP number
+displayed on the card is the
+maximum value.","La résistance des cartes
+Combat est indiquée par ""HP"".
+
+Elle baisse à chaque attaque. À
+zéro, la carte est détruite et va
+dans la pile JUNK.
+
+Pensez à rendre des HP à vos
+cartes. Le chiffre inscrit sur la
+carte est le maximum."
+card_disp_help3_13_txt,"the card game, src/ov10/card_disp.c","ATK denotes attack power.
+
+The number next to ""ATK"" is
+the damage point the card can
+inflict.
+
+Damages decrease the
+opponent's battle card HP or
+the number of cards in the
+opponent's deck.","ATK est la puissance d'attaque.
+
+Ce chiffre donne les dégâts que
+la carte inflige.
+
+Ils réduisent les HP des cartes
+ou le deck de l'adversaire."
+card_disp_help3_14_txt,"the card game, src/ov10/card_disp.c","The battle cards come with
+different types of attack.
+
+There are four types:
+
+{0c 58 58 c0}Hand
+{0b}{19 03}{0d 00}Attack enemy directly in front.
+{0c 58 58 c0}Ballistic
+{0b}{19 03}{0d 00}Attack enemy directly in the
+line of fire. If no enemies are
+in the line of fire, attack
+opponent's deck.
+{0c 58 58 c0}Spread
+{0b}{19 03}{0d 00}Inflict damage over opponent's
+entire battlefield.
+{0c 58 58 c0}Homing
+{0b}{19 03}{0d 00}Attack the deck directly.","Il y a quatre types d'attaque :
+
+{0c 58 58 c0}Hand
+{0b}{19 03}{0d 00}Frappe l'ennemi juste en face.
+{0c 58 58 c0}Ballistic
+{0b}{19 03}{0d 00}Frappe l'ennemi dans la ligne
+de tir ou, s'il n'y en a pas, le
+deck adverse.
+{0c 58 58 c0}Spread
+{0b}{19 03}{0d 00}Touche toute la zone de
+combat adverse.
+{0c 58 58 c0}Homing
+{0b}{19 03}{0d 00}Frappe directement le deck."
+card_disp_help3_15_txt,"the card game, src/ov10/card_disp.c","Each card comes with some
+text. You can view this text
+anytime during the game by
+pressing the {0c 08 40 08}△ {0b}{19 03}{0d 00}Button.
+
+The text describes the special
+powers of each card.
+
+The effects of the text have
+priority over the game rules.","Chaque carte porte un texte,
+que la touche {0c 08 40 08}△ {0b}{19 03}{0d 00}affiche à tout
+moment.
+
+Il décrit les pouvoirs spéciaux
+de la carte.
+
+Ses effets l'emportent sur les
+règles du jeu."
+card_disp_help4_01_txt,"the card game, src/ov10/card_disp.c","This game progresses in
+phases and turns.
+
+In the beginning, you and your
+opponent's decks are shuffled
+and placed face down on the
+deck.
+
+When playing alone, you are
+PLAYER 1. When playing with
+two people, the player going
+first is {0c 58 58 c0}PLAYER 1{0b}{19 03}{0d 00}, and the
+player following is {0c 58 58 c0}PLAYER 2{0b}{19 03}{0d 00}.","Le jeu avance par phases et
+par tours.
+
+Au début, les deux decks sont
+mélangés et posés face
+cachée.
+
+Seul, vous êtes PLAYER 1. À
+deux, celui qui commence est
+{0c 58 58 c0}PLAYER 1{0b}{19 03}{0d 00}, l'autre {0c 58 58 c0}PLAYER 2{0b}{19 03}{0d 00}."
+card_disp_help4_02_txt,"the card game, src/ov10/card_disp.c","As shown on the right, seven
+phases make up a turn.
+
+The first player will see
+{0c 58 58 c0}１P TURN{0b}{19 03}{0d 00}, and the second player
+will see {0c 58 58 c0}２P TURN{0b}{19 03}{0d 00}.
+
+Sometimes both players' turns
+are combined and referred to
+as a ""turn.""
+
+Players alternately go through
+their turns in the game.
+
+The actions taken in each
+phase are identical for both
+players.
+                                   1/2","Sept phases forment un tour,
+comme on le voit à droite.
+
+Le premier joueur voit {0c 58 58 c0}１P TURN{0b}{19 03}{0d 00}
+et le second {0c 58 58 c0}２P TURN{0b}{19 03}{0d 00}.
+
+On appelle parfois ""tour"" les
+deux tours réunis.
+
+Les joueurs jouent chacun leur
+tour, avec les mêmes actions à
+chaque phase.
+
+
+
+
+
+                                   1/2"
+card_disp_help4_03_txt,"the card game, src/ov10/card_disp.c","A player can differentiate
+between the player's own
+turn and the opponent's by
+referring to them as ""my
+turn"" and ""opponent's turn.""
+
+Phases can also be called
+""my phase"" or ""opponent's
+phase.""
+
+
+
+
+
+
+
+
+                                   2/2","Pour les distinguer, on dit ""mon
+tour"" et ""tour adverse"".
+
+De même pour les phases :
+""ma phase"" et ""phase
+adverse"".
+
+
+
+
+
+
+
+
+
+
+
+                                   2/2"
+card_disp_help4_04_txt,"the card game, src/ov10/card_disp.c","The draw phase will run
+automatically. One card is
+drawn from the deck and
+added to your hand. If there
+are no cards in the deck after
+the card is drawn, you lose.
+Each player's draw phases
+are specified as ""my draw
+phase"" and ""opponent's draw
+phase.""
+
+When it is not specified, the
+term refers to both draw
+phases. The same applies for
+the other phases.","La pioche est automatique :
+une carte passe du deck à
+votre main. S'il n'en reste plus
+ensuite dans le deck, vous
+perdez.
+
+On distingue ""ma pioche"" et
+""pioche adverse"".
+
+Sans précision, il s'agit des
+deux. Cela vaut pour les autres
+phases."
+card_disp_help4_05_txt,"the card game, src/ov10/card_disp.c","In this phase, you can move
+the battle cards in the
+standby and battle areas.
+Moving a card to the
+battlefield is called
+deployment, and sending a
+card back to the standby
+area is called withdrawing.
+
+Pick a card by using the
+Directional Buttons and
+pressing the {0c c8 08 08}○ {0b}{19 03}{0d 00}Button.
+
+Use the Directional Buttons to
+move the card to the desired
+spot, then press the {0c c8 08 08}○ {0b}{19 03}{0d 00}Button
+to finish the move.","Cette phase permet de déplacer
+les cartes Combat entre attente
+et combat. Les envoyer au
+combat est un déploiement, les
+ramener un repli.
+
+Choisissez une carte avec les
+touches directionnelles et {0c c8 08 08}○ {0b}{19 03}{0d 00},
+menez-la où vous voulez, puis
+validez avec {0c c8 08 08}○ {0b}{19 03}{0d 00}."
+card_disp_help4_06_txt,"the card game, src/ov10/card_disp.c","You can use any number of
+event cards from your hand
+during this phase. Of course,
+you can choose not to use
+any cards.
+
+Pick an event card from the
+hand by using the Directional
+Buttons, and pressing the
+{0c c8 08 08}○ {0b}{19 03}{0d 00}Button.
+
+Specific conditions must be
+met in order to use the event
+cards.
+
+{0c ff 40 40}(See: Card: Condition)
+
+                                   {0b}{19 03}{0d 00} 1/3","Jouez ici autant d'Événements
+de votre main que vous voulez,
+ou aucun.
+
+Choisissez la carte avec les
+touches directionnelles, puis
+{0c c8 08 08}○ {0b}{19 03}{0d 00}.
+
+Chaque carte a ses conditions.
+
+{0c ff 40 40}(Voir Carte : Conditions){0b}{19 03}{0d 00}
+
+
+
+
+
+
+                                   1/3"
+card_disp_help4_07_txt,"the card game, src/ov10/card_disp.c","Also, there are instances when
+the opponent uses an event
+card that disables your event
+card and vice versa.
+
+When an event card is disabled,
+it is called ""event block.""
+It is also possible to block an
+event block card.
+
+Event cards can be blocked as
+long as there are cards to
+block them.
+
+
+
+
+                                   2/3","Un Événement adverse peut
+annuler le vôtre, et
+inversement.
+
+On parle alors de ""blocage"". Un
+blocage peut lui aussi être
+bloqué.
+
+Cela continue tant qu'il reste
+des cartes pour bloquer.
+
+
+
+
+
+
+
+                                   2/3"
+card_disp_help4_08_txt,"the card game, src/ov10/card_disp.c","In addition to using an event
+card, you can use the special
+cards on the field during the
+event phase. These are the
+cards with text such as,
+""Discard this card during the
+event phase to...""
+
+Pick a special card by using
+the Directional Buttons, and
+press the {0c c8 08 08}○ {0b}{19 03}{0d 00}Button to use
+its special power. Then, follow
+the directions on the screen.
+
+
+
+
+                                   3/3","On peut aussi utiliser les cartes
+spéciales du terrain, dont le
+texte dit par exemple
+""Défausser cette carte en
+phase Événement pour..."".
+
+Choisissez-en une avec les
+touches directionnelles, puis
+{0c c8 08 08}○ {0b}{19 03}{0d 00}, et suivez les indications.
+
+
+
+
+
+
+
+
+                                   3/3"
+card_disp_help4_09_txt,"the card game, src/ov10/card_disp.c","You can put down a battle or
+situation card in this phase.
+Each card's requirements
+must be met in order to put
+the card on the field.
+
+{0c ff 40 40}(See: Card: Condition)
+
+{0b}{19 03}{0d 00}You can only use one situation
+card and one battle card per
+turn (phase).
+
+
+
+
+
+
+                                   1/2","Posez ici une carte Combat ou
+Situation, si ses conditions
+sont remplies.
+
+{0c ff 40 40}(Voir Carte : Conditions)
+
+{0b}{19 03}{0d 00}Une seule Situation et une
+seule carte Combat par tour
+(phase).
+
+
+
+
+
+
+
+
+                                   1/2"
+card_disp_help4_10_txt,"the card game, src/ov10/card_disp.c","To take a card out of your
+hand, choose the card by using
+the Directional Buttons and
+press the {0c c8 08 08}○ {0b}{19 03}{0d 00}Button.
+
+The battle cards are
+automatically placed on the
+standby area, and the
+situation cards are placed
+on the situation area.
+
+The exceptions are the cards
+with G and W attributes. You
+can select where to place
+these cards.
+
+
+                                   2/2","Choisissez une carte de la
+main avec les touches
+directionnelles, puis {0c c8 08 08}○ {0b}{19 03}{0d 00}.
+
+Les cartes Combat vont en
+zone d'attente et les Situations
+dans leur zone.
+
+Pour les attributs G et W, c'est
+vous qui choisissez la place.
+
+
+
+
+
+
+
+                                   2/2"
+card_disp_help4_11_txt,"the card game, src/ov10/card_disp.c","In this phase, a player can use
+an event card during the
+opponent's turn. If the
+opponent has an event card
+that can block that card and
+the requirements are met,
+the opponent can block that
+event.
+
+{0c ff 40 40}(See: Card: Condition) {0b}{19 03}{0d 00}","Ici, on peut jouer un Événement
+pendant le tour adverse.
+L'adversaire peut le bloquer s'il
+a la carte qu'il faut et remplit
+les conditions.
+
+{0c ff 40 40}(Voir Carte : Conditions){0b}{19 03}{0d 00}"
+card_disp_help4_12_txt,"the card game, src/ov10/card_disp.c","The battle between the battle
+cards run automatically.
+
+The order of attack depends
+on the attack type.
+
+The order is Hand, Ballistic,
+Spread, and Homing. If the
+attack types are the same,
+they go in the order displayed
+on the battlefield from 1 to 4.
+
+{0c ff 40 40}(See: Card: Type of Attack)
+
+
+
+
+                                   {0b}{19 03}{0d 00} 1/2","Le combat est automatique.
+
+L'ordre dépend du type
+d'attaque : Hand, Ballistic,
+Spread, puis Homing. À type
+égal, les cartes agissent de 1 à
+4.
+
+{0c ff 40 40}(Voir Carte : Type d'attaque){0b}{19 03}{0d 00}
+
+
+
+
+
+
+
+
+                                   1/2"
+card_disp_help4_13_txt,"the card game, src/ov10/card_disp.c","If the HP of a battle card
+reaches 0 after a battle, it is
+considered destroyed and is
+placed in the junk pile.
+
+If the deck receives damage,
+the same number of cards as
+the damage points is taken
+from the deck. If there are
+no more cards in the deck,
+you lose.
+
+The key to the game is trying
+to keep the deck from being
+attacked and the battle cards
+from being destroyed.
+
+                                   2/2","Une carte Combat dont les HP
+tombent à 0 est détruite et va
+en pile JUNK.
+
+Si le deck est touché, il perd
+autant de cartes que de points
+de dégâts. S'il est vide, vous
+perdez.
+
+La clé : protéger son deck et
+ses cartes Combat.
+
+
+
+
+
+
+                                   2/2"
+card_disp_help4_14_txt,"the card game, src/ov10/card_disp.c","If there are more than six
+cards in your hand, you must
+discard the extra cards.
+
+If the game lets you draw a
+card at the end of a turn, the
+cards in hand are adjusted
+after drawing the card.
+
+This marks the end of the turn.
+The opponent's turn will run
+the same way.","Au-delà de six cartes en main,
+défaussez le surplus.
+
+Si un effet fait piocher en fin de
+tour, l'ajustement vient après.
+
+Le tour est fini. Celui de
+l'adversaire se joue de même."
+card_disp_help5_01_txt,"the card game, src/ov10/card_disp.c","We have explained how to use
+most of the cards.
+
+{0c ff 40 40}(See: Card)
+(See: Play Order)
+
+{0b}{19 03}{0d 00}We will now explain how to use
+two types of special cards:
+W and G battle cards.","Nous avons vu la plupart des
+cartes.
+
+{0c ff 40 40}(Voir Carte)
+(Voir Comment jouer)
+
+{0b}{19 03}{0d 00}Voici deux cartes Combat
+spéciales : W et G."
+card_disp_help5_02_txt,"the card game, src/ov10/card_disp.c","Unlike other battle cards, the
+weapon card cannot be used
+by itself.
+
+When a compatible battle card
+is on the field, you can combine
+it with that battle card
+(equip). You can put the card
+on either the standby area or
+the battlefield.
+
+Once the weapon is equipped,
+it cannot be taken off unless
+it is replaced by another
+weapon.
+
+
+                                   1/2","Une carte Arme ne peut pas
+servir seule.
+
+Elle s'ajoute à une carte
+Combat compatible déjà posée,
+en attente ou au combat : on
+l'""équipe"".
+
+Une fois équipée, l'arme ne
+s'enlève plus ; on peut
+seulement la remplacer.
+
+
+
+
+
+
+                                   1/2"
+card_disp_help5_03_txt,"the card game, src/ov10/card_disp.c","To use the weapon card, pick
+the card from the hand using
+the Directional Buttons and
+press the {0c c8 08 08}○ {0b}{19 03}{0d 00}Button. Then, pick
+the cards you want to equip
+from the battlefield or standby
+area and press the {0c c8 08 08}○ {0b}{19 03}{0d 00}Button.
+
+When the battle card is
+equipped with a weapon card,
+the attack power of the battle
+card is lost, and only the
+weapon's attack power is used.
+
+
+
+
+                                   2/2","Choisissez l'arme dans la main
+avec les touches
+directionnelles, puis {0c c8 08 08}○ {0b}{19 03}{0d 00}.
+Désignez ensuite la carte à
+équiper et validez avec {0c c8 08 08}○ {0b}{19 03}{0d 00}.
+
+La carte équipée perd sa propre
+attaque : seule celle de l'arme
+compte.
+
+
+
+
+
+
+
+
+                                   2/2"
+card_disp_help5_04_txt,"the card game, src/ov10/card_disp.c","Unlike other cards,   
+G battle cards (Gnosis) can
+be placed in areas other than
+the standby area.
+
+The drawback is that a
+number of battle cards must
+be discarded in order to set it.
+
+The number of cards to be
+discarded is displayed in the
+text. Follow the directions on
+the screen and select the
+cards to be discarded. Then,
+select the area to place
+the card.","Les cartes Combat G (Gnosis)
+peuvent se poser ailleurs qu'en
+zone d'attente.
+
+En échange, il faut défausser
+des cartes Combat. Leur
+nombre est indiqué dans le
+texte.
+
+Choisissez à l'écran les cartes
+à défausser, puis la place de la
+carte."
+card_disp_help6_01_txt,"the card game, src/ov10/card_disp.c","We will now explain some
+special terms:
+
+Penetrate
+
+Down
+
+E mark
+
+Event block","Quelques termes spéciaux :
+
+Pénétration
+
+À terre
+
+Signe E
+
+Blocage"
+card_disp_help6_02_txt,"the card game, src/ov10/card_disp.c","The text on a battle card may
+include the word ""penetrate.""
+
+Normally during a battle, an
+attack cannot go beyond
+the opponent being hit. If it
+says, ""penetrate,"" however,
+any extra damage points will
+go through the opponent to
+the cards or the deck behind it.","Le texte d'une carte Combat
+peut parler de ""pénétration"".
+
+D'ordinaire, une attaque s'arrête
+à la carte touchée. Avec la
+pénétration, les dégâts en trop
+passent aux cartes ou au deck
+placés derrière."
+card_disp_help6_03_txt,"the card game, src/ov10/card_disp.c","The text on a battle card may
+include the words ""down card""
+or ""down opponent's card.""
+
+A card in a downed state will
+display a down mark.
+
+A downed card cannot attack
+and its text effect is
+neutralized. A downed card
+returns to normal at the end
+of your battle phase.","Le texte d'une carte peut parler
+de mettre une carte ""à terre"".
+
+Un signe l'indique alors.
+
+Une carte à terre n'attaque plus
+et son texte est sans effet. Elle
+se relève à la fin de votre
+phase Combat."
+card_disp_help6_04_txt,"the card game, src/ov10/card_disp.c","A battle card or situation card
+that was just placed on the
+battlefield will display an
+E mark.
+
+The E mark disappears right
+before your battle phase.
+These cards are at risk
+because there are attacks
+that specifically target cards
+with this mark.
+
+Cards with an E mark cannot
+move, and their text are
+ineffective.","Une carte Combat ou Situation
+qui vient d'être posée porte un
+signe E.
+
+Il disparaît juste avant votre
+phase Combat. Certaines
+attaques visent ces cartes :
+prudence.
+
+Une carte au signe E ne bouge
+pas et son texte est sans effet."
+card_disp_help6_05_txt,"the card game, src/ov10/card_disp.c","Neutralizing an event card is
+called ""event block.""
+
+The two cards that can block
+events are ""Miyuki's Email""
+and ""Song of the Mysterious
+Girl.""
+
+It is also possible to block an
+event block. When this occurs,
+the card that was blocked
+first will be enabled. Players
+can keep blocking events as
+long as these cards are
+available.","Annuler un Événement
+s'appelle un ""blocage"".
+
+Deux cartes en sont capables :
+""Miyuki's Email"" et ""Song of
+the Mysterious Girl"".
+
+On peut bloquer un blocage : la
+première carte bloquée agit
+alors. Et ainsi de suite, tant
+qu'il reste de ces cartes."
+card_disp_help7_01_txt,"the card game, src/ov10/card_disp.c","The cards used in this game
+can be obtained at certain
+shops.
+
+Obtained cards must be
+opened before they can be
+used. Select ""Open Card""
+from the card game menu to
+open new card packs. 
+
+One thing to keep in mind is
+that you can only have three
+of each card -- any
+extras will be sold back.","Les cartes du jeu s'obtiennent
+dans certaines boutiques.
+
+Il faut ouvrir les paquets avant
+de s'en servir, avec ""Ouvrir""
+dans le menu du jeu.
+
+Attention : trois exemplaires de
+chaque carte au plus ; le
+surplus est revendu."
+card_disp_help7_02_txt,"the card game, src/ov10/card_disp.c","You can see all of your cards
+by selecting ""View Cards.""
+
+There are a total of 148 cards,
+so try to collect them all!","""Voir cartes"" montre toutes vos
+cartes.
+
+Il y en a 148 : essayez de
+toutes les réunir !"
+card_disp_help7_03_txt,"the card game, src/ov10/card_disp.c","Creating a good deck is
+crucial to winning this game.
+The window on the left shows
+the cards you possess, and
+the window on the right
+displays the deck being
+created.
+
+Select cards by using the
+Directional Buttons, and press
+the {0c c8 08 08}○ {0b}{19 03}{0d 00}Button to add cards
+or the {0c 28 08 ff}× {0b}{19 03}{0d 00}Button to
+subtract cards.","Un bon deck est essentiel pour
+gagner.
+
+À gauche, vos cartes ; à droite,
+le deck en création.
+
+Choisissez avec les touches
+directionnelles, puis {0c c8 08 08}○ {0b}{19 03}{0d 00}pour
+ajouter une carte ou {0c 28 08 ff}× {0b}{19 03}{0d 00}pour en
+retirer une."
+card_disp_help7_04_txt,"the card game, src/ov10/card_disp.c","You can save up to five decks
+created during the game.
+These decks are not saved
+during the card game, so
+the data will be lost if
+the game is closed.
+
+To keep the deck information,
+you must go to a save point
+and save the game.","Vous pouvez garder jusqu'à
+cinq decks.
+
+Le jeu de cartes ne les
+sauvegarde pas : ils sont
+perdus si vous quittez.
+
+Pour les conserver,
+sauvegardez à un point de
+sauvegarde."
+card_disp_help7_05_txt,"the card game, src/ov10/card_disp.c","When playing 2-player battle,
+the second player's moves
+can be controlled using the 2P
+controller.
+
+When a player is looking
+at their cards, the other player
+should try to look away.","Dans un duel, la manette 2P
+commande le second joueur.
+
+Quand un joueur regarde ses
+cartes, l'autre devrait détourner
+les yeux."
+card_disp_help7_06_txt,"the card game, src/ov10/card_disp.c","Before starting a card
+game, you must select a
+deck.
+
+Use the Directional Buttons
+to choose a deck. A deck is
+chosen from the five decks
+that are already registered.
+
+{0c ff 40 40}(See: Others: Create Deck)","Avant de jouer, il faut choisir un
+deck.
+
+Utilisez les touches
+directionnelles pour en prendre
+un parmi les cinq enregistrés.
+
+{0c ff 40 40}(Voir Divers : Créer un deck)"
+card_disp_title1_01_txt,"the card game, src/ov10/card_disp.c",WHAT IS XENO CARD?,QU'EST-CE QUE C'EST ?
+card_disp_title1_02_txt,"the card game, src/ov10/card_disp.c",CONTROLS,COMMANDES
+card_disp_title1_03_txt,"the card game, src/ov10/card_disp.c",CARD OUTLINE,LES CARTES
+card_disp_title1_04_txt,"the card game, src/ov10/card_disp.c",GAME PROGRESSION,DEROULEMENT
+card_disp_title1_05_txt,"the card game, src/ov10/card_disp.c",GAME PROGRESSION: PHASE,DEROULEMENT : PHASE
+card_disp_title1_06_txt,"the card game, src/ov10/card_disp.c",GAME PROGRESSION: TURN,DEROULEMENT : TOUR
+card_disp_title2_01_txt,"the card game, src/ov10/card_disp.c",CARD POSITIONING,PLACER LES CARTES
+card_disp_title2_03_txt,"the card game, src/ov10/card_disp.c",LOST PILE,PILE LOST
+card_disp_title2_04_txt,"the card game, src/ov10/card_disp.c",HAND,MAIN
+card_disp_title2_05_txt,"the card game, src/ov10/card_disp.c",JUNK PILE,PILE JUNK
+card_disp_title2_06_txt,"the card game, src/ov10/card_disp.c",STANDBY AREA,ZONE ATTENTE
+card_disp_title2_07_txt,"the card game, src/ov10/card_disp.c",SITUATION AREA,ZONE SITUATION
+card_disp_title2_08_txt,"the card game, src/ov10/card_disp.c",BATTLEFIELD,ZONE DE COMBAT
+card_disp_title2_09_txt,"the card game, src/ov10/card_disp.c",FIELD,TERRAIN
+card_disp_title3_01_txt,"the card game, src/ov10/card_disp.c",CARD,CARTE
+card_disp_title3_02_txt,"the card game, src/ov10/card_disp.c",BATTLE CARD,CARTE COMBAT
+card_disp_title3_03_txt,"the card game, src/ov10/card_disp.c",EVENT CARD,CARTE EVENEM.
+card_disp_title3_04_txt,"the card game, src/ov10/card_disp.c",SITUATION CARD,CARTE SITUAT.
+card_disp_title3_07_txt,"the card game, src/ov10/card_disp.c",NAMES,NOMS
+card_disp_title3_08_txt,"the card game, src/ov10/card_disp.c",ATTRIBUTES,ATTRIBUTS
+card_disp_title3_09_txt,"the card game, src/ov10/card_disp.c",REQUIREMENTS,CONDITIONS
+card_disp_title3_10_txt,"the card game, src/ov10/card_disp.c",REQUIREMENTS,CONDITIONS
+card_disp_title3_11_txt,"the card game, src/ov10/card_disp.c",COST,COUT
+card_disp_title3_13_txt,"the card game, src/ov10/card_disp.c",ATK,ATQ
+card_disp_title3_14_txt,"the card game, src/ov10/card_disp.c",ATTACK TYPE,TYPE D'ATTAQUE
+card_disp_title3_15_txt,"the card game, src/ov10/card_disp.c",TEXT,TEXTE
+card_disp_title4_01_txt,"the card game, src/ov10/card_disp.c",HOW TO PLAY,COMMENT JOUER
+card_disp_title4_02_txt,"the card game, src/ov10/card_disp.c",1P AND 2P TURNS,TOURS 1P ET 2P
+card_disp_title4_03_txt,"the card game, src/ov10/card_disp.c",1P AND 2P TURNS,TOURS 1P ET 2P
+card_disp_title4_04_txt,"the card game, src/ov10/card_disp.c",DRAW PHASE,PHASE PIOCHE
+card_disp_title4_05_txt,"the card game, src/ov10/card_disp.c",MOVE PHASE,PHASE MOUVEM.
+card_disp_title4_06_txt,"the card game, src/ov10/card_disp.c",EVENT PHASE,PHASE EVENEM.
+card_disp_title4_07_txt,"the card game, src/ov10/card_disp.c",EVENT PHASE,PHASE EVENEM.
+card_disp_title4_08_txt,"the card game, src/ov10/card_disp.c",EVENT PHASE,PHASE EVENEM.
+card_disp_title4_09_txt,"the card game, src/ov10/card_disp.c",SET PHASE,PHASE POSE
+card_disp_title4_10_txt,"the card game, src/ov10/card_disp.c",SET PHASE,PHASE POSE
+card_disp_title4_11_txt,"the card game, src/ov10/card_disp.c",BLOCK PHASE,PHASE BLOCAGE
+card_disp_title4_12_txt,"the card game, src/ov10/card_disp.c",BATTLE PHASE,PHASE COMBAT
+card_disp_title4_13_txt,"the card game, src/ov10/card_disp.c",BATTLE PHASE,PHASE COMBAT
+card_disp_title4_14_txt,"the card game, src/ov10/card_disp.c",ADJUST PHASE,PHASE AJUSTEM.
+card_disp_title5_01_txt,"the card game, src/ov10/card_disp.c",SPECIAL CARD,CARTE SPECIALE
+card_disp_title5_02_txt,"the card game, src/ov10/card_disp.c",BATTLE CARD: WEAPONS,CARTE COMBAT : ARMES
+card_disp_title5_03_txt,"the card game, src/ov10/card_disp.c",BATTLE CARD: WEAPONS,CARTE COMBAT : ARMES
+card_disp_title5_04_txt,"the card game, src/ov10/card_disp.c",BATTLE CARD: GNOSIS,CARTE COMBAT : GNOSIS
+card_disp_title6_01_txt,"the card game, src/ov10/card_disp.c",TERMINOLOGY,LEXIQUE
+card_disp_title6_02_txt,"the card game, src/ov10/card_disp.c",PENETRATE,PENETRATION
+card_disp_title6_03_txt,"the card game, src/ov10/card_disp.c",DOWN,TERRE
+card_disp_title6_04_txt,"the card game, src/ov10/card_disp.c",E MARK,SIGNE E
+card_disp_title6_05_txt,"the card game, src/ov10/card_disp.c",EVENT BLOCK,BLOCAGE
+card_disp_title7_01_txt,"the card game, src/ov10/card_disp.c",OPENING CARDS,OUVRIR
+card_disp_title7_02_txt,"the card game, src/ov10/card_disp.c",VIEWING CARDS,VOIR
+card_disp_title7_03_txt,"the card game, src/ov10/card_disp.c",CREATING DECKS,CREER UN DECK
+card_disp_title7_04_txt,"the card game, src/ov10/card_disp.c",SAVING DECKS,GARDER UN DECK
+card_disp_title7_05_txt,"the card game, src/ov10/card_disp.c",2-PLAYER BATTLE,DUEL A DEUX
+card_disp_title7_06_txt,"the card game, src/ov10/card_disp.c",SELECTING DECKS,CHOISIR UN DECK
+card_disp_book_mark1_txt,"the card game, src/ov10/card_disp.c",XENO CARD OUTLINE,LE JEU XENO CARD
+card_disp_book_mark2_txt,"the card game, src/ov10/card_disp.c",CARD POSITIONING,PLACER LES CARTES
+card_disp_book_mark3_txt,"the card game, src/ov10/card_disp.c",CARDS,CARTES
+card_disp_book_mark4_txt,"the card game, src/ov10/card_disp.c",HOW TO PLAY,COMMENT JOUER
+card_disp_book_mark5_txt,"the card game, src/ov10/card_disp.c",SPECIAL CARDS,CARTES SPEC.
+card_disp_book_mark6_txt,"the card game, src/ov10/card_disp.c",TERMINOLOGY,LEXIQUE
+card_disp_book_mark7_txt,"the card game, src/ov10/card_disp.c",OTHERS,DIVERS
+card_play_sound1_end_phase,"the card game, src/ov10/card_play_sound1.c",   End Phase,   Fin phase
+card_play_sound1_game_over,"the card game, src/ov10/card_play_sound1.c", Game Over, Fin partie
+card_play_sound1_n1p_auto,"the card game, src/ov10/card_play_sound1.c",1P: Auto,1P : Auto
+card_play_sound1_n1p_manual,"the card game, src/ov10/card_play_sound1.c",1P: Manual,1P : Manuel
+card_play_sound1_n2p_auto,"the card game, src/ov10/card_play_sound1.c",2P: Auto,2P : Auto
+card_play_sound1_n2p_manual,"the card game, src/ov10/card_play_sound1.c",2P: Manual,2P : Manuel
+card_play_sound1_turn_indicator_on,"the card game, src/ov10/card_play_sound1.c", Turn indicator on, Tour affiché
+card_play_sound1_turn_indicator_off,"the card game, src/ov10/card_play_sound1.c", Turn indicator off, Tour masqué
+card_play_sound1_auto_spin_off,"the card game, src/ov10/card_play_sound1.c",Auto spin off,Rotation non
+card_play_sound1_auto_spin_on,"the card game, src/ov10/card_play_sound1.c",Auto spin on,Rotation oui
+card_play_sound1_game,"the card game, src/ov10/card_play_sound1.c", Game, Jeu
+card_play_sound1_card,"the card game, src/ov10/card_play_sound1.c", Card, Cartes
+card_play_sound1_exit,"the card game, src/ov10/card_play_sound1.c", Exit, Quitter
+card_play_sound1_tournament,"the card game, src/ov10/card_play_sound1.c",Tournament,Tournoi
+card_play_sound1_n2p_battle,"the card game, src/ov10/card_play_sound1.c",2P Battle,Duel 2J
+card_play_sound1_change_bg,"the card game, src/ov10/card_play_sound1.c",Change BG,Décor
+card_play_sound1_create_deck,"the card game, src/ov10/card_play_sound1.c",Create deck,Créer deck
+card_play_sound1_open_card,"the card game, src/ov10/card_play_sound1.c",Open card,Ouvrir
+card_play_sound1_view_cards,"the card game, src/ov10/card_play_sound1.c",View cards,Voir cartes
+card_play_sound1_tutorial,"the card game, src/ov10/card_play_sound1.c",Tutorial,Tutoriel
+card_play_sound1_help,"the card game, src/ov10/card_play_sound1.c",Help,Aide
+card_play_sound1_exit_game,"the card game, src/ov10/card_play_sound1.c",{0d 00}Exit game?,{0d 00}Quitter ?
+card_play_sound1_the_prize_is_1_card,"the card game, src/ov10/card_play_sound1.c",The prize is 1 Card Pack if you stop here.,"En arrêtant là, vous gagnez 1 paquet."
+card_play_sound1_the_prize_is_2_card,"the card game, src/ov10/card_play_sound1.c",The prize is 2 Card Packs if you stop here.,"En arrêtant là, vous gagnez 2 paquets."
+card_play_sound1_the_prize_is_3_card,"the card game, src/ov10/card_play_sound1.c",The prize is 3 Card Packs if you stop here.,"En arrêtant là, vous gagnez 3 paquets."
+card_play_sound1_the_prize_is_4_card,"the card game, src/ov10/card_play_sound1.c",The prize is 4 Card Packs if you stop here.,"En arrêtant là, vous gagnez 4 paquets."
+card_play_sound1_select_an_opponent,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Select an opponent.,{0b}{19 03}{0d 00}Choisissez un adversaire.
+card_play_sound1_is_this_ok,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Is this ok?,{0b}{19 03}{0d 00}D'accord ?
+card_play_sound1_entering_the_second_round,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Entering the second round.,{0b}{19 03}{0d 00}Deuxième tour.
+card_play_sound1_entering_the_third_round,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Entering the third round.,{0b}{19 03}{0d 00}Troisième tour.
+card_play_sound1_entering_the_fourth_round,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Entering the fourth round.,{0b}{19 03}{0d 00}Quatrième tour.
+card_play_sound1_entering_the_final_round,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Entering the final round.,{0b}{19 03}{0d 00}Finale.
+card_play_sound1_congratulations_your_prize_is,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Congratulations. Your prize is: ,{0b}{19 03}{0d 00}Bravo. Vous gagnez : 
+card_play_sound1_card_pack_821,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Card Pack {#82}1,{0b}{19 03}{0d 00}Paquet {#82}1
+card_play_sound1_card_pack_822,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Card Pack {#82}2,{0b}{19 03}{0d 00}Paquet {#82}2
+card_play_sound1_promotional_card,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}１ Promotional Card,{0b}{19 03}{0d 00}１ carte promotionnelle
+card_play_sound1_tuned_circuit,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Tuned Circuit,{0b}{19 03}{0d 00}Réglage des circuits
+card_play_sound1_sorry_you_lost_your_prize,"the card game, src/ov10/card_play_sound1.c","{0b}{19 03}{0d 00}Sorry, you lost. Your prize is: ",{0b}{19 03}{0d 00}Perdu. Vous gagnez : 
+card_play_sound1_nothing,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Nothing.,{0b}{19 03}{0d 00}Rien.
+card_play_sound1_congratulations,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Congratulations!,{0b}{19 03}{0d 00}Bravo !
+card_play_sound1_your_prize_is_1_card,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Your prize is 1 Card Pack {#82}1.,{0b}{19 03}{0d 00}Vous gagnez 1 paquet {#82}1.
+card_play_sound1_your_prize_is_1_card_2,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Your prize is 1 Card Pack {#82}2.,{0b}{19 03}{0d 00}Vous gagnez 1 paquet {#82}2.
+card_play_sound1_exit_deck_building_mode,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Exit deck building mode?,{0b}{19 03}{0d 00}Quitter la création de deck ?
+card_play_sound1_load_deck,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Load deck?,{0b}{19 03}{0d 00}Charger un deck ?
+card_play_sound1_yes_no,"the card game, src/ov10/card_play_sound1.c",{0d 02}{0c 80 40 40}○ {0b}{19 03}{0d 00}Yes　{0d 02}{0c 40 40 80}× {0b}{19 03}{0d 00}No,{0d 02}{0c 80 40 40}○ {0b}{19 03}{0d 00}Oui　{0d 02}{0c 40 40 80}× {0b}{19 03}{0d 00}Non
+card_play_sound1_save_mode,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Save Mode,{0b}{19 03}{0d 00}Sauvegarde
+card_play_sound1_n1p_deck,"the card game, src/ov10/card_play_sound1.c",1P Deck,Deck 1P
+card_play_sound1_n2p_deck,"the card game, src/ov10/card_play_sound1.c",2P deck,Deck 2P
+card_play_sound1_game_play,"the card game, src/ov10/card_play_sound1.c",Game play,Partie
+p1_deck_load_str,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Load deck on 1P side,{0b}{19 03}{0d 00}Deck du côté 1P
+p2_deck_load_str,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Load deck on 2P side,{0b}{19 03}{0d 00}Deck du côté 2P
+mode_end_mess0,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Finished?,{0b}{19 03}{0d 00}Terminé ?
+mode_end_mess1,"the card game, src/ov10/card_play_sound1.c",{0d 04}{0c 80 40 40}○ {0b}{19 03}{0d 00}Exit　{0d 04}{0c 40 40 80}× {0b}{19 03}{0d 00}Continue,{0d 04}{0c 80 40 40}○ {0b}{19 03}{0d 00}Quitter　{0d 04}{0c 40 40 80}× {0b}{19 03}{0d 00}Rester
+mode_end_mess2,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Do you wish to exit the game?,{0b}{19 03}{0d 00}Quitter la partie ?
+mode_end_mess3,"the card game, src/ov10/card_play_sound1.c",{0d 04}{0c 80 40 40}○ {0b}{19 03}{0d 00}Exit　{0d 04}{0c 40 40 80}× {0b}{19 03}{0d 00}Continue,{0d 04}{0c 80 40 40}○ {0b}{19 03}{0d 00}Quitter　{0d 04}{0c 40 40 80}× {0b}{19 03}{0d 00}Rester
+mode_cont_mess0,"the card game, src/ov10/card_play_sound1.c",{0d 04}{0c 80 40 40}○ {0b}{19 03}{0d 00}Continue　{0d 04}{0c 40 40 80}× {0b}{19 03}{0d 00}Exit,{0d 04}{0c 80 40 40}○ {0b}{19 03}{0d 00}Rester　{0d 04}{0c 40 40 80}× {0b}{19 03}{0d 00}Quitter
+mode_cont_mess1,"the card game, src/ov10/card_play_sound1.c",{0d 04}{0c 80 40 40}○ {0b}{19 03}{0d 00}Accept　{0d 04}{0c 40 40 80}× {0b}{19 03}{0d 00}Change,{0d 04}{0c 80 40 40}○ {0b}{19 03}{0d 00}Valider　{0d 04}{0c 40 40 80}× {0b}{19 03}{0d 00}Changer
+card_help_label,"the card game, src/ov10/card_play_sound1.c", Help, Aide
+card_play_sound1_card_play_t_mess_txt00,"the card game, src/ov10/card_play_sound1.c",Text error,Erreur texte
+card_play_sound1_card_menu_mess_txt00,"the card game, src/ov10/card_play_sound1.c","Play the card game. The three types of games are Exhibition, 2-Player Battle, and Tournament. You can access the help menu by pressing the SELECT Button anytime during the game.","Jouer aux cartes, en trois modes : Exhibition, Duel à 2 joueurs et Tournoi. La touche SELECT ouvre l'aide à tout moment de la partie."
+card_play_sound1_card_menu_mess_txt01,"the card game, src/ov10/card_play_sound1.c","Create decks, unseal cards, and view cards.","Créer un deck, ouvrir ou voir ses cartes."
+card_play_sound1_card_menu_mess_txt02,"the card game, src/ov10/card_play_sound1.c",This is the tutorial and manual for the card game. Press the SELECT Button to look up any questions you have during the game.,"Tutoriel et manuel du jeu de cartes. En partie, la touche SELECT répond à vos questions."
+card_play_sound1_card_menu_mess_txt03,"the card game, src/ov10/card_play_sound1.c",Quit Xeno Card.,Quitter.
+card_play_sound1_card_menu_mess_txt10,"the card game, src/ov10/card_play_sound1.c",Play a single-player card game.,Une partie à un joueur.
+card_play_sound1_card_menu_mess_txt11,"the card game, src/ov10/card_play_sound1.c",Play a single elimination tournament against five players.,Un tournoi éliminatoire contre cinq joueurs.
+card_play_sound1_card_menu_mess_txt12,"the card game, src/ov10/card_play_sound1.c",Play a card game with two players.,Une partie à deux joueurs.
+card_play_sound1_card_menu_mess_txt20,"the card game, src/ov10/card_play_sound1.c",Select the 40 cards you will use in the game.,Choisir les 40 cartes de votre deck.
+card_play_sound1_card_menu_mess_txt21,"the card game, src/ov10/card_play_sound1.c",Open card box or card pack.,Ouvrir boîte ou paquet.
+card_play_sound1_card_menu_mess_txt22,"the card game, src/ov10/card_play_sound1.c",View your cards.,Voir ses cartes.
+card_play_sound1_card_menu_mess_txt23,"the card game, src/ov10/card_play_sound1.c",Change the background.,Changer le décor.
+card_play_sound1_card_menu_mess_txt24,"the card game, src/ov10/card_play_sound1.c",Change the game mat.,Changer le tapis.
+card_play_sound1_card_menu_mess_txt30,"the card game, src/ov10/card_play_sound1.c",This is the card game tutorial.,Le tutoriel du jeu de cartes.
+card_play_sound1_card_menu_mess_txt31,"the card game, src/ov10/card_play_sound1.c",This is the card game manual. Look up any questions during the game by pressing the SELECT Button.,"Le manuel du jeu de cartes. En partie, la touche SELECT répond à vos questions."
+card_play_sound1_card_exit_mess_txt00,"the card game, src/ov10/card_play_sound1.c","Enters the help mode. You can view an explanation of the current phase by
+pressing the SELECT Button.","Ouvre l'aide. La touche SELECT explique
+la phase en cours."
+card_play_sound1_card_exit_mess_txt02,"the card game, src/ov10/card_play_sound1.c",Ends the current phase. You can also press the □ Button.,Termine la phase. La touche □ aussi.
+card_play_sound1_card_exit_mess_txt03,"the card game, src/ov10/card_play_sound1.c",Exit game.,Quitter.
+card_play_sound1_card_exit_mess_txt01,"the card game, src/ov10/card_play_sound1.c","Phase progression
+Manual: Shows you every step.
+Auto: Skip phases when you cannot move.","Déroulement des phases
+Manuel : chaque étape.
+Auto : saute les phases vides."
+card_play_sound1_card_exit_mess_txt10,"the card game, src/ov10/card_play_sound1.c","Phase progression for P1
+Manual: Shows you every step.
+Auto: Skip phases when you cannot move.","Déroulement des phases (P1)
+Manuel : chaque étape.
+Auto : saute les phases vides."
+card_play_sound1_card_exit_mess_txt11,"the card game, src/ov10/card_play_sound1.c","Phase progression for P2
+Manual: Shows you every step.
+Auto: Skip phases when you cannot move.","Déroulement des phases (P2)
+Manuel : chaque étape.
+Auto : saute les phases vides."
+card_play_sound1_card_exit_mess_txt12,"the card game, src/ov10/card_play_sound1.c","Display options for turn indicator
+Show: Use this option if you are not used to the game.
+Hide: This will hide the turn indicator.","Indicateur de tour
+Affiché : conseillé aux débutants.
+Masqué : l'indicateur n'apparaît plus."
+card_play_sound1_card_exit_mess_txt13,"the card game, src/ov10/card_play_sound1.c",The game mat automatically turns to face the player currently in control during 2-Player Battle.,"Dans le duel à deux, le tapis pivote vers le joueur dont c'est le tour."
+card_play_sound1_card_err_txt01,"the card game, src/ov10/card_play_sound1.c",{19 03}You do not have enough cards.,{19 03}Il manque des cartes.
+card_play_sound1_card_err_txt02,"the card game, src/ov10/card_play_sound1.c",{19 03}You do not have enough cards to make a deck.,{19 03}Pas assez de cartes pour un deck.
+card_play_sound1_card_err_txt03,"the card game, src/ov10/card_play_sound1.c",{19 03}You can't add any more cards to the deck.,{19 03}Le deck est complet.
+card_play_sound1_card_err_txt04,"the card game, src/ov10/card_play_sound1.c",{19 03}This card can't be placed in the deck because the card has not been acquired.,{19 03}Vous ne possédez pas cette carte : elle ne peut pas aller dans le deck.
+card_play_sound1_card_err_txt05,"the card game, src/ov10/card_play_sound1.c",{19 03}There are 3 of the same cards already in the deck. You can't add any more to the deck.,{19 03}Le deck contient déjà 3 exemplaires de cette carte : impossible d'en ajouter.
+card_play_sound1_card_play_t_mess_txt01,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}１P Draw Phase,{0b}{19 03}{0d 00}１P : Pioche
+card_play_sound1_card_play_t_mess_txt02,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}１P Move Phase,{0b}{19 03}{0d 00}１P : Mouvement
+card_play_sound1_card_play_t_mess_txt03,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}１P Set Phase,{0b}{19 03}{0d 00}１P : Pose
+card_play_sound1_card_play_t_mess_txt04,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}１P Event Phase,{0b}{19 03}{0d 00}１P : Événement
+card_play_sound1_card_play_t_mess_txt05,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}１P Block Phase,{0b}{19 03}{0d 00}１P : Blocage
+card_play_sound1_card_play_t_mess_txt06,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}１P Battle Phase,{0b}{19 03}{0d 00}１P : Combat
+card_play_sound1_card_play_t_mess_txt07,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}１P Adjust Phase,{0b}{19 03}{0d 00}１P : Ajustement
+card_play_sound1_card_play_t_mess_txt08,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}２P Draw Phase,{0b}{19 03}{0d 00}２P : Pioche
+card_play_sound1_card_play_t_mess_txt09,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}２P Move Phase,{0b}{19 03}{0d 00}２P : Mouvement
+card_play_sound1_card_play_t_mess_txt10,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}２P Set Phase,{0b}{19 03}{0d 00}２P : Pose
+card_play_sound1_card_play_t_mess_txt11,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}２P Event Phase,{0b}{19 03}{0d 00}２P : Événement
+card_play_sound1_card_play_t_mess_txt12,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}２P Block Phase,{0b}{19 03}{0d 00}２P : Blocage
+card_play_sound1_card_play_t_mess_txt13,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}２P Battle Phase,{0b}{19 03}{0d 00}２P : Combat
+card_play_sound1_card_play_t_mess_txt14,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}２P Adjust Phase,{0b}{19 03}{0d 00}２P : Ajustement
+card_play_sound1_card_play_p_mess_txt01,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Player 1 wins,{0b}{19 03}{0d 00}Joueur 1 gagne
+card_play_sound1_card_play_p_mess_txt02,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Player 2 wins,{0b}{19 03}{0d 00}Joueur 2 gagne
+card_play_sound1_card_play_p_mess_txt03,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}Drawing card.,{0b}{19 03}{0d 00}Pioche.
+card_play_sound1_card_play_d_mess_txt01,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}You can't place any more cards.,{0b}{19 03}{0d 00}Il n'y a plus de place.
+card_play_sound1_card_play_d_mess_txt02,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}The requirements of the battlefield are not met.,{0b}{19 03}{0d 00}Conditions de la zone de combat non remplies.
+card_play_sound1_card_play_d_mess_txt03,"the card game, src/ov10/card_play_sound1.c",\13{19 03}{0d 00}The requirements of the field are not met.,\\13{19 03}{0d 00}Conditions du terrain non remplies.
+card_play_sound1_card_play_d_mess_txt04,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}The requirement of the discarded card are not met.,{0b}{19 03}{0d 00}Conditions de défausse non remplies.
+card_play_sound1_card_play_d_mess_txt05,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}You can't place this card because the same card is already on the field.,{0b}{19 03}{0d 00}La même carte est déjà sur le terrain : pose impossible.
+card_play_sound1_card_play_d_mess_txt11,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}You can't play this card in this phase.,{0b}{19 03}{0d 00}Carte injouable dans cette phase.
+card_play_sound1_card_play_d_mess_txt12,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}You can't play in this phase.,{0b}{19 03}{0d 00}Rien à jouer ici.
+card_play_sound1_card_play_d_mess_txt13,"the card game, src/ov10/card_play_sound1.c",{0b}{19 03}{0d 00}You have no cards to play.,{0b}{19 03}{0d 00}Aucune carte à jouer.
+card_play_sound1_card_play_d_mess_txt14,"the card game, src/ov10/card_play_sound1.c",{19 03}{0d 00}{0c 80 40 40}Too many cards in your hand.,{19 03}{0d 00}{0c 80 40 40}Trop de cartes en main.
+card_play_discard_prompt,"the card game, src/ov10/ccu_038_exec_sub.c",{0b}{19 03}{0d 00}Select card to discard.,{0b}{19 03}{0d 00}Carte à défausser ?

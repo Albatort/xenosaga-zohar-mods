@@ -1,0 +1,34 @@
+id,context,original,text
+ST0241:159,Shion,"Now I can unlock the door!
+","Je peux désormais ouvrir la porte !
+"
+ST0241:145,Shion,"Ah, here it is...
+","Ah, elle est là...
+"
+ST0241:164,Shion,"This should be the room.
+","Ca doit être cette salle.
+"
+ST0241:156,Shion,"Let's see, to open this door...
+","Voyons voir, pour ouvrir cette porte...
+"
+ST0241:157,Shion,"Looks like I need a /[color(0x329bbe)]Mission Key/[color(0x808080)] to open this door.
+","On dirait que j'ai besoin d'une /[color(0x329bbe)]Carte d'Accès/[color(0x808080)] pour ouvrir cette porte.
+"
+ST0241:153,Shion,"It won't open from this side. I think it's locked.
+","Ca ne s'ouvrira pas de ce côté. La porte doit être vérouillée.
+"
+ST0241:158,Shion,"Looks like there's nothing else.
+","Il semble ne rien y avoir d'autre.
+"
+ST0241:160,Allen,Please insert the /[color(0x329bbe)]Mission Key/[color(0x808080)] into the card slot!,Vous devez insérer la /[color(0x329bbe)]Carte d'Accès/[color(0x808080)] dans le lecteur de carte !
+ST0241:146,Allen,"Chief, items aren't the only things that are inside containers!
+","Chef, vous ne trouverez pas que des objets dans les coffres !
+"
+ST0241:151,ST0241.<init>,"Inserted the /[color(0x329bbe)]Mission Key/[color(0x808080)]!
+","La /[color(0x329bbe)]Carte d'Accès/[color(0x808080)] est insérée !
+"
+ST0241:148,ST0241.<init>,Discovered Segment Address No. 10.,Vous avez découvert l'Adresse Fragmentaire No. 10.
+ST0241:152,ST0241.<init>,It is marked as Segment Address No. 10.,Il est inscrit Adresse Fragmentaire No. 10.
+ST0241:161,ST0241.<init>,"Segment Address No. 10, decoding complete.","Adresse Fragmentaire No. 10, décodage effectué."
+ST0241:139,ST0241.KeyGet,/[color(0x329bbe)]Mission Key/[color(0x808080)] obtained!/[waitkey(64)]/[close()],/[color(0x329bbe)]Carte d'Accès/[color(0x808080)] obtenue !/[waitkey(64)]/[close()]
+ST0241:162,ST0241.KickEvent,The lock has been removed./[waitkey(64)]/[close()],Le verrou a été enlevé./[waitkey(64)]/[close()]

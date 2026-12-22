@@ -1,0 +1,34 @@
+id,context,original,text
+sc1810:0,Jun,"[Jun]Oh, Master Uzuki! D...don't worry! I ain't done nothing.","[Jun]Oh, maître Uzuki ! Je... je n'ai rien fait de mal !"
+sc1810:1,Jun,"[Jun]Some day, I wanna know even more stuff than you, Master!","[Jun]Un jour, j'espère que j'en saurai encore plus que toi, maître !"
+sc1810:2,Jun,"[Jun]You ready? Then lemme tell you about the bookshelves! These bookshelves got both vertical and horizontal patterns! Use the left analog stick or the directional buttons to move the bookshelves and line up the vertical and horizontal patterns! If you wanna give up, press <{a1 df}>! Anyway, just give it a go! The time limit's three minutes. Ready, go!","[Jun]C'est bon ? Alors, je vais te parler des étagères. Elles ont des motifs horizontaux et verticaux. Utilise le joystick analogique gauche ou les touches directionnelles pour déplacer les étagères afin d'aligner ces motifs. Appuie sur <×> si tu veux abandonner. Tu disposes de 3 minutes. C'est bon ? Go !"
+sc1810:3,Jun,[Jun]There's still lots of bookshelves I done screwed up! Will you put them back for me?,[Jun]Il reste encore beaucoup d'étagères mal placées. Tu veux bien les remettre à leur place ?
+sc1810:4,talk.menuAddItem,"Fine, fine.\nNo!",D'accord.\nNon !
+sc1810:5,Jun,"[Jun]Okay, which one you wanna do?","[Jun]Bien, desquelles veux-tu t'occuper ?"
+sc1810:6,talk.menuAddItem,Level 1\nLevel 2\nI changed my mind.,Niveau 1.\nNiveau 2.\nJ'ai changé d'avis.
+sc1810:7,Jun,"[Jun]Okay, you got three minutes. Ready, go!","[Jun]Bien, tu disposes de 3 minutes. C'est bon ? Go !"
+sc1810:8,Jun,"[Jun]It's kinda hard, so you got five minutes. Ready, go!","[Jun]C'est assez difficile, alors, tu disposes de 5 minutes. C'est bon ? Go !"
+sc1810:9,Jun,"[Jun]Aw, shucks. That's too bad.","[Jun]Ah, quel dommage !"
+sc1810:10,Jun,[Jun]There's still lots of bookshelves I done screwed up! Will you put them back for me?,[Jun]Il reste encore beaucoup d'étagères mal placées. Tu veux bien les remettre à leur place ?
+sc1810:11,Jun,"[Jun]Okay, which one you wanna do?",[Jun]Desquelles veux-tu t'occuper ?
+sc1810:12,talk.menuAddItem,Level 1\nLevel 2\nLevel 3\nI changed my mind.,Niveau 1.\nNiveau 2.\nNiveau 3.\nJ'ai changé d'avis.
+sc1810:13,Jun,"[Jun]This one's even harder, so you got eight minutes. Ready, go!","[Jun]Ce coup-ci, c'est encore plus difficile, alors, tu disposes de 8 minutes. C'est bon ? Go !"
+sc1810:14,Jun,[Jun]There's still lots of bookshelves I done screwed up! Will you put them back for me?,[Jun]Il reste encore beaucoup d'étagères mal placées. Tu veux bien les remettre à leur place ?
+sc1810:15,talk.menuAddItem,Level 1\nLevel 2\nLevel 3\nLevel 4\nI changed my mind.,Niveau 1.\nNiveau 2.\nNiveau 3.\nNiveau 4.\nJ'ai changé d'avis.
+sc1810:16,Jun,"[Jun]Now this one's real tough, so you got ten minutes. Ready, go!","[Jun]Ce coup-ci, c'est vraiment très difficile, alors, tu disposes de 10 minutes. C'est bon ? Go !"
+sc1810:17,Jun,[Jun]Game over!,[Jun]C'est fini !
+sc1810:18,Jun,"[Jun]Hey now, did you give up?",[Jun]Hé ! Tu as abandonné ?
+sc1810:19,Jun,[Jun]Yee haw! Master ain't gonna yell at me now! I'm gonna give you a reward! It's some sort of key. Take it!,"[Jun]Ouais ! Comme ça, le maître ne me criera pas après ! Tiens, je te donne cette clé en guise de récompense. Prends-la !"
+sc1810:21,talk.msgDtl,You obtained Decoder 01!,Tu as obtenu le décodeur 01 !
+sc1810:22,Jun,[Jun]And here's a little extra!,[Jun]Et voilà un petit bonus...
+sc1810:23,talk.msgDtl,"You can now use the Double Attack ""Archangel's Requiem""! Archangel's Requiem is a Double Attack for Jr. and Shion.","Tu peux désormais utiliser la Double attaque ""Requiem de l'archange"". Requiem de l'archange est une Double attaque pour Jr. et Shion."
+sc1810:24,Jun,"[Jun]I'm in hot water now! I done messed up the Master's bookshelves. I wanna put them back proper, but I don't get how they go together! Could you do it for me?","[Jun]J'ai mal rangé les étagères du maître, et je vais vraiment avoir des ennuis ! Je voudrais bien les remettre à leur place, mais je ne comprends pas comment faire. Tu veux bien le faire pour moi ?"
+sc1810:25,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc1810:26,Jun,[Jun]Really? Thanks a bunch!,[Jun]C'est vrai ? Merci beaucoup !
+sc1810:28,Jun,"[Jun]Lemme tell you about the bookshelves! These bookshelves got both vertical and horizontal patterns! Use the left analog stick or the directional buttons to move the bookshelves and line up the vertical and horizontal patterns! If you wanna give up, press <{a1 df}>! Well, tell me when you're ready!",[Jun]Je vais te parler des étagères. Elles ont des motifs horizontaux et verticaux. Utilise le joystick analogique gauche ou les touches directionnelles pour déplacer les étagères afin d'aligner ces motifs. Appuie sur <×> si tu veux abandonner. Tu disposes de 3 minutes. Dis-moi quand tu voudras commencer.
+sc1810:29,Jun,"[Jun]Aw, shucks. Now Master's gonna yell at me 'til my ears fall off!","[Jun]Ah, flûte ! Je n'ai pas fini d'entendre le maître, maintenant..."
+sc1810:34,Jun,"[Jun]Yee haw! You've fixed this bookshelf, too? You're good. Here, take this as a token of my appreciation!","[Jun]Ouais ! Tu as remis celle-là en place, aussi ? Super ! Tiens, prends ça en guise de remerciement !"
+sc1810:35,talk.msgDtl,You obtained Skill Upgrade D x10!,Tu as obtenu Amélioration compétence D x10 !
+sc1810:36,talk.smsg,You obtained Class Upgrade C x10!,Tu as obtenu Amélioration catégorie C x10 !
+sc1810:37,Jun,[Jun]Yee haw! You're amazing! I really owe you one!,[Jun]Ouais ! Tu es super ! Je te dois vraiment une fière chandelle !
+sc1810:38,Jun,[Jun]Yee haw! You're amazing! I really owe you one!,[Jun]Ouais ! Tu es super ! Je te dois vraiment une fière chandelle !

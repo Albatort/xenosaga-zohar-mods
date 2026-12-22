@@ -1,0 +1,14 @@
+id,context,original,text
+8290:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8290:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8290:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8290:113,Jr.,[Jr.]Everyone ready?<f>,[Jr.]Tout le monde est pret ?<f>
+8290:115,Allen,"[Allen]Listen, we're going up against an\nimportant facility of the Galaxy\nFederation military.<f>","[Allen]Ecoutez, on va s'attaquer à un\nbâtiment militaire important de\nla Fédération Galactique.<f>"
+8290:117,Allen,"[Allen]They'll attack intruders without\nstopping to ask questions, so\nstay on your toes.<f>","[Allen]Ils n'hésiteront pas à attaquer\nà vue, alors restez vigilant.<f>"
+8290:119,Jr.,[Jr.]You're the one we're most\nworried about.<f>,[Jr.]C'est toi qui nous inquiète\nle plus.<f>
+8290:121,Allen,[Allen]Hey!<f>,[Allen]Hé !<f>
+8290:123,Allen,[Allen]I know that facility better than anyone\nelse here.<f>,[Allen]Je connais ce bâtiment mieux\nque personne.<f>
+8290:125,Shion,[Shion]I know. I'm counting on you.<f>,[Shion]Je sais. Je compte sur toi.<f>
+8290:127,Allen,[Allen]Chief...<f>,[Allen]Chef...<f>
+8290:129,Jin,"[Jin]Sorry to interrupt your tender\nmoment, but we don't have much\ntime.<f>","[Jin]Désolé d'interrompre ce moment\nde tendresse, mais nous devons\nnous dépêcher.<f>"
+8290:131,Jin,[Jin]Let's get going.<f>,[Jin]Allons-y.<f>

@@ -1,0 +1,13 @@
+id,context,original,text
+sc4360:0,talk.msgDtl,Board the E.S.?,Monter à bord de l'E.S.?
+sc4360:1,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc4360:2,talk.msgDtl,Exit the E.S.?,Sortir de l'E.S.?
+sc4360:6,talk.smsg,Product Deliveries Only\nUnauthorized personnel prohibited.\n-Toy's Universe Product Management Division,Réservé à la livraison des marchandises \nInterdit au personnel non autorisé\n-Département de gestion de Toy's Universe
+sc4360:7,talk.smsg,The passcode has been changed from the inside. Please re-enter the key and confirm the code.,Le code de sécurité a été changé de l'intérieur. Utiliser de nouveau la clef et confirmer le code. 
+sc4360:8,talk.msgDtl,"If you use the Toy Store Key, you will be unable to use it anywhere else. Proceed?","Si tu utilises la clef du magasin de jouets, tu ne pourras pas l'utiliser ailleurs. \nVeux-tu utiliser la clef ?"
+sc4360:9,talk.smsg,Please enter the pass code.,Entrer le code de sécurité.
+sc4360:10,talk.smsg,Pass code confirmed. Releasing the lock on the product delivery entrance.,Code de sécurité confirmé. Déverrouillage de l'entrée pour la livraison des marchandises.
+sc4360:11,talk.smsg,Invalid pass code. Please enter the correct code.,Code de sécurité non valide. Entrer le bon code.
+sc4360:12,talk.smsg,Canceling use of the Toy Store Key.,Annulation de l'utilisation de la clef du Magasin de jouets.
+sc4360:13,talk.smsg,The Toy Store Key is unusable.,La clef de l'entrepôt du magasin de jouets est inutilisable.
+sc4360:14,talk.smsg,The pass code has already been changed. The lock release command was rejected.,Le code de sécurité a été changé. Déverrouillage de la porte refusé.

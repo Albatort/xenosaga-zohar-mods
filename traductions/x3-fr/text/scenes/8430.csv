@@ -1,0 +1,39 @@
+id,context,original,text
+8430:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8430:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8430:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8430:113,Shion,[Shion]Is anyone there? We have an\ninjured person.<f>,[Shion]Il y a quelqu'un ?\nNous avons un blessé.<f>
+8430:115,Shion,[Shion]May we let him rest here?<f>,[Shion]Pouvons-nous le laisser\nse reposer ici ?<f>
+8430:117,young girl,[young girl]Who are you?<f>,[jeune fille]Vous êtes qui ?<f>
+8430:119,Shion,[Shion]Nhah!<f>,[Shion]Nhah !<f>
+8430:121,young girl,[young girl]Feb! Feb! We've got guests.<f>,[jeune fille]Feb ! Feb !\nNous avons des visiteurs.<f>
+8430:123,Shion,[Shion]That's me?<f>,[Shion]C'est moi ?<f>
+8430:125,young man,[young man]What's all the noise?<f>,[jeune homme]Quel est tout ce vacarme ?<f>
+8430:127,young man,[young man]Who are you people?<f>,[jeune homme]Qui êtes-vous ?<f>
+8430:129,Shion,[Shion]Wha--!?<f>,[Shion]Quo... ?<f>
+8430:131,young man,[young man]Well? What's going on?<f>,[jeune homme]Et bien ? Que se passe-t-il ?<f>
+8430:133,Shion,"[Shion]Oh, um, we found someone hurt\nnearby.<f>",[Shion]Oh... euh... nous avons secouru\ncette personne tout près d'ici.<f>
+8430:135,Shion,"[Shion]His wounds are serious and we can't\nmove him, so we came here.<f>","[Shion]Ses blessures sont sérieuses et\nnous ne pouvons pas le transporter,\nalors nous sommes entrés ici.<f>"
+8430:137,Febronia,[Febronia]Someone hurt?<f>,[Febronia]Quelqu'un est blessé ?<f>
+8430:139,Febronia,"[Febronia]Oh, no! Hurry, this way!<f>","[Febronia]Oh, non ! Vite, par ici !<f>"
+8430:141,young man,"[young man]Febronia, wait.<f>","[jeune homme]Febronia, attends.<f>"
+8430:143,young man,[young man]This man is a Federation\nsoldier. Do you realize what\nyou're doing?<f>,[jeune homme]Cet homme est un soldat de la\nFédération. Tu réalises ce que\nça implique ?<f>
+8430:145,Febronia,"[Febronia]He may be an enemy soldier, but he's\nstill hurt!<f>","[Febronia]C'est peut-être un soldat ennemi,\nmais il est blessé !<f>"
+8430:147,young man,"[young man]I don't think that's a good idea.\nYou're a U-TIC Organization\nRealian, remember?<f>","[jeune homme]Je ne crois pas que ce soit une\nbonne idée. Tu es un Realian de\nl'Organisation U-TIC,\ntu te souviens ?<f>"
+8430:149,young man,[young man]It's bad enough that you're\nhere at all.<f>,[jeune homme]C'est déjà assez grave que\ntu sois ici.<f>
+8430:151,Jr.,[Jr.]U-TIC?!<f>,[Jr.]U-TIC ?<f>
+8430:153,Shion,[Shion]Please! He's going to die!<f>,[Shion]S'il vous plaît !\nIl risque de mourir !<f>
+8430:155,Febronia,[Febronia]I know. Take him to the back room.<f>,[Febronia]Je sais. Emmenez-le\ndans l'arrière-salle.<f>
+8430:157,young man,[young man]Maybe I should have Professor Mizrahi\nbe a little more strict<f>,[jeune homme]Le Professeur Mizrahi aurait dû\nêtre un peu plus strict<f>
+8430:159,young man,[young man]in the management of Realians.<f>,[jeune homme]dans l'élaboration des Realians.<f>
+8430:161,young man,[young man]You're a valuable transgenic model. We\ncan't lose you before your growth is\ncomplete.<f>,[jeune homme]Tu es un modèle transgénique de\nvaleur. On ne peut pas se\npermettre de te perdre avant que\nta croissance ne soit terminée.<f>
+8430:163,Febronia,"[Febronia]I'm sorry, but I can't let him die.<f>","[Febronia]Je suis désolée, mais je ne peux\npas le laisser mourir.<f>"
+8430:165,young man,[young man]Febronia!<f>,[jeune homme]Febronia !<f>
+8430:167,Febronia,[Febronia]If you want to call the soldiers go\nahead.<f>,"[Febronia]Si tu veux appeler les soldats,\nvas-y.<f>"
+8430:169,young man,"[young man]Ahh, fine.<f>","[jeune homme]Ahh, très bien.<f>"
+8430:171,young man,[young man]I wouldn't want to cause a problem with\nyour mental balance over something\nlike this.<f>,[jeune homme]Je ne voudrais pas causer de\nproblème à ton équilibre mental\nou un truc du genre.<f>
+8430:173,young man,[young man]I'll pretend I don't know about it.<f>,[jeune homme]Je prétendrai que je n'en savais\nrien.<f>
+8430:175,young man,"[young man]Her maintenance medical kit is\noutside. It's for Realians, but it\nshould be better than nothing.<f>","[jeune homme]Son kit de maintenance médicale\nest à l'extérieur. C'est pour les\nRealians, mais ça sera toujours\nmieux que rien.<f>"
+8430:177,Shion,[Shion]Thank you!<f>,[Shion]Merci !<f>
+8430:179,young man,"[young man]Don't mention it. It's not like\nhe's going to live, anyway.<f>",[jeune homme]Ne me remerciez pas. Il y a peu\nde chance qu'il survive de toute\nfaçon.<f>
+8430:181,Shion,[Shion]Ah-!<f>,[Shion]Ah !<f>

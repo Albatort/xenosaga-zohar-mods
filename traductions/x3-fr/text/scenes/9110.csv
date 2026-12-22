@@ -1,0 +1,35 @@
+id,context,original,text
+9110:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9110:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9110:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9110:113,Allen,[Allen]How can you say that?<f>,[Allen]Comment oses-tu dire ça ?<f>
+9110:115,Shion,[Shion]Allen?<f>,[Shion]Allen ?<f>
+9110:117,Allen,"[Allen]You try to make it sound good,\nbut in the end, all you were\ndoing was using her!<f>","[Allen]Tu essaie de faire en sorte que\nça sonne bien, mais au final,\ntu n'as fait que te servir d'elle !<f>"
+9110:119,Kevin,[Kevin]It's to protect her life.<f>,[Kevin]C'était pour protéger sa vie.<f>
+9110:121,Allen,[Allen]You think you're allowed to do\nanything you want if you think\nit'll protect someone's life?<f>,[Allen]Tu crois avoir le droit de faire\nce que tu veux pour protéger la\nvie de quelqu'un ?<f>
+9110:123,Allen,[Allen]That it's all right to ignore the\nChief's feelings? I refuse to\naccept that way of doing things!<f>,[Allen]Que c'est bien d'ignorer les\nsentiments du Chef ? Je refuse\nd'accepter cette façon de faire !<f>
+9110:125,Kevin,[Kevin]You refuse to accept it? Do I need\nto request your approval?<f>,[Kevin]Tu refuses de l'accepter ? Parce\nque j'ai besoin de ton\napprobation ?<f>
+9110:127,Kevin,"[Kevin]The fact is, she will die. Are you\nsaying that you will accept Shion's\ndeath?<f>",[Kevin]Le fait est qu'elle va mourir.\nEs-tu en train de dire que tu vas\nlaisser mourir Shion ?<f>
+9110:129,Kevin,[Kevin]That you will abandon Shion to her\nsuffering?<f>,[Kevin]Que tu vas l'abandonner à ses\ntourments ?<f>
+9110:131,Allen,"[Allen]No, I-that's...But--<f>","[Allen]Non, je... c'est... Mais...<f>"
+9110:133,Kevin,"[Kevin]Pathetic. If the world could be saved\nthrough passion, all of this would\nhave been unnecessary.<f>","[Kevin]Pathétique. Si le monde pouvait\nêtre sauvé par la passion, tout\ncela aurait été inutile.<f>"
+9110:135,Kevin,"[Kevin]Now, come, Shion.<f>","[Kevin]Maintenant, viens, Shion.<f>"
+9110:137,Kevin,[Kevin]You've done more than enough.\nYou don't need to sacrifice yourself\nanymore.<f>,[Kevin]Tu en as fait plus qu'assez. Tu\nn'as plus besoin de te sacrifier.<f>
+9110:139,Kevin,[Kevin]It's all right to think about your own\nhappiness.<f>,[Kevin]C'est normal de penser à ton\npropre bonheur.<f>
+9110:141,Kevin,"[Kevin]You know, don't you? That there's no\nplace for you there.<f>","[Kevin]Tu le sais, n'est-ce pas ? Qu'il\nn'y a pas de place pour toi ici.<f>"
+9110:145,Allen,"[Allen]Chief, don't go!<f>","[Allen]Chef, ne partez pas !<f>"
+9110:147,Jr.,"[Jr.]Listen, you bastard! Leave Shion\nalone!<f>","[Jr.]Ecoute, enfoiré ! Laisse Shion\ntranquille !<f>"
+9110:151,Shion,[Shion]Stop. Don't hurt him.<f>,[Shion]Arrêtez. Ne lui faites pas de\nmal.<f>
+9110:153,Jr.,[Jr.]Shion? Are you serious?<f>,[Jr.]Shion ? Tu es sérieuse ?<f>
+9110:157,Shion,[Shion]Jin?<f>,[Shion]Jin ?<f>
+9110:159,Jin,"[Jin]Shion, you know what he's\ntrying to do.<f>","[Jin]Shion, tu sais ce qu'il essaie\nde faire.<f>"
+9110:161,Jin,[Jin]There is a shadow in his heart.\nAnd yet you still intend to go\nwith him?<f>,[Jin]Une ombre s'est insinuée dans son\ncœur. Et pourtant tu as toujours\nl'intention de partir avec lui ?<f>
+9110:163,Shion,[Shion]I don't know. I don't know what I\nshould do.<f>,[Shion]Je ne sais pas. Je ne sais pas\nquoi faire.<f>
+9110:165,Shion,[Shion]I'm tired. I don't want to hurt\nanymore.<f>,[Shion]Je suis fatiguée. Je ne veux plus\nfaire de mal.<f>
+9110:167,Shion,[Shion]None of you saved me. Only Kevin\nhas made a place for me.<f>,[Shion]Aucun de vous ne m'a sauvée.\nSeul Kevin m'a fait une place.<f>
+9110:169,Jin,"[Jin]Shion, none of us want you\nto suffer. Don't you understand\nthat?<f>","[Jin]Shion, aucun de nous ne veut que\ntu souffres. Ne le comprends-tu\npas ?<f>"
+9110:171,Shion,[Shion]I do understand. But that's why I hate\nit! I've had my fill of pity.<f>,[Shion]Je le comprends. Mais c'est pour\nça que je déteste ça ! J'ai eu\nma dose de pitié.<f>
+9110:173,Shion,[Shion]And isn't it already too late? It's not\nlike you understand other people's\nfeelings.<f>,[Shion]Et n'est-il pas déjà trop tard ?\nCe n'est pas comme si tu comprenais\nles sentiments des autres.<f>
+9110:175,Shion,"[Shion]If you had, Pellegri might not have\nhad to die!<f>","[Shion]Si c'était le cas, Pellegri\nn'aurait pas dû mourir !<f>"
+9110:177,Jr.,[Jr.]Shion!<f>,[Jr.]Shion !<f>
+9110:179,Allen,"[Allen]Chief, that's not true!<f>","[Allen]Chef, ce n'est pas vrai !<f>"

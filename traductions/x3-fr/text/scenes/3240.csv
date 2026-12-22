@@ -1,0 +1,19 @@
+id,context,original,text
+3240:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3240:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3240:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3240:112,Coolidge,"[Coolidge]<l3>Hehehe.<w15> As long as I'm\nhere, I won't let you <kdestroy> the\nthings in this room!<w45>","[Coolidge]<l3>Hé hé hé.<w15> Tant que je serai là,\nje ne te laisserai pas <kdétruire>\nquoi que ce soit dans cette pièce !<w45>"
+3240:113,"extalk.KeyWait, keyword of a <k...> tag",destroy,détruire
+3240:114,Coolidge,[Coolidge]<l2>Why?<w15> Because I'm this\nroom's guardian spirit.<w45>,[Coolidge]<l2>Pourquoi ?<w15> Parce que je suis\nl'esprit gardien de cette pièce.<w45>
+3240:115,Coolidge,"[Coolidge]<l3>Hehehe.<w15> Thieves, huh?<w15>\nI'll never hand over that <ktreasure>.<w15>\nNever.<w45>","[Coolidge]<l3>Hé hé hé.<w15> T'es une voleuse, hein ?<w15>\nJe ne te laisserai jamais prendre\nce <ktrésor>.<w15> Jamais.<w45>"
+3240:116,"extalk.KeyWait, keyword of a <k...> tag",treasure,trésor
+3240:117,Coolidge,"[Coolidge]<l4>If you want it, you'll have to come\nwhen I'm not here.<w15> Of course, that'll\nnever happen.<w15> Why?<w15> Because I'm\nthis room's guardian spirit.<w45>","[Coolidge]<l5>Si tu le veux, tu devras venir\nquand je ne suis pas là.<w15> Bien sûr,\nça n'arrivera jamais.<w15> Pourquoi ?<w15>\nParce que je suis l'esprit gardien\nde cette pièce.<w45>"
+3240:118,Loria,[Loria]<l2>Do you know what a\n<kfederal report> is?,[Loria]<l2>Sais-tu ce qu'est un\n<krapport fédéral> ?
+3240:119,"extalk.KeyWait, keyword of a <k...> tag",federal report,rapport fédéral
+3240:120,Loria,"[Loria]<l5>Apparently, it's a report used\nby Federation soldiers. When\nthey're in danger, they hide the\nreport somewhere and come\nback later to retrieve it!<w45>","[Loria]<l6>C'est un rapport que font les\nsoldats de la Fédération.\nLorsqu'ils sont en danger, ils\ncachent le rapport quelque part\net reviennent le chercher plus\ntard !<w45>"
+3240:121,Loria,[Loria]<l3>Apparently there are eight\nreports that are around the\ncity.<w45>,[Loria]<l2>Il y aurait huit rapports\nautour de la ville.<w45>
+3240:122,Loria,"[Loria]<l4>If you happen to find one\nsomewhere, please let me copy it!<w15>\nI simply must know the truth\nabout the descent operation!<w45>","[Loria]<l4>Si vous en trouvez un, laissez-moi\nle copier s'il vous plaît ! <w15>\nJe dois connaître la vérité sur\nl'opération d'invasion !<w45>"
+3240:123,Ines,"[Ines]<l2><3>Coolidge is like that now, but\nhe's really a <kskilled researcher>.<w45>","[Ines]<l3><3>Coolidge n'était pas comme ça\navant, mais c'est vraiment un\n<kchercheur compétent>.<w45>"
+3240:124,"extalk.KeyWait, keyword of a <k...> tag",skilled researcher,chercheur compétent
+3240:125,Ines,"[Ines]<l3>Just the other day, a minor discovery led\nhim to develop a new drug that can\nparalyze the Realian nervous system!<w45>","[Ines]<l4>L'autre jour, une découverte mineur l'a\npoussé à développer une nouvelle drogue\nqui peut paralyser le système nerveux\ndes Realians !<w45>"
+3240:126,Ines,[Ines]<l2>I think the new drug is being\nheld on the second floor.<w45>,[Ines]<l2>Je crois que cette nouvelle drogue\nest conservée au second étage.<w45>

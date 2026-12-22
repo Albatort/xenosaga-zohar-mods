@@ -1,0 +1,34 @@
+id,context,original,text
+8495:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8495:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8495:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8495:115,Shion,"[Shion]Will you ever wake up again? Will you\never say ""good morning"" to me again?<f>","[Shion]Te réveilleras-tu de nouveau ?\nPourras-tu me dire ""bonjour""\nune fois de plus ?<f>"
+8495:117,Allen,"[Allen]Chief, you're here again?<f>","[Allen]Chef, vous êtes encore là ?<f>"
+8495:119,Allen,"[Allen]Wh-when we get back to our\noriginal time, I'm sure we can find\na way to fix KOS-MOS.<f>","[Allen]Lorsque nous reviendrons dans\nnotre époque, je suis sûr que\nnous pourrons trouver un moyen\nde réparer KOS-MOS.<f>"
+8495:121,Allen,[Allen]So--<f>,[Allen]Alors...<f>
+8495:125,Allen,[Allen]Yes?<f>,[Allen]Oui ?<f>
+8495:127,Shion,[Shion]Do you really think this is that\nMiltia?<f>,[Shion]Tu crois vraiment que c'est la\nmême Miltia ?<f>
+8495:129,Allen,"[Allen]It's difficult to believe,<f>","[Allen]C'est difficile à croire,<f>"
+8495:131,Allen,[Allen]but the data MOMO's gathered\nall points to this as the Miltia\nfifteen years ago.<f>,[Allen]mais les données que MOMO a\nrécoltées correspondent à la\nMiltia d'il y a quinze ans.<f>
+8495:133,Shion,[Shion]I don't understand. This is definitely\nMiltia from back then.<f>,[Shion]Je ne comprend pas. C'est\nclairement la Miltia de l'époque.<f>
+8495:135,Shion,"[Shion]I've met Feb, Lieutenant Virgil, and\neven my younger self. But I can't\njust accept it so easily.<f>","[Shion]J'ai rencontré Feb, le Lieutenant\nVirgil, et même moi-même. Mais\nje n'arrive pas à l'accepter.<f>"
+8495:137,Shion,"[Shion]If this is really Miltia back then, a\nterrible fate is going to befall this\nplanet in just a few days.<f>","[Shion]Si c'est réellement cette Miltia,\nalors cette planète va connaître un\ndestin atroce dans quelques jours.<f>"
+8495:139,Shion,[Shion]Can you believe that?<f>,[Shion]Tu imagines ?<f>
+8495:141,Allen,"[Allen]Well, Jin was saying...<f>",[Allen]Jin disait que...<f>
+8495:143,Allen,"[Allen]if this is really the world of the\npast,<f>","[Allen]s'il s'agit réellement du passé,<f>"
+8495:145,Allen,[Allen]then our actions now could have\na dramatic effect on the future.<f>,[Allen]alors nos actions pourraient avoir\nun effet dramatique sur l'avenir.<f>
+8495:147,Allen,[Allen]It's certainly true that we don't\nknow what might happen to us if\nwe interfere with the past.<f>,[Allen]Il est vrai que nous ne savons pas\nce qui pourrait nous arriver si\nnous interférons avec le passé.<f>
+8495:149,Shion,"[Shion]But, if that's true, doesn't that mean we\nmight be able to change the past?<f>","[Shion]Mais si c'est vrai, cela\nvoudrait-il dire que nous pouvons\nchanger le passé ?<f>"
+8495:151,Shion,"[Shion]Don't you wish you could change the\npast, Allen?<f>","[Shion]N'aimerais-tu pas changer le\npassé, Allen ?<f>"
+8495:153,Allen,"[Allen]Well, yeah, I have all sorts of\nthings in the past I'd like to\nchange. I think most people do.<f>","[Allen]Eh bien, oui, il y a pas mal de\nchoses que j'aimerais changer.\nComme la plupart des gens.<f>"
+8495:155,Allen,[Allen]Everyone regrets something. I bet\neveryone wishes they could redo\nthings.<f>,[Allen]Tout le monde a des regrets.\nJe parie que n'importe qui aimerait\nchanger certaines choses.<f>
+8495:157,Allen,[Allen]But it's not a good idea to\ninterfere with this world without\nunderstanding the situation.<f>,[Allen]Mais ce n'est pas une bonne idée\nd'interférer dans ce monde sans\ncomprendre la situation.<f>
+8495:159,Shion,"[Shion]That may be the logical way of\nthinking,<f>","[Shion] C'est logique,<f>"
+8495:161,Shion,[Shion]but even so--<f>,[Shion]mais même...<f>
+8495:163,Shion,"[Shion]Dammit, everything is happening at\nonce. I feel like I'm gonna go crazy.<f>","[Shion]Bon sang, tout nous tombe dessus\nen même temps. Je vais devenir\nfolle.<f>"
+8495:165,Allen,[Allen]Chief. You're probably tired.<f>,[Allen]Chef. Vous êtes certainement\nfatiguée.<f>
+8495:167,Allen,[Allen]How about getting a little more\nrest?<f>,[Allen]Pourquoi ne pas vous reposer\nencore un peu ?<f>
+8495:169,Shion,[Shion]You're right. I think I'll head to the\ncity to relax.<f>,[Shion]Tu as raison. Je vais aller en\nville pour me relaxer.<f>
+8495:171,Allen,"[Allen]What? Chief, we shouldn't go\noutside until we understand our\ncurrent situation!<f>","[Allen]Quoi ? Chef, nous ne devrions pas\nsortir avant d'en savoir plus sur\nnotre situation !<f>"
+8495:173,Shion,[Shion]I have to do something. I can't just\nsit around here.<f>,[Shion]Je dois faire quelque chose.\nJe ne peux pas rester assise\nsans rien faire.<f>
+8495:175,Shion,"[Shion]Besides, we'll never really figure out\nour situation unless we go outside.<f>","[Shion]En plus, nous n'apprendrons rien\nà moins d'aller dehors.<f>"

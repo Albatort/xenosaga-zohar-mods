@@ -1,0 +1,42 @@
+id,context,original,text
+ST2180:160,ST2180.<init>,There is a switch.,Il y a un interrupteur.
+ST2180:163,ST2180.<init>,Will you fight?,Veux-tu te battre ?
+ST2180:146,ST2180.<init>,"Hey, don't talk to me.","Hé, ne me parlez pas."
+ST2180:159,ST2180.<init>,The monsters will find us.,Les monstres vont nous trouver.
+ST2180:144,ST2180.<init>,"Damn, you figured it out. I thought you'd never be able to tell us apart. Maybe it was a bit unlikely after all.","Mince, vous m'avez découvert. Je ne pensais pas que vous pourriez me différencier d'eux. C'était peu probable de toute façon."
+ST2180:153,ST2180.<init>,"Oops, this is no place for long conversations. Gotta hurry up and run.","Oups, nous ne sommes pas au bon endroit pour avoir une longue conversation. je ferais mieux de me dépêcher de me sauver."
+ST2180:143,ST2180.<init>,"Aaaah, please spare me! Don't kill me! I don't taste good anyway! Please, just let me go!","Aaaah, épargne-moi ! Ne me tue pas ! Je n'ai pas très bon goût de toute façon ! S'il te plaît, laisse-moi partir !"
+ST2180:161,ST2180.<init>,What? You're not a Gnosis?,Quoi ? Vous n'êtes pas un Gnosis ?
+ST2180:164,ST2180.<init>,Y-you scared me!,V-vous m'avez fait peur !
+ST2180:149,ST2180.<init>,"I-I'm totally fine. Well, you know, I was checking to make sure none of the guests got left behind.","J-je vais bien. Eh bien, vous savez, je voulais être sur qu'aucun client n'était resté."
+ST2180:150,ST2180.<init>,"It looks like they all made it safely. Well, guess I'll run too now!","On dirait qu'ils ont tous réussi à se mettre en lieu sûr. Bon, je vais me sauver moi aussi maintenant !"
+ST2180:147,Mintia,Hmm...,Hum...
+ST2180:145,Mintia,"Good, good.","Bien, bien."
+ST2180:148,Mintia,"I-I hate to admit it, but I lost. All right, I'll give you this!","J-je déteste l'admettre, mais j'ai perdu. Très bien, je vais te donner ceci !"
+ST2180:151,ST2180.<init>,"Learned Tech Attack, ""Dark Scepter.""","Vous avez appris la Technique : ""Dark Scepter""."
+ST2180:158,Mintia,That works pretty well against Gnosis if you know how to use it.,Ca marche plutôt bien contre les Gnosis si tu sais comment l'utiliser.
+ST2180:152,Mintia,"Next time, I'll bring my number one pet. Let's play again, MOMO.","La prochaine fois, j'amènerai mon animal numéro un. La partie n'est pas finie, MOMO."
+ST2180:133,ST2180.<init>,13 more people to go!,Encore 13 personnes à sauver !
+ST2180:132,ST2180.<init>,12 more people to go!,Encore 12 personnes à sauver !
+ST2180:131,ST2180.<init>,11 more people to go!,Encore 11 personnes à sauver !
+ST2180:130,ST2180.<init>,10 more people to go!,Encore 10 personnes à sauver !
+ST2180:141,ST2180.<init>,9 more people to go!,Encore 9 personnes à sauver !
+ST2180:140,ST2180.<init>,8 more people to go!,Encore 8 personnes à sauver !
+ST2180:139,ST2180.<init>,7 more people to go!,Encore 7 personnes à sauver !
+ST2180:138,ST2180.<init>,6 more people to go!,Encore 6 personnes à sauver !
+ST2180:137,ST2180.<init>,5 more people to go!,Encore 5 personnes à sauver !
+ST2180:136,ST2180.<init>,4 more people to go!,Encore 4 personnes à sauver !
+ST2180:135,ST2180.<init>,3 more people to go!,Encore 3 personnes à sauver !
+ST2180:134,ST2180.<init>,2 more people to go!,Encore 2 personnes à sauver !
+ST2180:129,ST2180.<init>,1 more person to go!,Encore 1 personne à sauver !
+ST2180:155,ST2180.<init>,Rescued everyone!,Tout le monde est sauvé !
+ST2180:154,ST2180.KickEvent,"Press
+Don't press
+","Appuyer
+Ne pas appuyer
+"
+ST2180:165,ST2180.KickEvent,"Yes
+No
+","Oui
+Non
+"

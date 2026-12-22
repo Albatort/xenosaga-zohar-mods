@@ -1,0 +1,15 @@
+id,context,original,text
+3830:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3830:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3830:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3830:113,Jr.,"[Jr.]<l2>Where's he going?<w15>\nWait, maybe the park?<w45>",[Jr.]<l2>Où est-il parti ?<w15>\nPeut-être au parc ?<w45>
+3830:114,Shion,[Shion]<l3>I wonder where he's going.<w15>\nWhat place did Alby like?<w15>\nThe park?<w45>,[Shion]<l3>Je me demande bien où il a pu aller ?<w15>\nQuel endroit préfère Alby ?<w15>\nLe parc ?<w45>
+3830:115,KOS-MOS,[KOS-MOS]<l2>The train's destination is\nthe park area.<w45>,[KOS-MOS]<l2>La destination du train\nest le parc.<w45>
+3830:116,Jin,"[Jin]<l3>Now, where did he go?<w15>\nI believe Jr. said Alby liked\nthe park.<w45>","[Jin]<l3>Maintenant, où est-il passé ?<w15>\nIl me semble que Jr. avait dit\nqu'Alby aimait aller au parc.<w45>"
+3830:117,MOMO,[MOMO]<l2>Alby...<w15>he used to always\nplay in the park with Jr.<w45>,[MOMO]<l2>Alby...<w15> il avait l'habitude\nd'aller jouer au parc avec Jr..<w45>
+3830:118,chaos,[chaos]<l2>Alby.<w15> I remember seeing\nhim play with Jr. in the park.<w45>,[chaos]<l2>Alby.<w15> Je me souviens l'avoir déjà\nvu jouer au parc avec Jr..<w45>
+3830:119,Ziggy,[Ziggy]<l2>That dog.<w15> He was always\nplaying with Jr. in the park.<w45>,[Ziggy]<l2>Ce chien.<w15> Il jouait toujours\navec Jr. au parc.<w45>
+3830:132,Durandal Loop Line,[Durandal Loop Line]Please enter your destination.<f>,[Ligne du Durandal]Veuillez entrer votre destination.<f>
+3830:133,"talk.Sel, choices",Isolation Area\nPark\nBridge\nThird Residential Area\nCancel entry,Zone de Confinement\nParc\nPont\nTroisième Quartier Résidentiel\nAnnuler
+3830:134,Durandal Loop Line,[Durandal Loop Line]Destination entry canceled.,[Ligne du Durandal]Destination annulée.
+3830:135,Dock Station,[Dock Station]Currently we are on independent cruise.\nThere are no launches to the Foundation.,[Station d'Accueil]Nous sommes actuellement en vol. Aucun départ\nvers la Fondation ne peut être effectué.

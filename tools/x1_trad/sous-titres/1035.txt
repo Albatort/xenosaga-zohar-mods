@@ -1,0 +1,92 @@
+# 1035 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+292 380 Merde !\Nos armes ne servent à rien...
+396 458 Ils ne sont pas\comme ces autres idiots.
+551 594 Un FAE ?!
+594 619 Non !!
+2099 2140 Hornst ?!
+2206 2250 Lester !!
+2561 2645 Qu'est-ce...\Qulest-ce que je fais...
+2651 2800 Il faut que je les arrête...\Il doit y avoir un moyen... Mais comment...?
+3108 3143 Hé toi...
+3415 3494 Qu'est-ce que vous faites ?!\Rendez-moi ça !
+3652 3694 Arrête de pleurnicher.
+3737 3788 Je vais te le rendre tout de suite.
+3942 4070 Attends... Ils sont basés sur\la série 508, n'est-ce pas ?
+4078 4132 Qu'est-ce que ça peut vous faire ?!
+4145 4313 Cela fait près de 14 ans maintenant.\Que je suis revenu de Miltia, je veux dire.
+4331 4478 Quand j'étais sur place, j'en ai démonté tout\un tas pour trouver ce que je recherchais.
+4498 4570 C'était du boulot,\tu sais ?
+4570 4663 Avec cette double\protection qu'ils ont, et...
+4691 4740 Double protection...
+4766 4844 Lieutenant,\vous avez consommé leur... neuro...
+4844 4926 Bien sûr,\et ils étaient délicieux.
+4953 4987 Comment avez-vous pu...
+4995 5076 C'est là que j'ai entendu\parler du code de contrôle.
+5084 5169 C'est une fonction bien pratique\que tu as intégrée là !
+5251 5404 Eh oui, je vais ordonner à ces marionnettes\de contenir les Gnosis pour nous.
+5420 5480 Comme... ça...!
+5664 5766 Arrêtez-ça !\Pour quoi les prenez-vous ?!
+5795 5841 C'est une violation de...
+5841 5888 ...de leurs droits ?
+5892 5959 C'est pour la paix, jeune fille.
+5964 6046 Tu penses que je ne connais\pas la convention de Miltia ?
+6051 6176 Convention de Miltia, Article 4,\Paragraphe 13...
+6199 6347 "Les Armes de soutien Realians sont\équipées d'un limitateur de comportement
+6347 6510 à distance ainsi que d'un\système d'auto-destruction en\cas d'urgence ou de malfonction."
+6517 6640 "L'utilisation de ces fonctions seront\déterminées par l'officier le plus gradé
+6640 6753 en charge de l'opération."\...n'est-ce pas ?
+7026 7177 Bien, le moment est venu.\Et je suis le plus gradé...
+7177 7278 J'ai l'intention d'utiliser\pleinement mon orchestre.
+7638 7671 Arrêtez !
+7684 7785 Vous n'avez pas à vous prendre\pour Dieu et jouer avec leurs vies !
+7790 7917 Les utiliser comme des bombes...!\Je ne vais pas vous laisser faire ça !
+7917 7966 Et que vas-tu faire pour m'en empêcher ?
+7982 8071 Dis-moi, pourquoi n'as-tu\pas désactivé cette fonction ?
+8095 8149 Elle est intégrée en usine,
+8149 8243 mais toi plus que quiconque n'aurais\eu aucun mal à la retirer.
+8246 8361 Depuis le temps que tu te soucies d'eux,\il aurait juste fallu un petit réglage,
+8361 8427 et ils auraient été libres\comme des oiseaux...
+8427 8467 Et pourtant tu ne l'as pas fait.
+8480 8520 Pourquoi ?
+8544 8622 Parce que...\les protocoles de la compagnie prévalent...
+8622 8702 Exactement !\C'est le protocole !
+8718 8875 En d'autres mots, tu es comme moi,\tenue par ce protocole.
+8889 8982 Nous sommes ceux qui leur donnons\une raison de vivre.
+8983 9036 Je me trompe ?!
+9036 9057 Mais je...
+9057 9152 C'est la différence\entre nous et eux !
+9168 9217 Je me trompe ?!
+9262 9340 Alors, pourquoi ne pas donner...
+9340 9450 une raison à leur pitoyable existence !
+10154 10243 Fils de pute !!
+10267 10332 Enlève-toi de là !\Allez !
+11854 11930 Je pense qu...\C'est la fin...
+11930 11939 Je... vais...\mourir...
+11939 12031 Je... vais...\mourir...
+12765 12911 Qu'est-ce que... cette fille...\fait ici ...?
+13033 13158 ...déjà vu... quelque part...?\...dangereux ici...
+13218 13303 Courez...\Allez fuyez...
+13376 13484 C'est... inutile...\ma... voix...
+13524 13807 Oh... De toute...\façon, je vais mourir...
+14599 14655 KOS-MOS...?!
+15028 15087 Chef !\Tout va bien ?!
+15143 15242 A-Allen...?!\Qu'est-ce que tu fais là ?!
+15252 15361 KOS-MOS a aidé tout le monde à s'échapper.\Ils sont tous sur le vaisseau d'entraînement.
+15361 15428 Il faut te\sortir d'ici, à présent.
+15439 15484 KOS-MOS ?!
+15879 15942 Quoi ?!\L'effet Hilbert ?!
+16687 16777 Et merde ?!\Qu'est-ce que c'est que ça ?!
+16794 16827 KOS-MOS ?!
+17338 17378 Je n'arrive pas à le croire.
+18590 18623 Shion.
+18623 18676 Euh... oui ?
+18699 18752 Dirigeons-nous vers,\le hangar un.
+18805 18938 Il y a 99,998% de chances\que la cible des Gnosis
+18938 19008 soit l'objet stocké dans ce hangar.
+19036 19163 Mes prérogatives sont de contrôler et\de protéger l'intégrité de cet objet.
+19163 19240 et de protéger le personnel\de Vector.
+19257 19330 Mais... je...
+19330 19418 Navettes de secours localisées\au second étage du hangar.
+19418 19465 Prenez-en une pour vous enfuir.
+19488 19532 KOS-MOS...
+19532 19564 Ch-Chef !!

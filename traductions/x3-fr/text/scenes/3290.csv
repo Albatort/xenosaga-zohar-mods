@@ -1,0 +1,9 @@
+id,context,original,text
+3290:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3290:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3290:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3290:124,Security Management,[Security Management]You are blocking the path of emergency vehicles.\nPlease step back for your own safety.,[Sécurité]Vous bloquez le passage des véhicules d'urgence.\nVeuillez vous écarter pour votre sécurité.
+3290:125,Jin,[Jin]The descent operation should have\nprogressed quite a bit. They must be\nfighting in the city by\nnow.<f>,[Jin]L'opération d'invasion a dû évoluer.\nLes combats doivent se dérouler en\nville maintenant.<f>
+3290:126,Jin,[Jin]The situation will only worsen when the\nSong of Nephilim is activated. Let's\nhurry.,[Jin]La situation ne fera qu'empirer lorsque\nla Chanson de Nephilim sera activée.\nDépêchons-nous.
+3290:127,Allen,[Allen]I'll return to back-up now that\nthe Chief is back.<f>,[Allen]Je vais me remettre en retrait maintenant\nque le Chef est de retour.<f>
+3290:128,Allen,"[Allen]I'll support you guys, so please\ngo ahead.","[Allen]Je reste en soutien, passez devant."

@@ -1,0 +1,18 @@
+id,context,original,text
+9100:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9100:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9100:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9100:113,Wilhelm,"[Wilhelm]Because of a certain\nphenomenon, our world is on\nthe path to destruction.<f>","[Wilhelm]A cause d'un certain phénomène,\nnotre monde est en voie de\ndestruction.<f>"
+9100:115,Wilhelm,[Wilhelm]The universe is slowly but surely\nbeing destroyed.<f>,[Wilhelm]L'univers est lentement mais\nsûrement sur le déclin.<f>
+9100:117,Wilhelm,"[Wilhelm]No one can stop it, even if\nthey had the power of God.<f>","[Wilhelm]Personne ne peut l'arrêter, même\nen possédant une puissance Divine.<f>"
+9100:119,child Kevin,[child Kevin]The universe is going to die?<f>,[Kevin enfant]L'univers va mourir ?<f>
+9100:121,Wilhelm,[Wilhelm]But do not despair. There is\none way to save this universe.<f>,[Wilhelm]Mais ne désespère pas. Il y a\nun moyen de sauver l'univers.<f>
+9100:123,child Kevin,"[child Kevin]And that's ""eternal recurrence?""<f>","[Kevin enfant]Par la ""récurrence éternelle"" ?<f>"
+9100:125,Wilhelm,"[Wilhelm]If we are fated to die, then we\nshall stop our history at a certain\npoint and restart it.<f>","[Wilhelm]Si nous sommes destinés à mourir,\nalors nous arrêterons notre\nhistoire à un certain point et\nla recommencerons.<f>"
+9100:127,Wilhelm,[Wilhelm]And we shall repeat that process\neternally.<f>,[Wilhelm]Et nous répéterons ce processus\néternellement.<f>
+9100:129,Wilhelm,[Wilhelm]How do you feel about our\nworld?<f>,[Wilhelm]Que penses-tu de notre monde ?<f>
+9100:131,Wilhelm,[Wilhelm]What do you want to do with\nthis world that drove you into\nthe pit of despair?<f>,[Wilhelm]Que veux-tu faire de ce monde\nqui t'a conduit au désespoir ?<f>
+9100:133,child Kevin,[child Kevin]I hate the world. A universe like this\none is better off gone.<f>,[Kevin enfant]Je déteste le monde. Un univers\ncomme celui-ci mérite de mourir.<f>
+9100:135,child Kevin,[child Kevin]And then I can live in a new universe\nwith Mom.<f>,[Kevin enfant]Comme ça je pourrais vivre dans\nun nouvel univers avec Maman.<f>
+9100:137,Wilhelm,[Wilhelm]That's a good answer. You\nshould accomplish that dream.<f>,[Wilhelm]C'est une bonne réponse.\nTu devrais réaliser ce rêve.<f>
+9100:139,Wilhelm,"[Wilhelm]I'll be happy to aid you, Kevin\nWinnicot.<f>","[Wilhelm]Je serai heureux de t'aider,\nKevin Winnicot.<f>"

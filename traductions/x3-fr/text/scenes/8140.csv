@@ -1,0 +1,18 @@
+id,context,original,text
+8140:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8140:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8140:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8140:113,Juli,[Juli]The pilot's condition looks good.<f>,[Juli]Le pilote va bien ?<f>
+8140:115,Zohar Researcher,[Zohar Researcher]Yes. Nerve impulse values are\nnominal.<f>,[Scientifique]Oui. Ses impulsions nerveuses\nsont bonnes.<f>
+8140:117,Zohar Researcher,[Zohar Researcher]Everything looks fine.<f>,[Scientifique]Tout va bien.<f>
+8140:119,Juli,[Juli]Can you hear me?<f>,[Juli]Tu m'entends ?<f>
+8140:121,Juli,"[Juli]You may hear some noises and see\nsome light, but there's nothing to\nworry about.<f>","[Juli]Il se peut que tu perçoives\ndes sons et des flashs, mais\nil ne faut pas t'inquiéter.<f>"
+8140:123,Juli,[Juli]Just concentrate on the web patterns\nin front of you.<f>,[Juli]Reste concentré sur le motif\nqui est devant toi.<f>
+8140:125,Juli,[Juli]You'll feel much better.<f>,[Juli]Tu te sentiras bien mieux.<f>
+8140:127,Zohar Researcher,[Zohar Researcher]Dr. Mizrahi.<f>,[Scientifique]Dr. Mizrahi.<f>
+8140:129,Zohar Researcher,[Zohar Researcher]Does he understand us?<f>,[Scientifique]Est-ce qu'il nous comprend ?<f>
+8140:131,Juli,[Juli]I don't know.<f>,[Juli]Je ne sais pas.<f>
+8140:133,Juli,[Juli]But I think it's more effective to say\nsomething than nothing at all.<f>,[Juli]Mais je pense qu'il est préférable\nde dire quelque chose.<f>
+8140:135,Zohar Researcher,[Zohar Researcher]Is that like the pre-natal\neducation that was popular\nduring the Lost Jerusalem era?<f>,[Scientifique]C'est comme pour l'éducation\nprénatale qui était populaire dans\nl'ère de la Jérusalem Perdue ?<f>
+8140:137,Zohar Researcher,"[Zohar Researcher]$zoom15,16;Even if he can't understand the\nmeaning, the nuance and the intent\nof the speaker might get across.$zoom16;<f>","[Scientifique]$zoom15,16;Même s'il ne comprend pas, les\nnuances et les intentions de celui\nqui lui parle se transmettent.$zoom16;<f>"
+8140:139,Juli,[Juli]It's just to ease the mind. Our minds.<f>,[Juli]C'est pour apaiser la conscience.\nNotre conscience.<f>

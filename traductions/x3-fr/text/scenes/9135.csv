@@ -1,0 +1,25 @@
+id,context,original,text
+9135:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9135:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9135:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9135:117,Shion,"[Shion]Ahnh, Kevin?!<f>","[Shion]Ahnh, Kevin ?<f>"
+9135:119,Wilhelm,"[Wilhelm]Kevin, are you satisfied now?<f>","[Wilhelm]Kevin, es-tu satisfé maintenant ?<f>"
+9135:121,Kevin,[Kevin]Nhah!<f>,[Kevin]Nhah !<f>
+9135:123,Wilhelm,[Wilhelm]Why act surprised? Everything has\noccurred as expected. Including\nyour act of betrayal.<f>,[Wilhelm]Pourquoi avoir l'air surpris ?\nTout s'est passé comme prévu.\nY compris ton acte de trahison.<f>
+9135:125,Kevin,[Kevin]You knew?<f>,[Kevin]Tu le savais ?<f>
+9135:127,Wilhelm,"[Wilhelm]Of course. What you seek is not\norder for the universe, but only\nfor your own personal desire.<f>","[Wilhelm]Bien sûr. Tu ne cherches pas à\nremettre de l'ordre dans\nl'univers, mais à assouvir tes\ndésirs personnels.<f>"
+9135:129,Wilhelm,[Wilhelm]An eternal world for the two people\nin love.<f>,[Wilhelm]Un monde éternel pour deux\namoureux.<f>
+9135:131,Kevin,[Kevin]That's right. I have no\nattachment to this world.\nBut I cannot lose Shion!<f>,[Kevin]C'est vrai. Ce monde ne compte\npas pour moi. Mais je peux pas\nperdre Shion !<f>
+9135:133,Wilhelm,[Wilhelm]For love? Ridiculous. That has no\nvalue.<f>,[Wilhelm]Par amour ? Ridicule. Ca n'a\naucune valeur.<f>
+9135:137,Shion,[Shion]Aaaaaaaaaaaaaaaah!<f>,[Shion]Aaaaaaaaaaaaaaaah !<f>
+9135:139,Wilhelm,"[Wilhelm]Aren't you happy you'll be able\nto feel her pain, Kevin?<f>","[Wilhelm]N'es-tu pas heureux de pouvoir\nressentir sa douleur, Kevin ?<f>"
+9135:141,Wilhelm,"[Wilhelm]Now, Shion. Have you changed\nyour mind?<f>","[Wilhelm]Alors, Shion. As-tu changé\nd'avis ?<f>"
+9135:143,Shion,[Shion]N-n-no...<f>,[Shion]N... n... non...<f>
+9135:145,Wilhelm,"[Wilhelm]Honestly, stubborn aren't you?<f>","[Wilhelm]Franchement, tu es vraiment\nobstinée !<f>"
+9135:147,Wilhelm,"[Wilhelm]Then, how about this?<f>",[Wilhelm]Alors que dirais-tu de ça ?<f>
+9135:149,Wilhelm,"[Wilhelm]Mary, bring Shion here.<f>","[Wilhelm]Marie, apporte Shion ici.<f>"
+9135:152,Wilhelm,[Wilhelm]What's wrong?<f>,[Wilhelm]Qu'y a-t-il ?<f>
+9135:154,Wilhelm,"[Wilhelm]Shion will continue to suffer\neternally, not permitted to die.<f>","[Wilhelm]Shion va continuer à souffrir\néternellement, sans pouvoir\nmourir.<f>"
+9135:156,Wilhelm,[Wilhelm]You're the only one who can\nrelease her from her pain.<f>,[Wilhelm]Tu es la seule à pouvoir la\nlibérer de sa douleur.<f>
+9135:158,Shion,"[Shion]No, KOS-MOS. Don't do what\nhe says.<f>","[Shion]Non, KOS-MOS. Ne fais pas ce\nqu'il dit.<f>"
+9135:160,Wilhelm,"[Wilhelm]Are you sure, Mary? You don't\nwant to lose Shion, do you?<f>","[Wilhelm]En es-tu sûre, Marie ? Tu ne\nsouhaites pas perdre Shion,\nn'est-ce pas ?<f>"

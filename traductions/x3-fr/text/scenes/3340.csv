@@ -1,0 +1,21 @@
+id,context,original,text
+3340:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3340:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3340:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3340:112,Joachim,[Joachim]<l2>Hurry up and fetch\n<kWinnicot>.<w45>,[Joachim]<l2>Vite ! Va chercher\n<kWinnicot>.<w45>
+3340:114,Joachim,[Joachim]<l3>Kevin Winnicot's room\nis next door.<w15> Now go\nand get him.<w45>,[Joachim]<l2>La salle de Kevin Winnicot\nest à côté.<w15> Vas-y maintenant.<w45>
+3340:115,Garry,[Garry]<l3>Hmm?<w15>\nIs it your first time\nmeeting Mr. Winnicot?<w45>,[Garry]<l2>Hmm ?<w15> Tu vas rencontrer\nM. Winnicot ?<w45>
+3340:116,Macy,"[Macy]<l3>He's a little strange, so it\nmay be difficult to deal with\nhim.<w45>","[Macy]<l2>Il est un peu étrange, alors il\nn'est pas toujours très facile.<w45>"
+3340:117,Joachim,[Joachim]<l3>Looks like everything is in order.\nI hope <ktoday's experiment> goes\nwell.<w45>,[Joachim]<l3>Tout a l'air en ordre. J'espère\nque <kl'expérience d'aujourd'hui>\nse passera bien.<w45>
+3340:118,"extalk.KeyWait, keyword of a <k...> tag",today's experiment,l'expérience d'aujourd'hui
+3340:119,Joachim,"[Joachim]<l2>Oh, it's you.<w15> Where's\nWinnicot?<w45>","[Joachim]<l2>Oh, c'est toi.<w15> Où est\nWinnicot ?<w45>"
+3340:120,Shion,[Shion]<l1>He said he'll be here soon.<w45>,[Shion]<l2>Il a dit qu'il arrivait\ntout de suite.<w45>
+3340:121,Joachim,"[Joachim]<l4>I see. Thanks.<w15> If you would,\nplease deliver that data to the test\nsubject management wing on the\nfifth floor.<w45>",[Joachim]<l3>Je vois. Merci.<w15> Peux-tu transmettre\nces données à l'aile de gestion des\nsujets test au cinquième étage ?<w45>
+3340:122,Joachim,[Joachim]<l2>Deliver that data to the \n<ktest subject management wing>.<w45>,[Joachim]<l2>Merci d'apporter ces données à\n<kl'aile de gestion des sujets test>.<w45>
+3340:123,"extalk.KeyWait, keyword of a <k...> tag",test subject management wing,l'aile de gestion des sujets test
+3340:124,Joachim,[Joachim]<l3>The test subject management\nwing is on the fifth floor.<w15> Don't\nmake a mistake.<w45>,[Joachim]<l3>L'aile de gestion des sujets test\nest au cinquième étage.<w15> Ne te\ntrompe pas.<w45>
+3340:125,Garry,"[Garry]<l2>Hmm.<w15> Well, we got that\nimportant experiment today.<w45>","[Garry]<l2>Hmm.<w15> Aujourd'hui, nous devons gérer\ncette expérience importante.<w45>"
+3340:126,Macy,"[Macy]<l3>True.<w15>\nProfessor Mizrahi\nseems to be <kantsy>, too.<w45>","[Macy]<l3>Oui.<w15>\nLe Professeur Mizrahi me\nparaît <kanxieux>, lui aussi.<w45>"
+3340:127,"extalk.KeyWait, keyword of a <k...> tag",antsy,anxieux
+3340:128,Garry,[Garry]<l3>It must be a really important\nexperiment.<w15> Professor Mizrahi\nis usually mild-mannered.<w45>,[Garry]<l4>Cette expérience doit être vraiment\ntrès importante.<w15> Le Professeur\nMizrahi est plutôt quelqu'un\nd'affable d'habitude.<w45>
+3340:129,Macy,[Macy]<l2>We better make sure we don't\nmake any stupid mistakes.<w45>,[Macy]<l2>Nous devons nous assurer de ne\npas faire d'erreur stupide.<w45>

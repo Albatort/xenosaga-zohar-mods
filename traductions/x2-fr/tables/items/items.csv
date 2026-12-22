@@ -1,0 +1,41 @@
+id,name,description
+1,Medkit P,Régénère 25% du maximum de PV.
+2,Medkit M,Régénère 50% du maximum de PV.
+3,Medkit G,Régénère 75% du maximum de PV.
+4,Medkit DX,Régénère tous les PV.
+5,Pack éther P,Régénère 25% du maximum de PE.
+6,Pack éther M,Régénère 50% du maximum de PE.
+7,Pack éther DX,Régénère tous les PE.
+8,Rénovateur M,Régénère 50% du maximum de PV et de PE.
+9,Rénovateur DX,Régénère tous les PV et les PE.
+10,Rénovateur U,Régénère tous les PV et les PE \n(ceux des adversaires aussi).
+11,Antidote L,Soigne les effets d'état de type L (80%).
+12,Antidote H,Soigne les effets d'état de type H (80%).
+13,Réanimateur P,Ressuscite et régénère 25% du maximum de PV.
+14,Réanimateur DX,Ressuscite et régénère tous les PV.
+15,Turbo Max,Max Jauge Turbo +1 (jusqu'à 5)
+16,Bombe CF,Disable an enemy's defense shield.
+17,Cigüe,Set HP to 1.
+18,-,-
+19,-,-
+20,-,-
+21,Bio-sphère,Régénère tous les PV et les PE (pour tout le groupe).
+22,Amélior. comp. A, + 10 points de compétence.
+23,Amélior. comp. B, + 30 points de compétence.
+24,Amélior. comp. C, + 50 points de compétence.
+25,Amélior. comp. D, + 100 points de compétence.
+26,Amélior. comp. E, + 500 points de compétence.
+27,Amélior. cat. A, + 10 points de catégorie.
+28,Amélior. cat. B, + 50 points de catégorie.
+29,Amélior. cat. C, + 100 points de catégorie.
+30,Nanoréparation A,Régénère 25% du maximum de PV et de PE (uniquement E.S.).
+31,Nanoréparation Z,Régénère 50% du maximum de PV et de PE (uniquement E.S.).
+32,Nanosphère,Régénère ts les PV et les PE de ts les appareils (uniquement E.S.).
+33,Morceaux de métal,Débris d'une machine.
+34,Circuit de récup.,Un circuit grillé.
+35,Coeur d'éther,Un appareil rare qui sert à réparer un Ether brisé.
+36,-,-
+37,Eveil I,Double attaque pour Jr. et MOMO.
+38,Eveil II,Double attaque pour Shion et KOS-MOS.
+39,Eveil III,Double attaque pour Jin et Shion.
+40,Eveil IV,Double attaque pour chaos et MOMO.

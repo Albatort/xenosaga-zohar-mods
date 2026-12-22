@@ -1,0 +1,13 @@
+id,context,original,text
+sc4360:0,talk.msgDtl,Board the E.S.?,E.S. betreten?
+sc4360:1,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc4360:2,talk.msgDtl,Exit the E.S.?,E.S. verlassen?
+sc4360:6,talk.smsg,Product Deliveries Only\nUnauthorized personnel prohibited.\n-Toy's Universe Product Management Division,Nur Produktanlieferungen\nBetreten für nicht autorisiertes Personal verboten\n- Toy's Universe Produktverwaltungsabteilung
+sc4360:7,talk.smsg,The passcode has been changed from the inside. Please re-enter the key and confirm the code.,Der Zugangskode wurde von innen geändert. Bitte den Schlüssel wieder hineinstecken und den Kode bestätigen.
+sc4360:8,talk.msgDtl,"If you use the Toy Store Key, you will be unable to use it anywhere else. Proceed?","Wenn du den Spielwarenlagerschlüssel jetzt benutzt, kannst du ihn nirgendwo sonst mehr verwenden. Fortfahren?"
+sc4360:9,talk.smsg,Please enter the pass code.,Bitte den Zugangskode eingeben.
+sc4360:10,talk.smsg,Pass code confirmed. Releasing the lock on the product delivery entrance.,Zugangskode bestätigt. Öffne das Schloss des Produktanlieferungseingangs.
+sc4360:11,talk.smsg,Invalid pass code. Please enter the correct code.,Ungültiger Zugangskode. Bitte den korrekten Kode eingeben.
+sc4360:12,talk.smsg,Canceling use of the Toy Store Key.,Benutzung des Spielwarenlagerschlüssels abbrechen.
+sc4360:13,talk.smsg,The Toy Store Key is unusable.,Der Spielwarenlagerschlüssel ist nicht zu gebrauchen.
+sc4360:14,talk.smsg,The pass code has already been changed. The lock release command was rejected.,Der Zugangskode wurde bereits geändert. Der Befehl zum Öffnen des Schlosses wurde verweigert.

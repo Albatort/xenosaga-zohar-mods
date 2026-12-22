@@ -1,0 +1,41 @@
+id,name,description
+1,Medikit S,Wiederherstellung von 25 % der MAX. HP.
+2,Medikit M,Wiederherstellung von 50 % der MAX. HP.
+3,Medikit L,Wiederherstellung von 75 % der MAX. HP.
+4,Medikit DX,Wiederherstellung aller HP.
+5,Ätherpack S,Wiederherstellung von 25 % der MAX. ÄP.
+6,Ätherpack M,Wiederherstellung von 50 % der MAX. ÄP.
+7,Ätherpack DX,Wiederherstellung aller ÄP.
+8,Verjünger M,Wiederherstellung von 50 % der MAX. HP und ÄP.
+9,Verjünger DX,Wiederherstellung aller HP und ÄP.
+10,Verjünger E,Wiederherstellung aller HP und ÄP für alle \nVerbündeten.
+11,Gegengift L,Heilen von Statuseffekten des Typs L (80 %).
+12,Gegengift H,Heilen von Statuseffekten des Typs H (80 %).
+13,Wiederbeleben S,Wiederbeleben und Wiederherstellung von 25 % \nder MAX. HP.
+14,Wiederbeleben DX,Wiederbeleben und Wiederherstellung aller HP.
+15,Turbo Max,Turboanzeige MAX. +1 (bis zu 5).
+16,CF-Bombe,Abwehrschild eines Gegners deaktivieren.
+17,Schierling,Setze GP auf 1.
+18,-,-
+19,-,-
+20,-,-
+21,Biosphäre,Wiederherstellung aller HP und ÄP (ganze Gruppe).
+22,Fähigkeitsaufwer. A,Fähigkeitspunkte +10.
+23,Fähigkeitsaufwer. B,Fähigkeitspunkte +30.
+24,Fähigkeitsaufwer. C,Fähigkeitspunkte +40.
+25,Fähigkeitsaufwer. D,Fähigkeitspunkte +100.
+26,Fähigkeitsaufwer. E,Fähigkeitspunkte +500.
+27,Klassenaufwertung A,Klassenpunkte +10.
+28,Klassenaufwertung B,Klassenpunkte +50.
+29,Klassenaufwertung C,Klassenpunkte +100.
+30,Nanoreparatur A,Wiederherstellung von 25 % der MAX. HP und ÄP (nur E.S.).
+31,Nanoreparatur Z,Wiederherstellung von 50 % der MAX. HP und ÄP (nur E.S.).
+32,Nanosphäre,Wiederherstellung aller HP und ÄP aller Schiffe (nur E.S.)
+33,Eisenabfall,Überreste einer Maschine.
+34,Defekter Schaltkreis,Ein zerstörter Schaltkreis.
+35,Ätherkern,"Ein seltenes Teil, mit dem man defekten Äther reparieren kann."
+36,-,-
+37,Erwachen I,Doppelter Angriff für Jr. und MOMO.
+38,Erwachen II,Doppelter Angriff für Shion und KOS-MOS.
+39,Erwachen III,Doppelter Angriff für Jin und Shion.
+40,Erwachen IV,Doppelter Angriff für Chaos und MOMO.

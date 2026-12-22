@@ -1,0 +1,17 @@
+id,context,original,text
+3310:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3310:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3310:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3310:112,Ines,[Ines]<l4>The Realians are out of control\nand crawling all over the place!<w15>\nI hope we can <kslow> them down\nsomehow.<w45>,[Ines]<l4>Les Realians sont hors de contrôle\net il y en a partout !<w15> J'espère\nque nous pourrons les <kralentir>\nd'une manière ou d'une autre.<w45>
+3310:113,"extalk.KeyWait, keyword of a <k...> tag",slow,ralentir
+3310:114,Ines,[Ines]<l3>I think the container on one of the\nshelves we turned into a barricade\nhad the drug Coolidge made.<w45>,[Ines]<l4>Je crois que le conteneur sur\nl'une des étagères que nous avons\ntransformée en barricade fabriquait\ndu Coolidge.<w45>
+3310:115,Ines,[Ines]<l3>If we can affect those\nRealians with the effect\nof that drug...<w45>,[Ines]<l3>Si nous pouvons affecter\nces Realians avec l'effet\nde cette drogue...<w45>
+3310:116,Loria,"[Loria]<l3>Oh, it's you!<w15> I know it's\nnot the time for this, but do you\nhave a <kfederal report>?<w45>","[Loria]<l4>Oh, c'est vous !<w15> Je sais bien que\nce n'est pas le moment de vous\ndemander ça, mais avez-vous\nun <krapport fédéral>?<w45>"
+3310:117,"extalk.KeyWait, keyword of a <k...> tag",federal report,rapport fédéral
+3310:118,Loria,[Loria]<l3>Wow! You found all of them!<w15>\nI've copied the data.<w15> I'll give\nyou this in thanks.<w45>,[Loria]<l3>Waouh ! Vous les avez tous trouvés !<w15>\nJ'ai copié les données.<w15> Prenez-ça\nen guise de remerciement.<w45>
+3310:119,Loria,"[Loria]<l4>I've heard that the Federation soldiers\nthat came down in the descent operation\nhave hidden it in the city!<w15> If you\nsearch thoroughly, you might find it.<w45>","[Loria]<l4>Les soldats de la Fédération qui ont\ndébarqué pour l'opération d'invasion\nen ont caché en ville !<w15> Si vous\ncherchez bien, vous pouvez en trouver.<w45>"
+3310:120,Loria,"[Loria]<l2>If you let me copy the data, I'll give\nyou something in return!<w45>","[Loria]<l2>Si vous me laissez copier les données,\nje vous donnerai quelque chose en retour !<w45>"
+3310:121,Loria,[Loria]<l3>I've finally deciphered the truth\nof the federal report.<w15> We should\n<kget away> from here quickly.<w45>,[Loria]<l3>J'ai enfin déchiffré la vérité du\nrapport fédéral.<w15> Nous devrions\n<kpartir>d'ici rapidement.<w45>
+3310:122,"extalk.KeyWait, keyword of a <k...> tag",get away,partir
+3310:123,Loria,"[Loria]<l4>You shouldn't hang around\nhere, either.<w15> It's just a matter\nof time before berserk Realians\ncome pouring in!<w45>",[Loria]<l4>Vous ne devriez pas rester ici.<w15>\nCe n'est qu'une question de temps\navant que les Realians fous\narrivent !<w45>
+3310:124,Loria,[Loria]<l4>I've heard there's a passenger-freighter\nsomewhere where you can check the\ndetails of the federal report.<w15> I wonder\nwhat ship it is?<w45>,[Loria]<l4>Il paraît qu'il y a un vaisseau où vous\npourriez vérifier les détails du rapport\nfédéral.<w15> Je me demande bien de quel\nvaisseau il s'agit ?<w45>

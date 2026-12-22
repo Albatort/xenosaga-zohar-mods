@@ -1,0 +1,7 @@
+id,context,original,text
+ST0359:72,ST0359.<init>,There is a key to the crew man's quarters. Would you like to take it?,Il y a la clé de sa cabine dans sa veste. Voulez-vous la prendre ?
+ST0359:70,ST0359.<init>,The door is locked.,La porte est verrouillée.
+ST0359:71,ST0359.<init>,The door is now unlocked.,La porte est maintenant déverrouillée.
+ST0359:74,ST0359.KickEvent,"Yes
+No","Oui
+Non"

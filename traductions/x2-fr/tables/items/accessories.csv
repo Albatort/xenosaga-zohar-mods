@@ -1,0 +1,41 @@
+id,name,description
+1,Armure auxiliaire A,Arm +30\nAugmente la défense physique.
+2,Armure auxiliaire B,Arm +40\nAugmente la défense physique.
+3,-,-
+4,-,-
+5,-,-
+6,Circuit EF A,Def E +20\nAugmente la défense éthérée.
+7,Circuit EF B,Def E +30\nAugmente la défense éthérée.
+8,-,-
+9,-,-
+10,-,-
+11,Armure anti-feu,Réduction dégâts du feu 25%.
+12,Armure anti-glace,Réduction dégâts de la glace 25%.
+13,Armure anti-foudre,Réduction dégâts de la foudre 25%.
+14,Armure anti-rayon,Réduction dégâts B 25%.
+15,Réglage des circuits,Agilité +1.
+16,Surplus d'énergie,Augmente l'énergie de 25% avec la commande STOCK.
+17,Neutr. de charge,Annule tous les effets d'état avec la commande STOCK.
+18,Récup. d'énergie,Régénère 5% des PV maximum avec la commande STOCK.
+19,Bouclier d'énergie,Réduction des dégâts de +20% avec la commande STOCK.
+20,Garde Lenteur,Résistance Lenteur +25%.
+21,Garde Poison,Résistance au poison +25%.
+22,Garde Aveuglement,Résistance Aveuglement +25%.
+23,Garde Masse,Résistance Masse+25%.
+24,Garde Faiblesse,Résistance Faiblesse +25%.
+25,Garde étourdiss.,Résistance à l'Etourdissement +25%.
+26,Garde Ether PD,Résistance Ether PD +25%.
+27,Garde Ether DD,Résistance Ether DD +25%.
+28,Garde Immob.,Résistance Immobilisation +25%.
+29,Garde Confusion,Résistance Confusion +25%.
+30,Garde turbo,Résistance Verrouillage turbo +25%.
+31,Garde Poison PE,Résistance Poison PE +25%.
+32,Garde énergie,Résistance Perte d'énergie +25%.
+33,Surcharge,Résistance à tous les effets d'état +25%.
+34,Double EE,Durée des effets d'état x2.
+35,Charge rapide,Charge de l'EC à 100% au début d'un combat.
+36,EMAX300,Charge maximale à 300%.
+37,Autorégénération,"Si neutralisé, régénération de 50% des PV (une seule fois). "
+38,-,-
+39,-,-
+40,-,-

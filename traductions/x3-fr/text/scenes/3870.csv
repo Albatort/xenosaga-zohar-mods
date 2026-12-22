@@ -1,0 +1,19 @@
+id,context,original,text
+3870:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3870:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3870:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3870:123,Door Lock,[Door Lock]Disengage central management of door locks?<f>,[Verrou]Désactiver le verrouillage central des portes ?<f>
+3870:124,Door Lock,[Door Lock]Central management of the door locks\nis disengaged.,[Verrou]Le verrouillage central des portes est\ndésactivé.
+3870:125,"talk.Msg, talk window",The door locks are currently under central\nmanagement. Please release the central lock.,Les verrous sont centralisés. Veuillez débloquer\nle verrou central.
+3870:126,"talk.Msg, talk window",Press the switch?<f>,Appuyer sur le bouton ?<f>
+3870:127,Door Lock,[Door Lock]Please disengage the lock with the console on\nthe right.,[Verrou]Veuillez désactiver le verrou à l'aide du\nboitier sur votre droite.
+3870:128,Emergency Barrier,[Emergency Barrier]Disengage the lock?<f>,[Barrière d'Urgence]Désactiver le verrou ?<f>
+3870:129,Door Lock,[Door Lock]The emergency barriers are currently open.,[Verrou]Les barrières d'urgence sont ouvertes.
+3870:130,Emergency Barrier,[Emergency Barrier]Please press the switch on the other\nside of the door to disengage the lock.,[Barrière d'Urgence]Veuillez appuyer sur le bouton de l'autre côté\nde la porte pour désactiver le verrou.
+3870:131,Shion,[Shion]That switch manages all the rooms in the\nThird Residential Area.,[Shion]Ce bouton gère toutes les chambres\ndu Troisième Quartier Résidentiel.
+3870:132,KOS-MOS,[KOS-MOS]That switch seems to manage all of the\nlocks of the rooms in this area.,[KOS-MOS]Cet interrupteur semble gérer tous les verrous\nde cette zone.
+3870:133,Ziggy,[Ziggy]It seems that switch manages all the locks\non the rooms in this area.,[Ziggy]Il semblerait que cet interrupteur gère tous\nles verrous de cette zone.
+3870:134,MOMO,[MOMO]That switch is controlling all the locks\non the rooms.,[MOMO]Ce bouton contrôle tous les verrous.
+3870:135,chaos,[chaos]That switch must be controlling all\nthe locks on the rooms.,[chaos]Cet interrupteur doit contrôler tous les\nverrous.
+3870:136,Jr.,[Jr.]The rooms in the Third Residential Area\nare all managed by that switch.,[Jr.]Les chambres du Troisième Quartier Résidentiel\nsont toutes gérées par ce bouton.
+3870:137,Jin,"[Jin]So, that is the switch that manages all\nthe locks on the rooms in this area.",[Jin]Voici le bouton qui gère les verrous de toutes\nles salles du secteur.

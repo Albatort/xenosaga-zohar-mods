@@ -1,0 +1,97 @@
+id,context,original,text
+ST1800$Mapunits:24,ST1800$Mapunits.Evt,Dock,Quai
+ST1800:205,ST1800.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1800:151,ST1800.<init>,Cancelled destination input.,Annulation de la destination.
+ST1800:244,ST1800.<init>,"We apologize, but the launch to the Foundation is currently closed.","Veuillez nous excuser, mais les vols vers la Fondation sont actuellement clos."
+ST1800:246,ST1800.<init>,We look forward to serving you again in the future.,Nous espérons vous revoir bientôt.
+ST1800:231,ST1800.<init>,The Foundation is a fun place with lots of shops and restaurants.,La Fondation est un endroit amusant avec plein de magasins et de restaurants.
+ST1800:179,ST1800.<init>,I hope you enjoy your stay.,J'espère que vous apprécierez.
+ST1800:147,ST1800.<init>,A ship this size must be an ordeal to move.,Un vaisseau de cette taille doit être un calvaire à piloter.
+ST1800:175,ST1800.<init>,Hmm? A little girl? Haven't seen one in this area.,Hum ? Une petite fille ? Je n'en ai pas vu ici.
+ST1800:154,ST1800.<init>,"Come to think of it, I think someone said he saw a girl he'd never seen before in the Park.","Maintenant que j'y pense, quelqu'un a dit avoir aperçu une fille qu'il n'avait jamais vu au parc."
+ST1800:256,ST1800.<init>,You know what this ship's like. A little girl is pretty rare.,Vous savez ce que représente ce vaisseau. Et une petite est assez rare.
+ST1800:251,ST1800.<init>,"When you're on a ship as big as this, it's easy to lose track of where you are! When you're not sure where you are, you should use these Information Boards!! ","Lorsque vous êtes sur un vaisseau de cette taille, il est facile de se perdre ! Si vous n'êtes pas sûr de l'endroit où vous vous trouvez, utilisez les panneaux d'information !! "
+ST1800:187,ST1800.<init>,"If you look at them, you'll know where you are right away! There's a board set up at every station in the Durandal. They're really handy!",Vous saurez tout de suite où vous êtes ! Il y a un panneau installé à chaque station sur le Durandal. Ils sont bien pratiques !
+ST1800:200,ST1800.<init>,"Oh!!
+","Oh !!
+"
+ST1800:247,ST1800.<init>,Well if it isn't Little Master!,Mais c'est le Petit Maître !
+ST1800:176,ST1800.<init>,How do you stay so young like that? I wish you'd share your secret with me.,Comment faites-vous pour rester si jeune ? J'aimerais que vous me donniez votre secret.
+ST1800:155,ST1800.<init>,Did you know?,Vous le saviez ?
+ST1800:230,ST1800.<init>,The Durandal also acts as the Foundation's administrative government.,Le Durandal œuvre aussi en tant que gouvernement administratif de la Fondation.
+ST1800:255,ST1800.<init>,You don't understand what I'm saying?,Vous ne comprenez pas ?
+ST1800:248,ST1800.<init>,"Well, you'll see right away what I mean when this ship arrives in port at the Foundation.",Vous verrez tout de suite ce que j'entend par là quand ce vaisseau arrivera à la Fondation.
+ST1800:193,ST1800.<init>,Little Master?! There is a work corridor past this point.,Petit Maître ?! Ce couloir est en travaux à partir d'ici.
+ST1800:189,ST1800.<init>,"It's dangerous, so please leave the work up to us.","C'est dangereux, veuillez nous laisser travailler s'il vous plaît."
+ST1800:202,ST1800.<init>,"Oh, hey! It's a work corridor past this point. It's dangerous, so you can't go any further!","Oh, hé ! Ce passage est en travaux à partir d'ici. C'est dangereux, alors vous ne pouvez pas aller plus loin !"
+ST1800:198,ST1800.<init>,"O-oh, Little Master! I can't do it. Not anymore!","O-oh, Petit Maître ! Je ne peux pas le faire. Plus maintenant !"
+ST1800:196,ST1800.<init>,"No matter how hard I try, I just can't hit on girls...","J'ai beau essayer encore et encore, je ne suis pas bon pour draguer des filles..."
+ST1800:238,ST1800.<init>,"Uh, um, would you like to go out for some coffee?","Euh, hum, aimerais-tu prendre un café ?"
+ST1800:174,ST1800.<init>,"Hmm, that's not right.","Hum, ça ne va pas."
+ST1800:172,ST1800.<init>,"Hey, baby, how's about you and me go for some tea?","Hé, bébé, ça te dirait qu'on aille se boire un thé ?"
+ST1800:229,ST1800.<init>,That's sort of weird.,Ca fait plutôt bizarre.
+ST1800:173,ST1800.<init>,"Hmm, it just doesn't sound right! I'm not smooth like Little Master.","Hum, ça ne va toujours pas ! Je ne suis pas aussi subtile que Petit Maître."
+ST1800:201,ST1800.<init>,"Oh, Little Master, I don't think he has what it takes. Spending any more time teaching him is just a waste.","Oh, Petit Maître, je ne pense pas qu'il ait ce qu'il faut. Essayer de lui enseigner les techniques de drague est une perte de temps."
+ST1800:192,ST1800.<init>,"Little Master, what's the point of teaching Realians how to hit on girls?","Petit Maître, quel est l'intérêt d'apprendre à draguer les filles à des Realians ?"
+ST1800:203,ST1800.<init>,"Oh, it's not like he's broken or anything.","Oh, ce n'est pas comme s'il avait le cœur brisé."
+ST1800:169,ST1800.<init>,"He seems to be taking lessons from Little Master on how to hit on girls, and he's practicing.","Il prend des leçons de drague avec Petit Maître, et il s'entraine, c'est tout."
+ST1800:236,ST1800.<init>,This shuttle is exclusively for direct flights to the Kukai Foundation.,Cette navette est réservée exclusivement aux vols directs vers la Fondation Kukai.
+ST1800:252,ST1800.<init>,Would you like to go to the Foundation?,Voulez-vous aller à la Fondation ?
+ST1800:240,ST1800.<init>,Understood. We wish you a pleasant stay...,Compris. Nous vous souhaitons un agréable séjour...
+ST1800:239,ST1800.<init>,Understood. We look forward to serving you again soon.,Entendu. Nous espérons vous revoir bientôt.
+ST1800:235,ST1800.<init>,This ship is currently traveling through Miltian space.,Ce vaisseau voyage actuellement dans l'espace Miltian.
+ST1800:206,ST1800.<init>,Please wait a few moments to use the launch to the Foundation.,Veuillez patienter avant de pouvoir l'utiliser pour aller vers la Fondation.
+ST1800:210,Jr.,"Shion, why do you look so down? Let's hurry and go to the beach! I'll show you around!","Shion, pourquoi tu fais la tête ? Dépêchons-nous d'aller à la plage ! Je vais vous faire visiter !"
+ST1800:146,Allen,"A lot of things have happened since the Woglinde, so I can understand your brooding.","Beaucoup de choses se sont passées depuis le Woglinde, alors je peux comprendre que vous broyez du noir."
+ST1800:150,Allen,But let's listen to Jr. here and forget our worries for a while.,Mais écoutez Jr. et oubliez vos soucies pour le moment.
+ST1800:177,Ziggy,"I appreciate your invitation, but I need to report our current situation to the committee.","J'apprécie ton invitation, mais je dois faire mon rapport au Comité."
+ST1800:190,Ziggy,It's not a chance you get often. Go on and enjoy yourselves.,Ce n'est pas tous les jours qu'on a cette chance. Vas-y et amuse-toi bien.
+ST1800:161,chaos,Gaignun's private beach...,La plage privée de Gaignun...
+ST1800:188,chaos,"It was still under construction last time I was here, so it'll be the first time I actually get to see it.",Elle était encore en construction la dernière fois que je suis venu. Ce sera donc la première fois que je vais la voir.
+ST1800:162,MOMO,Gaignun's private beach?,La plage privée de Gaignun ?
+ST1800:178,MOMO,I can't wait to see what it's like!!,Je suis impatiente de la voir !!
+ST1800:209,KOS-MOS,"Shion, I will return to the service module on the Elsa for my regular data update.","Shion, je vais retourner au module de maintenance sur l'Elsa pour ma mise à jour."
+ST1800:182,KOS-MOS,I will return to the service module on the Elsa for my regular data update.,Je retourne au module de service de l'Elsa pour ma mise à jour régulière.
+ST1800:171,Matthews,Hey! You look awfully bored!,Hé ! Tu as l'air affreusement ennuyé !
+ST1800:241,Matthews,Want me to take you to the Dock Colony or something?!,Tu veux que je t'emmène sur la Colonie ?
+ST1800:148,Matthews,All right!!,Ca marche !!
+ST1800:191,Matthews,Let's make a quick run to the Dock Colony!,Allons vite fait sur la Colonie !
+ST1800:184,Matthews,"I'm gonna charge you for it, though!",Mais il faudra payer le voyage !
+ST1800:180,Matthews,I see...it might be a good idea to just wander around for a while.,Je vois... Ca pourrait être une bonne idée de te promener un moment.
+ST1800:195,Shion,Maybe I'll try staying at the Foundation's hotel after all.,"Et si j'essayais l'hôtel de la Fondation, finalement ?"
+ST1800:232,Ziggy,The Foundation's hotel? Shall we head out there and see it?,L'hôtel de la Fondation ? Si on allait y jeter un œil ?
+ST1800:233,chaos,"The Foundation's hotel? Since I'm here and all, maybe I should stay at the hotel?","L'hôtel de la Fondation ? Tant que je suis là, je devrais peut-être y dormir ?"
+ST1800:245,MOMO,"We are here at the Foundation, and I'd like to go to the hotel since we're here already.","Puisque nous sommes à la Fondation, j'aimerais bien aller à l'hôtel."
+ST1800:157,Jr.,"Durandal's bedrooms, huh? They're not bad. But since it's been a while since I've stayed there, wanna go to the Foundation's hotel?","Les chambres du Durandal, hein ? Elles ne sont pas mal. Mais ça fait un moment que je n'y suis pas allé : si on essayait l'hôtel de la Fondation ?"
+ST1800:135,ST1800.<init>,"'Dock Area Station
+","'Station du Quai
+"
+ST1800:149,ST1800.<init>,Boarding area for direct flights to the Foundation',Zone d'embarquement pour les vols directs vers la Fondation'
+ST1800:194,ST1800.<init>,Looking at this information board doesn't tell me much.,Regarder ce panneau d'information ne m'aide pas tellement.
+ST1800:208,ST1800.<init>,Residential area? Is that some kind of code?,La zone Résidentielle ? C'est une sorte de code ?
+ST1800:249,ST1800.<init>,What did you think of the Durandal transforming into a giant skyscraper?,Que pensez-vous de la transformation du Durandal en gratte-ciel géant ?
+ST1800:242,ST1800.<init>,Wasn't it a spectacular sight?,N'offre-t-il pas une vue spectaculaire ?
+ST1800:257,ST1800.<init>,You'll never see scenery like this anywhere else.,Vous ne verrez jamais rien de mieux ailleurs.
+ST1800:199,ST1800.<init>,Oh! Little Master.,Oh ! Petit Maître.
+ST1800:234,ST1800.<init>,"The sight of this ship entering port never ceases to amaze me, no matter how many times I've seen it!","Voir ce vaisseau s'amarrer ne cessera jamais de m'impressionner, peu importe le nombre de fois que je vois ça !"
+ST1800:237,ST1800.<init>,"Uh, um, do you think I will be able to hit on girls too?","Euh, hum, croyez-vous que je sois capable de draguer des filles ?"
+ST1800:186,ST1800.<init>,"I've been practicing a lot, but I haven't improved at all.","Je me suis beaucoup entraîné, mais je ne me suis pas du tout amélioré."
+ST1800:156,ST1800.<init>,Do you suppose it's impossible for Realians to hit on girls?,"Croyez-vous qu'il est impossible, pour les Realians, de draguer les filles ?"
+ST1800:250,ST1800.<init>,What? Allen?,Quoi ? Allen ?
+ST1800:153,ST1800.<init>,"Come to think of it, I saw someone from Vector walking unsteadily onto a shuttle.","Maintenant que j'y pense, j'ai vu quelqu'un de chez Vector monter dans une navette en titubant."
+ST1800:168,ST1800.<init>,"He looked like he was ready to die,","Il avait l'air prêt à mourir,"
+ST1800:260,ST1800.<init>,so I think you'd better go after him quickly.,alors vous devriez le rejoindre rapidement.
+ST1800:207,ST1800.KickEvent,"Residential Area
+Bridge
+Hangar
+Park
+Isolation Area
+Cancel","Zone Résidentielle
+Pont
+Hangar
+Parc
+Zone de Confinement
+Annuler"
+ST1800:253,ST1800.KickEvent,"Yes
+No","Oui
+Non"

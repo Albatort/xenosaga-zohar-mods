@@ -1,0 +1,49 @@
+id,context,original,text
+ST0600$NPC_NORMAL:8,ST0600$NPC_NORMAL.ANNAI,"Yeah, I'm a little sleepy
+No, I have to show them around properly","Ouais, je suis un peu fatiguée
+Non, je dois leur faire visiter"
+ST0600:93,Shion,"Allen?! Hey, what are you doing?","Allen ?! Hé, qu'est-ce que tu fais ici ?"
+ST0600:116,Shion,This is the women's quarters you know.,On est dans le quartier des femmes là tu sais.
+ST0600:118,Allen,"Uh, umm...C-C-Chief...","Euh, hum... C-C-Chef..."
+ST0600:78,Allen,"(Go, Allen!)","(Allez, Allen !)"
+ST0600:83,Allen,(You're alone with the Chief now. You can tell her how you feel without any interruptions!),(Tu es seul avec le Chef maintenant. Tu peux lui dire ce que tu ressens pour elle sans être interrompu !)
+ST0600:77,Allen,"(Go, Allen! Go!!)","(Allez, Allen ! Vas-y !!)"
+ST0600:106,Shion,"Oh, you just went to the wrong room, right? Allen, you're so scatterbrained.","Oh, tu t'es trompé de chambre, non ? Allen, tu es si écervelé."
+ST0600:82,Allen,"(No, that isn't it.)","(Non, ce n'est pas ça.)"
+ST0600:80,Allen,"(I was waiting for you, Chief!)","(Je vous attendais, Chef !)"
+ST0600:103,Shion,It's a good thing you're in my room. Just imagine if it was some other woman's room. You wouldn't get off so easily.,Tu es plutôt chanceux d'être tombé dans ma chambre. Imagine que tu sois allé dans la chambre d'une autre femme. Tu ne t'en serais pas sorti aussi facilement.
+ST0600:79,Allen,(I don't care about any other women...as long as I can be with you.),(Je me fiche des autres femmes... tant que je peux être auprès de vous.)
+ST0600:81,Allen,(If only I could express my feelings!),(Si seulement j'arrivais à exprimer mes sentiments !)
+ST0600:94,Allen,C-Chief!,C-Chef !
+ST0600:92,Shion,"Allen, technically you are a man, so you need to be more careful.","Allen, techniquement tu es un homme, alors tu te dois de faire plus attention."
+ST0600:119,Allen,"Uh, w-what? Uh, um, what do you mean, technically...?","Euh, q-quoi ? Euh, hum, que voulez-vous dire par techniquement... ?"
+ST0600:121,Shion,What? You're not a man?,Quoi ? Tu n'es pas un homme ?
+ST0600:104,Allen,"No, technically...I am.","Non, techniquement... Je le suis."
+ST0600:124,Allen,Yes.,Oui.
+ST0600:120,Allen,Uh...,Euh...
+ST0600:95,Shion,"Come on, you should hurry up and go. People will make a fuss if they find out you were here.","Allez, tu devrais te dépêcher de partir. Les autres vont en faire tout un foin s'ils voient que tu étais ici."
+ST0600:117,Allen,"Uh, um, Chief...the thing is, I...","Euh, hum, Chef... le truc c'est que, je..."
+ST0600:99,Shion,"I'm really sorry, but I'm busy right now. Do you think we can talk later?","Je suis vraiment désolé, mais je suis occupée là. On pourra en reparler plus tard ?"
+ST0600:105,Allen,"Oh, okay...","Oh, ok..."
+ST0600:115,Shion,This is Cabin 2.,La Cabine 2.
+ST0600:114,Shion,They actually let me use this huge cabin by myself!,Ils laissent cette grande cabine rien que pour moi !
+ST0600:126,MOMO,"You get to use it all by yourself, Shion?","Tu l'as pour toi toute seule, Shion ?"
+ST0600:125,Shion,Yes. I think the Captain was trying to be thoughtful because I'm a woman.,Oui. Je pense que le Capitaine voulait faire preuve d'attention car je suis une femme.
+ST0600:112,MOMO,The Captain did that? But why? It's more fun to be with everyone.,Pourquoi le Capitaine a fait ça ? C'est plus marrant d'être avec tout le monde.
+ST0600:98,Shion,"Heh heh, that's true. To be honest, I was a little lonely. But starting today, you'll be with me, so I won't be so lonesome anymore. I hope we'll make good roommates, MOMO.","Hé, hé, c'est vrai. Pour être honnête, je me sentais un peu seule. Mais à partir de maintenant, tu seras avec moi. J'espère que nous serons de bonnes colocataires, MOMO."
+ST0600:123,MOMO,"Yes, I hope we will be good roommates too!","Oui, je l'espère moi aussi !"
+ST0600:101,Shion,I'm tired. Maybe we should call it a day?,Je suis fatiguée. Devons-nous arrêter pour aujourd'hui ?
+ST0600:97,Shion,Good night.,Bonne nuit.
+ST0600:108,Shion,Staying up late is bad for my skin too!,Mais se coucher tard est mauvais pour ma peau !
+ST0600:102,ST0600.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"
+ST0600:113,ST0600.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST0600:76,ST0600.<init>,"'Ship Map
+","'Plan du Vaisseau
+"
+ST0600:96,ST0600.<init>,Current Location: Cabin 2',Position Actuelle : Cabine 2'
+ST0600:122,ST0600.KickEvent,"Yeah, I'm a little sleepy
+No, I have to show them around properly","Ouais, je suis fatiguée.
+Non, je dois leur faire visiter avant"
+ST0600:107,ST0600.KickEvent,"Read email
+Don't read email","Lire l'email
+Ne pas lire l'email"

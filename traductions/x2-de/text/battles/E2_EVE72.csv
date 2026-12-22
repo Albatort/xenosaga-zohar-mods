@@ -1,0 +1,20 @@
+id,context,original,text
+E2_EVE72:0,bat.msgPut,$zoom15;$colc0c0c0;Counter Boost system malfunctioning.,$zoom15;$colc0c0c0;Gegenturbosystem hat eine Fehlfunktion.
+E2_EVE72:1,bat.msgPut,$zoom15;$colc0c0c0;Counter Boost system malfunction!,$zoom15;$colc0c0c0;Gegenturbosystem-Fehlfunktion.
+E2_EVE72:2,bat.msgPut,$zoom15;$colc0c0c0;Inversion is leaking fluids!\n$col7AF9FB;Counter Boost system damaged.$colc0c0c0;,$zoom15;$colc0c0c0;Inversion verliert Flüssigkeit!\n$col7AF9FB;Gegenturbosystem ist beschädigt.$colc0c0c0;
+E2_EVE72:3,bat.msgPut,$zoom15;$colc0c0c0;Counter Boost system damaged!$colc0c0c0;,$zoom15;$colc0c0c0;Gegenturbosystem ist beschädigt!$colc0c0c0;
+E2_EVE72:4,bat.msgPut,$zoom15;$colc0c0c0;Counter Boost system$col7AF9FB; begins auto-repair!$colc0c0c0;,$zoom15;$colc0c0c0;Gegenturbosystem$col7AF9FB; beginnt mit Autoreparatur!$colc0c0c0;
+E2_EVE72:5,bat.msgPut,$zoom15;$colc0c0c0;Analyzing enemy combat powers.$colc0c0c0;,$zoom15;$colc0c0c0;Analyse der feindlichen Kampfkraft.$colc0c0c0;
+E2_EVE72:6,bat.msgPut,$zoom15;$colc0c0c0;Analysis complete.\n$col7AF9FB;Setting E-C Counter Boost launch plug-in.$colc0c0c0;,$zoom15;$colc0c0c0;Analyse abgeschlossen.\n$col7AF9FB;Einstellen von EL-Gegenturbostarterweiterung.$colc0c0c0;
+E2_EVE72:7,bat.msgPut,$zoom15;$colc0c0c0;Analysis complete.\n$col7AF9FB;Setting B-C Counter Boost launch plug-in.$colc0c0c0;,$zoom15;$colc0c0c0;Analyse abgeschlossen.\n$col7AF9FB;Einstellen von B/C-Gegenturbostarterweiterung.$colc0c0c0;
+E2_EVE72:8,bat.msgPut,$zoom15;$colc0c0c0;Analysis complete.\n$col7AF9FB;Setting H-P Counter Boost launch plug-in.$colc0c0c0;,$zoom15;$colc0c0c0;Analyse abgeschlossen.\n$col7AF9FB;Einstellen von HP-Gegenturbostarterweiterung.$colc0c0c0;
+E2_EVE72:9,bat.msgPut,$zoom15;$col7AF9FB;Analyzing enemy Ether skills.$colc0c0c0;,$zoom15;$col7AF9FB;Analyse der Ätherfähigkeiten des Feindes.$colc0c0c0;
+E2_EVE72:10,bat.namePut,$zoom13;Spiral Ray (Beam),$zoom13;Spiralstrahl (Strahl)
+E2_EVE72:11,bat.namePut,$zoom13;High-Altitude Guided Laser (Beam),$zoom13;Höhenlenklaser (Strahl)
+E2_EVE72:12,bat.namePut,$zoom13;AEE (Beam/Ice/L Ether PD),$zoom13;AEE (Strahl/Eis/L Äther PR)
+E2_EVE72:13,bat.namePut,$zoom13;High Shout (Beam/Thunder/L Charge Down),$zoom13;Hochschuss (Strahl/Donner/L Ladung runter)
+E2_EVE72:14,bat.namePut,$zoom13;AEE (Beam/Ice/L Ether DD),$zoom13;AEE (Strahl/Eis/L Äther VR)
+E2_EVE72:15,bat.namePut,$zoom13;Quick,$zoom13;Schnell
+E2_EVE72:16,bat.namePut,$zoom13;Ether Jamming (H Lost),$zoom13;Atherstörung (H verloren)
+E2_EVE72:17,bat.namePut,$zoom13;Ether Spear,$zoom13;Ätherspeer
+E2_EVE72:18,bat.namePut,$zoom13;Refresh H,$zoom13;H auffrischen

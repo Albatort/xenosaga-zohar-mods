@@ -1,0 +1,108 @@
+id,name,description
+1,Dekoder 01,Dekoder zum Freischalten von Segmentadresse Nr. 1.
+2,Dekoder 02,Dekoder zum Freischalten von Segmentadresse Nr. 2.
+3,Dekoder 03,Dekoder zum Freischalten von Segmentadresse Nr. 3.
+4,Dekoder 04,Dekoder zum Freischalten von Segmentadresse Nr. 4.
+5,Dekoder 05,Dekoder zum Freischalten von Segmentadresse Nr. 5.
+6,Dekoder 06,Dekoder zum Freischalten von Segmentadresse Nr. 6.
+7,Dekoder 07,Dekoder zum Freischalten von Segmentadresse Nr. 7.
+8,Dekoder 08,Dekoder zum Freischalten von Segmentadresse Nr. 8.
+9,Dekoder 09,Dekoder zum Freischalten von Segmentadresse Nr. 9.
+10,Dekoder 10,Dekoder zum Freischalten von Segmentadresse Nr. 10.
+11,Dekoder 11,Dekoder zum Freischalten von Segmentadresse Nr. 11.
+12,Dekoder 12,Dekoder zum Freischalten von Segmentadresse Nr. 12.
+13,Dekoder 13,Dekoder zum Freischalten von Segmentadresse Nr. 13.
+14,Dekoder 14,Dekoder zum Freischalten von Segmentadresse Nr. 14.
+15,Dekoder 15,Dekoder zum Freischalten von Segmentadresse Nr. 15.
+16,Dekoder 16,Dekoder zum Freischalten von Segmentadresse Nr. 16.
+17,Dekoder 17,Dekoder zum Freischalten von Segmentadresse Nr. 17.
+18,Dekoder 18,Dekoder zum Freischalten von Segmentadresse Nr. 18.
+19,Liebesbrief,Liebesbrief von Jacqueline an Sidney.
+20,Zazas Hinweis 1,Eine Notiz von Elsas Roboter Zaza\nmit der Zahl 2 darauf.
+21,Zazas Hinweis 2,Eine Notiz von Elsas Roboter Zaza\nmit der Zahl 5 darauf.
+22,Zazas Hinweis 3,Eine Notiz von Elsas Roboter Zaza\nmit der Zahl 8 darauf.
+23,Zazas Hinweis 4,Eine Notiz von Elsas Roboter Zaza\nmit der Zahl 7 darauf.
+24,Zazas Hinweis 5,Eine Notiz von Elsas Roboter Zaza\nmit der Zahl 6 darauf.
+25,Zazas Hinweis 6,Eine Notiz von Elsas Roboter Zaza\nmit der Zahl 4 darauf.
+26,Zazas Hinweis 7,Eine Notiz von Elsas Roboter Zaza\nmit der Zahl 3 darauf.
+27,Pikbrief,"Ein Brief in Pikform, der einen\nVersandhauskatalog enthält."
+28,Herzbrief,"Ein Brief in Herzform, der\nArbeitsbezogene Dokumente enthält."
+29,Kreuzbrief,"Ein Brief in Kreuzform, der ein Brief\nvon einer Nichte an ihren Onkel zu sein scheint."
+30,Karobrief,"Ein Brief in Karoform, der eine Beschreibung\nvon Tagen und Nächten auf Zweit-Miltia zu sein scheint."
+31,Anlagenschlüssel,Schlüssel zum Kraftwerk von Zweit-Miltia.
+32,Stellas Schuhe,Stellas Ballettschuhe.
+33,Stellas Haarnadel,Stellas Haarnadel von ihrem letzten Auftritt.
+34,Stellas Korsett,Stellas Lieblingskostüm.
+35,Wassertank-A-Schlüssel,Schlüssel zum Wassertank A im Wasserwerk auf Zweit-Miltia.
+36,Wassertank-B-Schlüssel,Schlüssel zum Wassertank B im Wasserwerk auf Zweit-Miltia.
+37,Frühlingskeim,Ein strahlend blauer Blumensamen.
+38,Sommerkeim,Ein wunderschöner Blumensamen.
+39,Herbstkeim,Ein Samen einer unbekannten Blume.
+40,Winterkeim,"Ein Samen, der eine verdächtige Aura ausstrahlt."
+41,Batterie,"Eine aufladbare Batterie, hergestellt von Vector Industries."
+42,Sequenzer A,Schlüssel zum Öffnen des grünen verbotenen Geräts.
+43,Sequenzer B,Schlüssel zum Öffnen des gelben verbotenen Geräts.
+44,Sequenzer C,Schlüssel zum Öffnen des roten verbotenen Geräts.
+45,Sequenzer D,Schlüssel zum Öffnen des letzten verbotenen Geräts.
+46,Ehering,Ein Ring voller Liebe von Mickey an Mallory.
+47,Verlobungsring,"Ein Ring, den jemand verloren hat."
+48,Hyperdünger,"Natürlicher Dünger von Zweit-Miltia, der\ndas Pflanzenwachstum steigert."
+49,Tresorschlüssel,Schlüssel zu unserem Tresor mit\nder Zahl 0813 darauf.
+50,Geheimkiste,"Eine Kiste, auf der 'Dominic' steht und\ndie mit Quittungen für die Mäuse gefüllt ist."
+51,Curry-Rezept,Chops ultimatives Curry-Rezept.
+52,Teddybär,"Teddybär, den Maple von ihrem Vater zum Geburtstag \ngeschenkt bekam."
+53,Medaillon,Medaillon mit einem Bild von Kate und Rod.
+54,Spieluhr,Eine altertümliche Spieluhr mit einer nostalgischen Melodie.
+55,Unterhaltungsführer,"Ein altes, Papierdokument\nvoller unterhaltender Informationen."
+56,Regeln d. High-Society,"Ein altes, papiernes Dokument\nmit Regeln zum Leben in der High-Society."
+57,Bl. Kellneruniform,Eine süße blaue Kellneruniform.
+58,Rosaf. Kellneruniform,Eine skandalöse rosafarbene Kellneruniform.
+59,Schw. Kellneruniform,Eine verzaubernde schwarze Kellneruniform.
+60,Hellbl. Kellneruniform,Eine ganz und gar hellblaue Kellneruniform.
+61,Statuenblaupause,"Blaupause für die Steinstatue der\nStiftung, die Janet gesucht hat."
+62,Rosafarbenes Buch,Ein Buch voller Erinnerungen an Roys Pubertät.
+63,Freispielmarke,Spiele das Quiz über die Stiftung.
+64,Spielwarenl.-Schlüssel,Schlüssel zum Lager von Toy's Universe. Kann nur einmal \nbenutzt werden. Der Zugangskode lautet '4949'.
+65,Rotaugenfischdruck,"Fischdruck des riesigen Fisches, der\ndie Strände der Stiftung heimsuchte."
+66,Iron-4-Notenblatt,"Notenblatt zum Ironman-4-Titellied,\nkomponiert von Margoyles."
+67,Öffnungskode,"Kode, um den Fehler in der Steinstatue der Stiftung zu \nreparieren. Darauf steht die Nummer 3859."
+68,Königsschlüssel,Schlüssel zu Kings Geheimlager.\nDie Nummer 1857 steht darauf.
+69,Geriatr. Badeanzug,"Badeanzug aus Biogewebe, in dem man nicht ertrinkt.\nDer Roboteraufdruck ist einfach fantastisch!"
+70,Sidneys Brief,Ein sehr peinlicher Brief an Jacqueline.
+71,Roboterteil: re. Arm,"Der linke Arm eines Riesenroboters. Bring beide Arme zum \nProfessor, um eine Ätherfähigkeit zu erhalten!"
+72,Roboterteil: li. Arm,"Der rechte Arm eines Riesenroboters. Bring beide Arme zum \nProfessor, um eine Ätherfähigkeit zu erhalten!"
+73,Roboterteil: re. Bein,"Das linke Bein eines Riesenroboters. Bring beide Beine zum \nProfessor, um eine Ätherfähigkeit zu erhalten!"
+74,Roboterteil: li. Bein,"Das rechte Bein eines Riesenroboters. Bring beide Beine zum \nProfessor, um eine Ätherfähigkeit zu erhalten!"
+75,Roboterteil: Kopf,"Der Kopf eines Riesenroboters.\nBring ihn zum Professor, um eine Ätherfähigkeit zu erhalten!"
+76,Roboterteil: Torso,"Der Torso eines Riesenroboters.\nBring ihn zum Professor, um eine Ätherfähigkeit zu erhalten!"
+77,Geheimschlüssel 1,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 1, \nKlasse H, Psychoraub."
+78,Geheimschlüssel 2,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 1, \nKlasse H, Brechen B10."
+79,Geheimschlüssel 3,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 1, \nKlasse H, Konzentration 1."
+80,Geheimschlüssel 4,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 1, \nKlasse H, ÄP-Erholung."
+81,Geheimschlüssel 5,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 2, \nKlasse D, Vorrat 1."
+82,Geheimschlüssel 6,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 2, \nKlasse D, selten +10."
+83,Geheimschlüssel 7,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 2, \nKlasse F, Müllstrahl."
+84,Geheimschlüssel 8,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 2, \nKlasse H, Turbo 1."
+85,Geheimschlüssel 9,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 2, \nKlasse H, Erweiterungspack."
+86,Geheimschlüssel 10,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 2, \nKlasse H, innerer Frieden."
+87,Geheimschlüssel 11,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 2, \nKlasse H, STA-Widerstand 2."
+88,Geheimschlüssel 12,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 3, \nKlasse A, Sicherheitsstufe."
+89,Geheimschlüssel 13,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 3, \nKlasse A, Begrenzung hoch."
+90,Geheimschlüssel 14,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 3, \nKlasse C, schnelle Erholung."
+91,Geheimschlüssel 15,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 3, \nKlasse C, letzte Rache."
+92,Geheimschlüssel 16,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 3, \nKlasse E, erste Combo."
+93,Geheimschlüssel 17,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 3, \nKlasse F, Brechen B15."
+94,Geheimschlüssel 18,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 3, \nKlasse F, selten +30."
+95,Geheimschlüssel 19,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 3, \nKlasse G, Ätherexplosion."
+96,Geheimschlüssel 20,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 3, \nKlasse H, Fähigkeit hoch 10."
+97,Geheimschlüssel 21,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 3, \nKlasse H, Erfahrung hoch 10."
+98,Geheimschlüssel 22,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 3, \nKlasse H, Comboturbo."
+99,Geheimschlüssel 23,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 3, \nKlasse H, ÄP halbiert."
+100,Geheimschlüssel 24,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 4, \nKlasse A, Fluch."
+101,Geheimschlüssel 25,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 4, \nKlasse B, Konzentration 2."
+102,Geheimschlüssel 26,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 4, \nKlasse C, Überladung."
+103,Geheimschlüssel 27,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 4, \nKlasse C, ST-Verdopplung."
+104,Geheimschlüssel 28,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 4, \nKlasse H, bester Verbündeter."
+105,Geheimschlüssel 29,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 4, \nKlasse H, Fähigkeit hoch 15."
+106,Geheimschlüssel 31,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 4, \nKlasse H, Erfahrung hoch 15."
+107,Geheimschlüssel 32,"Schlüssel zum Freischalten von Fähigkeiten der Stufe 4, \nKlasse H, Rückschlag."

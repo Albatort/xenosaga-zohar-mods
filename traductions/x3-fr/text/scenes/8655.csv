@@ -1,0 +1,30 @@
+id,context,original,text
+8655:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8655:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8655:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8655:120,Jr.,[Jr.]What's up?<f>,[Jr.]Quoi de neuf ?<f>
+8655:122,Febronia,[Febronia]Your friend is in danger.<f>,[Febronia]Votre amie est en danger.<f>
+8655:124,Febronia,[Febronia]She's being held prisoner inside\nLabyrinthos.<f>,[Febronia]Elle est retenue prisonnière\ndans Labyrinthos.<f>
+8655:126,Febronia,[Febronia]Commander Margulis plans to get\ninformation from her by force.<f>,[Febronia]Le Commandant Margulis prévoit\nde lui arracher des informations.<f>
+8655:128,Jin,[Jin]The Colonel?<f>,[Jin]Le Colonel ?<f>
+8655:130,Allen,[Allen]Don't tell me it's already too\nlate!<f>,[Allen]Ne me dites pas que qu'il est\ndéjà trop tard !<f>
+8655:132,Febronia,"[Febronia]No, she's still all right. There's\nsomeone inside taking action\nto aid her.<f>","[Febronia]Non, pour le moment ça va.\nQuelqu'un là-bas essaie de lui\nvenir en aide.<f>"
+8655:134,Febronia,[Febronia]But I don't think it will delay\nthem for long.<f>,[Febronia]Mais ça ne les retardera pas\ntrès longtemps.<f>
+8655:136,Jr.,[Jr.]I see.<f>,[Jr.]Je vois.<f>
+8655:138,Jr.,"[Jr.]But if we take on U-TIC with our\ncurrent capability,<f>","[Jr.]Mais si nous nous attaquons à\nl'U-TIC maintenant,<f>"
+8655:140,Jr.,[Jr.]we're going to suffer a lot of\ndamage.<f>,[Jr.]nous allons subir beaucoup\nde dégâts.<f>
+8655:142,Jin,[Jin]Not necessarily.<f>,[Jin]Pas nécessairement.<f>
+8655:144,Jr.,[Jr.]Jin?<f>,[Jr.]Jin ?<f>
+8655:146,Jin,[Jin]Don't you see? You and chaos should\nknow what's about to happen.<f>,[Jin]Vous ne comprenez pas ? Toi et\nchaos devez savoir ce qui va\nse passer.<f>
+8655:148,Jr.,[Jr.]Oh!<f>,[Jr.]Oh !<f>
+8655:150,chaos,"[chaos]If this world is proceeding as we\nknow it, then the third descent\noperation will begin soon.<f>","[chaos]Si les événements se déroulent\ncomme prévu, alors la troisième\nopération d'invasion va bientôt\ncommencer.<f>"
+8655:152,chaos,[chaos]When it begins U-TIC will be in\na full-scale battle against the\nFederation.<f>,"[chaos]Quand ça commencera, l'U-TIC\ndevra mener une bataille de grande\nenvergure contre la Fédération.<f>"
+8655:154,Jin,[Jin]And we know the details of that battle\nfrom beginning to end.<f>,[Jin]Et nous connaissons les détails\nde cette bataille du début à\nla fin.<f>
+8655:156,Jin,[Jin]We can use this to our advantage.<f>,[Jin]Nous pouvons nous en servir\nà notre avantage.<f>
+8655:158,chaos,[chaos]We'll slip past them in the midst\nof everything and rescue Shion.<f>,[chaos]Nous nous faufilerons au milieu\nde tout ça et sauverons Shion.<f>
+8655:160,Jr.,[Jr.]Sounds like a plan. Let's do it!<f>,[Jr.]Ca ressemble à un plan.\nC'est parti !<f>
+8655:162,Jin,"[Jin]Now, let's go.<f>","[Jin]Maintenant, allons-y.<f>"
+8655:164,Allen,"[Allen]What? Me, too?<f>",[Allen]Quoi ? Moi aussi ?<f>
+8655:166,Jin,"[Jin]You're worried about Shion, aren't\nyou?<f>","[Jin]Tu es inquiet pour Shion, non ?<f>"
+8655:168,Jin,[Jin]She needs someone to support her.\nPlease lend us your help.<f>,[Jin]Elle a besoin de quelqu'un pour\nla soutenir. Viens nous prêter\nmain forte.<f>
+8655:170,Allen,[Allen]All right. I'll accompany you!<f>,[Allen]Très bien. Je vais vous\naccompagner !<f>

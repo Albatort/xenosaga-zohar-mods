@@ -1,0 +1,10 @@
+id,context,original,text
+sc3560:4,talk.msgDtl,There is a button with instructions.,Il y a un bouton avec des consignes.
+sc3560:5,talk.menuAddItem,Read the instructions.\nPress the ignition button.\nReset the fuses.\nDon't do anything.,Lire les consignes.\nAppuyer sur le bouton de mise à feu\nRéamorcer les détonateurs.\nNe rien faire.
+sc3560:6,talk.smsg,"The four detonators  in the center of the room must be ignited simultaneously. Set the switches to adjust the fuse lengths, then press the ignition button.",Les quatre détonateurs au centre de la pièce doivent être mis à feu simultanément. Utiliser les manettes pour régler la taille des détonateurs avant d'appuyer sur le bouton de mise à feu.  
+sc3560:7,talk.menuAddItem,Read the instructions.\nReset the fuses.\nDon't do anything.,Lire les consignes.\nRéamorcer les détonateurs.\nNe rien faire.
+sc3560:8,talk.smsg,"The four detonators  in the center of the room must be ignited simultaneously. Set the switches to adjust the fuse lengths, then press the ignition button.",Les quatre détonateurs au centre de la pièce doivent être mis à feu simultanément. Utiliser les manettes pour régler la taille des détonateurs avant d'appuyer sur le bouton de mise à feu.  
+sc3560:9,Shion,[Shion]This looks like the center of the stronghold.,[Shion]On dirait le coeur de la forteresse.
+sc3560:10,Ziggy,"[Ziggy]And luckily enough, it comes with a self-destruct device.","[Ziggy]Et, par chance, on y trouve un système d'autodestruction."
+sc3560:11,Jr.,"[Jr.]All right, let's light it up and blow this thing to hell! We'll show 'em!","[Jr.]Très bien, allumons la mèche  et faisons tout sauter ! On va leur faire voir !"
+sc3560:12,Jr.,"[Jr.]Okay, this place is going up in 30 minutes. Let's get out of here and go back to the Elsa!","[Jr.]Okay, cet endroit va exploser dans 30 minutes. Sortons d'ici et retournons sur l'Elsa !"

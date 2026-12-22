@@ -1,0 +1,13 @@
+id,context,original,text
+E2_SUI10:0,bat.msgPut,$zoom15;$colc0c0c0;Read the target's vitality.\n$col7AF9FB;Physical attack power increased.,$zoom15;$colc0c0c0;Vision de la vitalité de la cible.\n$col7AF9FB;Puissance des attaques physiques accrue.
+E2_SUI10:1,bat.msgPut,$zoom15;$colc0c0c0;Read the target's mind.\n$col7AF9FB;Ether attack power increased.,$zoom15;$colc0c0c0;Vision de l'esprit de la cible.\n$col7AF9FB;Puissance des attaques Ether accrue.
+E2_SUI10:2,bat.msgPut,$zoom15;$colc0c0c0;Power of telepathy weakened.,$zoom15;$colc0c0c0;Affaiblissement du pouvoir télépathique.
+E2_SUI10:3,bat.namePut,$zoom13;Grips Claw (Slash),$zoom13;Griffe broyeuse (Tranchant)
+E2_SUI10:4,bat.namePut,$zoom13;Thunder Breath (Thunder),$zoom13;Souffle de la foudre (Foudre)
+E2_SUI10:5,bat.namePut,$zoom13;Evil Glare (H Stop),$zoom13;Regard maléfique (Arrêt H)
+E2_SUI10:6,bat.namePut,$zoom13;Evil Eye (L Stun),$zoom13;Oeil maléfique(Etourdissement L)
+E2_SUI10:7,bat.namePut,$zoom13;Refresh L,$zoom13;Rose fanée II (Feu/Ether L DD)
+E2_SUI10:8,bat.namePut,$zoom13;Refresh H,$zoom13;Attaque de Gungnir (Perforant)
+E2_SUI10:9,bat.namePut,$zoom13;Telepathy (HP Drain),$zoom13;Télépathie (Absorption PV)
+E2_SUI10:10,bat.namePut,$zoom13;Telepathy (EP Drain),$zoom13;Télépathie (Absorption PE)
+E2_SUI10:11,bat.namePut,$zoom13;Thunder Blast,$zoom13;Coup de tonnerre

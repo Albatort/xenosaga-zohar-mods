@@ -1,0 +1,7 @@
+id,context,original,text
+E2_EXC04:0,bat.msgPut,$zoom15;$col7AF9FB;Elemental energy overload!,$zoom15;$col7AF9FB;Surcharge d'énergie élémentaire !
+E2_EXC04:1,bat.namePut,$zoom13;Shock Fist (Strike/Thunder),$zoom13;Poing choc (Impact/Foudre)
+E2_EXC04:2,bat.namePut,$zoom13;Shockwave (Thunder),$zoom13;Onde de choc (Foudre)
+E2_EXC04:3,bat.namePut,$zoom13;Zeus Cannon (Thunder),$zoom13;Canon Zeus (Foudre)
+E2_EXC04:4,bat.namePut,$zoom13;Thunder Blast,$zoom13;Projection de foudre
+E2_EXC04:5,bat.namePut,$zoom13;Boost 1,$zoom13;Turbo 1

@@ -1,0 +1,7 @@
+id,context,original,text
+sc1030:3,Canaan,"[Canaan]After a battle is over, enemies will be unable to detect us for a little while.","[Canaan]Wenn der Kampf vorbei ist, kann uns der Feind vorübergehend nicht entdecken."
+sc1030:4,chaos,"[chaos]So, during that time, we won't get into another battle even if we come in contact with an enemy.","[Chaos]Während dieser Zeit geraten wir in keinen weiteren Kampf, auch dann nicht, wenn wir auf einen Feind stoßen."
+sc1030:5,chaos,[chaos]Enemy A.M.W.S.!,[Chaos]Feindliche A.M.W.S.!
+sc1030:6,Canaan,[Canaan]Come in contact with an enemy to initiate combat. Let's go!,"[Canaan]Wenn du Kontakt zum Feind aufnimmst, beginnt der Kampf. Los geht's!"
+sc1030:7,Canaan,[Canaan]That's a trap. It has various effects on enemies within its range. Destroy it to set it off.,"[Canaan]Das ist eine Falle. Sie hat verschiedene Auswirkungen auf alle Feinde in ihrer Reichweite. Zerstöre sie, um sie zu aktivieren."
+sc1030:8,Canaan,[Canaan]The color of the trap indicates the effect. Traps with different colors have different effects.,[Canaan]Anhand der Farbe erkennst du den Effekt der Falle. Mehrfarbige Fallen haben auch mehrere Effekte.

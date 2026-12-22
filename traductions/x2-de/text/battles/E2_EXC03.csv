@@ -1,0 +1,6 @@
+id,context,original,text
+E2_EXC03:0,bat.msgPut,$zoom15;$col7AF9FB;Elemental energy overload!,$zoom15;$col7AF9FB;Elementarenergieüberladung!
+E2_EXC03:1,bat.namePut,$zoom13;Frost Claw (Slash/Ice/L Slow),$zoom13;Frostklaue (Hieb/Eis/L langsam)
+E2_EXC03:2,bat.namePut,$zoom13;Frigid Wave (Ice/L Slow),$zoom13;Eisige Welle (Eis/L langsam)
+E2_EXC03:3,bat.namePut,$zoom13;Cocytus Cannon (Ice/L Slow),$zoom13;Cocytus-Kanone (Eis/L langsam)
+E2_EXC03:4,bat.namePut,$zoom13;Ice Blast,$zoom13;Eisdetonation

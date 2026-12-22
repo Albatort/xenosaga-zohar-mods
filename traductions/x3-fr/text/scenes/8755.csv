@@ -1,0 +1,74 @@
+id,context,original,text
+8755:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8755:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8755:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8755:113,Jr.,"[Jr.]Wait, you mean the guy who designed\nKOS-MOS?!<f>","[Jr.]Attends, c'est le gars qui a conçu\nKOS-MOS ?<f>"
+8755:115,Allen,"[Allen]Yes, but why?<f>","[Allen]Oui, mais pourquoi ?<f>"
+8755:117,Jr.,[Jr.]He was Shion's boyfriend?<f>,[Jr.]C'était le petit ami de Shion ?<f>
+8755:119,MOMO,"[MOMO]But, that's a Testament.<f>","[MOMO]Mais, c'est un Testament.<f>"
+8755:121,Shion,[Shion]K-Kevin...<f>,[Shion]K... Kevin...<f>
+8755:123,Shion,[Shion]Is it really you?<f>,[Shion]Est-ce vraiment toi ?<f>
+8755:125,Kevin,"[Kevin]Yes, it's me. What's wrong? Have you\nforgotten my face?<f>","[Kevin]Oui, c'est moi. Qu'est-ce qui ne\nva pas ? Aurais-tu oublié mon\nvisage ?<f>"
+8755:127,Shion,"[Shion]No, I haven't forgotten. I've\nnever once forgotten.<f>","[Shion]Non, je n'ai pas oublié.\nJe n'ai jamais oublié.<f>"
+8755:129,Shion,[Shion]But why are you--<f>,[Shion]Mais pourquoi es-tu...<f>
+8755:131,Kevin,"[Kevin]I've come for you, Shion.<f>","[Kevin]Je suis venu pour toi, Shion.<f>"
+8755:133,Shion,"[Shion]Kevin, tell me, why did you hide\nyourself all this time?<f>","[Shion]Kevin, dis-moi, pourquoi es-tu\nresté caché tout ce temps ?<f>"
+8755:135,Shion,[Shion]Why are you a Testament?<f>,[Shion]Pourquoi es-tu un Testament ?<f>
+8755:137,Kevin,[Kevin]I needed power. That is why I took\nthis form.<f>,[Kevin]J'avais besoin de pouvoir. C'est\npourquoi j'ai pris cette forme.<f>
+8755:139,Kevin,[Kevin]But what I look like is not important.<f>,[Kevin]Mais ce à quoi je ressemble n'est\npas important.<f>
+8755:141,Kevin,[Kevin]It's still me. Nothing has changed.<f>,[Kevin]Je suis toujours moi. Rien n'a\nchangé.<f>
+8755:143,Shion,"[Shion]But the Kevin in this time he\nsacrificed all those people,<f>","[Shion]Mais le Kevin de cette époque a\nsacrifié tous ces gens,<f>"
+8755:145,Shion,"[Shion]all those Realians to research the\nZohar,<f>","[Shion]tous ces Realians pour faire des\nrecherches sur le Zohar,<f>"
+8755:147,Shion,[Shion]even my mother.<f>,[Shion]même ma mère.<f>
+8755:149,Kevin,[Kevin]I had no choice. I'm sorry I made\nyou suffer.<f>,[Kevin]Je n'avais pas le choix. Je suis\ndésolé de t'avoir fait souffrir.<f>
+8755:151,Kevin,[Kevin]But you must understand that it was\nall done for you.<f>,[Kevin]Mais tu dois comprendre que tout\na été fait pour toi.<f>
+8755:153,Shion,[Shion]For me? This? Are you saying all\nof this was for me?<f>,[Shion]Pour moi ? Tout cela était pour\nmoi ?<f>
+8755:155,Kevin,[Kevin]It was all for you. I was always thinking\nabout you.<f>,[Kevin]C'était pour toi. J'ai toujours\npensé à toi.<f>
+8755:157,Kevin,"[Kevin]Come with me. I need you, Shion.<f>","[Kevin]Viens avec moi. J'ai besoin de\ntoi, Shion.<f>"
+8755:161,Jr.,[Jr.]Who the hell do you think you\nare?!<f>,[Jr.]Tu te prends pour qui ?<f>
+8755:163,Jr.,[Jr.]You've got no right to come\nhere and open up her wounds.<f>,[Jr.]Tu n'as pas le droit de venir ici\net de remuer le couteau dans la\nplaie.<f>
+8755:165,Jr.,[Jr.]And you're saying it's all for her\nbenefit?<f>,[Jr.]Et tu dis que c'est pour son\nbien ?<f>
+8755:167,Kevin,[Kevin]Silence. This is none of your concern.<f>,[Kevin]Silence. Ca ne te regarde pas.<f>
+8755:169,Jr.,[Jr.]It sure as hell is my concern!<f>,[Jr.]Bien sûr que ça me regarde !<f>
+8755:171,Kevin,[Kevin]Don't you understand? None of you\ncan save Shion.<f>,[Kevin]Ne comprends-tu pas ? Aucun de\nvous ne peut sauver Shion.<f>
+8755:173,Jin,[Jin]What do you mean? I hope you\ncan explain yourself.<f>,[Jin]Que veux-tu dire ? J'espère que\ntu peux t'expliquer.<f>
+8755:177,Kevin,[Kevin]I'm sure you've already realized\nwhat's happening to Shion's body.<f>,[Kevin]Je suis sûr que tu as déjà réalisé\nce qui arrive au corps de Shion.<f>
+8755:179,Jin,[Jin]Huh!<f>,[Jin]Huh !<f>
+8755:181,Kevin,[Kevin]That's right. She's suffering from\nthe same illness as her mother.<f>,[Kevin]C'est exact. Elle souffre de la\nmême maladie que sa mère.<f>
+8755:183,Shion,[Shion]Ah?!<f>,[Shion]Ah ?<f>
+8755:185,Kevin,"[Kevin]Shion, you have an ability that others\nlack.<f>","[Kevin]Shion, tu as une capacité que\nles autres n'ont pas.<f>"
+8755:187,Kevin,[Kevin]But that power will eventually cost\nyou your life.<f>,[Kevin]Mais ce pouvoir finira par te\ncoûter la vie.<f>
+8755:189,Kevin,[Kevin]That's the reason for your recent\nheadaches.<f>,[Kevin]C'est la raison de tes récents\nmaux de tête.<f>
+8755:191,Shion,[Shion]I have the same illness as Mom?<f>,[Shion]J'ai la même maladie que Maman ?<f>
+8755:193,Jin,"[Jin]If you know that much, then,\nnaturally, you must know the\ncause as well?<f>","[Jin]Si tu en sais autant, alors,\nnaturellement, tu dois aussi en\nconnaître la cause ?<f>"
+8755:195,Kevin,"[Kevin]While differing somewhat in the\nstrength of their power,<f>","[Kevin]Tout en différant quelque peu dans\nla force de leur puissance,<f>"
+8755:197,Kevin,[Kevin]the test subjects assembled in this\nfacility all possess the same ability\nas Shion.<f>,[Kevin]les sujets test réunis dans ce\nbâtiment possèdent tous la même\ncapacité que Shion.<f>
+8755:199,Kevin,[Kevin]The subjects are capable of\ncommunicating with U-DO.<f>,[Kevin]Les sujets sont capables de\ncommuniquer avec U-DO.<f>
+8755:201,Kevin,[Kevin]They can convey their will to U-DO.<f>,[Kevin]Ils peuvent transmettre leur\nvolonté à U-DO.<f>
+8755:203,Jr.,[Jr.]Communicating with U-DO?!<f>,[Jr.]Communiquer avec U-DO ?<f>
+8755:205,Kevin,"[Kevin]Yes, but that leads to their own\ndeath.<f>","[Kevin]Oui, mais ça les mène à leur\npropre mort.<f>"
+8755:207,Kevin,"[Kevin]The test subjects' wills are unable\nto stand the stress of direct contact\nwith U-DO,<f>","[Kevin]Les sujets test sont incapables\nde supporter le stress du contact\ndirect avec U-DO,<f>"
+8755:209,Kevin,[Kevin]and they eventually fall into a coma\nand die.<f>,[Kevin]et ils finissent par tomber dans\nle coma et mourir.<f>
+8755:211,Allen,[Allen]Then why didn't you make them stop\nthe experiments?!<f>,[Allen]Alors pourquoi ne pas avoir\narrêtés les expériences ?<f>
+8755:213,Allen,"[Allen]If you cut off the contact with U-DO,\nwouldn't their illness stop?!<f>","[Allen]Si vous coupiez le contact avec\nU-DO, n'auraient-ils pas guéris ?<f>"
+8755:215,Allen,[Allen]You don't have to force them to talk\nwith U-DO!<f>,[Allen]Vous n'avez pas le droit de les\nforcer à parler avec U-DO !<f>
+8755:217,Jr.,[Jr.]You can't.<f>,[Jr.]Tu ne peux pas.<f>
+8755:219,Allen,[Allen]Huh?!<f>,[Allen]Huh ?<f>
+8755:221,Jr.,[Jr.]You can't cut off contact with\nU-DO.<f>,[Jr.]Tu ne peux pas rompre le contact\navec U-DO.<f>
+8755:223,Jr.,[Jr.]He's watching us from another\nrealm. You can't run away from\nhim.<f>,[Jr.]Il nous observe depuis une autre\ndimension. Tu ne peux pas lui\néchapper.<f>
+8755:225,Jin,[Jin]U-DO chooses to make contact?<f>,[Jin]U-DO choisit d'établir un lien ?<f>
+8755:227,Jin,[Jin]Are you saying those waves have a\nwill?<f>,[Jin]Ces ondes auraient une volonté\npropre ?<f>
+8755:229,Kevin,[Kevin]Don't you see Shion? I became a\nTestament to save you.<f>,[Kevin]Ne vois-tu pas Shion ? Je suis\ndevenu un Testament pour te sauver.<f>
+8755:231,Kevin,"[Kevin]Without this form, without this power,\nI can't save you.<f>","[Kevin]Sans cette forme, sans ce pouvoir,\nje ne pourrais te sauver.<f>"
+8755:233,Kevin,[Kevin]The only ones that can save you are\nme and T-elos.<f>,[Kevin]Seuls moi et T-elos pouvons te\nsauver.<f>
+8755:235,Allen,[Allen]T-elos? T-elos is going to save the\nChief?<f>,[Allen]T-elos ? T-elos va sauver le\nChef ?<f>
+8755:237,Allen,[Allen]Wait a minute! Then what the hell\nis KOS-MOS?!<f>,[Allen]Attendez une minute ! Et KOS-MOS ?<f>
+8755:239,Allen,"[Allen]You designed her, too!<f>","[Allen]Vous l'avez conçue, elle aussi !<f>"
+8755:241,Kevin,"[Kevin]KOS-MOS is just a prototype\nbuilt to collect data for T-elos,<f>","[Kevin]KOS-MOS n'est qu'un prototype\nconstruit pour recueillir des\ndonnées pour T-elos,<f>"
+8755:243,Kevin,[Kevin]and to monitor Shion.<f>,[Kevin]et pour surveiller Shion.<f>
+8755:245,Allen,[Allen]KOS-MOS is a prototype?! Is that why\nyou tried to dispose of her?!<f>,[Allen]KOS-MOS n'est qu'un prototype ?\nC'est pour ça que vous avez essayé\nde vous débarrasser d'elle ?<f>
+8755:247,Kevin,[Kevin]Yes. KOS-MOS grew too close to\nShion.<f>,[Kevin]Oui. KOS-MOS a grandi trop près\nde Shion.<f>
+8755:249,Kevin,"[Kevin]The source of KOS-MOS's power\ncomes from U-DO, by using the\nZohar as a door.<f>","[Kevin]La source du pouvoir de KOS-MOS\nvient de U-DO, en utilisant le\nZohar comme une porte.<f>"
+8755:251,Kevin,"[Kevin]Every time KOS-MOS uses her\nabilities,<f>","[Kevin]Chaque fois que KOS-MOS utilise\nses capacités,<f>"
+8755:253,Kevin,"[Kevin]Shion, who reacts to U-DO, loses her\nlife force.<f>","[Kevin]Shion, qui réagit à U-DO, perd\nsa force vitale.<f>"
+8755:255,Kevin,"[Kevin]The closer Shion and KOS-MOS's\nwills come together, the greater\nthe stress on Shion.<f>","[Kevin]Plus les volontés de Shion et\nKOS-MOS se rapprochent, plus le\nstress de Shion augmente.<f>"

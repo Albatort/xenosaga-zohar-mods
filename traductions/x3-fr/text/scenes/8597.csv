@@ -1,0 +1,10 @@
+id,context,original,text
+8597:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8597:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8597:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8597:113,Shion,[Shion]There. We can get into Labyrinthos\nfrom that gate.<f>,[Shion]Là-bas. Nous pourrons entrer dans\nLabyrinthos par cette porte.<f>
+8597:115,Ziggy,[Ziggy]There are guards.<f>,[Ziggy]Il y a des gardes.<f>
+8597:117,Jr.,"[Jr.]We have IDs, so no problem, right?<f>","[Jr.]Nous avons des Identifiants,\nalors il n'y a pas de problème,\nnon ?<f>"
+8597:119,Allen,"[Allen]Uh, actually we can't go any\nfurther with these IDs.<f>","[Allen]Euh... en réalité, nous ne\npouvons aller plus loin avec\nces Identifiants.<f>"
+8597:121,Ziggy,"[Ziggy]If there's no other route, then\nwe have no choice but to go\nin by force.<f>","[Ziggy]S'il n'y a pas d'autre accès,\nalors nous n'avons d'autre choix\nque d'utiliser la force.<f>"
+8597:123,Jr.,[Jr.]Yeah. We're going to have to fight\nsooner or later. Let's get it over\nwith!<f>,[Jr.]Ouais. Il fallait bien se battre\ntôt ou tard. Finissons-en !<f>

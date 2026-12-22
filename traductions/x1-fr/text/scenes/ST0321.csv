@@ -1,0 +1,8 @@
+id,context,original,text
+ST0321:112,ST0321.<init>,"Press partition switch?
+","Appuyer sur l'interrupteur ?
+"
+ST0321:111,Shion,Hmm...looks like the partition won't open. I better find another route.,Hmm... on dirait que le sas ne va pas s'ouvrir. Je ferais bien de trouver un autre accès.
+ST0321:113,ST0321.KickEvent,"Yes
+No","Oui
+Non"

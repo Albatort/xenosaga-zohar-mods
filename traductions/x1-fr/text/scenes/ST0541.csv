@@ -1,0 +1,23 @@
+id,context,original,text
+ST0541:109,ST0541.<init>,"Press the bulkhead switch?
+","Appuyer sur le bouton de commande de la cloison ?
+"
+ST0541:99,ST0541.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"
+ST0541:92,ST0541.<init>,Go to 1F?,Aller au 1er étage ?
+ST0541:101,Shion,It looks like an emergency switch.,On dirait un bouton d'urgence.
+ST0541:84,speaker's name,/[label(Warning)],/[label(Avertissement)]
+ST0541:113,Warning,Safety lock of electromagnetic floor confirmed.,Verrou du sol électromagnétique confirmé.
+ST0541:118,Warning,The anti-intruder program cannot be activated at this time. Closing partitions only.,Le programme d'anti-intrusion ne peut être activé en l'état. Fermeture des cloisons.
+ST0541:119,Warning,The anti-intruder program cannot be activated at this time. Opening partitions.,Le programme d'anti-intrusion ne peut être activé en l'état. Ouverture des cloisons.
+ST0541:127,Warning,Use of cargo elevator is restricted to the transportation of cargo only.,L'utilisation du monte-charge est réservée uniquement au transport de marchandises.
+ST0541:125,Shion,There's no time to lose. We have to hurry to the maintenance lab.,Il n'y a pas de temps à perdre. Nous devons nous dépêcher d'aller au labo de maintenance.
+ST0541:123,chaos,There's no time to lose. Let's hurry to the maintenance lab.,Il n'y a pas de temps à perdre. Dépêchons-nous d'aller au labo de maintenance.
+ST0541:130,MOMO,"We have to meet up with KOS-MOS quickly. Umm, the maintenance lab is...","Nous devons vite rejoindre KOS-MOS. Voyons, le labo de maintenance est..."
+ST0541:129,Ziggy,We don't have much time. We must hurry to the maintenance lab.,"Nous n'avons pas beaucoup de temps. Vite, au labo de maintenance."
+ST0541:124,Jr.,There's no time to lose. We have to find KOS-MOS.,Il n'y a pas de temps à perdre. Nous devons trouver KOS-MOS.
+ST0541:108,ST0541.KickEvent,"Press
+Don't press","Appuyer
+Ne pas appuyer"
+ST0541:136,ST0541.KickEvent,"Yes
+No","Oui
+Non"

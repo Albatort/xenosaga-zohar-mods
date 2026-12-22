@@ -1,0 +1,15 @@
+id,context,original,text
+sc1510:2,Second Miltia Transportation Bureau,"[Second Miltia Transportation Bureau]This is an announcement from the Transportation Bureau. Shuttle flights to the Durandal have now resumed. Passengers wishing to board, please proceed to the space port.",[Bureau de transport de la Seconde Miltia]Ceci est une annonce du bureau de transport. Les vols de navettes à destination du Durandal ont repris. Les passagers désirant embarquer sont priés de se diriger vers le spatioport.
+sc1510:3,chaos,[chaos]MOMO and the others are waiting. I better get to the U.M.N. Control Center!,[chaos]MOMO et les autres attendent. Il vaut mieux que je retourne au centre de contrôle de l'U.M.N. !
+sc1510:4,Shion,"[Shion]Well, there's no point in getting upset about it. I guess I'll go to the city and have a look around.",[Shion]Pas la peine de s'emporter pour si peu. Je crois que je vais aller faire un petit tour en ville...
+sc1510:5,Shion,"[Shion]I have to hurry! I'll be right there, MOMO!","[Shion]Je dois faire vite ! J'arrive tout de suite, MOMO !"
+sc1510:6,【Second Miltia】,[【Second Miltia】]Go to the U.M.N. Control Center?,[【Seconde Miltia】]Aller au centre de contrôle de l'U.M.N. ?
+sc1510:7,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc1510:8,talk.smsg,You can't go there right now.,Tu ne peux pas y aller pour le moment.
+sc1510:9,【Second Miltia】,[【Second Miltia】]Go to the Uzuki residence?,[【Seconde Miltia】]Aller à la résidence Uzuki ?
+sc1510:10,【Second Miltia】,[【Second Miltia】]Go to the space port?,[【Seconde Miltia】]Aller au spatioport ?
+sc1510:11,【Second Miltia】,[【Second Miltia】]Go to Vector's Second Division?,[【Seconde Miltia】]Aller à la Seconde Division de Vector ?
+sc1510:12,【Second Miltia】,[【Second Miltia】]Go to the government offices?,[【Seconde Miltia】]Aller aux bureaux gouvernementaux ?
+sc1510:13,【Second Miltia】,[【Second Miltia】]Go to the city?,[【Seconde Miltia】]Aller en ville ?
+sc1510:14,【Second Miltia】,[【Second Miltia】]Where would you like to go?,[【Seconde Miltia】]Où veux-tu aller ?
+sc1510:15,talk.menuAddItem,Sector One\nSector Two\nCancel,Au Secteur 1\nAu Secteur 2\nAnnuler

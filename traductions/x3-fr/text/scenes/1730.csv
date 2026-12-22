@@ -1,0 +1,19 @@
+id,context,original,text
+1730:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1730:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1730:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1730:112,Julia,"[Julia]<l2>Oh, aren't you the one who used\nto be the KP-X <kdevelopment chief>?<w45>","[Julia]<l3>Oh, c'est vous qui étiez\nle <kchef de projet>\ndu KP-X, n'est-ce pas ?<w45>"
+1730:113,"extalk.KeyWait, keyword of a <k...> tag",development chief,chef de projet
+1730:114,Julia,"[Julia]<l4>Too bad about the mock battle today.<w15>\nAnd I really mean that.<w15> Well, that\nnew android seems kind of sinister,\nyou know?<w45>",[Julia]<l4>Je suis sincèrement désolée\npour le test.<w15> Ce nouvel\nandroïde a vraiment l'air\nsinistre.<w45>
+1730:115,Julia,[Julia]<l2>I can't help but think Mantel has\na special dislike for Vector.<w45>,[Julia]<l3>Je ne peux m'empêcher de penser \nque Roth Mantel doit avoir une\ndent contre Vector.<w45>
+1730:116,Larry,"[Larry]<l5>No kidding.<w15> I understand\nhis wanting to make the TP-XX\nproject a success, but the way he\n<kfixates> on Vector is kind of\ncreepy.<w45>","[Larry]<l4>Sans rire.<w15> Je comprend qu'il\nveuille que le projet TP-XX soit\nun succès, mais son <kobsession>\npour Vector est flippante.<w45>"
+1730:117,"extalk.KeyWait, keyword of a <k...> tag",fixates,obsession
+1730:118,Julia,[Julia]<l2>What do you think?<w15> I wonder\nif he's just a jerk.<w45>,[Julia]<l2>Qu'en pensez-vous ?<w15> Il n'est\npeut-être qu'un crétin.<w45>
+1730:119,Larry,"[Larry]<l4>The problem may lie with us, for\nhiring somebody we don't know\nanything about.<w15> But his skills\nare top-notch.<w45>","[Larry]<l5>Le problème vient peut-être de\nnos rangs, vu que nous l'avons\nembauché sans rien connaître de\nlui. En tout cas, il est extrêment\ncompétent.<w45>"
+1730:120,Larry,[Larry]<l3>There's a lot of stuff about\n<kT-elos>'s development that even\nwe haven't been told.<w45>,[Larry]<l4>Il y a beaucoup de choses sur\nlesquelles nous n'avons même pas\nété mis au courant à propos du\ndéveloppement de <kT-elos>.<w45>
+1730:122,Larry,"[Larry]<l4>To begin with, that Roth Mantel guy\nwho's in charge of development.<w15>\nHow did he wind up working here?<w15>\nWe don't even know who he is.<w45>","[Larry]<l4>Pour commencer, ce Roth Mantel,\nqui est le chef du projet.\n<w15>Comment a-t-il attéri ici ?\n<w15>Nous ne le connaissons même pas.<w45>"
+1730:123,Morton,[Morton]<l2>Hmm? The area below here?<w15>\nIt's <kSection 9>.<w45>,[Morton]<l2>Hum ? La zone en dessous de\nnous ?<w15> C'est la <kSection 9>.<w45>
+1730:125,Morton,[Morton]<l4>It's used entirely for transporting\nin materials for the research ward.<w15>\nIt's also used as a passageway\nduring emergencies.<w45>,[Morton]<l4>Elle est utilisée pour transporter\ndes matériaux vers la section de\nrecherche.<w15> Elle sert également\nde passage pour les cas d'urgence.<w45>
+1730:126,Morton,[Morton]<l5>What's with you? Are you\nstill hanging around here?<w15>\nDon't even think about\ntrying to get inside\n<kSection 9>.<w45>,[Morton]<l3>Qu'est-ce que vous faites encore\nlà ?<w15> Ne croyez pas que je vais vous\nlaisser aller dans la <kSection 9>.<w45>
+1730:127,Morton,"[Morton]<l5>I swore I'd stop anyone who tried anything\nfishy around here, but lately, there's this\ncute Vector girl who comes by here.<w15>\nI can't help telling her what she\nwants to know.<w45>",[Morton]<l6>J'ai juré d'arrêter quiconque\nferait quelque chose de louche.\nMais cette jolie fille de Vector\nest venue dernièrement.<w15> Je ne\npouvais pas lui dire ce qu'elle\nvoulait savoir.<w45>
+1730:140,"talk.Msg, talk window",Press the switch?<f>,Appuyer sur le bouton ?<f>

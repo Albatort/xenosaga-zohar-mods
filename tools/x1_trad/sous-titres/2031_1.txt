@@ -1,0 +1,23 @@
+# 2031_1 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+110 237 Il faisait très sombre, et le vent hurlait\horriblement autour d'elle...
+329 402 Elle eut l'impression\d'être bercée avec douceur,
+402 518 tel un bébé.\Hmm...
+537 676 Tout est calme après la tempête.\Il ne reste plus une trace. Rien.
+1068 1099 Je me demande si...
+1115 1270 Est-ce que ce lac de ténèbres dans\lequel pêche Nero ressemble à ça ?
+1361 1434 Tu es un vrai poète,\aujourd'hui, Petit Maître.
+1480 1557 Où est-ce que tu vas chercher tout ça ?
+1583 1666 Tu devrais lire un peu, Mary.\Ca ne te ferait pas de mal !
+1678 1757 Les livres sont fabriqués à partir du papier,\Petit Maître.
+1762 1824 Et ce n'est pas pratique à transporter.
+1850 1938 Le papier et les tablettes de\pierre durent plus longtemps que\les données optiques, tu sais.
+1942 2029 Et puis,\j'aime bien lire, ça m'aide à dormir.
+2059 2129 Que dit le radar ?\Y a-t-il du nouveau ?
+2167 2276 Rien du tout. On dirait\que même les atomes se reposent.
+2301 2354 Pas même du gaz ou de la poussière ?
+2385 2521 Si c'était une torche géante, elle\aurait dû laisser des particules\chargées en énergie derrière elle.
+2707 2750 Comment est-ce que...
+2869 2982 Il y a peu de temps,\il y avait une planète à cet endroit...
+3682 3793 Récupération de Petit Maître.\Ouvrez la baie numéro six.
+3832 3888 Ouverture de la baie numéro six.
+3920 3975 Ouverture de la baie numéro six.

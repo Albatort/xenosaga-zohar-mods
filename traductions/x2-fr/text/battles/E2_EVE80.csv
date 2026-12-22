@@ -1,0 +1,11 @@
+id,context,original,text
+E2_EVE80:0,bat.msgPut,$zoom15;$col7AF9FB;Matrika Shakti has dispersed!$colc0c0c0;,$zoom15;$col7AF9FB;Matrika Shakti s'est dispersé !$colc0c0c0;
+E2_EVE80:1,bat.msgPut,$zoom15;$col7AF9FB;Effects of Mahakala disappeared!$colc0c0c0;,$zoom15;$col7AF9FB;Les effets de Mahakala se sont dissipés !$colc0c0c0;
+E2_EVE80:2,bat.namePut,$zoom13;Dakshina Marg (Slash),$zoom13;Dakshina Marg (Tranchant)
+E2_EVE80:3,bat.namePut,$zoom13;Amavasya (Slash),$zoom13;Amavasya (Tranchant)
+E2_EVE80:4,bat.namePut,$zoom13;Vama Marg (Slash),$zoom13;Vama Marg (Tranchant)
+E2_EVE80:5,bat.namePut,$zoom13;Purnima (Slash),$zoom13;Purnima (Tranchant)
+E2_EVE80:7,bat.msgPut,$zoom15;$col7AF9FB;Anti-Break stance.\nAcquired resistance to physical attacks.$colc0c0c0;,$zoom15;$col7AF9FB;Position anti-percée.\nRésistance aux attaques physiques acquise.$colc0c0c0;
+E2_EVE80:8,bat.namePut,$zoom13;Coercion (Strike),$zoom13;Coercition (Impact)
+E2_EVE80:9,bat.namePut,$zoom13;Brahma - Increase Aim,$zoom13;Brahma - Visée améliorée
+E2_EVE80:10,bat.namePut,$zoom13;Mahakala - Spirit Sword,$zoom13;Mahakala - Epée psychique

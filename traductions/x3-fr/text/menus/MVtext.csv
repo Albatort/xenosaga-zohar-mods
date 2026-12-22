@@ -1,0 +1,111 @@
+id,context,original,text
+MVtext:0:0.4,"block 0, MVD record 0, version name, shared by 39 places",Normal,Normal
+MVtext:0:3.4,"block 0, MVD record 3, version name, shared by 4 places",Vector Uniform,Uniforme Vector
+MVtext:0:4.4,"block 0, MVD record 4, version name, shared by 2 places",U-TIC Organization\nResearcher Uniform,Uniforme de chercheur\nde l'Organisation U-TIC
+MVtext:0:5.4,"block 0, MVD record 5, version name, shared by 8 places",Swimsuit,Maillot de bain
+MVtext:0:8.4,"block 0, MVD record 8, version name, shared by 4 places",Battle Form,Forme de combat
+MVtext:0:9.3,"block 0, MVD record 9, model name",Blue Testament,Testament bleu
+MVtext:0:10.3,"block 0, MVD record 10, model name",Red Testament,Testament rouge
+MVtext:0:11.3,"block 0, MVD record 11, model name",Black Testament,Testament noir
+MVtext:0:12.3,"block 0, MVD record 12, model name",White Testament,Testament blanc
+MVtext:0:14.4,"block 0, MVD record 14, version name",Yuriev Forces,Forces de Yuriev
+MVtext:0:17.4,"block 0, MVD record 17, version name",Perfect Ideal,Idéal parfait
+MVtext:0:22.4,"block 0, MVD record 22, version name, shared by 2 places",Testament -\nWithout Hood,Testament -\nsans capuche
+MVtext:0:23.4,"block 0, MVD record 23, version name",Combat Form,Forme de combat
+MVtext:0:24.4,"block 0, MVD record 24, version name",As a Youth,Jeune
+MVtext:0:26.4,"block 0, MVD record 26, version name",Version 3\nTertiary Weapons\nSystem,Version 3\nSystème d'armes\ntertiaire
+MVtext:0:27.4,"block 0, MVD record 27, version name",Version 3\nBlue-Eyed KOS-MOS,Version 3\nKOS-MOS aux yeux bleus
+MVtext:0:29.4,"block 0, MVD record 29, version name",Version 4\nBlue-Eyed KOS-MOS 2,Version 4\nKOS-MOS aux yeux bleus 2
+MVtext:0:30.4,"block 0, MVD record 30, version name",Combat Simulation\nchassis,Châssis de\nsimulation de combat
+MVtext:0:33.4,"block 0, MVD record 33, version name, shared by 2 places",Sneaking Outfit,Tenue d'infiltration
+MVtext:0:34.4,"block 0, MVD record 34, version name",Personal Outfit,Tenue personnelle
+MVtext:0:35.4,"block 0, MVD record 35, version name",in her youth,Jeune
+MVtext:0:37.4,"block 0, MVD record 37, version name",U-TIC Organization\nResearcher,Chercheuse de\nl'Organisation U-TIC
+MVtext:0:45.4,"block 0, MVD record 45, version name, shared by 4 places",Federation Military\nUniform,Uniforme militaire\nde la Fédération
+MVtext:0:52.4,"block 0, MVD record 52, version name",Foundation Trustee\nUniform,Uniforme d'administrateur\nde la Fondation
+MVtext:0:58.3,"block 0, MVD record 58, model name",Professor,Professeur
+MVtext:0:62.4,"block 0, MVD record 62, version name, shared by 2 places",Inquisitor Uniform,Uniforme d'Inquisiteur
+MVtext:0:82.4,"block 0, MVD record 82, version name",Injured,Blessé
+MVtext:1:0.4,"block 1, MVD record 0, version name, shared by 5 places",Manufacturer:<x385>\nVector Industries\nType:<x385>E.S.,Fabricant :<x385>\nVector Industries\nType :<x385>E.S.
+MVtext:1:2.4,"block 1, MVD record 2, version name, shared by 4 places",Manufacturer:<x385>\nHyams Heavy Industries\nType:<x385>E.S.,Fabricant :<x385>\nIndustries Lourdes Hyams\nType :<x385>E.S.
+MVtext:1:4.4,"block 1, MVD record 4, version name, shared by 4 places",Manufacturer:<x385>\nUnknown\nType:<x385>E.S.,Fabricant :<x385>\nInconnu\nType :<x385>E.S.
+MVtext:1:13.3,"block 1, MVD record 13, model name",Song Device,Dispositif du Chant
+MVtext:1:13.4,"block 1, MVD record 13, version name",Manufacturer:<x385>\nU-TIC Organization\nType:<x385>Combat Weapon,Fabricant :<x385>\nOrganisation U-TIC\nType :<x385>Arme de combat
+MVtext:1:14.3,"block 1, MVD record 14, model name",Jin's A.M.W.S.,A.M.W.S. de Jin
+MVtext:1:14.4,"block 1, MVD record 14, version name",Manufacturer:<x385>\nHyams Heavy Industries\nType:<x385>A.M.W.S.,Fabricant :<x385>\nIndustries Lourdes Hyams\nType :<x385>A.M.W.S.
+MVtext:1:15.3,"block 1, MVD record 15, model name",Doctus's A.M.W.S.,A.M.W.S. de Doctus
+MVtext:1:15.4,"block 1, MVD record 15, version name, shared by 3 places",Manufacturer:<x385>\nVector Industries\nType:<x385>Combat Weapon,Fabricant :<x385>\nVector Industries\nType :<x385>Arme de combat
+MVtext:1:16.3,"block 1, MVD record 16, model name",S-Division Guard A.M.W.S.,A.M.W.S. de garde de la Division S
+MVtext:1:17.4,"block 1, MVD record 17, version name",Creator:<x385>\nProfessor\nType:<x385>Spaceship,Créateur :<x385>\nProfesseur\nType :<x385>Vaisseau
+MVtext:1:18.4,"block 1, MVD record 18, version name, shared by 2 places",Creator:<x385>\nProfessor\nType:<x385>Combat Weapon,Créateur :<x385>\nProfesseur\nType :<x385>Arme de combat
+MVtext:1:20.4,"block 1, MVD record 20, version name, shared by 2 places",Creator:<x385>\nDark Professor\nType:<x385>Combat Weapon,Créateur :<x385>\nProfesseur maléfique\nType :<x385>Arme de combat
+MVtext:1:21.4,"block 1, MVD record 21, version name, shared by 5 places",Manufacturer:<x385>\nUnknown\nType:<x385>Combat Weapon,Fabricant :<x385>\nInconnu\nType :<x385>Arme de combat
+MVtext:1:24.4,"block 1, MVD record 24, version name",Manufacturer:<x385>\nGalaxy Federation \nMilitary\nType:<x385>Combat Weapon,Fabricant :<x385>\nArmée de la Fédération \nGalactique\nType :<x385>Arme de combat
+MVtext:1:25.3,"block 1, MVD record 25, model name",Ω Res Novae [Post-Transformation],Ω Res Novae [Transformé]
+MVtext:1:26.3,"block 1, MVD record 26, model name",Ormus Carrier,Porte-vaisseaux d'Ormus
+MVtext:1:26.4,"block 1, MVD record 26, version name, shared by 9 places",Manufacturer:<x385>\nHyams Heavy Industries\nType:<x385>Combat Weapon,Fabricant :<x385>\nIndustries Lourdes Hyams\nType :<x385>Arme de combat
+MVtext:1:27.3,"block 1, MVD record 27, model name",Ormus Escort,Escorteur d'Ormus
+MVtext:1:28.3,"block 1, MVD record 28, model name",Ormus Cruiser,Croiseur d'Ormus
+MVtext:1:29.3,"block 1, MVD record 29, model name",Ormus Gunship,Canonnière d'Ormus
+MVtext:1:30.3,"block 1, MVD record 30, model name",Ormus Warship,Vaisseau de guerre d'Ormus
+MVtext:1:31.3,"block 1, MVD record 31, model name",Carrier-Type Gnosis,Gnosis porte-vaisseaux
+MVtext:1:31.4,"block 1, MVD record 31, version name, shared by 3 places",Manufacturer:<x385>\nUnknown\nType:<x385>Gnosis,Fabricant :<x385>\nInconnu\nType :<x385>Gnosis
+MVtext:1:32.3,"block 1, MVD record 32, model name",Cruiser-Type Gnosis,Gnosis croiseur
+MVtext:1:33.3,"block 1, MVD record 33, model name",Bomber-Type Gnosis,Gnosis bombardier
+MVtext:1:34.4,"block 1, MVD record 34, version name",Manufacturer:<x385>\nVector Industries\nType:<x385>Supercolony,Fabricant :<x385>\nVector Industries\nType :<x385>Supercolonie
+MVtext:1:35.3,"block 1, MVD record 35, model name",Tactical Assault Ship Merkabah,Vaisseau d'assaut Merkabah
+MVtext:1:35.4,"block 1, MVD record 35, version name",Manufacturer:<x385>\nGalaxy Federation\nMilitary\nType:<x385>Combat Weapon,Fabricant :<x385>\nArmée de la Fédération\nGalactique\nType :<x385>Arme de combat
+MVtext:1:36.3,"block 1, MVD record 36, model name",Second Miltian Carrier,Porte-vaisseaux de Seconde Miltia
+MVtext:1:36.4,"block 1, MVD record 36, version name, shared by 4 places",Manufacturer:<x385>\nMiltian Space Force\nType:<x385>Combat Weapon,Fabricant :<x385>\nForces spatiales miltiennes\nType :<x385>Arme de combat
+MVtext:1:37.3,"block 1, MVD record 37, model name",Second Miltian Escort,Escorteur de Seconde Miltia
+MVtext:1:38.3,"block 1, MVD record 38, model name",Second Miltian Cruiser,Croiseur de Seconde Miltia
+MVtext:1:39.3,"block 1, MVD record 39, model name",Second Miltian Gunship,Canonnière de Seconde Miltia
+MVtext:1:40.3,"block 1, MVD record 40, model name",Mobile Dinah Interface,Interface mobile Dinah
+MVtext:1:41.4,"block 1, MVD record 41, version name",Manufacturer:<x385>\nUnknown\nType:<x385>Unknown,Fabricant :<x385>\nInconnu\nType :<x385>Inconnu
+MVtext:1:42.4,"block 1, MVD record 42, version name",Manufacturer:<x385>\nUnknown\nType:<x385>Spaceship,Fabricant :<x385>\nInconnu\nType :<x385>Vaisseau
+MVtext:1:44.4,"block 1, MVD record 44, version name",Manufacturer:<x385>\nU-TIC Organization\nType:<x385>Unknown,Fabricant :<x385>\nOrganisation U-TIC\nType :<x385>Inconnu
+MVtext:1:46.4,"block 1, MVD record 46, version name",Creator:<x385>\nTethlla Magus\nType:<x385>Combat Weapon,Créateur :<x385>\nTethlla Magus\nType :<x385>Arme de combat
+MVtext:1:47.3,"block 1, MVD record 47, model name",Federation Carrier,Porte-vaisseaux de la Fédération
+MVtext:1:48.3,"block 1, MVD record 48, model name",Federation Escort,Escorteur de la Fédération
+MVtext:1:49.3,"block 1, MVD record 49, model name",Federation Cruiser,Croiseur de la Fédération
+MVtext:1:50.3,"block 1, MVD record 50, model name",Federation Gunship,Canonnière de la Fédération
+MVtext:2:0.4,"block 2, MVD record 0, version name, shared by 21 places",Type:<x380>Gnosis,Type :<x380>Gnosis
+MVtext:2:4.4,"block 2, MVD record 4, version name, shared by 4 places",Type:<x380>Realian,Type :<x380>Realian
+MVtext:2:6.4,"block 2, MVD record 6, version name, shared by 27 places",Type:<x380>Combat Weapon,Type :<x380>Arme de combat
+MVtext:2:7.3,"block 2, MVD record 7, model name",Anathema Officer,Officier Anathème
+MVtext:2:11.4,"block 2, MVD record 11, version name, shared by 5 places",Type:<x380>A.G.W.S.,Type :<x380>A.G.W.S.
+MVtext:2:23.3,"block 2, MVD record 23, model name",Goblin,Gobelin
+MVtext:2:30.3,"block 2, MVD record 30, model name",Combat Realian A,Realian de combat A
+MVtext:2:31.3,"block 2, MVD record 31, model name",Combat Realian B,Realian de combat B
+MVtext:2:43.3,"block 2, MVD record 43, model name",Byproduct #A156,Sous-produit #A156
+MVtext:2:43.4,"block 2, MVD record 43, version name, shared by 2 places",Type:<x380>Monster,Type :<x380>Monstre
+MVtext:2:44.3,"block 2, MVD record 44, model name",Byproduct #A283,Sous-produit #A283
+MVtext:2:45.4,"block 2, MVD record 45, version name, shared by 11 places",Type:<x380>Soldier,Type :<x380>Soldat
+MVtext:2:50.4,"block 2, MVD record 50, version name, shared by 2 places",Type:<x380>A.M.W.S.,Type :<x380>A.M.W.S.
+MVtext:2:63.3,"block 2, MVD record 63, model name",Yacud Cannon,Canon Yacud
+MVtext:2:64.3,"block 2, MVD record 64, model name",Standard URTV,URTV standard
+MVtext:2:64.4,"block 2, MVD record 64, version name",Type:<x380>URTV,Type :<x380>URTV
+MVtext:2:65.3,"block 2, MVD record 65, model name",U-TIC Soldier A,Soldat U-TIC A
+MVtext:2:66.3,"block 2, MVD record 66, model name",U-TIC Soldier B,Soldat U-TIC B
+MVtext:2:67.3,"block 2, MVD record 67, model name",Yuriev Soldier A,Soldat Yuriev A
+MVtext:2:68.3,"block 2, MVD record 68, model name",Yuriev Soldier B,Soldat Yuriev B
+MVtext:2:70.3,"block 2, MVD record 70, model name",Leviat Officer,Officier Leviat
+MVtext:2:71.3,"block 2, MVD record 71, model name",Federation Soldier A,Soldat Fédéral A
+MVtext:2:72.3,"block 2, MVD record 72, model name",Federation Soldier B,Soldat Fédéral B
+MVtext:3:0,"block 3, text 0",LIST,LISTE
+MVtext:3:1,"block 3, text 1",DETAILS,DÉTAILS
+MVtext:3:2,"block 3, text 2",No. ,N° 
+MVtext:3:3,"block 3, text 3",Characters,Personnages
+MVtext:3:4,"block 3, text 4",Machines,Machines
+MVtext:3:5,"block 3, text 5",Enemies,Ennemis
+MVtext:3:6,"block 3, text 6",Left analog stick,Stick analogique gauche
+MVtext:3:7,"block 3, text 7",Right analog stick,Stick analogique droit
+MVtext:3:8,"block 3, text 8",Directional buttons,Touches directionnelles
+MVtext:3:9,"block 3, text 9",SELECT button,Touche SELECT
+MVtext:3:10,"block 3, text 10",Rotate Camera,Tourner la caméra
+MVtext:3:11,"block 3, text 11",Zoom In/Out,Zoom avant/arrière
+MVtext:3:12,"block 3, text 12",Up/Down,Haut/Bas
+MVtext:3:13,"block 3, text 13",Reset Camera,Réinitialiser la caméra
+MVtext:3:14,"block 3, text 14",CHARACTERS,PERSONNAGES
+MVtext:3:15,"block 3, text 15",MACHINES,MACHINES
+MVtext:3:16,"block 3, text 16",ENEMIES,ENNEMIS

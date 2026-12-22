@@ -1,0 +1,25 @@
+id,context,original,text
+8085:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8085:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8085:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8085:113,Allen,[Allen]Ch-Chief! It's good to see you\nagain.<f>,[Allen]Ch... Chef ! Je suis content\nde vous revoir.<f>
+8085:115,Shion,[Shion]Allen! You're looking well.<f>,[Shion]Allen ! Tu as bonne mine.<f>
+8085:117,Allen,"[Allen]Actually, I could use some sleep, but\nI got more energy than others.<f>","[Allen]En fait, j'aurais besoin d'un peu de\nsommeil, mais je me porte mieux\nque les autres.<f>"
+8085:119,Allen,"[Allen]You're looking well, too, Chief.<f>","[Allen]Vous êtes ravissante, vous aussi,\nChef.<f>"
+8085:121,Shion,"[Shion]Hey, could you stop using\n""Chief""?<f>","[Shion]Hé, tu peux arrêter de m'appeler\n""Chef"" ?<f>"
+8085:123,Shion,[Shion]I'm no longer part of Vector.\nYou can call me Shion.<f>,[Shion]J'ai quitté Vector.\nTu peux m'appeler Shion.<f>
+8085:125,Allen,"[Allen]What? Oh, um, Shi-Shi-Shi-<f>",[Allen]Quoi ? Oh... Hum... Shi... Shi... Shi...<f>
+8085:127,Allen,[Allen]Chief...<f>,[Allen]Chef...<f>
+8085:129,Allen,[Allen]It's hard to change what I call you\nafter all this time.<f>,[Allen]C'est compliqué pour moi de vous\nappeler autrement après tout\nce temps.<f>
+8085:131,Shion,[Shion]Really? Seems easy enough to\nme.<f>,[Shion]Vraiment ? C'est plutôt simple\npourtant.<f>
+8085:133,Shion,"[Shion]Well, whatever.<f>",[Shion]Bon... peu importe.<f>
+8085:135,Allen,"[Allen]I've already got you a room on the\nupper floor, so go ahead and\nsettle in.<f>",[Allen]Je vous ai déjà réservé une chambre\nà l'étage du dessus. Vous pouvez\naller vous y mettre à l'aise.<f>
+8085:137,Allen,"[Allen]When you're done, come back down.\nI'll show you around town.<f>","[Allen]Quand vous aurez défait vos bagages,\nrevenez me voir. Je vais vous faire\nvisiter la ville.<f>"
+8085:139,Shion,[Shion]Hmm.<f>,[Shion]Hum.<f>
+8085:141,Shion,"[Shion]There's a lot I want to talk about,\nso why don't you come up with\nme?<f>","[Shion]Il y a beaucoup de choses dont je\nvoudrais te parler, alors pourquoi\nne viendrais-tu pas avec moi ?<f>"
+8085:143,Allen,[Allen]Wh-what?!<f>,[Allen]Qu... quoi ?<f>
+8085:145,Allen,[Allen]Go with you? The room is a double.<f>,[Allen]Venir avec vous ?\nMais il faut une chambre double.<f>
+8085:147,Shion,[Shion]Of course. No one's expecting a\nsuite.<f>,[Shion]Bien sûr. Je ne m'attendais pas\nà avoir une suite.<f>
+8085:149,Shion,"[Shion]Ah, there's the elevator.<f>","[Shion]Ah, voilà l'ascenseur.<f>"
+8085:151,Allen,"[Allen]No, I mean--<f>",[Allen]Non. Enfin...<f>
+8085:153,Allen,"[Allen]W-wait, Chief!<f>","[Allen]A... attendez, Chef !<f>"

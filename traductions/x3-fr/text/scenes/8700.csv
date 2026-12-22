@@ -1,0 +1,20 @@
+id,context,original,text
+8700:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8700:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8700:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8700:113,Febronia,[Febronia]Are your wounds healed?<f>,[Febronia]Vos blessures sont-elles guéries ?<f>
+8700:115,Virgil,[Virgil]Yeah. It sure is noisy outside. Did\nsomething happen?<f>,[Virgil]Oui. C'est très bruyant dehors.\nQu'est-il arrivé ?<f>
+8700:117,Febronia,[Febronia]It looks like there's a battle going on.<f>,[Febronia]On dirait qu'une bataille a éclaté.<f>
+8700:119,Virgil,[Virgil]A battle? The Federation\ndescent operation!<f>,[Virgil]Une bataille ? C'est l'opération\nd'invasion de la Fédération !<f>
+8700:121,Virgil,[Virgil]You aren't going to fight?<f>,[Virgil]Tu ne vas pas te battre ?<f>
+8700:123,Febronia,[Febronia]I'm not made for combat. But if\nnecessary--<f>,[Febronia]Je n'ai pas été créée pour le\ncombat. Mais si c'est nécessaire...<f>
+8700:125,Virgil,[Virgil]I've seen Realians fight numerous\ntimes.<f>,[Virgil]J'ai vu des Realians se battre\nà de nombreuses reprises.<f>
+8700:127,Virgil,[Virgil]I was taught that that's what\nthey do.<f>,[Virgil]On m'a enseigné que c'était là\nleur utilité.<f>
+8700:129,Virgil,[Virgil]That they'll kill even children\nwithout any hesitation.<f>,[Virgil]Qu'ils pouvaient même tuer des\nenfants sans hésiter.<f>
+8700:131,Febronia,"[Febronia]Unless instructed, Realians won't kill\npeople or each other.<f>","[Febronia]Sauf instruction contraire,\nles Realians ne tuent personne.<f>"
+8700:133,Febronia,[Febronia]It is you humans who issue that order.<f>,"[Febronia]Ce sont vous, les humains, qui\ndonnez cet ordre.<f>"
+8700:135,Virgil,"[Virgil]So it's all the work of human\nbeings, huh.<f>","[Virgil]C'est donc la faute des humains,\nhein.<f>"
+8700:137,Virgil,"[Virgil]You feel different than the\nothers somehow,<f>","[Virgil]Tu te sens différente des autres,<f>"
+8700:139,Virgil,[Virgil]different from normal Realians.<f>,[Virgil]différente des Realians.<f>
+8700:141,Febronia,[Febronia]It's because I'm half-human.<f>,[Febronia]C'est parce que je suis à moitié\nhumaine.<f>
+8700:143,Virgil,[Virgil]Half-human?<f>,[Virgil]A moitié humaine ?<f>

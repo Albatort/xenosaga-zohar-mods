@@ -1,0 +1,16 @@
+id,context,original,text
+8695:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8695:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8695:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8695:113,Suou,[Suou]What happened?<f>,[Suou]Que s'est-il passé ?<f>
+8695:115,Shion,[Shion]Don't worry. It looks like my friends\nhave come to rescue me.<f>,[Shion]Ne vous inquiétez pas. On dirait\nque mes amis sont venus me\nsecourir.<f>
+8695:117,Suou,[Suou]That's a relief. Please take\ncare of my daughter.<f>,[Suou]Quel soulagement. Prenez soin de\nma fille.<f>
+8695:119,Shion,[Shion]I will. I promise.<f>,[Shion]D'accord. Je le promets.<f>
+8695:121,Jin,[Jin]Shion!<f>,[Jin]Shion !<f>
+8695:125,Shion,"[Shion]Dad, he-he came to rescue me.<f>","[Shion]Papa, il... il est venu me\ndélivrer.<f>"
+8695:127,Jin,"[Jin]Yes, I know.<f>","[Jin]Oui, je sais.<f>"
+8695:129,Shion,[Shion]He said he's gonna save Mom.<f>,[Shion]Il a dit qu'il allait sauver\nMaman.<f>
+8695:131,Shion,"[Shion]He said he'd protect his family, even\nif it meant sacrificing himself.<f>","[Shion]Et qu'il protégerait sa famille,\nmême s'il devait se sacrifier.<f>"
+8695:133,Jin,[Jin]Yes. Father worried about you\nuntil the very end.<f>,[Jin]Oui. Notre père a veillé sur toi\njusqu'à la fin.<f>
+8695:135,Shion,"[Shion]Jin, Shion is at the church. I have to\nrescue her.<f>","[Shion]Jin, Shion est à l'église. Je dois\nlui venir en aide.<f>"
+8695:137,Shion,[Shion]I have to keep my promise to Dad.<f>,[Shion]Je dois tenir la promesse que\nj'ai faite à Papa.<f>

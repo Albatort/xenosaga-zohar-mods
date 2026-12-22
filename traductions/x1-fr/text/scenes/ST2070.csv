@@ -1,0 +1,63 @@
+id,context,original,text
+ST2070:199,ST2070.<init>,"Press the switch?
+","Appuyer sur le bouton ?
+"
+ST2070:171,ST2070.<init>,"Do you know about this statue?
+","Savez-vous quelque chose à propos de cette statue ?
+"
+ST2070:222,ST2070.<init>,"This statue is a self-professed acquaintance of a classmate that lived next door to the second cousin of Director Gaignun, who built this town. So basically,
+it's a statue of someone who has nothing to do with
+this town.","Cette statue est une connaissance auto-proclamée d'un camarade de classe qui a vécu à côté du cousin issu de germains du Directeur Gaignun qui a construit cette ville. En fait,
+c'est la statue de quelqu'un qui n'a rien à voir avec
+cette ville."
+ST2070:226,ST2070.<init>,"Why is something like that here, you ask? If I knew that, it would make my life easier. It's such a nuisance. One day, I'm gonna knock that thing down, just you watch!","Vous me demandez pourquoi cette chose est ici ? Si je le savais, ça rendrait ma vie plus facile. C'est une telle nuisance. Un jour, je vais la renverser, vous verrez bien !"
+ST2070:194,ST2070.<init>,"Oh, it's dangerous to stand here. Everyone hits their head on the ladder that's lowered from above.",C'est dangereux de rester là. Tout le monde se cogne la tête sur l'échelle qui se détache de là-haut.
+ST2070:219,ST2070.<init>,"This bakery is one of the best on the Foundation. The bread's tasty, and the cute girl at the front draws in the customers. One thing about this bakery is that
+the baker is really odd.","Cette boulangerie est la meilleure de la Fondation. Le pain est savoureux, et la jolie fille au comptoir attire les clients. Le seul hic de cette boulangerie est que
+le boulanger est vraiment bizarre."
+ST2070:179,ST2070.<init>,"He's never shown himself in public, and there are very few people who have ever seen the baker, even among those living in this town!","Il ne se montre jamais en public, et il n'y a que très peu de personne à l'avoir vu, même parmi ceux qui vivent dans cette ville !"
+ST2070:196,ST2070.<init>,"Oh, yeah, there's one more local specialty here. That's Johnny there over by the sign! He comes by everyday to court Mina, the girl at the counter.","Oh, ouais, il y a encore une spécialité locale ici. Ce Johnny qui est là derrière le panneau ! Il vient tous les jours pour courtiser Mina, la fille du comptoir."
+ST2070:223,Mina,"Welcome! Would you like some freshly baked bread? It's very good! My father is extremely shy of strangers, but he's a great baker.","Bienvenue ! Voulez-vous du pain frais ? Il est très bon ! Mon père est extrêmement timide avec les étrangers, mais c'est un grand boulanger."
+ST2070:190,Mina,"My father is a tremendously shy person, so he never shows himself in public. People find that intriguing and there's all sorts of rumors going around.","Mon père est extrêmement timide, alors il ne se montre jamais en public. Les gens trouvent ça intriguant et toutes sortes de rumeurs circulent
+sur lui."
+ST2070:214,Mina,That somehow led to our popularity. It's really hard to figure this world out.,Ca a dû aussi participé à notre renommée. Il est difficile de comprendre comment tourne le monde.
+ST2070:189,ST2070.<init>,"Meow...
+","Miaou...
+"
+ST2070:180,Mina,Hey! You thieving cat! You ate our bread again!,Hé ! Espèce de voleur ! Tu as encore mangé du pain !
+ST2070:181,Mina,"Hey, Johnny, are you listening?","Hé, Johnny, tu m'as entendue ?"
+ST2070:229,Mina,"Your stray cat came by and stole bread from us again! Now, enough is enough!",Ton chat de gouttière nous a encore une fois volé du pain ! S'en est assez !
+ST2070:197,Mina,Please let Mr. King know that I'll be coming by to collect payment!,Tu diras à Mr. King que je viendrai récupérer ce qu'il nous doit !
+ST2070:225,Johnny,"What? You got a problem with me? If not, then hurry up and get lost! I'm not on exhibit, you know. Can't you even understand something as simple as that?",Quoi ? T'as un problème ? Non ? Tu veux ma photo ? Alors casse-toi ! Tu n'arrives pas à comprendre une chose aussi simple ?
+ST2070:186,Johnny,"If you're around, Mina will see me. Hurry up and get lost!","Si tu restes là, Mina va me voir. Alors dégage !"
+ST2070:192,Johnny,"Oh, Mina. You are so beautiful. Just watching you makes me...weak in the knees.","Oh, Mina. Tu es si belle. Rien que de te voir me fait... frémir."
+ST2070:193,ST2070.<init>,"Oh, is that man bothering you? The man sneaking around by the bakery is one of King's men. His name is Johnny. He thinks he's King's right hand man. I wonder if
+that's really true?","Oh, cet homme vous embête ? Ce gars qui traine autour de la boulangerie est un des hommes de King. Il s'appelle Johnny. Il croit être le bras droit de King. Je doute que
+ce soit la vérité..."
+ST2070:178,ST2070.<init>,"He seems to have a crush on the baker's daughter, but having to look at that pathetic display everyday will make any love fade.","Il a l'air attiré par la fille du boulanger, mais son attitude ferait fuir n'importe qui."
+ST2070:188,ST2070.<init>,"King? He's the leader of the roughnecks that control this town. He never lifts a finger to work and just plays with his cat all day. He's a complete softy
+around that cat.","King ? C'est le leader des durs à cuire qui contrôlent la ville. Il n'a jamais levé le petit doigt et joue avec son chat à longueur de journée. Il est vraiment fleur bleue
+avec ce chat."
+ST2070:195,ST2070.<init>,"Oh, yeah, there was a time when he was going around saying that he gave Gaignun his directorship position.","Oh, ouais, pendant un temps il racontait qu'il allait donner à Gaignun son poste de directeur."
+ST2070:228,ST2070.<init>,"You're a tourist, right? There're a lot of things to see on the Foundation.","Vous êtes des touristes, pas vrai ? Il y a plein de choses à voir sur la Fondation."
+ST2070:175,ST2070.<init>,"First, there's the colony skyscraper called the Durandal! There's also the beach and the large A.G.W.S. maintenance facility.","Avant tout, il y a le gratte-ciel appelé le Durandal ! Il y a aussi la plage et la grande usine de maintenance pour A.G.W.S."
+ST2070:220,ST2070.<init>,This has got to be the most interesting colony around!,On doit être la colonie la plus intéressante du coin !
+ST2070:221,ST2070.<init>,This is a cleaners. It's not the sort of shop tourists visit.,C'est un pressing ici. Ce n'est pas ce que les touristes viennent voir d'habitude.
+ST2070:184,ST2070.<init>,I won't stop you though if you insist on seeing it. Be my guest.,Mais je ne vous empêcherais pas d'entrer si vous insistez. Je vous en prie.
+ST2070:183,ST2070.<init>,Hmm? This place? This is King's warehouse.,Hum ? Cet endroit ? C'est l'entrepôt de King.
+ST2070:218,ST2070.<init>,There's a swarm of thugs inside.,Il y a toute une bande de brutes à l'intérieur.
+ST2070:187,ST2070.<init>,"If you've got no business in there, you're better off staying out.","Si vous n'avez rien à y faire, vous feriez mieux de ne pas y entrer."
+ST2070:182,ST2070.<init>,"Hmm, there's a treasure box on the roof of this building. But how to get to it?","Hum, il y a un coffre sur le toit de ce bâtiment. Mais comment s'y rendre ?"
+ST2070:185,ST2070.<init>,"I've lived in this town for years, but I still haven't been able to get to the roof of that building. I wonder who put it up there?","J'ai vécu dans cette ville pendant des années, mais je n'ai jamais réussi à monter sur le toit de ce bâtiment. Qui a bien pu le placer là ?"
+ST2070:227,ST2070.<init>,You guys outsiders? Seems like it's your first time to the Foundation.,Vous êtes des étrangers ? On dirait que c'est votre première fois à la Fondation.
+ST2070:217,ST2070.<init>,Then let this knowledgeable old woman tell you something interesting.,Alors laissez cette vieille femme bien informée vous dire quelque chose d'intéressant.
+ST2070:216,ST2070.<init>,"The Foundation, you see...can actually move around.",La Fondation... peut se déplacer.
+ST2070:215,ST2070.<init>,"That's right, when the Durandal docks with the colony, the Foundation can go anywhere it pleases.","C'est ça, lorsque le Durandal s'amarre avec la colonie, La Fondation peut aller où bon lui semble."
+ST2070:173,ST2070.<init>,"Ever since the Miltian Conflict, the Foundation has been all over space, taking care of the aftermath of the conflict.","Depuis le Conflit Miltian, la Fondation a parcouru l'espace pour s'occuper des séquelles du conflit."
+ST2070:191,ST2070.<init>,"Of course, the Durandal did most of the fighting, so the colony itself was never in harm's way.","Bien sûr, le Durandal se charge de la plupart des combats pour que la colonie ne soit jamais en danger."
+ST2070:224,ST2070.<init>,"Well, even this old woman doesn't know any more details than that.",Même cette vieille femme ne connaît pas plus de détails que ça.
+ST2070:198,ST2070.KickEvent,"Press
+Don't press
+","Appuyer
+Ne pas appuyer
+"

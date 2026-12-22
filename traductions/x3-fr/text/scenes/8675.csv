@@ -1,0 +1,9 @@
+id,context,original,text
+8675:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8675:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8675:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8675:113,chaos,[chaos]It looks like things have gotten\nquite hectic here.<f>,[chaos]C'est devenu assez mouvementé\nici.<f>
+8675:115,Jr.,[Jr.]The URTVs are descending. This is\ngoing to be a battlefield soon.<f>,[Jr.]Les URTV arrivent. Ca va bientôt\nêtre un champ de bataille.<f>
+8675:117,Jr.,"[Jr.]In a few hours, Federation troops will\nenter Labyrinthos.<f>","[Jr.]Dans quelques heures, les troupes\nde la Fédération vont entrer dans\nLabyrinthos.<f>"
+8675:119,Jr.,[Jr.]There's no time to lose.<f>,[Jr.]Pas de temps à perdre.<f>
+8675:121,Jr.,[Jr.]We have to hurry and rescue Shion!<f>,[Jr.]Nous devons nous dépêcher de\nsecourir Shion !<f>

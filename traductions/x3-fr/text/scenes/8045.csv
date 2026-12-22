@@ -1,0 +1,59 @@
+id,context,original,text
+8045:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8045:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8045:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8045:113,Juli,[Juli]This is awful.<f>,[Juli]C'est terrible.<f>
+8045:115,Helmer,[Helmer]Yes. This battle resulted in the\ndestruction of the 87th Division\nfleet.<f>,[Helmer]Oui. Cette bataille eut pour\nrésultat la destruction de\nla 87ème flotte de la Division.<f>
+8045:117,Helmer,"[Helmer]Now the Michtam system has,\nfor all practical purposes, fallen\nunder Ormus control.<f>",[Helmer]Le système Michtam est maintenant\ntombé sous le contrôle d'Ormus.<f>
+8045:119,Juli,[Juli]And so history repeats itself. It's\nthe exact same situation as one\nhundred years ago.<f>,[Juli]Et l'histoire se répète. C'est\nexactement la même situation\nqu'il y a 100 ans.<f>
+8045:121,Helmer,"[Helmer]As long as people have self-\npreservation instincts, there will\nalways be conflicts.<f>","[Helmer]Tant que les gens possèderont\nun instinct de survie, il y aura\ntoujours des conflits.<f>"
+8045:123,Helmer,[Helmer]The consciousness that makes\nus who we are is an inseparable\npart of life.<f>,"[Helmer]Notre conscience, qui fait de\nnous ce que nous sommes,\nfait partie de la vie.<f>"
+8045:125,Helmer,[Helmer]Only death awaits people who\nabandon their human nature.<f>,[Helmer]Seule la mort attend ceux qui\nabandonnent leur nature humaine.<f>
+8045:127,Juli,"[Juli]So everything is dictated by the\nlaws of nature? That does sound\nlike you, Helmer.<f>","[Juli]Selon toi, tout est dicté par\nles lois de la nature ? Je te\nreconnais bien là, Helmer.<f>"
+8045:129,Juli,[Juli]But even that is in danger of\nbeing destroyed by the Gnosis.\nIf things continue on like this--<f>,[Juli]Mais même la nature risque d'être\ndétruite par les Gnosis. Si\nça continue comme ça...<f>
+8045:131,Helmer,[Helmer]That's what the Zohar Project is\nfor.<f>,[Helmer]C'est pour ça qu'il y a\nle Projet Zohar.<f>
+8045:133,Helmer,[Helmer]I hear that the Tactical Warship\nMerkabah is already complete.<f>,[Helmer]Il parait que le Vaisseau de\nGuerre Tactique Merkabah est\ndéjà prêt.<f>
+8045:135,Juli,"[Juli]According to the remaining\nfragments of the Y-Data,<f>","[Juli]D'après les fragments récupérés\ndes Données Y,<f>"
+8045:137,Juli,"[Juli]the Merkabah, just like the Proto\nMerkabah, is a device that\nexisted since ancient times.<f>","[Juli]le Merkabah, tout comme\nle Proto Merkabah, est un\nappareil qui existe depuis\nla nuit des temps.<f>"
+8045:139,Juli,[Juli]And Dmitri decided to turn it\ninto a weapon.<f>,[Juli]Et Dimitri a décidé de\nle modifier en arme.<f>
+8045:141,Juli,"[Juli]When Albedo obtained the\nY-Data from MOMO's\nsubconscious domain,<f>","[Juli]Lorsque Albedo a extrait les\nDonnées Y du domaine\nsubconscient de MOMO,<f>"
+8045:143,Juli,[Juli]Dmitri obtained it as well by\nsome unknown method.<f>,[Juli]Dimitri les a également obtenues\npar on ne sait quel moyen.<f>
+8045:145,Helmer,[Helmer]That bastard Dmitri! Who\nwould've thought he would use\nJoachim's dark relics?<f>,[Helmer]Cet enfoiré de Dimitri ! Qui\naurait pu penser qu'il utiliserait\nles reliques obscures de Joachim ?<f>
+8045:147,Helmer,[Helmer]This must be hard on you.<f>,[Helmer]Ca ne doit pas être facile\npour toi.<f>
+8045:149,Juli,[Juli]I'm more worried about how\nMOMO would feel if she learned\nabout this.<f>,[Juli]Je m'inquiète plus pour MOMO\nsi jamais elle venait à\nl'apprendre.<f>
+8045:151,Juli,[Juli]I can't bear to see her sad.<f>,[Juli]Je ne supporte pas de la\nvoir triste.<f>
+8045:153,Helmer,[Helmer]You're a good mother.<f>,[Helmer]Tu es une bonne mère.<f>
+8045:155,Juli,"[Juli]Well, I'm trying.<f>",[Juli]J'essaie.<f>
+8045:157,Helmer,"[Helmer]I'm sorry, but I will need you to\nkeep an eye on Dmitri a little\nwhile longer.<f>","[Helmer]Je suis désolé, mais je vais avoir\nbesoin de toi un peu plus longtemps\npour garder un œil sur Dimitri.<f>"
+8045:159,Juli,[Juli]Isn't this sort of job your\nspecialty?<f>,[Juli]Ce n'était pas ta spécialité ?<f>
+8045:161,Helmer,"[Helmer]Perhaps in the past. Now, I'm the\nMiltian Representative. I can't\nmake any moves out in the open.<f>","[Helmer]Avant peut-être. Désormais, je\nsuis le Représentant de Miltia.\nJe suis pieds et poings liés.<f>"
+8045:163,Helmer,[Helmer]Just restraining the Salvator\nfaction in Parliament keeps my\nhands full.<f>,[Helmer]Je suis déjà débordé rien que de\nretenir la faction Salvator au\nParlement.<f>
+8045:165,Juli,[Juli]You have my sympathy. Farewell.<f>,[Juli]Toutes mes condoléances. Adieu.<f>
+8045:167,Canaan,[Canaan]Are you busy?<f>,[Canaan]Vous êtes occupée ?<f>
+8045:169,Juli,"[Juli]Canaan. No, it's fine.<f>","[Juli]Canaan. Non, c'est bon.<f>"
+8045:171,Juli,[Juli]Have you found any information\nabout the object?<f>,[Juli]As-tu trouvé quelque chose\nà propos de cette chose ?<f>
+8045:173,Canaan,[Canaan]This is what it looks like under\nthe U.M.N. resonating telescope\nat maximum magnification.<f>,[Canaan]Voilà à quoi ça ressemble sous\nla résonance du télescope U.M.N.\navec un grossissement maximal.<f>
+8045:175,Canaan,"[Canaan]According to the information\nwe obtained unofficially from\nVector,<f>","[Canaan]Selon les informations\nofficieuses que nous avons\nobtenues de Vector,<f>"
+8045:177,Canaan,[Canaan]this object is called Rennes-le-\nChâteau.<f>,[Canaan]cette chose est appelée\nRennes-le-Château.<f>
+8045:179,Canaan,"[Canaan]There's no way to prove this, but\napparently, it's a landmass that\nbelonged to Lost Jerusalem.<f>","[Canaan]Il n'y a aucun moyen de le prouver,\nmais apparemment, c'est un\nmorceau terrestre appartenant à\nla Jerusalem Perdue.<f>"
+8045:181,Juli,"[Juli]Even if, as you say, this is in fact\na relic of Lost Jerusalem,<f>","[Juli]Même si, comme tu le dis,\nil s'agit bien d'un vestige de\nla Jerusalem Perdue,<f>"
+8045:183,Juli,[Juli]why has it appeared now?<f>,[Juli]pourquoi apparait-il maintenant ?<f>
+8045:185,Canaan,[Canaan]There is also a record of an\nunusual number of Gnosis\nappearing in that region of space.<f>,[Canaan]Nous avons également enregistré\nl'apparition d'un nombre inhabituel\nde Gnosis dans cette zone.<f>
+8045:187,Canaan,[Canaan]Ormus appears interested in it as\nwell. There's likely to be some\nconnection.<f>,[Canaan]Ormus a l'air de s'en intéresser\naussi. Il doit y avoir un lien.<f>
+8045:189,Canaan,[Canaan]The only way to obtain more\ndata on it is to make direct\ncontact with the target.<f>,[Canaan]La seule façon d'acquérir plus\nde données dessus et de\nse rendre sur place.<f>
+8045:191,Canaan,[Canaan]What do you propose about\nassembling an expedition team?<f>,[Canaan]Que diriez-vous de rassembler\nune équipe d'expédition ?<f>
+8045:193,Juli,[Juli]I've already commissioned the\nKukai Foundation.<f>,[Juli]J'ai déjà commandité\nla Fondation Kukai.<f>
+8045:195,Juli,[Juli]This isn't public due to the number\nof Ormus members in the military\nand Parliament.<f>,[Juli]Cela n'a pas été rendu public à\ncause du nombre de membres\nd'Ormus chez les militaires et\nau Parlement.<f>
+8045:197,Canaan,[Canaan]A wise decision.<f>,[Canaan]Sage décision.<f>
+8045:199,Juli,[Juli]Was Shion doing well?<f>,[Juli]Est-ce que Shion va bien ?<f>
+8045:201,Canaan,"[Canaan]Yes, she seemed fine.<f>","[Canaan]Oui, ca a l'air d'aller.<f>"
+8045:203,Canaan,[Canaan]Though I am not sure if I approve\nof her new associates.<f>,[Canaan]Même si je ne suis pas sûr\nd'approuver ses nouveaux\nassociés.<f>
+8045:205,Juli,"[Juli]Ah, Scientia. Their technical skills\nare impressive.<f>","[Juli]Ah, Scientia. Leurs compétences\nsont impressionnantes.<f>"
+8045:207,Juli,[Juli]Vector has been acting suspiciously\nsince the Gnosis terrorism.<f>,[Juli]Vector agit bizarrement\ndepuis la terreur Gnosis.<f>
+8045:209,Juli,[Juli]We'll use anything we can in order\nto find the truth. Even outlaws.<f>,[Juli]Nous allons tout mettre en œuvre\npour découvrir la vérité. Même\ndes choses illégales.<f>
+8045:211,Juli,[Juli]Please continue your investigation\non the U.M.N.<f>,[Juli]Continue d'enquêter sur l'U.M.N.<f>
+8045:213,Juli,"[Juli]It must be difficult for you since you\nwere born at Vector, but there's no\none else I can ask.<f>","[Juli]Ca doit être difficile pour toi\nvu que tu es né chez Vector, mais\ntu es le seul à qui je peux\nle demander.<f>"
+8045:215,Canaan,[Canaan]I'm currently under the\njurisdiction of the Miltian\ngovernment.<f>,[Canaan]Je suis actuellement sous\nla juridiction du gouvernement\nMiltian.<f>
+8045:217,Canaan,[Canaan]And I've also received orders\nfrom Representative Helmer\nto cooperate with you.<f>,[Canaan]Et j'ai reçu pour ordre du\nReprésentant Helmer de coopérer\navec vous.<f>
+8045:219,Canaan,[Canaan]Do not worry about me.<f>,[Canaan]Ne vous inquiétez pas pour moi.<f>
+8045:221,Juli,[Juli]Thank you.<f>,[Juli]Merci.<f>

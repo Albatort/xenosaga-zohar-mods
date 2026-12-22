@@ -1,0 +1,33 @@
+id,context,original,text
+8650:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8650:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8650:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8650:115,Jin,"[Jin]Allen, how long are you going\nto stand there?<f>","[Jin]Allen, combien de temps vas-tu\nrester là ?<f>"
+8650:117,Allen,"[Allen]Uh, um, why didn't you go back and\nrescue the Chief?<f>",[Allen]Euh... hum... pourquoi vous n'y\nretournez pas pour secourir\nle Chef ?<f>
+8650:119,Allen,"[Allen]If you'd gone right back, you might\nhave been able to get to her.<f>","[Allen]Si vous y étiez retournés tout\nde suite, vous auriez peut-être\npu la ramener.<f>"
+8650:121,Jin,[Jin]We can't put everyone in danger\nbecause of Shion's selfish actions.<f>,[Jin]Nous ne pouvons risquer la vie\nde tout le monde à cause de\nl'égoïsme de Shion.<f>
+8650:123,Allen,[Allen]But why aren't we going to rescue her\nnow?<f>,[Allen]Mais pourquoi n'allons-nous pas\nla sauver tout de suite ?<f>
+8650:125,Jin,"[Jin]After our infiltration, the\nsecurity at Labyrinthos has\nbeen increased.<f>","[Jin]Après notre infiltration, la\nsécurité de Labyrinthos a été\nrenforcée.<f>"
+8650:127,Jin,"[Jin]If we make any rash moves,\nwe'll only make the situation\nworse.<f>","[Jin]Si nous sommes imprudents,\nnous ne ferons qu'aggraver\nla situation.<f>"
+8650:129,Allen,"[Allen]I understand that, but while we're\ncalmly talking about this, the Chief\nis in danger.<f>","[Allen]Je le comprends, mais pendant\nque nous en discutons calmement,\nle Chef est en danger.<f>"
+8650:131,Allen,[Allen]Aren't you worried about your sister?!<f>,[Allen]N'es-tu pas inquiet pour\nta sœur ?<f>
+8650:134,Allen,"[Allen]Ah, I-I'm sorry. I didn't mean that.<f>","[Allen]Ah, je... excuse-moi. Ce n'est\npas ce que je voulais dire.<f>"
+8650:136,Jin,"[Jin]Allen, everyone's worried about\nher.<f>","[Jin]Allen, tout le monde est inquiet\npour elle.<f>"
+8650:138,Jin,"[Jin]During the Gnosis terrorism,\nShion learned that our father\nbetrayed the Federation...<f>","[Jin]Pendant la terreur Gnosis, Shion\na appris que notre père avait\ntrahi la Fédération...<f>"
+8650:140,Jin,[Jin]and handed over Lemegeton to\nthe U-TIC. I've kept his\ninvolvement with U-TIC from her.<f>,[Jin]et remis Lemegeton à l'U-TIC.\nJe lui ai caché son implication\navec l'U-TIC.<f>
+8650:142,Jin,[Jin]Her actions are not based on\nconviction.<f>,[Jin]Ses actions ne reposent sur\naucune certitude.<f>
+8650:144,Jin,[Jin]Rather she's acting out of spite\ntoward our father and me.<f>,[Jin]Elle agit plutôt par méchanceté\ncontre notre père et moi.<f>
+8650:146,Jin,[Jin]Convictions built on a weak\nfoundation like that will crumble\nat the slightest provocation.<f>,[Jin]Des certitudes aussi faibles\ns'effondreront à la moindre\nprovocation.<f>
+8650:148,Jin,"[Jin]Thus, I'm worried. The truth that\nawaits her...<f>","[Jin]Donc, je suis inquiet.\nLa vérité qui l'attend...<f>"
+8650:150,Jin,[Jin]I have a feeling there's\nsomething here that Shion must\nnot be allowed to know.<f>,[Jin]J'ai l'impression qu'il y a\nquelque chose que Shion ne doit\npas savoir.<f>
+8650:152,Allen,[Allen]What do you mean?<f>,[Allen]Que veux-tu dire ?<f>
+8650:154,Jin,[Jin]I don't know what it is yet.<f>,[Jin]Je ne sais pas encore ce que\nc'est.<f>
+8650:156,Jin,[Jin]But I'm concerned about the way\nshe's been fainting lately.<f>,[Jin]Mais je m'inquiète à propos de\nses évanouissements.<f>
+8650:158,Allen,[Allen]You mean the way she's been\nfatigued?<f>,[Allen]Tu parles de ses coups de\nfatigue ?<f>
+8650:160,Jin,"[Jin]If that's all it is, I wouldn't be\nworried about it.<f>","[Jin]Si ce n'était que ça, je ne m'en\ninquiéterais pas.<f>"
+8650:163,Jin,[Jin]Her mother had the same\nsymptoms.<f>,[Jin]Sa mère avait les mêmes\nsymptômes.<f>
+8650:165,Allen,[Allen]The Chief has the same illness as her\nmother?<f>,[Allen]Le Chef a la même maladie que\nsa mère ?<f>
+8650:167,MOMO,[MOMO]Jin! Shion's in trouble!<f>,[MOMO]Jin ! Shion a des ennuis !<f>
+8650:169,Allen,[Allen]What?!<f>,[Allen]Quoi ?<f>
+8650:171,Jin,[Jin]What is it?<f>,[Jin]Qu'y a-t-il ?<f>
+8650:173,MOMO,"[MOMO]Febronia's here. Please, come to\nthe bridge!<f>",[MOMO]Febronia est là.\nVenez sur le pont !<f>

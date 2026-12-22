@@ -1,0 +1,5 @@
+id,context,original,text
+8245:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8245:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8245:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8245:113,Shion,[Shion]Looks like it's about time. I'd\nbetter hurry to the spaceport.<f>,[Shion]On dirait qu'il est l'heure d'y\naller. Je ferais mieux de me\ndépêcher d'aller au spatioport.<f>

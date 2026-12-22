@@ -1,0 +1,29 @@
+id,context,original,text
+2190:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2190:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2190:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2190:125,"talk.Msg, talk window",Move?<f>,Utiliser l'ascenseur ?<f>
+2190:126,"talk.Msg, talk window",Place a hand on the pedestal?<f>,Poser une main sur le piédestal ?<f>
+2190:127,"talk.Think, thought window","There are walls with four colors. Press the center\nswitch on the upper layer while opening and\nclosing the walls. There are two sides to the\nwalls. The side with the red symbol is the front.\nPress <○> when the wall is facing front to\nclose or open.\n\nOpening or closing one wall will result in opening\nor closing of all walls with the same color. If one\nof the group is completely surrounded by walls,\nyou will lose the treasure box.\n\nThe communication crystal in each room has\na reset function.","Il y a des murs de différentes couleurs. Un mur possède\ndeux côtés. Une marque rouge au sol distingue l'avant\nde l'arrière du mur. Appuyez sur <○> en faisant face\nà l'avant d'un mur pour l'ouvrir. Le but est d'ouvrir\nla porte blanche en y faisant face.\n\nL'ouverture ou la fermeture d'un mur entraînera\nl'ouverture ou la fermeture de tous les murs de\nla même couleur. Si l'un des membres du groupe est\ncomplètement entouré de murs, vous perdrez le coffre.\n\nLes cristaux de communication ont une fonction de\nréinitialisation."
+2190:128,"talk.Msg, talk window",What would you like to do?<f>,Que voulez-vous faire ?<f>
+2190:129,"talk.Sel, choices",Communicate to Jr.\nRestart\nConfirm Jr.'s status\nCancel,Contacter Jr.\nRecommencer\nObserver la position de Jr.\nAnnuler
+2190:130,"talk.Sel, choices",Communicate to Shion\nRestart\nConfirm Shion's status\nCancel,Contacter Shion\nRecommencer\nObserver la position de Shion\nAnnuler
+2190:131,"talk.Msg, talk window",There is no need to open\ncommunications.,Il n'est pas nécessaire\n de communiquer.
+2190:132,"talk.Msg, talk window",Release the power of the symbol.<f>,Libère la puissance du symbole ?<f>
+2190:133,Shion,"[Shion]Jr., the exit opened!","[Shion]Jr., la sortie s'est ouverte !"
+2190:134,Jr.,"[Jr.]All right, we're heading up\nthere now! Let's meet up!","[Jr.]Compris, nous montons !\nA tout de suite !"
+2190:135,Shion,[Shion]We've finally made it.,[Shion]Nous avons enfin réussi !
+2190:136,Jr.,[Jr.]Dammit! We're surrounded.,[Jr.]Merde ! On est encerclés.
+2190:137,Shion,[Shion]Too bad. Looks like we're surrounded.,[Shion]Quel dommage. Nous sommes encerclés.
+2190:138,Shion,[Shion]It's a dead end. What do\nwe do now?,[Shion]C'est un cul de sac. Que\nfaisons-nous maintenant ?
+2190:139,Shion,[Shion]What's this light blue wall? It might\nnot be a good idea to touch it.,[Shion]Qu'est-ce que c'est que ce mur bleu ?\nIl vaut peut-être mieux ne pas y toucher.
+2190:140,Shion,[Shion]I wonder what Jr. and the others are doing.,[Shion]Je me demande ce que font Jr. et les autres.
+2190:141,Jr.,[Jr.]Looks like we're blocked again.,[Jr.]On dirait qu'on est encore bloqués.
+2190:142,Jr.,[Jr.]Hmm? What's this green wall?,[Jr.]Hmm ? C'est quoi ce mur vert ?
+2190:143,Jr.,[Jr.]I'll try touching it.,[Jr.]Je vais essayer de le toucher.
+2190:144,Shion,[Shion]All the doors of the same color opened!,[Shion]Toutes les portes de la même couleur se sont\nouvertes !
+2190:145,Shion,"[Shion]Hey, there's something\nwritten on this tablet.","[Shion]Hé, il y a une inscription sur cette tablette."
+2190:146,Shion,[Shion]I get it.,[Shion]J'ai compris.
+2190:147,Shion,[Shion]I'll test it by opening\nthis blue door.,[Shion]Je vais tester ça en ouvrant\ncette porte bleue.
+2190:148,Shion,[Shion]Hmm. It doesn't look like\nthere's a wall we can open.,[Shion]Hmm. Je ne suis pas du bon côté\nde ces murs pour les ouvrir.
+2190:149,Shion,"[Shion]Jr., can you hear me?","[Shion]Jr., tu m'entends ?"

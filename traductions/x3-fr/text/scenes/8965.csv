@@ -1,0 +1,13 @@
+id,context,original,text
+8965:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8965:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8965:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8965:113,Vector Researcher,[Vector Researcher]What happened?!<f>,[Chercheur de Vector]Que s'est-il passé ?<f>
+8965:115,Vector Researcher,[Vector Researcher]I don't know! The energy flow from\nthe reactor suddenly cut off!<f>,[Chercheur de Vector]Je ne sais pas ! Le flux d'énergie\ndu réacteur s'est brusquement\ncoupé !<f>
+8965:117,Vector Researcher,[Vector Researcher]What about the sub-reactor?!<f>,[Chercheur de Vector]Et le réacteur secondaire ?<f>
+8965:119,Vector Researcher,[Vector Researcher]We're executing an emergency\nstartup!<f>,[Chercheur de Vector]On exécute un démarrage\nd'urgence !<f>
+8965:121,Vector Researcher,[Vector Researcher]Send all the sub-reactor's power to\natmosphere maintenance and\nlife-support!<f>,[Chercheur de Vector]Envoyez toute la puissance du\nréacteur secondaire sur la gestion\nde l'atmosphère et le système de\nsurvie !<f>
+8965:123,Miyuki,[Miyuki]Togashi! What's going on?\nWhy did the lights suddenly\ngo out?!<f>,[Miyuki]Togashi ! Que se passe-t-il ?\nPourquoi les lumières se sont\néteintes ?<f>
+8965:125,Togashi,"[Togashi]I don't know. From what I heard, the\nreactor disappeared or something.<f>","[Togashi]Je ne sais pas. De ce que j'ai\nentendu, le réacteur a disparu.<f>"
+8965:127,Miyuki,"[Miyuki]What?! What's gonna happen to\nus?! Togashi, do something!<f>","[Miyuki]Quoi ? Que va-t-il nous arriver ?\nTogashi, fais quelque chose !<f>"
+8965:129,Togashi,[Togashi]What do you want me to do?<f>,[Togashi]Que veux-tu que je fasse ?<f>

@@ -1,0 +1,8 @@
+id,context,original,text
+sc5090:0,talk.msgDtl,Board the E.S.?,E.S. betreten?
+sc5090:1,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc5090:2,talk.msgDtl,Exit the E.S.?,E.S. verlassen?
+sc5090:5,【A.M.W.S. Elevator Power Switch】,[【A.M.W.S. Elevator Power Switch】]Turn the power on?,[【A.M.W.S.-Fahrstuhlenergieschalter】]Den Strom einschalten?
+sc5090:6,talk.smsg,The A.M.W.S. elevator is now operational.,Der A.M.W.S.-Fahrstuhl ist jetzt betriebsbereit.
+sc5090:7,【A.M.W.S. Elevator Power Switch】,[【A.M.W.S. Elevator Power Switch】]The power is already on.,[【A.M.W.S-Fahrstuhlenergieschalter】]Der Strom ist bereits eingeschaltet.
+sc5090:8,talk.msgDtl,Use the elevator?,Den Fahrstuhl benutzen?

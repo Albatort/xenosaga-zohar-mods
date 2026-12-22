@@ -1,0 +1,9 @@
+id,context,original,text
+1010:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1010:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1010:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1010:126,Shion,"[Shion]Oh, this plate is a save point.<f>","[Shion]Oh, cette plaque est un point de sauvegarde.<f>"
+1010:127,Shion,[Shion]Coming into contact will recover my\nHP and EP. I can save my current\nprogress by pressing <○>.,[Shion]Il faut passer dessus pour récupérer les HP et EP.\nJe peux sauvegarder en appuyant sur <○>.
+1010:128,Shion,[Shion]Hmm...I can't go any further.<f>,[Shion]Hum... Je ne peux plus avancer.<f>
+1010:129,Shion,[Shion]It's probably faster to just destroy this\nthan to find another route.,[Shion]Ca ira certainement plus vite de détruire ça\nque de trouver un autre accès.
+1010:131,Shion,"[Shion]Anything that can be destroyed will\nbe locked-on automatically, so just\npress <□> to destroy it.",[Shion]Tout ce qui peut être détruit sera visé\nautomatiquement. Appuie sur <□> pour le détruire.

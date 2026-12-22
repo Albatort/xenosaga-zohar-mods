@@ -1,0 +1,11 @@
+id,context,original,text
+ST2870:162,ST2870.<init>,There is a button. Press it?,Il y a un bouton. Appuyer dessus ?
+ST2870:161,ST2870.<init>,Operate the elevator?,Utiliser l'ascenseur ?
+ST2870:158,MOMO,"I am not feeling well, so please exclude me from the battle members. Please.","Je ne me sens pas bien, ne m'inclus pas dans l'équipe de combat. S'il te plaît."
+ST2870:163,MOMO,Umm...,Hum...
+ST2870:159,MOMO,"I am not feeling well, so please exclude me from the battle members. Thank you.","Je ne me sens pas bien, ne m'inclus pas dans l'équipe de combat. Merci."
+ST2870:165,MOMO,Yes...,Oui...
+ST2870:160,Shion,"MOMO, are you okay?","MOMO, tout va bien ?"
+ST2870:164,ST2870.yesno,"Yes
+No","Oui
+Non"

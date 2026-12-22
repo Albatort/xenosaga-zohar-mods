@@ -1,0 +1,8 @@
+id,context,original,text
+HAK_B12:3,"robo.msgOpen, battle message",Stop the enemy's special attack by using two special attacks!,Arrêtez l'attaque spéciale de l'ennemi\nen utilisant deux attaques spéciales !
+HAK_B12:4,"robo.msgOpen, battle message",Unable to execute special attacks!,Impossible d'effectuer une attaque spéciale !
+HAK_B12:5,"robo.msgOpen, battle message",Prodigium will be invoked upon the\nsinner who bears the seal!,Prodigium sera invoqué sur celui\nqui porte le sceau du pécheur !
+HAK_B12:11,"robo.msgOpen, battle message",Divine wrath shalt smite the sinner who bears the seal.,Divine wrath frappera celui qui porte le sceau du pécheur.
+HAK_B12:13,"robo.dispSkillName, skill name","Speed, Evasion, and Accuracy increased!","Vitesse, Esquive, et Précision augmentées !"
+HAK_B12:15,"robo.dispSkillName, skill name",Seal Program,Programme du Sceau
+HAK_B12:18,"robo.dispSkillName, skill name",Anima Awakening,Eveil de l'Anima

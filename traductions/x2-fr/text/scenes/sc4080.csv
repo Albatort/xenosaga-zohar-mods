@@ -1,0 +1,45 @@
+id,context,original,text
+sc4080:1,Sheila,[Sheila]Please hurry and catch those mice!,"[Sheila]Dépêche-toi d'attraper ces souris, s'il te plaît !"
+sc4080:2,Sheila,"[Sheila]It's so strange! I do regular pest control, so why am I having problems with mice?","[Sheila]C'est vraiment étrange ! Je contrôle toujours pour voir s'il y a de la vermine ou pas, alors, pourquoi est-ce que je me retrouve infestée de souris ?"
+sc4080:3,Sheila,"[Sheila]Dominic is going to be a big brother, but he still acts like a little baby. I just don't know what to do with him.","[Sheila]Dominic va être grand frère, mais il se comporte encore comme un petit bébé. Je ne sais vraiment pas quoi faire de lui."
+sc4080:4,Dominic,"[Dominic]Mommy has been mean to me lately. She says, ""Act more like a big brother."" I don't have any little brothers or sisters, so how am I supposed to do that?! ","[Dominic]Maman est méchante avec moi, depuis quelque temps. Elle dit qu'il faut que je me comporte comme un grand frère, mais je n'ai pas de petits frères ou de petites soeurs, alors, comment je suis censé faire ?"
+sc4080:5,Dominic,[Dominic]M...mice? What are you talking about? I don't know anything about them!,[Dominic]Des... des souris ? Qu'est-ce que vous racontez ? Je ne suis pas au courant !
+sc4080:6,Dominic,[Dominic]It's Mommy's fault. She always leaves me all by myself.,[Dominic]C'est la faute de maman ! Elle me laisse toujours tout seul !
+sc4080:7,Kagari,"[Kagari]There have been mice in the attic lately! If we had a cat or something, I'm sure they'd keep away.","[Kagari]Il y a des souris au grenier, depuis quelque temps. Si nous avions un chat, sûr qu'elles ne viendraient pas s'installer là !"
+sc4080:8,Kagari,"[Kagari]Me? I'm Kagari. I help out at Lavare sometimes. Right now I've got those mice in the attic on my mind. I think I'm going to go out and try to find an aggressive, rough-and-tumble kind of cat!","[Kagari]Moi ? Je m'appelle Kagari. J'aide à la blanchisserie Lavare, de temps en temps. En ce moment, je ne pense qu'à ces souris installées au grenier. Je crois que je vais essayer d'aller trouver un gros matou pour les chasser !"
+sc4080:9,Kagari,[Kagari]What? You've brought a cat? It's aggressive and should be good at catching mice? All right! I'll take it!,"[Kagari]Quoi ? Tu as un chat avec toi ? Et en plus, il est agressif et devrait chasser les souris ? Très bien, je le prends !"
+sc4080:10,talk.smsg,You found an owner for Rebour!,Tu as trouvé un maître pour Rebour !
+sc4080:11,Kagari,"[Kagari]Ah! He certainly is rough! I'd better tell Grandma Amber in the attic about him, too!",[Kagari]C'est sûr que c'est un vrai gros matou ! Il vaut mieux que je dise à Mamie Amber qu'il est dans le grenier.
+sc4080:12,Kagari,"[Kagari]But, to tell you the truth, I don't think he's going to be able to get rid of those mice! Oh, well, at least he'll be a lot of fun to play with!","[Kagari]Mais, à vrai dire, je le sens capable de nous débarrasser de toutes ces souris ! Et puis, j'adore jouer avec lui !"
+sc4080:13,Nikita,"[Nikita]Yes, what is it? You want to rent a maid uniform? Did Caito happen to send you? Which one would you like?",[Nikita]Oui ? Qu'est-ce que c'est ? Tu veux me louer un uniforme de soubrette ? C'est Caito qui t'envoie ? Dis-moi quel est le modèle qui t'intéresse.
+sc4080:14,talk.menuAddItem,Blue Maid Uniform\nPink Maid Uniform\nBlack Maid Uniform\nAqua Maid Uniform\nLet me think about it.,Uniforme bleu de soubrette.\nUniforme de soubrette rose bonbon.\nUniforme noir de soubrette.\nUniforme de soubrette bleu océan.\nIl faut que j'y réfléchisse...
+sc4080:15,Nikita,"[Nikita]Here you go, a blue maid uniform! Take good care of it! ♪","[Nikita]Tiens, voilà un bel uniforme de soubrette de couleur bleue ! Prends-en bien soin, surtout ! ♪"
+sc4080:16,talk.smsg,You obtained a Blue Maid Uniform!,Tu as obtenu un uniforme bleu de soubrette !
+sc4080:17,Nikita,"[Nikita]Here you go, a pink maid uniform! Take good care of it! ♪","[Nikita]Tiens, voilà un bel uniforme de soubrette de couleur rose bonbon ! Prends-en bien soin, surtout ! ♪"
+sc4080:18,talk.smsg,You obtained a Pink Maid Uniform!,Tu as obtenu un uniforme de soubrette rose bonbon !
+sc4080:19,Nikita,"[Nikita]Here you go, a black maid uniform! Take good care of it! ♪","[Nikita]Tiens, voilà un bel uniforme de soubrette de couleur noire ! Prends-en bien soin, surtout ! ♪"
+sc4080:20,talk.smsg,You obtained a Black Maid Uniform!,Tu as obtenu un uniforme noir de soubrette !
+sc4080:21,Nikita,"[Nikita]Here you go, an aqua maid uniform! Take good care of it! ♪","[Nikita]Tiens, voilà un bel uniforme de soubrette de couleur bleu océan ! Prends-en bien soin, surtout ! ♪"
+sc4080:22,talk.smsg,You obtained an Aqua Maid Uniform!,Tu as obtenu un uniforme de soubrette bleu océan !
+sc4080:23,Nikita,"[Nikita]The maid uniforms aren't going anywhere, so come back any time. ♪","[Nikita]Mes uniformes de soubrette n'iront nulle part, de toute façon, alors, reviens quand tu veux ! ♪"
+sc4080:24,Nikita,[Nikita]Ah-hah! I bet Caito sent you here! He's wanted to have his waitresses wear maid uniforms for a long time.,"[Nikita]Ha, ha, ha ! Je parie que c'est Caito qui t'envoie ! Depuis le temps qu'il veut que ses soubrettes portent un uniforme de soubrette !"
+sc4080:25,Nikita,"[Nikita]Well, the Ironman is a pretty drab place. Some waitresses would certainly brighten it up.","[Nikita]L'Ironman est un lieu plutôt morose. Quelques serveuses y mettraient de l'animation, c'est sûr !"
+sc4080:26,Nikita,[Nikita]I've come to help Sheila since the baby is due soon. It's been a complete mess!,"[Nikita]Je suis là pour aider Sheila, vu que le bébé naîtra bientôt. Quel capharnaüm !"
+sc4080:27,Nikita,"[Nikita]On top of Dominic's pranks, we've started renting out costumes in addition to the dry cleaning services! The most popular costumes right now are maid uniforms! Caito over at the Ironman is helping our business a lot! ♪","[Nikita]Comme si les blagues incessantes de Dominic ne suffisaient pas, nous avons commencé à louer des vêtements en plus de notre travail de pressing et de blanchisserie habituel. À l'heure actuelle, ce sont nos uniformes de soubrette qui se louent le mieux, mais il faut dire que Caito, le gérant de l'Ironman, nous aide beaucoup à ce niveau ! ♪"
+sc4080:28,Rebour,[Rebour]Meow meow.,[Rebour]Miaou ! Miaou !
+sc4080:29,Sheila,"[Sheila]Lately, we've been having a lot of trouble with mice in the attic storage area! But there isn't any food or anything up there...I know! Could you please go up into the attic and do something about those mice?","[Sheila]Depuis quelque temps, le grenier est infesté de souris ! Et pourtant, je sais bien qu'il n'y a rien à manger, là-haut ! Tu ne pourrais rien faire pour nous en débarrasser ?"
+sc4080:30,talk.menuAddItem,Leave it to me!\nI don't really like dealing with mice.,Je m'en occupe !\nJe n'aime pas les souris !
+sc4080:31,Sheila,[Sheila]Really?! Thanks so much!,[Sheila]C'est vrai ? Merci beaucoup !
+sc4080:33,Sheila,[Sheila]Ask Amber up in the attic for details! ,[Sheila]Tu trouveras Amber au grenier. Elle te donnera de plus amples détails.
+sc4080:34,Sheila,"[Sheila]Oh, well.",[Sheila]Bah...
+sc4080:35,Sheila,[Sheila]Wow! You did a pretty good job! Thank you!,[Sheila]Ouah ! Tu as fait de l'excellent travail ! Merci !
+sc4080:37,Sheila,[Sheila]I'll give you a reward!,[Sheila]Je vais te donner une récompense !
+sc4080:38,talk.msgDtl,"You obtained Secret Key 6! This key opens the Level 2 Class D skill ""Rare +10.""","Tu as obtenu la clé secrète 6 ! Elle ouvre la compétence de Niv 2 de Classe D, Rare +10."
+sc4080:39,Sheila,"[Sheila]Hey, wait a minute! Isn't that box you're holding Dominic's? What? It has a receipt for pet mice inside? That means...\n...\n...\n...\n...\nThat little troublemaker! He's going to get a good scolding for this one!","[Sheila]Hé ! Une petite minute ! Cette boîte que tu as là appartient à Dominic, non ? Quoi ? Et il y a un reçu concernant un achat de souris à l'intérieur ? Mais alors... ça veut dire...\n...\n...\n...\n...\nLe petit gredin ! Cette fois, il va m'entendre !"
+sc4080:40,talk.msgDtl,The vibration checker is reacting. What would you like to do?,Le capteur de vibrations réagit. Que faire ?
+sc4080:41,talk.menuAddItem,Check the reaction again.\nLeave it alone.\nRegister it as the matching ring and pick it up.,Vérifier encore une fois.\nRien du tout.\nConsidérer que c'est la bonne bague et la ramasser.
+sc4080:42,talk.smsg,Reaction check complete.,Vérification de réaction terminée.
+sc4080:43,talk.smsg,You left the ring alone.,Tu n'as pas ramassé la bague.
+sc4080:44,talk.msgDtl,"Once you pick up a ring, the vibration checker will cease functioning. You will not be able to search for rings anymore. Are you sure?","Une fois que tu auras ramassé cette bague, le capteur de vibrations cessera de fonctionner et tu ne pourras plus chercher d'autres bagues. \nEs-tu sûr ?"
+sc4080:45,talk.menuAddItem,"Yes.\nNo, don't pick it up.","Oui.\nNon, ne pas la ramasser."
+sc4080:46,talk.smsg,You obtained a Wedding Ring!,Tu as obtenu la bague de fiançailles !

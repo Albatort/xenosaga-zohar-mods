@@ -1,0 +1,9 @@
+id,context,original,text
+E2_SUI04:0,bat.msgPut,$zoom15;$col7AF9FB;Charging power.$colc0c0c0;,$zoom15;$col7AF9FB;Puissance en charge.$colc0c0c0;
+E2_SUI04:1,bat.namePut,$zoom13;Furka Sal (Pierce),$zoom13;Furka Sal (Perforant)
+E2_SUI04:2,bat.namePut,$zoom13;Exemplar 88 (Strike/Fire/L Weak),$zoom13;Exemplar 88 (Impact/Feu/Faiblesse L)
+E2_SUI04:3,bat.namePut,$zoom13;Launch Pod,$zoom13;Nacelle de lancement
+E2_SUI04:4,bat.namePut,$zoom13;Self-Annihilation Mode (Strike/Fire),$zoom13;Mode auto-annihilation (Impact/Feu)
+E2_SUI04:5,bat.namePut,$zoom13;Self-Destruct Mode (Beam),$zoom13;Mode auto-destruction (Rayon)
+E2_SUI04:6,bat.namePut,$zoom13;Homing Laser (Beam),$zoom13;Laser de visée (Rayon)
+E2_SUI04:7,bat.namePut,$zoom13;Break Armor (L Weak),$zoom13;Brise-armure (Faiblesse L)

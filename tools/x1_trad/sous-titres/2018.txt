@@ -1,0 +1,128 @@
+# 2018 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+491 580 J'ai envoyé un signal\de détresse omnidirectionnel.
+612 754 Ziggy ! Il y a un vaisseau civil\dans l'hyperespace ! Il faut les avertir !
+772 808 Tu peux ouvrir un canal ?
+834 929 Sécurisation d'un canal d'urgence.\Vas-y.
+951 1103 Attention, vaisseau civil.\Un combat a éclaté dans l'hyperespace.
+1113 1234 Pour votre sécurité,\nous vous recommandons d'en\sortir le plus vite possible.
+1271 1385 Quoi ? Attends une minute !\Un combat dans l'hyperespace ?!
+1385 1446 D'où est-ce que vous venez, bande d'idiots ?!
+1473 1563 Hé, Miss Vector !\Tu m'entends, n'est-ce pas ?
+1563 1620 Dépêche-toi de venir sur le pont !
+1673 1735 Inutile de crier,\je ne suis pas sourde !
+1742 1798 Regarde-moi un peu ça.
+1986 1995 Wow...
+2003 2018 Wow...
+2023 2037 Wow...
+2037 2157 Je n'aurais jamais cru que des\vaisseaux aussi petits pouvaient\pénétrer dans l'hyperespace.
+2490 2521 Attention !
+2542 2605 Sais-tu qui sont ces gens ?
+2608 2710 Aucune idée. Je n'ai pas l'impression\qu'il s'agisse d'un de nos produits.
+2747 2804 Et pour le petit vaisseau ?
+2812 2884 Je suis désolée.\Je n'en sais rien.
+2920 3000 Le petit vaisseau émet un\signal de détresse.
+3016 3056 Pourquoi est-ce qu'on ne les aide pas ?
+3084 3193 On a assez d'ennuis comme ça,\en nous occupant de vous !
+3193 3265 Merde !\On est dans leur ligne de tir !
+3265 3322 Hein ?\Dégage-nous de là !!
+3561 3621 Si on touche les murs de\la colonne, c'est fini !
+3740 3814 Je ne veux pas mourir !\Que quelqu'un nous vienne en aide !
+3840 3947 C'est dingue ! On essaie d'être\poli, et voilà ce qui arrive !
+3952 4030 Qu'est-ce qu'on fait, Capitaine ?\On se joint à la fête ?
+4052 4127 Ca va pas la tête ?!\Qu'est-ce que je viens de te dire ?!
+4127 4179 On a assez d'ennuis comme ça !
+4426 4504 Le secteur quatre est touché ! La coque\externe a été partiellement endommagée !
+4504 4579 Ils l'ont fait maintenant, ces enfoirés !
+4605 4638 Capitaine !
+4638 4736 La ferme !\Leurs ennemis sont nos alliés !
+4736 4761 Tony !
+4762 4834 Oui Chef !\Je préfère ça !
+4921 4972 Hein ? Attends un peu !
+4973 5084 Tu vas engager un vaisseau comme ça\dans un combat dans l'hyperespace ?!
+5094 5136 Tu dois plaisanter là !
+5141 5183 Je ne plaisante jamais !
+5184 5276 Te bile pas.\Avec le disque logique de l'Elsa
+5276 5414 et mes incroyables talents de pilote,\il n'y a absolument rien à craindre !
+5414 5462 C'est partiiiii !!!
+5738 5766 Ziggy !
+5782 5856 Oui.\On dirait qu'ils cherchent les ennuis.
+5907 5944 Ca va là derrière ?
+5955 6008 Oui !\Pas de problème.
+6015 6060 C'est ce que j'aime entendre.
+6682 6784 Waouh !\Ce vaisseau est vraiment impressionnant !
+6785 6846 Ca c'est ce que j'appelle\surfer sur la vague !
+6872 6975 Ah ouais, super !\Je le sens, bébé, je le sens !
+7017 7090 Yahoooooooo !
+7450 7498 Qu'est-ce qu'ils fichent, là-haut ?
+7772 7807 Des renforts !
+7820 7842 Quoi ?!
+8037 8105 Impossible, ils ne\pourront pas éviter tout ça !
+8363 8386 Non !!
+8753 8834 On dirait bien...\que c'est la fin pour nous.
+8865 8934 Désolé de ne pas avoir pu\te protéger jusqu'au bout.
+8955 9040 Ce n'est pas grave.
+9040 9086 Merci pour tout ce que tu as fait pour moi.
+9105 9139 Tu as peur ?
+9167 9194 Un peu...
+9229 9334 Mais ça va.\Parce que tu es là avec moi...
+9377 9397 Je vois.
+9647 9729 Bien joué, Shion !
+9729 9799 On dirait que c'était juste à temps !
+10016 10138 On va vous faire entrer. Dépêchez-vous\de venir ici, une fois la trappe fermée.
+10138 10176 On va se débarrasser d'eux.
+10222 10245 Ziggy !
+10289 10352 Ils cherchent vraiment les ennuis, eux.
+10648 10670 Qu'est-ce qui s'est passé ?
+10677 10734 Le pont ne se referme pas !
+10738 10765 Quoi ?!
+10790 10820 Est-ce que ça pourrait être...
+10843 10949 Putain de problème électrique !\A un moment pareil !
+10958 11053 A l'attention des occupants du vaisseau.\Pouvez-vous y arriver par vous-même ?
+11053 11155 La protection du vaisseau devrait\vous couvrir un peu, alors\si vous mettez des combinaisons
+11155 11206 spatiales et utilisez la coque comme\protection...!
+11206 11222 Bien reçu.
+11241 11320 Personne ici n'est humain.\Je pense qu'on devrait y arriver.
+11661 11692 Tu vas bien ?
+11730 11753 Je vais bien.
+11782 11843 Je suis bien plus solide que j'en ai l'air.
+11893 11940 Et ça donne quoi pour toi Ziggy ?
+12110 12170 Eh bien, je suis aussi solide que j'en ai l'air.
+12308 12328 Ziggy !
+12485 12510 Merde !
+12859 12905 Ziggy, ils sont là !
+12910 13003 Je les vois. Nous n'avons pas le choix ;\nous devons entrer dans le vaisseau.
+13003 13092 Si ce ne sont que des auto-tech,\on devrait être capable de s'en occuper.
+13099 13184 M.O.M.O. donne-moi des rapports\fréquents du statut de l'ennemi.
+13184 13295 Leur unique but est de te capturer.\Ils ne feront rien de violent.
+13299 13328 Oui, monsieur !
+13451 13479 Merde !
+13486 13568 Alerte intrus !\Ils sont sur la catapulte !
+13848 13979 Rendez-vous et maintenez votre\vitesse actuelle. Si vous ne\coopérez pas, nous attaquerons.
+13989 14097 Je répète. Rendez-vous et\maintenez votre vitesse actuelle.
+14097 14157 Si vous ne coopérez pas, nous attaquerons.
+14177 14274 Nous vous garantissons que vous ne serez\pas blessés si vous suivez nos ordres.
+14313 14356 Un Auto-Tech.
+14371 14484 Mon cul... Tu déconnes ?\Nous sommes foutus de toute façon.
+14512 14568 Tony !\Plein gaz !
+14574 14624 Utilise le vaisseau pour le dégager !
+14643 14672 Ca marche !
+15328 15432 Joli !\Le choc a fait fermer la catapulte !
+15457 15499 Mais c'est de la folie !
+15771 15862 On a un problème !\Ils prennent le contrôle du hangar arrière !
+15868 15978 Je détecte des ondes de transfert !\Ils appellent d'autres unités !
+15989 16033 Nous n'avons qu'à les buter !
+16033 16123 Préparez-vous au combat à mains\nues ! Scelle les portes qui\servent de barrière interne !
+16129 16152 Bien reçu !
+16159 16187 Je m'occupe du couloir !
+16187 16216 Je viens aussi !
+16222 16268 Non.\C'est trop dangereux.
+16282 16347 Je ne peux pas te laisser\y aller tout seul, chaos.
+16375 16446 Ne t'inquiète pas, KOS-MOS vient avec moi !
+16484 16515 Pas vrai, KOS-MOS ?
+16517 16590 Oui.\Je vais éliminer les unités ennemies.
+16611 16677 Mais n'endommage pas le vaisseau !\Compris ?
+16698 16736 Compris.
+16736 16804 Je vais utiliser seulement\30% de ma puissance.
+16816 16900 Allen, va trouver le\Commandant et protège la cabine !
+16902 16957 Hein !?\Vous êtes sérieuse ?!
+16971 17010 Je compte sur vous !

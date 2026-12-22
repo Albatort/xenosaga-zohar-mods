@@ -1,0 +1,24 @@
+id,context,original,text
+8850:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8850:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8850:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8850:113,Mary,[Mary]Little Master!<f>,[Mary]Petit Maître !<f>
+8850:115,Jr.,"[Jr.]Mary! You're okay. Wait, did they--<f>","[Jr.]Mary ! Tu vas bien. Attends,\nest-ce qu'ils t'ont...<f>"
+8850:117,Mary,"[Mary]It's nothing, just a scratch. Don't\nworry about it.<f>",[Mary]Ce n'est qu'une égratignure. Ne\nvous en faites pas.<f>
+8850:119,MOMO,[MOMO]Mommy!<f>,[MOMO]Maman !<f>
+8850:121,Juli,"[Juli]MOMO, I'm so glad to see you.<f>","[Juli]MOMO, je suis si contente de te\nvoir.<f>"
+8850:123,MOMO,[MOMO]Thank goodness you're okay.<f>,"[MOMO]Dieu merci, tu vas bien.<f>"
+8850:125,Juli,"[Juli]MOMO, don't worry about me,\nplease tend to Mary's injury.<f>","[Juli]MOMO, ne t'en fais pas pour moi,\noccupe-toi plutôt de la blessure\nde Mary.<f>"
+8850:127,MOMO,"[MOMO]Oh, right!\nPlease show me the wound.<f>","[MOMO]Oh, d'accord ! Montre-moi\nla plaie.<f>"
+8850:129,Mary,"[Mary]Little Master, the Arbiter code is\nin the hands of the enemy.<f>","[Mary]Petit Maître, le code Arbiter est\nentre les mains de l'ennemi.<f>"
+8850:131,Mary,[Mary]I'm sorry. Please forgive me.<f>,[Mary]Je suis désolée. Veuillez me\npardonner.<f>
+8850:133,Jr.,[Jr.]I know. Don't blame yourself.\nNone of this is your fault.<f>,[Jr.]Je sais. Tu n'as rien à te\nreprocher. Ce n'est pas de ta\nfaute.<f>
+8850:135,Jr.,[Jr.]I'm sorry for putting you through\nthis.<f>,[Jr.]C'est moi qui suis désolé de\nvous avoir entraînés là-dedans.<f>
+8850:137,Mary,[Mary]Yuriev's probably headed to the\nisolated area to release the seals\non the emulators.<f>,[Mary]Yuriev se dirige probablement\nvers la zone de confinement pour\nlibérer les sceaux des émulateurs.<f>
+8850:139,Mary,"[Mary]When we were attacked, Shelley\noverwrote the gate ID.<f>","[Mary]Lorsque nous nous sommes fait\nattaquer, Shelley a réécrit\nl'Identifiant de la porte.<f>"
+8850:141,Mary,"[Mary]Hurry, before it's too late.<f>","[Mary]Dépêchez-vous, avant qu'il ne\nsoit trop tard.<f>"
+8850:143,Jr.,[Jr.]Don't worry. I'll stop them.<f>,[Jr.]Ne t'en fais pas. Je vais les\narrêter.<f>
+8850:145,Jr.,[Jr.]The Elsa's in the dock.\nCan you make it that far?<f>,[Jr.]L'Elsa est à quai.\nTu vas pouvoir t'y rendre ?<f>
+8850:147,Mary,[Mary]Of course. You don't have to\nworry about us.<f>,[Mary]Bien sûr. Vous n'avez pas à vous\nen faire pour nous.<f>
+8850:149,Jr.,"[Jr.]Don't worry, I know.\nJuli, please take care of Mary.<f>","[Jr.]Juli, prends soin de Mary.<f>"
+8850:151,Juli,"[Juli]I will. All of you, be careful, too.<f>",[Juli]D'accord. Soyez prudents vous\naussi.<f>

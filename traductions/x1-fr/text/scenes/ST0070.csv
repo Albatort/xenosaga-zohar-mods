@@ -1,0 +1,89 @@
+id,context,original,text
+ST0070:119,ST0070.<init>,"Man, I'm getting sick of this. Investigating planetary disappearances and recovering flotsam! There's nothing for us Marines to do!",J'en suis malade. L'examen de la disparition d'une planète et la récupération d'une épave ! Il n'y a rien à faire pour nous les Marines !
+ST0070:160,ST0070.<init>,"What is a Marine worth without battles to fight? I'm so bored, and I'm getting out of shape!","A quoi sert un Marine sans bataille ? Je m'ennuie tellement, et je commence à dépérir !"
+ST0070:168,ST0070.<init>,"Y-you're Vector personnel, right? Then you must know what that thing we recovered is.","V-Vous faites partie de Vector, non ? Alors vous devez savoir ce qu'est cette chose que nous avons
+récupérée."
+ST0070:150,Shion,"The thing we recovered? I'm sorry, I don't know anything about it.","La chose que nous avons récupérée ?
+Je suis désolée, je ne sais rien à ce sujet."
+ST0070:166,Shion,"Whoa, not even Vector knows about it? I'd thought the Investigations Unit came from Vector.","Ouah, même Vector ne connait rien à propos de ça ? Je pensais que l'Unité d'Investigations venait de Vector."
+ST0070:115,ST0070.<init>,It's supposedly something really dangerous. I heard that some of the recovery workers disappeared the instant they touched that thing.,C'est quelque chose de normalement très dangereux. J'ai entendu dire que des ouvriers de récupération ont disparu à l'instant où ils ont posé la main sur cette chose.
+ST0070:122,ST0070.<init>,Maybe it's the Gnosis' secret weapon?,Peut-être est-ce l'arme secrète des Gnosis ?
+ST0070:159,ST0070.<init>,"What are these Gnosis things anyway? In this era of scientific omnipotence, I never thought we'd be fighting ghosts and monsters.","Que sont ces Gnosis de toute façon ? Dans cette ère d'omnipotence scientifique, je n'aurais jamais pensé que nous combattions des fantômes et des monstres."
+ST0070:152,ST0070.<init>,They creep me out.,Ils me filent les jetons.
+ST0070:91,ST0070.<init>,"H-hey, you're Vector personnel, right? Is it true that this ship has the ultimate anti-Gnosis weapon onboard?","H-Hé, vous êtes de Vector, pas vrai ? Est-ce la vérité que ce vaisseau a à son bord l'arme ultime contre les Gnosis ?"
+ST0070:170,Shion,"Yes, that's true.","Oui, c'est vrai."
+ST0070:98,Shion,"Hmm...Since it's called the ultimate weapon, it must be really amazing! I bet it's massive and capable of zapping entire hordes of Gnosis, right?","Hum... Puisqu'on l'appelle l'arme ultime, elle doit être vraiment incroyable ! Je parie qu'elle est énorme et qu'elle est capable de ravager des hordes de Gnosis, pas vrai ?"
+ST0070:127,Shion,"Oh, no. It's not that large. And about the zapping part...","Oh, non. Elle n'est pas si grosse. et au sujet de la partie ravage..."
+ST0070:102,ST0070.<init>,I bet it can fire huge beams from its chest area and vaporize the enemy in a single shot.,Je parie que cette arme peut tirer des rayons gigantesques depuis sa poitrine et vaporiser l'ennemi d'un seul tire.
+ST0070:162,Shion,"What? No, I didn't design it to be able to do things like that.","Quoi ? Non, je ne l'ai pas conçue pour qu'elle soit capable de faire ce genre de choses."
+ST0070:134,Shion,So who's gonna pilot the secret weapon?,Alors qui pilotera l'arme secrète ?
+ST0070:101,Shion,"Huh? Well, uh, umm...excuse me, but I have to go!","Heu ? Eh bien, euh, hum... excusez-moi, mais je dois y aller !"
+ST0070:96,ST0070.<init>,"Hey, have they decided on a pilot for the secret weapon?","Hé, ont-ils choisi un pilote pour l'arme secrète ?"
+ST0070:111,ST0070.<init>,"If you haven't decided yet, let me pilot it for ya! I bet I can utilize the secret weapon's functions to the fullest!","Si vous n'avez pas encore décidé, laissez moi le piloter ! Je parie que je peux utiliser tout le potentiel de l'arme secrète !"
+ST0070:156,Shion,"W-what?! Uh, no, pilots aren't an issue...","Q-quoi ?! Euh, non, ça n'a rien à voir avec les pilotes..."
+ST0070:155,Shion,Umm...I'm sorry. Goodbye!,Hum... Je suis désolée. Au revoir !
+ST0070:85,ST0070.<init>,"Damn it, now where could it be? I thought I left it in this pocket.","Mince, où est-ce qu'elle peut être ? J'ai dû la laisser dans cette poche."
+ST0070:112,Shion,Is something the matter?,Quelque chose ne va pas ?
+ST0070:100,Shion,"Huh? Oh, I think I misplaced the key to my quarters. Where did it go...?","Hein ? Oh, je crois avoir égaré la clé de mes quartiers. Où a-t-elle pu aller... ?"
+ST0070:87,ST0070.<init>,"Damn, I can't find it. I left my gear in there so I better find that key soon, or else Lieutenant Virgil's gonna kick my butt.","Merde, Je ne la trouve pas. J'ai laissé mon équipement à l'intérieur alors je ferais mieux de trouver la clé rapidement, ou le Lieutenant Virgil va me botter le cul."
+ST0070:93,ST0070.<init>,Hey! Hey! Those are my quarters! Don't be snooping around!,Hé ! Hé ! Ce sont mes quartiers ! Ne trainez pas autour !
+ST0070:128,Shion,"Oh, sorry!","Oh, désolé !"
+ST0070:158,Shion,"Well, it's not like you can get in without the key anyway.","En fait, vous ne pourrez entrer sans la clé de toute façon."
+ST0070:109,ST0070.<init>,"I'm sorry.
+",Je suis désolé.
+ST0070:107,ST0070.<init>,I'll add text in later!,J'ajouterai le texte plus tard !
+ST0070:121,ST0070.<init>,"Man, day in, day out, all we do is train. Where's the motivation in that? Show me real combat soon, or I'm gonna get rusty.","Jour après jour, c'est le même train-train. Comment peut-on se motiver dans tout ça ? Je veux du combat, ou je vais rouiller."
+ST0070:94,ST0070.<init>,"Hey, I bet you want to see me in action too, right?!","Hé, je parie que tu voudrais me voir en action aussi, pas vrai ?!"
+ST0070:118,Shion,"M-me? It's the same to me, either way...","M-moi ? C'est pareil pour moi, de toute façon..."
+ST0070:169,Shion,"Yep, I knew it! You want to see this chiseled body in a wild rage, don't you?!","Oui, je le savais ! Vous voulez voir ce corps musclé dans une rage folle, pas vrai ?!"
+ST0070:124,Shion,No. Umm...were you listening at all to what I just said?,Non. Hum... Avez-vous écouté tout ce que je viens de dire ?
+ST0070:120,ST0070.<init>,"Man, I'm itching for a good fight!",J'ai envie d'un bon combat !
+ST0070:149,ST0070.<init>,"The recovery of a mysterious object, a top-secret Investigations Unit, and the sudden disappearance of workers...","La récupération d'un objet mystérieux, une Unité d'Investigations top-secrète, et la disparition soudaine d'ouvriers..."
+ST0070:113,ST0070.<init>,It all stinks of a conspiracy.,Ca pue la conspiration.
+ST0070:132,Shion,Really? Do I smell?!,Vraiment ? Je sens ?!
+ST0070:125,Shion,"Oh yeah, it reeks. Someone must be pulling some strings behind the scenes.","Oh ouais, ça chlingue. Quelqu'un doit tirer les ficelles de l'extérieur."
+ST0070:161,Shion,What? I smell that badly?!,Quoi ? Je sens si mauvais ?!
+ST0070:75,Shion,...Pulling strings? No one's been pulling my finger or anything.,... Tirer les ficelles ? Personne ne me dicte ma conduite.
+ST0070:146,Shion,That's right...it definitely stinks.,C'est bien ça... ça pue.
+ST0070:153,Shion,This incident must have something to do with the Gnosis. I WILL get to the bottom of this conspiracy!,Cet incident doit avoir un rapport avec les Gnosis. Je FERAIS la lumière sur cette conspiration !
+ST0070:163,Shion,What?! The smell of Gnosis! I must be really smelly...,Quoi ?! L'odeur des Gnosis ! Je dois vraiment sentir...
+ST0070:99,Shion,How embarrassing. I think I've been cooped up in the lab for too long. I'd better take a shower later.,C'est embarrassant. J'ai dû rester enfermé trop longtemps dans le labo. Je ferais mieux de prendre une douche.
+ST0070:133,ST0070.<init>,"Say, have you ever seen a real Gnosis?","Dites-moi, avez-vous déjà vu un Gnosis en vrai ?"
+ST0070:123,Shion,"No, I've only seen simulated images of them.","Non, je n'en ai vu que sur des images virtuelles."
+ST0070:106,Shion,I see. I've never seen a real one either. But I hear they have no real substance.,Je vois. J'en ai jamais vu moi non plus. Mais j'ai entendu dire qu'il n'avait pas une vraie consistance.
+ST0070:110,ST0070.<init>,"If they attack you, you'll die instantly, almost as if your soul got sucked out or something.","S'ils vous attaquent, vous mourrez instantanément, un peu comme si votre âme était aspirée en dehors de votre corps ou quelque chose comme ça."
+ST0070:136,ST0070.<init>,Sounds like something straight out of a horror story.,Ca ressemble à un film d'horreur.
+ST0070:157,ST0070.<init>,"Well, if it isn't Ms. Vector! I hear the ultimate weapon hasn't been field tested yet! I bet you haven't been able to find a pilot yet, right?","Voilà Melle Vector ! Il paraît que l'arme ultime n'a pas encore été testée sur le terrain ! Je parie que vous n'avez pas encore trouvé de pilote, pas vrai ?"
+ST0070:154,Shion,"Um, like I said, pilots aren't the issue...","Hum, comme je vous l'ai dis, ce n'est pas une question de pilote..."
+ST0070:126,Shion,"Oh, come on, no need to be shy! Ask me, and I'm yours!","Oh, allez, ne soyez pas timide ! Vous n'avez qu'à me demander, et je suis vôtre !"
+ST0070:97,Shion,"Hmm, the lights are on, but no one's home, huh?","Hum, les lumières sont allumées, mais personne à la maison, hein ?"
+ST0070:95,Shion,"Hey, can't you see it? Me, valiantly piloting the ultimate weapon.","Hé, vous ne me voyez pas ? Moi, pilotant vaillamment l'arme ultime."
+ST0070:92,Shion,Hello? Anybody home?,Hé ho ? Il y a quelqu'un ?
+ST0070:103,Shion,"I can see it already. They'll refer to me as ""Red Star"" or ""Black Star"" or something like that.","Je m'y vois déjà. La ""Red Star"" ou ""Black Star"" ou quelque chose dans le genre."
+ST0070:89,Shion,Definitely a space cadet...,Un vrai monstre de l'espace...
+ST0070:88,ST0070.<init>,"Damn, can't find it...Where the heck did it go?","Merde, Je ne la trouve pas... Où a-t-elle bien pu passer ?"
+ST0070:165,ST0070.<init>,Where's my gear? Did I forget it?,Où est mon équipement ? L'aurais-je oublié ?
+ST0070:86,ST0070.<init>,"Damn! Can't find it. At this rate, I'm gonna be late for training.","Merde ! Impossible de la trouver. A ce train là, je vais être en retard pour l'entraînement."
+ST0070:167,Shion,Why don't you look for it after your training?,Pourquoi ne pas la chercher après votre entraînement ?
+ST0070:104,Shion,I can't. Lieutenant Virgil will fry me on a spit if I'm not ready to go. Then I'll never live down the commentary he's sure to spout...,Impossible. Le Lieutenant Virgil va me faire frire à la broche si je ne suis pas prêt. Et je ne pourrai jamais oublier ce qu'il va me dire...
+ST0070:117,ST0070.<init>,"Lieutenant Grable, your excessive use of ammo was noted during today's hostage rescue training.","Lieutenant Grable, votre utilisation excessive de munitions a été remarquée pendant l'entraînement de sauvetage aujourd'hui."
+ST0070:135,Lt. Grable,Sorry. I got caught up...,Désolé. Je me suis emballé...
+ST0070:83,Lt. Grable,"As a field commander, you must maintain your composure at all times.","En tant que chef de terrain, vous devez vous maîtriser dans n'importe quelle circonstance."
+ST0070:129,Lt. Grable,Otherwise your actions will result in the deaths of those whom you command.,Autrement vos actions vont conduire vos hommes à la mort.
+ST0070:105,Lt. Grable,I know. I'm sorry.,Je sais. Je suis désolé.
+ST0070:116,ST0070.<init>,Keep in mind that you're an officer and try to act accordingly.,Gardez à l'esprit que vous êtes un officier et qu'il faut que vous agissiez en tant que tel.
+ST0070:108,Lt. Grable,I'm embarassed to say I messed up during training.,J'ai honte de dire que j'ai merdé pendant l'entraînement.
+ST0070:164,Lt. Grable,"When I found out that the hostage was a kid, my emotions took over.","Quand j'ai découvert que l'otage était un enfant, mes émotions ont pris le dessus."
+ST0070:90,Lt. Grable,Guess I have a ways to go...,Je suppose que je n'en ai pas encore fini...
+ST0070:148,ST0070.<init>,The government's Investigations Unit is keeping a close grip on that object that was recovered the other day.,L'Unité d'Investigations du gouvernement surveille de très près cet objet qu'ils ont récupéré l'autre jour.
+ST0070:82,ST0070.<init>,"And they're referring to it by the code name ""Zohar.""","Et ils en font référence avec le nom de code : ""Zohar""."
+ST0070:147,ST0070.<init>,The Woglinde is truly a wonderful ship! But I am unable to express in words how wonderful I think this ship really is.,Le Woglinde est vraiment un vaisseau merveilleux ! Mais je suis incapable d'exprimer avec des mots à quel point ce vaisseau est merveilleux.
+ST0070:130,ST0070.<init>,Please go have a walk around the ship and enjoy the greatness of this craft for yourself.,Promenez-vous dans le vaisseau et profitez par vous-même de la grandeur de cet engin spatial.
+ST0070:73,ST0070.<init>,"'Ship Map
+","'Plan du Vaisseau
+"
+ST0070:84,ST0070.<init>,Current Location: Corridor 3',Position actuelle : Couloir 3'
+ST0070:151,ST0070.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST0070:131,ST0070.KickEvent,"Read email
+Don't read email","Lire l'email
+Ne pas lire l'email"

@@ -1,0 +1,12 @@
+id,context,original,text
+3220:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3220:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3220:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3220:113,Health Department,[Health Department]Please use the foot switch to\noperate the door.,[Département de la Santé]Veuillez utiliser la pédale\npour ouvrir la porte.
+3220:114,Health Department,"[Health Department]To maintain sanitary conditions, please\nuse the foot switch when entering and\nleaving the operating room.","[Département de la Santé]Pour maintenir les conditions sanitaires,\nveuillez utiliser la pédale pour entrer\nou sortir de la salle d'opération."
+3220:115,Maltia,[Maltia]<l3>M...monsters!<w15> Help me!<w15>\nHurry!<w15> Hurry!!<w15> They're\ngonna get me!<w45>,[Maltia]<l2>Des m... monstres !<w15> A l'aide !<w15>\nVite !<w15> Vite !!<w15> Ils vont m'avoir !<w45>
+3220:116,Maltia,[Maltia]<l2>Thank you!<w15> I'd have been in big\ntrouble if you'd come any later.<w45>,[Maltia]<l2>Merci !<w15> J'aurais eu de gros ennuis\nsi vous étiez arrivés plus tard.<w45>
+3220:117,Maltia,"[Maltia]<l2>It's not much, but\nplease, take this!<w45>","[Maltia]<l2>Ce n'est pas grand chose, mais\ns'il vous plaît, prenez ceci !<w45>"
+3220:118,Maltia,[Maltia]<l2>You should hurry up and\n<kleave here> as well.<15>,[Maltia]<l2>Vous devriez vous dépêcher de\n<kpartir d'ici>.<15>
+3220:119,"extalk.KeyWait, keyword of a <k...> tag",leave here,partir d'ici
+3220:120,Maltia,[Maltia]<l3>This place is going to be\nfilled with berserk Realians\nsoon.<w45> ,[Maltia]<l2>Cet endroit sera bientôt rempli\nde Realians fous.<w45> 

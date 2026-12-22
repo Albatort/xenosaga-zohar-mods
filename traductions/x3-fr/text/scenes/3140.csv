@@ -1,0 +1,15 @@
+id,context,original,text
+3140:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3140:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3140:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3140:112,Suou,[Suou]<l4>I can't believe there's an error\nin <ksequence 306> at this late\nstage.<w15> I thought it would\nwork this time.<w45>,[Suou]<l5>Je n'arrive pas à croire qu'il y\nait encore une erreur dans la\n<kséquence 306>à ce stade.\n<w15>Je pensais que ça marcherait\ncette fois.<w45>
+3140:113,"extalk.KeyWait, keyword of a <k...> tag",sequence 306,séquence 306
+3140:114,Suou,[Suou]<l2>Hmm? Thanks for looking after\nmy <kdaughter>.<w45>,[Suou]<l2>Hmm ? Merci de prendre soin\nde ma <kfille>.<w45>
+3140:115,"extalk.KeyWait, keyword of a <k...> tag",daughter,fille
+3140:116,Suou,[Suou]<l3>An error in sequence 306 must\nmean mis-linking caused by severe\nmental fluctuation.<w45>,[Suou]<l4>Une erreur dans la séquence 306\nsignifie qu'il doit y avoir un\nmauvais couplage causé par de\ngraves fluctuations mentales.<w45>
+3140:117,Suou,[Suou]<l4>Does that mean that the subject\nis somehow conscious of her\nenvironment?<w15> That's highly\nunlikely.,[Suou]<l3>Le sujet serait-il conscient\nde son environnement ?<w15>\nC'est très peu probable.
+3140:118,Suou,"[Suou]<l4>Lately, she seems to be going\naround various places by herself.<w15>\nMake sure she gets all the way\nhome.<w45>",[Suou]<l3>Elle a l'air d'aller un peu partout\nces derniers temps.<w15> Assurez-vous\nqu'elle rentre bien à la maison.<w45>
+3140:119,Kasumi,[Kasumi]<l4>The subject has greatly calmed\ndown now.<w15> What in the world\nwas that <ktemporary excited state>\na few moments ago?<w45>,[Kasumi]<l4>Le sujet s'est bien calmé\nmaintenant.<w15> Qu'est-ce qui\na bien pu causer cet\n<kétat d'excitation>?<w45>
+3140:120,"extalk.KeyWait, keyword of a <k...> tag",temporary excited state,état d'excitation
+3140:121,Kasumi,[Kasumi]<l3>I think there's a real possibility that\nthe subject is able to subconsciously\nrecognize changes in the environment.<w45>,[Kasumi]<l4>Il y a une réelle possibilité que\nle sujet soit capable de percevoir\ninconsciemment les changements de\nson environnement.<w45>
+3140:122,Kasumi,"[Kasumi]<l3>The subject...<w15> I mean,\nMrs. Uzuki, may have been\ntrying to tell us something.<w45>","[Kasumi]<l3>Le sujet...<w15> enfin, Mme Uzuki,\nessaie peut-être de nous dire\nquelque chose.<w45>"

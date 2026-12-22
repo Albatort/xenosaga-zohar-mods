@@ -1,0 +1,19 @@
+id,context,original,text
+ST1821$Mapunits:12,ST1821$Mapunits.Evt1,Bridge,Pont
+ST1821:116,ST1821.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1821:102,ST1821.<init>,Cancelled destination input.,Annulation de la destination.
+ST1821:104,ST1821.<init>,"Currently, all areas beyond this point are closed due to an emergency situation.
+","Tous les accès à partir de cet endroit sont actuellement fermés à cause de la situation d'urgence.
+"
+ST1821:100,ST1821.<init>,'Bridge Station','Station du Pont'
+ST1821:113,ST1821.KickEvent,"Hangar
+Park
+Isolation Area
+Dock
+Residential Area
+Cancel","Hangar
+Parc
+Zone de Confinement
+Quai
+Zone Résidentielle
+Annuler"

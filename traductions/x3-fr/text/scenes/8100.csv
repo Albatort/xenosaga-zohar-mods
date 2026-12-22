@@ -1,0 +1,44 @@
+id,context,original,text
+8100:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8100:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8100:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8100:114,Shion,[Shion]The Elsa's missing?!<f>,[Shion]L'Elsa a disparu ?!<f>
+8100:116,chaos,[chaos]We set out to investigate a floating\nobject at the request of the\nSubcommittee.<f>,[chaos]Nous sommes sortis pour examiner\nune masse flottante à la demande\ndu Sous-comité.<f>
+8100:118,chaos,[chaos]But the U.M.N. in that region of\nspace suddenly shifted.<f>,[chaos]Mais l'U.M.N. de cette région de\nl'espace s'est soudainement\ndéphasé.<f>
+8100:120,chaos,[chaos]We think they probably fell into an\nimaginary pocket.<f>,[chaos]Nous pensons qu'ils sont tombés\ndans une poche imaginaire.<f>
+8100:122,Shion,"[Shion]So, what happened to everyone?!\nAre they okay?<f>",[Shion]Qu'est-ce qui leur est arrivé ?\nEst-ce qu'ils vont bien ?<f>
+8100:124,chaos,[chaos]External communication's been cut\noff.<f>,[chaos]Les communications ont été\nrompues.<f>
+8100:126,chaos,[chaos]We don't know what's going on\ninside.<f>,[chaos]Nous ne savons pas ce qu'il se\npasse à l'intérieur.<f>
+8100:128,Shion,[Shion]I see.<f>,[Shion]Je vois.<f>
+8100:130,Shion,"[Shion]Unfortunately, I can't be of much\nhelp.<f>","[Shion]Malheureusement, je ne vais être\nd'aucune aide.<f>"
+8100:132,Shion,"[Shion]You probably already know this,\nbut I quit my job at Vector.<f>","[Shion]Tu dois déjà le savoir, mais\nj'ai quitté Vector.<f>"
+8100:134,chaos,"[chaos]Yeah, I heard from Jin.<f>","[chaos]Oui, c'est Jin qui me l'a appris.<f>"
+8100:136,Shion,"[Shion]I'll try contacting Allen, but it\nsounds like KOS-MOS may be\nmixed up in something else.<f>","[Shion]Je vais essayer de contacter\nAllen, mais il semblerait que\nKOS-MOS soit mêlée à quelque\nchose d'autre.<f>"
+8100:138,chaos,"[chaos]Ah, don't worry about it too much.\nJr. said it wouldn't hurt to ask.<f>","[chaos]Ah, ne te tracasse pas trop avec\nça. Jr. disait que ça ne coûtait\nrien de demander.<f>"
+8100:140,chaos,"[chaos]Anyway, I just wanted to let you\nin on what's going on.<f>","[chaos]De toute façon, je voulais te\ntenir au courant.<f>"
+8100:142,Shion,[Shion]Sorry I can't be of more help.<f>,"[Shion]Désolée, je ne peux rien faire.<f>"
+8100:144,chaos,[chaos]There are more incidents like this\nhappening these days.<f>,[chaos]Ce genre d'incidents arrive\nde plus en plus en ce moment.<f>
+8100:146,Shion,"[Shion]Jin's still on it, isn't he?<f>",[Shion]Jin y est toujours ?<f>
+8100:148,chaos,"[chaos]Yes. He's on the Durandal right\nnow, helping out with the Elsa's\nrescue.<f>","[chaos]Oui. Il est sur le Durandal,\npour aider à sauver l'Elsa.<f>"
+8100:151,chaos,[chaos]Are you worried?<f>,[chaos]Tu es inquiète ?<f>
+8100:153,Shion,"[Shion]Well, maybe a little. But it's not like\nhe'd listen to me.<f>",[Shion]Peut-être un peu. Mais ce n'est pas\ncomme s'il allait m'écouter.<f>
+8100:155,chaos,[chaos]Shion? Are you all right? You\nlook pale.<f>,[chaos]Shion ? Tu vas bien ?\nTu es toute pâle.<f>
+8100:157,Shion,"[Shion]Oh, I'm fine. I've just been a little\ntired lately.<f>","[Shion]Oh, ça va. Je suis juste\nun peu fatiguée.<f>"
+8100:160,chaos,[chaos]Shion!<f>,[chaos]Shion !<f>
+8100:162,News Reporter,"[News Reporter]Commodore Jose Xavier, commander of the\nAndras fleet assigned to the Galaxy Federation\nGedalya region,<f>","[Journaliste]Le Commandeur Jose Xavier, commandant la flotte\nAndras assignée à la région de Gedalya,<f>"
+8100:164,News Reporter,[News Reporter]declared that his fleet had engaged with the\nOrmus fleet in the region.<f>,[Journaliste]a déclaré avoir attaqué la flotte d'Ormus\ndans la région.<f>
+8100:166,News Reporter,"[News Reporter]It appears that upon receiving this information,\nthe Ormus fleet occupying planet Michtam<f>","[Journaliste]Au regard de ces informations, il apparaît que\nla flotte d'Ormus, qui occupe la planète Michtam,<f>"
+8100:168,News Reporter,[News Reporter]commenced military action towards the\nFederation fleet in the region.<f>,[Journaliste]a déjà entrepris des actions armées contre\nla flotte de la Fédération.<f>
+8100:170,News Reporter,[News Reporter]The Andras fleet was sent to investigate an\nasteroid that was recently discovered in the\nGedalya region.<f>,[Journaliste]La flotte Andras a été envoyée pour faire\ndes recherches sur un astéroïde récemment\ndécouvert dans la région de Gedalya.<f>
+8100:172,News Reporter,"[News Reporter]For days now, the Andras fleet has been locked in\na stalemate with the Ormus fleet, which claims\nownership of the asteroid.<f>","[Journaliste]Depuis des jours, la flotte Andras est dans une\nimpasse avec la flotte d'Ormus qui revendique\nla propriété de cet astéroïde.<f>"
+8100:174,News Reporter,"[News Reporter]At present, it is unclear why Ormus has\ndispatched a fleet to Gedalya space which is\nunder Federation control.<f>","[Journaliste]Jusqu'à présent, nous ne savons pas pourquoi\nOrmus a envoyé une flotte dans l'espace Gedalya\nqui est sous contrôle de la Fédération.<f>"
+8100:176,News Reporter,[News Reporter]A spokesman for Ormus has stated that they\nhave no desire for combat.<f>,[Journaliste]Un porte-parole d'Ormus avait déclaré\nqu'ils n'avaient aucune intention belliqueuse.<f>
+8100:178,News Reporter,[News Reporter]It is believed that the Ormus fleet commenced\nmilitary action<f>,[Journaliste]Il a été établi que la flotte d'Ormus a\nentrepris ces actions militaires<f>
+8100:180,News Reporter,[News Reporter]after several of its requests to the Andras fleet to\nleave the region were ignored.<f>,[Journaliste]après que plusieurs sommations de quitter\nla région ont été ignorées par la flotte Andras.<f>
+8100:182,News Reporter,"[News Reporter]Due to the acceleration of the Gnosis\nphenomenon,<f>","[Journaliste]A la suite de l'augmentation du phénomène\nGnosis,<f>"
+8100:184,News Reporter,[News Reporter]the Galaxy Federation government has issued an\nevacuation order to planetary governments in the\noutlying areas of Gnosis activities.<f>,[Journaliste]le gouvernement de la Fédération Galactique a\nordonné l'évacuation des planètes vers\nl'extérieur des zones d'activités des Gnosis.<f>
+8100:186,News Reporter,[News Reporter]The Federation government has issued a\nstatement that the Gnosis phenomenon that\noccurred last month in Ogdoas space<f>,[Journaliste]Le Gouvernement de la Fédération a déclaré que\nles phénomènes Gnosis qui se sont produits au\ncours des derniers mois dans l'espace Ogdoas<f>
+8100:188,News Reporter,[News Reporter]has resulted in the disappearance of over one\nhundred planetary governments in that region.<f>,[Journaliste]ont provoqué la disparition de plus de\n100 planètes dans cette région.<f>
+8100:190,News Reporter,[News Reporter]The Galaxy Federation government has\nestablished an emergency task force<f>,[Journaliste]Le gouvernement de la Fédération Galactique\na créé une cellule de crise<f>
+8100:192,News Reporter,"[News Reporter]and deployed A.G.W.S. to the regions in\nquestion,<f>","[Journaliste]et déployé des A.G.W.S. dans les régions\nen question,<f>"
+8100:194,News Reporter,[News Reporter]but it is believed that it has not resulted in the\nreduction of the phenomenon.<f>,[Journaliste]mais cela n'a pas réduit le phénomène.<f>

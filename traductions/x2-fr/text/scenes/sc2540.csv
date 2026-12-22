@@ -1,0 +1,43 @@
+id,context,original,text
+sc2540:1,Information,[Information]☆1F\nBridge\nCabin 1\nCabin 2\nRestaurant\nElevator A To B1\nElevator B To Mobile Weapon Hangar\n☆B1\nRobo-Foundry\nWeapon Shop\nElevator A To 1F\n☆B2\nRobot Academy,[Informations]☆1F\nPasserelle\nCabine 1\nCabine 2\nRestaurant\nAscenseur A Vers B1\nAscenseur B Vers le hangar à armes mobiles\n☆B1\nFonderie robot\nAscenseur A Vers 1F\n☆B2\nAcadémie des robots
+sc2540:2,talk.smsg,Continue exploring the Elsa?,Continuer d'explorer l'Elsa ?
+sc2540:3,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc2540:4,talk.smsg,"This is the direct elevator to the mobile weapons deck. We are currently in pursuit of the enemy, so mobile weapons may not be launched at this time.","Cet ascenseur direct conduit au pont des armes mobiles. Nous sommes actuellement en train de poursuivre l'ennemi, aussi est-il impossible de lancer des armes mobiles pour le moment."
+sc2540:5,talk.smsg,"This is the direct elevator to the mobile weapons deck. We are currently docked with the Durandal, so mobile weapons may not be launched at this time.","Cet ascenseur direct conduit au pont des armes mobiles. Nous sommes actuellement accostés au Durandal, aussi est-il impossible de lancer des armes mobiles pour le moment."
+sc2540:6,talk.smsg,"This is the direct elevator to the mobile weapons deck. We are currently in port, so mobile weapons may not be launched at this time.","Cet ascenseur direct conduit au pont des armes mobiles. Nous sommes actuellement au port, aussi est-il impossible de lancer des armes mobiles pour le moment."
+sc2540:7,ABDOUGH,"[ABDOUGH]AWW, WE NEED PERIODIC MAINTENANCE.","[ABDOUGH]AHHH, IL NOUS FAUT UNE MAINTENANCE PÉRIODIQUE."
+sc2540:8,ABDOUGH,[ABDOUGH]YOU WANT TO KNOW WHERE WE GET MAINTENANCE? IN THE ROBO-FOUNDRY ON B1.,[ABDOUGH]TU VEUX SAVOIR OÙ EST LA MAINTENANCE ? VA À LA FONDERIE ROBOT DU NIVEAU B1.
+sc2540:9,ABDOUGH,"[ABDOUGH]EVEN IF THIS STEEL BODY OF MINE IS BROKEN, THEY HAVE FACILITIES THAT CAN REPAIR ME QUICKLY.","[ABDOUGH]MÊME QUAND MON CORPS D'ACIER EST BRISÉ, IL Y A DE QUOI LE RÉPARER RAPIDEMENT, LÀ-BAS."
+sc2540:10,ABDOUGH,"[ABDOUGH]MOSCOW MULE IS SUCH AN IMPULSIVE DROID. WHEN WE VISIT PLACES THAT HAVE CITIES, HE ALWAYS HAS TO GO OUT AND PLAY SOMEWHERE.","[ABDOUGH]MOSCOU EST UN DROÏDE TRÈS IMPULSIF. QUAND IL EST À PROXIMITÉ D'UNE VILLE, IL NE PEUT S'EMPÊCHER DE SORTIR ET D'ALLER S'AMUSER."
+sc2540:11,ABDOUGH,[ABDOUGH]MOSCOW MULE IS OUT AT THE MOMENT. HE'S ALWAYS WANDERING AROUND.,"[ABDOUGH]MOSCOU EST SORTI. IL N'ARRÊTE PAS, DE TOUTE FAÇON."
+sc2540:12,ABDOUGH,[ABDOUGH]IT SEEMS MOSCOW MULE IS WORKING LIKE HE SHOULD. THAT'S SUCH A RELIEF!,"[ABDOUGH]APPAREMMENT, MOSCOU FONCTIONNE COMME PRÉVU. QUEL SOULAGEMENT !"
+sc2540:13,DAIQUIRI,"[DAIQUIRI]WELL, YOU KNOW ME...I LOVE SWIMSUITS!","[DAIQUIRI]EH BIEN, TU ME CONNAIS, J'ADORE LES TENUES DE PLONGÉE !"
+sc2540:14,DAIQUIRI,[DAIQUIRI]THERE ARE A WIDE VARIETY OF SWIMSUITS IN THE WORLD. ♪,[DAIQUIRI]IL EXISTE UN GRAND NOMBRE DE MODÈLES DE TENUES DE PLONGÉE. ♪
+sc2540:15,CINZANO,"[CINZANO]THE OTHER DAY, THE PROFESSOR CAME TO ME AND SAID, ""E.S. ZEBULUN CONTAINS FUNCTIONALITY NOT PRESENT IN ANY OTHER E.S.! ACCORDING TO THE RESULTS OF MY SUPERCOMPUTER ANALYSIS, THE E.S. ZEBULUN REACTS TO SOME OF ITS PILOT'S ETHER SKILLS, AND ALLOWS THEM TO BE USED EVEN WHILE PILOTING THE E.S.!"" THE E.S. SPACECRAFT ARE TRULY MYSTERIOUS MACHINES.","[CINZANO]L'AUTRE JOUR, LE PROFESSEUR EST VENU ME VOIR ET M'A DIT : ""L'E.S. ZEBULUN CONTIENT DES FONCTIONNALITÉS QUI N'EXISTENT PAS SUR LES AUTRES E.S. ! LES ANALYSES RÉALISÉES PAR MON SUPER-ORDINATEUR INDIQUENT QUE L'E.S. ZEBULUN RÉAGIT AUX COMPÉTENCES D'ÉTHER DE SON PILOTE, LEQUEL PEUT LES UTILISER ALORS MÊME QU'IL EST AUX COMMANDES DE L'E.S. !"" LES E.S. SONT VRAIMENT DES APPAREILS INCROYABLES !"
+sc2540:16,MOSCOW MULE,[MOSCOW MULE]DANGER AHEAD! WE ARE CURRENTLY HEADED FOR OLD MILTIA! ,[MOSCOU]DANGER DROIT DEVANT ! NOUS NOUS DIRIGEONS VERS L'ANCIENNE MILTIA !
+sc2540:17,MOSCOW MULE,[MOSCOW MULE]AREN'T YOU INTERESTED IN THE NEW ELSA?,[MOSCOU]LE NOUVEL ELSA NE T'INTÉRESSE PAS ?
+sc2540:18,MOSCOW MULE,[MOSCOW MULE]HEADING INTO THE ENEMY MOBILE FORTRESS ON FOOT IS DANGEROUS! WE WILL COUNTERATTACK WITH MOBILE WEAPON CRAFTS!,[MOSCOU]IL EST EXTRÊMEMENT DANGEREUX DE SE DIRIGER À PIED VERS LA FORTERESSE ENNEMIE ! NOUS ALLONS PLUTÔT CONTRE-ATTAQUER À L'AIDE DE NOS ARMES MOBILES !
+sc2540:19,MOSCOW MULE,"[MOSCOW MULE]HMM, COUNTERATTACK? WEREN'T WE THE ONES WHO RAMMED INTO THEM?",[MOSCOU]HMM... CONTRE-ATTAQUER ? CE N'EST PAS NOUS QUI LES AVONS ÉPERONNÉS ?
+sc2540:20,MOSCOW MULE,"[MOSCOW MULE]THIS WORLD IS SO GLOOMY. ACCORDING TO MY DATA, MILTIA WAS ONCE A BEAUTIFUL PLANET.","[MOSCOU]CE MONDE EST VRAIMENT SINISTRE ! POURTANT, SI J'EN CROIS LES DONNÉES DONT JE DISPOSE, MILTIA ÉTAIT UNE TRÈS BELLE PLANÈTE, AUTREFOIS."
+sc2540:21,MOSCOW MULE,"[MOSCOW MULE]HUMANS ARE FOOLISH. EVEN AFTER SEEING THE TRAGEDY THAT HAPPENED TO THIS PLANET, THEY CONTINUE TO FIGHT EACH OTHER.",[MOSCOU]LES HUMAINS SONT VRAIMENT STUPIDES. COMMENT PEUVENT-ILS CONTINUER À SE BATTRE APRÈS AVOIR VU CE QUI EST ARRIVÉ À CETTE PLANÈTE ?
+sc2540:22,MOSCOW MULE,[MOSCOW MULE]HMM? IS DR. UZUKI NOT WITH YOU? THEN YOU REALLY SHOULDN'T GO OUTSIDE ON FOOT!,"[MOSCOU]HMM ? LE DOCTEUR UZUKI N'EST PAS AVEC TOI ? ALORS, TU N'AS VRAIMENT PAS INTÉRÊT À SORTIR À PIED !"
+sc2540:23,MOSCOW MULE,"[MOSCOW MULE]DR. UZUKI IS A GOOD MAN. UNLIKE THE CAPTAIN, HE UNDERSTANDS THE ROBOT HEART.","[MOSCOU]LE DOCTEUR UZUKI EST QUELQU'UN DE BIEN. IL COMPREND LE COEUR DES ROBOTS, LUI, CONTRAIREMENT AU CAPITAINE."
+sc2540:24,MOSCOW MULE,"[MOSCOW MULE]THE CURSED, SEALED WEAPON. THE ONLY WAY TO DESTROY THAT THING IS TO GET INSIDE IT!",[MOSCOU]L'ARME MAUDITE ET SCELLÉE... LE SEUL MOYEN DE LA DÉTRUIRE EST DE PÉNÉTRER À L'INTÉRIEUR.
+sc2540:25,MOSCOW MULE,"[MOSCOW MULE]OBVIOUSLY, LEAVING THE SHIP UNDER THESE CIRCUMSTANCES WOULD BE RECKLESS.","[MOSCOU]QUITTER LE VAISSEAU DANS CES CONDITIONS SERAIT EXTRÊMEMENT TÉMÉRAIRE, CELA PARAÎT ÉVIDENT."
+sc2540:26,MOMO,[MOMO]What in the world happened? I was so surprised when I detected KOS-MOS' presence!,[MOMO]Que s'est-il passé ? Ça a été une surprise totale pour moi de détecter la présence de KOS-MOS !
+sc2540:27,MOMO,[MOMO]Is that white craft an E.S. built specifically for KOS-MOS? It's so beautiful!,[MOMO]Est-ce que ce vaisseau blanc est un E.S. spécialement conçu pour KOS-MOS ? Il est vraiment splendide !
+sc2540:28,Ziggy,"[Ziggy]I see you're in trouble as usual. Do you know who attacked you? It didn't look like the Federation, the Immigrant Fleet, or U-TIC.","[Ziggy]Je vois que tu as des ennuis, comme d'habitude. Qui t'a attaquée ? Ça ne ressemblait pas à la Fédération, ni à la Flotte immigrante ou à l'U-TIC."
+sc2540:29,Ziggy,[Ziggy]I wonder who it was. It almost seemed to enjoy toying with you.,"[Ziggy]Je me demande de qui il s'agissait. Mais quoi qu'il en soit, on aurait dit qu'il s'amusait avec toi..."
+sc2540:30,Professor,[Professor]Oh! You're here! Excellent! ,"[Professeur]Oh, vous êtes là ! Excellent !"
+sc2540:31,KOS-MOS,"[KOS-MOS]Professor, what is it?","[KOS-MOS]Que se passe-t-il, professeur ?"
+sc2540:32,Ziggy,"[Ziggy]Hmm? What is it, Professor? It's unusual to see you away from the Academy.","[Ziggy]Hmm ? Qu'y a-t-il, professeur ? Vous quittez si rarement l'académie..."
+sc2540:33,Shion,"[Shion]Oh, Professor, what are you doing here?","[Shion]Oh, professeur ! Qu'est-ce que vous faites ici ?"
+sc2540:34,MOMO,"[MOMO]Hi, Professor! What's going on?","[MOMO]Bonjour, professeur ! Qu'est-ce qui se passe ?"
+sc2540:35,chaos,"[chaos]What happened, Professor? Did you discover something?","[chaos]Que s'est-il passé, professeur ? Vous avez découvert quelque chose ?"
+sc2540:36,Jr.,"[Jr.]Huh? You planning another crazy scheme, you old kook?","[Jr.]Huh ? Vous avez un autre plan délirant en tête, espèce de vieux fou ?"
+sc2540:37,Jin,"[Jin]Hello, Professor. What is it?","[Jin]Bonjour, professeur. Qu'y a-t-il ?"
+sc2540:38,Professor,[Professor]I have something important to talk to you about! Will you come with me?,[Professeur]J'ai quelque chose d'important à vous dire. Vous voulez bien m'accompagner ?
+sc2540:39,talk.smsg,Go down to B1?,Descendre au niveau B1 ?
+sc2540:40,talk.msgDtl,Going down to B1.,Descente au niveau B1.
+sc2540:41,talk.smsg,Launch?,Lancer E.S. ?
+sc2540:42,talk.msgDtl,Launching E.S.,Lancement de l'E.S.

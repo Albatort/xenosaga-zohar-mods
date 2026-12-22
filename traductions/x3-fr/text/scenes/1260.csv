@@ -1,0 +1,6 @@
+id,context,original,text
+1260:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1260:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1260:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1260:131,"talk.Msg, talk window",Go to the lobby?<f>,Aller vers le hall d'entrée ?<f>
+1260:132,Shion,[Shion]<l3>This heavy schedule is definitely\nwearing me out.<w15> Maybe I'll\nlie down for a bit.<w45>,"[Shion]<l3>Avec tout ce que j'ai eu à faire,\nje suis épuisée.<w15> Je vais peut-être\nm'allonger un peu.<w45>"

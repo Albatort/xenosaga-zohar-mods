@@ -1,0 +1,6 @@
+id,context,original,text
+ST2830:93,ST2830.<init>,There's a hole. Jump down?,Il y a un trou. Sauter ?
+ST2830:92,ST2830.<init>,There is something above and you cannot climb any further.,Quelque chose bloque le passage et vous ne pouvez pas grimper plus haut.
+ST2830:94,ST2830.yesno,"Yes
+No","Oui
+Non"

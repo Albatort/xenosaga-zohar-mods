@@ -1,0 +1,13 @@
+id,context,original,text
+3170:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3170:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3170:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3170:127,Security Management,[Security Management]The use of elevators within the facility is currently \nrestricted in accordance with the declaration of \nmartial law. Please use the emergency exits.,[Sécurité]L'utilisation des ascenseurs est actuellement restreinte\nconformément à la déclaration de la loi martiale.\nVeuillez emprunter les issues de secours.
+3170:130,Rosley,[Rosley]<l2>Help!<w15> There's something\nwrong with the Realians!<w45>,[Rosley]<l2>A l'aide !<w15> Il y a un problème\navec les Realians !<w45>
+3170:131,Shion,"[Shion]If we destroy the barricade, the berserk\nRealians will come at us. What should\nwe do?","[Shion]Si nous détruisons la barricade, les Realians\nfous vont s'en prendre à nous.\nQue devrions-nous faire ?"
+3170:132,KOS-MOS,"[KOS-MOS]If we destroy the barricade, we will be\nsurrounded by out of control Realians.","[KOS-MOS]Si nous détruisons la barricade, nous serons\nencerclés par les Realians qui sont hors\nde contrôle."
+3170:133,Ziggy,"[Ziggy]If we destroy the barricade, we will be\nsurrounded by out of control Realians.\nWe must think of a way to avoid it.","[Ziggy]Si nous détruisons la barricade, nous serons\nencerclés par les Realians. Nous devons\ntrouver un moyen d'éviter ça."
+3170:134,MOMO,[MOMO]The Realians will surround us if we\ndestroy the barricade. There must\nbe a way to avoid that.,[MOMO]Les Realians nous encercleront si nous\ndétruisons la barricade. Il doit y avoir\nun moyen d'éviter ça.
+3170:135,chaos,[chaos]The Realians will surround us if we\ndestroy the barricade. There must\nbe a way to avoid that.,[chaos]Les Realians nous encercleront si nous\ndétruisons la barricade. Il doit y avoir\nun moyen d'éviter ça.
+3170:136,Jr.,[Jr.]The Realians are gonna surround us if\ndestroy this barricade. There's gotta be\na way to avoid that.,[Jr.]Les Realians vont nous encercler si on\ndétruit la barricade. Il doit y avoir\nun moyen d'éviter ça.
+3170:137,Jin,"[Jin]If we destroy the barricade, we will be\nsurrounded by out of control Realians.\nThere must be a way to this without\nputting ourselves in danger.","[Jin]Si nous détruisons la barricade, nous serons\nencerclés par les Realians. Il doit y avoir un\nmoyen de le faire sans nous mettre en danger."

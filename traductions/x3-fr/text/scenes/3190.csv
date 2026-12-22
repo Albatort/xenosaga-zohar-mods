@@ -1,0 +1,11 @@
+id,context,original,text
+3190:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3190:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3190:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3190:113,Raul,"[Raul]<l2>Humph!<w15> So, the Federation's\nfinally gone ahead and started it!<w45>",[Raul]<l2>Humph !<w15> Alors la Fédération a\nfinalement pris les devants !<w45>
+3190:114,Hals,[Hals]<l2>And we're using <kAsuras>.<w15>\nWe're both mad.<w45>,[Hals]<l2>Et nous utilisons les <kAsuras>.<w15>\nNous sommes tous fous.<w45>
+3190:116,Raul,[Raul]<l3>Asuras?<w15> Those combat Realians?<w15>\nBut they're still in testing!<w15> Is it even\nsafe to use them?<w45>,[Raul]<l3>Les Asuras ?<w15> Les Realians de combat ?<w15>\nMais ils sont encore en phase de\ntest !<w15> Est-il sage de les utiliser ?<w45>
+3190:117,Hals,[Hals]<l2>Beats me.<w15> It may be\ntoo late for us anyway.<w45>,[Hals]<l2>Ca me dépasse.<w15> Il est peut-être\ntrop tard pour nous.<w45>
+3190:118,Grace,[Grace]<l3>We have to get out of here!<w15>\nI don't care how! Just get me\nout of <khere>!<w45>,[Grace]<l3>On doit sortir d'ici !<w15>\nJe me fiche de savoir comment !\nSortez-moi <kd'ici>!<w45>
+3190:119,"extalk.KeyWait, keyword of a <k...> tag",here,d'ici
+3190:120,Grace,"[Grace]<l3>There's still people in the acute\nneurosis treatment room.<w15>\nWe have to help them, too.<w45>",[Grace]<l3>Il y a encore des gens dans la salle\nde traitement des névroses aiguës.<w15>\nNous devons les aider.<w45>

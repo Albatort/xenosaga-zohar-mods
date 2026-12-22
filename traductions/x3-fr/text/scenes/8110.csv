@@ -1,0 +1,19 @@
+id,context,original,text
+8110:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8110:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8110:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8110:113,Shion,[Shion]Where am I? The hotel?<f>,[Shion]Où suis-je ?\nDans l'hôtel ?<f>
+8110:115,Shion,"[Shion]Oh, that's right. I met up with\nchaos, and then I started feeling\nsick.<f>","[Shion]Oh, c'est vrai. J'étais avec\nchaos, et je me suis sentie mal.<f>"
+8110:117,Shion,[Shion]chaos must have carried me here.\nI'll have to apologize later.<f>,[Shion]chaos a dû me porter jusqu'ici.\nJe m'excuserai auprès de lui\nplus tard.<f>
+8110:119,Shion,"[Shion]Oh. It's you, Allen.<f>","[Shion]Oh, c'est toi, Allen.<f>"
+8110:121,Allen,[Allen]Chief! What happened? I've been\ncalling you for a while.<f>,[Allen]Chef ! Que s'est-il passé ?\nCa fait un moment que j'essaie\nde vous joindre.<f>
+8110:123,Shion,[Shion]Calling me? Did something happen?<f>,[Shion]Me joindre ?\nIl est arrivé quelque chose ?<f>
+8110:125,Allen,[Allen]That's what I want to know.<f>,[Allen]C'est ce que j'aimerais savoir.<f>
+8110:127,Allen,[Allen]Please tell me you're okay!<f>,[Allen]Dites-moi que tout va bien !<f>
+8110:129,Shion,"[Shion]What? Yeah, I'm fine.<f>","[Shion]Quoi ?\nOuais, je vais bien.<f>"
+8110:131,Shion,"[Shion]Oh, the demonstration!<f>","[Shion]Oh, la démonstration !<f>"
+8110:133,Allen,[Allen]Don't tell me you forgot.<f>,[Allen]Ne me dites pas que\nvous avez oublié.<f>
+8110:135,Allen,[Allen]You're the one who said you\nwanted to go. It's gonna start\nwithout you.<f>,[Allen]C'est vous qui vouliez y aller.\nCa va bientôt commencer.<f>
+8110:137,Shion,[Shion]I'm so sorry! I'll be right there.\nWhere are you now?<f>,[Shion]Je suis désolée ! J'arrive\ntout de suite. Où es-tu ?<f>
+8110:139,Allen,[Allen]I'm down in the hotel lobby.<f>,[Allen]Je suis dans le hall de l'hôtel.<f>
+8110:141,Shion,[Shion]Okay. I'll be right there.<f>,[Shion]Ok. A tout de suite.<f>

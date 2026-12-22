@@ -1,0 +1,107 @@
+id,description,name
+1,Ajoute le feu aux\nattaques physiques.,Ajout Feu
+2,Ajoute la foudre aux\nattaques physiques.,Ajout Foudre
+3,Ajoute la glace aux\nattaques physiques.,Ajout Glace
+4,Ajoute le laser aux\nattaques physiques.,Ajout Rayon
+5,Absorbe les PV avec des\nattaques physiques.,PV Drain
+6,Absorbe les PE avec des\nattaques physiques.,PE Drain
+7,Inflige Poison avec des\nattaques physiques.,Ajout Poison
+8,R{e9}duit de moiti{e9} les d{e9}g{e2}ts\ndes ennemis type-B.,D{e9}fense x2 contre B
+9,R{e9}duit de moiti{e9} les d{e9}g{e2}ts\ndes ennemis type-M.,D{e9}fense x2 contre M
+10,R{e9}duit de moiti{e9} les d{e9}g{e2}ts\ndes ennemis type-G.,D{e9}fense x2 contre G
+11,R{e9}duit les d{e9}g{e2}ts de moiti{e9}\npendant la d{e9}fense.,D{e9}g{e2}ts en garde 1/2
+12,R{e9}duit de moiti{e9} les d{e9}g{e2}ts\nphysiques.,Physique 1/2
+13,Neutralise les d{e9}g{e2}ts\nphysiques.,Annule physique
+14,Absorbe les d{e9}g{e2}ts physiques.,Absorbe physique
+15,R{e9}duit de moiti{e9} les d{e9}g{e2}ts\nde feu.,Feu 1/2
+16,Neutralise les d{e9}g{e2}ts de feu.,Annule feu
+17,Absorbe les d{e9}g{e2}ts de feu.,Absorbe feu
+18,R{e9}duit de moiti{e9} les d{e9}g{e2}ts\nde foudre.,Foudre 1/2
+19,Neutralise les d{e9}g{e2}ts de\nfoudre.,Annule foudre
+20,Absorbe les d{e9}g{e2}ts de foudre.,Absorbe foudre
+21,R{e9}duit de moiti{e9} les d{e9}g{e2}ts\nde glace.,Glace 1/2
+22,Neutralise les d{e9}g{e2}ts de\nglace.,Annule glace
+23,Absorbe les d{e9}g{e2}ts de glace.,Absorbe glace
+24,R{e9}duit de moiti{e9} les d{e9}g{e2}ts\nlaser.,Rayon 1/2
+25,Neutralise les d{e9}g{e2}ts laser.,Annule rayon
+26,Absorbe les d{e9}g{e2}ts laser.,Absorbe rayon
+27,Augmente les PV de 300.,PV +300
+28,Augmente les PV de 800.,PV +800
+29,Augmente les PV de 1500.,PV +1500
+30,Augmente les PE de 50.,PE +50
+31,Augmente les PE de 100.,PE +100
+32,Augmente les PE de 300.,PE +300
+33,Augmente les LR de 50.,LR +50
+34,Augmente les LR de 100.,LR +100
+35,Augmente les LR de 150.,LR +150
+36,Lance Ω Poing pendant la garde.\nAugmente l'attaque\nphysique.,Garde-Ω Poing
+37,Lance Ω {c2}me pendant la garde.\nAugmente l'attaque {e9}ther.,Garde-Ω {c2}me
+38,Augmente le nombre de\ncontre-attaques.,Contre accru
+39,Augmente le nombre de\nrevanches.,R{e9}plique accrue
+40,Augmente le nombre de double\nattaque.,Double accru
+41,Annule la garde ennemi.,Annule garde E
+42,Annule l'esquive de l'ennemi.,Annule esquive E
+43,Annule les contre-attaques\nde l'ennemi.,Annule contre E
+44,Annule les revanches de\nl'ennemi.,Annule r{e9}plique E
+45,R{e9}duit la consommation des\nPE de moiti{e9}.,1/2 PE
+46,R{e9}duit la consommation des\nPE {e0} 1.,PE=1
+47,Augmente l'obtention de G.,G+ faible
+48,Augmente fortement l'obtention\nde G.,G+ moyen
+49,Augmente massivement\nl'obtention de G.,G+ fort
+50,Affiche les PV et la LR\nde l'ennemi.,Display PV/LR
+51,Affiche des donn{e9}es sur\nl'ennemi.,Affiche donn{e9}es
+52,Lance Ω Skin pendant la garde.\nAugmente la d{e9}fense physique.,Garde-Ω Peau
+53,Lance Ω Mind pendant la garde.\nAugmente la d{e9}fense {e9}ther.,Garde-Ω Esprit
+54,Diminue de moiti{e9} Poison.,Poison 1/2
+55,Annule Poison.,Annule Poison
+56,Diminue de moiti{e9} Entrave.,Entrave 1/2
+57,Annule Entrave.,Annule Entrave
+58,Diminue de moiti{e9} Brume.,Brume 1/2
+59,Annule Brume,Annule Brume
+60,Diminue de moiti{e9} Verrou.,Verrou 1/2
+61,Annule Verrou.,Annule Verrou
+62,Diminue de moiti{e9} Mal{e9}diction.,Mal{e9}diction 1/2
+63,Annule Mal{e9}diction.,Annule Mal{e9}diction
+64,Diminue de moiti{e9} R{e9}duction Force\net R{e9}duction {c9}ther.,R{e9}d. attaque 1/2
+65,Annule R{e9}duction Force et\nR{e9}duction {c9}ther.,Annule r{e9}d. attaque
+66,Diminue de moiti{e9} R{e9}duction D{e9}f P\net R{e9}duction D{e9}f E.,R{e9}d. d{e9}fense 1/2
+67,Annule R{e9}duction D{e9}f P et\nR{e9}duction D{e9}f E,Annule r{e9}d. d{e9}fense
+68,Diminue de moiti{e9} Balance\nDown et Slow.,R{e9}d. pr{e9}c.+esq. 1/2
+69,Annule R{e9}duction {c9}quilibre et Slow.,Annule r{e9}d. pr{e9}c.+esq.
+70,Annule tous les types\nd'effets.,Annule alt{e9}rations
+71,Augmente les ethers de soin.,{c9}ther de soin +
+72,Augmente le maximum de turbo\npar 1.,Turbo max +1
+73,Augmente le maximum de turbo\npar 2.,Turbo max +2
+74,Augmente le maximum de turbo\npar 3.,Turbo max +3
+75,Augmente l'acquisition\nde l'EXP.,EXP+ faible
+76,Augmente consid{e9}rablement\nl'acquisition de l'EXP.,EXP+ fort
+77,Augmente l'acquisition des PC.,Small PC+
+78,Augmente consid{e9}rablement\nl'acquisition des PC.,Large PC+
+79,Petite chance de\ncontre-attaquer lors d'une\nattaque {e0} courte port{e9}e.,Contre court
+80,Faible chance de riposte\nlors d'une attaque proche.,R{e9}plique courte
+81,Petite chance d'attaque\ndouble lors d'une attaque\n{e0} courte port{e9}e.,Double court
+82,Taux coups critiques\naugment{e9}s sur type-B.,Critique type B
+83,Taux coups critiques\naugment{e9}s sur type-M.,Critique type M
+84,Taux coups critiques\naugment{e9}s sur type-G.,Critique type G
+85,Augmente l{e9}g{e8}rement les effets\ndes objets de soin.,Objets+ faible
+86,Augmente consid{e9}rablement les\neffets des objets de soin.,Objets+ fort
+87,Augmente l{e9}g{e8}rement les\nchances d'obtenir un objet\nrare.,Objets rares faible
+88,Augmente consid{e9}rablement les\nchances d'obtenir un objet\nrare.,Objets rares fort
+89,PV +100,PV +100
+90,PV +200,PV +200
+91,PV +300,PV +300
+92,PE +10,PE +10
+93,PE +20,PE +20
+94,PE +30,PE +30
+95,FOR +2,FOR +2
+97,EATQ +2,EATQ +2
+102,CHAN +2,CHAN +2
+103,Resistant au Virus G.,Annule virus G
+104,PV +2000,PV +2000
+105,PV +6000,PV +6000
+106,PV +10000,PV +10000
+110,Augmente la vitesse de\nrempli{e7}age de la jauge Anima.,Jauge Anima +
+111,Augmente les soins pendant\nla Charge.,R{e9}cup. charge +
+112,Soigne les effets pendant\nla Charge.,Soin en charge
+113,Affiche les PV de l'ennemi.,Display PV
+114,Affiche des donn{e9}es sur\nl'ennemi.,Affiche donn{e9}es

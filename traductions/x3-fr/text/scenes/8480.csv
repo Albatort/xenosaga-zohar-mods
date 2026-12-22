@@ -1,0 +1,15 @@
+id,context,original,text
+8480:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8480:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8480:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8480:113,Shion,[Shion]Where am I?<f>,[Shion]Où suis-je ?<f>
+8480:115,young man,"[young man]This is hopeless. Without a\ntransplant of the actual base\ntissue, we can't save him.<f>","[jeune homme]C'est sans espoir. Sans une\ntransplantation des tissus\nnécessaires, nous ne pourrons\npas le sauver.<f>"
+8480:117,Febronia,"[Febronia]Please, transplant my organs.\nThat should compensate for what's\nmissing.<f>","[Febronia]S'il vous plaît, greffez-lui\nmes organes. Ca devrait réparer\nce qui lui manque.<f>"
+8480:119,Shion,"[Shion]Is that Feb? Oh, that's right, it's\nLieutenant Virgil's surgery.<f>","[Shion]C'est Feb ? Oh, c'est vrai,\nc'est l'opération du Lieutenant\nVirgil.<f>"
+8480:121,young man,[young man]No. Think what that would do to\nyou.<f>,[jeune homme]Non. Pense à ce qu'il va\nt'arriver.<f>
+8480:123,young man,[young man]We can't lose a valuable Realian\nto save the life of one soldier.<f>,[jeune homme]Nous ne pouvons pas perdre un\nRealian aussi précieux que toi\npour sauver la vie d'un soldat.<f>
+8480:125,Febronia,[Febronia]Our cells should have affinity for\neach other.<f>,[Febronia]Nos cellules devraient avoir\ndes affinités entre elles.<f>
+8480:127,Febronia,"[Febronia]I'll be fine. Please, help him.<f>","[Febronia]Ca va aller. S'il te plaît, aide-le.<f>"
+8480:129,Shion,"[Shion]Wait, that's not Jin.<f>","[Shion]Mais, ce n'est pas Jin.<f>"
+8480:131,young man,[young man]You sound like your mind is made\nup. Fine. We'll try it.<f>,[jeune homme]Tu as l'air d'avoir pris ta\ndécision. Bien. Nous allons\nessayer.<f>
+8480:133,Shion,[Shion]That's--<f>,[Shion]C'est...<f>

@@ -1,0 +1,22 @@
+id,context,original,text
+ST1861$Mapunits:12,ST1861$Mapunits.Evt,Hangar,Hangar
+ST1861:85,ST1861.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1861:72,ST1861.<init>,Cancelled destination input.,Annulation de la destination.
+ST1861:86,ST1861.<init>,"Security Alert Level AAA.
+","Niveau d'Alerte de Sécurité AAA.
+"
+ST1861:74,ST1861.<init>,Entry beyond this point is prohibited.,L'accès par cette porte est interdite.
+ST1861:81,ST1861.<init>,It's locked.,C'est fermé.
+ST1861:87,ST1861.<init>,Used /[color(0x329bbe)]Armory Key/[color(0x808080)].,Vous avez utilisé la /[color(0x329bbe)]Clé de l'Arsenal/[color(0x808080)].
+ST1861:70,ST1861.<init>,'Hangar Station','Station du Hangar'
+ST1861:84,ST1861.KickEvent,"Park
+Isolation Area
+Dock
+Residential Area
+Bridge
+Cancel","Parc
+Zone de Confinement
+Quai
+Zone Résidentielle
+Pont
+Annuler"

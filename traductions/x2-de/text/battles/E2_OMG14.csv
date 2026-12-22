@@ -1,0 +1,11 @@
+id,context,original,text
+E2_OMG14:0,bat.msgPut,$zoom15;$col7AF9FB;Charging power.$colc0c0c0;,$zoom15;$col7AF9FB;Energieaufladung.$colc0c0c0;
+E2_OMG14:1,bat.namePut,$zoom13;Ghost Xiphos (Slash),$zoom13;Geist Xiphos (Hieb)
+E2_OMG14:2,bat.namePut,$zoom13;End Rain (Beam),$zoom13;Endregen (Strahl)
+E2_OMG14:3,bat.namePut,$zoom13;Release Lv 4 Weapon (Beam/L Charge Down),$zoom13;Entfessellung der Waffe von Level 4 (Strahl/L Ladung runter)
+E2_OMG14:4,bat.namePut,$zoom13;H Bind,$zoom13;H Binden
+E2_OMG14:5,bat.namePut,$zoom13;Ether DD,$zoom13;Äther VR
+E2_OMG14:6,bat.namePut,$zoom13;Luna Wing (Beam),$zoom13;Lunaflügel (Strahl)
+E2_OMG14:7,bat.namePut,$zoom13;SS Obelisk (Fire/L Heavy),$zoom13;SS-Obelisk (Feuer/L Schwer)
+E2_OMG14:8,bat.namePut,$zoom13;Release Lv 4 Weapon (Beam/L Poison EP),$zoom13;Entfesselung der Waffe von Level 4 (Strahl/L Gift ÄP)
+E2_OMG14:10,bat.namePut,$zoom13;Quick,$zoom13;Schnell

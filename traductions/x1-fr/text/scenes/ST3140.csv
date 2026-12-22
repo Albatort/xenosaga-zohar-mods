@@ -1,0 +1,25 @@
+id,context,original,text
+ST3140:109,ST3140.<init>,Remove the lock?,Déverrouiller la porte ?
+ST3140:111,ST3140.<init>,The lock has been removed.,Le porte a été déverrouillée.
+ST3140:97,ST3140.<init>,Discovered Segment Address No. 6.,Vous avez découvert l'Adresse Fragmentaire No. 6.
+ST3140:103,ST3140.<init>,It is marked as Segment Address No. 6.,Il est inscrit Adresse Fragmentaire No. 6.
+ST3140:110,ST3140.<init>,"Segment Address No. 6, decoding complete.","Adresse Fragmentaire No. 6, décodage effectué."
+ST3140:112,MOMO,What an amazing hologram.,Quel hologramme fabuleux.
+ST3140:93,KOS-MOS,All observable space appears to be projected here.,Chaque endroit de l'univers observable est projeté ici.
+ST3140:94,Shion,All observable space...,Tout l'univers observable...
+ST3140:100,Shion,I wonder what that black area is? It doesn't look like a black hole.,Quelle est cette zone noire là ? Ca n'a pas l'air d'être un trou noir.
+ST3140:99,Jr.,Guess it's not quite all observable space.,Ce n'est pas tout à fait l'ensemble de l'univers observable.
+ST3140:107,chaos,Lost Jerusalem...,La Jerusalem Perdue...
+ST3140:113,Shion,What?,Quoi ?
+ST3140:105,chaos,"Lost Jerusalem was once our homeland in the distant past, but no one can go near it now. Actually, nobody knows its location anymore.","La Jerusalem Perdue fut notre terre natale dans un passé lointain, mais plus personne ne peut s'y approcher maintenant. En fait, plus personne ne connait sa localisation."
+ST3140:102,chaos,It could be that pitch black part there.,Il pourrait s'agir de cette partie sombre.
+ST3140:101,Jr.,I've heard that the government has been working on a project to find Lost Jerusalem for quite some time.,J'ai entendu dire que le gouvernement travaillait sur un projet pour trouver la Jerusalem Perdue depuis un certain temps.
+ST3140:85,Jr.,...It looks like the radius of that black region is at least several hundred million light years.,... Il semblerait que le rayon de la région noire est à au moins plusieurs centaines de millions d'années lumière.
+ST3140:108,Shion,Our homeland is somewhere in there...,Notre terre natale est située quelque part là-dedans...
+ST3140:96,ST3140.<init>,"Coordinate axis 0,0,0...
+","Coordonnées axe 0,0,0...
+"
+ST3140:106,ST3140.<init>,Lost Jerusalem. What could be there?,La Jerusalem Perdue. Que pourrait-il y avoir là-bas ?
+ST3140:114,ST3140.KickEvent,"Yes
+No","Oui
+Non"

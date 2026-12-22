@@ -1,0 +1,54 @@
+id,context,original,text
+ST0521:161,ST0521.<init>,"Hey, do you know about that EVS plate there?","Hé, savez-vous ce que signifie cette plaque EVS ?"
+ST0521:197,ST0521.<init>,The EVS is the general term for the Environmental Simulator Service offered by the U.M.N. Administration.,L'EVS est le terme qui définie le Service de Simulation Environnemental offert par l'administration de l'U.M.N..
+ST0521:211,ST0521.<init>,"You probably wouldn't understand a detailed explanation, so I'll explain it in layman terms.","Vous ne voulez sans doute pas que je rentre dans les détails, donc je vais faire simple."
+ST0521:186,ST0521.<init>,"On top of the old save function, it can also activate various Environmental Simulators.","En plus de la sauvegarde, il est possible d'activer différents simulateurs environnementaux."
+ST0521:198,ST0521.<init>,"The U.M.N. Administration currently supports four kinds of game centers. They also have battlefields based on recorded battle data. There are lots of ways to play
+with it, so check it out.","L'Administration de l'U.M.N. soutient actuellement quatre types de salles de jeux. Ils ont également des champs de batailles avec des enregistrements de données.
+Il y a énormément de façon de jouer avec, alors jettes-y un œil."
+ST0521:153,ST0521.<init>,"But in order to use a service, you'll need the passport for that particular service. Good luck getting them all!","Mais pour pouvoir utiliser un service, vous avez besoin du passeport correspondant. Je vous souhaite bonne chance pour tous les obtenir !"
+ST0521:162,ST0521.<init>,"Hey, do you know about that silver plate there?","Hé, savez-vous ce qu'est cette plaque argenté ?"
+ST0521:195,ST0521.<init>,That plate is an online shop terminal provided by the U.M.N. Administration.,Cette plaque est un magasin en ligne fourni par l'Administration de l'U.M.N..
+ST0521:152,ST0521.<init>,"Basically, by touching this plate, you can use the online purchase service any time you want. Of course, you can't buy anything without money.","En touchant cette plaque, vous pourrez utiliser le service en ligne d'achat quand vous le voulez. Bien sûr, vous ne pourrez rien acheter sans argent."
+ST0521:158,ST0521.<init>,Go out there and earn lots of money!,Partez à l'aventure et gagnez beaucoup d'argent !
+ST0521:166,ST0521.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"
+ST0521:208,ST0521.<init>,Would you like to go to B1?,Voulez-vous aller à l'étage B1 ?
+ST0521:134,ST0521.<init>,"'Ship Map
+","'Plan du Vaisseau
+"
+ST0521:155,ST0521.<init>,Current Location: Entry Corridor',Position actuelle : Couloir d'entrée'
+ST0521:206,Hammer,"What's the matter? Oh, did you get lonely from not seeing me? Don't worry, the Elsa's currently under standby orders, so you can come see me anytime.","Qu'est-ce qu'il y a ? Oh, Tu te sentais seule sans moi ? Ne t'en fais pas, l'Elsa est actuellement en attente des ordres, alors tu peux venir me voir quand tu le voudras."
+ST0521:207,Hammer,"What's up? You want to go somewhere? Then you'd better tell the Captain. Oh, but make sure you don't get ripped off.","Quoi de neuf ? Tu veux aller quelque part ? Tu ferais mieux de t'adresser au Capitaine. Oh, mais ne te laisse pas avoir."
+ST0521:167,Hammer,"MOMO? Haven't seen her. At times like this, you could locate her right away by asking MOMO. But without MOMO around, I dunno what to do.","MOMO ? Je ne l'ai pas vu. Dans des cas comme celui-là, tu pourrais la localiser tout de suite en demandant à MOMO. Mais sans MOMO, je ne sais pas quoi faire."
+ST0521:183,Hammer,Oh? What are you doing alone? Allen? He's not here. He's probably eating his frustration away again.,Oh ? Que fais-tu toute seule ? Allen ? Il n'est pas ici. Il est probablement en train de manger pour faire passer sa frustration.
+ST0521:182,Hammer,"Oh, you're safe! I'm so glad. It was a close call for the Elsa, too, but we locked all the hatches before the soldiers got in. Then again, our situation now is the
+same as having been captured.","Oh, vous êtes saufs ! Je suis soulagé. Il s'en est fallu de peu pour l'Elsa, mais nous avons fermé toutes les trappes avant que les soldats ne pénètrent à l'intérieur. Mais nous sommes tout de même bloqués
+comme si nous avions été capturés."
+ST0521:204,Hammer,"We're in trouble, big trouble! The citizens, the Foundation, and the Gnosis are in a huge bind! Ahh, I don't know what's what!","Nous avons des problèmes ,de gros problèmes ! Les citoyens, la Fondation, et les Gnosis, on est dans le pétrin ! Je ne sais pas où donner de la tête !"
+ST0521:164,Hammer,"I heard. MOMO's in big trouble, right?! Don't worry, I'm ready. I'll go through a lake of fire for MOMO! Then again, we're out in space, aren't we?","Je suis au courant. MOMO a de gros ennuis, hein ?! Ne t'inquiète pas, je suis prêt. Je traverserais un lac de feu pour MOMO ! Mais, nous sommes dans l'espace, non ?"
+ST0521:205,Hammer,Well? Have you found MOMO? Don't give up. Keep at it!!,Bien ? As-tu retrouvé MOMO ? N'abandonne pas. Tiens bon !!
+ST0521:150,Hammer,"All that's left is to stop the Song of Nephilim, right?! Don't give up. Keep at it!!","Il ne reste plus qu'à stopper la Chanson de Nephilim, c'est ça ?! N'abandonne pas. Tiens bon !!"
+ST0521:189,Hammer,"Sure, I'm ready. I couldn't ask for anything more than to be able to save the world! We'll be heroes if we defeat him!","Bien sûr, je suis prêt. Je ne pourrais rien demander de plus que d'être capable de sauver le monde ! Nous serons des héros si nous l'emportons !"
+ST0521:184,Hammer,Oh? What's the matter? Weren't you resting in your room?,Oh ? Qu'est-ce qu'il y a ? Vous ne vous reposiez pas dans votre chambre ?
+ST0521:151,Hammer,Allen? I think I saw him heading toward the Foundation just now.,Allen ? Je viens de le voir se diriger vers la navette pour aller à la Fondation.
+ST0521:174,Allen,"Oh, Chief, welcome back. Well? Did you rest well?","Oh, Chef, bon retour. Alors ? Vous vous êtes bien reposée ?"
+ST0521:212,Shion,Yup! I'm fine now.,Ouais ! Je me sens en meilleure forme.
+ST0521:199,Allen,"Then let's get working on doing maintenance on KOS-MOS, shall we?
+","Alors mettons-nous au travail et allons faire la maintenance de KOS-MOS, ok ?
+"
+ST0521:145,speaker's name,/[label(Warning)],/[label(Avertissement)]
+ST0521:135,Warning,"'You moron!
+","'Crétin !
+"
+ST0521:133,Warning," It's locked because of the emergency!
+"," C'est verrouillé à cause de l'urgence !
+"
+ST0521:132,Warning, -The Great Matthews', -Le Grand Matthews'
+ST0521:201,Warning,Unlock?,Déverrouiller ?
+ST0521:202,ST0521.<init>,Unlocked.,C'est déverrouillé.
+ST0521:209,ST0521.KickEvent,"Yes
+No","Oui
+Non"
+ST0521:156,ST0521.Talk_npc20_1,"Disarm
+Don't disarm","Ouvrir
+Ne pas ouvrir"

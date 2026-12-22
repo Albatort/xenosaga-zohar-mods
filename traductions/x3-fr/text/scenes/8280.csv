@@ -1,0 +1,42 @@
+id,context,original,text
+8280:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8280:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8280:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8280:113,Juli,[Juli]Are you feeling all right?<f>,[Juli]Tu vas bien ?<f>
+8280:115,Shion,"[Shion]Yes, I just needed some rest. I feel\ngreat now.<f>","[Shion]Oui, j'avais juste besoin de\nrepos. Je vais mieux maintenant.<f>"
+8280:117,Juli,[Juli]I envy you.<f>,[Juli]Je t'envie.<f>
+8280:119,Shion,[Shion]Hm?<f>,[Shion]Hein ?<f>
+8280:121,Juli,[Juli]I think anyone would.<f>,[Juli]Tout le monde t'envierait.<f>
+8280:123,Juli,[Juli]You've been true to your beliefs\nafter you resigned from Vector\nafter the Gnosis terrorism.<f>,[Juli]Tu es restée fidèle à tes\nconvictions après avoir démissionné\nde Vector après la terreur Gnosis.<f>
+8280:125,Shion,"[Shion]I don't know. I mean, I'm not even\nreally sure, myself.<f>","[Shion]Je ne sais pas. En fait, je ne\nsuis moi-même pas très sûre.<f>"
+8280:127,Juli,"[Juli]And here I am, still doing the same\nthing I always have done.<f>",[Juli]Et moi je fais toujours la même\nchose.<f>
+8280:129,Juli,[Juli]Not asking or thinking whether\nwhat I am doing is right or wrong.<f>,[Juli]Sans me demander si ce que j'ai\nfait est bien ou mal.<f>
+8280:131,Shion,[Shion]Are you regretting your participation\nin the development of Omega?<f>,[Shion]Tu regrettes ton implication\ndans le développement d'Omega ?<f>
+8280:133,Juli,[Juli]Maybe. It's a weapon with absolute\npower and no clear objective.<f>,[Juli]Peut-être. C'est une arme d'une\npuissance gigantesque sans\nobjectif précis.<f>
+8280:135,Juli,"[Juli]And yet, I'm participating in its\ndevelopment so I can prove\nmyself to society.<f>","[Juli]Et pourtant, je participe à son\ndéveloppement pour me rattraper\nauprès de la société.<f>"
+8280:137,Juli,"[Juli]To clear the shame from the\nname, ""Mizrahi.""<f>","[Juli]Pour laver le nom : ""Mizrahi"".<f>"
+8280:139,Shion,"[Shion]Do you think KOS-MOS's very existence\nis dangerous, too?<f>",[Shion]Tu penses aussi que l'existence\nmême de KOS-MOS est dangereuse ?<f>
+8280:141,Juli,"[Juli]Shion, KOS-MOS isn't a weapon.\nIt's probably strange for a\nscientist to say this,<f>","[Juli]Shion, KOS-MOS n'est pas une arme.\nC'est probablement étrange pour\nun scientifique de dire ça,<f>"
+8280:143,Juli,[Juli]but I have a feeling that\nKOS-MOS possesses\nsomething very important.<f>,[Juli]mais j'ai le sentiment que KOS-MOS\npossède quelque chose de très\nspécial.<f>
+8280:145,Shion,[Shion]Something important--<f>,[Shion]Quelque chose de spécial...<f>
+8280:147,Juli,"[Juli]Unlike the human-based Realians,\nKOS-MOS is composed entirely of\nmachines.<f>","[Juli]Contrairement aux Realians qui\nsont créés à partir d'humains,\nKOS-MOS n'est qu'une machine.<f>"
+8280:149,Juli,"[Juli]How much real difference do\nyou think there is between the\nbundles of protein that make us,<f>","[Juli]Combien de différence y a-t-il\nentre les groupes de protéines\nqui nous composent,<f>"
+8280:151,Juli,[Juli]and the machines that compose\nher?<f>,[Juli]et les rouages qui la composent ?<f>
+8280:153,Juli,[Juli]We're both a wave that make up\nthis universe. The only difference\nis the number of ripples.<f>,[Juli]Nous sommes tous deux des ondes\nconstituant l'univers. La seule\ndifférence est le nombre\nd'ondulations.<f>
+8280:155,Juli,"[Juli]I think if we have hearts and\nminds, then it's evident that she\nwould have them as well.<f>","[Juli]Je crois que si nous possédons un\ncœur et un esprit, alors il parait\névident qu'elle en possède\négalement.<f>"
+8280:157,Shion,[Shion]Do you think KOS-MOS possesses a\nheart?<f>,[Shion]Tu penses que KOS-MOS a un cœur ?<f>
+8280:159,Juli,[Juli]Isn't that what you wish?<f>,[Juli]N'est-ce pas ce que tu espères ?<f>
+8280:161,Shion,"[Shion]Maybe, but maybe not.<f>","[Shion]Peut-être, ou peut-être pas.<f>"
+8280:163,Juli,"[Juli]I don't know what your thoughts\nand intentions were when you\nbuilt her,<f>","[Juli]Je ne sais pas quelles étaient\ntes intentions lorsque tu l'as\nconstruite,<f>"
+8280:165,Juli,"[Juli]but no matter what happens, I\nwant you to believe in\nKOS-MOS.<f>","[Juli]mais quoi qu'il arrive, tu peux\ncroire en KOS-MOS.<f>"
+8280:167,Juli,"[Juli]And more than anything else,\nyou must believe the person\nwho built her, yourself.<f>","[Juli]Et plus que tout, tu dois croire\nen la personne qui l'a construite,\ntoi.<f>"
+8280:169,Juli,[Juli]That's your duty as her creator.<f>,[Juli]C'est ton devoir en tant que\ncréatrice.<f>
+8280:173,Jr.,[Jr.]Did Juli head back to the facility?<f>,[Jr.]Juli est repartit dans\nle bâtiment ?<f>
+8280:175,Shion,"[Shion]Yes, she said she's going to get\nthings ready for our infiltration.<f>","[Shion]Oui, elle a dit qu'elle allait\ntout préparer pour notre\ninfiltration.<f>"
+8280:177,Jr.,"[Jr.]Okay. We should get started, too.<f>",[Jr.]Ok. On devrait se préparer\nnous aussi.<f>
+8280:179,Jr.,[Jr.]There's not much time. Stock up\non anything you'll need.<f>,[Jr.]Il n'y a pas de temps à perdre.\nPrenez tout ce dont vous aurez\nbesoin.<f>
+8280:181,chaos,[chaos]Let's meet in the lobby of Shion's\nhotel.<f>,[chaos]Retrouvons-nous dans le hall\nde l'hôtel de Shion.<f>
+8280:183,chaos,"[chaos]We won't look suspicious meeting in\ntown, and it's close to the facility.<f>","[chaos]Nous n'attirerons pas l'attention\nen se regroupant en ville, et\nnous serons proche du bâtiment.<f>"
+8280:185,Jr.,"[Jr.]Is that okay with you, Shion?<f>","[Jr.]Ca te va, Shion ?<f>"
+8280:187,Shion,"[Shion]Sure, that's fine.<f>","[Shion]Oui, c'est parfait.<f>"
+8280:189,Jr.,[Jr.]Okay. Let's get moving!<f>,[Jr.]Ok. C'est parti !<f>

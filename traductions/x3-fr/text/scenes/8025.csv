@@ -1,0 +1,21 @@
+id,context,original,text
+8025:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8025:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8025:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8025:113,Allen,"[Allen]Chief! Wait, calm down! Please,\ntell me why--<f>",[Allen]Chef ! Attendez ! Calmez-vous !\nDites-moi pourquoi...<f>
+8025:115,Shion,[Shion]Weren't you listening to what\nI just said?<f>,[Shion]Tu n'as pas écouté ce que\nje viens de dire ?<f>
+8025:117,Allen,"[Allen]I was listening. I heard what you\nsaid, but what do you mean\nyou're quitting?<f>","[Allen]J'ai entendu ce que vous avez dit,\nmais comment ça, vous\ndémissionnez ?<f>"
+8025:119,Allen,[Allen]Upper management has yet to\nmake a decision.<f>,[Allen]La direction n'a même pas encore\npris sa décision.<f>
+8025:121,Shion,[Shion]I can't just stay on as Chief like\nnothing happened after causing\nan incident like that.<f>,[Shion]Je ne peux pas continuer à être\nChef lorsque rien n'est fait\naprès un incident pareil.<f>
+8025:123,Allen,"[Allen]You mean the Gnosis terrorism,\nright?<f>",[Allen]Vous parlez de la terreur Gnosis ?<f>
+8025:125,Allen,[Allen]It was that Grimoire guy who\ncaused it.<f>,[Allen]C'est ce type du nom de Grimoire\nqui en est à l'origine.<f>
+8025:127,Allen,[Allen]There's no reason for you to take\nresponsibility for it.<f>,[Allen]Il n'y a aucune raison pour que\nvous vous sentiez responsable.<f>
+8025:129,Allen,[Allen]You haven't been accused of\nanything yet. You don't have to\nresign.<f>,[Allen]Vous n'avez été accusé de rien.\nVous n'êtes pas obligée de\ndémissionner.<f>
+8025:131,Shion,[Shion]KOS-MOS will be sealed and placed\nunder observation and I'm\nresponsible for it.<f>,[Shion]KOS-MOS va être isolée et placée\nen observation. Je suis responsable\nde ça.<f>
+8025:133,Shion,"[Shion]It may be irresponsible to leave\nin the middle of development, but I\ncan't stay at Vector.<f>","[Shion]C'est peut-être irresponsable de\npartir en plein milieu du\ndéveloppement, mais je ne peux\nrester chez Vector.<f>"
+8025:135,Allen,"[Allen]She's only being sealed\ntemporarily, and--<f>","[Allen]Elle ne va être isolée que\ntemporairement, et...<f>"
+8025:137,Allen,"[Allen]Wait, Chief!<f>",[Allen]Attendez ! Chef !<f>
+8025:139,Shion,"[Shion]Allen, please take care of KOS-MOS\nand everyone.<f>","[Shion]S'il te plait Allen, prends bien soin\nde KOS-MOS et des autres.<f>"
+8025:141,Allen,"[Allen]Please, give it a second thought!<f>",[Allen]Prenez le temps d'y réfléchir !<f>
+8025:143,Shion,[Shion]I'm sorry.<f>,[Shion]Je suis désolée.<f>
+8025:145,Allen,[Allen]Chief...<f>,[Allen]Chef...<f>

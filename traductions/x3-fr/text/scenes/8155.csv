@@ -1,0 +1,18 @@
+id,context,original,text
+8155:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8155:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8155:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8155:113,Roth,"[Roth]It's a pleasure to see you, Chief\nRidgeley. It's a shame about\nKOS-MOS.<f>","[Roth]Quel plaisir de vous revoir,\nChef Ridgeley. Quel dommage\npour KOS-MOS.<f>"
+8155:115,Allen,[Allen]Please don't worry yourself.<f>,[Allen]Ne vous en faites pas.<f>
+8155:117,Roth,[Roth]Who's your companion?<f>,[Roth]Et qui vous accompagne ?<f>
+8155:119,Allen,"[Allen]Oh, she's one of KOS-MOS's\ndesigners, Shion--<f>","[Allen]Oh, c'est une des conceptrice\nde KOS-MOS, Shion...<f>"
+8155:121,Roth,[Roth]Ah! You must be Shion Uzuki. It's an\nhonor to meet you.<f>,[Roth]Ah ! Vous devez être Shion Uzuki.\nC'est un honneur de vous\nrencontrer.<f>
+8155:123,Roth,[Roth]What is it? Is there something on\nmy face?<f>,[Roth]Qu'y a-t-il ? J'ai quelque chose\nsur le visage ?<f>
+8155:125,Shion,[Shion]What?<f>,[Shion]Quoi ?<f>
+8155:128,Roth,"[Roth]Oh, excuse me.<f>","[Roth]Oh, veuillez m'excuser.<f>"
+8155:130,Shion,[Shion]You seem quite busy.<f>,[Shion]Vous avez l'air bien occupé.<f>
+8155:132,Roth,"[Roth]We're still in the middle of\ndevelopment, so there's much I have\nto see to.<f>","[Roth]Nous sommes au beau milieu du\ndéveloppement, alors j'ai\nbeaucoup à faire.<f>"
+8155:134,Roth,[Roth]I hope we can speak more leisurely\nat some later time. Good day.<f>,[Roth]J'espère que nous pourrons nous\nreparler dans de meilleures\nconditions. Bonne journée.<f>
+8155:136,Allen,[Allen]What's with his attitude?<f>,[Allen]Qu'est-ce qu'il lui prend ?<f>
+8155:138,Allen,"[Allen]Anyway, let's go.<f>","[Allen]Bon, allons-y.<f>"
+8155:140,Shion,[Shion]Yes.<f>,[Shion]Oui.<f>

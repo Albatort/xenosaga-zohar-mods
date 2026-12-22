@@ -1,0 +1,14 @@
+id,context,original,text
+ST0820:155,ST0820.<init>,"'Out of order. Currently, this door cannot be opened from this side. Pardon the inconvenience.
+","Hors service. Actuellement, cette porte ne peut être ouverte de ce côté. Veuillez nous excuser de la gêne occasionnée.
+"
+ST0820:159,ST0820.<init>,-Security Department',- Le Service Sécurité -
+ST0820:157,Ziggurat 8,(It looks like my footsteps will echo on this floor.),(On dirait que mes pas vont résonner sur ce sol.)
+ST0820:158,Ziggurat 8,"(It would be best not to run, in order to avoid alerting the enemy.)",(Il vaudrait mieux ne pas courir pour éviter d'alerter les ennemis.)
+ST0820:156,Ziggurat 8,(I can walk by holding down the R2 Button while I move.),(Je peux marcher en maintenant le bouton R2 enfoncé.)
+ST0820:163,ST0820.<init>,Discovered Segment Address No. 4.,Vous avez découvert l'Adresse Fragmentaire No. 4.
+ST0820:165,ST0820.<init>,It is marked as Segment Address No. 4.,Il est inscrit Adresse Fragmentaire No. 4.
+ST0820:166,ST0820.<init>,"Segment Address No. 4, decoding complete.","Adresse Fragmentaire No. 4, décodage effectué."
+ST0820:168,ST0820.yesno,"Yes
+No","Oui
+Non"

@@ -1,0 +1,20 @@
+id,context,original,text
+E2_EVE82:2,bat.msgPut,$zoom15;$colc0c0c0;Sakura's consciousness passed through their minds.\nFollow with Boost after attacking the BC zone...●$colc0c0c0;,$zoom15;$colc0c0c0;Sakuras Bewusstsein hat ihren Geist durchquert.\nFolge mit Turbo nach Angreifen der B/C-Zone ...●$colc0c0c0;
+E2_EVE82:3,bat.msgPut,$zoom15;$colc0c0c0;Sakura's consciousness is gone.$colc0c0c0;,$zoom15;$colc0c0c0;Sakuras Bewusstsein ist fort.$colc0c0c0;
+E2_EVE82:4,bat.msgPut,"$zoom15;$colc0c0c0;Sakura's consciousness passed through their minds.\nAfter attacking the BC zone, follow with Boost\nand hit the CB zone to Break.●$colc0c0c0;",$zoom15;$colc0c0c0;Sakuras Bewusstsein hat ihren Geist durchquert.\nFolge mit Turbo nach Angreifen der B/C-Zone und \ntriff die C/B-Zone zum Brechen.●$colc0c0c0;
+E2_EVE82:5,bat.msgPut,$zoom15;$col7AF9FB;Albedo's regenerative powers decrease.$colc0c0c0;,$zoom15;$col7AF9FB;Albedos regenerative Kräfte werden schwächer.$colc0c0c0;
+E2_EVE82:6,bat.msgPut,$zoom15;$col7AF9FB;Albedo's regenerative powers reach the limit.$colc0c0c0;,$zoom15;$col7AF9FB;Albedos regenerative Kräfte erreichen das Limit.$colc0c0c0;
+E2_EVE82:8,bat.msgPut,$zoom15;$col7AF9FB;Status window is erased!$colc0c0c0;,$zoom15;$col7AF9FB;Statusfenster wurde gelöscht!$colc0c0c0;
+E2_EVE82:11,bat.msgPut,$zoom15;$col7AF9FB;Albedo's arms are numb!$colc0c0c0;,$zoom15;$col7AF9FB;Albedos Arme sind taub!$colc0c0c0;
+E2_EVE82:14,bat.msgPut,$zoom15;$col7AF9FB;Destroyed Albedo's arms!$colc0c0c0;,$zoom15;$col7AF9FB;Albedos Arme sind zerstört!$colc0c0c0;
+E2_EVE82:15,bat.namePut,$zoom13;Release of Desire (Pierce/Thunder),$zoom13;Freisetzen der Leidenschaft (Schuss/Donner)
+E2_EVE82:16,bat.namePut,$zoom13;Carrion of Souls I (Strike/L Ether DD),$zoom13;Aas der Seelen I (Schlag/L Äther VR)
+E2_EVE82:17,bat.namePut,$zoom13;Carrion of Souls II (HP Drain/Boost Drain),$zoom13;Aas der Seelen II (HP-Entzug/Turbo-Entzug)
+E2_EVE82:19,bat.namePut,$zoom13;Soul Blast (Aura),$zoom13;Seelendetonation (Aura)
+E2_EVE82:20,bat.msgPut,$zoom15;$colc0c0c0;The right hand is stained with $col7AF9FB;red blood$colc0c0c0;.,$zoom15;$colc0c0c0;Die rechte Hand ist bedeckt mit $col7AF9FB;rotem Blut$colc0c0c0;.
+E2_EVE82:21,bat.msgPut,$zoom15;$colc0c0c0;The right hand is stained with $col7AF9FB;red blood$colc0c0c0;.,$zoom15;$colc0c0c0;Die rechte Hand ist bedeckt mit $col7AF9FB;rotem Blut$colc0c0c0;.
+E2_EVE82:22,bat.msgPut,$zoom15;$colc0c0c0;The right hand is stained with $col7AF9FB;black blood$colc0c0c0;.,$zoom15;$colc0c0c0;Die rechte Hand ist bedeckt mit $col7AF9FB;schwarzem Blut$colc0c0c0;.
+E2_EVE82:23,bat.namePut,$zoom13;Carrion of Souls III (EP Drain/Stock Drain),$zoom13;Aas der Seelen III (ÄP-Entzug/Vorrat-Entzug)
+E2_EVE82:24,bat.namePut,$zoom13;Ether Spear,$zoom13;Ätherspeer
+E2_EVE82:25,bat.namePut,$zoom13;Thunder Blast,$zoom13;Donnerdetonation
+E2_EVE82:26,bat.namePut,$zoom13;Ice Blast,$zoom13;Eisdetonation

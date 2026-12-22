@@ -1,0 +1,7 @@
+id,context,original,text
+sc5710:6,talk.msgDtl,Push the button?,Den Knopf drücken?
+sc5710:7,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc5710:8,talk.msgDtl,Use the elevator?,Den Fahrstuhl benutzen?
+sc5710:9,talk.smsg,It doesn't appear to be operational.,Scheint nicht zu funktionieren.
+sc5710:10,talk.smsg,Forbidden Device initialization complete. Dive out and return to MOMO's Subconscious Domain?,Initialisierung des verbotenen Gerätes abgeschlossen. Auftauchen und in MOMOs Unterbewusstsein zurückkehren?
+sc5710:11,talk.smsg,Canceling dive-out.,Auftauchen abgebrochen.

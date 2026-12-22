@@ -1,0 +1,9 @@
+id,context,original,text
+ST1440:90,MOMO,...?? I wonder what it could be?,... ?? Qu'est-ce que c'est ?
+ST1440:94,MOMO,Battle armor exclusively for the 100-Series Observational Realians?,Armure de combat pour Realians d'Observation de Série 100 exclusivement ?
+ST1440:96,MOMO,"Hmm, it seems a little suspicious, but it might come in handy for something! I'll take it for now!!","Hum, ca m'a l'air suspect, mais ça pourrait nous être utile ! Je vais le prendre !!"
+ST1440:98,ST1440.<init>,"Learned Tech Attack, ""Magic Caster.""","Vous avez appris la Technique, ""Magic Caster""."
+ST1440:97,ST1440.<init>,"Learned Ether, ""Star Wind.""","Vous avez appris l'Ether, ""Star Wind""."
+ST1440:99,ST1440.yesno,"Yes
+No","Oui
+Non"

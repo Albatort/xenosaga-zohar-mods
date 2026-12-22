@@ -1,0 +1,23 @@
+id,context,original,text
+2630:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2630:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2630:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2630:112,Virgil,[Virgil]<l2>Where is she?<w15> Where\ndid <kFebronia> go?<w45>,[Virgil]<l2>Où est-elle ?<w15> Où\nest allée <kFebronia>?<w45>
+2630:114,Virgil,"[Virgil]<l2>It's all right. There's no need\nto tell me.<w15> She's inside Labyrinthos, right?<w15> Why?<w15> Why did she save me?<w45>","[Virgil]<l2>Ce n'est pas grave. Inutile de\nme le dire.<w15> Elle est à\nLabyrinthos, c'est ça ?<w15> Pourquoi ?<w15>\nPourquoi m'a-t-elle sauvé ?<w45>"
+2630:115,Virgil,[Virgil]<l4>Orders are everything to a soldier.<w15>\nAnd that's what I've always believed.<w15>\nWhat do you think is the <kreason>\nthat I am still alive?<w45>,[Virgil]<l4>Les ordres sont tout pour un soldat.<w15>\nC'est ce que j'ai toujours cru.<w15>\nPour quelle <kraison>suis-je toujours\nen vie selon vous ?<w45>
+2630:116,"extalk.KeyWait, keyword of a <k...> tag",reason,raison
+2630:117,Virgil,[Virgil]<l3>My life was saved by an enemy.\nA Realian.<w15> What am I supposed\nto believe now?<w45>,[Virgil]<l3>C'est un ennemi qui m'a sauvé la\nvie. Un Realian.<w15> Que suis-je censé\ncroire maintenant ?<w45>
+2630:118,Virgil,[Virgil]<l3>That kid Shion and Febronia...<w15>\nDammit! What am I supposed to do\nabout my <kmission>?!<w45>,"[Virgil]<l3>Cette gamine, Shion, et Febronia...<w15>\nBon sang ! Est-ce que je dois\ncontinuer ma <kmission>?<w45>"
+2630:120,Virgil,[Virgil]<l2>A large-scale descent operation will\nbegin soon.<w15> I have to save those two.<w45>,[Virgil]<l2>Une opération d'invasion de grande\nenvergure va bientôt avoir lieu. <w15>\nJe dois aller les sauver.<w45>
+2630:121,Febronia,[Febronia]<l2>He'll <krecover>.\nThank goodness.<w45>,[Febronia]<l2>Il va s'en <kremettre>.\nDieu merci.<w45>
+2630:122,"extalk.KeyWait, keyword of a <k...> tag",recover,remettre
+2630:123,Febronia,"[Febronia]<l5>Whether you're a Federation\nsoldier or a U-TIC soldier,\na life is not something that\ncan be weighed on a scale.\nThat's what I believe.<w45>","[Febronia]<l4>Chaque vie est importante. Qu'il\nsoit soldat de la Fédération ou\nde l'U-TIC, nous nous devons de\nle sauver.<w45>"
+2630:124,Febronia,[Febronia]<l3>You don't need a <kreason>\nto save someone's life.<w15>\nI just wanted to save him.<w45>,[Febronia]<l3>Une <kraison>n'est pas nécessaire\npour sauver la vie de quelqu'un.<w15>\nJe voulais juste le sauver.<w45>
+2630:125,Febronia,"[Febronia]<l4>It's true that I'm a Realian built\nfor the U-TIC Organization.<w15> So, it\nmay be strange for me to save the life\nof a Federation soldier.<w45>",[Febronia]<l4>C'est vrai que je suis un Realian\nde l'Organisation U-TIC.<w15> Ca peut\nêtre étrange pour moi de sauver\nla vie d'un soldat de la Fédération.<w45>
+2630:126,Shion,[Shion]<l3>I'd never seen such a beautiful\n<kgreen ship> like that before.<w15> It\nlooked very lovely like a swan.<w45>,[Shion]<l3>Je n'avais jamais vu un\n<kvaisseau vert>aussi magnifique.<w15>\nIl est aussi beau qu'un cygne.<w45>
+2630:127,"extalk.KeyWait, keyword of a <k...> tag",green ship,vaisseau vert
+2630:128,Shion,[Shion]<l2>It went down toward the limestone\ncaves to the east.<w45>,[Shion]<l2>Il est allé vers les grottes\ncalcaires à l'Est.<w45>
+2630:129,Shion,"[Shion]<l3>If you're going to the caves,\nyou should go through the Dabrye\nMine south of this church.<w45>","[Shion]<l3>Si vous allez dans les grottes,\nvous devriez passer par la Mine\nDabrye au Sud de cette église.<w45>"
+2630:130,Boy,"[Boy]<l4>What am I going to do with\nFebronia?<w15> Why does she have\nto worry about a <kFederation soldier>,\nof all things.<w45>",[Jeune homme]<l3>Que vais-je faire de Febronia ?<w15>\nPourquoi fallait-il qu'elle se soucie\nd'un <ksoldat de la Fédération>?<w45>
+2630:131,"extalk.KeyWait, keyword of a <k...> tag",Federation soldier,soldat de la Fédération
+2630:132,Boy,[Boy]<l4>I'm sure you understand what\nwill happen if the Organization\nfinds out. I want you to get\nhim out of here soon.<w45>,[Jeune homme]<l5>Je suis sûr que vous comprenez ce\nqu'il se passerait si jamais\nl'Organisation venait à apprendre\nque nous l'avons aidé. Vous devez\nl'emmener ailleurs au plus vite.<w45>

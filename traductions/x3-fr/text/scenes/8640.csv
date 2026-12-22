@@ -1,0 +1,35 @@
+id,context,original,text
+8640:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8640:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8640:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8640:113,Shion,[Shion]Ma-Margulis!<f>,[Shion]Ma... Margulis !<f>
+8640:115,Margulis,"[Margulis]Well, well. So, you know who I am?\nIt seems I was right. You are\nmore than just a mere rat.<f>","[Margulis]Eh bien, eh bien. Alors vous savez\nqui je suis ? Il semblerait que\nj'avais raison. Vous êtes plus\nqu'un simple rat.<f>"
+8640:117,Shion,[Shion]Uh!<f>,[Shion]Uh !<f>
+8640:119,Margulis,[Margulis]You're an interesting woman.\nI can tell you're no spy.<f>,[Margulis]Vous êtes une femme intéressante.\nVous n'êtes pas une espionne.<f>
+8640:121,Margulis,[Margulis]Your face betrays your every\nthought.<f>,[Margulis]Votre visage trahit chacune\nde vos pensées.<f>
+8640:123,Shion,[Shion]I won't tell you anything.<f>,[Shion]Je ne vous dirai rien.<f>
+8640:125,Margulis,[Margulis]There's no point in empty bluffs.<f>,[Margulis]Ca ne sert à rien de bluffer.<f>
+8640:127,Margulis,[Margulis]We have countless ways of\nmaking you talk.<f>,[Margulis]Nous avons d'innombrables façons\nde vous faire parler.<f>
+8640:129,Margulis,"[Margulis]But before that, I'm going to\nhave you answer questions\nfrom these two.<f>","[Margulis]Mais avant cela, je vais vous\ndemander de répondre aux\nquestions de ces deux-là.<f>"
+8640:131,Shion,[Shion]Ah!<f>,[Shion]Ah !<f>
+8640:133,Suou,[Suou]Tell me the truth. How much\ndo you know about the Vessels\nof Anima?<f>,[Suou]Dites-moi la vérité.\nQue savez-vous sur les\nRéceptacles d'Anima ?<f>
+8640:136,young Kevin,[young Kevin]It's pointless to keep silent.<f>,[jeune Kevin]Ca ne sert à rien de garder\nle silence.<f>
+8640:138,Suou,[Suou]I don't want to be rough with\nyou. Please answer me.<f>,[Suou]Je n'ai pas envie d'utiliser la\nviolence. Veuillez me répondre\ns'il vous plaît.<f>
+8640:140,Shion,[Shion]I have nothing to say to a man who\ndoesn't even hesitate to sacrifice\nhis own family.<f>,[Shion]Je n'ai rien à dire à un homme\nqui n'hésite même pas à sacrifier\nsa propre famille.<f>
+8640:142,Suou,[Suou]What are you talking about?\nThat's none of your business.<f>,[Suou]De quoi parlez-vous ?\nCela ne vous regarde pas.<f>
+8640:144,Suou,"[Suou]Besides, I didn't mean to sacrifice\nher!<f>","[Suou]D'ailleurs, je ne voulais pas\nla sacrifier !<f>"
+8640:146,Shion,[Shion]Then what did you mean to do?\nAoi Uzuki is your wife!<f>,[Shion]Alors que voulais-tu faire ?\nAoi Uzuki est ta femme !<f>
+8640:148,Shion,[Shion]How can you let these people do what\nthey want to her?!<f>,[Shion]Comment peux-tu laisser ces gens\nlui faire ce qu'ils veulent ?<f>
+8640:150,Suou,[Suou]Who are you?!<f>,[Suou]Qui êtes-vous ?<f>
+8640:152,young Kevin,"[young Kevin]Well, you're a lively one, aren't you?<f>","[jeune Kevin]Vous êtes plutôt agité, non ?<f>"
+8640:154,young Kevin,"[young Kevin]Listen, we already know you're using\nthe Vessels of Anima as mobile\nweapon reactors.<f>","[jeune Kevin]Ecoutez, nous savons que vous\nvous servez des Réceptacles d'Anima\ncomme Réacteurs pour les armes\nmobiles.<f>"
+8640:156,young Kevin,[young Kevin]That's top secret research.<f>,[jeune Kevin]Ce sont des recherches\nultra-confidentielles.<f>
+8640:158,young Kevin,"[young Kevin]Even Vector doesn't have that\ntechnology yet, much less U-TIC.<f>","[jeune Kevin]Même Vector ne possède pas encore\ncette technologie, encore moins\nl'U-TIC.<f>"
+8640:160,young Kevin,[young Kevin]Where did you obtain it from?<f>,[jeune Kevin]Où l'avez-vous obtenu ?<f>
+8640:162,Shion,"[Shion]I knew it. So it wasn't just\nOrmus involved in the Zohar\nresearch, but Vector as well.<f>","[Shion]Je le savais. Alors il n'y avait\npas qu'Ormus qui était impliqué\ndans les recherches sur le Zohar,\nmais également Vector.<f>"
+8640:164,Margulis,"[Margulis]Woman, where did you learn the name\nOrmus?<f>",[Margulis]Où avez-vous entendu le nom\nd'Ormus ?<f>
+8640:168,Margulis,[Margulis]Your attitude reminds me of a man I\nknow and I don't like it.<f>,[Margulis]Votre attitude me rappelle un\nhomme que je connais et que\nje n'aime pas.<f>
+8640:170,Margulis,[Margulis]Curiosity can prove to be fatal. You\nwould do well to remember that.<f>,[Margulis]La curiosité peut s'avérer fatale.\nVous feriez mieux de vous en\nsouvenir.<f>
+8640:172,Shion,[Shion]Ha!<f>,[Shion]Ha !<f>
+8640:174,Margulis,[Margulis]You will tell us everything you know.<f>,[Margulis]Vous allez nous dire tout ce\nque vous savez.<f>
+8640:176,Margulis,"[Margulis]Naturally, we won't kill you, though\nyou'll experience things far worse\nthan death.<f>","[Margulis]Naturellement, nous ne vous tuerons\npas, mais vous vivrez des choses\nbien pires que la mort.<f>"

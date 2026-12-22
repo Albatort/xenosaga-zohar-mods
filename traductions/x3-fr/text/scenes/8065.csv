@@ -1,0 +1,19 @@
+id,context,original,text
+8065:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8065:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8065:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8065:113,Jr.,"[Jr.]Mary, can you locate the Elsa's\nposition?!<f>","[Jr.]Mary, peux-tu localiser la\nposition de l'Elsa ?<f>"
+8065:115,Mary,[Mary]We're on it. Wait a sec.<f>,[Mary]On y travaille.\nAttends une seconde.<f>
+8065:117,Mary,[Mary]How are we? Did you trace it?<f>,[Mary]Ca donne quoi ?\nVous l'avez pisté ?<f>
+8065:119,100-Series,[100-Series]IFF lost! Unable to determine the\nElsa's location!<f>,[Série-100]IFF perdu ! Impossible de\ndéterminer la localisation de\nl'Elsa !<f>
+8065:121,Shelley,[Shelley]Were they shot down?!<f>,[Shelley]Ils ont été abattus ?<f>
+8065:123,Mary,"[Mary]No way! Besides, we didn't\ndetect any explosions.<f>","[Mary]Impossible ! En plus, nous\nn'avons détecté aucune explosion.<f>"
+8065:125,Shelley,"[Shelley]Regardless of what happened, we\nwon't be able to learn any more\nfrom here.<f>",[Shelley]Peu importe ce qui s'est passé.\nNous ne trouverons rien de plus\nici.<f>
+8065:127,Shelley,[Shelley]Let's hurry to Little Master's\nlocation.<f>,[Shelley]Rejoignons vite Petit Maître.<f>
+8065:129,Mary,[Mary]Yeah.<f>,[Mary]Ouais.<f>
+8065:131,Mary,"[Mary]Hear that, Little Master? Wait just\na little bit.<f>","[Mary]Vous avez entendu, Petit Maître ?\nOn arrive.<f>"
+8065:133,Jr.,"[Jr.]Yeah, gotcha. Please hurry.<f>","[Jr.]Ouais, pigé. Dépêchez-vous.<f>"
+8065:135,Jr.,[Jr.]Jin! How's it look over there?<f>,[Jr.]Jin ! De quoi ça a l'air ?<f>
+8065:137,Jin,[Jin]I'm afraid the Reuben's sensors\nwon't be able to show us any\nmore.<f>,[Jin]J'ai bien peur que les détecteurs\nReuben ne nous en montrent pas\ndavantage.<f>
+8065:139,Jin,[Jin]We'll have to wait for the\nDurandal's arrival.<f>,[Jin]Nous devons attendre le Durandal.<f>
+8065:141,Jr.,[Jr.]Dammit. Just be okay guys.<f>,"[Jr.]Merde. J'espère que vous allez\nbien, les gars.<f>"

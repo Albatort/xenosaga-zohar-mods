@@ -1,0 +1,32 @@
+id,context,original,text
+ST0240:157,Shion,"Now I can unlock the door!
+","Je peux désormais ouvrir la porte !
+"
+ST0240:143,Shion,"Ah, here it is...
+","Ah, la voilà...
+"
+ST0240:162,Shion,"This should be the room.
+","Ca doit être cette salle.
+"
+ST0240:154,Shion,"Let's see, to open this door...
+","Voyons voir, pour ouvrir cette porte...
+"
+ST0240:155,Shion,"Looks like I need a Mission Key to open this door.
+","On dirait que j'ai besoin d'une Carte d'Accès pour ouvrir cette porte.
+"
+ST0240:151,Shion,It won't open from this side. I think it's locked.,Ca ne s'ouvrira pas de ce côté. La porte doit être vérouillée.
+ST0240:156,Shion,"Looks like there's nothing else.
+","On dirait qu'il n'y a rien d'autre.
+"
+ST0240:164,Allen,You need to insert the Mission Key into the card slot on the right!,Vous devez insérer la Carte d'Accès dans le lecteur de carte sur la droite !
+ST0240:144,Allen,"Chief, items aren't the only things that are inside containers!
+","Chef, vous ne trouverez pas que des objets dans les coffres !
+"
+ST0240:149,ST0240.<init>,"Inserted the Mission Key!
+","Carte d'Accès insérée !
+"
+ST0240:146,ST0240.<init>,Discovered Segment Address No. 10.,Vous avez découvert l'Adresse Fragmentaire No. 10.
+ST0240:150,ST0240.<init>,It is marked as Segment Address No. 10.,Il est inscrit Adresse Fragmentaire No. 10.
+ST0240:159,ST0240.<init>,"Segment Address No. 10, decoding complete.","Adresse Fragmentaire No. 10, décodage effectué."
+ST0240:168,ST0240.KeyGet,obtained!/[waitkey(64)]/[close()],obtenu !/[waitkey(64)]/[close()]
+ST0240:160,ST0240.KickEvent,The lock has been removed./[waitkey(64)]/[close()],Le verrou est ouvert./[waitkey(64)]/[close()]

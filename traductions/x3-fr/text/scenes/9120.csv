@@ -1,0 +1,16 @@
+id,context,original,text
+9120:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9120:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9120:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9120:114,Kevin,[Kevin]Why?! Is that your will?<f>,[Kevin]Pourquoi ? Est-ce ce que tu\ndésires ?<f>
+9120:116,Kevin,[Kevin]Is this really the result you desired?<f>,[Kevin]Est-ce vraiment ce que tu\nsouhaites ?<f>
+9120:120,Kevin,"[Kevin]Shion, you're confused.<f>","[Kevin]Shion, tu es désorientée.<f>"
+9120:122,Kevin,[Kevin]You're unable to make calm decisions\nabout where you stand.<f>,[Kevin]Tu n'es même plus capable de\nprendre des décisions censées.<f>
+9120:124,Shion,"[Shion]Please, stop! I don't want to\nfight you!<f>","[Shion]S'il te plaît, arrête ! Je ne\nveux pas me battre contre toi !<f>"
+9120:126,Kevin,"[Kevin]Shion, I don't want to hurt you,\neither.<f>","[Kevin]Shion, je ne veux pas te blesser\nnon plus.<f>"
+9120:128,Kevin,[Kevin]Why can't you understand my\nfeelings?!<f>,[Kevin]Pourquoi ne comprends-tu pas ce\nque je ressens ?<f>
+9120:130,Wilhelm,"[Wilhelm]Stand down, Kevin Winnicot.\nTime's up.<f>","[Wilhelm]Arrête, Kevin Winnicot. Ton\ntemps est écoulé.<f>"
+9120:132,chaos,[chaos]Wilhelm!<f>,[chaos]Wilhelm !<f>
+9120:134,Wilhelm,"[Wilhelm]It seems I expected too much from\nyou, Kevin.<f>","[Wilhelm]Il semblerait que j'en attendais\ntrop de ta part, Kevin.<f>"
+9120:136,Kevin,[Kevin]Arrh!<f>,[Kevin]Arrh !<f>
+9120:138,Shion,[Shion]Kevin!<f>,[Shion]Kevin !<f>

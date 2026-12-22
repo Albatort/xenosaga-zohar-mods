@@ -1,0 +1,14 @@
+id,context,original,text
+ST0400:70,Holgar,"Oh, it's you...S-Shion. It's d-dangerous here...Get out of here...hurry...","Oh, c'est toi...S-Shion. C'est d-dangereux ici... Dépêche-toi de... partir..."
+ST0400:63,Shion,Holgar! Hang in there!!,Holgar ! Tiens bon !!
+ST0400:67,Holgar,"Never mind, hu-rry...Do-n't...you...die...Shi-o-n...","Laisse tomber, Vi-Vite... Ne... meurs... pas... Shi-o-n..."
+ST0400:69,Shion,"No, Holgar...","Non, Holgar..."
+ST0400:66,Holgar,It's d-dangerous here...Hurry and get out...,C'est d-dangereux ici... Dépêche-toi de partir...
+ST0400:61,Shion,Hang in there!!,Accroche-toi !!
+ST0400:68,Holgar,"Never mind, hu-rry...You have to...ru...","Laisse tomber, Vi-Vite... Tu dois... par..."
+ST0400:62,ST0400.<init>,He's dead.,Il est mort.
+ST0400:64,Shion,Holgar...,Holgar...
+ST0400:56,Shion,...? There's something shiny...,... ? Quelque chose brille...
+ST0400:65,ST0400.TalkNPC1,"I should take it
+I should just leave it","Je devrais le prendre
+Je devrais le laisser"

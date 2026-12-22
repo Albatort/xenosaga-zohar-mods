@@ -1,0 +1,9 @@
+id,context,original,text
+ST2130:31,ST2130.<init>,'Launch Pad','Aire de décollage'
+ST2130:29,ST2130.<init>,'City Sector 26 & 27','Secteurs 26 & 27 de la Ville'
+ST2130:30,ST2130.<init>,'Gaignun's Private Beach','Plage privée de Gaignun'
+ST2130:28,ST2130.<init>,'A.G.W.S. Parts Shop &,'Magasin pour A.G.W.S. &
+ST2130:27,ST2130.<init>, Foundation Robot Academy', Académie des Robots de la Fondation'
+ST2130:34,ST2130.KickEvent,"Enter
+Don't enter","Y aller
+Ne pas y aller"

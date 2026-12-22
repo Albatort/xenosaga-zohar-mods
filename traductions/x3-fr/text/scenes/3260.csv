@@ -1,0 +1,12 @@
+id,context,original,text
+3260:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3260:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3260:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3260:112,Realian Unit Monitor,"[Realian Unit Monitor]Currently, abnormalities have been confirmed\nin the following Realian model numbers:\nDS2000895<w15>\nDS1001907<w15>\nDZ2000430<w15>\nDZ1006458<w15>",[Ecran de Surveillance des Realians]Anomalies confirmées sur les Realians suivants :\nDS2000895<w15>\nDS1001907<w15>\nDZ2000430<w15>\nDZ1006458<w15>
+3260:113,Realian Unit Monitor,[Realian Unit Monitor]Replay the network news data?<f>,[Ecran de Surveillance des Realians]Revoir les infos du réseau ?<f>
+3260:114,Realian Unit Monitor,[Realian Unit Monitor]Replaying news footage.,[Ecran de Surveillance des Realians]Voici les images.
+3260:115,Realian Unit Monitor,[Realian Unit Monitor]News footage replay canceled.,[Ecran de Surveillance des Realians]Rediffusion des infos annulée.
+3260:116,Rosley,[Rosley]<l2>Help!<w15> There's something\nwrong with the Realians!<w45>,[Rosley]<l2>A l'aide !<w15> Il y a un problème\navec les Realians !<w45>
+3260:117,Rosley,[Rosley]<l3>Th...thank you.<w15> I was suddenly\nattacked while obtaining data from that\nconsole about the berserk Realians.<w45>,[Rosley]<l3>M... merci.<w15> Il m'a subitement attaqué\nalors que je récupérais des données\nsur les Realians fous.<w45>
+3260:118,Rosley,"[Rosley]<l3>Phew!<w15> That was close.<w15>\nBy the way, did you check out\nthat <kconsole>?<w45>","[Rosley]<l3>Fiou !<w15> J'ai eu chaud.<w15>\nAu fait, avez-vous déjà\nutilisé cette <kconsole>?<w45>"
+3260:120,Rosley,[Rosley]<l4>You can see the official list of\nfaulty Realian model numbers!<w15>\nThat information might come\nin handy!<w45>,[Rosley]<l4>Vous pouvez y consulter la liste\nofficielle des Realians défectueux !<w15>\nCette information pourrait vous\nêtre utile !<w45>

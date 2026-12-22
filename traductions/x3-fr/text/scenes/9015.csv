@@ -1,0 +1,33 @@
+id,context,original,text
+9015:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9015:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9015:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9015:113,Pellegri,"[Pellegri]I never thought we'd meet in this\nplace. I must remember to thank\nGod, Jin Uzuki.<f>","[Pellegri]Je n'aurais jamais pensé qu'on se\nreverrait ici. Je n'oublierai pas\nde remercier Dieu, Jin Uzuki.<f>"
+9015:115,Jin,[Jin]Pellegri?! I have nothing further to\nsay to you.<f>,[Jin]Pellegri ? Je n'ai rien d'autre\nà te dire.<f>
+9015:117,Jin,[Jin]We must stop the disaster that's\nhappening on this planet.<f>,[Jin]Nous devons mettre un terme au\ndésastre qui se trame sur cette\nplanète.<f>
+9015:119,Jin,[Jin]Neither Ormus nor the Federation\nmatter at this point. We have no\nreason to fight you.<f>,[Jin]Ni Ormus ni la Fédération ne\ncomptent à cet instant. Nous\nn'avons aucune raison de nous\nbattre.<f>
+9015:121,Pellegri,[Pellegri]No reason to fight? Do you know\nwhat this place is?<f>,[Pellegri]Aucune raison de nous battre ?\nSais-tu où nous sommes ?<f>
+9015:123,Jin,[Jin]This place?<f>,[Jin]Où nous sommes ?<f>
+9015:125,Pellegri,[Pellegri]You set foot on this land without\nknowing anything about it? This\nland is the birthplace of Ormus.<f>,[Pellegri]Tu as mis les pieds sur cette\nterre sans rien savoir ? Cette\nterre est le berceau d'Ormus.<f>
+9015:127,Jin,[Jin]The birthplace of Ormus?!<f>,[Jin]Le berceau d'Ormus ?<f>
+9015:129,Pellegri,[Pellegri]Yes. Those born in this land were\ncalled the People of Zohar.<f>,"[Pellegri]Oui. Ceux qui sont nés sur cette\nterre furent nommés :\n""le Peuple de Zohar"".<f>"
+9015:131,Pellegri,"[Pellegri]The Zohar Project, which your\nFederation pursued so\nvehemently,<f>","[Pellegri]A l'origine, c'est nous qui avons\ndonné naissance au Projet Zohar<f>"
+9015:133,Pellegri,[Pellegri]was originally brought into the\nworld by us.<f>,[Pellegri]que votre Fédération a poursuivi\navec tant de véhémence.<f>
+9015:135,Jin,[Jin]So that is the heritage you care\nso much about?<f>,[Jin]C'est donc de cet héritage que\ntu te soucies tant ?<f>
+9015:137,Pellegri,"[Pellegri]The People of Zohar arrived to\nthis planet after their long,\nwandering journey.<f>",[Pellegri]Le Peuple de Zohar est arrivé sur\ncette planète après un long\nvoyage erratique.<f>
+9015:139,Pellegri,[Pellegri]We were the people who\nprotected the Zohar and the\nrelics of God for generations.<f>,[Pellegri]C'est nous qui avons protégé le\nZohar et les reliques de Dieu\npendant des générations.<f>
+9015:141,Pellegri,"[Pellegri]But the Federation usurpers\nrealized the potential of the\nZohar and invaded this planet,<f>","[Pellegri]Mais ces usurpateurs de la\nFédération ont réalisé le potentiel\ndu Zohar et ont envahi cette\nplanète,<f>"
+9015:143,Pellegri,"[Pellegri]killing its people, in order to\nobtain the Zohar.<f>","[Pellegri]tuant son peuple, afin d'obtenir\nle Zohar.<f>"
+9015:145,Pellegri,[Pellegri]And the result is this.<f>,[Pellegri]Et voilà le résultat.<f>
+9015:147,Pellegri,[Pellegri]The current state of this planet\nis the manifestation of your\nFederation's ego and desires.<f>,[Pellegri]L'état actuel de cette planète\nest la manifestation de l'ego et\ndes désirs de votre Fédération.<f>
+9015:149,Pellegri,[Pellegri]We swore revenge and vowed to\nrestore this land so we may\nreturn to our fatherland.<f>,[Pellegri]Nous avons juré de nous venger et\nde restaurer cette terre pour\npouvoir retourner dans notre\npatrie.<f>
+9015:151,Pellegri,[Pellegri]It is the destiny of my people\nwho've lived on with the Zohar.\nIt is the word of our God.<f>,[Pellegri]C'est le destin de mon peuple qui\na vécu avec le Zohar. C'est la\nparole de notre Dieu.<f>
+9015:153,Jin,[Jin]So that is the truth behind Miltia?<f>,[Jin]Voilà donc la vérité derrière\nMiltia ?<f>
+9015:155,Jin,[Jin]It's true that you may be victims\nas well.<f>,[Jin]Vous êtes peut-être aussi des\nvictimes.<f>
+9015:157,Jin,[Jin]But that doesn't justify what you\ndid on Miltia!<f>,[Jin]Mais cela ne justifie en rien ce\nque vous avez fait sur Miltia !<f>
+9015:159,Pellegri,[Pellegri]There's no need to justify. The\nwords of God represent justice.\nOur existence defines truth!<f>,[Pellegri]Il n'y a pas besoin de se\njustifier. La parole de Dieu\nreprésente la justice. Notre\nexistence définit la vérité !<f>
+9015:161,Jin,[Jin]History shows that those who speak\nof the word of God have never\nrepresented what is right!<f>,[Jin]L'histoire montre que ceux qui\ninvoquent la parole de Dieu n'ont\njamais représenté ce qui est\njuste !<f>
+9015:163,Jin,"[Jin]All they've displayed was deception,\nfalsehood, and aggression!<f>","[Jin]Ils n'ont fait preuve que de\ntromperie, de mensonges et\nd'agressivité !<f>"
+9015:165,Pellegri,"[Pellegri]Yes, deception. It's true that it\nwas all deception. What we did\nwas all meaningless.<f>","[Pellegri]Oui, la tromperie. C'est vrai que\ntout ça n'était que tromperie. Ce\nque nous avons fait n'a aucun sens.<f>"
+9015:167,Jin,[Jin]What?<f>,[Jin]Quoi ?<f>
+9015:169,Pellegri,"[Pellegri]Yes, there is no longer a need for\na reason. I am here, now. This is\nmy reason for being.<f>","[Pellegri]Oui, il n'y a plus de raison\nd'être. Je suis ici, maintenant.\nC'est ma raison d'être.<f>"

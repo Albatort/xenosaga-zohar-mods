@@ -1,0 +1,6 @@
+id,context,original,text
+main_hard_mode_text,"the A.G.W.S. battle game, src/ov12/rg_main.c",HARD MODE,MODE DUR
+agws_select_cannot_equip_for_battle_text,"the A.G.W.S. battle game, src/ov12/rg_select_agws.c",Cannot equip for battle,Inutilisable au combat
+agws_select_cannot_equip_together_text,"the A.G.W.S. battle game, src/ov12/rg_select_agws.c",Cannot equip together,Incompatible ensemble
+agws_select_determ_confirm_text,"the A.G.W.S. battle game, src/ov12/rg_select_agws.c",Confirm,Valider
+agws_select_determ_cancel_text,"the A.G.W.S. battle game, src/ov12/rg_select_agws.c",Cancel,Annuler

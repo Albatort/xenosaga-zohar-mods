@@ -1,0 +1,20 @@
+id,context,original,text
+8395:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8395:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8395:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8395:113,Jr.,[Jr.]Don't move!<f>,[Jr.]Ne bouge plus !<f>
+8395:115,Shion,[Shion]Nha!<f>,[Shion]Ah !<f>
+8395:117,MOMO,"[MOMO]Jr., wait!<f>","[MOMO]Jr., attends !<f>"
+8395:119,chaos,"[chaos]Jr., that's not an enemy!<f>","[chaos]Jr., ce n'est pas un ennemi !<f>"
+8395:121,Jr.,"[Jr.]What?! Oh, Shion?<f>","[Jr.]Quoi ? Oh, Shion !<f>"
+8395:123,Shion,[Shion]Jr.?! Why did you do that?!<f>,[Shion]Jr. ? Pourquoi agis-tu comme ça ?<f>
+8395:125,Jr.,"[Jr.]Ah, sorry, I thought you were an\nenemy.<f>","[Jr.]Ah, désolé, je pensais que\ntu étais un ennemi.<f>"
+8395:127,Shion,[Shion]Could you get off me?<f>,[Shion]Tu pourrais t'oter de là ?<f>
+8395:129,Jr.,"[Jr.]Oh, sorry.<f>","[Jr.]Oh, désolé.<f>"
+8395:131,Shion,[Shion]I'm glad everyone's okay.<f>,[Shion]Je suis contente que tout le monde\naille bien.<f>
+8395:133,MOMO,[MOMO]Actually--<f>,[MOMO]A ce propos...<f>
+8395:135,Jr.,[Jr.]We can't find KOS-MOS or the\ncrew of the Elsa.<f>,[Jr.]Nous n'avons retrouvé ni KOS-MOS\nni l'équipage de l'Elsa.<f>
+8395:137,Jr.,"[Jr.]I'm sure they were transported with\nus, but--<f>","[Jr.]Je suis sûr qu'ils ont été\ntéléportés avec nous, mais...<f>"
+8395:139,Shion,[Shion]Transported? Do you mean a\nwarp transfer?<f>,[Shion]Téléporté ?\nTu parles d'une distorsion ?<f>
+8395:141,Jr.,"[Jr.]Yeah, we don't know where we are\nyet, but it was probably that light.<f>","[Jr.]Ouais, nous ne savons pas encore\noù on a attéri, mais c'était\nprobablement à cause de cette\nlumière.<f>"
+8395:143,Shion,"[Shion]Oh, no.<f>","[Shion]Oh, non.<f>"

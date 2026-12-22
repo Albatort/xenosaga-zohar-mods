@@ -1,0 +1,22 @@
+id,context,original,text
+8845:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8845:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8845:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8845:113,Mary,[Mary]Little Master!<f>,[Mary]Petit Maître !<f>
+8845:115,Jr.,"[Jr.]Mary! You're okay. Wait, did\nthey--<f>","[Jr.]Mary ! Tu vas bien. Attends,\nest-ce qu'ils t'ont...<f>"
+8845:117,Mary,"[Mary]It's nothing, just a scratch. Don't\nworry about it.<f>",[Mary]Ce n'est qu'une égratignure. Ne\nvous en faites pas.<f>
+8845:119,MOMO,[MOMO]Mommy!<f>,[MOMO]Maman !<f>
+8845:121,Juli,"[Juli]MOMO, I'm so glad to see you.<f>","[Juli]MOMO, je suis si contente de te\nvoir.<f>"
+8845:123,MOMO,[MOMO]Thank goodness you're okay.<f>,"[MOMO]Dieu merci, tu vas bien.<f>"
+8845:125,Juli,"[Juli]MOMO, don't worry about me,\nplease tend to Mary's injury.<f>","[Juli]MOMO, ne t'en fais pas pour moi,\noccupe-toi plutôt de la blessure\nde Mary.<f>"
+8845:127,MOMO,"[MOMO]Oh, right! Please show me the\nwound.<f>","[MOMO]Oh, d'accord ! Montre-moi\nla plaie.<f>"
+8845:129,Jr.,[Jr.]What's happening on the ship?\nHow many survived?<f>,[Jr.]Que s'est-il passé sur le\nvaisseau ? Combien ont survécu ?<f>
+8845:131,Mary,"[Mary]You've probably seen for yourselves,\nbut we were wiped out before we\ncould fight back.<f>","[Mary]Vous l'avez probablement constaté,\nmais nous avons été décimés avant\nd'avoir pu riposter.<f>"
+8845:133,Jr.,[Jr.]Where's Shelley? Don't tell me\nshe's--<f>,[Jr.]Où est Shelley ? Ne me dis pas\nqu'elle est...<f>
+8845:135,Juli,"[Juli]No, Shelley's safe. She's likely held\nprisoner in another location.<f>","[Juli]Non, Shelley va bien. Elle est\ncertainement retenue prisonnière\nailleurs.<f>"
+8845:137,Jr.,[Jr.]I'm sorry I put you through this.<f>,[Jr.]Je suis désolé de t'avoir\nembarquée là-dedans.<f>
+8845:139,Mary,[Mary]Don't apologize. We knew you'd\ncome. We always believe in you.<f>,[Mary]Ne vous excusez pas. Nous savions\nque vous alliez venir. Nous\ncroyons toujours en vous.<f>
+8845:141,Jr.,[Jr.]Good girl. The Elsa's in the dock.\nCan you make it that far?<f>,[Jr.]Brave petite. L'Elsa est à quai.\nTu vas pouvoir t'y rendre ?<f>
+8845:143,Mary,"[Mary]Of course. You don't have to worry\nabout us. Save Shelley, Little\nMaster.<f>","[Mary]Bien sûr. Vous n'avez pas à vous\nen faire pour nous. Sauvez\nShelley, Petit Maître.<f>"
+8845:145,Jr.,"[Jr.]Don't worry, leave it to me. Juli,\nplease take care of Mary.<f>","[Jr.]Ne t'en fais pas, je vais m'en\noccuper. Juli, prends soin de\nMary.<f>"
+8845:147,Juli,"[Juli]I will. All of you, be careful, too.<f>",[Juli]D'accord. Soyez prudents vous\naussi.<f>

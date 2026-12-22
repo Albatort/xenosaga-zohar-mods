@@ -1,0 +1,15 @@
+id,context,original,text
+9005:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9005:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9005:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9005:114,Jr.,"[Jr.]Hey, wait a minute. This is--<f>","[Jr.]Hé, attendez une minute. C'est...<f>"
+9005:116,Jin,[Jin]Gnosis.<f>,[Jin]Les Gnosis.<f>
+9005:118,MOMO,[MOMO]This is horrible.<f>,[MOMO]C'est horrible.<f>
+9005:120,Canaan,[Canaan]Looks like a large number of\npeople failed to escape and\nwere left behind.<f>,[Canaan]Un grand nombre de personnes\nn'ont pas pu s'échapper et ont été\nabandonnées.<f>
+9005:122,MOMO,[MOMO]But the platform was right there.<f>,[MOMO]Mais les quais sont juste là.<f>
+9005:124,Jin,[Jin]I wonder how many spaceships\nmanaged to take off from here.<f>,[Jin]Je me demande combien de\nvaisseaux ont réussi à décoller\nd'ici.<f>
+9005:126,Shion,[Shion]Ahh!<f>,[Shion]Ahh !<f>
+9005:128,Shion,[Shion]What was that?<f>,[Shion]C'était quoi ?<f>
+9005:130,MOMO,[MOMO]Shion!<f>,[MOMO]Shion !<f>
+9005:132,Allen,[Allen]Chief! Where are you going?!<f>,[Allen]Chef ! Où allez-vous ?<f>
+9005:134,Shion,[Shion]There's something over here.<f>,[Shion]Il y a quelque chose par là.<f>

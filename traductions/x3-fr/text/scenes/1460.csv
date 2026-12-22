@@ -1,0 +1,15 @@
+id,context,original,text
+1460:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1460:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1460:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1460:112,Professor,[Professor]<l2>Shoo! Shoo! You're in the way!\nGo rest in the <klounge> or something!<w45>,[Professeur]<l3>Ouste ! Va-t'en ! Tu me gênes !\nVa te reposer dans le <ksalon>ou\nfaire autre chose !<w45>
+1460:113,"extalk.KeyWait, keyword of a <k...> tag",lounge,salon
+1460:114,Professor,[Professor]<l3>You can leave KOS-MOS\nto us.<w15> Just relax! She's\nin good hands!<w45>,[Professeur]<l3>Laisse-nous nous occuper de\nKOS-MOS.<w15> Détends-toi !\nElle est entre de bonnes mains !<w45>
+1460:115,Scott,[Scott]<l2>I sure am glad <kAllen> is here!\nHe's a big help!<w45>,[Scott]<l2>Je suis heureux qu'<kAllen> soit là !\nIl va beaucoup nous aider !<w45>
+1460:117,Scott,"[Scott]<l4>To be honest, I was a little\nworried about whether it's\nall right to leave KOS-MOS\nto the Professor!<w45>","[Scott]<l3>Pour être honnête, j'étais un peu\ninquiet de savoir KOS-MOS entre\nles mains du Professeur !<w45>"
+1460:118,Allen,[Allen]<l1>Now I'm <kAssistant #2>.<w45>,[Allen]<l1>Voilà que je suis <kl'Assistant n°2>.<w45>
+1460:119,"extalk.KeyWait, keyword of a <k...> tag",Assistant #2,l'Assistant n°2
+1460:120,Allen,"[Allen]<l4>Well, it's not like I can leave\nKOS-MOS totally up to the\nProfessor.<w15> I'll stay here for\na while.<w45>","[Allen]<l3>Bon, il valait mieux ne pas laisser\nKOS-MOS entre les mains du Professeur\nde toute façon.<w15> Je vais rester ici.<w45>"
+1460:121,Shion,"[Shion]<l2>Well, it may not be a bad idea to \njust relax and play a game.<w45>",[Shion]<l3>Ce n'est pas une si mauvaise idée\nque d'aller se détendre et faire\nune partie.<w45>
+1460:122,Shion,[Shion]<l1>I think I'll go to the lounge.<w45>,[Shion]<l1>Je vais aller dans le salon.<w45>
+1460:123,Shion,"[Shion]<l3>Oh, the online store may\nbe updated.<w15> I should probably\ncheck there first.<w45>","[Shion]<l3>Oh, le magasin en ligne a dû se\nmettre à jour.<w15> Je devrais d'abord\ny faire un tour.<w45>"

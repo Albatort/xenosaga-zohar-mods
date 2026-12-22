@@ -1,0 +1,8 @@
+id,context,original,text
+E2_EVE63:0,bat.namePut,$zoom13;Maximilian G4 (Pierce),$zoom13;Maximilian G4 (Perforant)
+E2_EVE63:1,bat.namePut,$zoom13;Grenade (Fire),$zoom13;Grenade (Feu)
+E2_EVE63:2,bat.namePut,$zoom13;Hyams P88R (Pierce),$zoom13;Hyams P88R (Perforant)
+E2_EVE63:3,bat.namePut,$zoom13;Flash Grenade (L Blind),$zoom13;Grenade flash (Aveuglement L)
+E2_EVE63:4,bat.msgPut,"$col7AF9FB;$zoom17;There's nothing to fear, you scum!","$col7AF9FB;$zoom17;Il n'y a pas à avoir peur, déchet !"
+E2_EVE63:5,bat.msgPut,$col7AF9FB;$zoom17;Show these punks how tough we are!,$col7AF9FB;$zoom17;Montrons à ces voyous ce que nous valons !
+E2_EVE63:6,bat.namePut,$zoom13;12.7mm Machinegun (Pierce),$zoom13;Mitrailleuse 12.7mm (Perforant)

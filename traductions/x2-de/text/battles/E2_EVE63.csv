@@ -1,0 +1,8 @@
+id,context,original,text
+E2_EVE63:0,bat.namePut,$zoom13;Maximilian G4 (Pierce),$zoom13;Maximilian G4 (Schuss)
+E2_EVE63:1,bat.namePut,$zoom13;Grenade (Fire),$zoom13;Granate (Feuer)
+E2_EVE63:2,bat.namePut,$zoom13;Hyams P88R (Pierce),$zoom13;Hyams P88R (Schuss)
+E2_EVE63:3,bat.namePut,$zoom13;Flash Grenade (L Blind),$zoom13;Blitzgranate (L Blend)
+E2_EVE63:4,bat.msgPut,"$col7AF9FB;$zoom17;There's nothing to fear, you scum!","$col7AF9FB;$zoom17;Du musst dich nicht fürchten, du Abschaum!"
+E2_EVE63:5,bat.msgPut,$col7AF9FB;$zoom17;Show these punks how tough we are!,"$col7AF9FB;$zoom17;Zeigt diesen Freaks, wie gefährlich wir sind!"
+E2_EVE63:6,bat.namePut,$zoom13;12.7mm Machinegun (Pierce),$zoom13;12.7 mm MG (Schuss)

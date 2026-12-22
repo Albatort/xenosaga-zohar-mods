@@ -1,0 +1,9 @@
+id,context,original,text
+sc5070:4,【A.M.W.S. Elevator Lock Release Switch】,[【A.M.W.S. Elevator Lock Release Switch】]Release the elevator's lock bar?,[【A.M.W.S. Bouton de déverrouillage de l'ascenseur】]Retirer les barres de verrouillage de l'ascenseur ?
+sc5070:5,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc5070:6,【A.M.W.S. Elevator Lock Release Switch】,[【A.M.W.S. Elevator Lock Release Switch】]You released all the elevator lock bars.,[【A.M.W.S. Bouton de déverrouillage de l'ascenseur】]Vous avez retiré toutes les barres de verrouillage de l'ascenseur.
+sc5070:7,talk.smsg,"When activating the A.M.W.S. elevator, please remove the lock bars.\nNote: The lock bars will return to their default positions after a set period of time.","Avant d'activer l'ascenseur de l'A.M.W.S., veuillez retirer les barres de verrouillage.\nNote : Les barres de verrouillage se remettront en place après un certain temps."
+sc5070:8,【A.M.W.S. Elevator Operation Switch】,[【A.M.W.S. Elevator Operation Switch】]Start the A.M.W.S. elevator?,[【A.M.W.S. Bouton de commande de l'ascenseur】]Activer l'ascenseur A.M.W.S. ?
+sc5070:9,【A.M.W.S. Elevator Operation Switch】,"[【A.M.W.S. Elevator Operation Switch】]This A.M.W.S. elevator does not have sufficient power. To proceed, activate the power switch located on the lower levels.\n...\n...\n...\n(If we use this elevator, it looks like we can keep going a little further in the E.S.)","[【A.M.W.S. Bouton de commande de l'ascenseur】]Cet ascenseur A.M.W.S. n'a pas assez d'énergie. Pour continuer, activez l'alimentation en énergie située dans les niveaux inférieurs.\n...\n...\n...\n(Si nous utilisons cet ascenseur, il semble que nous puissions continuer encore un peu avec les E.S.)"
+sc5070:10,talk.msgDtl,Use the elevator?,Utiliser l'ascenseur ?
+sc5070:11,talk.smsg,This door is locked while the A.M.W.S. elevator is in operation.,Cette porte est verrouillée tant que l'ascenseur de l'A.M.W.S. est utilisé.

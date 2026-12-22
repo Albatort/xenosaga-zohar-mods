@@ -1,0 +1,88 @@
+id,description
+1,Seul (long) :\nattaque physique moyenne.
+2,Seul (long) :\nattaque physique forte.
+3,Seul (court) :\nattaque physique moyenne.
+4,Seul (court) :\nattaque physique forte.
+5,Seul (court) :\nattaque de rupture faible.
+6,Seul (court) :\nattaque de rupture moyenne.
+7,Seul (court) :\nattaque faible + Lenteur.
+8,Seul (humains uniquement) :\nattaque de rupture faible.
+9,Seul (humains uniquement) :\nattaque de rupture moyenne.
+10,Seul (humains uniquement) :\nattaque de rupture forte.
+11,Seul (court) :\nattaque physique faible +\nefficace sur type-B.
+12,Seul (court) :\nattaque physique faible +\nefficace sur type-M.
+13,Seul (court) :\nattaque physique moyenne.
+14,Seul (court) :\nattaque physique forte.
+15,"Seul (court) :\nattaque physique forte +\n$zoom12,16;taux coups critiques augment{e9}.$zoom16;"
+16,Tous (long) :\nattaque physique faible.
+17,Tous (long) :\nattaque physique moyenne.
+18,Tous (long) :\nattaque physique forte.
+19,Deux (court) : \nattaque physique faible.
+20,Deux (court) :\nattaque physique moyenne.
+21,"$zoom12,16;augmente puissance d'attaque$zoom16;\n$zoom12,16;physique et d'ether.$zoom16;"
+22,Seul (long) :\nattaque physique moyenne.
+23,Seul (long) :\nattaque physique forte.
+24,Deux (court) :\nattaque physique faible.
+25,Seul (long) :\nattaque de rupture faible.
+26,Seul (long) :\nattaque de rupture moyenne.
+27,Tous (long) :\nattaque physique faible.
+28,Seul (court) :\nattaque physique forte +\nattaque de rupture forte.
+29,Seul (court) :\nattaque physique moyenne.
+30,Seul (court) :\nattaque physique forte.
+31,"Seul (court) :\nattaque physique moyenne +\n$zoom12,16;taux coups critiques augment{e9}.$zoom16;"
+32,Seul (court) :\nattaque physique forte.
+33,Seul (court) :\nattaque de rupture faible.
+34,Seul (court) :\nattaque de rupture moyenne.
+35,Seul (court) :\nattaque de rupture forte.
+36,Tous (long) :\nattaque de rupture faible.
+37,Tous (long) :\nattaque de rupture moyenne.
+38,Seul:\nfaible chance d'ex{e9}cuter\nSword Fish par derri{e8}re.
+40,Seul:\nfaible chance d'ex{e9}cuter\nHeavy Tackle par derri{e8}re.
+41,Seul (humains uniquement) :\nfaible chance d'ex{e9}cuter\nChoke par derri{e8}re.
+42,Seul (humains uniquement) :\nattaque de rupture forte.
+43,Seul (court) :\nattaque physique faible +\nefficace sur type-B.
+44,Seul (court) :\nattaque physique faible +\nefficace sur type-M.
+45,Seul (court) :\nattaque physique faible +\nefficace sur type-G.
+46,"Seul (court) :\nattaque physique moyenne +\n$zoom12,16;critiques augment{e9}s sur type-G.$zoom16;"
+47,Seul (court) :\nattaque physique forte +\nattaque de rupture forte.
+48,Seul (long) :\nattaque de feu moyenne.
+49,Seul (long) :\nforte attaque de feu.
+50,Tous (long) :\nfaible attaque de feu.
+51,Tous (long) :\nattaque de feu moyenne.
+52,"Seul (court) :\nattaque de rupture moyenne +\n$zoom12,16;critiques augment{e9}s sur type-G.$zoom16;"
+53,"Seul (court) :\nattaque de rupture moyenne +\n$zoom12,16;critiques augment{e9}s sur type-B.$zoom16;"
+54,"Seul (court) :\nattaque de feu colossale +\n$zoom12,16;critiques augment{e9}s sur type-G.$zoom16;"
+55,Seul (court) :\nattaque de feu colossale +\nattaque de rupture moyenne.
+56,Seul (court) :\nattaque faible +\nDiminue la R{e9}sistance.
+57,Seul (court) :\nattaque faible +\nDiminue le Mental.
+58,Seul (court) :\nattaque physique moyenne.
+59,Seul (court) :\nattaque physique forte.
+60,Seul (court) :\nattaque de rupture faible.
+61,Seul (court) :\nattaque de rupture moyenne.
+62,Seul (court) :\nattaque de rupture forte.
+63,Seul (court) :\nattaque physique moyenne.
+64,Seul (court) :\nattaque physique forte.
+65,Tous (long) :\nattaque de rupture faible.
+66,Tous (long) :\nattaque de rupture moyenne.
+67,Tous (long) :\nattaque physique faible.
+68,Tous (long) :\nattaque physique moyenne.
+69,Seul (long) :\nattaque physique moyenne.
+70,Seul (long) :\nattaque physique forte.
+71,Seul (long) :\nattaque faible + R{e9}duction Force.
+72,Seul (long) :\nattaque faible + R{e9}duction {c9}ther.
+73,Seul (long) :\nattaque de rupture faible.
+74,Tous (long) :\nattaque physique faible.
+75,Tous (long) :\nattaque physique moyenne.
+76,Tous (long) :\nattaque physique forte.
+77,Seul (court) :\nattaque physique faible.
+78,Seul (court) :\nattaque physique moyenne.
+79,Seul (court) :\nattaque physique forte.
+80,Seul (court) :\nfaible attaque de foudre +\nattaque de rupture moyenne.
+81,Seul (court) :\nattaque physique forte.
+82,Seul (long) :\nattaque de rupture moyenne.
+83,"Seul (court) :\nattaque physique moyenne +\n$zoom12,16;taux coups critiques augment{e9}.$zoom16;"
+84,Tous (long) :\nattaque physique moyenne +\nDiminution de l'Equilibre.
+85,Seul (court) :\nattaque de rupture moyenne +\nbaisse de la pr{e9}cision.
+86,Tous (long) :\nattaque physique moyenne +\nbaisse des attaques physiques.
+87,"Seul (court) :\nattaque physique moyenne +\n$zoom12,16;faible chance de bloquer le turbo.$zoom16;"
+88,"Seul (court) :\nattaque physique moyenne +\n$zoom12,16;faible chance de renvoi de d{e9}g{e2}ts.$zoom16;"

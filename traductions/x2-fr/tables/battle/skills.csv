@@ -1,0 +1,65 @@
+id,name,description
+1,PV Psy 10,Régénération PV +10%.
+2,PV Psy 15,Régénération PV +15%.
+3,EE Psy 10, +10% pour récupérer des effets d'état.
+4,EE Psy 15, +15% pour récupérer des effets d'état.
+5,Garde poison,Résistance Poison +25%.
+6,Garde Confusion,Résistance Confusion +15%.
+7,Garde Aveuglement,Résistance Aveuglement +25%.
+8,Garde Masse,Résistance Masse +25%.
+9,Garde Faiblesse,Résistance Faiblesse +25%.
+10,Garde Lenteur,Résistance Lenteur +25%.
+11,Garde Etourdissem.,Résistance Etourdissement +25%.
+12,Garde Ether PD,Résistance Ether PD +25%.
+13,Garde Ether DD,Résistance Ether DD +25%.
+14,Garde Poison PE,Résistance Poison PE +25%.
+15,Pack d'extension,Augmente de 1 les emplacements de compétences.
+16,Mémoire,Mémorise les zones adverses une fois connues.
+17,Percée B10,Bonus de +10% à la probabilité de percée.
+18,Percée B15,Bonus de +15% à la probabilité de percée.
+19,Perte Agi,Pas de perte d'Agilité après avoir utilisé l'Ether.
+20,Récupération rapide,Double régénération en réserve.
+21,Exp. accrue 10,Points d'expérience +10%.
+22,Exp. accrue 15,Points d'expérience +15%.
+23,Comp. accrue 10,Points de compétence +10%.
+24,Compétence accrue 15,Points de compétence +15%.
+25,Parade,En parade réduction de dégâts +20%.
+26,Concentration 1,Régénère 10% des PE avec la commande STOCK.
+27,Concentration 2,Régénère 15% des PE avec la commande STOCK.
+28,Paix intérieure,Augmente Esquive après\ncommande STOCK.
+29,FOR+2,For +2\nAugmente Attaque physique.
+30,VIT+2,Vit +2\nAugmente Défense physique.
+31,DEX+2,Dex +2\nAugmente Dextérité.
+32,ESQ+2,Esq +2\nAugmente Esquive.
+33,ATET+2,Eatt +2\nAugmente Attaque Ether.
+34,DEFET+2,Edef +2\nAugmente Défense Ether.
+35,Limitation accrue,Augmente le maximum de PV et de PE de 10%.
+36,Double puissance,Double paramètre des effets.
+37,CRIT+5,Critique +5%.
+38,Rare+10,Acquisition objet rare +10%.
+39,Rare+30,Acquisition objet rare +30%.
+40,Dégâts-10,Réduction de tous les dégâts 10%.
+41,Moitié PE,Consommation PE 1/2.
+42,Double EE,Durée des effets d'état x2.
+43,Réplique,25% de chances de contre-turbo après coup critique\n(uniquement après attaque individuelle d'un adversaire).
+44,Combo turbo,Turbo possible même quand\nl'icône du personnage est affichée.
+45,Régén PE 1, +2 PE chaque tour.
+46,Ame du samouraï,Augmente l'attaque quand un membre du groupe est à terre. 
+47,Esprit de la nuit,Augmente la défense quand un membre du groupe est à terre. 
+48,Dernière réplique,"Si mis KO, contre-turbo avec\n1 PV et Stock au maximum (1 fois seulement)."
+49,Explosion éthérée,Double les dégâts des attaques Ether mais\ndouble également la consommation de PE.
+50,Premier combo,Stock +1 au début du combat.
+51,Réaction,"En utilisant la commande STOCK, 50% de chance \nde contre-turbo après une parade ou une esquive."
+52,Surcharge,50% de chances d'obtenir un bonus de stock de +2\nen utilisant la commande STOCK.
+53,Résist EE 2,Résistance aux effets d'état +20%.
+54,Résist EE 3,Résistance aux effets d'état +30%.
+55,Rev. anti-feu,Dégâts du feu réduits de 25%.
+56,Rev. anti-glace,Dégâts de la glace réduits de 25%.
+57,Rev. anti-foudre,Dégâts électriques réduits de 25%.
+58,Rev. anti-aura,Dégâts psychiques réduits de 25%.
+59,Rev. anti-lames,Dégâts tranchants réduits de 25%.
+60,Rev. anti-perf.,Dégâts perforants réduits de 25%.
+61,Rev. anti-impact,Dégâts d'impact réduits de 25%.
+62,Rev. anti-rayon,Dégâts des rayons réduits de 25%.
+63,Tenue de plongée,Agil +1/Points de compétence +10%\nDégâts supplémentaires 10-15%.
+64,-,

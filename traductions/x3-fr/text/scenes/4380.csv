@@ -1,0 +1,17 @@
+id,context,original,text
+4380:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans les E.S. ?<f>
+4380:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+4380:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre des E.S. ?<f>
+4380:127,"talk.Msg, talk window",L-10 Special Classified Area\nNo Trespassing,Zone Spéciale L-10\nDéfense d'entrer
+4380:128,A-1 Gate,[A-1 Gate]The gate is currently locked. Please press the\ngate switch to open it.,[Porte A-1]La porte est verrouillée. Veuillez appuyer sur\nle bouton d'ouverture de la porte pour l'ouvrir.
+4380:129,A-2 Gate,[A-2 Gate]The gate is currently locked. Please press the\ngate switch to open it.,[Porte A-2]La porte est verrouillée. Veuillez appuyer sur\nle bouton d'ouverture de la porte pour l'ouvrir.
+4380:130,Zohar Isolation Research Ward- South Gate,[Zohar Isolation Research Ward- South Gate]The gate is currently locked. Please press the\ngate switch to open it.,[Section de Recherche sur le Zohar - Porte Sud]La porte est verrouillée. Veuillez appuyer sur\nle bouton d'ouverture de la porte pour l'ouvrir.
+4380:131,Zohar Isolation Research Ward - North Gate,[Zohar Isolation Research Ward - North Gate]The gate is currently locked.,[Section de Recherche sur le Zohar - Porte Nord]La porte est verrouillée.
+4380:132,A-2 Gate Switch,[A-2 Gate Switch]Open the A-2 gate?<f>,[Bouton de la Porte A-2]Ouvrir la porte A-2 ?<f>
+4380:134,A-2 Gate Switch,[A-2 Gate Switch]It is already opened.,[Bouton de la Porte A-2]Elle est déjà ouverte.
+4380:135,A-1 Gate Switch,[A-1 Gate Switch]Open the A-1 gate?<f>,[Bouton de la Porte A-1]Ouvrir la porte A-1 ?<f>
+4380:136,A-1 Gate Switch,[A-1 Gate Switch]It is already opened.,[Bouton de la Porte A-1]Elle est déjà ouverte.
+4380:137,Zohar Isolation Research Ward - South Gate Switch,[Zohar Isolation Research Ward - South Gate Switch]Open the south gate of the Zohar Isolation\nResearch Ward ?,[Section de Recherche sur le Zohar - Bouton Porte Sud]Ouvrir la porte Sud de la section de recherche\ndu Zohar ?
+4380:138,Zohar Isolation Research Ward - South Gate Switch,[Zohar Isolation Research Ward - South Gate Switch]It is already opened.,[Section de Recherche sur le Zohar - Bouton Porte Sud]Elle est déjà ouverte.
+4380:139,Direct Elevator,[Direct Elevator]Go to the L-10 Special Classified Area?<f>,[Ascenseur direct]Aller dans la zone spéciale L-10 ?<f>
+4380:140,"talk.Msg, talk window",The conveyor system seems to be malfunctioning.,Le système de transport semble mal fonctionner.

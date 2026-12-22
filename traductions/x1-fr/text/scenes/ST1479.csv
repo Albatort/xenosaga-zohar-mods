@@ -1,0 +1,7 @@
+id,context,original,text
+ST1470:47,ST1470.<init>,Discovered Segment Address No. 13.,Vous avez découvert l'Adresse Fragmentaire No. 13.
+ST1470:49,ST1470.<init>,It is marked as Segment Address No. 13.,Il est inscrit Adresse Fragmentaire No. 13.
+ST1470:50,ST1470.<init>,"Segment Address No. 13, decoding complete.","Adresse Fragmentaire No. 13, décodage effectué."
+ST1470:51,ST1470.yesno,"Yes
+No","Oui
+Non"

@@ -1,0 +1,37 @@
+id,context,original,text
+ST1030:227,ST1030.<init>,The terminal is flashing. Operate it?,Le terminal clignote. Le faire fonctionner ?
+ST1030:220,Mary,"Shall we take a look at the bridge? Help out too, Little Master.","On jette un coup d'œil ? Vous pouvez m'aider, Petit Maître."
+ST1030:233,Mary,"What is it, Little Master? Something the matter?","Qu'y a-t-il, Petit Maître ? Quelque chose ne va pas ?"
+ST1030:199,Mary,"Hmm, this console is strange. It sure does stand out from the rest.","Hum, cette console est étrange. Elle sort vraiment du lot."
+ST1030:208,Jr.,Looks like this is the bridge.,Et nous voilà sur le pont.
+ST1030:216,Jr.,Of course. We came for the mainframe.,"Bien sûr, nous sommes venus pour l'ordinateur central."
+ST1030:230,Jr.,This thing?,Cette chose ?
+ST1030:229,Jr.,"This should be okay, right?","Ca devrait aller, pas vrai ?"
+ST1030:222,Jr.,So...you know what you need to do?,Donc... tu sais ce que tu as à faire ?
+ST1030:203,Jr.,I see. It doesn't look like it's so hard that you'd have a tough time with it.,Je vois. Ca n'a pas l'air d'être si difficile pour toi.
+ST1030:211,Jr.,Mary!,Mary !
+ST1030:206,Mary,"Little Master, do you remember our objective?","Petit Maître, vous vous souvenez de notre objectif ?"
+ST1030:228,Mary,Then let's take care of it quickly!,Alors occupons-nous en vite fait !
+ST1030:236,Mary,"Yes...probably, but don't touch it yet.","Oui... certainement, mais n'y touchez pas pour le moment."
+ST1030:231,Mary,Wait just a moment.,Un instant.
+ST1030:221,Mary,"Since this is that, so...",Puisque c'est ça...
+ST1030:202,Mary,Huh...? This thing is...?,Hein... ? Cette chose est... ?
+ST1030:232,Mary,"Well, it might take a little while, but I can handle it.","Ca peut prendre un peu de temps, mais je peux m'en charger."
+ST1030:205,Mary,"Little Master, I told you not to touch it! This isn't the right terminal! What are we going to do now?!","Petit Maître, je vous avais bien dit de ne rien toucher ! Ce n'est pas le bon terminal ! Qu'est-ce qu'on va faire maintenant ?!"
+ST1030:215,Jr.,No need to go back right now.,C'est inutile de repartir pour le moment.
+ST1030:207,Mary,"Little Master, where are you going?","Petit Maître, où allez-vous ?"
+ST1030:201,Jr.,"Hmm?
+","Hum ?
+"
+ST1030:204,Jr.,I thought I felt something above me...,Je me disais bien avoir senti quelque chose au-dessus de moi...
+ST1030:181,speaker's name,/[label(Warning)],/[label(Avertissement)]
+ST1030:219,Warning,"Security system activated.
+","Système de sécurité activé.
+"
+ST1030:188,Warning,"All hands, please evacuate immediately.
+","A tout l'équipage, veuillez évacuer immédiatement.
+"
+ST1030:187,Warning,"All hands, please evacuate immediately.","A tout l'équipage, veuillez évacuer immédiatement."
+ST1030:235,ST1030.DefaultMenu,"Yes
+No","Oui
+Non"

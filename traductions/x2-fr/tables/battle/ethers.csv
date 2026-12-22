@@ -1,0 +1,110 @@
+id,name,description
+1,Médic,Un allié (PE 2)   Récup. limitée de PV perdus \npar une attaque éthérée.
+2,Médic 2,Un allié (PE 4)   Récup. moyenne de PV perdus \npar une attaque éthérée.
+3,Médic tous,Tous les alliés (PE 10)   Récup. limitée de PV perdus \npar une attaque éthérée.
+4,Récupération L,Un allié (PE 4)   Neutralise effet d'état L basé \nsur l'attaque E du lanceur.
+5,Récupération H,Un allié (PE 6)   Neutralise effet d'état H basé \nsur l'attaque E du lanceur.
+6,Hakki,Perso (PE 8)   Neutralise effet d'état en utilisant \nla 1/2 des PV actuels.
+7,Inversion,Un allié (PE 20)\nRessuscite un personnage avec 25% de ses PV.
+8,Sérum,Un allié (PE 6)\nAugmente résistance aux effets d'état de 10%.
+9,Réduction Dex,Un adversaire (PE 4)\nRéduit Dextérité et Esquive d'adversaire B ou G.
+10,Réduction Force,Un adversaire (PE 4)\nRéduit Attaque physique d'adversaire B ou G.
+11,Réduction Déf P,Un adversaire (PE 4)\nRéduit Défense physique d'adversaire B ou G.
+12,Réduction Ether,Un adversaire (PE 4)\nRéduit Attaque éthérée d'adversaire B ou G.
+13,Réduction D Ether,Un adversaire (PE 4)\nRéduit Défense éthérée d'adversaire B ou G.
+14,Brise-Senseurs,Un adversaire (PE 4)\nRéduit Dextérité et Esquive d'adversaire M.
+15,Brise-bras,Un adversaire (PE 4)\nRéduit Attaque physique d'adversaire M.
+16,Brise-armure,Un adversaire (PE 4)\nRéduit Défense physique d'adversaire M.
+17,Brise-rayon,Un adversaire (PE 4)\nRéduit Attaque éthérée d'adversaire M.
+18,Brise-bouclier,Un adversaire (PE 4)\nRéduit Défense éthérée d'adversaire M.
+19,Rayon de recyclage,Un adversaire (PE 4)\n20% de chances d'annuler une action M.
+20,Infection,Un adversaire (PE 4)   Réduit résist. aux effets \nd'état d'un adversaire B ou G.
+21,Brume,Un adversaire (PE 6)\nBloque les comp. d'Ether d'un adversaire B ou G.
+22,Voile de foudre,Un allié (PE 4)\nRéduit les dégâts électriques de 25%.
+23,Voile de feu,Un allié (PE 4)\nRéduit les dégâts de feu de 25%.
+24,Voile de glace,Un allié (PE 4)\nRéduit les dégâts de la glace de 25%.
+25,Voile d'aura,Un allié (PE 4)\nRéduit les dégâts d'Aura et des rayons de 25%.
+26,Voile renforcé,Effet du Voile x2 et régén. de l'éther + 25%.
+27,Epée de feu,Un allié (PE 4)\nAjoute le feu à des attaques non-élémentaires.
+28,Epée de foudre,Un allié (PE 4)\nAjoute la foudre aux attaques non-élémentaires.
+29,Epée de glace,Un allié (PE 4)\nAjoute la glace aux attaques non-élémentaires.
+30,Epée d'aura,Un allié (PE 4)   Ajoute un effet d'Aura \naux attaques non-élémentaires.
+31,Projection feu,Un adversaire/E/Feu (PE 6)\nAttaque de feu éthéré.
+32,Projection glace,Un adversaire/E/Glace (PE 6)\nAttaque de glace éthérée.
+33,Projection foudre,Un adversaire/E/Foudre (PE 6)\nAttaque de foudre éthérée.
+34,Projection d'aura,Un adversaire/E/Aura (PE 6)\nAttaque Aura éthérée.
+35,Etoile miraculeuse,Un adversaire/E/Rien (PE 8)\nAttaque éthérée non-élémentaire.
+36,Pluie céleste,Tous les adversaires/E/Aura (PE 18)\nAttaque Aura éthérée.
+37,Annihilation,Un adversaire/E/Rien (PE 18)   Attaque éthérée \nnon-élémentaire et annule les effets d'état.
+38,Prière,Perso (PE 16)\nReçoit un don divin.
+39,Stock 1,Un allié (PE 4)\nAugmente le stock de 1.
+40,Turbo 1,Perso (PE 8)\nAugmente le turbo de 1.
+41,Célérité,Un allié (PE 10)\nAugmente les tours de 25%.
+42,Analyse,Un adversaire (PE 4)\nAnalyse de l'adversaire.
+43,Vol psychique,Un adversaire (PE 4)\nVoler un objet.
+44,Temps de charge,Perso (PE 4)\nDouble régénération (1 seule fois).
+45,Malédiction,Un adversaire (PE 18)   Inflige autant de dégâts \nà un adversaire que celui-ci en a provoqué.
+46,Niveau de sécurité,Un allié (PE 20)\nSurvie avec un PV (1 fois).
+47,Meilleur allié,Un allié (PE 60)  Ressuscite automatiquement \net récupère tous ses PV (1 fois).
+48,Attaquant,Perso (PE 4)   Augmente Attaque physique \net réduit Défense physique.
+49,Défenseur,Perso (PE 4)   Réduit Attaque physique \net augmente Défense physique.
+50,Lance éthérée,Perso (PE 4)   Augmente Attaque éthérée \net réduit Défense éthérée.
+51,Bouclier éthéré,Perso (PE 4)   Réduit Attaque éthérée \net augmente Défense éthérée.
+52,Tempête d'Erde,Tous les adversaires/E/Rien (PE 8)\nForce éthérée issue des bras de l'Erde Kaiser.
+53,Rayon d'Erde,Tous les adversaires/E/B (PE 8)\nForce éthérée issue de la tête de l'Erde  Kaiser.
+54,Tremblement Erde,Tous les adversaires/E/None (PE 8)\nForce éthérée issue des jambes de l'Erde Kaiser.
+55,Furie Erde Kaiser,Tous les adversaires/E/Tranchant (PE 50)\nFureur de l'Erde Kaiser avec l'épée du Kaiser.
+56,Furie Erde Kaiser,Tous les adversaires/E/Perforant (PE 50)\nFureur de l'Erde Kaiser avec la Foreuse.
+57,Furie Erde Kaiser,Tous les adversaires/E/Foudroyant (PE 50)\nFureur de l'Erde Kaiser avec le fusil du Kaiser.
+58,-,-
+59,-,-
+60,Double médic,Tous les alliés (Medic x 2)\nRégénération limitée de PV.
+61,Double médic 2,Tous les alliés (Medic 2 x2)\nRégénération moyenne de PV.
+62,Double récupération L,Tous les alliés (Récupération L x 2)\nAnnule effets d'état L.
+63,Double récupération H,Tous les alliés (Récupération H x 2)\nAnnule effets d'état H.
+64,XSB Dex,Tous les adversaires (Réduction Dex x 2)\nRéduit Dextérité et Esquive des adversaires B ou G.
+65,XSB Force,Tous les adversaires (Réduction Force x 2)\nRéduit Attaque physique des adversaires B ou G.
+66,XSB P Déf,Tous les adversaires (Réduction D physique x 2)\nRéduit Défense physique des adversaires B ou G.
+67,XSB éther,Tous les adversaires (Réduction Ether x 2)\nRéduit Attaque éthérée des adversaires B ou G.
+68,XSB Déf E,Tous les adversaires (Réduction D Ether x 2)\nRéduit Défense éthérée des adversaires B ou G.
+69,XBK Détecteurs,Tous les adversaires (Brise détecteurs x 2)\nRéduit Dextérité et Esquive des Mechs adverses.
+70,XBK Bras,Tous les adversaires (Brise bras x 2)\nRéduit les Attaques physiques des ennemis M.
+71,XBK Armure,Tous les adversaires (Brise armure x 2)\nRéduit les Défenses physiques des Mechs adverses.
+72,XBK Rayon,Tous les adversaires (Brise rayon x 2)\nRéduit les Attaques Ether des Mechs adverses.
+73,XBK Bouclier,Tous les adversaires (Brise bouclier x 2)\nRéduit les défenses Ether des Mechs adverses.
+74,Décharge de recyclage,Tous les adversaires (Rayon de recyclage x 2)\n20% de chances d'annuler une action M.
+75,Brume de confusion,Tous les adversaires (Brume x 2)\nBloque les sorts Ether des adversaires B ou G.
+76,Mur de foudre,Tous les alliés (Voile de foudre x 2)\nRéduit les dégâts électriques de 25%.
+77,Mur de feu,Tous les alliés (Voile de feu x 2)\nRéduit les dégâts de feu de 25%.
+78,Mur de glace,Tous les alliés (Voile de glace x 2)\nRéduit les dégâts de glace de 25%.
+79,Mur d'aura,Tous les alliés (Voile d'aura x 2)\nRéduit les dégâts d'Auras et des rayons de 25%.
+80,Tempête de feu,Tous les adversaires/E/Feu (Projection feu x 2)\nAttaque de feu éthéré.
+81,Tempête de foudre,Tous les adversaires/E/(Projection foudre x 2)\nAttaque de foudre éthérée.
+82,Tempête de glace,Tous les adversaires/E/(Projection glace x 2)\nAttaque de glace éthérée.
+83,Tempête d'aura,Tous les adversaires/E/(Projection d'aura x 2)\nAttaque d'Aura éthérée.
+84,Etoiles miraculeuses,Tous les adversaires/E/(Etoile miraculeuse x 2)\nAttaque éthérée non-élémentaire.
+85,Explosion de feu,Un adversaire/E/(Projection feu \n+ Projection d'aura) Attaque de feu éthéré.
+86,Explosion de foudre,Un adversaire/E/(Projection foudre \n+ Projection d'aura) Attaque de foudre éthérée.
+87,Explosion de glace,Un adversaire/E/(Projection glace \n+ Projection d'aura) Attaque de glace éthérée.
+88,Vol d'objet rare,Un adversaire (Analyse + Vol psychique)\nAnalyse adversaire et dérobe un objet rare.
+89,-,-
+90,-,-
+91,-,-
+92,-,-
+93,-,-
+94,-,-
+95,-,-
+96,-,-
+97,-,-
+98,-,-
+99,-,-
+100,-,-
+101,-,-
+102,-,-
+103,-,-
+104,-,-
+105,-,-
+106,-,-
+107,-,-
+108,-,-
+109,-,-

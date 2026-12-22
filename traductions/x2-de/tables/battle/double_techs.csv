@@ -1,0 +1,17 @@
+id,name,description
+1,Eisbrand,Einzelgegner/P/Hieb/Eis\nEisschwert schlitzt den Gegner auf.
+2,Explosionsschleier,Alle Verbündeten/Support (Explosionsschleier)\nEffektverdopplung der Schleierätherfähigkeit.
+3,Elementarnocturne,Alle Gegner/Ä/Aura\nDoppelauraangriff.
+4,Erzengelrequiem,Alle Gegner/P/Schuss\nDurchbohrender Regen von Engelfedern.
+5,Dualzauberstrahl,Einzelgegner/Ä/Strahl\nVerstärkter Zauberstrahl.
+6,Kreuzfaust,Einzelgegner/P/Schlag\nEnergiekombinationsangriff.
+7,Gravitationsbombe,Einzelgegner/P/Schlag (L Langsam)\nGravitationsschlag.
+8,Silberduett,Einzelgegner/Ä/Nichtelementar\nBestrafende Kette.
+9,Energieschlag,Einzelgegner/P/Schlag/Feuer\nZiggys Selbstopferungsangriff.
+10,Löwenherz,Einzelgegner/P/Hieb\nExorzierschwert.
+11,Kreuzhilbert,Alle Gegner/Status (H verloren)\nAngriff mit Hilberteffekt.
+12,Gesegnetes Wunder,Alle Verbündeten/Support (Bester Verbündeter)\nAutowiederbelebung.
+13,Zwillingszerstörer,Einzelgegner/Ä/Strahl\nKOS-MOS-Zerstörerkanone.
+14,Große Runde,Einzelgegner/P/Schlag\nFantastischer Kombinationsangriff.
+15,Feuriges Ritornell,Alle Gegner/P/Schuss/Feuer\nSengender Kugelhagel.
+16,Phönixklinge,Einzelgegner/Ä/Aura\nSchwerttanz.

@@ -1,0 +1,11 @@
+id,context,original,text
+E2_OMG14:0,bat.msgPut,$zoom15;$col7AF9FB;Charging power.$colc0c0c0;,$zoom15;$col7AF9FB;Puissance en charge.$colc0c0c0;
+E2_OMG14:1,bat.namePut,$zoom13;Ghost Xiphos (Slash),$zoom13;Spectre Xiphos (Tranchant)
+E2_OMG14:2,bat.namePut,$zoom13;End Rain (Beam),$zoom13;Pluie finale (Rayon)
+E2_OMG14:3,bat.namePut,$zoom13;Release Lv 4 Weapon (Beam/L Charge Down),$zoom13;Libérer arme de Niv 4 (Rayon/Réduc. charge L)
+E2_OMG14:4,bat.namePut,$zoom13;H Bind,$zoom13;Immobilisation H
+E2_OMG14:6,bat.namePut,$zoom13;Luna Wing (Beam),$zoom13;Aile de Luna (Rayon)
+E2_OMG14:7,bat.namePut,$zoom13;SS Obelisk (Fire/L Heavy),$zoom13;Obélisque SS (Feu/Masse L)
+E2_OMG14:8,bat.namePut,$zoom13;Release Lv 4 Weapon (Beam/L Poison EP),$zoom13;Libérer arme de Niv 4 (Rayon/Poison PE L)
+E2_OMG14:9,bat.namePut,$zoom13;Medica,$zoom13;Médic
+E2_OMG14:10,bat.namePut,$zoom13;Quick,$zoom13;Rapide

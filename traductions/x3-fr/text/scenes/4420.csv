@@ -1,0 +1,6 @@
+id,context,original,text
+4420:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+4420:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+4420:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+4420:129,Direct Elevator,[Direct Elevator]Go to the Zohar Research Area?<f>,[Ascenseur direct]Aller dans la Zone de Recherche du Zohar ?<f>
+4420:130,L-10 Shelter Switch,[L-10 Shelter Switch]Disengage the shelter barricade?<f>,[Bouton de l'abri L-10]Désactiver la barrière de l'abri ?<f>

@@ -1,0 +1,5 @@
+id,context,original,text
+ST0389:155,ST0389.<init>,The airlock is operating in safety mode.,Le sas est en mode de sécurité.
+ST0389:152,ST0389.<init>,Discovered Segment Address No. 7.,Vous avez découvert l'Adresse Fragmentaire No. 7.
+ST0389:153,ST0389.<init>,It is marked as Segment Address No. 7.,Il est inscrit Adresse Fragmentaire No. 7.
+ST0389:154,ST0389.<init>,"Segment Address No. 7, decoding complete.","Adresse Fragmentaire No. 7, décodage effectué."

@@ -1,0 +1,29 @@
+id,name
+71,Physique: moyen (pr{e8}s)  Pr{e9}c: faible  Coups: 2  {c9}quipe: 10
+72,Physique: faible (loin)  Pr{e9}c: moyenne  Coups: 5  {c9}quipe: 14
+73,Physique: moyen (loin)  Pr{e9}c: moyenne  Coups: 10  {c9}quipe: 25
+74,Physique: faible (loin)  Pr{e9}c: moyenne  Coups: 6  {c9}quipe: 10
+75,Feu: lourd (loin)  Pr{e9}c: faible  Coups: 2  {c9}quipe: 5
+76,Feu: massif (loin)  Pr{e9}c: faible  Coups: 2  {c9}quipe: 3
+77,Feu: faible (loin)  Pr{e9}c: haute  Coups: 5  {c9}quipe: 8
+78,Foudre: moyen (pr{e8}s)  Pr{e9}c: faible  Coups: 2  {c9}quipe: 10
+79,Laser: faible + Might Down (loin)  Pr{e9}c: moyenne  Coups: 3  {c9}quipe: 14
+80,Foudre: faible + R{e9}duction {c9}quilibre (loin)  Pr{e9}c: moyenne  Coups: 1  {c9}quipe: 18
+81,Foudre: faible + Might Down (loin)  Pr{e9}c: moyenne  Coups: 4  {c9}quipe: 10
+82,Laser: lourd (loin)  Pr{e9}c: moyenne  Coups: 6  {c9}quipe: 5
+83,Laser: massif (loin)  Pr{e9}c: moyenne  Coups: 3  {c9}quipe: 3
+84,Laser: faible (loin)  Pr{e9}c: haute  Coups: 5  {c9}quipe: 8
+85,Laser: moyen (pr{e8}s)  Pr{e9}c: faible  Coups: 2  {c9}quipe: 10
+86,Laser: faible (loin)  Pr{e9}c: moyenne  Coups: 5  {c9}quipe: 14
+87,Laser: moyen + R{e9}duction {c9}ther (loin)  Pr{e9}c: moyenne  Coups: 3  {c9}quipe: 12
+88,Laser: faible (loin)  Pr{e9}c: moyenne  Coups: 7  {c9}quipe: 16
+89,Laser: lourd + Might Down (loin)  Pr{e9}c: haute  Coups: 1  {c9}quipe: 5
+90,Laser: massif (loin)  Pr{e9}c: faible  Coups: 2  {c9}quipe: 3
+91,Laser: faible (loin)  Pr{e9}c: haute  Coups: 5  {c9}quipe: 8
+92,Physique: moyen (pr{e8}s)  Pr{e9}c: moyenne  Coups: 2  {c9}quipe: 10
+93,Feu: moyen (pr{e8}s)  Pr{e9}c: moyenne  Coups: 2  {c9}quipe: 10
+94,Physique: faible + R{e9}duction {c9}quilibre (pr{e8}s)  Pr{e9}c: haute  Coups: 2  {c9}quipe: 12
+95,Feu: faible + R{e9}duction D{e9}f P (pr{e8}s)  Pr{e9}c: haute  Coups: 2  {c9}quipe: 12
+96,Physique: lourd (pr{e8}s)  Pr{e9}c: faible  Coups: 1  {c9}quipe: 3
+97,Feu: massif (pr{e8}s)  Pr{e9}c: faible  Coups: 1  {c9}quipe: 3
+98,Feu: faible (loin)  Pr{e9}c: haute  Coups: 5  {c9}quipe: 8

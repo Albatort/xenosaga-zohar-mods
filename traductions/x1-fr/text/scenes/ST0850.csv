@@ -1,0 +1,14 @@
+id,context,original,text
+ST0850:110,ST0850.<init>,"It won't open. It seems to be locked.
+","Ca ne s'ouvre pas. C'est verrouillé.
+"
+ST0850:111,Ziggurat 8,"This must be the monitoring room. I can see every detail of the base's layout.
+","Ce sont les écrans de surveillance. Je peux voir chaque endroit de la base.
+"
+ST0850:112,Ziggurat 8,This seems to be the monitoring room.,Ce doit être le local de surveillance.
+ST0850:103,speaker's name,/[label(Remote Activation Unit)],/[label(Unité d'activation)]
+ST0850:109,Remote Activation Unit,Intruder detected. Commencing attack.,Intrus détectés. Début de l'attaque.
+ST0850:113,Ziggurat 8,This should open that lock. I must hurry back to the cell.,Ca devrait ouvrir la serrure. Je dois me dépêcher de retourner à la cellule.
+ST0850:114,ST0850.yesno,"Yes
+No","Oui
+Non"

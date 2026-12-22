@@ -1,0 +1,5 @@
+id,context,original,text
+ST1049:107,ST1049.<init>,Exit the EVS (Environmental Simulator)?,Sortir de l'EVS (Simulateur Environnemental) ?
+ST1049:109,ST1049.evsExit,"Yes
+No","Oui
+Non"

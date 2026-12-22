@@ -1,0 +1,1504 @@
+id,context,original,text
+eth_name_self_increase_speed50_format,"the battle, src/ov01/data_eth_name_get.c","Self
+Increase Speed 50%","Soi
+Vitesse +50%"
+eth_name_speed_boost_text,"the battle, src/ov01/data_eth_name_get.c",Speed Boost,Survitesse
+eth_name_one_enemy1x_only80_ritical_text,"the battle, src/ov01/data_eth_name_get.c","One Enemy/1x only
+80% Critical Hit rate against M enemies","Un ennemi/1 fois
+Coups critiques : 80%, ennemis M"
+eth_name_red_mark_text,"the battle, src/ov01/data_eth_name_get.c",Red Mark,Marque rouge
+eth_name_self1x_only_hpep_recovery_text,"the battle, src/ov01/data_eth_name_get.c","Self/1x only
+HP & EP recovery x2","Soi/1 fois
+Récupération HP et EP x2"
+eth_name_self_focus_ether_atk_text,"the battle, src/ov01/data_eth_name_get.c","Self
+Focus Ether Atk","Soi
+Concentre l'attaque éther"
+eth_name_ether_shift_b_text,"the battle, src/ov01/data_eth_name_get.c",Ether Shift B,Décalage éther B
+eth_name_self_focus_ether_def_text,"the battle, src/ov01/data_eth_name_get.c","Self
+Focus Ether Def","Soi
+Concentre la défense éther"
+eth_name_ether_shift_a_text,"the battle, src/ov01/data_eth_name_get.c",Ether Shift A,Décalage éther A
+eth_name_self_hp_recovery_mid_text,"the battle, src/ov01/data_eth_name_get.c","Self
+HP recovery/Mid","Soi
+Récupération HP/Moyenne"
+eth_name_self_increase_str_def_when_momo_text,"the battle, src/ov01/data_eth_name_get.c","Self
+Increase Str/Def when MOMO is behind","Soi
+Force/Déf. en hausse si MOMO est derrière"
+eth_name_bodyguard_text,"the battle, src/ov01/data_eth_name_get.c",Bodyguard,Garde du corps
+eth_name_self_focus_phys_def_text,"the battle, src/ov01/data_eth_name_get.c","Self
+Focus Phys Def","Soi
+Concentre la défense physique"
+eth_name_my_guard_text,"the battle, src/ov01/data_eth_name_get.c",My Guard,Ma garde
+eth_name_reserve_text,"the battle, src/ov01/data_eth_name_get.c",Reserve,Réserve
+eth_name_all_enemies1x_per_battle_summon_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/1x per battle
+Summon Great Joe","Tous les ennemis/1 fois par combat
+Invoque Great Joe"
+eth_name_one_enemy1x_per_battle_summon_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/1x per battle
+Summon Great Joe","Un ennemi/1 fois par combat
+Invoque Great Joe"
+eth_name_one_ally_block_stat_changes_support_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+Block stat. changes & support effects","Un allié
+Bloque altérations et effets de soutien"
+eth_name_coin_lock_text,"the battle, src/ov01/data_eth_name_get.c",Coin Lock,Pièce verrou
+eth_name_one_enemy_disable_bg_enemies_text,"the battle, src/ov01/data_eth_name_get.c","One enemy
+Disable B & G enemies' spells","Un ennemi
+Bloque les sorts des ennemis B et G"
+eth_name_misty_text,"the battle, src/ov01/data_eth_name_get.c",Misty,Brume
+eth_name_one_enemy_evade_down_for_b_text,"the battle, src/ov01/data_eth_name_get.c","One enemy
+Evade down for B & G enemies","Un ennemi
+Baisse l'esquive des ennemis B et G"
+eth_name_chain_text,"the battle, src/ov01/data_eth_name_get.c",Chain,Chaîne
+eth_name_one_enemy_steal_items_text,"the battle, src/ov01/data_eth_name_get.c","One enemy
+Steal Items","Un ennemi
+Vole des objets"
+eth_name_psycho_pocket_text,"the battle, src/ov01/data_eth_name_get.c",Psycho Pocket,Vol psychique
+eth_name_self1x_only_revive_when_female_text,"the battle, src/ov01/data_eth_name_get.c","Self/1x only
+Revive when female character is behind","Soi/1 fois
+Ranimé si une femme est derrière lui"
+eth_name_dandyism_text,"the battle, src/ov01/data_eth_name_get.c",Dandyism,Dandysme
+eth_name_one_enemy_ally_increase_ether_effect_format,"the battle, src/ov01/data_eth_name_get.c","One enemy/ally
+Increase Ether effect 25% ","Un ennemi/allié
+Effet de l'éther +25% "
+eth_name_ether_flare_text,"the battle, src/ov01/data_eth_name_get.c",Ether Flare,Éclat d'éther
+eth_name_self_increase_phys_atk_text,"the battle, src/ov01/data_eth_name_get.c","Self
+Increase Phys Atk","Soi
+Attaque physique en hausse"
+eth_name_psycho_arm_text,"the battle, src/ov01/data_eth_name_get.c",Psycho Arm,Psycho-bras
+eth_name_all_enemies1x_per_starlight_non_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/1x per Starlight
+Non-elemental Ether Atk","Tous les ennemis/1 fois par Starlight
+Attaque éther neutre"
+eth_name_one_enemy_only_during_starlight_non_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Only during Starlight
+Non-elemental Ether Atk","Un ennemi/Pendant Starlight
+Attaque éther neutre"
+eth_name_self1x_per_battle_use_starlight_text,"the battle, src/ov01/data_eth_name_get.c","Self/1x per battle
+Use starlight power to transform","Soi/1 fois par combat
+Se transforme par la lumière des étoiles"
+eth_name_one_ally1x_per_star_wind_text,"the battle, src/ov01/data_eth_name_get.c","One ally/1x per Star Wind
+Max AP","Un allié/1 fois par Star Wind
+AP au maximum"
+eth_name_star_action_text,"the battle, src/ov01/data_eth_name_get.c",Star Action,Action stellaire
+eth_name_all_allies_only_during_star_wind_format,"the battle, src/ov01/data_eth_name_get.c","All allies/Only during Star Wind
+Ether effect down 25%","Tous les alliés/Pendant Star Wind
+Effet de l'éther -25%"
+eth_name_star_veil_text,"the battle, src/ov01/data_eth_name_get.c",Star Veil,Voile stellaire
+eth_name_self1x_per_battle_use_star_text,"the battle, src/ov01/data_eth_name_get.c","Self/1x per battle
+Use star wind power to transform","Soi/1 fois par combat
+Se transforme par le vent des étoiles"
+eth_name_one_enemy_reduce_m_enemy_action_format,"the battle, src/ov01/data_eth_name_get.c","One enemy
+Reduce M enemy action 50%","Un ennemi
+Action des ennemis M -50%"
+eth_name_junk_beam_text,"the battle, src/ov01/data_eth_name_get.c",Junk Beam,Rayon de recyclage
+eth_name_one_ally_revive_hp_recovery_low_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+Revive + HP recovery/Low","Un allié
+Ranime + récupération HP/Faible"
+eth_name_refine_text,"the battle, src/ov01/data_eth_name_get.c",Refine,Raffinage
+eth_name_self_a_heavenly_gift_text,"the battle, src/ov01/data_eth_name_get.c","Self
+A heavenly gift","Soi
+Un don du ciel"
+eth_name_prayer_text,"the battle, src/ov01/data_eth_name_get.c",Prayer,Prière
+eth_name_one_enemy_put_m_enemy_pilots_text,"the battle, src/ov01/data_eth_name_get.c","One enemy
+Put M enemy pilots to sleep","Un ennemi
+Endort les pilotes des ennemis M"
+eth_name_sheep_beam_text,"the battle, src/ov01/data_eth_name_get.c",Sheep Beam,Rayon mouton
+eth_name_one_enemy_non_elemental_ether_atk_text,"the battle, src/ov01/data_eth_name_get.c","One enemy
+Non-elemental Ether Atk","Un ennemi
+Attaque éther neutre"
+eth_name_miracle_star_text,"the battle, src/ov01/data_eth_name_get.c",Miracle Star,Étoile miraculeuse
+eth_name_one_enemy_ally_hp_recovery_mid_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/ally
+HP Recovery/Mid","Un ennemi/allié
+Récupération HP/Moyenne"
+eth_name_life_shot_text,"the battle, src/ov01/data_eth_name_get.c",Life Shot,Tir de vie
+eth_name_all_enemies_attack_clear_all_st_text,"the battle, src/ov01/data_eth_name_get.c","All enemies
+Attack + clear all St changes","Tous les ennemis
+Attaque + annule toute altération"
+eth_name_light_wings_text,"the battle, src/ov01/data_eth_name_get.c",Light & Wings,Lumière et ailes
+eth_name_all_enemies_reset_attack_wait_time_text,"the battle, src/ov01/data_eth_name_get.c","All enemies
+Reset attack & wait time","Tous les ennemis
+Réinitialise attaque et attente"
+eth_name_cataclysm_text,"the battle, src/ov01/data_eth_name_get.c",Cataclysm,Cataclysme
+eth_name_one_enemy_hp_recovery_down1_text,"the battle, src/ov01/data_eth_name_get.c","One enemy
+HP recovery down (1/2)","Un ennemi
+Récupération HP réduite (1/2)"
+eth_name_supreme_judgment_text,"the battle, src/ov01/data_eth_name_get.c",Supreme Judgment,Jugement suprême
+eth_name_all_allies1x_per_battle_revive_text,"the battle, src/ov01/data_eth_name_get.c","All allies/1x per battle
+Revive","Tous les alliés/1 fois par combat
+Ranime"
+eth_name_best_ally_text,"the battle, src/ov01/data_eth_name_get.c",Best Ally,Meilleur allié
+eth_name_one_enemy_lightning_lightning_ether_atk_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Lightning
+Lightning Ether Atk","Un ennemi/Foudre
+Attaque éther de foudre"
+eth_name_lightning_wings_text,"the battle, src/ov01/data_eth_name_get.c",Lightning Wings,Ailes de foudre
+eth_name_one_enemy_fire_fire_ether_atk_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Fire
+Fire Ether Atk","Un ennemi/Feu
+Attaque éther de feu"
+eth_name_flame_wings_text,"the battle, src/ov01/data_eth_name_get.c",Flame Wings,Ailes de feu
+eth_name_all_allies_clear_all_status_changes_text,"the battle, src/ov01/data_eth_name_get.c","All allies
+Clear all status changes","Tous les alliés
+Annule toutes les altérations"
+eth_name_purifying_storm_text,"the battle, src/ov01/data_eth_name_get.c",Purifying Storm,Tempête purifiante
+eth_name_one_enemy_ice_ice_ether_atk_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Ice
+Ice Ether Atk","Un ennemi/Glace
+Attaque éther de glace"
+eth_name_ice_wings_text,"the battle, src/ov01/data_eth_name_get.c",Ice Wings,Ailes de glace
+eth_name_all_allies_hp_recovery_low_text,"the battle, src/ov01/data_eth_name_get.c","All allies
+HP recovery/Low","Tous les alliés
+Récupération HP/Faible"
+eth_name_healing_dew_text,"the battle, src/ov01/data_eth_name_get.c",Healing Dew,Rosée de soin
+eth_name_one_enemy_ally_ether_effect_down_format,"the battle, src/ov01/data_eth_name_get.c","One enemy/ally
+Ether effect down 25%","Un ennemi/allié
+Effet de l'éther -25%"
+eth_name_protective_wear_text,"the battle, src/ov01/data_eth_name_get.c",Protective Wear,Tenue protectrice
+eth_name_all_enemies_lightning_lightning_ether_atk_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Lightning
+Lightning Ether Atk","Tous les ennemis/Foudre
+Attaque éther de foudre"
+eth_name_all_enemies_fire_fire_ether_atk_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Fire
+Fire Ether Atk","Tous les ennemis/Feu
+Attaque éther de feu"
+eth_name_all_enemies_ice_ice_ether_atk_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Ice
+Ice Ether Atk","Tous les ennemis/Glace
+Attaque éther de glace"
+eth_name_all_enemies_beam1x_per_battle_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Beam/1x per battle
+Satellite beam weapon","Tous les ennemis/Rayon/1 fois par combat
+Rayon tiré d'un satellite"
+eth_name_self_ether_atk_damage_and_cost_text,"the battle, src/ov01/data_eth_name_get.c","Self
+Ether Atk damage and cost x2","Soi
+Dégâts et coût de l'éther x2"
+eth_name_ether_limit_text,"the battle, src/ov01/data_eth_name_get.c",Ether Limit,Limite éther
+eth_name_one_enemy_occasionally_instant_kohp_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Occasionally ""Instant KO""
+HP/4 damage on B & G enemies","Un ennemi/Parfois ""K.O. direct""
+Dégâts de HP/4 aux ennemis B et G"
+eth_name_gate_text,"the battle, src/ov01/data_eth_name_get.c",Gate,Portail
+eth_name_one_enemy_ether_down_for_b_text,"the battle, src/ov01/data_eth_name_get.c","One enemy
+Ether down for B & G enemies","Un ennemi
+Baisse l'éther des ennemis B et G"
+eth_name_down_ether_text,"the battle, src/ov01/data_eth_name_get.c",Down Ether,Réduction Éther
+eth_name_one_enemy_phys_atk_down_for_text,"the battle, src/ov01/data_eth_name_get.c","One enemy
+Phys Atk down for B & G enemies","Un ennemi
+Baisse l'att. phys. des ennemis B et G"
+eth_name_down_force_text,"the battle, src/ov01/data_eth_name_get.c",Down Force,Réduction Force
+eth_name_one_enemy_dexterity_down_for_b_text,"the battle, src/ov01/data_eth_name_get.c","One enemy
+Dexterity down for B & G enemies","Un ennemi
+Baisse la dextérité des ennemis B et G"
+eth_name_down_dex_text,"the battle, src/ov01/data_eth_name_get.c",Down Dex,Réduction Dex
+eth_name_self_focus_phys_atk_text,"the battle, src/ov01/data_eth_name_get.c","Self
+Focus Phys Atk","Soi
+Concentre l'attaque physique"
+eth_name_all_enemies_slash1x_per_battle_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Slash/1x per battle
+Ultimate attack using combined form","Tous les ennemis/Tranchant/1 fois par combat
+Attaque ultime, robots combinés"
+eth_name_all_enemies_hit1x_per_battle_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Hit/1x per battle
+Ultra heavy weight attack","Tous les ennemis/Impact/1 fois par combat
+Attaque de poids ultra-lourd"
+eth_name_all_enemies_slash1x_per_battle_text2,"the battle, src/ov01/data_eth_name_get.c","All enemies/Slash/1x per battle
+Giant top attack","Tous les ennemis/Tranchant/1 fois par combat
+Attaque de la toupie géante"
+eth_name_all_enemies_beam1x_per_battle_text2,"the battle, src/ov01/data_eth_name_get.c","All enemies/Beam/1x per battle
+Spread beam attack","Tous les ennemis/Rayon/1 fois par combat
+Attaque de rayons dispersés"
+eth_name_one_enemy_occasionally_instant_ko_steal_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Occasionally ""Instant KO""
+Steal items","Un ennemi/Parfois ""K.O. direct""
+Vole des objets"
+eth_name_queen_s_kiss_text,"the battle, src/ov01/data_eth_name_get.c",Queen's Kiss,Baiser de reine
+eth_name_one_ally_increase_speed25_format,"the battle, src/ov01/data_eth_name_get.c","One ally
+Increase speed 25%","Un allié
+Vitesse +25%"
+eth_name_quick_text,"the battle, src/ov01/data_eth_name_get.c",Quick,Célérité
+eth_name1x_per_ally_survive_with1_text,"the battle, src/ov01/data_eth_name_get.c","1x per ally
+Survive with 1 HP","1 fois par allié
+Survit avec 1 HP"
+eth_name_safety_level_text,"the battle, src/ov01/data_eth_name_get.c",Safety Level,Niveau de sécurité
+eth_name_one_ally_revive_hp_recovery_mid_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+Revive & HP recovery/Mid","Un allié
+Ranime et récupération HP/Moyenne"
+eth_name_revert_text,"the battle, src/ov01/data_eth_name_get.c",Revert,Inversion
+eth_name_one_enemy_ally_hp_recovery_max_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/ally
+HP recovery/Max","Un ennemi/allié
+Récupération HP/Max"
+eth_name_medica_rest_text,"the battle, src/ov01/data_eth_name_get.c",Medica Rest,Médic total
+eth_name_one_enemy_dexterity_down_for_m_text,"the battle, src/ov01/data_eth_name_get.c","One enemy
+Dexterity down for M enemies","Un ennemi
+Baisse la dextérité des ennemis M"
+eth_name_jamming_text,"the battle, src/ov01/data_eth_name_get.c",Jamming,Brouillage
+eth_name_one_ally_increase_boost_by1_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+Increase Boost by 1","Un allié
+Turbo +1"
+eth_name_one_ally_clear_all_status_changes_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+Clear all status changes","Un allié
+Annule toutes les altérations"
+eth_name_refresh_text,"the battle, src/ov01/data_eth_name_get.c",Refresh,Récupération
+eth_name_all_allies_hp_recovery_mid_text,"the battle, src/ov01/data_eth_name_get.c","All allies
+HP recovery/Mid","Tous les alliés
+Récupération HP/Moyenne"
+eth_name_medica_all_text,"the battle, src/ov01/data_eth_name_get.c",Medica All,Médic tous
+eth_name_ally_escape_from_battle_text,"the battle, src/ov01/data_eth_name_get.c","Ally
+Escape from battle","Allié
+Fuite du combat"
+eth_name_goodbye_text,"the battle, src/ov01/data_eth_name_get.c",Goodbye,Au revoir
+eth_name_one_enemy_analyze_items_and_hp_text,"the battle, src/ov01/data_eth_name_get.c","One enemy
+Analyze items and HP","Un ennemi
+Analyse objets et HP"
+eth_name_analyze_text,"the battle, src/ov01/data_eth_name_get.c",Analyze,Analyse
+eth_name_one_enemy_ally_hp_recovery_low_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/ally
+HP recovery/Low","Un ennemi/allié
+Récupération HP/Faible"
+eth_name_medica_text,"the battle, src/ov01/data_eth_name_get.c",Medica,Médic
+eth_name_diamond_text,"the battle, src/ov01/data_eth_name_get.c",Diamond,Diamant
+eth_name_emerald_text,"the battle, src/ov01/data_eth_name_get.c",Emerald,Émeraude
+eth_name_ruby_text,"the battle, src/ov01/data_eth_name_get.c",Ruby,Rubis
+eth_name_sapphire_text,"the battle, src/ov01/data_eth_name_get.c",Sapphire,Saphir
+eth_name_garnet_text,"the battle, src/ov01/data_eth_name_get.c",Garnet,Grenat
+eth_name_junked_circuit_b_text,"the battle, src/ov01/data_eth_name_get.c",Junked Circuit B,Circuit usagé B
+eth_name_precious_stone_text,"the battle, src/ov01/data_eth_name_get.c",Precious Stone,Pierre précieuse
+eth_name_kobold_blade_text,"the battle, src/ov01/data_eth_name_get.c",Kobold Blade,Lame de Kobold
+eth_name_unicorn_horn_text,"the battle, src/ov01/data_eth_name_get.c",Unicorn Horn,Corne de licorne
+eth_name_one_ally_s_pts100_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+S.Pts +100","Un allié
+S.Pts +100"
+eth_name_skill_upgrade_z_text,"the battle, src/ov01/data_eth_name_get.c",Skill Upgrade Z,Amélior. comp. Z
+eth_name_one_ally_s_pts50_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+S.Pts +50","Un allié
+S.Pts +50"
+eth_name_skill_upgrade_s_text,"the battle, src/ov01/data_eth_name_get.c",Skill Upgrade S,Amélior. comp. S
+eth_name_one_ally_s_pts10_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+S.Pts +10","Un allié
+S.Pts +10"
+eth_name_skill_upgrade_a_text,"the battle, src/ov01/data_eth_name_get.c",Skill Upgrade A,Amélior. comp. A
+eth_name_one_ally_e_pts100_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+E.Pts +100","Un allié
+E.Pts +100"
+eth_name_ether_upgrade_z_text,"the battle, src/ov01/data_eth_name_get.c",Ether Upgrade Z,Amélior. éther Z
+eth_name_one_ally_e_pts50_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+E.Pts +50","Un allié
+E.Pts +50"
+eth_name_ether_upgrade_s_text,"the battle, src/ov01/data_eth_name_get.c",Ether Upgrade S,Amélior. éther S
+eth_name_one_ally_e_pts10_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+E.Pts +10","Un allié
+E.Pts +10"
+eth_name_ether_upgrade_a_text,"the battle, src/ov01/data_eth_name_get.c",Ether Upgrade A,Amélior. éther A
+eth_name_one_ally_t_pts100_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+T.Pts +100","Un allié
+T.Pts +100"
+eth_name_tech_upgrade_z_text,"the battle, src/ov01/data_eth_name_get.c",Tech Upgrade Z,Amélior. tech. Z
+eth_name_one_ally_t_pts50_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+T.Pts +50","Un allié
+T.Pts +50"
+eth_name_tech_upgrade_s_text,"the battle, src/ov01/data_eth_name_get.c",Tech Upgrade S,Amélior. tech. S
+eth_name_one_ally_t_pts10_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+T.Pts +10","Un allié
+T.Pts +10"
+eth_name_tech_upgrade_a_text,"the battle, src/ov01/data_eth_name_get.c",Tech Upgrade A,Amélior. tech. A
+eth_name_one_ally_skill_level1_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+Skill level +1","Un allié
+Niveau de compétence +1"
+eth_name_skill_upgrade_text,"the battle, src/ov01/data_eth_name_get.c",Skill Upgrade,Amélior. comp.
+eth_name_junked_circuit_a_text,"the battle, src/ov01/data_eth_name_get.c",Junked Circuit A,Circuit usagé A
+eth_name_barter_item_text,"the battle, src/ov01/data_eth_name_get.c",Barter item,Objet de troc
+eth_name_scrap_iron_text,"the battle, src/ov01/data_eth_name_get.c",Scrap Iron,Morceaux de métal
+eth_name_agwsfhp_recovery_text,"the battle, src/ov01/data_eth_name_get.c","A.G.W.S.
+FHP recovery/50% recovery","A.G.W.S.
+Récupération FHP/50%"
+eth_name_frame_repair_z_text,"the battle, src/ov01/data_eth_name_get.c",Frame Repair Z,Répar. châssis Z
+eth_name_agwsfhp_recovery_text2,"the battle, src/ov01/data_eth_name_get.c","A.G.W.S.
+FHP recovery/25% recovery","A.G.W.S.
+Récupération FHP/25%"
+eth_name_frame_repair_a_text,"the battle, src/ov01/data_eth_name_get.c",Frame Repair A,Répar. châssis A
+eth_name_all_allies_save_points_only_hp_text,"the battle, src/ov01/data_eth_name_get.c","All allies/Save Points only
+HP & EP full recovery","Tous les alliés/Points de sauvegarde
+Récupération totale HP et EP"
+eth_name_bio_sphere_text,"the battle, src/ov01/data_eth_name_get.c",Bio Sphere,Bio-sphère
+eth_name_anti_veil_text,"the battle, src/ov01/data_eth_name_get.c",Anti-Veil,Anti-voile
+eth_name_one_enemy_ally_w_press_at_format,"the battle, src/ov01/data_eth_name_get.c","One enemy/ally/W (Press △ at AP6) 
+Ether effects down 25%","Un ennemi/allié/W (△ à 6 AP)
+Effets de l'éther -25%"
+eth_name_veil_text,"the battle, src/ov01/data_eth_name_get.c",Veil,Voile
+eth_name_one_ally_w_press_at_ap6_format,"the battle, src/ov01/data_eth_name_get.c","One ally/W (Press △ at AP6) 
+Increases speed 50%","Un allié/W (△ à 6 AP)
+Vitesse +50%"
+eth_name_speed_stim_dx_text,"the battle, src/ov01/data_eth_name_get.c",Speed Stim DX,Stim vitesse DX
+eth_name_one_ally_w_press_at_ap6_text,"the battle, src/ov01/data_eth_name_get.c","One ally/W (Press △ at AP6) 
+Increases Phys Def","Un allié/W (△ à 6 AP)
+Défense physique en hausse"
+eth_name_defense_shield_text,"the battle, src/ov01/data_eth_name_get.c",Defense Shield,Bouclier défensif
+eth_name_one_ally_increases_speed50_format,"the battle, src/ov01/data_eth_name_get.c","One ally
+Increases speed 50%","Un allié
+Vitesse +50%"
+eth_name_speed_stim_sx_text,"the battle, src/ov01/data_eth_name_get.c",Speed Stim SX,Stim vitesse SX
+eth_name_one_ally_w_press_at_ap6_format2,"the battle, src/ov01/data_eth_name_get.c","One ally/W (Press △ at AP6) 
+Increases speed 25%","Un allié/W (△ à 6 AP)
+Vitesse +25%"
+eth_name_speed_stim_text,"the battle, src/ov01/data_eth_name_get.c",Speed Stim,Stim vitesse
+eth_name_one_ally_hp1_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+HP=1","Un allié
+HP=1"
+eth_name_hemlock_text,"the battle, src/ov01/data_eth_name_get.c",Hemlock,Ciguë
+eth_name_one_ally_w_press_at_ap6_format3,"the battle, src/ov01/data_eth_name_get.c","One ally/W (Press △ at AP6) 
+Increases Phys Atk 50%","Un allié/W (△ à 6 AP)
+Attaque physique +50%"
+eth_name_stim_dx_text,"the battle, src/ov01/data_eth_name_get.c",Stim DX,Stimulant DX
+eth_name_one_ally_w_press_at_ap6_format4,"the battle, src/ov01/data_eth_name_get.c","One ally/W (Press △ at AP6) 
+Increases Phys Atk 25%","Un allié/W (△ à 6 AP)
+Attaque physique +25%"
+eth_name_stim_text,"the battle, src/ov01/data_eth_name_get.c",Stim,Stimulant
+eth_name_one_ally_escape_from_battle_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+Escape from battle","Un allié
+Fuite du combat"
+eth_name_escape_pack_text,"the battle, src/ov01/data_eth_name_get.c",Escape Pack,Kit de fuite
+eth_name_one_ally_boost1_text,"the battle, src/ov01/data_eth_name_get.c","One ally
+Boost+1","Un allié
+Turbo +1"
+eth_name_booster_pack_text,"the battle, src/ov01/data_eth_name_get.c",Booster Pack,Pack Turbo
+eth_name_one_ally_w_press_at_ap6_text2,"the battle, src/ov01/data_eth_name_get.c","One ally/W (Press △ at AP6) 
+Psych Status Clear","Un allié/W (△ à 6 AP)
+Annule les altérations mentales"
+eth_name_neuro_stim_text,"the battle, src/ov01/data_eth_name_get.c",Neuro Stim,Neurostimulant
+eth_name_one_ally_w_press_at_ap6_text3,"the battle, src/ov01/data_eth_name_get.c","One ally/W (Press △ at AP6) 
+Phys Status Clear","Un allié/W (△ à 6 AP)
+Annule les altérations physiques"
+eth_name_one_ally_w_press_at_ap6_text4,"the battle, src/ov01/data_eth_name_get.c","One ally/W (Press △ at AP6) 
+All Status Clear","Un allié/W (△ à 6 AP)
+Annule toutes les altérations"
+eth_name_cure_all_text,"the battle, src/ov01/data_eth_name_get.c",Cure-All,Panacée
+eth_name_one_ally_w_press_at_ap6_text5,"the battle, src/ov01/data_eth_name_get.c","One ally/W (Press △ at AP6) 
+Revives a KO'd ally & HP recovery/Max","Un allié/W (△ à 6 AP)
+Ranime un allié K.O. et récup. HP/Max"
+eth_name_revive_dx_text,"the battle, src/ov01/data_eth_name_get.c",Revive DX,Réanimateur DX
+eth_name_one_ally_w_press_at_ap6_text6,"the battle, src/ov01/data_eth_name_get.c","One ally/W (Press △ at AP6) 
+Revives a KO'd ally & HP recovery/Low","Un allié/W (△ à 6 AP)
+Ranime un allié K.O. et récup. HP/Faible"
+eth_name_revive_text,"the battle, src/ov01/data_eth_name_get.c",Revive,Ranime
+eth_name_one_ally_w_press_at_ap6_text7,"the battle, src/ov01/data_eth_name_get.c","One ally/W (Press △ at AP6) 
+HP & EP recovery/Max","Un allié/W (△ à 6 AP)
+Récupération HP et EP/Max"
+eth_name_rejuvenator_text,"the battle, src/ov01/data_eth_name_get.c",Rejuvenator,Rénovateur
+eth_name_one_ally_w_press_at_ap6_text8,"the battle, src/ov01/data_eth_name_get.c","One ally/W (Press △ at AP6) 
+EP recovery/Max","Un allié/W (△ à 6 AP)
+Récupération EP/Max"
+eth_name_ether_pack_max_text,"the battle, src/ov01/data_eth_name_get.c",Ether Pack MAX,Pack éther MAX
+eth_name_one_ally_w_press_at_ap6_text9,"the battle, src/ov01/data_eth_name_get.c","One ally/W (Press △ at AP6) 
+EP recovery/High","Un allié/W (△ à 6 AP)
+Récupération EP/Haute"
+eth_name_ether_pack_dx_text,"the battle, src/ov01/data_eth_name_get.c",Ether Pack DX,Pack éther DX
+eth_name_one_ally_w_press_at_ap6_text10,"the battle, src/ov01/data_eth_name_get.c","One ally/W (Press △ at AP6) 
+EP recovery/Mid","Un allié/W (△ à 6 AP)
+Récupération EP/Moyenne"
+eth_name_ether_pack_s_text,"the battle, src/ov01/data_eth_name_get.c",Ether Pack S,Pack éther P
+eth_name_one_ally_w_press_at_ap6_text11,"the battle, src/ov01/data_eth_name_get.c","One ally/W (Press △ at AP6) 
+EP recovery/Low","Un allié/W (△ à 6 AP)
+Récupération EP/Faible"
+eth_name_ether_pack_text,"the battle, src/ov01/data_eth_name_get.c",Ether Pack,Pack éther
+eth_name_one_enemy_ally_w_press_at_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/ally/W (Press △ at AP6) 
+HP recovery/Max","Un ennemi/allié/W (△ à 6 AP)
+Récupération HP/Max"
+eth_name_med_kit_max_text,"the battle, src/ov01/data_eth_name_get.c",Med Kit MAX,Medkit MAX
+eth_name_one_enemy_ally_w_press_at_text2,"the battle, src/ov01/data_eth_name_get.c","One enemy/ally/W (Press △ at AP6) 
+HP recovery/High","Un ennemi/allié/W (△ à 6 AP)
+Récupération HP/Haute"
+eth_name_med_kit_dx_text,"the battle, src/ov01/data_eth_name_get.c",Med Kit DX,Medkit DX
+eth_name_one_enemy_ally_w_press_at_text3,"the battle, src/ov01/data_eth_name_get.c","One enemy/ally/W (Press △ at AP6) 
+HP recovery/Mid","Un ennemi/allié/W (△ à 6 AP)
+Récupération HP/Moyenne"
+eth_name_med_kit_s_text,"the battle, src/ov01/data_eth_name_get.c",Med Kit S,Medkit P
+eth_name_one_enemy_ally_w_press_at_text4,"the battle, src/ov01/data_eth_name_get.c","One enemy/ally/W (Press △ at AP6) 
+HP recovery/Low","Un ennemi/allié/W (△ à 6 AP)
+Récupération HP/Faible"
+eth_name_med_kit_text,"the battle, src/ov01/data_eth_name_get.c",Med Kit,Medkit
+eth_name_prevents_stop_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Stop""","Empêche ""Arrêt"""
+eth_name_stop_guard_text,"the battle, src/ov01/data_eth_name_get.c",Stop Guard,Garde Arrêt
+eth_name_prevents_confusion_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Confusion""","Empêche ""Confusion"""
+eth_name_confusion_guard_text,"the battle, src/ov01/data_eth_name_get.c",Confusion Guard,Garde Confusion
+eth_name_displays_enemy_hp_information_text,"the battle, src/ov01/data_eth_name_get.c",Displays enemy HP information,Affiche les HP des ennemis
+eth_name_search_eyes_text,"the battle, src/ov01/data_eth_name_get.c",Search Eyes,Œil scrutateur
+eth_name_auto_boost_when_attacked_counter10_text,"the battle, src/ov01/data_eth_name_get.c","Auto-Boost when attacked 
+""Counter+10"" skill necessary","Turbo auto en cas d'attaque
+Compétence ""Contre+10"" requise"
+eth_name_cb_on_text,"the battle, src/ov01/data_eth_name_get.c",CB On,CB activé
+eth_name_increases_ether_def_as_allies_are_text,"the battle, src/ov01/data_eth_name_get.c",Increases Ether Def as allies are KO'd,Déf. éther en hausse si alliés K.O.
+eth_name_lonely_edup_text,"the battle, src/ov01/data_eth_name_get.c",Lonely EDUP,Solitaire DEFE+
+eth_name_increases_phys_def_as_allies_are_text,"the battle, src/ov01/data_eth_name_get.c",Increases Phys Def as allies are KO'd,Déf. physique en hausse si alliés K.O.
+eth_name_lonely_pdup_text,"the battle, src/ov01/data_eth_name_get.c",Lonely PDUP,Solitaire DEFP+
+eth_name_ether_def42x_effect_when_text,"the battle, src/ov01/data_eth_name_get.c","Ether Def +4
+2x effect when combined with an accessory","Défense éther +4
+Effet x2 si combiné à un accessoire"
+eth_name_edef4_text,"the battle, src/ov01/data_eth_name_get.c",EDEF+4,DEFE+4
+eth_name_phys_def42x_effect_when_text,"the battle, src/ov01/data_eth_name_get.c","Phys Def +4
+2x effect when combined with an accessory","Défense physique +4
+Effet x2 si combiné à un accessoire"
+eth_name_pdef4_text,"the battle, src/ov01/data_eth_name_get.c",PDEF+4,DEFP+4
+eth_name_reduces_slsh_prce_type_damage20_format,"the battle, src/ov01/data_eth_name_get.c","Reduces Slsh/Prce-type damage 20%
+2x effect when combined with an accessory","Dégâts Tranch./Perf. -20%
+Effet x2 si combiné à un accessoire"
+eth_name_sword20_text,"the battle, src/ov01/data_eth_name_get.c",Sword-20,Lames-20
+eth_name_reduces_b_type_damage202x_format,"the battle, src/ov01/data_eth_name_get.c","Reduces B-type damage 20%
+2x effect when combined with an accessory","Dégâts de rayon -20%
+Effet x2 si combiné à un accessoire"
+eth_name_beam20_text,"the battle, src/ov01/data_eth_name_get.c",Beam-20,Rayon-20
+eth_name_reduces_i_type_damage202x_format,"the battle, src/ov01/data_eth_name_get.c","Reduces I-type damage 20%
+2x effect when combined with an accessory","Dégâts de glace -20%
+Effet x2 si combiné à un accessoire"
+eth_name_ice20_text,"the battle, src/ov01/data_eth_name_get.c",Ice-20,Glace-20
+eth_name_reduces_l_type_damage202x_format,"the battle, src/ov01/data_eth_name_get.c","Reduces L-type damage 20%
+2x effect when combined with an accessory","Dégâts de foudre -20%
+Effet x2 si combiné à un accessoire"
+eth_name_lightning20_text,"the battle, src/ov01/data_eth_name_get.c",Lightning-20,Foudre-20
+eth_name_reduces_f_type_damage202x_format,"the battle, src/ov01/data_eth_name_get.c","Reduces F-type damage 20%
+2x effect when combined with an accessory","Dégâts de feu -20%
+Effet x2 si combiné à un accessoire"
+eth_name_fire20_text,"the battle, src/ov01/data_eth_name_get.c",Fire-20,Feu-20
+eth_name_boost1_at_start_of_battle_text,"the battle, src/ov01/data_eth_name_get.c",Boost +1 at start of battle,Turbo +1 au début du combat
+eth_name_battle_bc1_text,"the battle, src/ov01/data_eth_name_get.c",Battle BC+1,Combat BC+1
+eth_name_str_increases_as_hp_decreases_text,"the battle, src/ov01/data_eth_name_get.c",Str increases as HP decreases,Force en hausse quand les HP baissent
+eth_name_hp_strong_text,"the battle, src/ov01/data_eth_name_get.c",HP Strong,Force HP
+eth_name_increase_s_pts_earned252x_format,"the battle, src/ov01/data_eth_name_get.c","Increase S.Pts earned 25%
+2x effect when combined with an accessory","S.Pts gagnés +25%
+Effet x2 si combiné à un accessoire"
+eth_name_skill_p25_text,"the battle, src/ov01/data_eth_name_get.c",Skill P+25,P. comp. +25
+eth_name_increases_e_pts_earned252x_format,"the battle, src/ov01/data_eth_name_get.c","Increases E.Pts earned 25%
+2x effect when combined with an accessory","E.Pts gagnés +25%
+Effet x2 si combiné à un accessoire"
+eth_name_ether_p25_text,"the battle, src/ov01/data_eth_name_get.c",Ether P+25,P. éther +25
+eth_name_increases_t_pts_earned252x_format,"the battle, src/ov01/data_eth_name_get.c","Increases T.Pts earned 25%
+2x effect when combined with an accessory","T.Pts gagnés +25%
+Effet x2 si combiné à un accessoire"
+eth_name_tech_p25_text,"the battle, src/ov01/data_eth_name_get.c",Tech P+25,P. tech. +25
+eth_name_increases_experience_points252x_effect_format,"the battle, src/ov01/data_eth_name_get.c","Increases experience points 25%
+2x effect when combined with an accessory","Points d'expérience +25%
+Effet x2 si combiné à un accessoire"
+eth_name_experience_p25_text,"the battle, src/ov01/data_eth_name_get.c",Experience P+25,P. exp. +25
+eth_name_hi_slot_tech_attack_increases_in_text,"the battle, src/ov01/data_eth_name_get.c",HI Slot Tech Attack increases in Critical Hit rate,Plus de critiques pour la technique du slot HI
+eth_name_tech_attack_ac_text,"the battle, src/ov01/data_eth_name_get.c",Tech Attack AC,Technique AC
+eth_name_hi_slot_tech_attack_ep0_text,"the battle, src/ov01/data_eth_name_get.c",HI Slot Tech Attack EP=0,Technique du slot HI : EP=0
+eth_name_tech_attack_ae_text,"the battle, src/ov01/data_eth_name_get.c",Tech Attack AE,Technique AE
+eth_name2x_tech_attack_possible_text,"the battle, src/ov01/data_eth_name_get.c","□○○, △○○ 2x Tech Attack possible","□○○, △○○ Technique x2 possible"
+eth_name_w_special_text,"the battle, src/ov01/data_eth_name_get.c",W Special,Double tech.
+eth_name_fluctuating_damage_depending_on_hp_text,"the battle, src/ov01/data_eth_name_get.c",Fluctuating damage depending on HP,Dégâts variables selon les HP
+eth_name_damage_ud_text,"the battle, src/ov01/data_eth_name_get.c",Damage UD,Dégâts variables
+eth_name_each_turn_ap1_character_only_text,"the battle, src/ov01/data_eth_name_get.c","Each turn AP +1
+ (Character only) ","AP +1 à chaque tour
+ (personnages seulement) "
+eth_name_increases_rare_item_acquisition_rate30_format,"the battle, src/ov01/data_eth_name_get.c","Increases rare item acquisition rate 30%
+2x effect when combined with an accessory","Chance d'objets rares +30%
+Effet x2 si combiné à un accessoire"
+eth_name_increases_rare_item_acquisition_rate10_format,"the battle, src/ov01/data_eth_name_get.c","Increases rare item acquisition rate 10%
+2x effect when combined with an accessory","Chance d'objets rares +10%
+Effet x2 si combiné à un accessoire"
+eth_name_increases_max_ep152x_effect_format,"the battle, src/ov01/data_eth_name_get.c","Increases Max EP 15%
+2x effect when combined with an accessory","EP max. +15%
+Effet x2 si combiné à un accessoire"
+eth_name_increases_max_hp152x_effect_format,"the battle, src/ov01/data_eth_name_get.c","Increases Max HP 15%
+2x effect when combined with an accessory","HP max. +15%
+Effet x2 si combiné à un accessoire"
+eth_name_reduces_damage102x_effect_when_format,"the battle, src/ov01/data_eth_name_get.c","Reduces damage 10%
+2x effect when combined with an accessory","Dégâts subis -10%
+Effet x2 si combiné à un accessoire"
+eth_name_damage10_text,"the battle, src/ov01/data_eth_name_get.c",Damage-10,Dégâts-10
+eth_name_increases_counter_rate102x_effect_format,"the battle, src/ov01/data_eth_name_get.c","Increases counter rate 10%
+2x effect when combined with an accessory","Taux de contre +10%
+Effet x2 si combiné à un accessoire"
+eth_name_counter10_text,"the battle, src/ov01/data_eth_name_get.c",Counter+10,Contre+10
+eth_name_increases_critical_hit_rate52x_format,"the battle, src/ov01/data_eth_name_get.c","Increases Critical Hit rate 5%
+2x effect when combined with an accessory","Taux de coups critiques +5%
+Effet x2 si combiné à un accessoire"
+eth_name_crtc5_text,"the battle, src/ov01/data_eth_name_get.c",CRTC+5,CRIT+5
+eth_name_agility12x_effect_when_combined_text,"the battle, src/ov01/data_eth_name_get.c","Agility +1
+2x effect when combined with an accessory","Agilité +1
+Effet x2 si combiné à un accessoire"
+eth_name_agl1_text,"the battle, src/ov01/data_eth_name_get.c",AGL+1,AGI+1
+eth_name_ether_def22x_effect_when_text,"the battle, src/ov01/data_eth_name_get.c","Ether Def +2
+2x effect when combined with an accessory","Défense éther +2
+Effet x2 si combiné à un accessoire"
+eth_name_edef2_text,"the battle, src/ov01/data_eth_name_get.c",EDEF+2,DEFET+2
+eth_name_ether_atk22x_effect_when_text,"the battle, src/ov01/data_eth_name_get.c","Ether Atk +2
+2x effect when combined with an accessory","Attaque éther +2
+Effet x2 si combiné à un accessoire"
+eth_name_eatk2_text,"the battle, src/ov01/data_eth_name_get.c",EATK+2,ATET+2
+eth_name_evade22x_effect_when_combined_text,"the battle, src/ov01/data_eth_name_get.c","Evade +2
+2x effect when combined with an accessory","Esquive +2
+Effet x2 si combiné à un accessoire"
+eth_name_eva2_text,"the battle, src/ov01/data_eth_name_get.c",EVA+2,ESQ+2
+eth_name_dexterity22x_effect_when_combined_text,"the battle, src/ov01/data_eth_name_get.c","Dexterity +2
+2x effect when combined with an accessory","Dextérité +2
+Effet x2 si combiné à un accessoire"
+eth_name_phys_def22x_effect_when_text,"the battle, src/ov01/data_eth_name_get.c","Phys Def +2
+2x effect when combined with an accessory","Défense physique +2
+Effet x2 si combiné à un accessoire"
+eth_name_pdef2_text,"the battle, src/ov01/data_eth_name_get.c",PDEF+2,DEFP+2
+eth_name_phys_atk22x_effect_when_text,"the battle, src/ov01/data_eth_name_get.c","Phys Atk +2
+2x effect when combined with an accessory","Attaque physique +2
+Effet x2 si combiné à un accessoire"
+eth_name_patk2_text,"the battle, src/ov01/data_eth_name_get.c",PATK+2,ATTP+2
+eth_name_anti_veil_support_effect_text,"the battle, src/ov01/data_eth_name_get.c","""Anti-Veil"" support effect","Effet de soutien ""Anti-voile"""
+eth_name_ether_power_u_text,"the battle, src/ov01/data_eth_name_get.c",Ether Power U,Éther en hausse
+eth_name_veil_support_effect_text,"the battle, src/ov01/data_eth_name_get.c","""Veil"" support effect","Effet de soutien ""Voile"""
+eth_name_ether_power_d_text,"the battle, src/ov01/data_eth_name_get.c",Ether Power D,Éther en baisse
+eth_name_recovery_amount_x2_text,"the battle, src/ov01/data_eth_name_get.c",Recovery amount x2,Récupération x2
+eth_name_recovery_double_text,"the battle, src/ov01/data_eth_name_get.c",Recovery Double,Récup. double
+eth_name_status_effect_time_x2_text,"the battle, src/ov01/data_eth_name_get.c",Status effect time x2,Durée des altérations x2
+eth_name_st_double_text,"the battle, src/ov01/data_eth_name_get.c",ST Double,Double EE
+eth_name_ep_consumption12_text,"the battle, src/ov01/data_eth_name_get.c",EP consumption 1/2,Consommation d'EP 1/2
+eth_name_ep_half_text,"the battle, src/ov01/data_eth_name_get.c",EP Half,Moitié PE
+eth_name_increases_speed252x_effect_when_format,"the battle, src/ov01/data_eth_name_get.c","Increases speed 25%
+2x effect when combined with an accessory","Vitesse +25%
+Effet x2 si combiné à un accessoire"
+eth_name_speed25_text,"the battle, src/ov01/data_eth_name_get.c",Speed +25,Vitesse +25
+eth_name_prevents_ep_damage_text,"the battle, src/ov01/data_eth_name_get.c",Prevents EP damage,Empêche les dégâts aux EP
+eth_name_ep_guard_text,"the battle, src/ov01/data_eth_name_get.c",EP Guard,Garde EP
+eth_name_prevents_all_status_abnormalities_support_effects_text,"the battle, src/ov01/data_eth_name_get.c",Prevents all status abnormalities & support effects,Empêche toute altération et tout soutien
+eth_name_all_guard_text,"the battle, src/ov01/data_eth_name_get.c",All Guard,Garde totale
+eth_name_prevents_attack_disable_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Attack Disable""","Empêche ""Attaque bloquée"""
+eth_name_special_guard_text,"the battle, src/ov01/data_eth_name_get.c",Special Guard,Garde Blocage
+eth_name_prevents_instant_ko_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Instant KO""","Empêche ""K.O. direct"""
+eth_name_ko_guard_text,"the battle, src/ov01/data_eth_name_get.c",KO Guard,Garde K.O.
+eth_name_prevents_poison_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Poison""","Empêche ""Poison"""
+eth_name_poison_guard_text,"the battle, src/ov01/data_eth_name_get.c",Poison Guard,Garde Poison
+eth_name_prevents_slow_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Slow""","Empêche ""Lenteur"""
+eth_name_slow_guard_text,"the battle, src/ov01/data_eth_name_get.c",Slow Guard,Garde Lenteur
+eth_name_prevents_ap_half_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""AP Half""","Empêche ""Demi-AP"""
+eth_name_ap_guard_text,"the battle, src/ov01/data_eth_name_get.c",AP Guard,Garde AP
+eth_name_prevents_ether_atk_down_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Ether Atk Down""","Empêche ""Baisse att. éther"""
+eth_name_eatk_guard_text,"the battle, src/ov01/data_eth_name_get.c",EATK Guard,Garde ATTE
+eth_name_prevents_lost_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Lost""","Empêche ""Perdu"""
+eth_name_lost_guard_text,"the battle, src/ov01/data_eth_name_get.c",Lost Guard,Garde Confusion
+eth_name_prevents_sleep_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Sleep""","Empêche ""Sommeil"""
+eth_name_sleep_guard_text,"the battle, src/ov01/data_eth_name_get.c",Sleep Guard,Garde Sommeil
+eth_name_prevents_phys_def_down_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Phys Def Down""","Empêche ""Baisse déf. phys."""
+eth_name_pdef_guard_text,"the battle, src/ov01/data_eth_name_get.c",PDEF Guard,Garde DEFP
+eth_name_prevents_phys_atk_down_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Phys Atk Down""","Empêche ""Baisse att. phys."""
+eth_name_patk_guard_text,"the battle, src/ov01/data_eth_name_get.c",PATK Guard,Garde ATTP
+eth_name_prevents_evade_down_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Evade Down""","Empêche ""Baisse esquive"""
+eth_name_eva_guard_text,"the battle, src/ov01/data_eth_name_get.c",EVA Guard,Garde Esquive
+eth_name_prevents_dexterity_down_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Dexterity Down""","Empêche ""Baisse dextérité"""
+eth_name_dex_guard_text,"the battle, src/ov01/data_eth_name_get.c",DEX Guard,Garde Dextérité
+eth_name_prevents_ep_overconsumption_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""EP Overconsumption""","Empêche ""Excès d'EP"""
+eth_name_ep_double_guard_text,"the battle, src/ov01/data_eth_name_get.c",EP Double Guard,Garde Excès d'EP
+eth_name_prevents_bind_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Bind""","Empêche ""Immobilisation"""
+eth_name_bind_guard_text,"the battle, src/ov01/data_eth_name_get.c",Bind Guard,Garde Immobil.
+eth_name_prevents_attack_poison_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Attack Poison""","Empêche ""Attaque poison"""
+eth_name_a_poison_guard_text,"the battle, src/ov01/data_eth_name_get.c",A-Poison Guard,Garde A-Poison
+eth_name_prevents_critical_hit_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Critical Hit""",Empêche les coups critiques
+eth_name_crtc_guard_text,"the battle, src/ov01/data_eth_name_get.c",CRTC Guard,Garde Critique
+eth_name_reduces_b_type_damage25_format,"the battle, src/ov01/data_eth_name_get.c",Reduces B-type damage 25%,Dégâts de rayon -25%
+eth_name_anti_beam_armor_text,"the battle, src/ov01/data_eth_name_get.c",Anti-Beam Armor,Armure anti-rayon
+eth_name_reduces_l_type_damage25_format,"the battle, src/ov01/data_eth_name_get.c",Reduces L-type damage 25%,Dégâts de foudre -25%
+eth_name_anti_lightning_armor_text,"the battle, src/ov01/data_eth_name_get.c",Anti-Lightning Armor,Blindage foudre
+eth_name_reduces_i_type_damage25_format,"the battle, src/ov01/data_eth_name_get.c",Reduces I-type damage 25%,Dégâts de glace -25%
+eth_name_anti_ice_armor_text,"the battle, src/ov01/data_eth_name_get.c",Anti-Ice Armor,Armure anti-glace
+eth_name_reduces_f_type_damage25_format,"the battle, src/ov01/data_eth_name_get.c",Reduces F-type damage 25%,Dégâts de feu -25%
+eth_name_anti_fire_armor_text,"the battle, src/ov01/data_eth_name_get.c",Anti-Fire Armor,Armure anti-feu
+eth_name_ether_def6_text,"the battle, src/ov01/data_eth_name_get.c",Ether Def +6,Défense éther +6
+eth_name_ef_circuit_c_text,"the battle, src/ov01/data_eth_name_get.c",EF Circuit C,Circuit EF C
+eth_name_ef_circuit_b_text,"the battle, src/ov01/data_eth_name_get.c",EF Circuit B,Circuit EF B
+eth_name_ef_circuit_a_text,"the battle, src/ov01/data_eth_name_get.c",EF Circuit A,Circuit EF A
+eth_name_armor6_text,"the battle, src/ov01/data_eth_name_get.c",Armor +6,Blindage +6
+eth_name_auxiliary_armor_c_text,"the battle, src/ov01/data_eth_name_get.c",Auxiliary Armor C,Blindage aux. C
+eth_name_armor4_text,"the battle, src/ov01/data_eth_name_get.c",Armor +4,Blindage +4
+eth_name_auxiliary_armor_b_text,"the battle, src/ov01/data_eth_name_get.c",Auxiliary Armor B,Armure auxiliaire B
+eth_name_armor2_text,"the battle, src/ov01/data_eth_name_get.c",Armor +2,Blindage +2
+eth_name_auxiliary_armor_a_text,"the battle, src/ov01/data_eth_name_get.c",Auxiliary Armor A,Armure auxiliaire A
+eth_name_recovers10_f_max_fhp_when_text,"the battle, src/ov01/data_eth_name_get.c",Recovers 10% of Max FHP when guarding,FHP : +10% offerts en garde
+eth_name_guard_recovery_text,"the battle, src/ov01/data_eth_name_get.c",Guard Recovery,Garde régén.
+eth_name_clears_status_abnormalities_when_guarding_text,"the battle, src/ov01/data_eth_name_get.c",Clears status abnormalities when guarding,Annule les altérations en garde
+eth_name_guard_cleaner_text,"the battle, src/ov01/data_eth_name_get.c",Guard Cleaner,Garde purif.
+eth_name_tuned_circuit_text,"the battle, src/ov01/data_eth_name_get.c",Tuned Circuit,Réglage des circuits
+eth_name_prevents_pilot_confusion_sleep_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Pilot Confusion & Sleep""",Empêche confusion et sommeil du pilote
+eth_name_cockpit_guard_text,"the battle, src/ov01/data_eth_name_get.c",Cockpit Guard,Garde cockpit
+eth_name_w_circuit_shield_text,"the battle, src/ov01/data_eth_name_get.c",W Circuit Shield,Protec. circuit W
+eth_name_ap_shield_text,"the battle, src/ov01/data_eth_name_get.c",AP Shield,Protec. AP
+eth_name_prevents_wear_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Wear""","Empêche ""Usure"""
+eth_name_m_chip_guard_text,"the battle, src/ov01/data_eth_name_get.c",M Chip Guard,Protec. puce M
+eth_name_prevents_ether_crash_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Ether Crash""","Empêche ""Panne d'éther"""
+eth_name_e_circuit_shield_text,"the battle, src/ov01/data_eth_name_get.c",E Circuit Shield,Protec. circuit E
+eth_name_gear_shield_text,"the battle, src/ov01/data_eth_name_get.c",Gear Shield,Protec. rouages
+eth_name_prevents_engine_stop_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Engine Stop""","Empêche ""Arrêt moteur"""
+eth_name_engine_shield_text,"the battle, src/ov01/data_eth_name_get.c",Engine Shield,Protec. moteur
+eth_name_prevents_power_loss_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Power Loss""","Empêche ""Perte d'énergie"""
+eth_name_power_shield_text,"the battle, src/ov01/data_eth_name_get.c",Power Shield,Bouclier d'énergie
+eth_name_prevents_dexterity_down_evade_down_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Dexterity Down"" ""Evade Down""",Empêche baisse de dextérité et d'esquive
+eth_name_scope_shield_text,"the battle, src/ov01/data_eth_name_get.c",Scope Shield,Protec. viseur
+eth_name_prevents_armor_failure_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Armor Failure""","Empêche ""Blindage réduit"""
+eth_name_armor_protect_unit_text,"the battle, src/ov01/data_eth_name_get.c",Armor Protect Unit,Protec. blindage
+eth_name_enables_use_of_boost_text,"the battle, src/ov01/data_eth_name_get.c",Enables use of Boost,Permet d'utiliser le Turbo
+eth_name_bmax_circuit_text,"the battle, src/ov01/data_eth_name_get.c",B-MAX Circuit,Circuit B-MAX
+eth_name_increases_speed50_format,"the battle, src/ov01/data_eth_name_get.c",Increases speed 50%,Vitesse +50%
+eth_name_fast_circuit50_text,"the battle, src/ov01/data_eth_name_get.c",Fast Circuit 50,Circuit rapide 50
+eth_name_fast_circuit25_text,"the battle, src/ov01/data_eth_name_get.c",Fast Circuit 25,Circuit rapide 25
+eth_name_boost_pack_text,"the battle, src/ov01/data_eth_name_get.c",Boost Pack,Pack Turbo
+eth_name_auto_boost_when_attacked_counter10_text2,"the battle, src/ov01/data_eth_name_get.c","Auto-Boost when attacked
+""Counter+10"" skill necessary","Turbo auto en cas d'attaque
+Compétence ""Contre+10"" requise"
+eth_name_revenge_power_text,"the battle, src/ov01/data_eth_name_get.c",Revenge Power,Réplique
+eth_name_field_ring_text,"the battle, src/ov01/data_eth_name_get.c",Field Ring,Anneau de champ
+eth_name_blade_soul_text,"the battle, src/ov01/data_eth_name_get.c",Blade Soul,Âme de la lame
+eth_name_scope_text,"the battle, src/ov01/data_eth_name_get.c",Scope,Viseur
+eth_name_ether_def4_text,"the battle, src/ov01/data_eth_name_get.c",Ether Def +4,Défense éther +4
+eth_name_orange_ring_s_text,"the battle, src/ov01/data_eth_name_get.c",Orange Ring S,Anneau orange S
+eth_name_ether_atk4_text,"the battle, src/ov01/data_eth_name_get.c",Ether Atk +4,Attaque éther +4
+eth_name_purple_ring_s_text,"the battle, src/ov01/data_eth_name_get.c",Purple Ring S,Anneau violet S
+eth_name_evade4_text,"the battle, src/ov01/data_eth_name_get.c",Evade +4,Esquive +4
+eth_name_cobalt_ring_s_text,"the battle, src/ov01/data_eth_name_get.c",Cobalt Ring S,Anneau cobalt S
+eth_name_dexterity4_text,"the battle, src/ov01/data_eth_name_get.c",Dexterity +4,Dextérité +4
+eth_name_blue_ring_s_text,"the battle, src/ov01/data_eth_name_get.c",Blue Ring S,Anneau bleu S
+eth_name_phys_def4_text,"the battle, src/ov01/data_eth_name_get.c",Phys Def +4,Défense physique +4
+eth_name_green_ring_s_text,"the battle, src/ov01/data_eth_name_get.c",Green Ring S,Anneau vert S
+eth_name_phys_atk4_text,"the battle, src/ov01/data_eth_name_get.c",Phys Atk +4,Attaque physique +4
+eth_name_red_ring_s_text,"the battle, src/ov01/data_eth_name_get.c",Red Ring S,Anneau rouge S
+eth_name_anti_veil_support_effect_text2,"the battle, src/ov01/data_eth_name_get.c"," ""Anti-Veil"" support effect","Effet de soutien ""Anti-voile"""
+eth_name_red_topaz_text,"the battle, src/ov01/data_eth_name_get.c",Red Topaz,Topaze rouge
+eth_name_blue_topaz_text,"the battle, src/ov01/data_eth_name_get.c",Blue Topaz,Topaze bleue
+eth_name_increases_str_as_hp_decreases_text,"the battle, src/ov01/data_eth_name_get.c",Increases Str as HP decreases,Force en hausse quand les HP baissent
+eth_name_bravesoul_text,"the battle, src/ov01/data_eth_name_get.c",Bravesoul,Âme brave
+eth_name_increases_experience_points25_format,"the battle, src/ov01/data_eth_name_get.c",Increases experience points 25%,Points d'expérience +25%
+eth_name_master_s_pendant_text,"the battle, src/ov01/data_eth_name_get.c",Master's Pendant,Pendentif maître
+eth_name_life_stone_text,"the battle, src/ov01/data_eth_name_get.c",Life Stone,Pierre de vie
+eth_name_gemini_clock_text,"the battle, src/ov01/data_eth_name_get.c",Gemini Clock,Montre Gémeaux
+eth_name_angel_ring_text,"the battle, src/ov01/data_eth_name_get.c",Angel Ring,Anneau d'ange
+eth_name_increases_hi_slot_tech_attack_critical_text,"the battle, src/ov01/data_eth_name_get.c",Increases HI Slot Tech Attack Critical Hit rate,Plus de critiques pour la technique du slot HI
+eth_name_battle_mask_text,"the battle, src/ov01/data_eth_name_get.c",Battle Mask,Masque de combat
+eth_name_increases_speed25_format,"the battle, src/ov01/data_eth_name_get.c",Increases speed 25%,Vitesse +25%
+eth_name_speed_shoes_text,"the battle, src/ov01/data_eth_name_get.c",Speed Shoes,Bottes de vitesse
+eth_name_golden_dice_text,"the battle, src/ov01/data_eth_name_get.c",Golden Dice,Dé en or
+eth_name_each_turn_ap1_characters_only_text,"the battle, src/ov01/data_eth_name_get.c","Each turn AP +1
+(characters only) ","AP +1 à chaque tour
+(personnages seulement) "
+eth_name_commander_s_crest_text,"the battle, src/ov01/data_eth_name_get.c",Commander's Crest,Insigne de chef
+eth_name_increases_rare_item_acquisition_rate30_format2,"the battle, src/ov01/data_eth_name_get.c",Increases rare item acquisition rate 30%,Chance d'objets rares +30%
+eth_name_cat_burglar_gloves_text,"the battle, src/ov01/data_eth_name_get.c",Cat Burglar Gloves,Gants de cambrio.
+eth_name_increases_rare_item_acquisition_rate10_format2,"the battle, src/ov01/data_eth_name_get.c",Increases rare item acquisition rate 10%,Chance d'objets rares +10%
+eth_name_thief_ring_text,"the battle, src/ov01/data_eth_name_get.c",Thief Ring,Anneau de voleur
+eth_name_increases_max_ep15_format,"the battle, src/ov01/data_eth_name_get.c",Increases Max EP 15%,EP max. +15%
+eth_name_silver_crown_text,"the battle, src/ov01/data_eth_name_get.c",Silver Crown,Couronne d'argent
+eth_name_increases_max_hp15_format,"the battle, src/ov01/data_eth_name_get.c",Increases Max HP 15%,HP max. +15%
+eth_name_yamato_belt_text,"the battle, src/ov01/data_eth_name_get.c",Yamato Belt,Ceinture Yamato
+eth_name_damage_down10_format,"the battle, src/ov01/data_eth_name_get.c",Damage down 10%,Dégâts subis -10%
+eth_name_cross_text,"the battle, src/ov01/data_eth_name_get.c",Cross,Croix
+eth_name_increases_counter_rate1012_format,"the battle, src/ov01/data_eth_name_get.c","Increases counter rate 10%
+1/2 BG accumulation during counter","Taux de contre +10%
+Jauge de Turbo gagnée /2 en contre"
+eth_name_samurai_heart_text,"the battle, src/ov01/data_eth_name_get.c",Samurai Heart,Cœur de samouraï
+eth_name_increases_critical_hit_rate5_format,"the battle, src/ov01/data_eth_name_get.c",Increases Critical Hit rate 5%,Taux de coups critiques +5%
+eth_name_hunter_goggle_text,"the battle, src/ov01/data_eth_name_get.c",Hunter Goggle,Lunettes chasseur
+eth_name_agility1_text,"the battle, src/ov01/data_eth_name_get.c",Agility +1,Agilité +1
+eth_name_white_ring_text,"the battle, src/ov01/data_eth_name_get.c",White Ring,Anneau blanc
+eth_name_ether_def2_text,"the battle, src/ov01/data_eth_name_get.c",Ether Def +2,Défense éther +2
+eth_name_orange_ring_text,"the battle, src/ov01/data_eth_name_get.c",Orange Ring,Anneau orange
+eth_name_ether_atk2_text,"the battle, src/ov01/data_eth_name_get.c",Ether Atk +2,Attaque éther +2
+eth_name_purple_ring_text,"the battle, src/ov01/data_eth_name_get.c",Purple Ring,Anneau violet
+eth_name_evade2_text,"the battle, src/ov01/data_eth_name_get.c",Evade +2,Esquive +2
+eth_name_kobold_ring_text,"the battle, src/ov01/data_eth_name_get.c",Kobold Ring,Anneau de Kobold
+eth_name_dexterity2_text,"the battle, src/ov01/data_eth_name_get.c",Dexterity +2,Dextérité +2
+eth_name_blue_ring_text,"the battle, src/ov01/data_eth_name_get.c",Blue Ring,Anneau bleu
+eth_name_phys_def2_text,"the battle, src/ov01/data_eth_name_get.c",Phys Def +2,Défense physique +2
+eth_name_green_ring_text,"the battle, src/ov01/data_eth_name_get.c",Green Ring,Anneau vert
+eth_name_phys_atk2_text,"the battle, src/ov01/data_eth_name_get.c",Phys Atk +2,Attaque physique +2
+eth_name_red_ring_text,"the battle, src/ov01/data_eth_name_get.c",Red Ring,Anneau rouge
+eth_name_chakra_shield_text,"the battle, src/ov01/data_eth_name_get.c",Chakra Shield,Bouclier chakra
+eth_name_prevents_attack_disable_text2,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Attack Disable"" ","Empêche ""Attaque bloquée"" "
+eth_name_soldier_s_honor_text,"the battle, src/ov01/data_eth_name_get.c",Soldier's Honor,Honneur du soldat
+eth_name_prevents_instant_ko_text2,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Instant KO"" ","Empêche ""K.O. direct"" "
+eth_name_defibrillator_vest_text,"the battle, src/ov01/data_eth_name_get.c",Defibrillator Vest,Gilet défibrill.
+eth_name_prevents_poison_text2,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Poison"" ","Empêche ""Poison"" "
+eth_name_snake_hunter_text,"the battle, src/ov01/data_eth_name_get.c",Snake Hunter,Chasse-serpent
+eth_name_prevents_slow_text2,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Slow"" ","Empêche ""Lenteur"" "
+eth_name_clock_shield_text,"the battle, src/ov01/data_eth_name_get.c",Clock Shield,Bouclier horloge
+eth_name_prevents_ap_half_text2,"the battle, src/ov01/data_eth_name_get.c","Prevents ""AP Half"" ","Empêche ""Demi-AP"" "
+eth_name_jade_mask_text,"the battle, src/ov01/data_eth_name_get.c",Jade Mask,Masque de jade
+eth_name_prevents_ether_atk_down_text2,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Ether Atk Down"" ","Empêche ""Baisse att. éther"" "
+eth_name_spirit_pendant_text,"the battle, src/ov01/data_eth_name_get.c",Spirit Pendant,Pendentif esprit
+eth_name_prevents_phys_def_down_text2,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Phys Def Down"" ","Empêche ""Baisse déf. phys."" "
+eth_name_guard_pendant_text,"the battle, src/ov01/data_eth_name_get.c",Guard Pendant,Pendentif garde
+eth_name_prevents_phys_atk_down_text2,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Phys Atk Down"" ","Empêche ""Baisse att. phys."" "
+eth_name_power_brace_text,"the battle, src/ov01/data_eth_name_get.c",Power Brace,Brassard de force
+eth_name_prevents_evade_down_text2,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Evade Down"" ","Empêche ""Baisse esquive"" "
+eth_name_hyper_shoes_text,"the battle, src/ov01/data_eth_name_get.c",Hyper Shoes,Hyper-bottes
+eth_name_prevents_dexterity_down_text2,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Dexterity Down"" ","Empêche ""Baisse dextérité"" "
+eth_name_sniper_goggles_text,"the battle, src/ov01/data_eth_name_get.c",Sniper Goggles,Lunettes sniper
+eth_name_prevents_ep_overconsumption_text2,"the battle, src/ov01/data_eth_name_get.c","Prevents ""EP Overconsumption"" ","Empêche ""Excès d'EP"" "
+eth_name_rune_crystal_text,"the battle, src/ov01/data_eth_name_get.c",Rune Crystal,Cristal runique
+eth_name_prevents_curse_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Curse"" ","Empêche ""Malédiction"" "
+eth_name_wooden_idol_text,"the battle, src/ov01/data_eth_name_get.c",Wooden Idol,Idole de bois
+eth_name_venom_block_text,"the battle, src/ov01/data_eth_name_get.c",Venom Block,Anti-venin
+eth_name_prevents_critical_hits_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Critical Hits""",Empêche les coups critiques
+eth_name_trauma_plate_text,"the battle, src/ov01/data_eth_name_get.c",Trauma Plate,Plaque trauma
+eth_name_auxiliary_armor_for_arms_phys_def_text,"the battle, src/ov01/data_eth_name_get.c","Auxiliary armor for arms
+Phys Def +2","Protection auxiliaire des bras
+Défense physique +2"
+eth_name_protector_text,"the battle, src/ov01/data_eth_name_get.c",Protector,Protecteur
+eth_name_increases_e_pts_earned25_phys_format,"the battle, src/ov01/data_eth_name_get.c","Increases E.Pts earned 25%
+Phys Def +4","E.Pts gagnés +25%
+Défense physique +4"
+eth_name_star_hat_text,"the battle, src/ov01/data_eth_name_get.c",Star Hat,Chapeau étoilé
+eth_name_prevents_lost_phys_def4_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Lost"" 
+Phys Def +4","Empêche ""Perdu""
+Défense physique +4"
+eth_name_magical_hat_text,"the battle, src/ov01/data_eth_name_get.c",Magical Hat,Chapeau magique
+eth_name_prevents_sleep_phys_def4_text,"the battle, src/ov01/data_eth_name_get.c","Prevents ""Sleep""
+Phys Def +4","Empêche ""Sommeil""
+Défense physique +4"
+eth_name_nightwalker_text,"the battle, src/ov01/data_eth_name_get.c",Nightwalker,Noctambule
+eth_name_hat_reserve_text,"the battle, src/ov01/data_eth_name_get.c",Hat Reserve,Réserve chapeau
+eth_name_matches_techtron_clothes_outfit_phys_def_text,"the battle, src/ov01/data_eth_name_get.c","Matches Techtron Clothes outfit
+Phys Def +8","Assorti à la tenue Techtron
+Défense physique +8"
+eth_name_techtron_helmet_text,"the battle, src/ov01/data_eth_name_get.c",Techtron Helmet,Casque Techtron
+eth_name_matches_ruby_suit_outfit_phys_def_text,"the battle, src/ov01/data_eth_name_get.c","Matches Ruby Suit outfit
+Phys Def +6","Assorti à la combinaison rubis
+Défense physique +6"
+eth_name_ruby_helmet_text,"the battle, src/ov01/data_eth_name_get.c",Ruby Helmet,Casque rubis
+eth_name_space_use_helmet_phys_def4_text,"the battle, src/ov01/data_eth_name_get.c","Space-use helmet
+Phys Def +4","Casque pour l'espace
+Défense physique +4"
+eth_name_space_helmet_text,"the battle, src/ov01/data_eth_name_get.c",Space Helmet,Casque spatial
+eth_name_matches_survival_wear_outfit_phys_def_text,"the battle, src/ov01/data_eth_name_get.c","Matches Survival Wear outfit
+Phys Def +2","Assorti à la tenue de survie
+Défense physique +2"
+eth_name_cowboy_hat_text,"the battle, src/ov01/data_eth_name_get.c",Cowboy Hat,Chapeau cow-boy
+eth_name_matches_metal_wear_outfit_phys_def_text,"the battle, src/ov01/data_eth_name_get.c","Matches Metal Wear outfit
+Phys Def +2","Assorti à la tenue de métal
+Défense physique +2"
+eth_name_metal_helmet_text,"the battle, src/ov01/data_eth_name_get.c",Metal Helmet,Casque de métal
+eth_name_increases_t_pts_earned25_phys_format,"the battle, src/ov01/data_eth_name_get.c","Increases T.Pts earned 25%
+Phys Def +1","T.Pts gagnés +25%
+Défense physique +1"
+eth_name_swimsuit_text,"the battle, src/ov01/data_eth_name_get.c",Swimsuit,Maillot de bain
+eth_name_special_clothing_reserve_text,"the battle, src/ov01/data_eth_name_get.c",Special Clothing Reserve,Réserve tenue spéciale
+eth_name_increases_ether_def_as_allies_are_text2,"the battle, src/ov01/data_eth_name_get.c","Increases Ether Def as allies are KO'd
+Phys Def +20","Déf. éther en hausse si alliés K.O.
+Défense physique +20"
+eth_name_spirit_text,"the battle, src/ov01/data_eth_name_get.c",Spirit,Esprit
+eth_name_increases_phys_def_as_allies_are_text2,"the battle, src/ov01/data_eth_name_get.c","Increases Phys Def as allies are KO'd
+Phys Def +20","Déf. physique en hausse si alliés K.O.
+Défense physique +20"
+eth_name_soul_text,"the battle, src/ov01/data_eth_name_get.c",Soul,Âme
+eth_name_reduces_slsh_prce_type_damage20_format2,"the battle, src/ov01/data_eth_name_get.c","Reduces Slsh/Prce-type damage 20%
+Phys Def +2","Dégâts Tranch./Perf. -20%
+Défense physique +2"
+eth_name_coat_sword_text,"the battle, src/ov01/data_eth_name_get.c",Coat・Sword,Manteau・Lame
+eth_name_reduces_b_type_damage20_phys_format,"the battle, src/ov01/data_eth_name_get.c","Reduces B-type damage 20%
+Phys Def +2","Dégâts de rayon -20%
+Défense physique +2"
+eth_name_coat_beam_text,"the battle, src/ov01/data_eth_name_get.c",Coat・Beam,Manteau・Rayon
+eth_name_reduces_i_type_damage20_phys_format,"the battle, src/ov01/data_eth_name_get.c","Reduces I-type damage 20%
+Phys Def +2","Dégâts de glace -20%
+Défense physique +2"
+eth_name_coat_ice_text,"the battle, src/ov01/data_eth_name_get.c",Coat・Ice,Manteau・Glace
+eth_name_reduces_l_type_damage20_phys_format,"the battle, src/ov01/data_eth_name_get.c","Reduces L-type damage 20%
+Phys Def +2","Dégâts de foudre -20%
+Défense physique +2"
+eth_name_coat_lightning_text,"the battle, src/ov01/data_eth_name_get.c",Coat・Lightning,Manteau・Foudre
+eth_name_reduces_f_type_damage20_phys_format,"the battle, src/ov01/data_eth_name_get.c","Reduces F-type damage 20%
+Phys Def +2","Dégâts de feu -20%
+Défense physique +2"
+eth_name_coat_fire_text,"the battle, src/ov01/data_eth_name_get.c",Coat・Fire,Manteau・Feu
+eth_name_increases_s_pts_earned25_phys_format,"the battle, src/ov01/data_eth_name_get.c","Increases S.Pts earned 25%
+Phys Def +2","S.Pts gagnés +25%
+Défense physique +2"
+eth_name_craft_apron_text,"the battle, src/ov01/data_eth_name_get.c",Craft Apron,Tablier d'artisan
+eth_name_prevents_all_status_effects_abnormalities_phys_text,"the battle, src/ov01/data_eth_name_get.c","Prevents all status effects/abnormalities
+Phys Def +36","Empêche toute altération et tout soutien
+Défense physique +36"
+eth_name_shield_armor_text,"the battle, src/ov01/data_eth_name_get.c",Shield Armor,Armure bouclier
+eth_name_cyborg_armor_unit_phys_def44_text,"the battle, src/ov01/data_eth_name_get.c","Cyborg Armor Unit
+Phys Def +44","Blindage de cyborg
+Défense physique +44"
+eth_name_cyborg_armor_unit_phys_def36_text,"the battle, src/ov01/data_eth_name_get.c","Cyborg Armor Unit
+Phys Def +36","Blindage de cyborg
+Défense physique +36"
+eth_name_cyborg_armor_unit_phys_def28_text,"the battle, src/ov01/data_eth_name_get.c","Cyborg Armor Unit
+Phys Def +28","Blindage de cyborg
+Défense physique +28"
+eth_name_cyborg_armor_unit_phys_def16_text,"the battle, src/ov01/data_eth_name_get.c","Cyborg Armor Unit
+Phys Def +16","Blindage de cyborg
+Défense physique +16"
+eth_name_cyborg_armor_unit_phys_def3_text,"the battle, src/ov01/data_eth_name_get.c","Cyborg Armor Unit
+Phys Def +3","Blindage de cyborg
+Défense physique +3"
+eth_name_clothing_made_for_adventure_enthusiasts_phys_text,"the battle, src/ov01/data_eth_name_get.c","Clothing made for adventure enthusiasts
+Phys Def +12","Tenue pour passionnés d'aventure
+Défense physique +12"
+eth_name_survival_wear_text,"the battle, src/ov01/data_eth_name_get.c",Survival Wear,Tenue de survie
+eth_name_regular_clothing_reserve_text,"the battle, src/ov01/data_eth_name_get.c",Regular Clothing Reserve,Réserve tenue
+eth_name_kosmos_armor_unit_phys_def_text,"the battle, src/ov01/data_eth_name_get.c","KOS-MOS Armor Unit
+Phys Def +48","Blindage de KOS-MOS
+Défense physique +48"
+eth_name_d_unit_v6_text,"the battle, src/ov01/data_eth_name_get.c",D Unit V6,Unité D V6
+eth_name_kosmos_armor_unit_phys_def_text2,"the battle, src/ov01/data_eth_name_get.c","KOS-MOS Armor Unit
+Phys Def +38","Blindage de KOS-MOS
+Défense physique +38"
+eth_name_d_unit_v5_text,"the battle, src/ov01/data_eth_name_get.c",D Unit V5,Unité D V5
+eth_name_kosmos_armor_unit_phys_def_text3,"the battle, src/ov01/data_eth_name_get.c","KOS-MOS Armor Unit
+Phys Def +30","Blindage de KOS-MOS
+Défense physique +30"
+eth_name_d_unit_v4_text,"the battle, src/ov01/data_eth_name_get.c",D Unit V4,Unité D V4
+eth_name_kosmos_armor_unit_phys_def_text4,"the battle, src/ov01/data_eth_name_get.c","KOS-MOS Armor Unit
+Phys Def +20","Blindage de KOS-MOS
+Défense physique +20"
+eth_name_d_unit_v3_text,"the battle, src/ov01/data_eth_name_get.c",D Unit V3,Unité D V3
+eth_name_kosmos_armor_unit_phys_def_text5,"the battle, src/ov01/data_eth_name_get.c","KOS-MOS Armor Unit
+Phys Def +14","Blindage de KOS-MOS
+Défense physique +14"
+eth_name_d_unit_v2_text,"the battle, src/ov01/data_eth_name_get.c",D Unit V2,Unité D V2
+eth_name_kosmos_armor_unit_phys_def_text6,"the battle, src/ov01/data_eth_name_get.c","KOS-MOS Armor Unit
+Phys Def +4","Blindage de KOS-MOS
+Défense physique +4"
+eth_name_d_unit_v1_text,"the battle, src/ov01/data_eth_name_get.c",D Unit V1,Unité D V1
+eth_name_the_latest_top_of_the_line_text,"the battle, src/ov01/data_eth_name_get.c","The latest top-of-the-line combat wear
+Phys Def +38","Tenue de combat dernier cri
+Défense physique +38"
+eth_name_techtron_clothes_text,"the battle, src/ov01/data_eth_name_get.c",Techtron Clothes,Tenue Techtron
+eth_name_reinforced_clothing_that_generates_a_defensive_text,"the battle, src/ov01/data_eth_name_get.c","Reinforced clothing that generates a defensive force-field
+Phys Def +30","Tenue renforcée créant un champ de force
+Défense physique +30"
+eth_name_ruby_suit_text,"the battle, src/ov01/data_eth_name_get.c",Ruby Suit,Combinaison rubis
+eth_name_has_edef4_skill_phys_def_text,"the battle, src/ov01/data_eth_name_get.c","Has ""EDEF+4"" skill
+Phys Def +30","Compétence ""DEFE+4""
+Défense physique +30"
+eth_name_neo_armor_text,"the battle, src/ov01/data_eth_name_get.c",Neo Armor β,Néo-armure β
+eth_name_has_pdef4_skill_phys_def_text,"the battle, src/ov01/data_eth_name_get.c","Has ""PDEF+4"" skill
+Phys Def +30","Compétence ""DEFP+4""
+Défense physique +30"
+eth_name_neo_armor_text2,"the battle, src/ov01/data_eth_name_get.c",Neo Armor α,Néo-armure α
+eth_name_reinforced_clothing_made_for_battles_in_text,"the battle, src/ov01/data_eth_name_get.c","Reinforced clothing made for battles in the arctic
+Phys Def +24","Tenue renforcée pour le combat polaire
+Défense physique +24"
+eth_name_battle_gear_text,"the battle, src/ov01/data_eth_name_get.c",Battle Gear,Tenue de combat
+eth_name_reinforced_clothing_that_auto_adjusts_to_text,"the battle, src/ov01/data_eth_name_get.c","Reinforced clothing that auto-adjusts to people's body shape
+Phys Def +18","Tenue renforcée qui s'ajuste au corps
+Défense physique +18"
+eth_name_stylish_armor_text,"the battle, src/ov01/data_eth_name_get.c",Stylish Armor,Armure élégante
+eth_name_clothing_woven_out_of_high_strength_text,"the battle, src/ov01/data_eth_name_get.c","Clothing woven out of high-strength fibers
+Phys Def +12","Tenue en fibres haute résistance
+Défense physique +12"
+eth_name_fiber_suit_text,"the battle, src/ov01/data_eth_name_get.c",Fiber Suit,Tenue en fibres
+eth_name_clothing_woven_with_special_alloy_threads_text,"the battle, src/ov01/data_eth_name_get.c","Clothing woven with special alloy threads
+Phys Def +8","Tenue tissée de fils d'alliage spécial
+Défense physique +8"
+eth_name_metal_wear_text,"the battle, src/ov01/data_eth_name_get.c",Metal Wear,Tenue de métal
+eth_name_uniform_for_female_vector_employees_phys_text,"the battle, src/ov01/data_eth_name_get.c","Uniform for female Vector employees
+Phys Def +3","Uniforme des employées de Vector
+Défense physique +3"
+eth_name_uniform_text,"the battle, src/ov01/data_eth_name_get.c",Uniform,Uniforme
+eth_name_all_air_pierce_federation_army_hand_text,"the battle, src/ov01/data_eth_name_get.c","All/Air/Pierce
+Federation Army hand missile pod","Tous/Air/Perforant
+Lance-missiles à main de la Fédération"
+eth_name_all_allies_ether_shield_defensive_shield_text,"the battle, src/ov01/data_eth_name_get.c","All Allies/Ether Shield
+Defensive shield manufactured by Vector","Tous les alliés/Bouclier éther
+Bouclier défensif fabriqué par Vector"
+eth_name_all_air_beam_ea300_lance_manufactured_format,"the battle, src/ov01/data_eth_name_get.c","All/Air/Beam EA300%
+Lance manufactured by Vector","Tous/Air/Rayon EA300%
+Lance fabriquée par Vector"
+eth_name_single_near_slash_wact_electro_text,"the battle, src/ov01/data_eth_name_get.c","Single/Near/Slash/W-ACT
+Electro shooter manufactured by Vector","Un seul/Proche/Tranchant/W-ACT
+Lanceur électrique fabriqué par Vector"
+eth_name_all_air_hit_federation_army_missile_text,"the battle, src/ov01/data_eth_name_get.c","All/Air/Hit
+Federation Army missile pod","Tous/Air/Impact
+Lance-missiles de la Fédération"
+eth_name_all_air_secm_pod_manufactured_text,"the battle, src/ov01/data_eth_name_get.c","All/Air/S
+ECM pod manufactured by Vector","Tous/Air/S
+Nacelle ECM fabriquée par Vector"
+eth_name_single_line_secm_pod_manufactured_text,"the battle, src/ov01/data_eth_name_get.c","Single/Line/S
+ECM pod manufactured by Vector","Un seul/Ligne/S
+Nacelle ECM fabriquée par Vector"
+eth_name_all_air_beam_ea250_federation_army_format,"the battle, src/ov01/data_eth_name_get.c","All/Air/Beam EA250%
+Federation Army aerials","Tous/Air/Rayon EA250%
+Drones aériens de la Fédération"
+eth_name_single_line_beam_ea600_federation_army_format,"the battle, src/ov01/data_eth_name_get.c","Single/Line/Beam EA600%
+Federation Army large beam cannon","Un seul/Ligne/Rayon EA600%
+Gros canon à rayon de la Fédération"
+eth_name_defense_shield_manufactured_by_vector_text,"the battle, src/ov01/data_eth_name_get.c","Defense
+Shield manufactured by Vector","Défense
+Bouclier fabriqué par Vector"
+eth_name_defense_federation_army_shield_text,"the battle, src/ov01/data_eth_name_get.c","Defense
+Federation Army shield","Défense
+Bouclier de la Fédération"
+eth_name_single_air_beam_ea130_defense_federation_format,"the battle, src/ov01/data_eth_name_get.c","Single/Air/Beam EA130%/Defense
+Federation Army shield beam rifle","Un seul/Air/Rayon EA130%/Défense
+Fusil à rayon et bouclier de la Fédération"
+eth_name_all_air_hit_federation_army_large_text,"the battle, src/ov01/data_eth_name_get.c","All/Air/Hit
+Federation Army large missile pod","Tous/Air/Impact
+Gros lance-missiles de la Fédération"
+eth_name_single_line_pierce_federation_army_long_text,"the battle, src/ov01/data_eth_name_get.c","Single/Line/Pierce
+Federation Army long cannon","Un seul/Ligne/Perforant
+Canon long de la Fédération"
+eth_name_all_air_beam_ea130_wide_beam_format,"the battle, src/ov01/data_eth_name_get.c","All/Air/Beam EA130%
+Wide beam pod manufactured by Vector","Tous/Air/Rayon EA130%
+Nacelle à rayon large fabriquée par Vector"
+eth_name_enemies_all_allies_air_s_chaff_text,"the battle, src/ov01/data_eth_name_get.c","Enemies & All Allies/Air/S
+Chaff box manufactured by Vector","Ennemis et alliés/Air/S
+Lance-leurres fabriqué par Vector"
+eth_name_single_line_beam_ea200_federation_army_format,"the battle, src/ov01/data_eth_name_get.c","Single/Line/Beam EA200%
+Federation Army beam launcher","Un seul/Ligne/Rayon EA200%
+Lance-rayon de la Fédération"
+eth_name_all_air_hit_federation_army_hand_text,"the battle, src/ov01/data_eth_name_get.c","All/Air/Hit
+Federation Army hand missile pod","Tous/Air/Impact
+Lance-missiles à main de la Fédération"
+eth_name_single_line_pierce_wact_federation_text,"the battle, src/ov01/data_eth_name_get.c","Single/Line/Pierce/W-ACT
+Federation Army gatling gun","Un seul/Ligne/Perforant/W-ACT
+Mitrailleuse Gatling de la Fédération"
+eth_name_single_line_fire_wact_federation_text,"the battle, src/ov01/data_eth_name_get.c","Single/Line/Fire/W-ACT
+Federation Army grenade launcher","Un seul/Ligne/Feu/W-ACT
+Lance-grenades de la Fédération"
+eth_name_single_line_fire_ea150_wact_format,"the battle, src/ov01/data_eth_name_get.c","Single/Line/Fire EA150%/W-ACT
+Federation Army flame launcher","Un seul/Ligne/Feu EA150%/W-ACT
+Lance-flammes de la Fédération"
+eth_name_single_near_pierce_federation_army_bunker_text,"the battle, src/ov01/data_eth_name_get.c","Single/Near/Pierce
+Federation Army bunker buster","Un seul/Proche/Perforant
+Perce-bunker de la Fédération"
+eth_name_single_near_slash_wact_lancer_text,"the battle, src/ov01/data_eth_name_get.c","Single/Near/Slash/W-ACT
+Lancer arm manufactured by Vector","Un seul/Proche/Tranchant/W-ACT
+Bras-lance fabriqué par Vector"
+eth_name_single_near_slash_beam_wact_text,"the battle, src/ov01/data_eth_name_get.c","Single/Near/Slash/Beam/W-ACT
+Federation Army beam sword","Un seul/Proche/Tranchant/Rayon/W-ACT
+Sabre à rayon de la Fédération"
+eth_name_single_line_beam_ea185_wact_format,"the battle, src/ov01/data_eth_name_get.c","Single/Line/Beam EA185%/W-ACT
+Beam arm manufactured by Vector","Un seul/Ligne/Rayon EA185%/W-ACT
+Bras à rayon fabriqué par Vector"
+eth_name_single_line_beam_ea300_long_beam_format,"the battle, src/ov01/data_eth_name_get.c","Single/Line/Beam EA300%
+Long beam rifle manufactured by Vector","Un seul/Ligne/Rayon EA300%
+Fusil à rayon long fabriqué par Vector"
+eth_name_single_line_beam_ea120_wact_format,"the battle, src/ov01/data_eth_name_get.c","Single/Line/Beam EA120%/W-ACT
+Beam rifle manufactured by Vector","Un seul/Ligne/Rayon EA120%/W-ACT
+Fusil à rayon fabriqué par Vector"
+eth_name_single_line_pierce_wact_federation_text2,"the battle, src/ov01/data_eth_name_get.c","Single/Line/Pierce/W-ACT
+Federation Army rifle","Un seul/Ligne/Perforant/W-ACT
+Fusil de la Fédération"
+eth_name_single_line_pierce_wact_submachine_text,"the battle, src/ov01/data_eth_name_get.c","Single/Line/Pierce/W-ACT
+Submachine gun manufactured by Vector","Un seul/Ligne/Perforant/W-ACT
+Mitraillette fabriquée par Vector"
+eth_name_single_line_pierce_wact_federation_text3,"the battle, src/ov01/data_eth_name_get.c","Single/Line/Pierce/W-ACT
+Federation Army submachine gun","Un seul/Ligne/Perforant/W-ACT
+Mitraillette de la Fédération"
+eth_name_single_near_hit_federation_army_heavy_text,"the battle, src/ov01/data_eth_name_get.c","Single/Near/Hit
+Federation Army heavy hammer","Un seul/Proche/Impact
+Marteau lourd de la Fédération"
+eth_name_single_near_slash_wact_federation_text,"the battle, src/ov01/data_eth_name_get.c","Single/Near/Slash/W-ACT
+Federation Army gyro saucer","Un seul/Proche/Tranchant/W-ACT
+Disque gyroscopique de la Fédération"
+eth_name_single_near_hit_wact_federation_text,"the battle, src/ov01/data_eth_name_get.c","Single/Near/Hit/W-ACT
+Federation Army hammer","Un seul/Proche/Impact/W-ACT
+Marteau de la Fédération"
+eth_name_single_line_pierce_wact_handgun_text,"the battle, src/ov01/data_eth_name_get.c","Single/Line/Pierce/W-ACT
+Handgun manufactured by Vector","Un seul/Ligne/Perforant/W-ACT
+Pistolet fabriqué par Vector"
+eth_name_single_near_pierce_wact_federation_text,"the battle, src/ov01/data_eth_name_get.c","Single/Near/Pierce/W-ACT
+Federation Army drill claw","Un seul/Proche/Perforant/W-ACT
+Griffe-foreuse de la Fédération"
+eth_name_single_near_slash_wact_vector_text,"the battle, src/ov01/data_eth_name_get.c","Single/Near/Slash/W-ACT
+Vector Sword","Un seul/Proche/Tranchant/W-ACT
+Épée de Vector"
+eth_name_single_near_slash_wact_federation_text2,"the battle, src/ov01/data_eth_name_get.c","Single/Near/Slash/W-ACT
+Federation Army sword","Un seul/Proche/Tranchant/W-ACT
+Épée de la Fédération"
+eth_name_single_near_slash_wact_federation_text3,"the battle, src/ov01/data_eth_name_get.c","Single/Near/Slash/W-ACT
+Federation Army axe","Un seul/Proche/Tranchant/W-ACT
+Hache de la Fédération"
+eth_name_single_near_hit_text,"the battle, src/ov01/data_eth_name_get.c",Single/Near/Hit,Un seul/Proche/Impact
+eth_name_hand_text,"the battle, src/ov01/data_eth_name_get.c",HAND,MAIN
+eth_name_shion_special_weapon_manufactured_by_vector_text,"the battle, src/ov01/data_eth_name_get.c",Shion: Special Weapon manufactured by Vector,Shion : arme spéciale fabriquée par Vector
+eth_name_jr_legendary_gun_hailed_as_the_text,"the battle, src/ov01/data_eth_name_get.c",Jr.: Legendary gun hailed as the ultimate firearm,"Jr. : pistolet légendaire, l'arme ultime"
+eth_name_jr_an_original_gun_made_by_text,"the battle, src/ov01/data_eth_name_get.c",Jr.: An original gun made by a private gunsmith,Jr. : pistolet unique d'un armurier privé
+eth_name_jr_second_generation_gun_by_saifar_text,"the battle, src/ov01/data_eth_name_get.c",Jr.: Second generation gun by Saifar Co.,Jr. : pistolet Saifar de 2e génération
+eth_name_jr_an_heirloom_quality_antique_gun_text,"the battle, src/ov01/data_eth_name_get.c",Jr.: An heirloom-quality antique gun,Jr. : pistolet ancien de grande valeur
+eth_name_jr_standard_rook_co_gun_text,"the battle, src/ov01/data_eth_name_get.c",Jr.: Standard Rook Co. gun,Jr. : pistolet Rook standard
+eth_name_all_line_hit_ziggy_s_missile_text,"the battle, src/ov01/data_eth_name_get.c","All/Line/Hit
+Ziggy's missile pod","Tous/Ligne/Impact
+Lance-missiles de Ziggy"
+eth_name_all_line_beam_ea135_ziggy_s_format,"the battle, src/ov01/data_eth_name_get.c","All/Line/Beam EA135%
+Ziggy's beam pod","Tous/Ligne/Rayon EA135%
+Nacelle à rayon de Ziggy"
+eth_name_momo_slow_against_bg_types_text,"the battle, src/ov01/data_eth_name_get.c","MOMO: ""Slow"" against B, G types
+Phys Atk +7","MOMO : ""Lenteur"" contre types B et G
+Attaque physique +7"
+eth_name_penguin_rod_text,"the battle, src/ov01/data_eth_name_get.c",Penguin Rod,Sceptre pingouin
+eth_name_momo_scepter_with_concentrated_energy_within_text,"the battle, src/ov01/data_eth_name_get.c","MOMO: Scepter with concentrated energy within
+Phys Atk +20","MOMO : sceptre à énergie concentrée
+Attaque physique +20"
+eth_name_dragon_rod_text,"the battle, src/ov01/data_eth_name_get.c",Dragon Rod,Sceptre dragon
+eth_name_momoa_hero_s_scepter_made_text,"the battle, src/ov01/data_eth_name_get.c","MOMO: A hero's scepter made to combat evil
+Phys Atk +12","MOMO : sceptre de héros contre le mal
+Attaque physique +12"
+eth_name_saint_rod_text,"the battle, src/ov01/data_eth_name_get.c",Saint Rod,Sceptre saint
+eth_name_momo_confusion_against_bg_types_text,"the battle, src/ov01/data_eth_name_get.c","MOMO: ""Confusion"" against B, G types
+Phys Atk +10","MOMO : ""Confusion"" contre types B et G
+Attaque physique +10"
+eth_name_w_hammer_rod_text,"the battle, src/ov01/data_eth_name_get.c",W Hammer Rod,Sceptre marteau W
+eth_name_momo_scepter_made_from_rare_materials_text,"the battle, src/ov01/data_eth_name_get.c","MOMO: Scepter made from rare materials
+Phys Atk +9","MOMO : sceptre en matériaux rares
+Attaque physique +9"
+eth_name_mithril_rod_text,"the battle, src/ov01/data_eth_name_get.c",Mithril Rod,Sceptre de mithril
+eth_name_momo_light_powerful_scepter_phys_atk_text,"the battle, src/ov01/data_eth_name_get.c","MOMO: Light, powerful scepter
+Phys Atk +7","MOMO : sceptre léger et puissant
+Attaque physique +7"
+eth_name_platinum_rod_text,"the battle, src/ov01/data_eth_name_get.c",Platinum Rod,Sceptre de platine
+eth_name_momo_hard_and_heavy_battle_scepter_text,"the battle, src/ov01/data_eth_name_get.c","MOMO: Hard and heavy battle scepter
+Phys Atk +5","MOMO : sceptre de combat dur et lourd
+Attaque physique +5"
+eth_name_metal_rod_text,"the battle, src/ov01/data_eth_name_get.c",Metal Rod,Sceptre de métal
+eth_name_momo_typical_self_defense_scepter_phys_text,"the battle, src/ov01/data_eth_name_get.c","MOMO: Typical self-defense scepter
+Phys Atk +3","MOMO : sceptre d'autodéfense classique
+Attaque physique +3"
+eth_name_battle_rod_text,"the battle, src/ov01/data_eth_name_get.c",Battle Rod,Sceptre de combat
+eth_name_all_line_none_ea300_scythe_that_format,"the battle, src/ov01/data_eth_name_get.c","All/Line/None EA300%
+Scythe that emits an Ether field","Tous/Ligne/Neutre EA300%
+Faux émettant un champ d'éther"
+eth_name_single_line_pierce_short_rail_cannon_text,"the battle, src/ov01/data_eth_name_get.c","Single/Line/Pierce
+Short Rail Cannon","Un seul/Ligne/Perforant
+Canon électromagnétique court"
+eth_name_single_line_beam_ea120_dragon_skull_format,"the battle, src/ov01/data_eth_name_get.c","Single/Line/Beam EA120%
+Dragon Skull","Un seul/Ligne/Rayon EA120%
+Crâne de dragon"
+eth_name_all_air_hit_arm_missile_pod_text,"the battle, src/ov01/data_eth_name_get.c","All/Air/Hit
+Arm missile pod","Tous/Air/Impact
+Lance-missiles de bras"
+eth_name_single_line_pierce_triple_gatling_gun_text,"the battle, src/ov01/data_eth_name_get.c","Single/Line/Pierce
+Triple gatling gun","Un seul/Ligne/Perforant
+Triple mitrailleuse Gatling"
+eth_name_chaos_worn_out_gloves_with_holes_text,"the battle, src/ov01/data_eth_name_get.c","chaos: Worn-out gloves (with holes)
+Phys Atk +16","chaos : gants usés (et troués)
+Attaque physique +16"
+eth_name_holey_gloves_text,"the battle, src/ov01/data_eth_name_get.c",Holey Gloves,Gants troués
+eth_name_chaos_gloves_for_do_it_yourselfers_text,"the battle, src/ov01/data_eth_name_get.c","chaos: Gloves for do-it-yourselfers
+Phys Atk +9","chaos : gants de bricolage
+Attaque physique +9"
+eth_name_work_gloves_text,"the battle, src/ov01/data_eth_name_get.c",Work Gloves,Gants de travail
+eth_name_chaos_typical_riding_gloves_for_winter_text,"the battle, src/ov01/data_eth_name_get.c","chaos: Typical riding gloves (for winter use)
+Phys Atk +7","chaos : gants de moto classiques (hiver)
+Attaque physique +7"
+eth_name_rider_gloves_text,"the battle, src/ov01/data_eth_name_get.c",Rider Gloves,Gants de moto
+eth_name_chaos_military_issue_gloves_made_of_text,"the battle, src/ov01/data_eth_name_get.c","chaos: Military-issue gloves made of special materials
+Phys Atk +5","chaos : gants militaires en matière spéciale
+Attaque physique +5"
+eth_name_navy_gloves_text,"the battle, src/ov01/data_eth_name_get.c",Navy Gloves,Gants de marine
+eth_name_chaos_gloves_used_when_working_in_text,"the battle, src/ov01/data_eth_name_get.c","chaos: Gloves used when working in space
+Phys Atk +3","chaos : gants de travail spatial
+Attaque physique +3"
+eth_name_space_gloves_text,"the battle, src/ov01/data_eth_name_get.c",Space Gloves,Gants spatiaux
+eth_name_reserve10_text,"the battle, src/ov01/data_eth_name_get.c",Reserve10,Réserve10
+eth_name_reserve9_text,"the battle, src/ov01/data_eth_name_get.c",Reserve9,Réserve9
+eth_name_reserve8_text,"the battle, src/ov01/data_eth_name_get.c",Reserve8,Réserve8
+eth_name_reserve7_text,"the battle, src/ov01/data_eth_name_get.c",Reserve7,Réserve7
+eth_name_reserve6_text,"the battle, src/ov01/data_eth_name_get.c",Reserve6,Réserve6
+eth_name_reserve5_text,"the battle, src/ov01/data_eth_name_get.c",Reserve5,Réserve5
+eth_name_reserve4_text,"the battle, src/ov01/data_eth_name_get.c",Reserve4,Réserve4
+eth_name_reserve3_text,"the battle, src/ov01/data_eth_name_get.c",Reserve3,Réserve3
+eth_name_reserve2_text,"the battle, src/ov01/data_eth_name_get.c",Reserve2,Réserve2
+eth_name_reserve1_text,"the battle, src/ov01/data_eth_name_get.c",Reserve1,Réserve1
+eth_name_lcag5_long_cannon_ammo_text,"the battle, src/ov01/data_eth_name_get.c",LC-AG5/Long cannon ammo,LC-AG5/Munitions de canon long
+eth_name_hggag5_gatling_gun_bullets_text,"the battle, src/ov01/data_eth_name_get.c",HGG-AG5/Gatling gun bullets,HGG-AG5/Balles de Gatling
+eth_name_hmpag5_hand_missile_pod_ammo_text,"the battle, src/ov01/data_eth_name_get.c",HMP-AG5/Hand missile pod ammo,HMP-AG5/Missiles de lanceur à main
+eth_name_ecm2_vxecm_pod_bullets_wear_text,"the battle, src/ov01/data_eth_name_get.c","ECM2-VX/ECM pod bullets
+""Wear"" against M types","ECM2-VX/Munitions ECM
+""Usure"" contre types M"
+eth_name_ecm2_vxecm_pod_bullets_slow_text,"the battle, src/ov01/data_eth_name_get.c","ECM2-VX/ECM pod bullets
+""Slow"" against M types","ECM2-VX/Munitions ECM
+""Lenteur"" contre types M"
+eth_name_ecm2_vxecm_pod_bullets_dexterity_text,"the battle, src/ov01/data_eth_name_get.c","ECM2-VX/ECM pod bullets
+""Dexterity Down"" against M types","ECM2-VX/Munitions ECM
+""Baisse dextérité"" contre types M"
+eth_name_ecm2_vxecm_pod_bullets_phys_text,"the battle, src/ov01/data_eth_name_get.c","ECM2-VX/ECM pod bullets
+""Phys Def Down"" against M types","ECM2-VX/Munitions ECM
+""Baisse déf. phys."" contre types M"
+eth_name_ecm2_vxecm_pod_bullets_phys_text2,"the battle, src/ov01/data_eth_name_get.c","ECM2-VX/ECM pod bullets
+""Phys Atk Down"" against M types","ECM2-VX/Munitions ECM
+""Baisse att. phys."" contre types M"
+eth_name_smg32_vx_submachine_gun_bullets_text,"the battle, src/ov01/data_eth_name_get.c",SMG32VX/Submachine gun bullets,SMG32VX/Balles de mitraillette
+eth_name_smp53_ag_missile_pod_ammo_text,"the battle, src/ov01/data_eth_name_get.c",SMP53AG/Missile pod ammo,SMP53AG/Missiles
+eth_name_glg76_ag_gatling_gun_bullets_text,"the battle, src/ov01/data_eth_name_get.c",GLG76AG/Gatling gun bullets,GLG76AG/Balles de Gatling
+eth_name_hg75_vx_handgun_bullets_text,"the battle, src/ov01/data_eth_name_get.c",HG75VX/Handgun bullets,HG75VX/Balles de pistolet
+eth_name_ecm1_vxecm_pod_bullets_wear_text,"the battle, src/ov01/data_eth_name_get.c","ECM1-VX/ECM pod bullets
+""Wear"" against M types","ECM1-VX/Munitions ECM
+""Usure"" contre types M"
+eth_name_ecm1_vxecm_pod_bullets_slow_text,"the battle, src/ov01/data_eth_name_get.c","ECM1-VX/ECM pod bullets
+""Slow"" against M types","ECM1-VX/Munitions ECM
+""Lenteur"" contre types M"
+eth_name_ecm1_vxecm_pod_bullets_dexterity_text,"the battle, src/ov01/data_eth_name_get.c","ECM1-VX/ECM pod bullets
+""Dexterity Down"" against M types","ECM1-VX/Munitions ECM
+""Baisse dextérité"" contre types M"
+eth_name_ecm1_vxecm_pod_bullets_armor_text,"the battle, src/ov01/data_eth_name_get.c","ECM1-VX/ECM pod bullets
+""Armor Failure"" against M types","ECM1-VX/Munitions ECM
+""Blindage réduit"" contre types M"
+eth_name_ecm1_vxecm_pod_bullets_power_text,"the battle, src/ov01/data_eth_name_get.c","ECM1-VX/ECM pod bullets
+""Power Loss"" against M types","ECM1-VX/Munitions ECM
+""Perte d'énergie"" contre types M"
+eth_name_cb85_vx_chaff_box_bullets_phys_def_text,"the battle, src/ov01/data_eth_name_get.c","CB85VX/Chaff box bullets
+""Phys Def Down"" against B, G types","CB85VX/Leurres
+""Baisse déf. phys."" contre types B et G"
+eth_name_cb85_vx_chaff_box_bullets_phys_atk_text,"the battle, src/ov01/data_eth_name_get.c","CB85VX/Chaff box bullets
+""Phys Atk Down"" against B, G types","CB85VX/Leurres
+""Baisse att. phys."" contre types B et G"
+eth_name_cb85_vx_chaff_box_bullets_ether_atk_text,"the battle, src/ov01/data_eth_name_get.c","CB85VX/Chaff box bullets
+""Ether Atk Down"" against B, G types","CB85VX/Leurres
+""Baisse att. éther"" contre types B et G"
+eth_name_cb85_vx_chaff_box_bullets_dexterity_down_text,"the battle, src/ov01/data_eth_name_get.c","CB85VX/Chaff box bullets
+""Dexterity Down"" against M types","CB85VX/Leurres
+""Baisse dextérité"" contre types M"
+eth_name_no_bullets_text,"the battle, src/ov01/data_eth_name_get.c",No bullets,Aucune munition
+eth_name_hmp33_hand_missile_pod_ammo_text,"the battle, src/ov01/data_eth_name_get.c",HMP33/Hand missile pod ammo,HMP33/Missiles de lanceur à main
+eth_name_grd20_ag_grenade_ammo_text,"the battle, src/ov01/data_eth_name_get.c",GRD20AG/Grenade ammo,GRD20AG/Grenades
+eth_name_smg99_ag_submachine_gun_bullets_text,"the battle, src/ov01/data_eth_name_get.c",SMG99AG/Submachine gun bullets,SMG99AG/Balles de mitraillette
+eth_name_lg10_ag_rifle_bullets_text,"the battle, src/ov01/data_eth_name_get.c",LG10AG/Rifle bullets,LG10AG/Balles de fusil
+eth_name_hg45_vx_handgun_bullets_text,"the battle, src/ov01/data_eth_name_get.c",HG45VX/Handgun bullets,HG45VX/Balles de pistolet
+eth_name_jr_bullets_for_cross_ether_atk_text,"the battle, src/ov01/data_eth_name_get.c","Jr.: Bullets for ""CROSS""
+""Ether Atk Down"" against B, G types","Jr. : balles pour ""CROSS""
+""Baisse att. éther"" contre types B et G"
+eth_name_jr_bullets_for_cross_phys_def_text,"the battle, src/ov01/data_eth_name_get.c","Jr.: Bullets for ""CROSS""
+""Phys Def Down"" against B, G types","Jr. : balles pour ""CROSS""
+""Baisse déf. phys."" contre types B et G"
+eth_name_jr_bullets_for_cross_phys_atk_text,"the battle, src/ov01/data_eth_name_get.c","Jr.: Bullets for ""CROSS""
+""Phys Atk Down"" against B, G types","Jr. : balles pour ""CROSS""
+""Baisse att. phys."" contre types B et G"
+eth_name_jr_bullets_for_cross_slow_against_text,"the battle, src/ov01/data_eth_name_get.c","Jr.: Bullets for ""CROSS""
+""Slow"" against B, G types","Jr. : balles pour ""CROSS""
+""Lenteur"" contre types B et G"
+eth_name_jr_bullets_for_blood9_phys_atk_text,"the battle, src/ov01/data_eth_name_get.c","Jr.: Bullets for ""BLOOD9""
+Phys Atk +16","Jr. : balles pour ""BLOOD9""
+Attaque physique +16"
+eth_name_jr_bullets_for_cross_phys_atk_text2,"the battle, src/ov01/data_eth_name_get.c","Jr.: Bullets for ""CROSS""
+Phys Atk +10","Jr. : balles pour ""CROSS""
+Attaque physique +10"
+eth_name_jr_bullets_for_saifar_phys_atk_text,"the battle, src/ov01/data_eth_name_get.c","Jr.: Bullets for ""SAIFAR""
+Phys Atk +8","Jr. : balles pour ""SAIFAR""
+Attaque physique +8"
+eth_name_jr_bullets_for_rook505_phys_atk_text,"the battle, src/ov01/data_eth_name_get.c","Jr.: Bullets for ""ROOK505""
+Phys Atk +6","Jr. : balles pour ""ROOK505""
+Attaque physique +6"
+eth_name_jr_valuable_bullets_for_makarov_gun_text,"the battle, src/ov01/data_eth_name_get.c","Jr.: Valuable bullets for MAKAROV gun
+Phys Atk +5","Jr. : balles précieuses pour MAKAROV
+Attaque physique +5"
+eth_name_makarov_bullets_text,"the battle, src/ov01/data_eth_name_get.c",MAKAROV Bullets,Balles MAKAROV
+eth_name_jr_bullets_for_rook505_phys_atk_text2,"the battle, src/ov01/data_eth_name_get.c","Jr.: Bullets for ""ROOK505""
+Phys Atk +4","Jr. : balles pour ""ROOK505""
+Attaque physique +4"
+eth_name_ziggy_missiles_for_msp89_sx_phys_atk_text,"the battle, src/ov01/data_eth_name_get.c","Ziggy: Missiles for ""MSP89SX""
+Phys Atk +12","Ziggy : missiles pour ""MSP89SX""
+Attaque physique +12"
+eth_name_ziggy_missiles_for_msp89_sx_phys_atk_text2,"the battle, src/ov01/data_eth_name_get.c","Ziggy: Missiles for ""MSP89SX""
+Phys Atk +4","Ziggy : missiles pour ""MSP89SX""
+Attaque physique +4"
+eth_name_kosmos_bullets_for_frshot_text,"the battle, src/ov01/data_eth_name_get.c","KOS-MOS: Bullets for ""F・RSHOT""
+Phys Atk +20","KOS-MOS : munitions pour ""F・RSHOT""
+Attaque physique +20"
+eth_name_kosmos_bullets_for_fmshot_text,"the battle, src/ov01/data_eth_name_get.c","KOS-MOS: Bullets for ""F・MSHOT""
+Phys Atk +4","KOS-MOS : munitions pour ""F・MSHOT""
+Attaque physique +4"
+eth_name_kosmos_bullets_for_fgshot_text,"the battle, src/ov01/data_eth_name_get.c","KOS-MOS: Bullets for ""F・GSHOT""
+Phys Atk +12","KOS-MOS : munitions pour ""F・GSHOT""
+Attaque physique +12"
+eth_name_shion_tech_attack_shock_blade_phys_text,"the battle, src/ov01/data_eth_name_get.c","Shion: Tech Attack ""Shock Blade""
+""Phys Def Down"" against B, G types","Shion : technique ""Lame de choc""
+""Baisse déf. phys."" contre types B et G"
+eth_name_shion_tech_attack_shock_blade_phys_text2,"the battle, src/ov01/data_eth_name_get.c","Shion: Tech Attack ""Shock Blade""
+""Phys Atk Down"" against B, G types","Shion : technique ""Lame de choc""
+""Baisse att. phys."" contre types B et G"
+eth_name_shion_tech_attack_shock_blade_armor_text,"the battle, src/ov01/data_eth_name_get.c","Shion: Tech Attack ""Shock Blade""
+""Armor Failure"" against M types","Shion : technique ""Lame de choc""
+""Blindage réduit"" contre types M"
+eth_name_shion_tech_attack_shock_blade_power_text,"the battle, src/ov01/data_eth_name_get.c","Shion: Tech Attack ""Shock Blade""
+""Power Loss"" against M types","Shion : technique ""Lame de choc""
+""Perte d'énergie"" contre types M"
+eth_name_shion_tech_attack_shock_blade_slow_text,"the battle, src/ov01/data_eth_name_get.c","Shion: Tech Attack ""Shock Blade""
+""Slow"" against M types","Shion : technique ""Lame de choc""
+""Lenteur"" contre types M"
+eth_name_rush_text,"the battle, src/ov01/data_eth_name_get.c",Rush,Ruade
+eth_name_rifle_shot_text,"the battle, src/ov01/data_eth_name_get.c",Rifle Shot,Tir de fusil
+eth_name_hip_shot_text,"the battle, src/ov01/data_eth_name_get.c",Hip Shot,Tir de hanche
+eth_name_crossfire_text,"the battle, src/ov01/data_eth_name_get.c",Crossfire,Feu nourri
+eth_name_coin_snap_text,"the battle, src/ov01/data_eth_name_get.c",Coin Snap,Jet de sou
+eth_name_trick_shot_text,"the battle, src/ov01/data_eth_name_get.c",Trick Shot,Tir fourbe
+eth_name_southpaw_text,"the battle, src/ov01/data_eth_name_get.c",Southpaw,Gaucher
+eth_name_cross_shot_text,"the battle, src/ov01/data_eth_name_get.c",Cross Shot,Tir en croix
+eth_name_cosmic_flip_text,"the battle, src/ov01/data_eth_name_get.c",Cosmic Flip,Salto cosmo
+eth_name_flower_storm_text,"the battle, src/ov01/data_eth_name_get.c",Flower Storm,Flots de fleurs
+eth_name_dream_whirl_text,"the battle, src/ov01/data_eth_name_get.c",Dream Whirl,Tourbillon
+eth_name_twin_stars_text,"the battle, src/ov01/data_eth_name_get.c",Twin Stars,Deux astres
+eth_name_melody_ray_text,"the battle, src/ov01/data_eth_name_get.c",Melody Ray,Rayon chantant
+eth_name_stardust_text,"the battle, src/ov01/data_eth_name_get.c",Stardust,Astropoudre
+eth_name_jack_blade_text,"the battle, src/ov01/data_eth_name_get.c",Jack Blade,Lame Jack
+eth_name_laser_swing_text,"the battle, src/ov01/data_eth_name_get.c",Laser Swing,Arc laser
+eth_name_ignition_text,"the battle, src/ov01/data_eth_name_get.c",Ignition,Allumage
+eth_name_jack_knife_text,"the battle, src/ov01/data_eth_name_get.c",Jack Knife,Couteau Jack
+eth_name_laser_blade_text,"the battle, src/ov01/data_eth_name_get.c",Laser Blade,Lame laser
+eth_name_high_kick_text,"the battle, src/ov01/data_eth_name_get.c",High Kick,Coup haut
+eth_name_spin_kick_text,"the battle, src/ov01/data_eth_name_get.c",Spin Kick,Coup tournant
+eth_name_cherry_bomb_text,"the battle, src/ov01/data_eth_name_get.c",Cherry Bomb,Gros calibre
+eth_name_stun_shock_text,"the battle, src/ov01/data_eth_name_get.c",Stun Shock,Choc sonnant
+eth_name_power_kick_text,"the battle, src/ov01/data_eth_name_get.c",Power Kick,Coup de pied puissant
+eth_name_firecracker_text,"the battle, src/ov01/data_eth_name_get.c",Firecracker,Artifice
+eth_name_knuckle_text,"the battle, src/ov01/data_eth_name_get.c",Knuckle,Poing
+eth_name_needle_text,"the battle, src/ov01/data_eth_name_get.c",NEEDLE,DARD
+eth_name_sword_text,"the battle, src/ov01/data_eth_name_get.c",SWORD,SABRE
+eth_name_punch_text,"the battle, src/ov01/data_eth_name_get.c",PUNCH,PUNCH
+eth_name_star_thrust_text,"the battle, src/ov01/data_eth_name_get.c",Star Thrust,Estoc astral
+eth_name_angel_shot_text,"the battle, src/ov01/data_eth_name_get.c",Angel Shot,Assaut angelique
+eth_name_electro_upper_text,"the battle, src/ov01/data_eth_name_get.c",Electro Upper,Uppercut volt
+eth_name_seraphim_rush_text,"the battle, src/ov01/data_eth_name_get.c",Seraphim Rush,Ruade divine
+eth_name_arrow_text,"the battle, src/ov01/data_eth_name_get.c",Arrow,Dard
+eth_name_tornado_slash_text,"the battle, src/ov01/data_eth_name_get.c",Tornado Slash,Tornade
+eth_name_one_enemy_line_spirit_a_gun_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Line/Spirit
+A gun that absorbs G-types","Un ennemi/Ligne/Esprit
+Arme qui absorbe les types G"
+eth_name_soul_rhapsody_text,"the battle, src/ov01/data_eth_name_get.c",Soul Rhapsody,Rhapsodie d'âme
+eth_name_all_enemies_air_pierce_snipe_from_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Air/Pierce
+Snipe from above surrounded by angel wings","Tous les ennemis/Air/Perforant
+Tir d'en haut, porté par des ailes d'ange"
+eth_name_angelic_requiem_text,"the battle, src/ov01/data_eth_name_get.c",Angelic Requiem,Requiem angélique
+eth_name_all_enemies_air_spirit_attack_with_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Air/Spirit
+Attack with a spirit gun from above","Tous les ennemis/Air/Esprit
+Tir d'arme spirituelle depuis les airs"
+eth_name_mystic_nocturne_text,"the battle, src/ov01/data_eth_name_get.c",Mystic Nocturne,Nocturne mystique
+eth_name_one_enemy_line_pierce_concentrated_heavy_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Line/Pierce
+Concentrated heavy fire","Un ennemi/Ligne/Perforant
+Feu nourri concentré"
+eth_name_last_symphony_text,"the battle, src/ov01/data_eth_name_get.c",Last Symphony,Dernière symphonie
+eth_name_all_enemies_line_pierce_coin_shot_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Line/Pierce
+Coin shot attack","Tous les ennemis/Ligne/Perforant
+Attaque aux pièces"
+eth_name_storm_waltz_text,"the battle, src/ov01/data_eth_name_get.c",Storm Waltz,Valse d'orage
+eth_name_one_enemy_line_spirit_attack_with_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Line/Spirit
+Attack with a spirit gun","Un ennemi/Ligne/Esprit
+Attaque à l'arme spirituelle"
+eth_name_moonlit_serenade_text,"the battle, src/ov01/data_eth_name_get.c",Moonlit Serenade,Sérénade lunaire
+eth_name_one_enemy_line_pierce_cross_shot_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Line/Pierce
+Cross shot","Un ennemi/Ligne/Perforant
+Tir croisé"
+eth_name_prelude_to_battle_text,"the battle, src/ov01/data_eth_name_get.c",Prelude to Battle,Prélude au combat
+eth_name_one_enemy_line_can_be_used_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Line   Can be used only when transformed
+Steal rare items","Un ennemi/Ligne   Une fois transformée seulement
+Vole des objets rares"
+eth_name_magic_caster_text,"the battle, src/ov01/data_eth_name_get.c",Magic Caster,Magicienne
+eth_name_one_enemy_line_beam_can_be_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Line/Beam   Can be used only when transformed
+MOMO Beam","Un ennemi/Ligne/Rayon   Une fois transformée seulement
+Rayon MOMO"
+eth_name_momos_kiss_text,"the battle, src/ov01/data_eth_name_get.c",MOMO's Kiss,Baiser de MOMO
+eth_name_one_enemy_near_hit_turn_g_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Hit
+Turn G-types into items if used to defeat them","Un ennemi/Proche/Impact
+Change en objets les types G vaincus ainsi"
+eth_name_dark_scepter_text,"the battle, src/ov01/data_eth_name_get.c",Dark Scepter,Sceptre noir
+eth_name_all_enemies_air_pierce_attack_with_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Air/Pierce
+Attack with arrow of light","Tous les ennemis/Air/Perforant
+Attaque d'une flèche de lumière"
+eth_name_angel_arrow_text,"the battle, src/ov01/data_eth_name_get.c",Angel Arrow,Flèche d'ange
+eth_name_all_enemies_air_hit_strike_with_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Air/Hit
+Strike with a large star","Tous les ennemis/Air/Impact
+Frappe d'une grande étoile"
+eth_name_star_cannon_text,"the battle, src/ov01/data_eth_name_get.c",Star Cannon,Canon stellaire
+eth_name_one_enemy_line_none_attack_from_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Line/None
+Attack from another dimension","Un ennemi/Ligne/Neutre
+Attaque venue d'une autre dimension"
+eth_name_meteor_storm_text,"the battle, src/ov01/data_eth_name_get.c",Meteor Storm,Tempête de météores
+eth_name_one_enemy_near_slash_slash_with_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Slash
+Slash with knife-like wind","Un ennemi/Proche/Tranchant
+Vent tranchant comme une lame"
+eth_name_floral_tempest_text,"the battle, src/ov01/data_eth_name_get.c",Floral Tempest,Tempête florale
+eth_name_one_enemy_near_hit_strike_with_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Hit
+Strike with a small star","Un ennemi/Proche/Impact
+Frappe d'une petite étoile"
+eth_name_star_strike_text,"the battle, src/ov01/data_eth_name_get.c",Star Strike,Frappe stellaire
+eth_name_one_enemy_near_slash_fire_fire_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Slash/Fire
+Fire slash attack from the air","Un ennemi/Proche/Tranchant/Feu
+Lame de feu venue des airs"
+eth_name_hell_fire_text,"the battle, src/ov01/data_eth_name_get.c",Hell Fire,Feu d'enfer
+eth_name_all_enemies_air_lightning_lightning_attack_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Air/Lightning
+Lightning attack from the sky","Tous les ennemis/Air/Foudre
+Foudre venue du ciel"
+eth_name_executioner_text,"the battle, src/ov01/data_eth_name_get.c",Executioner,Bourreau
+eth_name_one_enemy_near_pierce_a_crossed_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Pierce
+A crossed-blade slash attack","Un ennemi/Proche/Perforant
+Attaque de lames croisées"
+eth_name_cross_lancer_text,"the battle, src/ov01/data_eth_name_get.c",Cross Lancer,Lance croisée
+eth_name_one_enemy_near_slash_a_tornado_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Slash
+A tornado-like slash attack","Un ennemi/Proche/Tranchant
+Taillade en tornade"
+eth_name_all_enemies_air_fire_fire_attack_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Air/Fire
+Fire attack from the air","Tous les ennemis/Air/Feu
+Feu venu des airs"
+eth_name_meteor_shot_text,"the battle, src/ov01/data_eth_name_get.c",Meteor Shot,Tir météore
+eth_name_one_enemy_line_lightning_lightning_attack_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Line/Lightning
+Lightning attack from the ground","Un ennemi/Ligne/Foudre
+Foudre surgie du sol"
+eth_name_lightning_fist_text,"the battle, src/ov01/data_eth_name_get.c",Lightning Fist,Poing de foudre
+eth_name_one_enemy_near_hit_fire_hundred_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Hit/Fire
+Hundred kicks of fire","Un ennemi/Proche/Impact/Feu
+Cent coups de pied de feu"
+eth_name_cyber_kick_text,"the battle, src/ov01/data_eth_name_get.c",Cyber Kick,Cyber-coup
+eth_name_all_enemies_air_beam_rain_of_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Air/Beam
+Rain of beams","Tous les ennemis/Air/Rayon
+Pluie de rayons"
+eth_name_rain_blade_text,"the battle, src/ov01/data_eth_name_get.c",Rain Blade,Lame de pluie
+eth_name_one_enemy_near_slash_beam_slice_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Slash/Beam
+Slice with a beam blade","Un ennemi/Proche/Tranchant/Rayon
+Coupe d'une lame à rayon"
+eth_name_lunar_blade_text,"the battle, src/ov01/data_eth_name_get.c",Lunar Blade,Lame lunaire
+eth_name_one_enemy_near_hit_s_slow_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Hit/S
+""Slow"" against B and G-types","Un ennemi/Proche/Impact/S
+""Lenteur"" contre types B et G"
+eth_name_gravity_well_text,"the battle, src/ov01/data_eth_name_get.c",Gravity Well,Puits gravitation
+eth_name_one_enemy_near_s1_time_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/S/1 time effect
+Sets Ether damage 2x bombs against B and G-types","Un ennemi/Proche/S/Effet unique
+Bombes : dégâts éther x2 sur types B et G"
+eth_name_ether_amp_text,"the battle, src/ov01/data_eth_name_get.c",Ether Amp,Ampli éther
+eth_name_one_enemy_near_hit_fire_vicious_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Hit/Fire
+Vicious fire attack","Un ennemi/Proche/Impact/Feu
+Violente attaque de feu"
+eth_name_thermal_blast_text,"the battle, src/ov01/data_eth_name_get.c",Thermal Blast,Souffle thermique
+eth_name_one_enemy_near_pierce_s_different_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Pierce/S
+Different ST effects by equipping Cartridges","Un ennemi/Proche/Perforant/S
+Altération selon la cartouche équipée"
+eth_name_shock_blade_text,"the battle, src/ov01/data_eth_name_get.c",Shock Blade,Lame de choc
+eth_name_one_enemy_line_beam_concentrated_ether_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Line/Beam
+Concentrated Ether beam","Un ennemi/Ligne/Rayon
+Rayon d'éther concentré"
+eth_name_spell_ray_text,"the battle, src/ov01/data_eth_name_get.c",Spell Ray,Rayon éthéré
+eth_name_one_enemy_near_hit_lightning_lightning_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Hit/Lightning
+Lightning attack","Un ennemi/Proche/Impact/Foudre
+Attaque de foudre"
+eth_name_lightning_blast_text,"the battle, src/ov01/data_eth_name_get.c",Lightning Blast,Projection foudre
+eth_name_one_enemy_near_hit_attack_with_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Hit
+Attack with a dragon arm","Un ennemi/Proche/Impact
+Attaque avec un bras dragon"
+eth_name_one_enemy_near_hit_attack_with_text2,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Hit
+Attack with a hammer arm","Un ennemi/Proche/Impact
+Attaque avec un bras marteau"
+eth_name_one_enemy_line_s_multiple_status_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Line/S
+Multiple status effects on B, G, and M-types","Un ennemi/Ligne/S
+Altérations diverses sur types B, G et M"
+eth_name_all_enemies_line_beam_abdominal_spread_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Line/Beam
+Abdominal spread beam weapon","Tous les ennemis/Ligne/Rayon
+Rayons dispersés tirés de l'abdomen"
+eth_name_one_enemy_near_pierce_attack_with_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Pierce
+Attack with a drill arm","Un ennemi/Proche/Perforant
+Attaque avec un bras foreuse"
+eth_name_one_enemy_line_beam_attack_with_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Line/Beam
+Attack with a beam arm","Un ennemi/Ligne/Rayon
+Attaque avec un bras à rayon"
+eth_name_one_enemy_near_slash_attack_with_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Slash
+Attack with a sword arm","Un ennemi/Proche/Tranchant
+Attaque avec un bras épée"
+eth_name_one_enemy_near_pierce_spirit_only_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Pierce/Spirit
+Only available when ally is KO'd","Un ennemi/Proche/Perforant/Esprit
+Seulement si un allié est K.O."
+eth_name_divine_spear_text,"the battle, src/ov01/data_eth_name_get.c",Divine Spear,Lance divine
+eth_name_all_enemies_air_ice_hurl_down_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Air/Ice
+Hurl down ice boulders from the air","Tous les ennemis/Air/Glace
+Blocs de glace lancés du ciel"
+eth_name_arctic_blast_text,"the battle, src/ov01/data_eth_name_get.c",Arctic Blast,Souffle arctique
+eth_name_one_enemy_line_s_curse_against_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Line/S
+""Curse"" against G-types","Un ennemi/Ligne/S
+""Malédiction"" contre types G"
+eth_name_demon_banisher_text,"the battle, src/ov01/data_eth_name_get.c",Demon Banisher,Chasse-démon
+eth_name_one_enemy_near_spirit_s_pilot_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Spirit/S
+""Pilot KO"" against M-types","Un ennemi/Proche/Esprit/S
+""Pilote K.O."" contre types M"
+eth_name_chained_blast_text,"the battle, src/ov01/data_eth_name_get.c",Chained Blast,Explosions en chaîne
+eth_name_all_enemies_air_spirit_giant_chi_text,"the battle, src/ov01/data_eth_name_get.c","All enemies/Air/Spirit
+Giant chi impact attack","Tous les ennemis/Air/Esprit
+Énorme impact de chi"
+eth_name_angel_blow_text,"the battle, src/ov01/data_eth_name_get.c",Angel Blow,Coup d'ange
+eth_name_one_enemy_near_slash_lightning_slash_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Slash/Lightning
+Slash enemies by changing chi into lightning","Un ennemi/Proche/Tranchant/Foudre
+Taillade d'un chi changé en foudre"
+eth_name_heaven_s_wrath_text,"the battle, src/ov01/data_eth_name_get.c",Heaven's Wrath,Colère céleste
+eth_name_one_enemy_line_spirit_a_chi_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Line/Spirit
+A chi wave attack","Un ennemi/Ligne/Esprit
+Attaque par onde de chi"
+eth_name_lunar_seal_text,"the battle, src/ov01/data_eth_name_get.c",Lunar Seal,Sceau lunaire
+eth_name_one_enemy_near_hit_spirit_impact_text,"the battle, src/ov01/data_eth_name_get.c","One enemy/Near/Hit/Spirit
+Impact created by focusing chi into one's fist","Un ennemi/Proche/Impact/Esprit
+Impact du chi concentré dans le poing"
+eth_name_angel_wings_text,"the battle, src/ov01/data_eth_name_get.c",Angel Wings,Ailes d'ange
+eth_name_gargoyle_text,"the battle, src/ov01/data_eth_name_get.c",Gargoyle,Gargouille
+eth_name_domo_carrier_text,"the battle, src/ov01/data_eth_name_get.c",DOMO Carrier,Porteur DOMO
+eth_name_cyclops_text,"the battle, src/ov01/data_eth_name_get.c",Cyclops,Cyclope
+eth_name_mr300000_points_text,"the battle, src/ov01/data_eth_name_get.c",Mr. 300000 Points,M. 300000 points
+eth_name_mr100000_points_text,"the battle, src/ov01/data_eth_name_get.c",Mr. 100000 Points,M. 100000 points
+eth_name_mr10000_points_text,"the battle, src/ov01/data_eth_name_get.c",Mr. 10000 Points,M. 10000 points
+eth_name_mr1000_points_text,"the battle, src/ov01/data_eth_name_get.c",Mr. 1000 Points,M. 1000 points
+eth_name_mr100_points_text,"the battle, src/ov01/data_eth_name_get.c",Mr. 100 Points,M. 100 points
+eth_name_ace_pilot_text,"the battle, src/ov01/data_eth_name_get.c",Ace Pilot,As du pilotage
+eth_name_utic_soldier_x_text,"the battle, src/ov01/data_eth_name_get.c",U-TIC Soldier X,U-TIC Soldat X
+eth_name_utic_soldier_text,"the battle, src/ov01/data_eth_name_get.c",U-TIC Soldier,U-TIC Soldat
+eth_name_athra26_series_text,"the battle, src/ov01/data_eth_name_get.c",Athra 26 Series,Serie Athra 26
+eth_name_byproduct172_text,"the battle, src/ov01/data_eth_name_get.c",Byproduct 172,Sous-produit 172
+eth_name_byproduct145_text,"the battle, src/ov01/data_eth_name_get.c",Byproduct 145,Sous-produit 145
+eth_name_byproduct103_text,"the battle, src/ov01/data_eth_name_get.c",Byproduct 103,Sous-produit 103
+eth_name_work_droid_text,"the battle, src/ov01/data_eth_name_get.c",Work Droid,Droide ouvrier
+eth_name_shot_crab_text,"the battle, src/ov01/data_eth_name_get.c",Shot Crab,Crabe tireur
+eth_name_cyber_crab_text,"the battle, src/ov01/data_eth_name_get.c",Cyber Crab,Cyber-crabe
+eth_name_fed_soldier_text,"the battle, src/ov01/data_eth_name_get.c",Fed. Soldier,Soldat federal
+eth_name_attack_drone_text,"the battle, src/ov01/data_eth_name_get.c",Attack Drone,Drone d'attaque
+eth_name_basilisk_text,"the battle, src/ov01/data_eth_name_get.c",Basilisk,Basilic
+eth_name_bugbear_text,"the battle, src/ov01/data_eth_name_get.c",Bugbear,Gobelours
+eth_name_unicorn_text,"the battle, src/ov01/data_eth_name_get.c",Unicorn,Licorne
+eth_name_lizardman_text,"the battle, src/ov01/data_eth_name_get.c",Lizardman,Homme-lezard
+eth_name_hydra_text,"the battle, src/ov01/data_eth_name_get.c",Hydra,Hydre
+eth_name_demon_text,"the battle, src/ov01/data_eth_name_get.c",Demon,Démon
+eth_name_gel_fish_text,"the battle, src/ov01/data_eth_name_get.c",Gel Fish,Poisson-gel
+eth_name_cerberus_text,"the battle, src/ov01/data_eth_name_get.c",Cerberus,Cerbere
+eth_name_larva_face_text,"the battle, src/ov01/data_eth_name_get.c",Larva Face,Visage larvaire
+eth_name_larva_doll_text,"the battle, src/ov01/data_eth_name_get.c",Larva Doll,Poupee larvaire
+eth_name_fairy_text,"the battle, src/ov01/data_eth_name_get.c",Fairy,Fee
+eth_name_sky_fish_text,"the battle, src/ov01/data_eth_name_get.c",Sky Fish,Poisson volant
+eth_name_goblin_text,"the battle, src/ov01/data_eth_name_get.c",Goblin,Gobelin
+eth_name_attack_disabled_text,"the battle, src/ov01/data_eth_name_get.c",Attack Disabled,Attaque bloquee
+eth_name_hp_half_text,"the battle, src/ov01/data_eth_name_get.c",HP Half,Demi-HP
+eth_name_reverse_text,"the battle, src/ov01/data_eth_name_get.c",Reverse,Inversion
+eth_name_ether_bomb_text,"the battle, src/ov01/data_eth_name_get.c",Ether Bomb,Bombe d'ether
+eth_name_ap_half_text,"the battle, src/ov01/data_eth_name_get.c",AP Half,Demi-AP
+eth_name_phys_def_down_text,"the battle, src/ov01/data_eth_name_get.c",Phys Def Down,Baisse def. phys.
+eth_name_phys_atk_down_text,"the battle, src/ov01/data_eth_name_get.c",Phys Atk Down,Baisse att. phys.
+eth_name_evade_down_text,"the battle, src/ov01/data_eth_name_get.c",Evade Down,Baisse esquive
+eth_name_dexterity_down_text,"the battle, src/ov01/data_eth_name_get.c",Dexterity Down,Baisse dexterite
+eth_name_slow_text,"the battle, src/ov01/data_eth_name_get.c",Slow,Lenteur
+eth_name_stop_text,"the battle, src/ov01/data_eth_name_get.c",Stop,Arret
+eth_name_block_boost_text,"the battle, src/ov01/data_eth_name_get.c",Block Boost,Turbo bloque
+eth_name_ep_overconsumption_text,"the battle, src/ov01/data_eth_name_get.c",EP Overconsumption,Exces d'EP
+eth_name_ether_poison_text,"the battle, src/ov01/data_eth_name_get.c",Ether Poison,Poison d'ether
+eth_name_curse_text,"the battle, src/ov01/data_eth_name_get.c",Curse,Malediction
+eth_name_attack_poison_text,"the battle, src/ov01/data_eth_name_get.c",Attack Poison,Attaque poison
+eth_name_ether_atk_down_text,"the battle, src/ov01/data_eth_name_get.c",Ether Atk Down,Baisse att. ether
+eth_name_lost_text,"the battle, src/ov01/data_eth_name_get.c",Lost,Perdu
+eth_name_sleep_text,"the battle, src/ov01/data_eth_name_get.c",Sleep,Sommeil
+eth_name_safety_text,"the battle, src/ov01/data_eth_name_get.c",Safety,Securite
+eth_name_evade_up_text,"the battle, src/ov01/data_eth_name_get.c",Evade Up,Hausse esquive
+eth_name_dexterity_up_text,"the battle, src/ov01/data_eth_name_get.c",Dexterity Up,Hausse dexterite
+eth_name_speed50_text,"the battle, src/ov01/data_eth_name_get.c",Speed 50,Vitesse 50
+eth_name_speed25_text2,"the battle, src/ov01/data_eth_name_get.c",Speed 25,Vitesse 25
+eth_name_focus_phys_def_text,"the battle, src/ov01/data_eth_name_get.c",Focus Phys Def,Concentre la défense physique
+eth_name_focus_phys_atk_text,"the battle, src/ov01/data_eth_name_get.c",Focus Phys Atk,Concentre l'attaque physique
+eth_name_phys_def_up_text,"the battle, src/ov01/data_eth_name_get.c",Phys Def Up,Hausse def. phys.
+eth_name_phys_atk_up_text,"the battle, src/ov01/data_eth_name_get.c",Phys Atk Up,Hausse att. phys.
+eth_name_st_lock_text,"the battle, src/ov01/data_eth_name_get.c",ST Lock,Alter. bloquees
+eth_name_auto_revive_text,"the battle, src/ov01/data_eth_name_get.c",Auto Revive,Reveil auto
+eth_name_focus_ether_def_text,"the battle, src/ov01/data_eth_name_get.c",Focus Ether Def,Concentre la défense éther
+eth_name_focus_ether_atk_text,"the battle, src/ov01/data_eth_name_get.c",Focus Ether Atk,Concentre l'attaque éther
+eth_name_recovery_x2_text,"the battle, src/ov01/data_eth_name_get.c",Recovery x2,Recup. x2
+eth_name_momo_guard_text,"the battle, src/ov01/data_eth_name_get.c",MOMO Guard,Garde de MOMO
+eth_name_chivalry_text,"the battle, src/ov01/data_eth_name_get.c",Chivalry,Chevalerie
+eth_name_crtc_mark_text,"the battle, src/ov01/data_eth_name_get.c",CRTC Mark,Marque critique
+eth_name_wear_text,"the battle, src/ov01/data_eth_name_get.c",Wear,Usure
+eth_name_ether_crash_text,"the battle, src/ov01/data_eth_name_get.c",Ether Crash,Panne d'ether
+eth_name_armor_failure_text,"the battle, src/ov01/data_eth_name_get.c",Armor Failure,Blindage reduit
+eth_name_power_loss_text,"the battle, src/ov01/data_eth_name_get.c",Power Loss,Perte d'energie
+eth_name_engine_stop_text,"the battle, src/ov01/data_eth_name_get.c",Engine Stop,Arret moteur
+eth_name_pilot_confusion_text,"the battle, src/ov01/data_eth_name_get.c",Pilot Confusion,Pilote confus
+eth_name_pilot_sleep_text,"the battle, src/ov01/data_eth_name_get.c",Pilot Sleep,Pilote endormi
+eth_name_pilot_ko_text,"the battle, src/ov01/data_eth_name_get.c",Pilot KO,Pilote K.O.
+eth_name_ether_shield_text,"the battle, src/ov01/data_eth_name_get.c",Ether Shield,Bouclier éthéré
+battle_init_stole,"the battle, src/ov01/battle_init.c",Stole ,Volé : 
+battle_init_couldn_t_steal_anything,"the battle, src/ov01/battle_init.c",Couldn't steal anything!,Rien à voler !
+battle_init_unable_to_move_msg_unable_to_move_due_to,"the battle, src/ov01/battle_init.c","Unable to move due to ""Power Loss""",Immobile (perte de puissance)
+battle_init_changed_to_text,"the battle, src/ov01/battle_init.c",Changed to ,Remplacé par 
+battle_init_aquired_text,"the battle, src/ov01/battle_init.c",Aquired ,Obtenu : 
+menu_status_text,"the battle, src/ov01/menu.c",Status,Etat
+menu_ether_list_text,"the battle, src/ov01/menu.c",Ether List,Liste ether
+menu_items_list_text,"the battle, src/ov01/menu.c",Items List,Liste objets
+menu_air_text,"the battle, src/ov01/menu.c",Air ,Air
+menu_line_text,"the battle, src/ov01/menu.c",Line,Lign
+menu_near_text,"the battle, src/ov01/menu.c",Near,Prox
+menu_prce_text,"the battle, src/ov01/menu.c",Prce,Perf
+menu_slsh_text,"the battle, src/ov01/menu.c",Slsh,Tran
+menu_hit_text,"the battle, src/ov01/menu.c",Hit ,Imp. 
+menu_beam_text,"the battle, src/ov01/menu.c",Beam,Rayon
+menu_sprt_text,"the battle, src/ov01/menu.c",Sprt,Espr
+menu_ltng_text,"the battle, src/ov01/menu.c",Ltng,Foud
+menu_fire_text,"the battle, src/ov01/menu.c",Fire,Feu 
+menu_ice_text,"the battle, src/ov01/menu.c",Ice ,Glac 
+menu_end_text,"the battle, src/ov01/menu.c",End,Fin

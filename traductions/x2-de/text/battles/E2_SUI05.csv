@@ -1,0 +1,5 @@
+id,context,original,text
+E2_SUI05:0,bat.msgPut,$zoom15;$col7AF9FB;Charging power.$colc0c0c0;,$zoom15;$col7AF9FB;Energieaufladung.$colc0c0c0;
+E2_SUI05:1,bat.namePut,$zoom13;Octo Ray (Beam),$zoom13;Achtstrahl (Strahl)
+E2_SUI05:2,bat.namePut,$zoom13;ASM 0615 (Strike/Fire),$zoom13;ASM 0615 (Schlag/Feuer)
+E2_SUI05:3,bat.namePut,$zoom13;Sonic Boom (Strike/L Blind),$zoom13;Überschallknall (Schlag/L Blend)

@@ -1,0 +1,12 @@
+id,context,original,text
+ST0601:87,Shion,I'm tired. Maybe we should call it a day?,Je suis fatiguée. Devons-nous arrêter pour aujourd'hui ?
+ST0601:84,Shion,Good night.,Bonne nuit.
+ST0601:95,Shion,Staying up late is bad for my skin too!,Mais se coucher tard est mauvais pour ma peau !
+ST0601:88,ST0601.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"
+ST0601:61,ST0601.<init>,"'Ship Map
+","'Plan du Vaisseau
+"
+ST0601:82,ST0601.<init>,Current Location: Cabin 2',Position Actuelle : Cabine 2'
+ST0601:107,ST0601.KickEvent,"Yeah, I'm a little sleepy
+No, I have to show them around properly","Ouais, je suis fatiguée.
+Non, je dois leur faire visiter avant"

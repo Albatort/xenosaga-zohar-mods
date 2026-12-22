@@ -1,0 +1,17 @@
+id,context,original,text
+1830:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1830:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1830:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1830:124,Entrance Station,[Entrance Station]Board the transporter?<f>,[Station d'entrée]Monter dans la navette ?<f>
+1830:125,Shion,[Shion]We've come out on the platform.,[Shion]Nous sommes arrivés sur le quai.
+1830:126,Shion,"[Shion]First, we need to get on the\nsecond transporter.",[Shion]Nous devons d'abord prendre\nla navette n°2.
+1830:127,Ziggy,[Ziggy]Here's the platform.,[Ziggy]Voici le quai.
+1830:128,Ziggy,"[Ziggy]If Allen is correct, then we\nneed to board the second\ntransporter.","[Ziggy]Si Allen a raison, nous devons\nmonter dans la navette n°2."
+1830:129,MOMO,"[MOMO]This is the platform, right?","[MOMO]C'est bien le quai ici,\nn'est-ce pas ?"
+1830:130,MOMO,"[MOMO]According to Allen's information,\nwe need to board the second\ntransporter.","[MOMO]Selon les informations qu'Allen\nnous a données, nous devons\nmonter à bord de la navette n°2."
+1830:131,chaos,"[chaos]We finally made it out onto the\nplatform.<w15> Now, let's hurry.",[chaos]Nous sommes enfin arrivés sur\nle quai.<w15> Dépêchons-nous.
+1830:132,chaos,"[chaos]The second transporter, right?","[chaos]La navette n°2, c'est ça ?"
+1830:133,Jr.,[Jr.]So this must be the platform.,[Jr.]Ca doit être le quai.
+1830:134,Jr.,[Jr.]Where the hell is the\nsecond transporter?,[Jr.]Où se trouve cette foutue\nnavette n°2 ?
+1830:135,Jin,"[Jin]Ah. To think, this was directly\nconnected to the platform.",[Jin]Ah. Dire que le quai est juste là.
+1830:136,Jin,"[Jin]From here, we need to board\nthe second transporter.","[Jin]A partir d'ici, nous devons\nmonter dans la navette n°2."

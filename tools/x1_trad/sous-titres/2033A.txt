@@ -1,0 +1,32 @@
+# 2033A : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+476 593 C'est dingue ! Ce vaisseau\a été complètement détruit !
+611 687 On dirait une carcasse\de baleine échouée.
+745 869 Ce n'est pas beaucoup mieux par ici.\Il n'y a aucune trace de vie.
+869 928 Juste quelques restes d'A.G.W.S.
+942 974 J'imagine.
+975 1093 C'est comme plonger dans des\eaux infestées de requins\avec un steak sanguinolent.
+1819 1848 Bingo !
+1848 1929 Je viens de trouver les restes\des anneaux de sécurité d'un Zohar !
+1943 2010 Je suppose qu'il\devait être entreposé ici.
+2030 2116 Shelley...\Mets en place le séquençage des bases.
+2142 2169 Bien reçu.
+2169 2284 Je commence le séquençage. J'analyse\les traces d'entrée en hyperespace.
+2311 2393 S'ils sont hors de portée,\nous n'avons pas de chance.
+2415 2497 Espérons qu'ils traînent\toujours dans le coin.
+2525 2608 Je n'arrive pas à croire que vous espérez\que ces choses soient toujours par ici...
+2612 2668 N'êtes-vous pas effrayé Petit Maître ?
+2691 2799 Il y a plein de choses plus\effrayantes que les Gnosis dans ce monde.
+2840 2874 Alors ça donne quoi ?
+2874 2950 Sont-ils déjà\arrivés de l'autre côté ?
+2965 3032 Calmez-vous un peu,\Petit Maître.
+3044 3103 Je suis en plein milieu de l'analyse...
+3115 3140 Quoi ?
+3143 3170 Qu'est-ce qu'il y a ?
+3202 3242 Alerte d'urgence !
+3261 3323 On dirait que quelqu'un est\venu ici avant nous !
+3386 3447 Nous sommes totalement encerclés.
+3539 3686 Ils utilisent des téléportations courtes ?\Plutôt ingénieux de leur part !
+3728 3769 Petit Maître, est-ce qu'ils sont...
+3792 3898 Ouais, il n'y a pas de doute.\Ils sont de l'U-TIC.
+4163 4248 Mary, je reviens une fois\que j'en aurai fini avec eux !
+4248 4309 Ordonne à tout l'équipage de retourner\au Durandal !

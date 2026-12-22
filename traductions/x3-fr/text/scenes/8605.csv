@@ -1,0 +1,6 @@
+id,context,original,text
+8605:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8605:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8605:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8605:114,Ziggy,[Ziggy]Wait!<f>,[Ziggy]Attendez !<f>
+8605:116,Shion,[Shion]That's Kevin and Dad?<f>,[Shion]C'est Kevin et Papa ?<f>

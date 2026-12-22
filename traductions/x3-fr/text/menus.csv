@@ -1,0 +1,68 @@
+id,context,original,text
+autosave_slot_label,the main program,AUTOSAVE,SAUVEGARDE AUTO
+autosave_slot_empty,the main program,No autosave yet,Pas encore de sauvegarde auto
+autosave_slot_locked,the main program,Autosave: load only,Sauvegarde auto : chargement seul
+autosave_age_now,the main program,just now,à l'instant
+autosave_age_minutes,the main program,%d min ago,il y a %d min
+autosave_age_hours,the main program,%d h ago,il y a %d h
+autosave_age_days,the main program,%d days ago,il y a %d jours
+button_symbols_xbox_words,the main program,L1=LB|R1=RB|L2=LT|R2=RT|L3=LS|R3=RS|SELECT button=BACK button|SELECT menu=BACK menu|left analog stick=left stick|right analog stick=right stick|Left analog stick=Left stick|Right analog stick=Right stick|analog controller (DUALSHOCK*)=controller|analog controller's=controller's,L1=LB|R1=RB|L2=LT|R2=RT|L3=LS|R3=RS|touche SELECT=touche BACK|Touche SELECT=Touche BACK|SELECT button=BACK button|SELECT menu=BACK menu|stick analogique gauche=stick gauche|stick analogique droit=stick droit|Stick analogique gauche=Stick gauche|Stick analogique droit=Stick droit|left analog stick=left stick|right analog stick=right stick|Left analog stick=Left stick|Right analog stick=Right stick|manette analogique (DUALSHOCK*)=manette|analog controller (DUALSHOCK*)=controller|analog controller's=controller's
+save_anywhere_menu_label,the main program,Save,Sauvegarder
+save_anywhere_menu_help,the main program,Save the game where you stand.,Sauvegarder la partie ici même.
+save_pc_vibration,the main program,Set controller vibration.,Régler les vibrations de la manette.
+save_pc_folder,the main program,Save folder,Dossier de sauvegarde
+save_pc_title_save,the main program,Save,Sauvegarder
+save_pc_title_load,the main program,Load,Charger
+save_pc_prepare_question,the main program,Prepare the save folder?,Préparer le dossier de sauvegarde ?
+save_pc_no_access,the main program,Unable to access the save folder.,Accès au dossier de sauvegarde impossible.
+save_pc_no_space,the main program,"Insufficient space in the save folder.
+Xenosaga III requires
+%dKB of free space to save data.","Espace insuffisant dans le dossier de sauvegarde.
+Xenosaga III a besoin de
+%d Ko libres pour sauvegarder."
+save_pc_folder_not_ready,the main program,The save folder is not ready.,Le dossier de sauvegarde n'est pas prêt.
+save_pc_preparing,the main program,"Preparing the save folder.
+Please do not close the game.","Préparation du dossier de sauvegarde.
+Ne fermez pas le jeu."
+save_pc_prepare_failed,the main program,"The save folder could not be prepared.
+Check the save folder and try again.","Le dossier de sauvegarde n'a pas pu être préparé.
+Vérifiez-le et réessayez."
+save_pc_checking,the main program,"Checking save data.
+Please do not close the game.","Vérification des sauvegardes.
+Ne fermez pas le jeu."
+save_pc_creating,the main program,Creating Xenosaga III save data.,Création des données de sauvegarde de Xenosaga III.
+save_pc_loading_selected,the main program,Loading selected data.,Chargement des données choisies.
+save_pc_saving,the main program,"Saving.
+Please do not close the game.","Sauvegarde en cours.
+Ne fermez pas le jeu."
+save_pc_loading,the main program,"Loading data.
+Please do not close the game.","Chargement en cours.
+Ne fermez pas le jeu."
+save_pc_save_failed,the main program,"Save failed.
+Check the save folder and try again.","Échec de la sauvegarde.
+Vérifiez le dossier de sauvegarde et réessayez."
+save_pc_load_failed,the main program,"Load failed.
+Check the save folder and try again.","Échec du chargement.
+Vérifiez le dossier de sauvegarde et réessayez."
+save_pc_checking_short,the main program,Checking save data.,Vérification des sauvegardes.
+data_pc_disc_missing,the main program,Disc data is not available.,Les données du disque sont absentes.
+data_pc_disc_title,the main program,DISC DATA,DONNÉES DU DISQUE
+disc_pc_checking,the main program,Checking disc data...,Vérification des données du disque...
+disc_pc_wait_1,the main program,"Disc 1 data is not converted yet.
+Convert Disc 1 in the launcher to continue.","Les données du disque 1 ne sont pas encore converties.
+Convertissez le disque 1 dans le lanceur pour continuer."
+disc_pc_wait_2,the main program,"Disc 2 data is not converted yet.
+Convert Disc 2 in the launcher to continue.","Les données du disque 2 ne sont pas encore converties.
+Convertissez le disque 2 dans le lanceur pour continuer."
+logo_pc_check_folder,the main program,\31\3Please check that the save folder can be written to\nand that the disk has free space.\n\n\button1 button: Cancel,\31\3Vérifiez que le dossier de sauvegarde est accessible en écriture\net que le disque a de l'espace libre.\n\n\button1 touche : Annuler
+logo_pc_folder_unusable,the main program,\31\3The save folder cannot be used.,\31\3Le dossier de sauvegarde est inutilisable.
+logo_pc_no_controller,the main program,\31\3No controller detected.\n\nPlease connect a controller or use the keyboard.,\31\3Aucune manette détectée.\n\nBranchez une manette ou utilisez le clavier.
+logo_pc_no_space,the main program,\31\3Insufficient space\nin the save folder.,\31\3Espace insuffisant\ndans le dossier de sauvegarde.
+options_tab_key,the main program,Tab,Tab
+options_help_key,the main program,More help,Plus d'aide
+movie_dolby_on_text,"the main program, src/main/movieList.c",ON,OUI
+movie_dolby_off_text,"the main program, src/main/movieList.c",OFF,NON
+pickup_create_gold,"the main program, src/main/pickupCreate.c",GOLD,OR
+profile_effect_label,"the main program, src/main/gameLoop.c",Effect,Effet
+camera_mode_special,"the main program, src/ov02/debug_camera.c",SPECIAL,SPÉCIAL
+g_panel_no_label,"the main program, src/main/dbEntryViewer.c",No.,N°

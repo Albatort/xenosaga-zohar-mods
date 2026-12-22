@@ -1,0 +1,17 @@
+id,context,original,text
+9020:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9020:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9020:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9020:113,Jr.,"[Jr.]Hey, old man?! What's wrong?!<f>","[Jr.]Hé, mon vieux ? Qu'est-ce qui ne\nva pas ?<f>"
+9020:115,MOMO,"[MOMO]Ziggy, are you okay?<f>","[MOMO]Ziggy, tu vas bien ?<f>"
+9020:117,Ziggy,[Ziggy]I may know where the Zohar is.<f>,[Ziggy]Je sais peut-être où se trouve\nle Zohar.<f>
+9020:119,Jr.,[Jr.]Really?! Where?<f>,[Jr.]Vraiment ? Où ?<f>
+9020:121,Ziggy,"[Ziggy]My memory isn't complete, but there\nwas once a facility where the Zohar\nwas studied.<f>","[Ziggy]Ma mémoire est incomplète, mais\nil y avait autrefois un bâtiment\noù était étudié le Zohar.<f>"
+9020:123,Ziggy,[Ziggy]We should head there.<f>,[Ziggy]Nous devrions y aller.<f>
+9020:125,Jr.,[Jr.]Why did you keep something like\nthat a secret this whole time?<f>,[Jr.]Pourquoi nous as-tu caché cette\ninformation pendant tout ce\ntemps ?<f>
+9020:127,Ziggy,[Ziggy]I wasn't keeping it a secret. My\nmemory is fragmented and not\nlinked properly.<f>,[Ziggy]Je n'ai rien caché. Ma mémoire\nest fragmentée et mal connectée.<f>
+9020:129,Ziggy,[Ziggy]It seems I tried to seal it\nsubconsciously.<f>,[Ziggy]J'ai dû essayer de l'oublier\ninconsciemment.<f>
+9020:131,Jr.,[Jr.]What? How come?<f>,[Jr.]Quoi ? Comment ça se fait ?<f>
+9020:133,Ziggy,[Ziggy]Even cyborgs get nightmares.\nI tried everything I could to\nerase it.<f>,[Ziggy]Même les cyborgs font des\ncauchemars. J'ai tout tenté\npour les effacer.<f>
+9020:135,Canaan,[Canaan]A nightmare...<f>,[Canaan]Un cauchemar...<f>
+9020:137,Ziggy,[Ziggy]That place is the stage of my\nnightmare. It is an abominable\nplace.<f>,[Ziggy]Cet endroit est le théâtre de\nmes cauchemars. C'est un endroit\nabominable.<f>

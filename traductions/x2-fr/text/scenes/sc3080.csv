@@ -1,0 +1,10 @@
+id,context,original,text
+sc3080:4,【Restricted Area - Facility Guide】,"[【Restricted Area - Facility Guide】]<Loading Area>\nElevator Hall, Dock (current position), Warehouse, Conveyor Belt Room, Storage Area\n<Research Block>\nWater Tank, Wind Tunnel Lab, AA Rank Private Dock\n★The passageway to the Research Block is in the Storage Area.","[Zone interdite 【 - Plan de l'usine】]<Chargement zone>\nCouloir de l'ascenseur, Dock (position actuelle), Entrepôt, Salle de convoyage, Zone de stockage\n<Centre de recherche>\nRéservoir d'eau, Soufflerie laboratoire, Dock privé de classe AA\n★ Le passage vers le Centre de recherche se trouve dans la Zone de stockage."
+sc3080:5,talk.msgDtl,Use the elevator?,Utiliser l'ascenseur ?
+sc3080:6,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc3080:7,talk.msgDtl,Push the button?,Appuyer sur le bouton ?
+sc3080:8,talk.msgDtl,Activate the elevator?,Activer l'ascenseur ?
+sc3080:9,Allen,"[Allen]I wonder what that button does. Chief, we probably shouldn't touch it.","[Allen]Je me demande ce qu'actionne ce bouton. Chef, je crois qu'on ne devrait pas y toucher."
+sc3080:10,talk.menuAddItem,"Oh, be quiet! (Push it!)\nYou may be right. (Don't push it.)",Oh ! Tais-toi ! (Appuyer!)\nTu as peut-être raison. (Ne pas appuyer.)
+sc3080:13,Allen,"[Allen]Oh, ah! No!!","[Allen]Oh, ah ! Non !!"
+sc3080:14,Allen,[Allen]Ahhh! I told you not to!,[Allen]Ahhh ! Je l'avais bien dit !

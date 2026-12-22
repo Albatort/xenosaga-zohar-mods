@@ -1,0 +1,14 @@
+id,context,original,text
+E2_EXB04:0,bat.namePut,$zoom13;Seed Bomb (Aura),$zoom13;Keimbombe (Aura)
+E2_EXB04:1,bat.namePut,$zoom13;Quick,$zoom13;Schnell
+E2_EXB04:2,bat.namePut,$zoom13;Down Force (L Heavy),$zoom13;Läuternde Detonation (Aura)
+E2_EXB04:3,bat.namePut,$zoom13;Down Ether (L Ether PD),$zoom13;Luftreiten (Schlag/L Betäubung)
+E2_EXB04:4,bat.namePut,$zoom13;Down P Def (L Weak),$zoom15;$colc0c0c0;Deion beginnt herumzuschnüffeln!
+E2_EXB04:5,bat.namePut,$zoom13;Down E Def (L Ether DD),$zoom15;$colc0c0c0;Geht auf den Geruch zu!
+E2_EXB04:6,bat.namePut,$zoom13;Medica,$zoom13;Schweifschlag (Hieb)
+E2_EXB04:7,bat.msgPut,$zoom15;$colc0c0c0;Broke the Sanchin stance!,$zoom15;$colc0c0c0;Sanchin-Haltung durchbrochen!
+E2_EXB04:8,bat.namePut,$zoom13;Low Right Roundhouse Kick (Strike),$zoom13;Niedriger rechter Rundtritt (Schlag)
+E2_EXB04:9,bat.namePut,$zoom13;Revised Rakshasa 27F (Strike),$zoom13;Veränderte Rakshasa 27F (Schlag)
+E2_EXB04:10,bat.namePut,$zoom13;Sanchin Stance,$zoom13;Sanchin-Haltung
+E2_EXB04:11,bat.msgPut,$zoom15;$colc0c0c0;Sanchin stance! Taking a counterattack stance.,$zoom15;$colc0c0c0;Sanchin-Haltung! Nehme Gegenangriffhaltung ein.
+E2_EXB04:12,bat.namePut,$zoom13;Battle Focus,$zoom13;Kampfkonzentration

@@ -1,0 +1,16 @@
+id,context,original,text
+8397:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8397:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8397:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8397:113,Shion,[Shion]It can't be. That's impossible.\nJin...<f>,[Shion]Non. C'est impossible.\nJin...<f>
+8397:115,Jin,"[Jin]What's wrong, Shion?<f>","[Jin]Qu'est-ce qui ne va pas, Shion ?<f>"
+8397:117,Jin,[Jin]H-huh! It can't be!<f>,[Jin]E... euh ! Pas possible !<f>
+8397:119,Jr.,[Jr.]But it is.<f>,[Jr.]Et pourtant.<f>
+8397:121,Jr.,[Jr.]There's no mistaking it. That's\nLabyrinthos.<f>,[Jr.]Aucun doute là dessus.\nC'est Labyrinthos.<f>
+8397:123,Ziggy,[Ziggy]Labyrinthos? From Miltia?<f>,[Ziggy]Labyrinthos ? De Miltia ?<f>
+8397:125,Ziggy,[Ziggy]Wasn't it destroyed during the\nConflict?<f>,[Ziggy]N'a-t-elle pas été détruite\npendant le Conflit ?<f>
+8397:127,Jr.,"[Jr.]Yeah, I can't believe it either.<f>","[Jr.]Oui, je n'en reviens pas\nnon plus.<f>"
+8397:129,Jr.,"[Jr.]But there's no doubt about it. If that\nexists, that means we're on Miltia, at\nleast fifteen years ago.<f>","[Jr.]Mais il n'y a pas de doute possible.\nSi elle existe, cela signifie que\nnous sommes sur Miltia, au moins\n15 ans dans le passé.<f>"
+8397:131,MOMO,[MOMO]Do you mean we're in the past?<f>,[MOMO]Tu veux dire que nous avons fait\nun bond dans le temps ?<f>
+8397:133,Jr.,[Jr.]I dunno about that. We were in the\npast when we dove into KOS-MOS's\nsubconscious.<f>,[Jr.]Je n'en sais rien. Mais nous\nsommes déjà allés dans le passé\nlorsque nous avions plongé dans\nle subconscient de KOS-MOS.<f>
+8397:135,Ziggy,"[Ziggy]Yes, that might be possible as\nwell.<f>","[Ziggy]Oui, c'est une possibilité.<f>"

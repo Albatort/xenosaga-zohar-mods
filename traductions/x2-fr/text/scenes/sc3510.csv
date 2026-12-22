@@ -1,0 +1,7 @@
+id,context,original,text
+sc3510:0,talk.msgDtl,Use the elevator?,Utiliser l'ascenseur ?
+sc3510:1,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc3510:2,talk.msgDtl,There is a button with instructions.,Il y a un bouton avec des instructions.
+sc3510:3,talk.menuAddItem,Read the instructions.\nReset the blocks.\nDon't do anything.,Lire les instructions.\nRéactiver les blocs.\nNe rien faire.
+sc3510:4,talk.smsg,The elevator rests on an industrial weight-resistant coil. Place cargo on the platform to lower it by degrees. It can be raised again by removing the load.,L'ascenseur est placé sur une bobine industrielle résistante à la masse. Placez des charges sur la plate-forme pour l'abaisser. Elle peut s'élever de nouveau en retirant le chargement. 
+sc3510:5,talk.smsg,This is the elevator's current status.,C'est l'état actuel de l'ascenseur.

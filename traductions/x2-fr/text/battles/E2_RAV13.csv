@@ -1,0 +1,21 @@
+id,context,original,text
+E2_RAV13:1,bat.msgPut,$zoom15;$colc0c0c0;Settle this once and for all!\n$col7AF9FB;Defeat him with Jin!$colc0c0c0;,$zoom15;$colc0c0c0;Règle ça une fois pour toutes !\n$col7AF9FB;Vaincs-le avec Jin !$colc0c0c0;
+E2_RAV13:4,bat.msgPut,$zoom15;$colc0c0c0;Margulis weaves a $col7AF9FB;pure shadow$colc0c0c0;.$colc0c0c0;,$zoom15;$colc0c0c0;Margulis tisse une $col7AF9FB;ombre pure$colc0c0c0;.$colc0c0c0;
+E2_RAV13:6,bat.msgPut,$zoom15;$col7AF9FB;Margulis erases the shadow!$colc0c0c0;,$zoom15;$col7AF9FB;Margulis efface l'ombre !$colc0c0c0;
+E2_RAV13:10,bat.msgPut,$zoom15;$col7AF9FB;Formed first Acala Seal!\n$colc0c0c0;It feels like the surrounding spirit is tied down.$colc0c0c0;,$zoom15;$col7AF9FB;Premier Sceau d'Acala formé !\n$colc0c0c0;On dirait que l'esprit est immobilisé.$colc0c0c0;
+E2_RAV13:11,bat.msgPut,$zoom15;$col7AF9FB;3 more left until forced H Stop.$colc0c0c0;,$zoom15;$col7AF9FB;Encore 3 avant de provoquer un Arrêt H.$colc0c0c0;
+E2_RAV13:14,bat.msgPut,$zoom15;$col7AF9FB;Formed second Acala Seal!\n$colc0c0c0;Acala's protection renders the spirit powerless.$colc0c0c0;,$zoom15;$col7AF9FB;Second Sceau d'Acala formé !\n$colc0c0c0;La protection d'Acala prive l'esprit de sa puissance.$colc0c0c0;
+E2_RAV13:15,bat.msgPut,$zoom15;$col7AF9FB;2 more left until forced H Stop.$colc0c0c0;,$zoom15;$col7AF9FB;Encore 2 avant de provoquer un Arrêt H.$colc0c0c0;
+E2_RAV13:18,bat.msgPut,$zoom15;$col7AF9FB;Formed third Acala Seal!\n$colc0c0c0;Heavenly powers shroud the spirit.$colc0c0c0;,$zoom15;$col7AF9FB;Troisième Sceau d'Acala formé !!\n$colc0c0c0;L'esprit est enveloppé d'une puissance céleste.$colc0c0c0;
+E2_RAV13:19,bat.msgPut,$zoom15;$col7AF9FB;1 more left until forced H Stop.\nThe situation is dangerous!$colc0c0c0;,$zoom15;$col7AF9FB;Plus qu'un avant de provoquer un Arrêt H.\nLa situation est dangereuse !$colc0c0c0;
+E2_RAV13:20,bat.namePut,$zoom13;Shakti (Slash/Pierce),$zoom13;Shakti (Tranchant/Perforant)
+E2_RAV13:21,bat.namePut,$zoom13;Shiva (Slash/Pierce/Fire),$zoom13;Shiva (Tranchant/Perforant/Feu)
+E2_RAV13:22,bat.namePut,$zoom13;Syama (Thunder),$zoom13;Syama (Foudre)
+E2_RAV13:23,bat.namePut,$zoom13;Rakta (Fire),$zoom13;Rakta (Feu)
+E2_RAV13:24,bat.namePut,$zoom13;Summon Chaaya,$zoom13;Invocation de Chaaya
+E2_RAV13:25,bat.namePut,$zoom13;Kalagnirudra (Strike),$zoom13;Kalagnirudra (Impact)
+E2_RAV13:26,bat.namePut,$zoom13;Suppress Chaaya,$zoom13;Renvoi de Chaaya
+E2_RAV13:28,bat.msgPut,$zoom15;$col7AF9FB;Formed the last Acala Seal!\nThe Acala Code is complete and\nthe battle is forced to H Stop!$colc0c0c0;,$zoom15;$col7AF9FB;Dernier Sceau d'Acala formé !\nLe Code d'Acala est complet et un Arrêt H affecte la \nbataille !$colc0c0c0;
+E2_RAV13:29,bat.msgPut,$zoom15;$colc0c0c0;Margulis' shadow disappears.$colc0c0c0;,$zoom15;$colc0c0c0;L'ombre de Margulis disparaît.$colc0c0c0;
+E2_RAV13:30,bat.namePut,$zoom13;Medica,$zoom13;Médic
+E2_RAV13:31,bat.msgPut,$zoom15;$col7AF9FB;Margulis' HP devoured.$colc0c0c0;,$zoom15;$col7AF9FB;PV de Margulis dévorés.$colc0c0c0;

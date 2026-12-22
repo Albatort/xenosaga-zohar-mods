@@ -1,0 +1,10 @@
+id,context,original,text
+8957:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8957:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8957:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8957:113,Mary,"[Mary]Master Gaignun?! Shelley,\nMaster Gaignun's--<f>","[Mary]Maître Gaignun ?\nShelley, Maître Gaignun...<f>"
+8957:115,Shelley,[Shelley]I heard him. It was Master Gaignun's\nvoice.<f>,[Shelley]Je l'ai entendue. C'était la voix\nde Maître Gaignun.<f>
+8957:117,Mary,"[Mary]He said, thanks for everything\nyou've done. Take care of Little\nMaster.<f>","[Mary]Il a dit, merci pour tout. Prenez\nsoin du Petit Maître.<f>"
+8957:119,Shelley,[Shelley]I can't believe he still worried about\nLittle Master.<f>,[Shelley]Je n'arrive pas à croire qu'il\ns'inquiète encore pour le Petit\nMaître.<f>
+8957:121,Mary,"[Mary]Yeah, he just had to try and\nsound cool, even to the very\nend.<f>","[Mary]Ouais, il voulait paraître cool,\njusqu'à la fin.<f>"
+8957:123,Shelley,"[Shelley]Yes, but that's just like him.<f>","[Shelley]Oui, c'est tout à fait lui.<f>"

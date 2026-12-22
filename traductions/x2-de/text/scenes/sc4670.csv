@@ -1,0 +1,6 @@
+id,context,original,text
+sc4670:1,talk.smsg,11Å¸ÇàÂºー·\n表示中,test
+sc4670:2,talk.smsg,{jis}12の人です,test
+sc4670:3,talk.smsg,"Knock the stacks of blocks over to form a bridge.\nWARNING: Once a stack of blocks has been knocked over, the blocks cannot be moved again.","Wirf die aufgestapelten Blöcke um, um eine Brücke zu bilden.\nWARNUNG: Sobald ein Stapel umgeworfen wurde, können die Blöcke nicht mehr bewegt werden."
+sc4670:4,talk.smsg,Reset the blocks?,Die Blöcke zurücksetzen?
+sc4670:5,talk.menuAddItem,Yes\nNo,Ja\nNein

@@ -1,0 +1,53 @@
+id,context,original,text
+Tutorial:0,entry 0,Skill Tutorial,[Fähigkeitentutorial]
+Tutorial:3,entry 3,You can customize the abilities of your characters\nby learning skills.,Du kannst die Fertigkeiten deines Charakters\ndurch die Verwendung von Fähigkeiten anpassen.
+Tutorial:5,entry 5,"Skills are organized into four levels, which are\nthen divided into classes.","Fähigkeiten sind in Klassen unterteilt, welche\nwiederum in 4 Klassenstufen organisiert sind."
+Tutorial:7,entry 7,"Class Levels 1-3 have eight classes, and Class Level 4\nhas four. Each class contains four skills.","Die Klassenstufen 1- 3 bestehen aus acht\nKlassen, die Stufe 4 hat vier Klassen. Jede\nKlasse enthält vier Fähigkeiten."
+Tutorial:9,entry 9,"By using the Class Points and Skill Points earned\nfrom battles, characters are able to learn new\nabilities and grow more powerful.",Mit Hilfe im Kampf erworbener [Klassenpunkte]\nund [Fähigkeitspunkte] können Charaktere\nneue Fertigkeiten erlernen und noch mächtiger\nwerden.
+Tutorial:12,entry 12,This tutorial will cover the following:$colFAB2AA;\nDisplay Info\nLearning Skills\nSkill Types  $colc0c0c0;,In diesem Tutorial wird Folgendes behandelt:$colFAB2AA;\nInformationen anzeigen\nFähigkeiten erlernen\nFähigkeitsarten  $colc0c0c0;
+Tutorial:15,entry 15,$colFAB2AA;Display Info$colc0c0c0;,$colFAB2AA;Informationen anzeigen
+Tutorial:18,entry 18,Skill Navigator: displays skills learned by\nthe character.,Fähigkeitsnavigator: Zeigt die vom Charakter\nerlernten Fähigkeiten an.
+Tutorial:20,entry 20,"The rings represent Class Levels 1-4, where Level 1\nis the outermost ring and Level 4 is the innermost\nring.",Die Ringe stehen von außen nach innen für die\nKlassenstufen 1 - 4.
+Tutorial:22,entry 22,Planets appear and change color as you unlock\nclasses and learn skills.,"Jedes Mal, wenn eine Klasse freigeschaltet wurde, \nwird auf der jeweiligen Stufen-Umlaufbahn ein\nPlanet hinzugefügt."
+Tutorial:26,entry 26,Point Window: displays points and other information.,Punktefenster: Zeigt Punkte und weitere\nInformationen an.
+Tutorial:29,entry 29,[Class Lv] Class Level: displays highest level\navailable.,Klassenstufe: Zeigt die höchste verfügbare Stufe an.
+Tutorial:32,entry 32,[Learned S] Learned Skills: number of skills learned.,Erlernte Fähigkeiten [Erlern. Fäh.]\nAnzahl der erlernten Fähigkeiten an.
+Tutorial:35,entry 35,[C.Pt] Class Points: current Class Points in possession.\nUse these to unlock classes.,"Klassenpunkte [K-Pkt.]:\nAktuelle Klassenpunkte,mit denen neue\nKlassen freigeschaltet werden können."
+Tutorial:38,entry 38,[S.Pt] Skill Points: current Skill Points in possession.\nUse these to learn skills.,"Fähigkeitspunkte [F-Pkt.]:\nAktuelle Fähigkeitspunkte, mit denen neue\nFähigkeiten freigeschaltet werden können."
+Tutorial:43,entry 43,Skill Window: view and learn skills here.,Fähigkeitsfenster: Hier werden Fähigkeiten\nausgewählt und erworben.
+Tutorial:45,entry 45,"Use the up and down directional buttons to\nhighlight a level, class, or skill.",Mit den Richtungstasten Oben und Unten kann eine\nKategorie ausgewählt werden.
+Tutorial:56,entry 56,Use the left and right directional buttons to switch\npages.,Mit den Richtungstasten Links und Rechts kann durch\ndie Seiten geblättert werden.
+Tutorial:63,entry 63,Press &03 to select.,Zum Auswählen &03 drücken.
+Tutorial:65,entry 65,You can view the classes/skills at any time. Study the\ndifferent classes and plan out which skills to learn.\n$col7AF9FB;Grayed-out classes or skills cannot be unlocked or\nlearned until you have enough points.$colc0c0c0;,"Du kannst dir jederzeit Klassen/Fähigk. ansehen.\nStudiere sie und plane, was du lernen möchtest.\n$col7AF9FB;Grau gefärbte Fähigk. kannst du zwar ansehen,\naber erst wählen, wenn du genug Punkte hast.$colc0c0c0;"
+Tutorial:70,entry 70,$colFAB2AA;Learning Skills$colc0c0c0;,$colFAB2AA;Fähigkeiten erlernen$colc0c0c0;
+Tutorial:71,entry 71,We will use Class Level 1>Class A>Medica$colc0c0c0; as an\nexample.,Wir nehmen die Klassenstufe 1>Klasse A>\nMedica$colc0c0c0; als Beispiel.
+Tutorial:77,entry 77,The Class Level in the Skill Window works in\nconjunction with the four rings of the\nSkill Navigator.,Die Klassenstufen im Fähigkeitsfenster stehen in \ndirekter Verbindung zu den vier Ringen des \nFähigkeitsnavigators.
+Tutorial:80,entry 80,Class Level 1 Ring,Klassenstufe-1-Ring
+Tutorial:83,entry 83,Class Level 2 Ring,Klassenstufe-2-Ring
+Tutorial:86,entry 86,Class Level 3 Ring,Klassenstufe-3-Ring
+Tutorial:89,entry 89,Class Level 4 Ring,Klassenstufe-4-Ring
+Tutorial:92,entry 92,"Medica is a Class Level 1 skill. After highlighting the\nappropriate level, press the right directional button\nto switch from the Level page to the Class page.","Da Medica eine Fähigkeit mit Klassenstufe 1 ist, \nkannst du die Richtungstaste Rechts drücken, um die \ndazugehörige Klasse zu öffnen."
+Tutorial:104,entry 104,There are eight different classes: $col7AF9FB;A B C D E F G H$colc0c0c0;.,Es gibt acht verschiedene Klassen: $col7AF9FB;A B C D E F G H$colc0c0c0;.
+Tutorial:106,entry 106,"Medica is in Class A, but you must first unlock\nClass A before you can learn the skill.","Medica gehört zur Klasse A, aber du musst erst die \nKlasse A freischalten, bevor du die Fähigkeit erlernen \nkannst."
+Tutorial:108,entry 108,We will unlock Class A by using Class Points.,"Wir schalten Klasse A frei, indem wir Klassenpunkte \neinsetzen."
+Tutorial:119,entry 119,Class A is now open. You can view the skills by\npressing the right directional button.,Jetzt ist Klasse A geöffnet. Du kannst dir die \nFähigkeiten durch Drücken der Richtungstaste \nRechts ansehen.
+Tutorial:125,entry 125,We will learn Medica by using Skill Points.,"Wir erwerben Medica, indem wir Fähigkeitspunkte\neinsetzen."
+Tutorial:137,entry 137,"As you can see, a planet has been added to the\nSkill Navigator...","Wie du sehen kannst, wurde ein Planet zum Fähigkeits-\nNavigator hinzugefügt ... "
+Tutorial:141,entry 141,and [Learned S] in the Point Window has been\nchanged to 1. This shows that Medica has\nbeen learned.,"Und Erlernte Fähigkeiten [Erlern. Fäh.] im\nFähigkeitsfenster wurde auf 1 gesetzt. Das\nzeigt an, dass du Medica erlernt hast."
+Tutorial:150,entry 150,We will now learn all the skills under Class A.,Jetzt werden wir alle Fähigkeiten der Klasse A \nerlernen.
+Tutorial:174,entry 174,"By learning all the skills under one class, you will\nearn additional Class Points. This is known as a\nClass Bonus.","Wenn du alle Fähigkeiten einer Klasse erlernst, erhältst\ndu zusätzliche Klassenpunkte. Dies nennt man auch\nKlassenbonus [Klass.Bonus]."
+Tutorial:176,entry 176,"Be sure to utilize this effectively, as you cannot\nearn very many Class Points from battles.","Du solltest dies effizient einsetzen, da in den\nKämpfen nicht allzu viele Klassenpunkte verteilt\nwerden."
+Tutorial:178,entry 178,$col7AF9FB;There are items that increase your Skill Points and\nClass Points. $colc0c0c0;Be sure to search dungeons carefully\nfor these rare treasures.,$col7AF9FB;Manche Objekte steigern deine Fähigkeits- und\nKlassenpunkte.\n$colc0c0c0;Du solltest jede Zone gründlich nach diesen\nseltenen Schätzen absuchen.
+Tutorial:182,entry 182,"Also, your Class Level will increase automatically\nwhen you learn all the skills under one class.","Deine Klassenstufe steigt automatisch, wenn du alle\nFähigkeiten einer Klasse erlernt hast."
+Tutorial:196,entry 196,This allows you to learn the higher-level skills.,So kannst du Fähigkeiten höherer Stufen erlernen.
+Tutorial:205,entry 205,$colFAB2AA;Skill Types$colc0c0c0;,$colFAB2AA;Fähigkeitstypen$colc0c0c0;
+Tutorial:208,entry 208,There are three types of skills:\nEquipped Skills\nEther Skills\nMastered Skills,Es gibt drei Fähigkeitstypen:\nAusgerüstete Fähigkeiten\nÄtherfähigkeiten\nBeherrschte Fähigkeiten
+Tutorial:220,entry 220,Equipped Skills     &10\nThese skills must be equipped in the Status\nmenu to have effect.,"Ausgerüstete Fähigkeiten &10\nDiese Fähigkeiten müssen im Statusfenster \nausgerüstet sein, um einen Effekt zu erzielen."
+Tutorial:232,entry 232,Ether Skills     &11\nThese Ethers must be selected during battle\nor from the Ether menu to have effect.,"Ätherfähigkeiten &11\nDiese Äther müssen während des Kampfes aus dem \nÄthermenü ausgewählt werden, um einen Effekt zu \nhaben."
+Tutorial:238,entry 238,Mastered Skills     &12\nThese skills are in effect as soon as they\nare learned.,"Beherrschte Fähigkeiten &12\nDiese Fähigkeiten haben einen Effekt, sobald sie \nerlernt wurden."
+Tutorial:240,entry 240,Please keep these different types in mind\nwhen learning a skill.,"Bitte behalte die verschiedenen Typen im \nHinterkopf, wenn du eine Fähigkeit erlernst."
+Tutorial:242,entry 242,This is the end of the Skill Tutorial.,Dies ist das Ende des Fähigkeitentutorials.
+Tutorial:245,entry 245,Exit tutorial,Tutorial verlassen
+Tutorial:246,entry 246,Start over from the beginning,Von vorne beginnen
+Tutorial:249,entry 249,"Some skills are hidden, so be sure to explore\neverywhere.","Einige Fähigkeiten sind versteckt, du solltest dich \ndaher überall gut umsehen."
+Tutorial:252,entry 252,Starting the tutorial over from the beginning.,Das Tutorial von vorn beginnen.

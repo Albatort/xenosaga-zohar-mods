@@ -1,0 +1,37 @@
+id,context,original,text
+8055:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8055:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8055:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8055:113,Pellegri,"[Pellegri]Margulis, I've put Richard and\nHermann in charge of dealing\nwith<f>","[Pellegri]Margulis, j'ai chargé Richard et\nHermann d'intercepter<f>"
+8055:115,Pellegri,[Pellegri]the Federation fleet moving\ntowards Rennes-le-Château.<f>,[Pellegri]la flotte de la Fédération qui\napproche de Rennes-le-Château.<f>
+8055:117,Margulis,[Margulis]They seem to be highly compatible\nwith the Vessels of Anima.<f>,[Margulis]Ils ont l'air d'être fortement\ncompatibles avec les Réceptacles\nd'Anima.<f>
+8055:119,Pellegri,[Pellegri]Yes. The Federation will be\nunable to offer any real\nresistance against E.S. craft.<f>,[Pellegri]Oui. La Fédération ne fera pas\nlong feu contre les E.S..<f>
+8055:121,Pellegri,[Pellegri]This should keep them quiet for\na while.<f>,[Pellegri]Ca devrait les calmer un moment.<f>
+8055:123,Margulis,[Margulis]Hmm.<f>,[Margulis]Hum.<f>
+8055:125,Pellegri,[Pellegri]What's wrong? You're not\nyourself.<f>,[Pellegri]Qu'est-ce qui ne va pas ? Vous\nn'êtes pas comme d'habitude.<f>
+8055:127,Pellegri,[Pellegri]Are you feeling sentimental\nafter returning to our homeland?<f>,[Pellegri]Ca vous fait quelque chose de\nrevenir sur notre terre natale ?<f>
+8055:129,Margulis,"[Margulis]Pellegri, what do you see before\nyou?<f>","[Margulis]Pellegri, qu'est-ce qui s'étend\ndevant nous ?<f>"
+8055:131,Margulis,"[Margulis]Michtam, the mummified world that\nspreads before our eyes.<f>",[Margulis]Michtam n'est plus qu'un monde\nmomifié.<f>
+8055:133,Margulis,[Margulis]This is what is left of the birthplace\nof Ormus.<f>,[Margulis]C'est tout ce qu'il reste du\nberceau d'Ormus.<f>
+8055:135,Pellegri,"[Pellegri]A world destroyed eighteen years\nago,<f>",[Pellegri]Un monde qui a été détruit\nil y a 18 ans<f>
+8055:137,Pellegri,[Pellegri]by Federation barbarians who\nfoolishly unleashed the Zohar.<f>,[Pellegri]par ces barbares de la Fédération\nqui ont libéré le Zohar.<f>
+8055:139,Margulis,"[Margulis]Yes. It is our homeland, wiped from\nthe records,<f>",[Margulis]Oui. C'est notre terre qui a été\neffacée de l'histoire<f>
+8055:141,Margulis,[Margulis]in order to cover up the Federation's\nmistakes.<f>,[Margulis]pour couvrir les erreurs de\nla Fédération.<f>
+8055:143,Pellegri,[Pellegri]But why are we here now?<f>,[Pellegri]Mais que faisons-nous ici ?<f>
+8055:145,Pellegri,[Pellegri]What lies on this world ruled by\ndeath and Gnosis?<f>,[Pellegri]Que reste-il dans ce monde\ngouverné par la mort et\nles Gnosis ?<f>
+8055:147,Pellegri,[Pellegri]Isn't our goal to return to Lost\nJerusalem?<f>,[Pellegri]Notre but n'est-il pas de\nretourner sur la Jerusalem\nPerdue ?<f>
+8055:149,Margulis,[Margulis]Everything is the will of Lord\nHeinlein. It is not for us to know.<f>,[Margulis]C'est la volonté du Seigneur\nHeinlein. Ce n'est pas à nous\nde décider.<f>
+8055:151,Margulis,[Margulis]He has stated that this world\nwill rise again.<f>,[Margulis]Il a affirmé que ce monde\nallait renaître.<f>
+8055:153,Margulis,[Margulis]Then it must mean that it will.<f>,[Margulis]Alors il va surement en être ainsi.<f>
+8055:155,Margulis,"[Margulis]Already, Rennes-le-Château has\nreturned.<f>",[Margulis]Rennes-le-Château est bien\nréapparu.<f>
+8055:157,Pellegri,[Pellegri]The holy land of Rennes-le-Château.<f>,[Pellegri]La terre sainte de\nRennes-le-Château.<f>
+8055:159,Pellegri,"[Pellegri]Our cradle, which once existed on\nLost Jerusalem,<f>","[Pellegri]Le berceau de l'humanité, qui\nfaisait autrefois partie de\nla Jerusalem Perdue,<f>"
+8055:161,Pellegri,[Pellegri]where our blessed Saint sleeps.<f>,[Pellegri]où reposent notre Sainte.<f>
+8055:163,Margulis,"[Margulis]If the reappearance of the tomb\nheralds the revival of our\nhomeland,<f>","[Margulis]Si la réapparition du tombeau\nannonce la renaissance de notre\nterre natale,<f>"
+8055:165,Margulis,[Margulis]then we must protect our holy\nland at all costs.<f>,[Margulis]alors nous devons protéger notre\nterre sainte à tout prix.<f>
+8055:167,Ormus Soldier,"[Ormus Soldier]Reporting, sir!<f>","[Soldat d'Ormus]Au rapport, monsieur !<f>"
+8055:169,Ormus Soldier,[Ormus Soldier]A Kukai Foundation vessel is\napproaching the region in question.<f>,[Soldat d'Ormus]Un vaisseau de la Fondation Kukai\nse rapproche de la zone en\nquestion.<f>
+8055:171,Ormus Soldier,[Ormus Soldier]It appears to be a Lohengrin-class\nfreighter.<f>,[Soldat d'Ormus]C'est un cargo de classe\nLohengrin.<f>
+8055:173,Margulis,"[Margulis]Hm, Helmer's dogs.<f>","[Margulis]Hum, les pions d'Helmer.<f>"
+8055:175,Margulis,[Margulis]Perhaps I'll meet him again.<f>,[Margulis]Je vais peut-être le revoir.<f>
+8055:177,Margulis,[Margulis]Prepare the Prodigium for launch!\nWe're going to Rennes-le-\nChâteau!<f>,[Margulis]Préparez le Prodigium au\ndécollage ! Nous partons pour\nRennes-le-Château !<f>

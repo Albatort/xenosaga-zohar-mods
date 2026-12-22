@@ -1,0 +1,92 @@
+id,context,original,text
+ST1803$Mapunits:24,ST1803$Mapunits.Evt,Dock,Quai
+ST1803:160,ST1803.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1803:116,ST1803.<init>,Cancelled destination input.,Annulation de la destination.
+ST1803:183,ST1803.<init>,This ship is exclusively for direct flights to the Kukai Foundation.,Cette navette est réservée exclusivement aux vols directs vers la Fondation Kukai.
+ST1803:190,ST1803.<init>,Would you like to go to the Foundation?,Voulez-vous aller à la Fondation ?
+ST1803:186,ST1803.<init>,Understood. We wish you a pleasant stay...,Compris. Nous vous souhaitons un agréable séjour...
+ST1803:185,ST1803.<init>,Understood. We look forward to serving you again soon.,Entendu. Nous espérons vous revoir bientôt.
+ST1803:182,ST1803.<init>,This ship is currently traveling through space neighboring the Kukai Foundation.,Ce vaisseau se trouve actuellement dans l'espace voisin de la Fondation Kukai.
+ST1803:163,ST1803.<init>,Please wait a few moments to use the shuttle to the Foundation.,Veuillez patienter quelques instants avant d'emprunter la navette pour la Fondation.
+ST1803:179,ST1803.<init>,"They're trying to restore their city again, even though it was destroyed so badly.","Ils essaient de restaurer leur ville, même si elle a été sérieusement détruite."
+ST1803:178,ST1803.<init>,That's the kind of thing that I like about humans.,C'est le genre de chose que j'aime chez les humains.
+ST1803:146,ST1803.<init>,Little Master? I feel like I have become more human through these experiences.,Petit Maître ? Je sens que je deviens de plus en plus humaine à travers ces expériences.
+ST1803:157,ST1803.<init>,"Oh, you must be Little Master's friends.","Oh, vous devez être les amis de Petit Maître."
+ST1803:194,ST1803.<init>,"You people are such a mystery to me. You offer your help to Little Master, even when you have nothing to gain from it.","Vous êtes un mystère pour moi. Vous offrez votre aide à Petit Maître, même quand vous n'avez rien à y gagner."
+ST1803:167,ST1803.<init>,"Somehow, I feel like I should help when I see another 100-Series in trouble too.","Parfois, j'ai le sentiment de devoir aider lorsque je vois une autre Série 100 avoir des problèmes."
+ST1803:181,ST1803.<init>,"This isn't a wrong way to feel, is it?","Ce n'est pas un mauvais sentiment, n'est-ce pas ?"
+ST1803:149,ST1803.<init>,"Move it, move it! ","Allez, plus vite que ça ! "
+ST1803:156,ST1803.<init>,"Oh, hey, well if it isn't Little Master!","Oh, hé, voilà notre Petit Maître !"
+ST1803:187,ST1803.<init>,What are you doing here?!,Que faites-vous ici ?!
+ST1803:197,ST1803.<init>,You thought I didn't want to go back to the Foundation?,Vous pensiez que je ne voulais pas retourner sur la Fondation ?
+ST1803:198,ST1803.<init>,"You've got to be kidding! I can't just simply abandon the place where my son was born, now can I?!",Vous plaisantez ! Je ne peux tout simplement pas abandonner l'endroit où mon fils est né ?!
+ST1803:188,ST1803.<init>,What is it? You look like you want to say something!,Qu'y a-t-il ? Vous avez l'air de vouloir dire quelque chose !
+ST1803:196,ST1803.<init>,You saw me cowering in fear when those monsters attacked?,Vous m'avez vu trembler de peur quand ces monstres ont attaqué ?
+ST1803:153,ST1803.<init>,Oh bull!!,Foutaises !!
+ST1803:140,ST1803.<init>,I've never been afraid of anything in my entire life!,Je n'ai jamais eu peur de quoi que ce soit de toute ma vie !
+ST1803:195,ST1803.<init>,You probably mistook me for some coward!!,Vous m'avez probablement pris pour un lâche !!
+ST1803:128,ST1803.<init>,"Hello, Captain.","Bonjour, Capitaine."
+ST1803:132,ST1803.<init>,I am truly amazed at the vitality of the people of the Foundation!,Je suis agréablement surpris de l'énergie déployée par les gens de la Fondation !
+ST1803:180,ST1803.<init>,They've already started restorative work on their city after going through all that.,Ils ont déjà entrepris les travaux de restauration de leur ville après ce qu'ils ont traversé.
+ST1803:133,ST1803.<init>,I bet the Captain's unyielding spirit has an effect on the people of the Foundation.,Je parie que le courage inébranlable du Capitaine a un effet sur les gens de la Fondation.
+ST1803:162,ST1803.<init>,Please take good care of the Captain. He can be rather rash at times.,Veuillez prendre soin du Capitaine. Il peut être imprudent parfois.
+ST1803:148,ST1803.<init>,"Me? Yes, I like the Captain very much!","Moi ? Oui, j'aime beaucoup le Capitaine !"
+ST1803:134,ST1803.<init>,"I don't know why, but watching him gives me strength.","Je ne sais pas pourquoi, mais rien que le regarder me rend plus fort."
+ST1803:117,ST1803.<init>,"Captain, do you think my old friends will accept me?","Capitaine, pensez-vous que mes anciens amis me pardonneront ?"
+ST1803:139,ST1803.<init>,I've been labeled as a complete traitor.,J'ai été étiqueté comme un traître.
+ST1803:192,ST1803.<init>,"Yes, I know how hard it is to regain trust.
+","Oui, je sais combien il est difficile de regagner la confiance des autres.
+"
+ST1803:158,ST1803.<init>,"Ooooooh...
+","Ooooooh...
+"
+ST1803:130,ST1803.<init>,"I abandoned my friends when I ran from the Foundation, and now I'm embarrassed to go back.","J'ai abandonné mes amis quand je me suis enfui de la Fondation, et maintenant je n'ose y retourner."
+ST1803:147,ST1803.<init>,Maybe I'll just become a crew member of this ship...,Je devrais peut-être m'engager dans l'équipage de ce vaisseau...
+ST1803:177,ST1803.<init>,"Thanks to you, I've been able to confirm the safety of my family.","Grâce à vous, j'ai pu avoir la confirmation que ma famille était en sécurité."
+ST1803:165,ST1803.<init>,"Right now, my days are filled working to restore the Foundation.","Maintenant, je passe mes journées à restaurer la Fondation."
+ST1803:143,ST1803.<init>,"It is all thanks to you, Little Master, that I even found a new job. I cannot begin to express my gratitude.","C'est grâce à vous, Petit Maître, que j'ai pu trouver un nouveau boulot. Je ne saurais vous exprimer toute ma gratitude."
+ST1803:144,ST1803.<init>,"It was believed that the Foundation's traffic situation was perfect, but...","On croyait que le trafic de la Fondation était parfait, mais..."
+ST1803:201,ST1803.<init>,from this point on we will plan out the city taking emergency evacuation routes into consideration.,"à partir de maintenant, nous prendrons en considération le fait de prévoir des routes d'évacuation."
+ST1803:150,ST1803.<init>,"My family?
+","Ma famille ?
+"
+ST1803:131,ST1803.<init>,I actually live alone with my cat.,Je vis seul avec mon chat.
+ST1803:193,ST1803.<init>,You look pretty quick to fight too.,Vous avez l'air d'avoir du sang guerrier dans les veines vous aussi.
+ST1803:129,ST1803.<init>,How about it? Wanna pair up with me?,Que diriez-vous de vous associer avec moi ?
+ST1803:189,ST1803.<init>,What? What am I doing?,Quoi ? Qu'est-ce que je fais ?
+ST1803:135,ST1803.<init>,"I might not look it, but I was a well-known bodyguard on the Foundation!","Je n'en ai peut-être pas l'air, mais j'étais un célèbre garde du corps sur la Fondation !"
+ST1803:127,ST1803.<init>,Guess I'll go back soon!,Je pense bientôt y retourner !
+ST1803:168,ST1803.<init>,"Sure, I was shocked when those monsters showed up.","Bien sûr, j'ai été choqué quand ces monstres se sont montrés."
+ST1803:114,ST1803.<init>,But I can't let that keep me down forever!!,Mais je dois remonter la pente !!
+ST1803:138,ST1803.<init>,I'm really embarrassed at what you saw.,Je suis vraiment embarrassé de ce que vous avez vu.
+ST1803:112,ST1803.<init>,"Ah, well...at least I learned a little humility through that incident.","Ah, Eh bien... au moins j'aurais appris l'humilité avec cet incident."
+ST1803:145,ST1803.<init>,"Little Master, please do not push yourself too much.","Petit Maître, essayez de ne pas vous surmener."
+ST1803:141,ST1803.<init>,"If something were to happen to you, Little Master, I...I...","Si quelque chose devait vous arriver, Petit Maître, je... je..."
+ST1803:154,ST1803.<init>,"Oh! You are Little Master's friends, aren't you?","Oh ! Vous êtes les amis de Petit Maître, non ?"
+ST1803:161,ST1803.<init>,Please take good care of him.,Prenez grand soin de lui.
+ST1803:142,ST1803.<init>,"If you let something happen to Little Master, I'm coming after you!","Si quelque chose devait arriver à Petit Maître, vous aurez à faire à moi !"
+ST1803:155,ST1803.<init>,Oh!! Hi Jr.! When are you going to play with me again?,Oh !! Salut Jr. ! Quand est-ce qu'on rejouera ensemble ?
+ST1803:136,ST1803.<init>,I wanna pilot a huge ship like this too!!,Je veux piloter un aussi gros vaisseau que celui-ci !!
+ST1803:115,ST1803.<init>,"But before that, I gotta learn how to ride a bicycle without training wheels...","Mais avant, je vais devoir apprendre à rouler en vélo sans les petites roues..."
+ST1803:184,ST1803.<init>,"This ship is fun, but I wanna get back to the Foundation.","Ce vaisseau est sympa, mais je veux retourner sur la Fondation."
+ST1803:137,ST1803.<init>,I wish Jr. would play with me a little more.,J'espère que Jr. voudra bien jouer un peu plus avec moi.
+ST1803:151,ST1803.<init>,My house on the Foundation got all messed up.,Ma maison sur la Fondation est sens dessus dessous.
+ST1803:166,ST1803.<init>,So my father told me to stay on this ship for a while!,Alors mon père m'a demandé de rester sur ce vaisseau pendant un moment !
+ST1803:108,ST1803.<init>,"'Dock Area Station
+","'Station du Quai
+"
+ST1803:113,ST1803.<init>,Boarding area for direct flights to the Foundation',Zone d'embarquement pour les vols directs vers la Fondation'
+ST1803:164,ST1803.KickEvent,"Residential Area
+Bridge
+Hangar
+Park
+Isolation Area
+Cancel","Zone Résidentielle
+Pont
+Hangar
+Parc
+Zone de Confinement
+Annuler"
+ST1803:191,ST1803.KickEvent,"Yes
+No","Oui
+Non"

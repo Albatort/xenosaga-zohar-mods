@@ -1,0 +1,19 @@
+id,context,original,text
+8385:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8385:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8385:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8385:114,U-DO,"[U-DO]Shion, are you feeling joy?<f>","[U-DO]Shion, ressens-tu de la joie ?<f>"
+8385:116,Shion,[Shion]Joy?<f>,[Shion]De la joie ?<f>
+8385:118,Shion,[Shion]Yes. I'm happy. Very happy.<f>,[Shion]Oui. Je suis heureuse.\nTrès heureuse.<f>
+8385:120,U-DO,[U-DO]Happy?<f>,[U-DO]Heureuse ?<f>
+8385:122,Shion,[Shion]I feel fulfilled.<f>,[Shion]Je suis comblée.<f>
+8385:124,U-DO,[U-DO]By this memory?<f>,[U-DO]Par ce souvenir ?<f>
+8385:126,Shion,"[Shion]Yes, it's a wonderful memory.<f>","[Shion]Oui, c'est un merveilleux\nsouvenir.<f>"
+8385:128,Shion,[Shion]The days I spent with him.\nFeelings of warmth...<f>,[Shion]Les jours passés avec lui.\nCette sensation de chaleur...<f>
+8385:130,Shion,[Shion]I want to stay like this forever.<f>,[Shion]J'aimerais la ressentir pour\ntoujours.<f>
+8385:132,U-DO,[U-DO]Forever...<f>,[U-DO]Pour toujours...<f>
+8385:134,Shion,[Shion]Even if I were to be born again...<f>,[Shion]Même si je devais renaître...<f>
+8385:136,U-DO,[U-DO]Eternally...<f>,[U-DO]Eternellement...<f>
+8385:138,Shion,[Shion]Over and over...<f>,[Shion]Encore et encore...<f>
+8385:140,U-DO,[U-DO]Over and over...<f>,[U-DO]Encore et encore...<f>
+8385:143,Shion,[Shion]But--<f>,[Shion]Mais...<f>

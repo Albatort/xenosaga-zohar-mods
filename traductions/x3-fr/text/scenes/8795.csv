@@ -1,0 +1,16 @@
+id,context,original,text
+8795:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8795:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8795:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8795:114,U-DO,"[U-DO]Shion, what fills your heart?<f>","[U-DO]Shion, qu'est-ce qui remplit\nton cœur ?<f>"
+8795:116,U-DO,[U-DO]Is it fear? Sadness... or joy?<f>,[U-DO]Est-ce la peur ? La tristesse...\nou la joie ?<f>
+8795:118,Shion,[Shion]I don't know. I don't understand\nmyself.<f>,[Shion]Je ne sais pas. Je ne me comprends\npas moi-même.<f>
+8795:120,U-DO,[U-DO]Are you afraid?<f>,[U-DO]As-tu peur ?<f>
+8795:122,U-DO,[U-DO]What are you afraid of? Why are you afraid?<f>,[U-DO]De quoi as-tu peur ? Pourquoi\nas-tu peur ?<f>
+8795:124,U-DO,[U-DO]Are you afraid of being isolated from the world?\nAre you afraid of people rejecting you?<f>,[U-DO]As-tu peur d'être isolée du monde ?\nAs-tu peur que les gens te\nrejettent ?<f>
+8795:126,U-DO,[U-DO]Are you afraid of your eventual death?<f>,[U-DO]As-tu peur de ta mort ?<f>
+8795:128,Shion,[Shion]Afraid. I'm afraid. I'm afraid of\nbeing alone.<f>,[Shion]Peur. J'ai peur. J'ai peur d'être\nseule.<f>
+8795:130,U-DO,[U-DO]What does it mean to be alone?\nIs it more terrifying than death?<f>,[U-DO]Que signifie être seul ? Est-ce\nplus terrifiant que la mort ?<f>
+8795:132,U-DO,[U-DO]Why does your face show such an expression?<f>,[U-DO]Pourquoi ton visage montre-t-il\nune telle expression ?<f>
+8795:134,Shion,[Shion]I don't know. I don't understand\nanything.<f>,[Shion]Je ne sais pas. Je ne comprends\nrien.<f>
+8795:136,Shion,"[Shion]Help me. Please, someone help\nme. Tell me who I am.<f>","[Shion]Aidez-moi. S'il vous plaît, que\nquelqu'un m'aide. Dites-moi qui\nje suis.<f>"

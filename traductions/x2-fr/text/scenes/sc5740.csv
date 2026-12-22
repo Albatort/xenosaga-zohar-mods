@@ -1,0 +1,5 @@
+id,context,original,text
+sc5740:4,talk.msgDtl,Use the elevator?,Utiliser l'ascenseur ?
+sc5740:5,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc5740:6,talk.msgDtl,Push the button?,Appuyer sur le bouton ?
+sc5740:7,talk.smsg,It doesn't appear to be operational.,Il ne semble pas fonctionner.

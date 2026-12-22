@@ -1,0 +1,6 @@
+id,context,original,text
+1320:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1320:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1320:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1320:123,Shion,[Shion]<l2>chaos is waiting for me at\nCafé Stream.<w45>,[Shion]<l2>chaos m'attend\nau Café Stream.<w45>
+1320:124,Shion,[Shion]<l3>Café Stream is located by \nthe south entrance of the\nFirst Business District.<w45>,[Shion]<l3>Le Café Stream se trouve\nprès de l'entrée Sud du\nPremier Quartier Commercial.<w45>

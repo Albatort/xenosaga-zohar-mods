@@ -1,0 +1,34 @@
+Xenosaga Episode I - Français (version 0.3)
+Mod pour Project Zohar : https://github.com/OpokXeno/project-zohar
+
+Xenosaga Episode I entièrement en français. Le mod se joue avec la
+version américaine du jeu (SLUS-20469), avec Project Zohar 0.4.0 ou
+plus récent.
+
+
+CRÉDITS
+
+La traduction est celle de Noug (patch v1.30), avec la programmation de
+Bahabulle et RyleFury. Son lisez-moi d'origine est joint : il parle de
+son patch pour PS2, dont vous n'avez pas besoin ici.
+
+Ce que le mod ajoute :
+- la traduction de ce qui était resté en anglais : combat, menus,
+  mini-jeux, terminal et courriels. Elle a été faite avec l'aide d'une
+  IA : n'hésitez pas à signaler les erreurs ;
+- les images du combat et du menu titre en français (Turbo, Objet...) ;
+- les sous-titres des vidéos, sans les vidéos de 3 Go du patch.
+
+
+INSTALLATION
+
+Dans le lanceur, ouvrez l'écran Mods d'Episode I, cliquez sur
+« Add a mod », choisissez x1-fr.zpk, puis activez-le.
+
+
+BON À SAVOIR
+
+- Les vidéos américaines ont des sous-titres anglais incrustés dans
+  l'image : un bandeau sombre derrière les sous-titres français les
+  estompe, sans pouvoir les effacer tout à fait.
+- Une partie du tutoriel du premier combat est encore en anglais.

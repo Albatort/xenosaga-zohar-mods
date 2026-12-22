@@ -1,0 +1,11 @@
+id,context,original,text
+4400:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans les E.S. ?<f>
+4400:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+4400:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre des E.S. ?<f>
+4400:129,"talk.Msg, talk window",No response.,Aucune réaction.
+4400:130,Zohar Elevator,[Zohar Elevator]Power is currently off.,[Ascenseur du Zohar]Il n'y a pas de courant.
+4400:131,"talk.Msg, talk window",Move?<f>,Utiliser l'ascenseur ?<f>
+4400:132,Zohar Elevator Start-up Switch,[Zohar Elevator Start-up Switch]Start-up the Zohar Elevator?<f>,[Bouton de Démarrage de l'Ascenseur du Zohar]Démarrer l'Ascenseur du Zohar ?<f>
+4400:133,Zohar Elevator Start-up Switch,[Zohar Elevator Start-up Switch]Call the Zohar Elevator?,[Bouton de Démarrage de l'Ascenseur du Zohar]Appeler l'Ascenseur du Zohar ?
+4400:134,Zohar Elevator Start-up Switch,[Zohar Elevator Start-up Switch]It is already operational.,[Bouton de Démarrage de l'Ascenseur du Zohar]L'ascenseur est déjà en état de fonctionner.
+4400:135,"talk.Msg, talk window",Acquired Margulis's Sword.\nJin learned the $col509030;special attack$colc0c0c0;: $col404080;Lightning Waltz$colc0c0c0;.,Epée de Margulis obtenue.\nJin a appris $col509030;l'attaque spéciale$colc0c0c0;: $col404080;Lightning Waltz$colc0c0c0;.

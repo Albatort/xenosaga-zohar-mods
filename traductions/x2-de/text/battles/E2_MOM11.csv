@@ -1,0 +1,11 @@
+id,context,original,text
+E2_MOM11:0,bat.msgPut,$col7AF9FB;$zoom15;I loathe your beauty.,$col7AF9FB;$zoom15;Ich verabscheue deine Schönheit.
+E2_MOM11:1,bat.msgPut,$col7AF9FB;$zoom15;I loathe your strength.,$col7AF9FB;$zoom15;Ich verabscheue deine Stärke.
+E2_MOM11:2,bat.msgPut,$col7AF9FB;$zoom15;I loathe your charm.,$col7AF9FB;$zoom15;Ich verabscheue deinen Liebreiz.
+E2_MOM11:3,bat.namePut,$zoom13;Piercing Gaze (Thunder),$zoom13;Durchdringender Blick (Donner)
+E2_MOM11:4,bat.namePut,$zoom13;Salem's Tear (L Weak),$zoom13;Salems Träne (L Schwach)
+E2_MOM11:5,bat.namePut,$zoom13;Salem's Tear (L Slow),$zoom13;Salems Träne (L Langsam)
+E2_MOM11:6,bat.msgPut,$col7AF9FB;$zoom15;Overload (strength down).,$col7AF9FB;$zoom15;Überladung (Stärke runter)
+E2_MOM11:7,bat.namePut,$zoom13;Enforcement (Slash),$zoom13;Vollstreckung (Hieb)
+E2_MOM11:8,bat.namePut,$zoom13;Jack Ketch is a Killer (Slash),$zoom13;Jack Ketch ist ein Killer (Hieb)
+E2_MOM11:9,bat.namePut,$zoom13;Power Enhancement,$zoom13;Machtsteigerung

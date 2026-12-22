@@ -1,0 +1,16 @@
+id,context,original,text
+ST1450:113,ST1450.<init>,"'Ariadne Department Store
+","'Centre Commercial d'Ariadne
+"
+ST1450:110,ST1450.<init>," 2F Barber Shop     BARBER PAPA
+"," 2e étage Salon de coiffure     BARBER PAPA
+"
+ST1450:111,ST1450.<init>, 2F Flower Shop     COSTMARY, 2e étage Fleuriste             COSTMARY
+ST1450:109,ST1450.<init>," 1F Restaurant      DUCK
+"," 1er étage Restaurant           DUCK
+"
+ST1450:112,ST1450.<init>, Boutique              JUN', Boutique                       JUN'
+ST1450:114,ST1450.<init>,'Federation Ministry of Energy -- Space-Time Anomaly Research Laboratory','Ministère de l'Energie de la Fédération -- Laboratoire de Recherche sur les Anomalies Spatio-Temporelles'
+ST1450:118,ST1450.yesno,"Yes
+No","Oui
+Non"

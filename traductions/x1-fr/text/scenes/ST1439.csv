@@ -1,0 +1,6 @@
+id,context,original,text
+ST1430:114,ST1430.<init>,Operate elevator?,Utilisez l'ascenseur ?
+ST1430:115,ST1430.<init>,Something seems to be stuck underneath.,On dirait que quelque chose bloque l'ascenseur.
+ST1430:116,ST1430.yesno,"Yes
+No","Oui
+Non"

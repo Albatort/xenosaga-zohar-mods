@@ -1,0 +1,5 @@
+id,context,original,text
+ST1520:29,ST1520.<init>,Exit the EVS (Environmental Simulator)?,Sortir de l'EVS (Simulateur Environnemental) ?
+ST1520:30,ST1520.evsExit,"Yes
+No","Oui
+Non"

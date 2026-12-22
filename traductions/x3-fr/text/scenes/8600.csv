@@ -1,0 +1,17 @@
+id,context,original,text
+8600:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8600:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8600:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8600:113,Jr.,[Jr.]Hmm? What's that?<f>,[Jr.]Hmm ? C'était quoi ?<f>
+8600:115,Sellers,"[Sellers]I don't care about you obsessing over\nthat doll of your daughter,<f>","[Sellers]Je me fiche de ton obsession pour\ncette poupée représentant ta fille,<f>"
+8600:117,Sellers,[Sellers]but I can't have you forgetting the\nreal objective.<f>,[Sellers]mais tu ne dois pas oublier\nle véritable objectif.<f>
+8600:119,Sellers,[Sellers]The operation has already begun.<f>,[Sellers]L'opération a déjà commencé.<f>
+8600:121,Joachim,[Joachim]You and Winnicot formulated it.<f>,[Joachim]Vous et Winnicot l'avait élaboré.<f>
+8600:123,Joachim,[Joachim]I don't see why you need me.<f>,[Joachim]Je ne vois pas en quoi\nvous avez besoin de moi.<f>
+8600:125,Sellers,[Sellers]I'm going to take over the\nmanagement of this experiment<f>,[Sellers]Je vais reprendre en main\ncette expérience<f>
+8600:127,Sellers,[Sellers]if you've lost your nerves.<f>,[Sellers]si tu as perdu tes nerfs.<f>
+8600:129,Joachim,[Joachim]Do as you wish.<f>,[Joachim]Faites comme vous voulez.<f>
+8600:131,Joachim,[Joachim]It's no longer my concern.<f>,[Joachim]Cela ne me concerne plus.<f>
+8600:133,Jr.,[Jr.]Is that Joachim Mizrahi?<f>,[Jr.]Est-ce Joachim Mizrahi ?<f>
+8600:135,MOMO,[MOMO]Daddy...<f>,[MOMO]Papa...<f>
+8600:137,Jr.,[Jr.]MOMO!<f>,[Jr.]MOMO !<f>

@@ -1,0 +1,98 @@
+id,context,original,text
+ST2040:174,ST2040.<init>,"What will you do?
+",Que vas-tu faire ?
+ST2040:119,ST2040.<init>,"Hey, I haven't seen you around before. Have you been working out regularly? You won't make it in this town looking like that!","Hé, je ne vous ai jamais vu par ici. Vous vous entrainez régulièrement ? Car sinon vous n'allez pas faire long feu dans cette ville !"
+ST2040:132,ST2040.<init>,"Listen, men have to be strong. You know what I mean? Or else, you can't protect what's important.","Ecoutez, les hommes se doivent d'être fort. Vous voyez ce que je veux dire ? Ou sinon, vous ne pourrez protéger ce qui est important."
+ST2040:116,ST2040.<init>,Gwa ha ha ha ha ha!,Gwa ha ha ha ha ha !
+ST2040:123,ST2040.<init>,"I'm always telling the kids in this city, ""If you're a man, become a strong man like me.""","Je dis toujours aux enfants de cette ville : ""Si tu es un homme, deviens aussi fort que moi."""
+ST2040:171,ST2040.<init>,"What did you think of my performance?
+","Que pensez-vous de ma prestation ?
+"
+ST2040:131,ST2040.<init>,"Just kidding, this piano is broken, so it doesn't make a sound.","Je rigole, ce piano est cassé, il ne produit aucun son."
+ST2040:115,ST2040.<init>,"Gives it pretty nice atmosphere, doesn't it?",Ne rend-il pas l'atmosphère agréable ?
+ST2040:162,ST2040.<init>,The bartender's long-winded stories are annoying. He boasts about himself every chance he gets.,Les histoires interminables du barman sont d'un ennui... Il se vante dès qu'il en a l'occasion.
+ST2040:134,ST2040.<init>,"Man, I love this shop's style!",J'adore ce style de boutique !
+ST2040:133,ST2040.<init>,"Look at that, the Iron 3! I've always admired them ever since I was a kid. I am who I am today thanks to that comic!","Regardez-moi ça, les Iron 3 ! Je les admire depuis que je suis tout petit. Je suis devenu ce que je suis grâce à ce comic !"
+ST2040:172,ST2040.<init>,"What do you think of this body?! A respectable body, comparable to the Iron 3, right? If I joined up with them, it will be the beginning of the Iron 4! Well, it's just a comic book story though.","Que pensez-vous de ce corps ?! Un corps respectable, comparable à ceux des Iron 3, pas vrai ? Si je les rejoins, ça serait le début des Iron 4 ! Mais bon, ce ne sont que des histoires d'un comic book..."
+ST2040:118,ST2040.<init>,"Hey mister, you've got some muscle there. But you don't have your fundamentals right. The fundamental of the Iron 3 is lots of muscle! It's not cool to have a
+scrawny body.","Hé monsieur, vous avez des muscles là. Mais vous n'avez pas les principes de base. Le fondement de l'Iron 3 est le plein de muscles ! Ce n'est pas cool d'avoir un
+corps rachitique."
+ST2040:160,ST2040.<init>,"That customer's been going on and on about comics.
+I don't care if it's an iron or an ironing board, I just wish he'd be a little quieter.","Ce client n'arrête pas de parler de comics.
+Je me fous de savoir si c'est une plaque en fer ou une table à repasser, je souhaiterais juste qu'il soit plus silencieux."
+ST2040:177,ST2040.<init>,Why did we come to a bar like this? We should have picked a bar with better atmosphere!,Pourquoi sommes-nous venus dans ce bar ? Nous aurions du choisir un bar avec une meilleure atmosphère !
+ST2040:120,ST2040.<init>,"I heard the Durandal entered port. I should have picked the observation room instead. But then again, the waitress here, Mayumi, is really nice.","il paraît que le Durandal est rentré. J'aurais mieux fait d'aller dans la salle d'observation. Mais là-bas, je n'aurais pas pu profiter des services de la serveuse, Mayumi."
+ST2040:142,ST2040.<init>,She's like a sweet older sister.,Elle est comme une grande sœur pour moi.
+ST2040:167,ST2040.<init>,W-watch out!,A-Attention !
+ST2040:164,ST2040.<init>,This is a cargo elevator. You can operate it with the switch on the 2nd floor.,C'est un monte-charge pour les marchandises. Vous pouvez le faire fonctionner grâce à l'interrupteur qui se trouve au 2e étage.
+ST2040:143,ST2040.<init>,"Shelley and Mary are really great. They're so beautiful.
+I envy Director Gaignun for being able to be with those sisters.","Shelley et Mary sont vraiment géniales. Elles sont tellement belles.
+J'envie le Directeur Gaignun d'être avec ces deux sœurs."
+ST2040:125,ST2040.<init>,"I'm in their fan club, and my fan club membership number is in the single digits. Of course, I've met the president, Jr., too.","Je fais partie de leur fan club, et mon numéro de membre est un numéro à un seul chiffre. Bien sûr, j'ai pu rencontrer Jr., le président."
+ST2040:130,ST2040.<init>,Jr. is so lucky. He gets to be with those beautiful sisters on the Durandal.,Jr. a tellement de chance. Il côtoie ces deux magnifiques sœurs sur le Durandal.
+ST2040:137,ST2040.<init>,"Oh, Mr. Jr.?! N-Nice to meet you! I-I'm member {#93} 143 in the Shelley & Mary Fan Club!","Oh, Monsieur Jr. ?! E-enchanté ! J-je suis le membre {#93} 143 du club des Fans de Shelley & Mary !"
+ST2040:165,ST2040.<init>,This month's fan club bulletin was really interesting. I particularly liked the specially made hologram of Shelley. It was the best! You certainly have good taste.!,Le bulletin du fan club de ce mois-ci était passionnant. J'ai surtout aimé l'hologramme spécial de Shelley. C'était le meilleur ! Vous avez vraiment bon goût !
+ST2040:114,ST2040.<init>,Did you go to the hotel next door?,Etes-vous allé dans l'hôtel juste à côté ?
+ST2040:161,ST2040.<init>,That's one really amazing girl. Her father was really family oriented and hard working before his wife died.,La fille est vraiment incroyable. Son père prenait soin de sa famille et travaillait dur avant que sa femme ne décède.
+ST2040:170,ST2040.<init>,"Well, they do say that people who care about each other fight more. He's probably just worried sick about his daughter.",On dit que les gens qui se soucient les uns des autres s'en sortent mieux. Il est certainement malade d'inquiètude pour sa fille.
+ST2040:169,Mayumi,Welcome!,Bienvenue !
+ST2040:168,Mayumi,Welcome to the Iron Man! Please take any available seat!,Bienvenue au Iron Man ! Vous pouvez vous asseoir où vous voulez !
+ST2040:94,ST2040.<init>,"*Sniff...sniff...*
+","*Sniff... sniff...*
+"
+ST2040:138,ST2040.<init>,"Oh, how is it that I'm so unlucky? I can't believe I lost the precious ""/[color(0x329bbe)]Engagement Ring/[color(0x808080)]"" that my fiancé gave me...","Comment se fait-il que je sois si malchanceuse ? Je n'arrive pas à croire que j'ai perdu ma précieuse ""/[color(0x329bbe)]Bague de Fiançailles/[color(0x808080)]"" que mon fiancé m'a donnée..."
+ST2040:128,ST2040.<init>,"If he finds out that I lost the ""/[color(0x329bbe)]Engagement Ring/[color(0x808080)]"" I'm sure he'll be so upset that he'll toss me out like garbage.","S'il s'aperçoit que j'ai perdu ma ""/[color(0x329bbe)]Bague de Fiançailles/[color(0x808080)]"", je suis sûre qu'il sera si en colère qu'il me larguera comme une merde."
+ST2040:97,ST2040.<init>,"*Sob...*
+","*Ouf...*
+"
+ST2040:129,ST2040.<init>,"If only I hadn't dropped the ring on the beach. If only the fish hadn't taken the ring I dropped in its mouth.
+If only the fish with the ring hadn't escaped to Director Gaignun's private beach...","Si seulement je n'avais pas laissé tomber l'anneau à la plage et que le poisson ne l'avait pas pris dans sa bouche...
+Si seulement ce poisson ne s'était pas échappé vers la plage privée du Directeur Gaignun..."
+ST2040:122,ST2040.<init>,"I'd still be happy...
+","Je serais toujours heureuse...
+"
+ST2040:99,ST2040.<init>,*Sob...sniff...*,*Ouf... sniff...*
+ST2040:93,ST2040.<init>,"*Sniff...*
+","*Snif...*
+"
+ST2040:96,ST2040.<init>,"*Sob... sob...*
+","*Ouf... ouf...*
+"
+ST2040:173,ST2040.<init>,"What should I do? The fish with the ""/[color(0x329bbe)]Engagement Ring/[color(0x808080)]"" should be in the waters of Director Gaignun's private beach.","Que devrais-je faire ? Le poisson avec la ""/[color(0x329bbe)]Bague de Fiançailles/[color(0x808080)]"" doit être dans l'eau de la plage privée du Directeur Gaignun."
+ST2040:144,ST2040.<init>,Someone...anyone...please help me...!,Quelqu'un... n'importe qui... aidez-moi... !
+ST2040:145,ST2040.<init>,"T-this is...my ""/[color(0x329bbe)]Engagement Ring/[color(0x808080)]!"" You went and found it for me?","Mais c-c'est... ma ""/[color(0x329bbe)]Bague de Fiançailles/[color(0x808080)]"" ! Vous me l'avez retrouvée ?"
+ST2040:92,ST2040.<init>,"*S-sniff...*
+","*S-snif...*
+"
+ST2040:98,ST2040.<init>,"*Sob...* T-thank you...now, I can go to him...","*Ouf...* M-merci... maintenant, je peux aller le voir..."
+ST2040:95,ST2040.<init>,*Sniff...sob...* This is a just token of my appreciation. Please take it. I think it'll come in handy.,*Sniff... ouf...* C'est juste un petit quelque chose. Prenez-le. Je pense qu'il arrivera à point nommé.
+ST2040:127,ST2040.<init>,"I-I will find happiness!
+","Je-je vais être heureuse !
+"
+ST2040:100,ST2040.<init>,"*Sob...sob...*
+","*Ouf... ouf...*
+"
+ST2040:159,ST2040.<init>,Thank you.,Merci.
+ST2040:135,Shion,"Oh, Allen? What in the world are you doing here?","Oh, Allen ? Qu'est-ce que tu peux bien faire ici ?"
+ST2040:136,Allen,"Oh, Chief! What's the matter? Weren't you resting in your room?","Oh, Chef ! Qu'est-ce qu'il y a ? Vous ne deviez pas vous reposer ?"
+ST2040:178,Shion,"Yeah, I was going to but...","Oui, j'y étais mais..."
+ST2040:139,Allen,"Oh, yeah, take a look. What do you think of this pose?! I look pretty cool, don't I?","Oh, d'accord, regardez. Que pensez-vous de cette pose ?! J'ai l'air cool, non ?"
+ST2040:121,Allen,I really hit it off with this person! He's teaching me right now.,Je m'entends vraiment bien avec lui ! Il m'apprend plein de trucs.
+ST2040:166,Allen,"Umm, what's the matter?","Hum, qu'y a-t-il ?"
+ST2040:101,Shion,"...Oh no, it's nothing. As long as you're all right.","... Oh non, rien. Tant que tu vas bien, c'est le principal."
+ST2040:124,Shion,I'm going to go back to the Durandal. See ya!,Je retourne sur le Durandal. A plus !
+ST2040:175,Allen,What? Chief?! What's the matter? What are you so mad about?!,Quoi ? Chef ?! Qu'est-ce qu'il y a ? Qu'est-ce qui vous met tant en colère ?!
+ST2040:111,Assistant Scott,Damn it! Damn it! Why doesn't the professor understand? Why won't he listen to my opinions?,Bordel ! Bordel ! Pourquoi le professeur ne comprend pas ? Pourquoi il ne m'écoute pas ?
+ST2040:126,Assistant Scott,"I'm...I'm...I'm just worried about the professor, that's all...","Je suis... Je suis... Je suis inquiet pour le professeur, c'est tout..."
+ST2040:113,Assistant Scott,"Damn, I need a drink! Damn eccentric, hardheaded
+geezer! I don't care anymore. He'll regret it later when he's all alone!","Bordel, j'ai besoin d'un verre ! Maudit excentrique, vieux
+schnock ! Je m'en fou. Il le regrettera quand il sera tout seul !"
+ST2040:163,Assistant Scott,The professor can't even do anything by himself. He really can't do anything without me.,Le professeur ne peut rien faire tout seul. Il ne peut vraiment rien faire sans moi.
+ST2040:117,Assistant Scott,He's probably having problems right about now. The professor might even be crying.,Il a sans doute des problèmes à l'heure qu'il est. Le professeur doit même être en train de pleurer.
+ST2040:112,Assistant Scott,"Damn! I know he needs me! I can't just leave the Professor all by himself! Professor, just hang in there. I'm coming to help you!!","Bordel ! Je sais qu'il a besoin de moi ! Je ne peux pas laisser le Professeur tout seul ! Professeur, tenez bon. Je viens vous aider !!"
+ST2040:141,Assistant Scott,"Professor, just hang in there. I promise I will save you!","Professeur, tenez bon. Je vous promets de vous sauver !"
+ST2040:140,ST2040.KickEvent,"Press
+Don't press
+","Appuyer
+Ne pas appuyer
+"

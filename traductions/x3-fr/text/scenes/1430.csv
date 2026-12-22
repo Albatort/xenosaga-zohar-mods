@@ -1,0 +1,41 @@
+id,context,original,text
+1430:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1430:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1430:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1430:112,MOMO,"[MOMO]<l1>Oh, Shion, you're awake!<w45>","[MOMO]<l1>Oh, Shion, tu es réveillée !<w45>"
+1430:113,MOMO,"[MOMO]<l2>If you're looking for the others,\nthey should be in the <kgunroom>.<w45>","[MOMO]<l2>Si tu cherches les autres, ils doivent\nêtre dans <kla salle des opérations>.<w45>"
+1430:114,"extalk.KeyWait, keyword of a <k...> tag",gunroom,la salle des opérations
+1430:115,MOMO,[MOMO]<l2>The gunroom? It's right outside\nof the main elevator.<w45>,[MOMO]<l3>La salle des opérations ? Elle\nest juste à droite en sortant\nde l'ascenseur principal.<w45>
+1430:116,MOMO,[MOMO]<l2>The Professor says he has something\nimportant to talk about.<w45>,[MOMO]<l2>Le Professeur a dit qu'il avait quelque\nchose de très important à communiquer.<w45>
+1430:117,MOMO,[MOMO]<l1>Is this really <kMiltia>?<w45>,[MOMO]<l1>On est vraiment sur <kMiltia>?<w45>
+1430:119,MOMO,"[MOMO]<l3>We saw Labyrinthos from\nthe forest.<w15> That must\nmean this is Miltia, right?<w45>","[MOMO]<l3>Nous avons vu Labyrinthos depuis\nla forêt.<w15> Ca veut bien dire qu'on\nest sur Miltia, non ?<w45>"
+1430:120,Bunnie Bob,[Bunnie Bob]<l2>Do you know what a\n<kGeocrystal> is?<w45>,[Bunnie Bob]<l2>Sais-tu ce qu'est\nun <kGéocristal>?<w45>
+1430:121,"extalk.KeyWait, keyword of a <k...> tag",Geocrystal,Géocristal
+1430:122,Bunnie Bob,"[Bunnie Bob]<l4>You can harvest one by refining Rough\nGeocrystal.<w15> I know how to do that,\nbut...<w15> I guess you don't have any\nuse for it, huh?<w45>","[Bunnie Bob]<l4>Tu peux en obtenir un en raffinant\nun Géocristal brut.<w15> Je sais comment\nprocéder, mais...<w15> Ca ne te servirait\nà rien pour le moment, non ?<w45>"
+1430:123,Bunnie Bob,[Bunnie Bob]<l3>What's that?<w15> Has the time\ncome for my <krefining technique>\nto come in handy?<w15>,[Bunnie Bob]<l3>Qu'est-ce donc ?<w15> Serait-ce\nle moment d'utiliser ma\n<ktechnique de raffinage>?<w15>
+1430:124,"extalk.KeyWait, keyword of a <k...> tag",refining technique,technique de raffinage
+1430:125,Bunnie Bob,[Bunnie Bob]<l3>Just wait one moment.<w15>\nI'll turn this into a\nGeocrystal for you!<w45>,[Bunnie Bob]<l3>Attends un instant.<w15>\nJe vais le transformer\nen Géocristal !<w45>
+1430:126,Bunnie Bob,[Bunnie Bob]<l1>I'm glad I could help you!<w45>,[Bunnie Bob]<l2>Je suis ravi d'avoir\npu t'aider !<w45>
+1430:127,Bunnie Bob,[Bunnie Bob]<l3>Where did you find a\n<krare substance> like\na Geocrystal?<w45>,[Bunnie Bob]<l3>Où as-tu trouvé une\n<ksubstance rare>\ncomme un Géocristal ?<w45>
+1430:128,"extalk.KeyWait, keyword of a <k...> tag",rare substance,substance rare
+1430:129,Bunnie Bob,[Bunnie Bob]<l2>They're pretty hard\nto find!<w45>,[Bunnie Bob]<l2>Ils sont plutôt\ndifficile à trouver !<w45>
+1430:130,Kamikaze,[Kamikaze]<l3>I can't shake the feeling that\nwe droids are treated like\n<kpets> on the Elsa.<w45>,"[Kamikaze]<l4>Je ne peux m'enlever de l'esprit\nque nous, les droïdes, sommes traités\ncomme des <kanimaux de compagnie>\nsur l'Elsa.<w45>"
+1430:131,"extalk.KeyWait, keyword of a <k...> tag",pets,animaux de compagnie
+1430:132,Kamikaze,"[Kamikaze]<l3>If they want pets, they should\nget a dog or something!<w15>\nI'm sure it'd be cute!<w45>","[Kamikaze]<l3>S'ils voulaient des animaux, ils\nauraient dû prendre des chiens !<w15>\nIls auraient été mignons !<w45>"
+1430:133,Kamikaze,"[Kamikaze]<l3>I said they should get a pet,\nbut what's up with this dog?<w15>\nHe's a serious <ktroublemaker>!<w45>","[Kamikaze]<l4>J'avais dit qu'ils auraient dû\nprendre un animal de compagnie,\nmais que fait ce chien ici ?<w15>\nC'est un sérieux <kagitateur>!<w45>"
+1430:134,"extalk.KeyWait, keyword of a <k...> tag",troublemaker,agitateur
+1430:135,Kamikaze,"[Kamikaze]<l3>I feel I've seen a troublemaker\nlike this somewhere before, but\nI can't remember where.<w45>","[Kamikaze]<l3>J'ai déjà vu un agitateur comme\nça, mais je ne me souviens plus\noù.<w45>"
+1430:136,Kamikaze,"[Kamikaze]<l3>Oh, well. I bet he's just sad\nafter losing the Durandal!<w15>\nI'm sure he'll calm down soon!<w45>","[Kamikaze]<l4>Oh, bon. C'est sans doute parce\nqu'il est triste d'avoir perdu\nle Durandal !<w15> Il va certainement\nse calmer sous peu !<w45>"
+1430:137,Kamikaze,"[Kamikaze]<l5>The Little Master's pet dog has\ndisappeared!<w15> He was wandering\nnear the E.V.S. plate, so he might\nhave gone to the <kDurandal> in virtual\nspace.<w45>",[Kamikaze]<l5>Le chien du Petit Maître a disparu !\nIl se promenait près de la plaque\nE.V.S. donc il est possible qu'il\nsoit allé sur le <kDurandal>\ndans l'espace virtuel.<w45>
+1430:139,Kamikaze,"[Kamikaze]<l3>If that's the case, it's an\nemergency!<w15> We have\nto rescue him!<w45>","[Kamikaze]<l3>Si tel est le cas, il s'agit\nd'une urgence !<w15> Il faut aller\nle secourir !<w45>"
+1430:140,Kamikaze,"[Kamikaze]<l2>That dog was a troublemaker,\nbut I'm still <kworried> about him.<w45>","[Kamikaze]<l2>Ce chien était un sacré agitateur,\nmais je suis <kinquiet>pour lui.<w45>"
+1430:141,"extalk.KeyWait, keyword of a <k...> tag",worried,inquiet
+1430:142,Kamikaze,[Kamikaze]<l3>He must miss the Durandal.<w15>\nBut it's the Durandal recreated\nin virtual space...<w45>,[Kamikaze]<l3>Le Durandal devait lui manquer.<w15>\nMais ce Durandal n'est qu'un\nespace virtuel...<w45>
+1430:143,Kamikaze,"[Kamikaze]<l4>The enemies you encountered \nare probably recreated as well.<w15>\nIf that's true...<w15> Oh, I'm really\nworried.<w45>","[Kamikaze]<l4>Les ennemis que vous avez\nrencontrés doivent y être\nincorporés.<w15> Si tel est le cas...<w15>\nOh, je suis vraiment très inquiet.<w45>"
+1430:144,Kamikaze,"[Kamikaze]<l4>I knew he was on the Durandal!<w15>\nHe's an obnoxious little dog,\nbut it's still lonely without him.<w15>\nI'm so <kglad> he's ok!<w45>","[Kamikaze]<l5>Je savais qu'il était sur le\nDurandal !<w15> C'est un odieux petit\nchien, mais il se sent toujours\nseul sans lui.<w15> Je suis <kravi>\nqu'il aille bien !<w45>"
+1430:145,"extalk.KeyWait, keyword of a <k...> tag",glad,ravi
+1430:146,Kamikaze,"[Kamikaze]<l3>This is something to celebrate!\nIt's not much, but let me give\nyou this!<w45>","[Kamikaze]<l3>Ca se fête ! Ce n'est pas grand\nchose, mais veuillez accepter\nceci !<w45>"
+1430:148,Kamikaze,[Kamikaze]<l3>It's a high-grade weapon\ntuned for MOMO!<w15>\nI hope you find it useful!<w45>,[Kamikaze]<l3>C'est une arme haut de gamme\noptimisée pour MOMO !<w15> J'espère\nqu'elle vous sera utile !<w45>
+1430:149,Kamikaze,"[Kamikaze]<l3>...By the way, you picked up\nthe item called <kHeaven's Door>\nonboard the Durandal, right?<w45>","[Kamikaze]<l3>... Au fait, avez-vous ramassé\nl'objet appelé <kHeaven's Door>\nà bord du Durandal ?<w45>"
+1430:151,Kamikaze,"[Kamikaze]<l3>You can't equip it as is, but I\nhear there's someone who can\nmodify it so you can equip it!<w45>","[Kamikaze]<l4>Vous ne pouvez pas vous en servir\ncomme ça, mais quelqu'un peut le\nmodifier pour que vous puissiez\nl'équiper !<w45>"
+1430:164,Warning,[Warning]Males are restricted from this cabin.,[Alerte]Les hommes sont interdits dans cette cabine.

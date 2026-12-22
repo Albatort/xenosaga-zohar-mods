@@ -1,0 +1,19 @@
+id,context,original,text
+ST0050:51,Shion,Oh! I got an email from Miyuki. I wonder what it is?,Oh ! J'ai reçu un email de Miyuki. Je me demande ce que c'est ?
+ST0050:43,Shion,A magnificent plan...? What in the world is that girl planning?,Un super projet... ? Qu'est-ce que cette fille peut bien préparer ?
+ST0050:49,Shion,I'm a little tired.,Je suis un peu fatiguée.
+ST0050:46,Shion,"I feel bad about doing this, but I think I'll rest a bit...","Je ne me sens pas bien de faire ça, mais je crois que je vais me reposer un peu..."
+ST0050:55,Shion,"That's right, before I go to sleep, I should check on everyone.","C'est ça, avant de me reposer, je devrais aller voir si tout le monde va bien."
+ST0050:52,Shion,"Oh, no!
+","Oh, non !
+"
+ST0050:47,Shion,I have a package waiting.,Il y a un paquet qui m'attend.
+ST0050:48,Shion,I have to hurry to the A.G.W.S. hangar to get it!,Je devrais me dépêcher d'aller au hangar des A.G.W.S. pour le récupérer !
+ST0050:58,ST0050.<init>,Would you like to rest?,Voulez-vous vous reposer ?
+ST0050:45,ST0050.<init>,HP & EP restored!!,HP & EP récupérés !!
+ST0050:59,ST0050.KickEvent,"Yes
+No","Oui
+Non"
+ST0050:50,ST0050.KickEvent,"Maybe I'll take a catnap
+I can't yet...I'm worried about everyone","Faire un petit somme.
+Je ne peux pas... Je suis inquiète."

@@ -1,0 +1,47 @@
+id,context,original,text
+ST1050:352,ST1050.<init>,There's a key card slot.,Il y a un lecteur de carte.
+ST1050:319,ST1050.<init>,It looks as though the door will not open without the key card.,La porte ne s'ouvrira pas sans la bonne carte.
+ST1050:316,ST1050.<init>,I have to slide the /[color(0x329bbe)]U-TIC Card/[color(0x808080)] through the card reader...,Je dois glisser la /[color(0x329bbe)]Carte de l'U-TIC/[color(0x808080)] dans le lecteur de carte...
+ST1050:318,ST1050.<init>,It looks as though the door cannot be controlled unless you boot up the console.,Il semblerait qu'il faille démarrer la console pour contrôler la porte.
+ST1050:337,Jr.,No. 5...huh? I wonder if there is a switch somewhere.,Numéro 5... hein ? Je me demande s'il y a un interrupteur quelque part.
+ST1050:355,Jr.,"This is door No. 3. Considering the layout of the ship, the bridge should be past this door...","Voici la porte Numéro 3. Par rapport à la disposition du vaisseau, le pont devrait se trouver derrière cette porte..."
+ST1050:356,Jr.,"This is door No. 3. Just as I heard earlier, it looks like the bridge is beyond this door...but there's no way to open it.","C'est la porte Numéro 3. Comme on me l'a dit, le pont doit se trouver derrière cette porte... mais il n'y aucun moyen de l'ouvrir."
+ST1050:315,Jr.,I guess I'll try another way first.,Je vais devoir me rendre autre part avant.
+ST1050:353,ST1050.<init>,"There's a key card slot. It looks like /[color(0x329bbe)]Card No. 3/[color(0x808080)]
+might work on it.","Il y a un lecteur de carte. La /[color(0x329bbe)]Carte Numéro 3/[color(0x808080)]
+devrait rentrer."
+ST1050:357,ST1050.<init>,Use /[color(0x329bbe)]Card No. 3/[color(0x808080)]?,Utiliser la /[color(0x329bbe)]Carte Numéro 3/[color(0x808080)] ?
+ST1050:354,ST1050.<init>,"There's a key card slot. It looks like the /[color(0x329bbe)]U-TIC Card/[color(0x808080)]
+might work on it.","Il y a un lecteur de carte. La /[color(0x329bbe)]Carte de l'U-TIC/[color(0x808080)]
+devrait fonctionner."
+ST1050:358,ST1050.<init>,Use the /[color(0x329bbe)]U-TIC Card/[color(0x808080)]?,Utiliser la /[color(0x329bbe)]Carte de l'U-TIC/[color(0x808080)] ?
+ST1050:342,ST1050.<init>,"Oh, Little Master, you aren't hurt, are you? We were attacked when the door closed suddenly. My carelessness resulted in our men being wounded.
+I'm sorry.","Oh, Petit Maître, vous n'êtes pas blessé ? Nous nous sommes fait attaquer lorsque la porte s'est subitement refermée. Nos hommes se sont fait blesser à cause de ma négligence.
+Je suis désolé."
+ST1050:303,ST1050.<init>,But we were saved when Door No. 4 opened. I think we got away without heavy casualties.,Mais nous avons été sauvés quand la Porte Numéro 4 s'est ouverte. Je pense que nous n'avons pas subi de lourdes pertes.
+ST1050:324,ST1050.<init>,"Little Master, it is believed some of our forces have gone further up ahead.","Petit Maître, nous pouvons penser que certains d'entre nous sont allés plus loin."
+ST1050:345,ST1050.<init>,Please tell them to fall back if the situation gets worse.,Veuillez leur dire de se replier si la situation s'envenime.
+ST1050:306,ST1050.<init>,"Door No. 3 was open, but it started to close suddenly, so we scrambled to get inside. That's when they ambushed us. Most of the shots missed me, but he took
+quite a number of hits because he was in the front.","La porte Numéro 3 était ouverte mais elle s'est subitement refermée, alors nous nous sommes précipités pour passer. Et c'est là qu'ils nous ont pris en embuscade. La plupart des tirs ne m'ont pas atteint, mais il était 
+en première ligne et en a pris un grand nombre."
+ST1050:350,ST1050.<init>,"Thankfully, I think he will be okay, since none of his vitals were hit...","Heureusement, ça devrait aller pour lui, aucune partie vitale n'a été touchée..."
+ST1050:361,ST1050.<init>,"When Door No. 3 closed, Doors No. 4 and No. 5 began to close too. Some of our allies rushed back out, but I wonder if they made it out okay?","Quand la Porte Numéro 3 s'est refermée, les Portes Numéro 4 et 5 ont commencé à se fermer aussi. Certains de nos hommes se sont vite repliés, mais je m'inquiète pour eux."
+ST1050:359,ST1050.<init>,"We're fine. Leave this place to us. Please hurry on ahead, Little Master.","Nous allons bien. Laissez-nous et dépêchez-vous de continuer, Petit Maître."
+ST1050:312,ST1050.<init>,"Ha ha ha ha ha. I'm sorry, Little Master. I had...let my guard down a little.
+","Ah ah ah ah ah. Je suis désolé, Petit Maître. J'ai... baissé ma garde.
+"
+ST1050:360,ST1050.<init>,"Well, I'll be fine after I...rest a little. Please hurry on ahead.",J'irai mieux après m'être... reposé un peu. Dépêchez-vous de continuer.
+ST1050:344,ST1050.<init>,"Pitiful, isn't it? Those guys would never have gotten me if I hadn't leapt out there so carelessly...owww.","Pitoyable, hein ? Ils ne m'auraient jamais eu si je n'avais pas foncé tête baissée... aïe."
+ST1050:314,ST1050.<init>,I don't feel...very well.,Je ne me sens pas... très bien.
+ST1050:320,ST1050.<init>,It looks like he passed out.,On dirait qu'il s'est évanoui.
+ST1050:313,ST1050.<init>,He is unconscious...,Il est inconscient...
+ST1050:346,Jr.,So this is the location I heard about. Attacked in such a confined area where all the corridors meet.,Alors voici l'endroit dont j'ai entendu parler. Une attaque dans un endroit confiné là où tous les couloirs se rencontrent.
+ST1050:295,Jr.,...They might have been a bit overconfident.,... Ils ont été un peu présomptueux.
+ST1050:321,Jr.,It looks like the aftermath of a surprise attack.,Il y a eu une attaque surprise.
+ST1050:317,Jr.,I hope our troops haven't taken any losses.,J'espère que nos troupes n'ont pas subi de perte.
+ST1050:322,Jr.,It looks like there was a battle here. U-TIC Organization soldiers must have been laying in wait.,On dirait qu'on s'est battu ici. Des soldats de l'Organisation U-TIC devaient être en embuscade.
+ST1050:351,Jr.,The wounded soldiers in the back probably got hit over here.,Les soldats blessés dans le dos ont dû être touchés par ici.
+ST1050:343,ST1050.<init>,Operate Door No. 3 switch?,Appuyer sur l'interrupteur de la Porte Numéro 3 ?
+ST1050:362,ST1050.DefaultMenu,"Yes
+No","Oui
+Non"

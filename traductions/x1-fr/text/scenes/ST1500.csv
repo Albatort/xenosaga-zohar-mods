@@ -1,0 +1,7 @@
+id,context,original,text
+ST1500:66,ST1500.<init>,Discovered Segment Address No. 9.,Vous avez découvert l'Adresse Fragmentaire No. 9.
+ST1500:68,ST1500.<init>,It is marked as Segment Address No. 9.,Il est inscrit Adresse Fragmentaire No. 9.
+ST1500:69,ST1500.<init>,"Segment Address No. 9, decoding complete.","Adresse Fragmentaire No. 9, décodage effectué."
+ST1500:70,ST1500.yesno,"Yes
+No","Oui
+Non"

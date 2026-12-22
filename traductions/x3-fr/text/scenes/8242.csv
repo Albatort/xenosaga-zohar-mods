@@ -1,0 +1,28 @@
+id,context,original,text
+8242:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8242:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8242:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8242:113,Canaan,[Canaan]How long do you intend to hide there?<f>,[Canaan]Combien de temps vas-tu encore\nrester caché ?<f>
+8242:116,Doctus,[Doctus]I suppose I shouldn't be surprised\nI can't sneak up on you.<f>,[Doctus]Je suppose que j'aurais dû savoir\nque je n'arriverais pas à te\nsurprendre.<f>
+8242:118,Canaan,[Canaan]What do you want?<f>,[Canaan]Que veux-tu ?<f>
+8242:120,Doctus,[Doctus]I'll cut to the chase. Who are you?<f>,[Doctus]Je vais aller droit au but.\nQui es-tu ?<f>
+8242:122,Canaan,[Canaan]I believe I gave you my personal data\nsome time ago.<f>,[Canaan]Il me semble t'avoir donné mes\ninformations personnelles il y a\nde ça quelques temps.<f>
+8242:124,Doctus,[Doctus]I'm not interested in that painted-\nover information.<f>,[Doctus]Je me fous de ces fausses\ninformations.<f>
+8242:126,Doctus,[Doctus]I want to know what you were\noriginally made for.<f>,[Doctus]Je veux savoir pourquoi tu as\nété créé.<f>
+8242:128,Canaan,[Canaan]What are you talking about?<f>,[Canaan]De quoi est-ce que tu parles ?<f>
+8242:130,Doctus,"[Doctus]Oh, are you going to pretend you\ndon't know?<f>","[Doctus]Oh, tu vas faire comme si\ntu ne savais rien ?<f>"
+8242:132,Doctus,"[Doctus]Program Canaan, a surveillance\nprogram listed in the records of\ntop secret Vector data.<f>","[Doctus]Le Programme Canaan, un\nprogramme de surveillance listé\ndans les données\nultra-confidentielles de\nVector.<f>"
+8242:134,Doctus,[Doctus]It's programmed into your mind.<f>,[Doctus]C'est un de tes programmes.<f>
+8242:136,Canaan,[Canaan]Program Canaan? You're bluffing. That\nkeyword doesn't exist in my database.<f>,[Canaan]Le Programme Canaan ? Tu bluffes.\nCe mot-clé n'existe pas dans ma\nbase de données.<f>
+8242:138,Doctus,[Doctus]Are you going to play dumb?\nWhat is it you're trying to hide\nso badly?<f>,[Doctus]Tu vas jouer à l'idiot ?\nQu'essaies-tu désespérément\nde cacher ?<f>
+8242:140,Canaan,[Canaan]Wait. Hold on. I really don't know.<f>,[Canaan]Attends. Arrête. Je ne sais\nvraiment pas.<f>
+8242:142,Canaan,[Canaan]There really is a program with that\nname?<f>,[Canaan]Il y a vraiment un programme\navec ce nom ?<f>
+8242:144,Doctus,"[Doctus]So, they kept its functionality\nsecret, even from yourself.<f>","[Doctus]Alors ils ont tenu cette\nfonctionnalité secrète, même\nvis-à-vis de toi.<f>"
+8242:146,Doctus,[Doctus]All right. I'll believe you.<f>,[Doctus]Très Bien. Je te crois.<f>
+8242:148,Canaan,[Canaan]What's this?<f>,[Canaan]Qu'est-ce que c'est ?<f>
+8242:150,Doctus,[Doctus]It's partial data on Program\nCanaan we obtained from \nVector.<f>,[Doctus]Ce sont des données partielles\ndu Programme Canaan que nous\navons récupérées de Vector.<f>
+8242:152,Doctus,"[Doctus]If you want to confirm its validity,\nyou'll have to do it yourself.<f>","[Doctus]Si tu veux vérifier leurs\nvalidités, tu devras le faire\npar toi-même.<f>"
+8242:154,Doctus,"[Doctus]Oh, and one warning.<f>","[Doctus]Oh, et voici un avertissement.<f>"
+8242:156,Doctus,"[Doctus]Even if you weren't aware of the\nprogram's existence, it still\naffects your behavior.<f>","[Doctus]Même si tu ne connaissais pas\nl'existence de ce programme, il\naffecte tout de même ton\ncomportement.<f>"
+8242:158,Doctus,"[Doctus]If you interfere with us, even if\nit isn't by your own will, we\nwon't hesitate to eliminate you.<f>","[Doctus]Si tu te mets en travers de notre\nchemin, même sans que tu le\nveuilles, nous n'hésiterons pas\nà t'éliminer.<f>"
+8242:160,Doctus,[Doctus]Keep that in mind.<f>,[Doctus]Garde cela à l'esprit.<f>

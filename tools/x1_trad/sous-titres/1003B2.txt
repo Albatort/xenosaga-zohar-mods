@@ -1,0 +1,27 @@
+# 1003B2 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+67 104 Jusqu'ici, tout va bien...
+131 225 Change la cible en mode réel. Nous\allons tester l'Effet Hilbert.
+225 263 Quoi ?!\Chef !
+263 318 Vous êtes censée\suivre la procédure...!!
+323 382 KOS-MOS, active l'Hilbert.
+382 410 Affirmatif.
+429 494 Effet Hilbert en activation.
+674 714 Je savais que ça arriverait !
+714 743 Ca donne quoi ?
+743 823 C'est pas très bon ! Quelque chose ne\tourne pas rond dans l'Encephalon !
+823 877 Toute la structure pourrait s'effondrer\d'un moment à l'autre !
+877 933 Quoi ?!\Que va-t-il se passer pour le Chef ?!
+1013 1108 Chef ! Vous êtes en danger !\Sortez immédiatement de là !
+1119 1185 Patience !\Encore une petite minute !!
+1185 1223 Chef !!
+1238 1333 Impulsions nerveuses dans le système\limbique ! Nous avons des Kindling !
+1333 1452 Ca suffit ! Coupez tout !\Sortez-la immédiatement !
+1467 1544 Bien reçu !\J'entre les commandes d'arrêt !
+1571 1671 Ma commande a été rejetée !\Le Chef nous a devancés.
+1685 1737 On ne peut plus contrôler ça d'ici !
+1737 1764 Quoooi ?!
+1765 1826 10 secondes\avant que l'Encephalon ne s'effondre !
+1826 1847 Monsieur !!
+1848 1869 Merde !
+3138 3167 Chef !!
+3168 3178 Chef !!

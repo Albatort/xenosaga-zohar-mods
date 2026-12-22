@@ -1,0 +1,25 @@
+id,context,original,text
+E2_RAV12:0,bat.namePut,$zoom13;Medeia (Pierce/L Poison),$zoom13;Medeia (Schuss/L Gift)
+E2_RAV12:1,bat.namePut,$zoom13;Ismene (Beam),$zoom13;Ismene (Strahl)
+E2_RAV12:2,bat.namePut,$zoom13;Antigone (Beam),$zoom13;Antigone (Strahl)
+E2_RAV12:4,bat.msgPut,$col7AF9FB;$zoom15;Anti-attribute voltage at maximum!,$col7AF9FB;$zoom15;Antiattributspannung ist maximal!
+E2_RAV12:5,bat.namePut,$zoom13;Clytemnestra (Pierce/Fire/L Slow),$zoom13;Clytemnestra (Schuss/Feuer/L Langsam)
+E2_RAV12:6,bat.namePut,$zoom13;Hekabe (Fire),$zoom13;Hekabe (Feuer)
+E2_RAV12:7,bat.namePut,$zoom13;Muscle Break (L Heavy),$zoom13;Muskelbruch (L Schwer)
+E2_RAV12:8,bat.namePut,$zoom13;Break Spirit (L Ether PD),$zoom13;Geistbrechen (L Äther PR)
+E2_RAV12:9,bat.namePut,$zoom13;Hyams P88R (Pierce),$zoom13;Hyams P88R (Schuss)
+E2_RAV12:10,bat.namePut,$zoom13;Flash Grenade (L Blind),$zoom13;Blitzgranate (L Blend)
+E2_RAV12:11,bat.namePut,$zoom13;Double Tap (Pierce),$zoom13;Doppelloch (Schuss)
+E2_RAV12:12,bat.namePut,$zoom13;Full Magazine Shot (Pierce),$zoom13;Voller Magazinschuss (Schuss)
+E2_RAV12:14,bat.namePut,$zoom13;Retreat (Fire),$zoom13;Rückzug (Feuer)
+E2_RAV12:16,bat.namePut,$zoom13;Cover Shot (Pierce),$zoom13;Deckschuss (Schuss)
+E2_RAV12:17,bat.namePut,$zoom13;Quick Shot (Pierce),$zoom13;Schnellschuss (Schuss)
+E2_RAV12:18,bat.namePut,$zoom13;Adjust Reticle,$zoom13;Fadenkreuz anpassen.
+E2_RAV12:19,bat.msgPut,$col7AF9FB;$zoom15;Adjusting gun aim and strength.,$col7AF9FB;$zoom15;Waffentreffsicherheit und -stärke anpassen.
+E2_RAV12:20,bat.namePut,$zoom13;Sniper (Pierce/H Bind),$zoom13;Scharfschütze (Schuss/H Binden)
+E2_RAV12:21,bat.namePut,$zoom13;Weak Point - Visibility (Slash/Thunder/L Blind),$zoom13;Schwachpunkt - Sicht (Hieb/Donner/L Blend)
+E2_RAV12:22,bat.namePut,$zoom13;Weak Point - Immobile (Pierce/Thunder),$zoom13;Schwachpunkt - Unbeweglich (Schuss/Donner)
+E2_RAV12:23,bat.namePut,$zoom13;Jackal (Pierce/Thunder),$zoom13;Schakal (Schuss/Donner)
+E2_RAV12:24,bat.msgPut,$zoom15;$col7AF9FB;Increased laser output.,$zoom15;$col7AF9FB;Erhöhter Laserausstoß
+E2_RAV12:25,bat.namePut,$zoom13;Penetrating Laser (Beam),$zoom13;Durchdringender Laser (Strahl)
+E2_RAV12:26,bat.namePut,$zoom13;Head Hunt (Strike/Beam),$zoom13;Kopfjagd (Schlag/Strahl)

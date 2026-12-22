@@ -1,0 +1,5 @@
+id,context,original,text
+ST0811:52,ST0811.<init>,'→Command Room','→Salle de Commandement'
+ST0811:55,ST0811.yesno,"Yes
+No","Oui
+Non"

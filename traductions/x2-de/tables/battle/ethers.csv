@@ -1,0 +1,110 @@
+id,name,description
+1,Medica,Ein Verbündeter (ÄP 2) - Niedrige HP-Erholung\nrelativ zu Ätherangriff.
+2,Medica 2,Ein Verbündeter (ÄP 4) - Mittlere HP-Erholung\nrelativ zu Ätherangriff.
+3,Medica alle,Alle Verbündeten (ÄP 10)\nNiedrige HP-Erholung relativ zu Ätherangriff.
+4,L auffrischen,Ein Verbündeter (ÄP 4) - Lösche L Effekt\nbasierend auf Fertigkeit des Zauberers.
+5,H auffrischen,Ein Verbündeter (ÄP 6) - Lösche H Effekt\nbasierend auf Fertigkeit des Zauberers.
+6,Hakki,Selbst (ÄP 8) - Lösche Effekt mit Hälfte\nder aktuellen HP.
+7,Zurückkehren,Ein Verbündeter (ÄP 20) - Charakterwiederbelebung\nmit 25 % HP.
+8,Serum,Ein Verbündeter (ÄP 6) - Turbostatus-\nEffektwiderstand 10 %.
+9,Gesch runter,Ein Gegner (ÄP 4) - Geringe Geschicklichkeit und\nlangsameres Ausweichen von B- oder G-Gegnern.
+10,Kraft runter,Ein Gegner (ÄP 4) - Geringerer physischer\nAngriff von B- oder G-Gegnern.
+11,Pabw runter,Ein Gegner (ÄP 4) - Geringere physische\nAbwehr von B- oder G-Gegnern.
+12,Äther runter,Ein Gegner (ÄP 4) - Geringerer Ätherangriff\nvon B- oder G-Gegnern.
+13,Äabw runter,Ein Gegner (ÄP 4) - Geringere Ätherabwehr\nvon B- oder G-Gegnern.
+14,Sensorenbruch,Ein Gegner (ÄP 4) - Geringere Geschicklichkeit\nund langsameres Ausweichen von M-Gegnern.
+15,Armbruch,Ein Gegner (ÄP 4) - Geringerer physischer\nAngriff von M-Gegnern.
+16,Panzerbruch,Ein Gegner (ÄP 4) - Geringere physische\nAbwehr von M-Gegnern.
+17,Strahlbruch,Ein Gegner (ÄP 4) - Geringerer Ätherangriff\nvon M-Gegnern.
+18,Schildbruch,Ein Gegner (ÄP 4) - Geringere Ätherabwehr\nvon M-Gegnern.
+19,Müllstrahl,Ein Gegner (ÄP 4) - 20 %ige Chance\nauf Abbruch von M Aktion.
+20,Infektion,Ein Gegner (ÄP 4) - Geringerer Statuswiderstand\nvon B- oder G-Gegnern.
+21,Neblig,Ein Gegner (ÄP 6) - Blocken von Ätherzauber\nvon B- oder G-Gegnern.
+22,Donnerschleier,Ein Verbündeter (ÄP 4) - Reduzieren des\nelektrischen Schadens um 25 %.
+23,Flammenschleier,Ein Verbündeter (ÄP 4) - Reduzierung des\nFlammenschadens um 25 %.
+24,Eisschleier,Ein Verbündeter (ÄP 4) - Reduzierung des\nEisschadens um 25 %.
+25,Auraschleier,Ein Verbündeter (ÄP 4) - Reduzierung von\nAura- und Strahlschaden um 25 %.
+26,Explosionsschleier,Verdoppelter Schleiereffekt und gesteigerte\nÄthererholung um 25 %.
+27,Flammenschwert,Ein Verbündeter (ÄP 4) - Hinzufügen von Flammen\nzu nichtelementaren Angriffen.
+28,Donnerschwert,Ein Verbündeter (ÄP 4) - Hinzufügen von Donner\nzu nichtelementaren Angriffen.
+29,Eisschwert,Ein Verbündeter (ÄP 4) - Hinzufügen von Eis\nzu nichtelementaren Angriffen.
+30,Auraschwert,Ein Verbündeter (ÄP 4) - Hinzufügen von Aura\nzu nichtelementaren Angriffen.
+31,Flammendeton.,Ein Gegner/E/Flamme (ÄP 6)\nFlammenätherangriff.
+32,Eisdetonation,Ein Gegner/E/Eis (ÄP 6)\nEisätherangriff.
+33,Donnerdetonation,Ein Gegner/E/Donner (ÄP 6)\nDonnerätherangriff.
+34,Auradetonation,Ein Gegner/E/Aura (ÄP 6)\nAuraätherangriff.
+35,Mirakelstern,Ein Gegner/E/Keiner (ÄP 8)\nNichtelementarer Ätherangriff.
+36,Himmelsregen,Alle Gegner/E/Aura (ÄP 18)\nAuraätherangriff.
+37,Vernichtung,"Ein Gegner/E/Keine (ÄP 18) - Nichtelement. \nÄtherangriff, Löschen v. Statuseffekten."
+38,Gebet,Selbst (ÄP 16)\nErhalten eines Himmelsgeschenks.
+39,Vorrat 1,Ein Verbündeter (ÄP 4)\nSteigern des Vorrats um 1.
+40,Turbo 1,Selbst (ÄP 8)\nTurbozähler wird um 1 gesteigert.
+41,Schnell,Ein Verbündeter (ÄP 10)\nRundensteigerung 25 %.
+42,Analysieren,Ein Gegner (ÄP 4)\nAnalysiere Gegner.
+43,Psychoraub,Ein Gegner (ÄP 4)\nStehlen eines Objektes.
+44,Ladungszeit,Selbst (ÄP 4)\nVerdoppelte Regeneration (1Mal).
+45,Fluch,"Ein Gegner (ÄP 18) - Angreifender Gegner erhält\ndenselben Schaden, wie den, den er anrichtet."
+46,Sicherheitsstufe,Ein Verbündeter (ÄP 20)\nÜberleben mit 1 HP (1Mal).
+47,Bester Verbündeter,Ein Verbündeter (ÄP 60)\nAutowiederbelebung und Erholung aller HP (1Mal).
+48,Angreifer,Selbst (ÄP 4) - Steigern des physischen \nAngriffs und Senken der physischen Abwehr.
+49,Verteidiger,Selbst (ÄP 4) - Senken des physischen \nAngriffs und Steigern der physischen Abwehr.
+50,Ätherspeer,Selbst (ÄP 4) - Steigern des Ätherangriffs \nund Senken der Ätherabwehr.
+51,Ätherschild,Selbst (ÄP 4) - Senken des Ätherangriffs \nund Steigern der Ätherabwehr.
+52,Erde-Sturm,Alle Gegner/E/Keiner (ÄP 8)\nÄtherkraft aus Erde Kaisers Armen.
+53,Erde-Strahl,Alle Gegner/E/B (ÄP 8)\nÄtherkraft aus Erde Kaisers Kopf.
+54,Erde-Beben,Alle Gegner/E/Keiner (ÄP 8)\nÄtherkraft aus Erde Kaisers Beinen.
+55,Erde-Kaiser-Zorn,Alle Gegner/E/Hieb (ÄP 50)\nErde-Kaiser-Zorn mit dem Kaiserschwert.
+56,Erde-Kaiser-Zorn,Alle Gegner/E/Schuss (ÄP 50)\nErde-Kaiser-Zorn mit dem Armbohrer.
+57,Erde-Kaiser-Zorn,Alle Gegner/E/Donner (ÄP 50)\nErde-Kaiser-Zorn mit dem Kaisergewehr.
+58,-,-
+59,-,-
+60,Doppel-Medica,Alle Verbündeten (Medica x2)\nGeringe HP-Erholung.
+61,Doppel-Medica 2,Alle Verbündeten (Medica 2 x2)\nMittlere HP-Erholung.
+62,Doppel-Auffr. L,Alle Verbündeten (Auffrischen L x2)\nEntfernen von L Statuseffekt.
+63,Doppel-Auffr. H,Alle Verbündeten (Auffrischen H x2)\nEntfernen von H Statuseffekt.
+64,XSB Gesch,Alle Gegner (Gesch runter x2) - Geringere Geschickl.\nund langs. Ausweichen von B- oder G-Gegnern.
+65,XSB Kraft,Alle Gegner (Kraft runter x2) - Geringerer\nphysischer Angriff von B- oder G-Gegnern.
+66,XSB Abw,Alle Gegner (P Abw. runter x2) - Geringere\nphysische Abwehr von B- oder G-Gegnern.
+67,XSB Äther,Alle Gegner (Äther runter x2)\nGeringerer Ätherangriff bei B- oder G-Gegnern. 
+68,XSB Äabw,Alle Gegner (Äabw runter x2) - Geringere\nÄtherabwehr bei B- oder G-Gegnern. 
+69,XBK Sensoren,Alle Gegner (Sensorenbruch x2) - Geringere\nGeschicklichk. und langs. Ausweichen bei M-Gegnern. 
+70,XBK Arme,Alle Gegner (Armbruch x2) - Geringere\nphysische Abwehr von M-Gegnern. 
+71,XBK Panzer,Alle Gegner (Panzerbruch x2) - Geringere\nphysische Abwehr von M-Gegnern.
+72,XBK Strahl,Alle Gegner (Strahlbruch x2)\nGeringerer Ätherangriff von M-Gegnern.
+73,XBK Schild,Alle Gegner (Schildbruch x2)\nGeringere Ätherabwehr von M-Gegnern. 
+74,Müllstrahl,Alle Gegner (Müllstrahl x2) - 20 %ige Chance\nauf Abbruch einer M-Gegner-Aktion.
+75,Verlorener Nebel,Alle Gegner (neblig x2) - Blocken von\nÄtherzauber von B- oder G-Gegnern. 
+76,Donnerwall,Alle Verbündeten (Donnerschleier x2)\nReduzieren des elektr. Schadens um 25 %.
+77,Flammenwall,Alle Verbündeten (Flammenschleier x2)\nReduzieren des Flammenschadens um 25 %.
+78,Eiswall,Alle Verbündeten (Eisschleier x2)\nReduzieren des Eisschadens um 25 %.
+79,Aurawall,Alle Verbündeten (Auraschleier x2)\nReduz. von Aura- und Strahlschaden um 25 %.
+80,Flammensturm,Alle Gegner/E/Feuer (Flammendetonation x2)\nFlammenätherangriff.
+81,Donnersturm,Alle Gegner/E/Donner (Donnerdetonation x2)\nDonnerätherangriff.
+82,Eissturm,Alle Gegner/E/Eis (Eisdetonation x2)\nEisätherangriff.
+83,Aurasturm,Alle Gegner/E/Aura (Auradetonation x2)\nAuraätherangriff.
+84,Wundersterne,Alle Gegner/E/Keiner (Miralekstern x2)\nNichtelementarer Ätherangriff.
+85,Flammenexplosion,Ein Gegner/E/Feuer (Flamen- + Auradetonation)\nFlammenätehrangriff.
+86,Donnerexplosion,Ein Gegner/E/Donner (Donner- + Auradetonation)\nDonnerätherangriff.
+87,Eisexplosion,Ein Gegner/E/Eis (Eis- + Auradetonation x2)\nEisätherangriff.
+88,Seltene Tasche,Ein Gegner (Analysieren + Psychoraub)\nGegner analysieren und seltenes Objekt stehlen.
+89,-,-
+90,-,-
+91,-,-
+92,-,-
+93,-,-
+94,-,-
+95,-,-
+96,-,-
+97,-,-
+98,-,-
+99,-,-
+100,-,-
+101,-,-
+102,-,-
+103,-,-
+104,-,-
+105,-,-
+106,-,-
+107,-,-
+108,-,-
+109,-,-

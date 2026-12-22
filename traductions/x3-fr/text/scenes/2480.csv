@@ -1,0 +1,6 @@
+id,context,original,text
+2480:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2480:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2480:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2480:125,Transport Conveyor Belt,[Transport Conveyor Belt]Press the switch?<f>,[Tapis Roulant]Appuyer sur le bouton ?<f>
+2480:126,Transport Conveyor Belt,[Transport Conveyor Belt]It is currently in motion.,[Tapis Roulant]En cours de fonctionnement.

@@ -1,0 +1,10 @@
+id,context,original,text
+sc8010:9,cfe.setMes,"Gaignun, we're headed for 2089.\nTell Helmer to send backup!","Gaignun, on se dirige vers le point 2089. Dis à \nHelmer d'envoyer des renforts !"
+sc8010:10,cfe.setMes,Hey! Gaignun!,"Hé, Gaignun !"
+sc8010:11,cfe.setMes,Sorry. What's your heading?,Désolé. Quel est votre cible ?
+sc8010:12,cfe.setMes,2089!,2089 !
+sc8010:13,cfe.setMes,Got it!,Compris !
+sc8010:14,cfe.setMes,Strange...What was I just doing?,C'est étrange... Qu'est-ce que j'étais en train de \nfaire ?
+sc8010:15,cfe.setMes,Understood. I've already dispatched someone.\nI'll have him head to that point immediately.,"Compris, j'ai déjà envoyé quelqu'un. Je vais lui dire \nde se diriger vers ce point immédiatement."
+sc8010:16,cfe.setMes,Damn.,Zut.
+sc8010:17,cfe.setMes,It's not even safe on land anymore.,"Maintenant, même sur terre, c'est dangereux."

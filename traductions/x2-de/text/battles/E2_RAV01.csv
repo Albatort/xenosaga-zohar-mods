@@ -1,0 +1,12 @@
+id,context,original,text
+E2_RAV01:0,bat.namePut,$zoom13;Maximilian G4 (Pierce),$zoom13;Maximilian G4 (Schuss)
+E2_RAV01:1,bat.namePut,$zoom13;Grenade (Fire),$zoom13;Granate (Feuer)
+E2_RAV01:2,bat.namePut,$zoom13;Hyams P88R (Pierce),$zoom13;Hyams P88R (Schuss)
+E2_RAV01:3,bat.namePut,$zoom13;Flash Grenade (L Blind),$zoom13;Blitzgranate (L Blend)
+E2_RAV01:4,bat.namePut,$zoom13;Double Tap (Pierce),$zoom13;Doppelloch (Schuss)
+E2_RAV01:5,bat.namePut,$zoom13;Full Magazine Shot (Pierce),$zoom13;Voller Magazinschuss (Schuss)
+E2_RAV01:7,bat.namePut,$zoom13;Retreat (Fire),$zoom13;Rückzug (Feuer)
+E2_RAV01:9,bat.namePut,$zoom13;Point Blank Rapid-Fire (Strike/Pierce),$zoom13;Schneller Nahangriff (Schlag/Schuss)
+E2_RAV01:10,bat.msgPut,$zoom15;$col7AF9FB;Increased laser output.,$zoom15;$col7AF9FB;Erhöhter Laserausstoß
+E2_RAV01:11,bat.namePut,$zoom13;Penetrating Laser (Beam),$zoom13;Durchdringender Laser (Strahl)
+E2_RAV01:12,bat.namePut,$zoom13;Head Hunt (Strike/Beam),$zoom13;Kopfjagd (Schlag/Strahl)

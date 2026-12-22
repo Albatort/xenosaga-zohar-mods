@@ -1,0 +1,8 @@
+id,context,original,text
+9242:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9242:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9242:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9242:115,Jr.,[Jr.]The emulators vanished.<f>,[Jr.]Les émulateurs ont disparu.<f>
+9242:117,Jin,[Jin]The room's resonation seems to\nhave stopped as well. MOMO?<f>,[Jin]La résonance semble s'être\narrêtée. MOMO ?<f>
+9242:119,MOMO,"[MOMO]Yes, the spatial distortion is steadily\nreturning to normal.<f>","[MOMO]Oui, la distorsion spatiale\nrevient à la normale.<f>"
+9242:121,Jr.,[Jr.]Okay. Let's go stop all the\nremaining emulators.<f>,[Jr.]Ok. Allons arrêter les émulateurs\nrestants.<f>

@@ -1,0 +1,8 @@
+id,context,original,text
+sc1250:2,Samuel,"[Samuel]You bastards! I don't know who the hell you are, but stop destroying our city!","[Samuel]Ihr Schweinehunde! Ich weiß nicht, wer zum Teufel ihr seid, aber hört auf, unsere schöne Stadt zu zerstören!"
+sc1250:3,Monica,[Monica]Toto! You'll be safe there! Don't move until Mommy says it's okay!,"[Monica]Toto! Hier bist du in Sicherheit! Beweg dich erst wieder, wenn Mami es dir sagt!"
+sc1250:4,Toto,"[Toto]Mommy, help! Mommy, help! Mommy, help! Mommy, Mommy, help! Mommy, *Sob* Help! Mommy! Aaah!","[Toto]Mami, Hilfe! Mami, Hilfe! Mami, Hilfe! Mami, Mami, Hilfe! Mami, *Schluchz* Hilf mir! Mami! Aaah!"
+sc1250:5,Marco,[Marco]How did I get mixed up in this? I guess I'm just an unlucky old man...,"[Marco]Wie bin ich bloß hier reingeraten? Ich schätze, ich bin einfach ein alter Mann, der vom Pech verfolgt wird ..."
+sc1250:6,Toshie,[Toshie]The phones aren't working. I hope everyone at home is all right.,[Toshie]Die Telefone funktionieren nicht mehr. Hoffentlich geht es zuhause allen gut.
+sc1250:8,talk.msgDtl,Use the elevator?,Den Fahrstuhl benutzen?
+sc1250:9,talk.menuAddItem,Yes\nNo,Ja\nNein

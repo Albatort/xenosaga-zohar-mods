@@ -1,0 +1,52 @@
+id,context,original,text
+1650:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1650:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1650:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1650:112,Kinsey,[Kinsey]<l3>The consecutive operation time of\nthe<kinterstellar weapon system>\nwhen engaging Gnosis is...<w45>,[Kinsey]<l3>La durée effective du\n<ksystème d'armement interstellaire>\nlorsqu'il engage des Gnosis est de...<w45>
+1650:113,"extalk.KeyWait, keyword of a <k...> tag",interstellar weapon system,système d'armement interstellaire
+1650:114,Kinsey,[Kinsey]<l3>Hmm?<w15> Eavesdropping is\nan admirable habit!<w15> Please\nforget what I was saying.<w45>,[Kinsey]<l3>Hum ?<w15> Comme c'est agréable de se\nfaire espionner !<w15> Ne tenez pas\ncompte de ce que je viens de dire.<w45>
+1650:115,Kinsey,"[Kinsey]<l3>Both Omega and TP-XX are very\nclose to completion, yet they're still\nnot ready for <kbattlefield deployment>.<w45>",[Kinsey]<l4>Omega et le TP-XX sont bientôt\nterminés. Mais ils ne sont pas\nencore prêts pour être\n<kdéployés sur le champ de bataille>.<w45>
+1650:116,"extalk.KeyWait, keyword of a <k...> tag",battlefield deployment,déployés sur le champ de bataille
+1650:117,Kinsey,"[Kinsey]<l4>Projecting from the recent expansion\nof the Gnosis phenomenon, I have a\nbad feeling that we human beings have\nonly a little time left.<w45>","[Kinsey]<l4>Au regard de la récente expansion\ndu phénomène Gnosis, j'ai bien peur\nqu'il ne reste plus beaucoup de\ntemps à l'espèce humaine.<w45>"
+1650:118,Henry,[Henry]<l2>Wow!<w15> That <kTP-XX> is\na freakin' monster!<w45>,[Henry]<l2>Waouh !<w15> Ce <kTP-XX>\nest effrayant !<w45>
+1650:120,Henry,[Henry]<l3>The potential it displayed in\nthat mock battle was greater\nthan we expected!<w45>,[Henry]<l2>Ses capacités vont au-delà\nde nos espérances !<w45>
+1650:121,Henry,"[Henry]<l3>Oh!<w15> Are you Vector's staff?<w15>\nI'm sorry, I was just excited. Please\ndon't be offended.<w45>","[Henry]<l4>Oh !<w15> Vous faites partie de\nVector ?<w15> Je suis navré, je\nme suis laissé emporter.\nN'y voyez aucune offense.<w45>"
+1650:122,Henry,[Henry]<l2>Are you concerned about the <kGnosis>\nused in today's mock battle?,[Henry]<l3>Est-ce que l'utilisation des\n<kGnosis>pour le test\nd'aujourd'hui vous préoccupe ?
+1650:124,Henry,"[Henry]<l4>I've heard that in addition to those,\nthere are dozens of different types of\nGnosis being held in the underground\ncontainment area.<w45>","[Henry]<l3>Il parait qu'en plus de ceux là,\nil y en a des tas de différents\ntypes dans la zone de confinement.<w45>"
+1650:125,Luft,[Luft]<l3>(I've been wondering for\na while now about what's inside\nthat <kbox>.)<w45>,[Luft]<l3>(Ca fait un moment que\nj'aimerais savoir ce qu'il\ny a dans cette <kboite>.)<w45>
+1650:126,"extalk.KeyWait, keyword of a <k...> tag",box,boite
+1650:127,Luft,"[Luft]<l4>(I want to open it, but if the\nchild sees me, it might turn\ninto trouble.<w15> Maybe I'll sneak\nin here when no one's around.)<w45>","[Luft]<l5>(Je voudrais l'ouvrir, mais si\nl'enfant me voit faire, je\npourrais avoir des problèmes.\n<w15>Je reviendrai lorsqu'il n'y aura\nplus personne.)<w45>"
+1650:128,Ally,[Ally]<l2>I wonder if <kthis Omega> will also\nfail to stand up to real combat.<w45>,[Ally]<l2>Je me demande si <kcet Omega>\nva résister au combat réel.<w45>
+1650:129,"extalk.KeyWait, keyword of a <k...> tag",this Omega,cet Omega
+1650:130,Ally,"[Ally]<l5>The Zohar Project has built a variety\nof Omegas so far.<w15> But for one\nreason or another, none of them have\never made it to real-world\ndeployment.<w45>","[Ally]<l4>Plusieurs Omega ont été construits\npour le Projet Zohar.<w15> Mais à chaque\nfois, pour une raison ou une autre,\naucun n'a participé à un combat réel.<w45>"
+1650:131,Ally,[Ally]<l2>I hope they're properly recording\nthe pilot's <kbasic algorithm data>.<w45>,[Ally]<l2>J'espère qu'ils ont bien enregistré\nles <kalgorithmes de base>du pilote.<w45>
+1650:132,"extalk.KeyWait, keyword of a <k...> tag",basic algorithm data,algorithmes de base
+1650:133,Ally,[Ally]<l2>We create an A.I. based\non the collected pilot data.<w45>,[Ally]<l2>Nous avons créé une I.A. à partir\ndes données collectées sur le pilote.<w45>
+1650:134,Ally,"[Ally]<l4>I think it's a measure to reduce risk\nwhen the pilot is unable to control the\ncraft, as well as a step toward the\npossible mass production of Omega.<w45>",[Ally]<l5>C'est une mesure prise aussi bien\npour réduire les risques du pilote\nlorsqu'il est incapable de contrôler\nl'Omega que de préparer une production\nde masse.<w45>
+1650:135,Emmet,"[Emmet]<l3>To be honest, having this many\n<kFederation top brass> here\nmakes me nervous.<w45>","[Emmet]<l3>Pour être honnête, avoir\ntous ces <khauts gradés>\nici me rend nerveux.<w45>"
+1650:136,"extalk.KeyWait, keyword of a <k...> tag",Federation top brass,hauts gradés
+1650:137,Emmet,[Emmet]<l4>I heard there's even someone from\nthe Contact Subcommittee here!\nAnd I was so looking forward to just\nanother normal mock battle.<w45>,[Emmet]<l4>Il y a même une personne\ndu Sous-comité de Contact !\nMoi qui était impatient\nde faire un nouveau test...<w45>
+1650:138,Emmet,[Emmet]<l2>Hmm? Are the <ktop brass>\ngone now?<w45>,[Emmet]<l2>Hum ? Tout le <kgratin>\nest parti ?<w45>
+1650:139,"extalk.KeyWait, keyword of a <k...> tag",top brass,gratin
+1650:140,Emmet,[Emmet]<l4>I was naive.<w15> I should have\nknown that a demonstration at\nthe Fourth Performance Grounds\nhad to be something important.<w45>,[Emmet]<l4>J'ai été naïf.<w15> J'aurais dû savoir\nq'une démonstration sur le Terrain\nd'Essai numéro Quatre allait être\nimportante.<w45>
+1650:141,Gregory,[Gregory]<l2>Do they really understand the\nmeaning of today's <kdemonstration>?<w45>,[Gregory]<l3>Est-ce qu'ils mesurent\nbien l'importance de\ncette <kdémonstration>?<w45>
+1650:142,"extalk.KeyWait, keyword of a <k...> tag",demonstration,démonstration
+1650:143,Gregory,"[Gregory]<l4>TP-XX is humanity's hope.\nIf we don't hurry its completion,\nit won't be long before mankind\nis exterminated by the Gnosis.<w45>","[Gregory]<l5>Le TP-XX est notre seul espoir.\nSi nous ne nous dépêchons pas de\nle terminer, il ne faudra pas\nlongtemps aux Gnosis pour\nexterminer la race humaine.<w45>"
+1650:144,Gregory,"[Gregory]<l2>For some reason, everyone's\n<kstopped talking> to me.<w45>","[Gregory]<l2>Pour une raison que j'ignore,\nplus personne <kne me parle>.<w45>"
+1650:145,"extalk.KeyWait, keyword of a <k...> tag",stopped talking,ne me parle
+1650:146,Gregory,[Gregory]<l1>What did I do?<w45>,[Gregory]<l1>Qu'est-ce que j'ai pu faire ?<w45>
+1650:147,Sobieski,"[Sobieski]<l4>Omega Res Novae...<w15>the true\nOmega, modeled after the Omega\ntechnology possessed by the\n<kImmigrant Fleet>.<w45>",[Sobieski]<l4>Omega Res Novae...<w15> Le vrai\nOmega construit d'après la\ntechnologie Omega détenu par\nla <kFlotte des Immigrants>.<w45>
+1650:148,"extalk.KeyWait, keyword of a <k...> tag",Immigrant Fleet,Flotte des Immigrants
+1650:149,Sobieski,"[Sobieski]<l4>The Galaxy Federation government\nhas a suitable pilot, so is clearly at the\nadvantage.<w15> All that's left is for the\ntwo to link properly.<w45>","[Sobieski]<l5>Le gouvernement de la Fédération\nGalactique possède un pilote\nadapté, ce qui est un avantage.\n<w15>Il ne reste plus qu'à ce que le\nlien entre les deux se face.<w45>"
+1650:150,Sobieski,[Sobieski]<l3>It's an odd story.<w15> It had to have\nbeen Mr. <kDmitri> who obtained the\nOmega data from the Immigrant Fleet.<w45>,[Sobieski]<l4>Quelle drôle d'histoire.<w15> C'est\nM. <kDmitri>qui a récupéré les\ndonnées Omega de la Flotte des\nImmigrants.<w45>
+1650:152,Sobieski,[Sobieski]<l4>He was known in the Federation\nfor being aggressive and violent.\nHow did he go about making contact\nwith the Immigrant Fleet?<w45>,"[Sobieski]<l5>Dans la Fédération, il était connu\npour être agressif et violent.\nComment a-t-il fait pour rentrer\nen contact avec la Flotte des\nImmigrants ?<w45>"
+1650:153,Ian,[Ian]<l2>Just what kind of human being\nis able to pilot that monster?<w45>,[Ian]<l2>Mais qui est capable de\npiloter un tel monstre ?<w45>
+1650:154,Sienna,"[Sienna]<l4>Mmm, that sort of information doesn't make\nit to me. But I'd imagine he's a Realian with\nspecially strengthened <kpiloting ability>\nor something.<w45>","[Sienna]<l4>Hum, je n'ai pas connaissance de\nce type d'information. Mais j'imagine\nque ça doit être un Realian avec des\n<kcapacités de pilotage> augmentées.<w45>"
+1650:155,"extalk.KeyWait, keyword of a <k...> tag",piloting ability,capacités de pilotage
+1650:156,Ian,"[Ian]<l3>Whatever he is, when you analyze the\ncollected data, it looks like it would\nbe enough to make any pilot go insane.<w45>","[Ian]<l3>Quoi qu'il en soit, l'analyse des\ndonnées révèle que n'importe\nquel pilote perdrait la raison.<w45>"
+1650:157,Sienna,"[Sienna]<l3>Yes. When you think about that,\nI suppose there's no question that\nhe's not a normal human being.<w45>","[Sienna]<l3>Oui. Quand on y réfléchit, il ne\nfait aucun doute qu'il ne doit\npas être un humain ordinaire.<w45>"
+1650:158,Ian,[Ian]<l2>I just got the news.<w15>\nOmega's pilot is doing fine!<w45>,[Ian]<l2>Je viens d'apprendre que le pilote\nde l'Omega va très bien !<w45>
+1650:159,Sienna,"[Sienna]<l4>With Omega's frame, I didn't\nexpect any physical damage to\nreach the pilot, but...<w15>he's one\n<ktough pilot>.<w45>","[Sienna]<l4>Avec le châssis de l'Omega,\nje ne m'attendais pas à ce\nqu'il soit blessé, mais...\n<w15>C'est un <ksacré pilote>.<w45>"
+1650:160,"extalk.KeyWait, keyword of a <k...> tag",tough pilot,sacré pilote
+1650:161,Ian,"[Ian]<l5>This isn't something I can\nsay in public, but before that\npilot was chosen, apparently\nthere were several previous\npilots.<w45>","[Ian]<l4>Ce n'est pas quelque chose à\ndire en public, mais avant que ce\npilote soit choisi, il y en a eu\nplusieurs autres.<w45>"
+1650:162,Sienna,[Sienna]<l3>Yes.<w15> I heard that none\nof them ever returned to a\nnormal mental state.<w45>,[Sienna]<l3>Oui.<w15> J'ai entendu dire que les\nautres n'avaient pas recouvré\nla raison.<w45>

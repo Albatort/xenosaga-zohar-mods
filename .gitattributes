@@ -1,0 +1,3 @@
+# Garder chaque fichier octet pour octet : les CSV ont des fins de ligne CRLF et des
+# retours à la ligne simples dans leurs cellules, qu'une conversion confondrait.
+* -text

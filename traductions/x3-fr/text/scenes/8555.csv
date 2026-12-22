@@ -1,0 +1,60 @@
+id,context,original,text
+8555:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8555:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8555:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8555:113,Jin,"[Jin]Hmm. You're recovering smoothly,<f>","[Jin]Hmm. Vous êtes en bonne voie de\nguérison,<f>"
+8555:115,Jin,[Jin]but you should stay in bed for a\nwhile longer.<f>,[Jin]mais vous devriez encore rester\nau lit.<f>
+8555:117,Virgil,[Virgil]Like I needed your help. Who the hell\nare you people?<f>,[Virgil]Comme si j'avais besoin de votre\naide. Qui êtes-vous ?<f>
+8555:119,Virgil,"[Virgil]You aren't U-TIC and you aren't\nFederation,<f>","[Virgil]Vous n'êtes ni de l'U-TIC ni de\nla Fédération,<f>"
+8555:121,Virgil,[Virgil]but you act damn suspicious for mere\ncivilians.<f>,[Virgil]mais vous agissez bizarrement\npour de simples civils.<f>
+8555:123,Jin,"[Jin]I told you, you need to get some\nrest.<f>","[Jin]Je vous l'ai dit, vous avez\nbesoin de repos.<f>"
+8555:125,Jin,"[Jin]We can't reveal who we are for\nvarious reasons, but we aren't\nyour enemy.<f>","[Jin]Nous ne pouvons révéler notre\nidentité pour diverses raisons,\nmais nous ne sommes pas votre\nennemi.<f>"
+8555:127,Jin,[Jin]There's no need for you to cause\nyourself unnecessary stress.<f>,[Jin]Vous n'avez pas à vous stresser\ninutilement.<f>
+8555:129,Jin,[Jin]Shion?<f>,[Jin]Shion ?<f>
+8555:131,Shion,"[Shion]Wha--y-yeah, I brought Shion!<f>","[Shion]Quo... o... oui, j'ai ramené\nShion !<f>"
+8555:133,Jin,"[Jin]Oh, r-right. Wh-what brings you here?<f>","[Jin]Oh, o... oui. Qu... qu'est-ce\nqui vous amène ?<f>"
+8555:135,young Shion,"[young Shion]Um, here!<f>","[jeune Shion]Um, tiens !<f>"
+8555:137,Virgil,[Virgil]Wh-what?<f>,[Virgil]Qu... quoi ?<f>
+8555:139,Virgil,[Virgil]Flowers? For me?<f>,[Virgil]Des fleurs ? Pour moi ?<f>
+8555:141,young Shion,"[young Shion]Yeah, they bloomed real pretty.\nIt's so you'll get well!<f>","[jeune Shion]Ouais, elles sont très belles.\nC’est pour que tu ailles mieux !<f>"
+8555:143,Virgil,[Virgil]What? You've gotta be kidding. I don't\nneed them.<f>,[Virgil]Quoi ? Tu plaisantes. Je n'en\nai pas besoin.<f>
+8555:145,young Shion,[young Shion]You won't take them?<f>,[jeune Shion]Tu ne les prends pas ?<f>
+8555:147,Virgil,"[Virgil]Ah, uh, th-thanks.<f>",[Virgil]Ah... euh... m... merci.<f>
+8555:149,young Shion,[young Shion]You're welcome! I hope you get\nbetter soon!<f>,[jeune Shion]De rien ! J'espère que\ntu guériras vite !<f>
+8555:151,Virgil,"[Virgil]Dammit, this isn't me.<f>","[Virgil]Merde, ça ne me ressemble pas.<f>"
+8555:153,Shion,[Shion]Heh heh heh.<f>,[Shion]Hé hé hé.<f>
+8555:155,Virgil,[Virgil]What are you laughing at?!<f>,[Virgil]Qu'est-ce qui vous fait rire ?<f>
+8555:157,Shion,"[Shion]I'm sorry. It's just, you looked so\ndifferent from when we first met.<f>",[Shion]Je suis désolée. C'est que...\nvous étiez tellement différent\nla première fois que nous nous\nsommes rencontrés.<f>
+8555:159,Virgil,"[Virgil]Well, excuse me for looking silly holding\nsome flowers.<f>","[Virgil]Hé bien, excusez-moi d’avoir\nl’air ridicule avec des fleurs.<f>"
+8555:161,Shion,[Shion]Not at all. You look good with\nthem.<f>,[Shion]Pas du tout.\nCa vous va bien.<f>
+8555:163,Virgil,[Virgil]Damn it.<f>,[Virgil]Bon sang.<f>
+8555:165,Febronia,[Febronia]Sounds like you're having fun.<f>,[Febronia]Ca s'amuse bien ici.<f>
+8555:167,young Shion,[young Shion]Feb!<f>,[jeune Shion]Feb !<f>
+8555:171,Febronia,[Febronia]I'm glad you recovered.<f>,[Febronia]Heureuse de voir que vous allez\nmieux.<f>
+8555:173,Virgil,"[Virgil]Don't come any closer to me, Realian!<f>","[Virgil]Ne t'approche pas de moi,\nRealian !<f>"
+8555:175,Shion,[Shion]Virgil?!<f>,[Shion]Virgil !<f>
+8555:177,Virgil,[Virgil]That's a U-TIC Realian.<f>,[Virgil]C'est un Realian de l'U-TIC.<f>
+8555:179,Virgil,[Virgil]Do you know how many of my\ncomrades have died because of\nthem?!<f>,[Virgil]Vous savez combien de mes camarades\nsont morts à cause d'eux ?<f>
+8555:181,Shion,"[Shion]Virgil, stop it. She saved your life!<f>","[Shion]Virgil, arrêtez. Elle vous a sauvé\nla vie !<f>"
+8555:183,Virgil,[Virgil]I didn't ask for that!<f>,[Virgil]Je n'ai rien demandé !<f>
+8555:185,Virgil,"[Virgil]It makes me sick, thinking I've got a\npart of you in me!<f>",[Virgil]Ca me rend malade de savoir que\nj'ai une part de toi en moi !<f>
+8555:187,Virgil,"[Virgil]If I could move right now, I'd kill myself.<f>","[Virgil]Si je pouvais bouger, je me\nsuiciderais.<f>"
+8555:189,Shion,[Shion]Virgil! That's enough!<f>,[Shion]Virgil ! C'en est assez !<f>
+8555:191,Virgil,[Virgil]This is none of your business.<f>,[Virgil]Ca ne vous regarde pas.<f>
+8555:193,Febronia,[Febronia]Please don't say such sad things.\nEveryone worked so hard to save\nyour life.<f>,"[Febronia]S'il vous plaît, ne dites pas de\ntelles choses. Tout le monde a\nbeaucoup donné pour vous sauver\nla vie.<f>"
+8555:195,Febronia,[Febronia]Please don't speak so lightly\nabout throwing it away.<f>,[Febronia]Ne le prenez pas à la légère.<f>
+8555:197,Virgil,[Virgil]What would a Realian know about\nthe value of human life?!<f>,[Virgil]Qu'est-ce qu'un Realian peut\nsavoir sur la valeur de la vie\nhumaine ?<f>
+8555:199,Febronia,[Febronia]It's true that I'm a Realian.<f>,[Febronia]C'est vrai que je suis un\nRealian.<f>
+8555:201,Febronia,[Febronia]We were created to serve human\nbeings.<f>,[Febronia]Nous avons été créés pour servir\nles êtres humains.<f>
+8555:203,Febronia,[Febronia]My sisters are going through\npainful experiments for that\npurpose.<f>,[Febronia]Mes sœurs subissent de douloureuses\nexpériences dans ce but.<f>
+8555:205,Febronia,"[Febronia]But I feel no hatred for human\nbeings,<f>","[Febronia]Mais je ne ressens aucune haine\nenvers les êtres humains,<f>"
+8555:207,Febronia,[Febronia]because it is the proof that we\nexist.<f>,[Febronia]parce que c'est la preuve que\nnous existons.<f>
+8555:209,Virgil,[Virgil]Give me a break. A proof you exist?<f>,[Virgil]Laisse-moi rire.\nUne preuve d'existence ?<f>
+8555:211,Virgil,[Virgil]That's just how you've been\nprogrammed.<f>,[Virgil]Ce n'est que ta programmation.<f>
+8555:213,Febronia,[Febronia]It's fine if you feel that way.<f>,[Febronia]Ce n'est pas grave si c'est ce\nque vous pensez.<f>
+8555:215,Febronia,[Febronia]But my feelings right now are\nmore than just a program.<f>,[Febronia]Mais mes sentiments ne sont pas\nqu'un programme.<f>
+8555:217,Virgil,[Virgil]Huh? Your feelings?<f>,[Virgil]Hein ? Tes sentiments ?<f>
+8555:219,Febronia,[Febronia]I want you to live.<f>,[Febronia]Je veux que vous viviez.<f>
+8555:221,Virgil,[Virgil]I'm starting to feel sick. I'm gonna\nsleep.<f>,[Virgil]Je commence à avoir la nausée.\nJe vais me reposer.<f>
+8555:225,Febronia,[Febronia]We would never want people to\nsuffer.<f>,[Febronia]Nous ne voulons faire souffrir\npersonne.<f>
+8555:227,Shion,[Shion]I know. We'll come to understand each\nother someday.<f>,[Shion]Je sais. Nous finirons par nous\ncomprendre un jour.<f>

@@ -1,0 +1,81 @@
+id,description,name
+1,Redonne une petite\nquantit{e9} de PV.,M{e9}dic P
+2,Redonne une quantit{e9}\nmoyenne de PV.,M{e9}dic M
+3,Redonne une grande\nquantit{e9} de PV.,M{e9}dic G
+4,Redonne une petite\nquantit{e9} de PV {e0} toute\nl'{e9}quipe.,M{e9}dic P tous
+5,Redonne une quantit{e9}\nmoyenne de PV {e0} toute\nl'{e9}quipe.,M{e9}dic M tous
+6,Redonne une grande\nquantit{e9} de PV {e0} toute\nl'{e9}quipe.,M{e9}dic G tous
+7,Redonne une {e9}norme quantit{e9}\nde PV {e0} toute\nl'{e9}quipe.,M{e9}dic total
+8,Ressuscite et redonne\nune quantit{e9} moyenne de PV.,Inversion M
+9,Ressuscite et redonne\nune grande quantit{e9} de PV.,Inversion G
+10,R{e9}duit un peu la jauge\nde rupture.,Soin rupture P
+11,R{e9}duit la jauge\nde rupture.,Soin rupture M
+12,R{e9}duit grandement la jauge\nde rupture.,Soin rupture G
+13,D{e9}sactive l'am{e9}lioration\nde tous les ennemis.,Dissipation
+14,Soigne les effets\nde tous les alli{e9}s.,R{e9}cup{e9}ration
+15,Ressuscite auto avec 50%\ndes PV (1 fois).,S{e9}curit{e9}
+16,Ressuscite auto avec tous\nles PV (1 fois).,Meilleur alli{e9}
+17,R{e9}cup{e8}re une petite quantit{e9}\nde PV {e0} chaque tour.,Recover PV
+18,R{e9}cup{e8}re une petite quantit{e9}\nde PE {e0} chaque tour.,Recover PE
+19,R{e9}cup{e8}re une petite quantit{e9}\nde LR {e0} chaque tour.,R{e9}cup. rupture
+20,Augmente la puissance\nd'attaque et d'ether pour\ntous les alli{e9}s.,Offensive
+21,Augmente la d{e9}fense physique\net d'ether pour tous les\nalli{e9}s.,D{e9}fensive
+22,Augmente la pr{e9}cision et\nl'esquive de tous les alli{e9}s.,{c9}quilibre
+23,Augmente la vitesse de tous\nles alli{e9}s.,C{e9}l{e9}rit{e9}
+24,Empoisonne un ennemi.,Poison
+25,R{e9}duit la puissance des\nattaques physiques de tous\nles ennemis.,R{e9}duction Force
+26,R{e9}duit la puissance des\nethers de tous les ennemis.,R{e9}duction {c9}ther
+27,R{e9}duit la d{e9}fense physique\nde tous les ennemis.,R{e9}duction D{e9}f P
+28,R{e9}duit la d{e9}fense ether\nde tous les ennemis.,R{e9}duction D{e9}f E
+29,R{e9}duit la pr{e9}cision et\nl'esquive de tous les ennemis.,R{e9}duction {c9}quilibre
+30,R{e9}duit la vitesse de tous\nles ennemis.,Lenteur
+31,Bloque les techniques\nd'un ennemi.,Entrave
+32,Bloque les ethers d'un ennemi.,Brume
+33,Bloque le turbo d'un ennemi.,Verrou
+34,Renvoi les d{e9}g{e2}ts re{e7}us sur\nun ennemi.,Mal{e9}diction
+35,R{e9}duit les capacit{e9}s des\nennemis type-M et G.,Effet Hilbert
+36,Faible attaque de feu.,Trait de feu I
+37,Attaque de feu.,Trait de feu II
+38,Puissante attaque de feu.,Trait de feu III
+39,Faible attaque de feu\nsur tous les ennemis.,Inferno I
+40,Attaque de feu sur tous\nles ennemis.,Inferno II
+41,Puissante attaque de feu\nsur tous les ennemis.,Inferno III
+42,Faible attaque de glace.,Trait de glace I
+43,Attaque de glace.,Trait de glace II
+44,Puissante attaque de glace.,Trait de glace III
+45,Faible attaque de glace\nsur tous les ennemis.,Blizzard I
+46,Attaque de glace sur tous\nles ennemis.,Blizzard II
+47,Puissante attaque de glace\nsur tous les ennemis.,Blizzard III
+48,Faible attaque de foudre.,Trait de foudre I
+49,Attaque de foudre.,Trait de foudre II
+50,Puissante attaque de foudre.,Trait de foudre III
+51,Faible attaque de foudre\nsur tous les ennemis.,{c9}clair I
+52,Attaque de foudre sur tous\nles ennemis.,{c9}clair II
+53,Puissante attaque de foudre\nsur tous les ennemis.,{c9}clair III
+54,Faible attaque laser.,Trait de rayon I
+55,Attaque laser.,Trait de rayon II
+56,Puissante attaque laser.,Trait de rayon III
+57,Faible attaque laser\nsur tous les ennemis.,Satellite I
+58,Attaque laser sur tous\nles ennemis.,Satellite II
+59,Puissante attaque laser\nsur tous les ennemis.,Satellite III
+60,Faibles d{e9}g{e2}ts PV +\nredonne un peu de PV.,PV Vamp
+61,Faibles d{e9}g{e2}ts PE +\nredonne un peu de PE.,PE Vamp
+62,Chance moyenne de voler un\nobjet.,Vol d'objet rare
+63,Forte chance de voler un\nobjet.,Chasseur d'objets rares
+64,Analyse un ennemi.,Analyse
+65,Faible ether de foudre sur\ntous les ennemis.,Erde Kaiser
+66,Ether de glace sur tous\nles ennemisM.,Furie Erde Kaiser
+67,Puissant ether de feu sur\ntous les ennemis.,Erde Kaiser Sombre
+68,Attaque physique massive sur\ntous les ennemis.,Erde Kaiser Σ
+70,Attire l'attention de tous\nles ennemis.,Provocation
+71,Augmente le taux de\nturbo (soi).,D{e9}passement
+72,Augmentation des attaques\nde rupture (soi).,Briseur de c{9c}urs
+73,Effectue toujours des\nattaques critiques (soi).,Traqueur c{e9}leste
+74,Annule les d{e9}g{e2}ts\nphysiques (soi).,Marcheur des abysses
+75,Annule les d{e9}g{e2}ts de\nrupture (soi).,Stand KePEer
+76,Augmente les attaques\nphysiques et d'ether (soi).,Danseur de sang
+77,Augmente la d{e9}fense\nphysique et d'ether (soi).,Chanteur de platine
+78,Fuite r{e9}ussie\ntoujours (soi).,Vol fant{f4}me
+79,D{e9}fense r{e9}ussie\ntoujours (soi).,Garde royale
+80,Effectue toujours Vengeance\ncontre une attaque {e0} courte\nport{e9}e (soi).,Chercheur de Babylone
+81,Effectue toujours un contre\n(soi).,Plongeur spectral

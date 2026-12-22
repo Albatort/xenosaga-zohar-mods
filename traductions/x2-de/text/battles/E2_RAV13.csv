@@ -1,0 +1,20 @@
+id,context,original,text
+E2_RAV13:1,bat.msgPut,$zoom15;$colc0c0c0;Settle this once and for all!\n$col7AF9FB;Defeat him with Jin!$colc0c0c0;,$zoom15;$colc0c0c0;Bringen wir es endlich hinter uns!\n$col7AF9FB;Besiege ihn mit Jin!$colc0c0c0;
+E2_RAV13:4,bat.msgPut,$zoom15;$colc0c0c0;Margulis weaves a $col7AF9FB;pure shadow$colc0c0c0;.$colc0c0c0;,$zoom15;$colc0c0c0;Margulis webt einen $col7AF9FB;reinen Schatten$colc0c0c0;.$colc0c0c0;
+E2_RAV13:6,bat.msgPut,$zoom15;$col7AF9FB;Margulis erases the shadow!$colc0c0c0;,$zoom15;$col7AF9FB;Margulis löscht den Schatten aus!$colc0c0c0;
+E2_RAV13:10,bat.msgPut,$zoom15;$col7AF9FB;Formed first Acala Seal!\n$colc0c0c0;It feels like the surrounding spirit is tied down.$colc0c0c0;,$zoom15;$col7AF9FB;Erstes Acalasiegel gebildet!\n$colc0c0c0;Anscheinend wurde der dich umgebende Geist \ngebunden.$colc0c0c0;
+E2_RAV13:11,bat.msgPut,$zoom15;$col7AF9FB;3 more left until forced H Stop.$colc0c0c0;,$zoom15;$col7AF9FB;Noch 3 bis zum erzwungenen H-Stopp.$colc0c0c0;
+E2_RAV13:14,bat.msgPut,$zoom15;$col7AF9FB;Formed second Acala Seal!\n$colc0c0c0;Acala's protection renders the spirit powerless.$colc0c0c0;,$zoom15;$col7AF9FB;Zweites Acalasiegel gebildet!\n$colc0c0c0;Acalas Schutz macht den Geist hilflos.$colc0c0c0;
+E2_RAV13:15,bat.msgPut,$zoom15;$col7AF9FB;2 more left until forced H Stop.$colc0c0c0;,$zoom15;$col7AF9FB;Noch 2 bis zum erzwungenen H-Stopp.$colc0c0c0;
+E2_RAV13:18,bat.msgPut,$zoom15;$col7AF9FB;Formed third Acala Seal!\n$colc0c0c0;Heavenly powers shroud the spirit.$colc0c0c0;,$zoom15;$col7AF9FB;Drittes Acalasiegel gebildet!\n$colc0c0c0;Himmlische Kräfte hüllen den Geist ein.$colc0c0c0;
+E2_RAV13:19,bat.msgPut,$zoom15;$col7AF9FB;1 more left until forced H Stop.\nThe situation is dangerous!$colc0c0c0;,$zoom15;$col7AF9FB;Noch 1 bis zum erzwungenen H-Stopp.\nDie Situation ist gefährlich!$colc0c0c0;
+E2_RAV13:20,bat.namePut,$zoom13;Shakti (Slash/Pierce),$zoom13;Shakti (Hieb/Schuss)
+E2_RAV13:21,bat.namePut,$zoom13;Shiva (Slash/Pierce/Fire),$zoom13;Shiva (Hieb/Schuss/Feuer)
+E2_RAV13:22,bat.namePut,$zoom13;Syama (Thunder),$zoom13;Syama (Donner)
+E2_RAV13:23,bat.namePut,$zoom13;Rakta (Fire),$zoom13;Rakta (Feuer)
+E2_RAV13:24,bat.namePut,$zoom13;Summon Chaaya,$zoom13;Chaaya beschwören
+E2_RAV13:25,bat.namePut,$zoom13;Kalagnirudra (Strike),$zoom13;Kalagnirudra (Schlag)
+E2_RAV13:26,bat.namePut,$zoom13;Suppress Chaaya,$zoom13;Chaaya unterdrücken
+E2_RAV13:28,bat.msgPut,$zoom15;$col7AF9FB;Formed the last Acala Seal!\nThe Acala Code is complete and\nthe battle is forced to H Stop!$colc0c0c0;,$zoom15;$col7AF9FB;Letztes Acalasiegel gebildet!\nDer Acalacode ist komplett und der Kampf kommt \nzum erzwungenen H-Stopp!$colc0c0c0;
+E2_RAV13:29,bat.msgPut,$zoom15;$colc0c0c0;Margulis' shadow disappears.$colc0c0c0;,$zoom15;$colc0c0c0;Margulis' Schatten verschwindet.$colc0c0c0;
+E2_RAV13:31,bat.msgPut,$zoom15;$col7AF9FB;Margulis' HP devoured.$colc0c0c0;,$zoom15;$col7AF9FB;Margulis' HP verschlungen.$colc0c0c0;

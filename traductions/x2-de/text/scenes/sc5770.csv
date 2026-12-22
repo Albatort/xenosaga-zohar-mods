@@ -1,0 +1,29 @@
+id,context,original,text
+sc5770:2,Roy's Memory Console,[Roy's Memory Console]My memories are stored back here! Don't enter without permission! Me? I'm always waiting on the Foundation!,[Roys Speicherkonsole]Hier sind meine Erinnerungen gespeichert! Zutritt nur mit Genehmigung! Ich? Ich warte immer hier in der Stiftung!
+sc5770:3,talk.smsg,Please select a mode.,Bitte einen Modus wählen.
+sc5770:4,talk.menuAddItem,Challenge Mode\nExplanation Mode\nCancel Mode selection,Herausforderungsmodus\nErklärungsmodus\nModusauswahl abbrechen
+sc5770:5,talk.smsg,"Approach the containers and press <□> to shoot them. Shooting a container supplies or cuts power to a specific number of lights on the central barrier door. When all the lights are activated, the door will open. Please use the following list for information about the containers.","Gehe auf die Container zu und drücke <□>, um darauf zu schießen. Durch das Schießen auf einen Container wird die Stromversorgung zu einigen bestimmten Lampen an der zentralen Tür hergestellt oder abgebrochen. Sind alle Lichter an, öffnet sich die Tür. Im Folgenden findest du weitere Informationen zu den einzelnen Containern."
+sc5770:6,talk.menuAddItem,Light Blue Container\nYellow Container\nBlue Container\nRed Container\nOrange Container\nGray Container\nPurple Container\nGreen Container\nBasics of Container Shooting Part 1\nBasics of Container Shooting Part 2\nI don't need any explanations.,Hellblauer Container\nGelber Container\nBlauer Container\nRoter Container\nOrangefarbener Container\nGrauer Container\nLilafarbener Container\nGrüner Container\nGrundlagen des Schießens auf Container Teil 1\nGrundlagen des Schießens auf Container Teil 2\nIch benötige keine Erklärung.
+sc5770:7,Light Blue Container,"[Light Blue Container]What place did the Foundation's tomboy, Monique, score in the foot race at the sports meet?","[Hellblauer Container]An welchem Ort gewann der Wildfang der Stiftung, Monique, das Rennen bei der Sportveranstaltung?"
+sc5770:8,Yellow Container,[Yellow Container]What was the answer to the arithmetic problem given by Roy on the Foundation?,[Gelber Container]Wie lautete die Antwort von Roys Mathematikproblem in der Stiftung?
+sc5770:9,Blue Container,"[Blue Container]At what age did Stella, the ex-prima ballerina of Second Miltia, begin dancing?","[Blauer Container]In welchem Alter fing Stella, die frühere Primaballerina von Zweit-Miltia, an zu tanzen?"
+sc5770:10,Red Container,[Red Container]There is a theme park called Beat Shower on the Foundation. How many attractions does it have?,[Roter Container]Auf Zweit-Miltia gibt es einen Themenpark namens Schlagabtausch. Wie viele Attraktionen findest du darin?
+sc5770:11,Orange Container,"[Orange Container]Sheila, the owner of the Lavare cleaners, is about to have another child. What will this make her total number of children?","[Orangefarbener Container]Sheila, die Besitzerin der Lavare-Reinigung, erwartet ein Kind. Wie viele Kinder hat sie dann insgesamt?"
+sc5770:12,Grey Container,[Grey Container]How many different kinds of fortune flower seeds are there?,[Grauer Container]Wie viele verschiedene Arten von Glücksblumenkeimen gibt es?
+sc5770:13,Purple Container,"[Purple Container]How many times did the marine, Magnus, on Second Miltia propose to his fiancée before she accepted?","[Lilafarbener Container]Wie oft hat der Seemann Magnus auf Zweit-Miltia um die Hand seiner Verlobten angehalten, bevor sie zugestimmt hat?"
+sc5770:14,Green Container,"[Green Container]Until what age did Butch, on the Foundation, wet his bed?",[Grüner Container]Bis zu welchem Alter hat Butch aus der Stiftung ins Bett gemacht?
+sc5770:15,talk.smsg,A container cannot be shot if it will supply power to more lights than available slots or cut power from more lights than are currently lit.,"Du kannst nicht auf einen Container schießen, um mehr Lichter anzuschalten als Plätze zur Verfügung stehen oder die Stromzufuhr für mehr Lampen abzuschalten, als momentan leuchten."
+sc5770:16,talk.smsg,"You must use exactly five shots to turn on all the lights. If you use any fewer than five shots, the door will not open even if all the lights are on.","Du musst genau fünf Mal schießen, um alle Lichter zu löschen. Wenn du weniger Schüsse brauchst, öffnet sich die Tür auch dann nicht, wenn alle Lampen aus sind."
+sc5770:17,talk.smsg,Please choose Challenge Mode to begin.,Zum Beginnen bitte Herausforderungsmodus auswählen.
+sc5770:18,talk.smsg,Canceling mode selection.,Modusauswahl abgebrochen.
+sc5770:19,talk.smsg,The lock is already open.,Das Schloss ist bereits entriegelt.
+sc5770:20,talk.msgDtl,Forbidden Device initialization complete. Dive out and return to MOMO's Subconscious Domain?,Initialisierung des verbotenen Gerätes komplett. Auftauchen und in MOMOs Unterbewusstsein zurückkehren?
+sc5770:21,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc5770:22,talk.smsg,Canceling dive-out.,Auftauchen abgebrochen.
+sc5770:24,Roy,[Roy]Ahh...I spent my entire youth here! See those treasure boxes over there? My memories are stored inside one of them!,[Roy]Ahh... Ich habe meine gesamte Jugend hier verbracht! Seht ihr die Schatzkisten da drüben? Meine Erinnerungen werden in einer von ihnen aufbewahrt!
+sc5770:25,Roy,"[Roy]I asked you to bring back my memories, didn't I? Are you sure you want to leave without them?","[Roy]Ich habe euch gebeten, mir meine Erinnerungen zu bringen, nicht wahr? Wollt ihr wirklich ohne sie aufbrechen?"
+sc5770:26,talk.smsg,Shots remaining = 4,Verbleibende Schüsse = 4
+sc5770:27,talk.smsg,Shots remaining = 3,Verbleibende Schüsse = 3
+sc5770:28,talk.smsg,Shots remaining = 2,Verbleibende Schüsse = 2
+sc5770:29,talk.smsg,Shots remaining = 1,Verbleibende Schüsse = 1
+sc5770:31,talk.smsg,Lock released!!,Schloss geöffnet!!

@@ -1,0 +1,38 @@
+id,context,original,text
+9065:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9065:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9065:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9065:114,MOMO,[MOMO]Shion!<f>,[MOMO]Shion !<f>
+9065:116,Jin,"[Jin]Are you all right, Shion?<f>","[Jin]Ca va, Shion ?<f>"
+9065:118,Shion,"[Shion]Uh, I...yeah, I'm okay.<f>","[Shion]Uh, je... oui, je vais bien.<f>"
+9065:120,Shion,[Shion]Ah!<f>,[Shion]Ah !<f>
+9065:122,Jin,[Jin]Nephilim?<f>,[Jin]Nephilim ?<f>
+9065:124,Nephilim,"[Nephilim]Shion, what you seek lies ahead.<f>","[Nephilim]Shion, ce que tu cherches se\ntrouve devant toi.<f>"
+9065:126,Nephilim,"[Nephilim]If you wish to go forward, you\nmust open the door by your own\nhands.<f>","[Nephilim]Si tu souhaites continuer, tu\ndevras ouvrir la porte par\ntoi-même.<f>"
+9065:128,Shion,[Shion]What?<f>,[Shion]Quoi ?<f>
+9065:130,Nephilim,[Nephilim]This room was sealed by the will\nof a woman who was able to call\nupon the power of God.<f>,[Nephilim]Cette pièce a été scellée par\nl'esprit d'une femme qui pouvait\ninvoquer la puissance de Dieu.<f>
+9065:132,Nephilim,[Nephilim]She did this to prevent what\nlies ahead from falling into the\nhands of mankind.<f>,[Nephilim]Elle a fait cela pour éviter que\nce qui nous attend ne tombe entre\nles mains de l'humanité.<f>
+9065:134,Nephilim,"[Nephilim]If her consciousness does not\nawaken, you cannot reach the\ntruth that lies ahead.<f>","[Nephilim]Si sa conscience ne s'éveille pas,\ntu ne pourras pas atteindre la\nvérité.<f>"
+9065:136,Shion,[Shion]A woman? Who?<f>,[Shion]Une femme ? Qui ?<f>
+9065:138,Nephilim,[Nephilim]Someone you know well.<f>,[Nephilim]Quelqu'un que tu connais bien.<f>
+9065:140,Nephilim,"[Nephilim]In the distant past, she laughed\nand cried together with you. She\nis your other half.<f>","[Nephilim]Dans un passé lointain, elle a ri\net pleuré avec toi. Elle est ton\nautre moitié.<f>"
+9065:142,Shion,[Shion]My other half?<f>,[Shion]Mon autre moitié ?<f>
+9065:144,Nephilim,"[Nephilim]Now, in order to save this\nuniverse, she must awaken,<f>","[Nephilim]A présent, pour sauver cet\nunivers, elle doit se réveiller,<f>"
+9065:146,Nephilim,[Nephilim]but this will force you to make a\npainful choice.<f>,[Nephilim]mais cela te forcera à faire un\nchoix douloureux.<f>
+9065:148,Nephilim,[Nephilim]Her awakening will erode and\nchisel away your life.<f>,[Nephilim]Son réveil va éroder et anéantir\nta vie.<f>
+9065:150,Nephilim,"[Nephilim]If you were to turn back here,\nno one would blame you.<f>","[Nephilim]Si tu devais abandonner ici,\npersonne ne t'en voudrait.<f>"
+9065:152,Nephilim,[Nephilim]Everyone knows your pain.<f>,[Nephilim]Tout le monde partage ta douleur.<f>
+9065:154,Shion,[Shion]My pain? No one knows anything\nabout me!<f>,[Shion]Ma douleur ? Personne ne sait\nrien de moi !<f>
+9065:156,Shion,[Shion]No one knows how I feel. I was always\nalone.<f>,[Shion]Personne ne sait ce que je\nressens. J'ai toujours était\nseule.<f>
+9065:158,Shion,"[Shion]Even when I called for help, no one\nlistened!<f>","[Shion]Même quand j'appelais à l'aide,\npersonne n'écoutait !<f>"
+9065:160,Shion,[Shion]The only one who listened was\nKevin.<f>,[Shion]Le seul qui m'écoutait était\nKevin.<f>
+9065:162,Nephilim,"[Nephilim]That's not true, Shion. Everyone\nlistened.<f>","[Nephilim]Ce n'est pas vrai, Shion. Tout\nle monde t'écoute.<f>"
+9065:164,Nephilim,[Nephilim]Everyone wants to protect you.<f>,[Nephilim]Tout le monde veut te protéger.<f>
+9065:166,Shion,[Shion]You're saying the same thing\neveryone else is.<f>,[Shion]Tu dis la même chose que tout le\nmonde.<f>
+9065:168,Shion,[Shion]Then why didn't they save me?<f>,[Shion]Alors pourquoi ne m'ont-ils pas\nsauvée ?<f>
+9065:170,Shion,"[Shion]They stayed away from me, like I was\nsome kind of a disease!<f>","[Shion]Ils sont restés loin de moi,\ncomme si j'étais une pestiférée !<f>"
+9065:172,Shion,[Shion]It would have been better to have\nbeen denounced or condemned!<f>,[Shion]Il aurait mieux valu être\nfustigée ou condamnée !<f>
+9065:174,Nephilim,"[Nephilim]Shion, please don't lose sight of\nyourself.<f>","[Nephilim]Shion, n'oublie pas qui tu es.<f>"
+9065:176,Nephilim,[Nephilim]Don't let his words overcome\nyou.<f>,[Nephilim]Ne te laisse pas dominer par ses\nparoles.<f>
+9065:178,Shion,[Shion]You don't have to worry. I'll open\nthe seal. But it's not for any of\nyou.<f>,[Shion]Tu n'as pas à t'inquiéter. Je\nvais ouvrir le sceau. Mais je ne\nle fais pour aucun d'entre vous.<f>
+9065:180,Shion,"[Shion]It's for my own sake, and to take\nresponsibility for what's happened\nto the universe!<f>",[Shion]C'est pour mon salut et pour\nassumer la responsabilité de ce\nqui est arrivé à l'univers !<f>

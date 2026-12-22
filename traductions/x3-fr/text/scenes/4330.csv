@@ -1,0 +1,5 @@
+id,context,original,text
+4330:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans les E.S. ?<f>
+4330:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+4330:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre des E.S. ?<f>
+4330:123,"talk.Msg, talk window",Go to the Archon Cathedral?<f>,Aller à la Cathédrale d'Archon ?<f>

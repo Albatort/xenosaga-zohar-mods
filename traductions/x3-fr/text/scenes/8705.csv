@@ -1,0 +1,37 @@
+id,context,original,text
+8705:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8705:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8705:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8705:113,Virgil,[Virgil]Dammit. Dammit! You fool.<f>,[Virgil]Merde. Merde ! Imbécile.<f>
+8705:115,Shion,[Shion]Get a hold of yourself! Feb\ndied to save you!<f>,[Shion]Reprenez-vous ! Feb est morte\npour vous sauver !<f>
+8705:117,Shion,"[Shion]Now, stand up!<f>","[Shion]Allez, debout !<f>"
+8705:119,Virgil,[Virgil]Dammit. Dammit!<f>,[Virgil]Merde. Merde !<f>
+8705:121,Virgil,[Virgil]Shion!<f>,[Virgil]Shion !<f>
+8705:123,Shion,[Shion]What?!<f>,[Shion]Quoi ?<f>
+8705:125,Virgil,"[Virgil]Realians can share information,\nright?<f>","[Virgil]Les Realians partagent leurs\ndonnées, non ?<f>"
+8705:127,Shion,"[Shion]Yes, they're capable of sharing\nthe information from individual\nunits.<f>","[Shion]Oui, ils peuvent partager leurs\ninformations.<f>"
+8705:129,Virgil,[Virgil]Shion's in danger. I have to save her.<f>,[Virgil]Shion est en danger. Je dois\nla sauver.<f>
+8705:131,Shion,[Shion]The girl...<f>,[Shion]La fille...<f>
+8705:133,Virgil,[Virgil]I gave her the key to the old gate\nto Labyrinthos and sent her\nrunning.<f>,[Virgil]Je lui ai donné la clé de\nl'ancienne porte de Labyrinthos\net je lui ai dis de s'enfuir.<f>
+8705:135,Virgil,[Virgil]They probably sent that information\nto the others!<f>,[Virgil]Ils ont dû envoyer cette\ninformation aux autres !<f>
+8705:137,Virgil,[Virgil]I have to catch up to her! She's in\ndanger!<f>,[Virgil]Je dois la rattraper ! Elle est\nen danger !<f>
+8705:139,Shion,[Shion]Okay. Grab on to me!<f>,[Shion]Ok. Accrochez-vous à moi !<f>
+8705:141,Virgil,[Virgil]Thanks.<f>,[Virgil]Merci.<f>
+8705:143,Shion,"[Shion]Virgil, why did you decide to\nhelp Shion?<f>","[Shion]Virgil, pourquoi avoir aidé\nShion ?<f>"
+8705:145,Virgil,"[Virgil]Is there something strange about that?\nI'm a soldier, but I'm still human.\nI have a heart.<f>","[Virgil]C'est si étrange que ça ? Je suis\nun soldat, mais je reste humain.\nJ'ai un cœur.<f>"
+8705:147,Virgil,[Virgil]I'm not like those Realian cannibals!<f>,[Virgil]Je ne suis pas comme ces cannibales\nde Realians !<f>
+8705:151,Virgil,[Virgil]What's wrong?<f>,[Virgil]Qu'est-ce qui ne va pas ?<f>
+8705:153,Shion,[Shion]Take this.<f>,[Shion]Prenez-ça.<f>
+8705:155,Virgil,[Virgil]What is it?<f>,[Virgil]Qu'est-ce que c'est ?<f>
+8705:157,Shion,[Shion]It's the Realian self-destruct\ncode.<f>,[Shion]C'est le code d'auto-destruction\ndes Realians.<f>
+8705:159,Virgil,[Virgil]How do you have that?!<f>,[Virgil]Comment as-tu eu ça ?<f>
+8705:161,Shion,"[Shion]I can't tell you that, but it could\ncome in handy.<f>","[Shion]Je ne peux vous le dire, mais\nça pourrait être utile.<f>"
+8705:163,Shion,[Shion]Only use it as a last resort.<f>,[Shion]A utiliser seulement en dernier\nrecourt.<f>
+8705:165,Virgil,[Virgil]All right.<f>,[Virgil]D'accord.<f>
+8705:167,Jr.,[Jr.]Damn it! There are already enemies\nin front.<f>,[Jr.]Fais chier ! Il y a déjà des\nennemis devant.<f>
+8705:169,Virgil,"[Virgil]Damn, it's them!<f>","[Virgil]Merde, c'est eux !<f>"
+8705:171,Ziggy,"[Ziggy]Shion, we're surrounded!<f>","[Ziggy]Shion, nous sommes encerclés !<f>"
+8705:173,Jin,"[Jin]Shion, this way. There're fewer enemies\nin front. We'll break through!<f>","[Jin]Shion, par ici. Il y a moins\nd'ennemis devant. On va forcer\nle passage !<f>"
+8705:175,MOMO,"[MOMO]Shion, hurry!<f>","[MOMO]Shion, vite !<f>"
+8705:177,Shion,[Shion]Just a little further! Hang in there!<f>,[Shion]Encore un effort ! Tenez bon !<f>
+8705:179,Virgil,[Virgil]Leave me behind. I'm in no shape\nto run. I'm just going to slow you\ndown.<f>,[Virgil]Laisse-moi. Je ne peux pas courir.\nJe vais te ralentir.<f>

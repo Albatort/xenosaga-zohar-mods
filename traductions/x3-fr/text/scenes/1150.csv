@@ -1,0 +1,11 @@
+id,context,original,text
+1150:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1150:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1150:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1150:124,"talk.Msg, talk window",Incoming mail light is on.\nOpen the mail?<f>,La lumière indiquant que j'ai reçu du courrier est\nallumée. Ouvrir le courrier ?<f>
+1150:125,"talk.Sel, choices",Open it right now.\nOpen later.,L'ouvrir tout de suite.\nL'ouvrir plus tard.
+1150:126,Shion,[Shion]There is incoming mail\non the residential PC.<w15>\nI wonder who it's from.,[Shion]J'ai reçu du courrier sur mon ordinateur.<w15>\nQui a bien pu m'écrire ?
+1150:127,"talk.Msg, talk window",Food sometimes goes missing.\nMaybe there is a wild monkey\nor some other animal around.,On est en manque de nourriture des fois.\nJe peux peut-être trouver un singe sauvage ou\nun autre animal dans le coin.
+1150:128,"talk.Msg, talk window",It's pretty messy.<w15> It will be\nembarrassing if anyone\nsees it.,C'est plutôt le bazar.<w15> Ce serait embarrassant si\nquelqu'un voyait ça.
+1150:129,"talk.Msg, talk window",Regular clothes hang in the closet.,Mes vêtements sont accrochés dans la penderie.
+1150:132,"extalk.Msg, balloon",Press <○>!<f>,Appuyez sur <○> !<f>

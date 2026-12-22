@@ -1,0 +1,16 @@
+id,context,original,text
+ST1841$Mapunits:13,ST1841$Mapunits.Evt,Residential Area,Zone Résidentielle
+ST1841:94,ST1841.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1841:84,ST1841.<init>,Cancelled destination input.,Annulation de la destination.
+ST1841:81,ST1841.<init>,'Residential Area Station','Station de la Zone Résidentielle'
+ST1841:83,ST1841.KickEvent,"Bridge
+Hangar
+Park
+Isolation Area
+Dock
+Cancel","Pont
+Hangar
+Parc
+Zone de Confinement
+Quai
+Annuler"

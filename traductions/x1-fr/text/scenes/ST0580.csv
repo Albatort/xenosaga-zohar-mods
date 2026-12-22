@@ -1,0 +1,33 @@
+id,context,original,text
+ST0580:108,Shion,"Oh, chaos! Were you able to talk with KOS-MOS?","Oh, chaos ! As-tu pu parler à KOS-MOS ?"
+ST0580:106,chaos,"No, she seemed to be asleep, so I didn't want to bother her. I'll try again later.","Non, elle doit dormir, et je n'ai pas voulu la déranger. Je réessaierai plus tard."
+ST0580:109,Shion,"Oh, that's too bad.","Oh, c'est dommage."
+ST0580:97,chaos,"But she was quite beautiful, even asleep.","Mais elle était vraiment belle, même si elle était endormie."
+ST0580:127,Shion,Why thank you.,Oh... merci.
+ST0580:99,Shion,"By the way, have you seen the Commander?","Au fait, sais-tu où est le Commandant ?"
+ST0580:101,chaos,I saw the Commander go into the maintenance lab.,J'ai vu le Commandant entrer dans le labo de maintenance.
+ST0580:105,chaos,"Just go up the elevator on the left, in the hangar up ahead.",Passe par le hangar en bas et prends l'ascenseur de gauche.
+ST0580:111,Shion,"Really?! You're a great help, thanks.","Vraiment ?! Tu m'aides beaucoup, merci."
+ST0580:102,chaos,I think the Commander is at the top of the left elevator in the hangar.,Il faut que tu prennes l'ascenseur de gauche dans le hangar pour rejoindre le Commandant.
+ST0580:122,Cherenkov,"The build of this ship is rather impressive for a passenger freighter. With this much equipment, it could even stand up to a military landing ship. It seems the Captain is quite a deceiver.","La construction de ce vaisseau est plutôt impressionnante pour un vaisseau cargo. Avec tous ces équipements, il pourrait faire face à une navette militaire. Il semblerait que le Capitaine ne nous ait pas dit toute la vérité."
+ST0580:128,Cherenkov,"You're finally here. Listen, the enemy mother ship is back there. Don't let your guard down!","Vous voilà enfin. Ecoutez, vous devez passer par le hangar des A.G.W.S. pour rejoindre le vaisseau mère ennemi. Ne baissez pas votre garde !"
+ST0580:103,Shion,I wonder if this is a vacant room?,Je me demande si cette salle est libre.
+ST0580:125,Shion,"What do you think, Ziggy? How about we make this your room?","Que dirais-tu d'en faire ta chambre, Ziggy ?"
+ST0580:115,Ziggy,"Sure, that will be fine.","Bien sûr, ça serait parfait."
+ST0580:123,Shion,"Then, I'll ask the Captain later. This ship has all sorts of supplies onboard. They might even have a maintenance bed for cyborgs.","Alors, je demanderai au Capitaine plus tard. Il y a pas mal d'équipements sur ce vaisseau. Ils doivent avoir un lit de maintenance pour cyborgs."
+ST0580:114,Ziggy,Sorry for all the trouble. Thank you.,Désolé pour le dérangement. Merci.
+ST0580:107,Shion,"Oh, Ziggy!","Oh, Ziggy !"
+ST0580:126,Ziggy,What is it?,Qu'y a-t-il ?
+ST0580:100,Shion,Commander Cherenkov is missing. Will you help me look for him?,Le Commandant Cherenkov a disparu. Veux-tu bien m'aider à le retrouver ?
+ST0580:120,Ziggy,"The Commander? He is a soldier, so he should have training of that sort. I do not think you need to be overly concerned.","Le Commandant ? C'est un soldat, il doit être entrainé. Je pense que tu ne devrais pas t'en préoccuper."
+ST0580:98,Shion,But the Captain said this is a bad place for military personnel to wander around.,Mais le Capitaine a dit que cet endroit était dangereux pour les militaires.
+ST0580:113,Shion,So I would feel more secure if you were with me.,Je me sentirais plus en sécurité si tu venais avec moi.
+ST0580:96,Ziggy,"All right. In that case, I'll help you. Better safe than sorry.","Très bien. Dans ce cas, je vais t'aider. Mieux vaut être prudent."
+ST0580:89,speaker's name,/[label(Warning)],/[label(Avertissement)]
+ST0580:112,Warning,Safety lock of electromagnetic floor confirmed.,Verrou du sol électromagnétique confirmé.
+ST0580:121,Warning,The anti-intruder program cannot be activated at this time.,Le programme anti-intrusion ne peut être activé en l'état.
+ST0580:104,ST0580.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"
+ST0580:124,ST0580.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST0580:110,ST0580.KickEvent,"Read email
+Don't read email","Lire l'email
+Ne pas lire l'email"

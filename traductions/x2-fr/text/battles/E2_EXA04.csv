@@ -1,0 +1,84 @@
+id,context,original,text
+E2_EXA04:0,bat.msgPut,$zoom15;$col7AF9FB;Scarabeille is surprised by the visitors!$colc0c0c0;,$zoom15;$col7AF9FB;Scarabeille est surprise par les visiteurs !$colc0c0c0;
+E2_EXA04:1,bat.msgPut,$zoom15;$col7AF9FB;Scarabeille bows to the visitors.$colc0c0c0;,$zoom15;$col7AF9FB;Scarabeille s'incline devant les visiteurs.$colc0c0c0;
+E2_EXA04:2,bat.msgPut,$zoom15;$col7AF9FB;Scarabeille decides the visitors are enemies!$colc0c0c0;,$zoom15;$col7AF9FB;Scarabeille a décidé que les visiteurs étaient des \nennemis !$colc0c0c0;
+E2_EXA04:3,bat.msgPut,$zoom15;$col7AF9FB;Scarabeille decides the visitors are uncivilized!$colc0c0c0;,$zoom15;$col7AF9FB;Scarabeille a décodé que les visiteurs n'étaient pas \ncivilisés !$colc0c0c0;
+E2_EXA04:4,bat.msgPut,$zoom15;$col7AF9FB;Scarabeille is cautious.$colc0c0c0;,$zoom15;$col7AF9FB;Scarabeille est prudente.$colc0c0c0;
+E2_EXA04:5,bat.msgPut,$zoom15;$col7AF9FB;Scarabeille increases gear speed!$colc0c0c0;,$zoom15;$col7AF9FB;Scarabeille accélère la vitesse du mécanisme !$colc0c0c0;
+E2_EXA04:6,bat.msgPut,$zoom15;$colc0c0c0;Scarabeille accelerates to the highest\ngear and reaches the $col7AF9FB;speed of sound!$colc0c0c0;,$zoom15;$colc0c0c0;Scarabeille accélère au maximum et atteint la \n$col7AF9FB;vitesse du son !$colc0c0c0;
+E2_EXA04:7,bat.msgPut,$zoom15;$col7AF9FB;It seems rather mad!$colc0c0c0;,$zoom15;$col7AF9FB;Elle semble complètement dingue !$colc0c0c0;
+E2_EXA04:8,bat.msgPut,$zoom15;$col7AF9FB;Scarabeille is tired!$colc0c0c0;,$zoom15;$col7AF9FB;Scarabeille est fatiguée !$colc0c0c0;
+E2_EXA04:9,bat.msgPut,$zoom15;$col7AF9FB;Scarabeille breaks the sound barrier\nand reaches the speed of light!$colc0c0c0;,$zoom15;$col7AF9FB;Scarabeille franchit le mur du son et atteint la vitesse \nde la lumière !$colc0c0c0;
+E2_EXA04:10,bat.msgPut,$zoom15;$col7AF9FB;How far will Scarabeille go?!$colc0c0c0;,$zoom15;$col7AF9FB;Jusqu'où ira Scarabeille ?!$colc0c0c0;
+E2_EXA04:11,bat.namePut,$zoom13;Blade Attack (Slash),$zoom13;Coup de lame (Tranchant)
+E2_EXA04:12,bat.namePut,$zoom13;Dream Sting (Pierce/L Stun),$zoom13;Aiguillon du songe (Perforant/Etourdissement L)
+E2_EXA04:13,bat.namePut,$zoom13;Compressed Wave Cannon (Beam),$zoom13;Canon à onde compressée  (Rayon)
+E2_EXA04:14,bat.namePut,$zoom13;Gravestone Bind (H Bind),$zoom13;Lien mortuaire (Immobilisation H)
+E2_EXA04:15,bat.namePut,$zoom13;Quick,$zoom13;Célérité
+E2_EXA04:16,bat.namePut,$zoom13;Decaying Gas (L Poison),$zoom13;Gaz de décomposition (Poison L)
+E2_EXA04:17,bat.namePut,$zoom13;Refresh H,$zoom13;Récupération H
+E2_EXA04:20,bat.msgPut,$zoom15;$colFAB2AA;Who goes there?$colc0c0c0;,$zoom15;$colFAB2AA;Qui va là ?$colc0c0c0;
+E2_EXA04:21,bat.msgPut,$zoom15;$colFAB2AA;Our name is Mikumari.$colc0c0c0;,$zoom15;$colFAB2AA;Mikumari est notre nom.$colc0c0c0;
+E2_EXA04:22,bat.msgPut,$zoom15;$colFAB2AA;Worship us and sing our praises!$colc0c0c0;,$zoom15;$colFAB2AA;Vénérez-nous et louez nos louanges !$colc0c0c0;
+E2_EXA04:23,bat.msgPut,$zoom15;$colFAB2AA;Our children...We have cleansed you...$colc0c0c0;,$zoom15;$colFAB2AA;Nos enfants.....Nous vous avons purifiés...$colc0c0c0;
+E2_EXA04:24,bat.msgPut,$zoom15;$colFAB2AA;...of your sins.$colc0c0c0;,$zoom15;$colFAB2AA;.....de vos péchés.$colc0c0c0;
+E2_EXA04:25,bat.msgPut,$zoom15;$colFAB2AA;What's taking you so long?●$colc0c0c0;,$zoom15;$colFAB2AA;Qu'est-ce qui vous prend autant de temps ?●$colc0c0c0;
+E2_EXA04:26,bat.msgPut,$zoom15;$colFAB2AA;Your presence is beginning to bore us!●$colc0c0c0;,$zoom15;$colFAB2AA;Votre présence commence à nous ennuyer !●$colc0c0c0;
+E2_EXA04:27,bat.msgPut,$zoom15;$colFAB2AA;Are you finished yet?●$colc0c0c0;,$zoom15;$colFAB2AA;Avez-vous terminé ?●$colc0c0c0;
+E2_EXA04:28,bat.msgPut,$zoom15;$colFAB2AA;Hey! We are not some wind-up toy!$colc0c0c0;,$zoom15;$colFAB2AA;Hé ! Nous ne sommes pas des jouets dont on se \ndébarrasse!$colc0c0c0;
+E2_EXA04:29,bat.msgPut,$zoom15;$col7AF9FB;It appears you've angered Mikumari.●$colc0c0c0;,$zoom15;$col7AF9FB;Il semble que vous ayez courroucé Mikumari.●$colc0c0c0;
+E2_EXA04:30,bat.msgPut,$zoom15;$colFAB2AA;Don't bother me!$colc0c0c0;,$zoom15;$colFAB2AA;Ne nous dérangez pas !$colc0c0c0;
+E2_EXA04:31,bat.msgPut,$zoom15;$col7AF9FB;You have offended Mikumari!●$colc0c0c0;,$zoom15;$col7AF9FB;Vous avez offensé Mikumari !●$colc0c0c0;
+E2_EXA04:32,bat.msgPut,$zoom15;$colFAB2AA;Ah yes! That is good!$colc0c0c0;,$zoom15;$colFAB2AA;Ah ! Oui ! C'est bien !$colc0c0c0;
+E2_EXA04:33,bat.msgPut,$zoom15;$col7AF9FB;You have pleased Mikumari.●$colc0c0c0;,$zoom15;$col7AF9FB;Mikumari est satisfait.●$colc0c0c0;
+E2_EXA04:34,bat.msgPut,$zoom15;$colFAB2AA;Oh! Congratulations are in order!$colc0c0c0;,$zoom15;$colFAB2AA;Oh ! Des félicitations s'imposent !$colc0c0c0;
+E2_EXA04:35,bat.msgPut,$zoom15;$col7AF9FB;It seems that it has grown happy\nand has weakened its attacks.●$colc0c0c0;,$zoom15;$col7AF9FB;Il semble content et il a donc réduit ses attaques.●$colc0c0c0;
+E2_EXA04:36,bat.msgPut,$zoom15;$colFAB2AA;How unfortunate!$colc0c0c0;,$zoom15;$colFAB2AA;Que c'est dommage !$colc0c0c0;
+E2_EXA04:37,bat.msgPut,"$zoom15;$colFAB2AA;Yes, now there's our good child...$colc0c0c0;","$zoom15;$colFAB2AA;Oui, désormais il est notre petit enfant...$colc0c0c0;"
+E2_EXA04:38,bat.msgPut,"$zoom15;$colFAB2AA;With our very breath,$colc0c0c0;","$zoom15;$colFAB2AA;Notre simple souffle ,$colc0c0c0;"
+E2_EXA04:39,bat.msgPut,$zoom15;$colFAB2AA;we will purge you of your sins!$colc0c0c0;,$zoom15;$colFAB2AA;vous débarrassera de vos péchés !$colc0c0c0;
+E2_EXA04:40,bat.msgPut,$zoom15;$col7AF9FB;It seems like Mikumari's parameters improved.●$colc0c0c0;,$zoom15;$col7AF9FB;Il semble que les paramètres de Mikumari se soient \naméliorés.●$colc0c0c0;
+E2_EXA04:41,bat.msgPut,$zoom15;$colFAB2AA;Just who do you think you are?!$colc0c0c0;,$zoom15;$colFAB2AA;Mais que croyez-vous être au juste ?!$colc0c0c0;
+E2_EXA04:42,bat.msgPut,$zoom15;$col7AF9FB;It seems like Mikumari's parameters\nhave changed to a special attack mode.●$colc0c0c0;,$zoom15;$col7AF9FB;Il semble que les paramètres de Mikumari aient été \nmodifiés et soient réglés sur un mode spécial \nd'attaque.●$colc0c0c0;
+E2_EXA04:43,bat.msgPut,$zoom15;$colFAB2AA;This world is darkness!\nEverything is darkness!$colc0c0c0;,$zoom15;$colFAB2AA;Ce monde n'est que ténèbres !\nTout n'est que ténèbres !$colc0c0c0;
+E2_EXA04:44,bat.msgPut,$zoom15;$col7AF9FB;It seems like Mikumari's parameters\nhave reached their final levels.●$colc0c0c0;,$zoom15;$col7AF9FB;Il semble que les paramètres de Mikumari aient \natteint leur niveau optimum.●$colc0c0c0;
+E2_EXA04:45,bat.msgPut,$zoom15;$col7AF9FB;It's changing into creeping mode.●$colc0c0c0;,$zoom15;$col7AF9FB;Il passe en mode larvé.●$colc0c0c0;
+E2_EXA04:46,bat.namePut,$zoom13;Vengeance (Slash),$zoom13;Vengeance (Tranchant)
+E2_EXA04:47,bat.msgPut,$zoom15;$colFAB2AA;Feel the resentment of our children!$colc0c0c0;,$zoom15;$colFAB2AA;Subissez le ressentiment de nos enfants!$colc0c0c0;
+E2_EXA04:48,bat.namePut,$zoom13;Between Heaven and Earth (Thunder/L Charge Down),$zoom13;Entre le Ciel et la Terre (Foudre/Réduc. charge L)
+E2_EXA04:49,bat.msgPut,$zoom15;$colFAB2AA;You shall feel our rage!$colc0c0c0;,$zoom15;$colFAB2AA;Vous allez subir notre courroux !$colc0c0c0;
+E2_EXA04:50,bat.msgPut,$zoom15;$colFAB2AA;God of Heaven! God of Earth!\nCome together as one!$colc0c0c0;,$zoom15;$colFAB2AA;Dieu du ciel ! Dieu de la terre !\nNe faites plus qu'un et intervenez !$colc0c0c0;
+E2_EXA04:51,bat.namePut,$zoom13;Purge Filth (Strike/Fire/L Slow),$zoom13;Epuration (Impact/Feu/Lenteur L)
+E2_EXA04:52,bat.msgPut,$zoom15;$colFAB2AA;Fear us! We are a god!$colc0c0c0;,$zoom15;$colFAB2AA;Craignez-nous ! Nous sommes une divinité !$colc0c0c0;
+E2_EXA04:53,bat.namePut,$zoom13;Creeping in the Dark (Ice/L Blind),$zoom13;Larve des ténèbres (Glace/Aveuglement L)
+E2_EXA04:54,bat.msgPut,"$zoom15;$colFAB2AA;Here in the shadow of heaven,$colc0c0c0;","$zoom15;$colFAB2AA;Ici, dans l'ombre des cieux,$colc0c0c0;"
+E2_EXA04:55,bat.msgPut,$zoom15;$colFAB2AA;you will know our darkness!$colc0c0c0;,$zoom15;$colFAB2AA;vous connaîtrez nos ténèbres !$colc0c0c0;
+E2_EXA04:56,bat.namePut,$zoom13;Creeping,$zoom13;Larve
+E2_EXA04:57,bat.msgPut,$zoom15;$colFAB2AA;We crawl down the path of darkness!$colc0c0c0;,$zoom15;$colFAB2AA;Nous glissons sur la voie des ténèbres !$colc0c0c0;
+E2_EXA04:59,bat.msgPut,$zoom15;$colFAB2AA;We have been reborn pure!$colc0c0c0;,$zoom15;$colFAB2AA;Nous renaissons purs !$colc0c0c0;
+E2_EXA04:60,bat.namePut,$zoom13;Rebirth (Heal All),$zoom13;Renaissance (Guérison générale)
+E2_EXA04:61,bat.msgPut,$zoom15;$colFAB2AA;Our precious children...$colc0c0c0;,$zoom15;$colFAB2AA;Nos précieux enfants...$colc0c0c0;
+E2_EXA04:62,bat.namePut,$zoom13;Resentment (Pierce),$zoom13;Ressentiment (Perforant)
+E2_EXA04:63,bat.msgPut,$zoom15;$colFAB2AA;Which one should feel our wrath?$colc0c0c0;,$zoom15;$colFAB2AA;Lequel doit subir notre colère ?$colc0c0c0;
+E2_EXA04:64,bat.msgPut,$zoom15;$colFAB2AA;Enemy of our children!\nWe shall strike you down!$colc0c0c0;,$zoom15;$colFAB2AA;Ennemis de nos enfants !\nNous allons vous écraser !$colc0c0c0;
+E2_EXA04:65,bat.namePut,$zoom13;Good Deed (Aura),$zoom13;Bonne action (Aura)
+E2_EXA04:66,bat.msgPut,$zoom15;$colFAB2AA;Our darling children!$colc0c0c0;,$zoom15;$colFAB2AA;Nos chers enfants !$colc0c0c0;
+E2_EXA04:67,bat.namePut,$zoom13;Ill Words (Thunder),$zoom13;Mots malsains (Foudre)
+E2_EXA04:68,bat.msgPut,$zoom15;$colFAB2AA;You are annoying us!$colc0c0c0;,$zoom15;$colFAB2AA;Vous nous ennuyez !$colc0c0c0;
+E2_EXA04:69,bat.namePut,$zoom13;Healing Waters (Medica 2),$zoom13;Eaux de guérison (Medic 2)
+E2_EXA04:70,bat.msgPut,"$zoom15;$colFAB2AA;Ah, sweet waters of life...$colc0c0c0;",$zoom15;$colFAB2AA;Ah ! Douce eau de la vie ...$colc0c0c0;
+E2_EXA04:71,bat.namePut,$zoom13;Holy Water (Refresh L),$zoom13;Eau bénite (Récupération L)
+E2_EXA04:72,bat.msgPut,$zoom15;$colFAB2AA;Your happiness pleases us...$colc0c0c0;,$zoom15;$colFAB2AA;Votre joie nous est agréable...$colc0c0c0;
+E2_EXA04:73,bat.namePut,$zoom13;Holy Water (Refresh H),$zoom13;Eau bénite (Récupération H)
+E2_EXA04:74,bat.namePut,$zoom13;Devour Heart (EP Drain),$zoom13;Destruction du coeur (Absorption PE)
+E2_EXA04:75,bat.msgPut,$zoom15;$colFAB2AA;Feel our sorrow!$colc0c0c0;,$zoom15;$colFAB2AA;Ressentez notre tristesse !$colc0c0c0;
+E2_EXA04:76,bat.msgPut,$zoom15;$colFAB2AA;We are not some toy...$colc0c0c0;,$zoom15;$colFAB2AA;Nous ne sommes pas des jouets...$colc0c0c0;
+E2_EXA04:77,bat.msgPut,$zoom15;$col7AF9FB;It seems like it doesn't want\nyou to cast Break Ethers.●$colc0c0c0;,$zoom15;$col7AF9FB;Il semble qu'il ne veuille pas utiliser Déchirement de \nl'Ether .●$colc0c0c0;
+E2_EXA04:78,bat.msgPut,$zoom15;$colFAB2AA;Worship us! Kneel before\nus and sing our praises!$colc0c0c0;,$zoom15;$colFAB2AA;Vénérez-nous ! Agenouillez-vous devant nous et \nchantez nos louanges !$colc0c0c0;
+E2_EXA04:79,bat.msgPut,"$zoom15;$colFAB2AA;Our children, we shall grant\nyou some of our life.$colc0c0c0;","$zoom15;$colFAB2AA;Nos enfants, nous allons vous accorder une partie de \nnotre vie.$colc0c0c0;"
+E2_EXA04:80,bat.msgPut,$zoom15;$col7AF9FB;It seems like it wants to heal you.●$colc0c0c0;,$zoom15;$col7AF9FB;Il semble qu'il veuille nous soigner.●$colc0c0c0;
+E2_EXA04:81,bat.msgPut,$zoom15;$colFAB2AA;We are alive.$colc0c0c0;,$zoom15;$colFAB2AA;Nous sommes vivants.$colc0c0c0;
+E2_EXA04:82,bat.msgPut,$zoom15;$col7AF9FB;It seems like it wants you to cast Down Ethers.●$colc0c0c0;,$zoom15;$col7AF9FB;Il semble qu'il veuille que tu utilises Réduction Ether.●$colc0c0c0;
+E2_EXA04:83,bat.msgPut,$zoom15;$colFAB2AA;We loathe you white things...$colc0c0c0;,$zoom15;$colFAB2AA;Nous n'avons que faire de vos affaires blanches...$colc0c0c0;
+E2_EXA04:84,bat.msgPut,$zoom15;$colFAB2AA;We loathe you pink things...$colc0c0c0;,$zoom15;$colFAB2AA;Nous n'avons que faire de vos affaires roses...$colc0c0c0;
+E2_EXA04:85,bat.msgPut,$zoom15;$colFAB2AA;We loathe you blue things...$colc0c0c0;,$zoom15;$colFAB2AA;Nous n'avons que faire de vos affaires bleues...$colc0c0c0;

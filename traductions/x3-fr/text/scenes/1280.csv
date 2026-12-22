@@ -1,0 +1,119 @@
+id,context,original,text
+1280:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1280:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1280:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1280:112,Hellene,[Hellene]<l2>Come on! Come on!<w15>\nThe park at night is <kgreat>!<w45>,[Hellene]<l2>Allez ! Allez !<w15> Le parc\nest <ksuper> la nuit !<w45>
+1280:113,"extalk.KeyWait, keyword of a <k...> tag",great,super
+1280:114,Hellene,[Hellene]<l2>What is it? You want to hear\nabout the park at night?<f>,[Hellene]<l2>Quoi ? Vous voulez\nsavoir pourquoi ?<f>
+1280:115,Hellene,"[Hellene]<l3>Well,<w15> you can see some\ngreat views.<w15> You should\ncheck it out yourself.<w45>","[Hellene]<l3>Eh bien,<w15> la vue y est\nmagnifique.<w15> Vous devriez\nvenir voir à l'occasion.<w45>"
+1280:116,Hellene,[Hellene]<l2>Humph. And I was gonna tell you\nsomething special. Now I won't!<w45>,[Hellene]<l2>Humpf. Et moi qui allait vous révéler\nun secret. Je ne vous dirai rien !<w45>
+1280:117,Hellene,"[Hellene]<l2>When I grow up, will you\ngo on a date with me?<w45>","[Hellene]<l2>Quand je serai grande, tu\nvoudras bien sortir avec moi ?<w45>"
+1280:118,Bardas,[Bardas]<l3>Uh...um...okay.<w15>\nBut <kwhere> do you\nwant to go?<w45>,[Bardas]<l2>Euh... hum... ok.<w15>\nMais pour aller <koù> ?<w45>
+1280:119,"extalk.KeyWait, keyword of a <k...> tag",where,où
+1280:120,Hellene,[Hellene]<l3>We'll come back to this\npark!<w15> I heard it's\nreally pretty at night!<w45>,[Hellene]<l3>Nous reviendrons dans ce\nparc !<w15> Il parait que c'est\nsuper jolie la nuit !<w45>
+1280:121,Bardas,[Bardas]<l2>At night?!<w15> But Mom\nsaid I can't go out at night!<w45>,[Bardas]<l3>La nuit ?<w15> Mais Maman m'a\ndit que je n'avais pas le\ndroit de sortir la nuit !<w45>
+1280:122,Hellene,[Hellene]<l3>Do you want me to pray\nthat we'll get married\nwhen we grow up?<w45>,[Hellene]<l3>Est-ce que tu veux que je prie\npour que nous nous mariions\nlorsque nous serons grand ?<w45>
+1280:123,Bardas,[Bardas]<l2>Who are you going to pray to?<w15>\n<kGod>?<w45>,[Bardas]<l2>Qui vas-tu prier ?<w15>\n<kDieu>?<w45>
+1280:124,"extalk.KeyWait, keyword of a <k...> tag",God,Dieu
+1280:125,Hellene,[Hellene]<l2>Um...<w15> I don't know!<w15>\nI guess to the stars?<w45>,[Hellene]<l2>Hum...<w15> Je ne sais pas moi !\n<w15>Les étoiles peut-être ?<w45>
+1280:126,Bardas,[Bardas]<l5>My Mom said there's no such\nthing as a god!<w15> She said\nthat human beings are like\ngods because we can make\nthings like the U.M.N.!<w45>,[Bardas]<l5>Ma mère dit que les dieux\nn'existent pas !<w15> Elle dit\nque les humains sont comme\ndes dieux car ils créent\ndes choses comme l'U.M.N. !<w45>
+1280:127,Hellene,[Hellene]<l1>Well...<w15>that's not very romantic!<w45>,[Hellene]<l2>Eh bien...<w15>ce n'est pas\ntrès romantique !<w45>
+1280:128,Hellene,[Hellene]<l2>Wanna hear about me\ngoing to Second Miltia?<w45>,[Hellene]<l2>Tu sais que j'ai déjà été\nsur la Seconde Miltia ?<w45>
+1280:129,Bardas,"[Bardas]<l3>You already told me about it!<w15>\nYou ate some really good\n<kcurry>, right?<w45>","[Bardas]<l3>Tu me l'as déjà dit !<w15>\n Tu y as mangé un très\nbon <kcurry>, non ?<w45>"
+1280:131,Hellene,[Hellene]<l3>Yeah!<w45> I want to\ntry making curry like that\nsometime.<w45>,[Hellene]<l3>C'est ça !<w45> J'aimerais\nessayer de refaire\nle même une fois.<w45>
+1280:132,Bardas,[Bardas]<l4>What?!<w15> Mom said\nnon-synthetic food is bad\nfor you because it's full of\ngerms!<w45>,[Bardas]<l4>Quoi ?!<w15> Maman dit que la\nnourriture non-synthétique\nest mauvaise pour toi car elle\ncontient beaucoup de germes !<w45>
+1280:133,Bardas,[Bardas]<l2>Mom was supposed to\ntell me about <kMiltia>.<w45>,[Bardas]<l2>Ma maman devait me\nparler de <kMiltia>.<w45>
+1280:135,Bardas,[Bardas]<l2>Mom was born\non Miltia!<w45>,[Bardas]<l2>Ma maman est née\nsur Miltia !<w45>
+1280:136,Bardas,[Bardas]<l2>But Miltia's not\nthere anymore.<w45>,[Bardas]<l2>Mais Miltia n'existe\nplus désormais.<w45>
+1280:137,Pelagia,[Pelagia]<l2>I guess he's growing up.\nHe's asking about <kMiltia>.<w45>,[Pelagia]<l2>Je crois qu'il grandit. Il veut\nen savoir plus sur <kMiltia>.<w45>
+1280:138,Pelagia,[Pelagia]<l2>He's been asking me\nabout Miltia a lot lately.<w45>,[Pelagia]<l2>Il n'arrête pas de me demander\ncomment c'était sur Miltia.<w45>
+1280:139,Pelagia,"[Pelagia]<l1>I'd rather forget, myself.<w45>",[Pelagia]<l1>Mais je préfère oublier.<w45>
+1280:140,Pelagia,[Pelagia]<l3>Kids these days...<w15> Hellene seems\nto have taken a liking to my son.<w15>\nShe's already talking about <kdating>.<w45>,[Pelagia]<l3>Les enfants de nos jours...<w15> Hellene\na l'air d'en pincer pour mon fils.<w15>\nElle ne parle que de <krendez-vous>.<w45>
+1280:141,"extalk.KeyWait, keyword of a <k...> tag",dating,rendez-vous
+1280:142,Pelagia,"[Pelagia]<l4>That sort of thing would have been\nunthinkable when I was young!<w15>\nAlthough,<w15> a long time ago, on\nMiltia, a man hit on me.<w45>","[Pelagia]<l4>Quand j'étais jeune, ce genre de\nchoses étaient impensables !<w15> Bien\nqu'il y a longtemps,<w15> sur Miltia,\nun homme m'a fait des avances.<w45>"
+1280:143,Pelagia,"[Pelagia]<l4>He was a rough-looking\nstarship crewmember...<w15>\nHe asked me, ""Wanna go\nfor a ride on my ship?""<w45>","[Pelagia]<l4>Il avait le look d'un pilote...<w15>\nIl m'a demandé :\n""Tu viens faire un tour dans mon\nvaisseau ?"".<w45>"
+1280:144,Pelagia,[Pelagia]<l5>That <kman> I met on Miltia\nfifteen years ago...<w15>I can't\nremember if he said his name.<w15>\nHe said he was flying on a\nmagnificent ship.<w45>,[Pelagia]<l5>Cet <khomme> que j'ai rencontré\nsur Miltia il y a quinze ans...\n<w15>Je ne me rappelle plus s'il m'a\ndit son nom. <w15>Il disait qu'il volait\nsur un magnifique vaisseau.<w45>
+1280:145,"extalk.KeyWait, keyword of a <k...> tag",man,homme
+1280:146,Pelagia,"[Pelagia]<l2>Oh, well.<w15> Now it's just\na lovely memory.<w45>","[Pelagia]<l2>Oh, tant pis.<w15> Ce n'est plus\nqu'un charmant souvenir.<w45>"
+1280:147,Pelagia,"[Pelagia]<l3>He treated me to <kcurry>.<w15>\nEven now, I can still remember\nhow good it tasted.<w45>",[Pelagia]<l3>Il m'avait offert du <kcurry>.<w15>\nJe me souviens encore de son\ngoût merveilleux.<w45>
+1280:148,Pelagia,"[Pelagia]<l4>I heard that the curry restaurant\nmoved to Second Miltia.<w15> I'd like\nto taste that taste from my memories\nagain, someday.<w45>",[Pelagia]<l6>J'ai entendu dire que le restaurant\nqui fait ce curry s'était installé\nsur la Seconde Miltia.<w15> J'aimerais\nretrouver au moins une fois cette\nsaveur que je garde dans mes\nsouvenirs.<w45>
+1280:149,Pelagia,[Pelagia]<l4>Oh!<w15> Don't tell my son\nI said that!<w15> I've told him\nhe shouldn't eat anything\nbesides synthetic food.<w45>,[Pelagia]<l4>Oh !<w15> Ne le dites surtout pas\nà mon fils !<w15> Je lui ai dit de\nne rien manger d'autre que de\nla nourriture synthétique.<w45>
+1280:150,Isakios,[Isakios]<l2>I did it!<w15> I completed\nthe <kdatabase!><w45>,[Isakios]<l2>Ca y est !<w15> J'ai complété\nla <kBase De Données !><w45>
+1280:151,"extalk.KeyWait, keyword of a <k...> tag",database!,Base De Données !
+1280:152,Isakios,[Isakios]<l2>You want to know the <kpassword>\nfor Café Stream's secret menu?<w15>,[Isakios]<l2>Vous voulez connaître le <kmot de passe>\ndu menu secret du Café Stream ?<w15>
+1280:153,"extalk.KeyWait, keyword of a <k...> tag",password,mot de passe
+1280:154,Isakios,[Isakios]<l2>What?<w15> You want to know\nabout the database?<f>,[Isakios]<l2>Oui ?<w15> Vous voulez en savoir\nplus sur la Base De Données ?<f>
+1280:155,Isakios,"[Isakios]<l5>You know the database, right?<w15>\nNormally, it fills up with information\non its own, but there's some data\nthat won't be added unless you\nfulfill special requirements!<w45>","[Isakios]<l5>Vous savez ce qu'est la BDD ?<w15>\nNormalement, les informations y\napparaissent toutes seules, mais\ncertaines données se débloquent en\naccomplissant certaines actions !<w45>"
+1280:156,Isakios,"[Isakios]<l4>If you work hard at gathering\ndata, it's possible to complete it!<w15>\nAnd I heard you get something\ngood when you do!<w45>","[Isakios]<l4>Si vous y consacrez du temps, vous\npourrez le remplir entièrement !<w15>\nEt si vous y arrivez, vous\nobtiendrez une récompense !<w45>"
+1280:157,Isakios,"[Isakios]<l3>Well, fine! I have a lot\nof useful information, but\nI'm not telling you any of it!<w45>","[Isakios]<l3>Bon, très bien ! J'ai pas mal\nd'informations qui peuvent être\nutiles, mais vous n'en saurez rien !<w45>"
+1280:158,Isakios,[Isakios]<l1>Hmm.<w15> What was it?<w45>,[Isakios]<l1>Hum.<w15> C'était quoi déjà ?<w45>
+1280:159,Isakios,"[Isakios]<l3>Sorry, man! I forgot!<w15>\nI might remember, so\ncome ask me later!<w45>","[Isakios]<l3>Désolé ! Je ne m'en rappelle plus !<w15>\nCa devrait me revenir, alors\nrevenez me voir plus tard !<w45>"
+1280:160,Isakios,[Isakios]<l2>How's your database <kentry>\ncollection going?<w45>,[Isakios]<l2>Vous arrivez à <kcompléter>\nvotre Base De Données ?<w45>
+1280:161,"extalk.KeyWait, keyword of a <k...> tag",entry,compléter
+1280:162,Isakios,"[Isakios]<l5>There are a lot of words out there\nyou don't know, right?<w15> When\nyou run into one of 'em, just\nopen the database!<w15> You'll\nexpand your world!<w45>","[Isakios]<l4>Beaucoup de mots peuvent nous être\ninconnus, pas vrai ?<w15> Alors quand\nvous en voyez un, ouvrez votre\nBDD,<w15> et le monde s'ouvre à vous !<w45>"
+1280:163,Isakios,[Isakios]<l3>I heard there's a way to <krevisit>\nplaces you've been before in\nthe past!<w45>,[Isakios]<l3>On m'a dit qu'il y avait un moyen\nde <kretourner>dans les endroits\ndéjà visités dans le passé !<w45>
+1280:164,"extalk.KeyWait, keyword of a <k...> tag",revisit,retourner
+1280:165,Isakios,"[Isakios]<l3>Oh, hey!<w15> Café Stream's secret\nmenu!<w15> I remembered the\n<kpassword>!<w45>","[Isakios]<l3>Oh, hé !<w15> A propos du menu secret\ndu Café Stream !<w15> Je me souviens\ndu <kmot de passe>!<w45>"
+1280:166,Isakios,"[Isakios]<l3>Supposedly, you have to touch\na green, plate-shaped object, but\nI've never seen anything like that.<w45>","[Isakios]<l3>Soit-disant qu'il faut toucher une\nsorte de plaque verte, mais je n'ai\njamais vu un objet de ce genre.<w45>"
+1280:167,Isakios,[Isakios]<l3>The password is...<w15>\nDouble whammy!<w15>\nHope you find it useful!<w45>,[Isakios]<l3>Le mot de passe est...<w15>\nDouble malédiction !<w15>\nJ'espère qu'il vous sera utile !<w45>
+1280:168,Isakios,[Isakios]<l3>Yo!<w15> Did you go\nshopping at the <kstore>\nin the city?<w45>,[Isakios]<l2>Yo !<w15> Avez-vous fait des achats\nau <kmagasin>en ville ?<w45>
+1280:169,"extalk.KeyWait, keyword of a <k...> tag",store,magasin
+1280:170,Isakios,"[Isakios]<l4>You can shop at the counter, but\nI heard there are also blue plates\nyou can shop at by touching them.<w15>\nThings are so convenient these days!<w45>","[Isakios]<l5>Vous pouvez faire des achats au\ncomptoir, mais vous avez également\nla possibilité d'en faire en touchant\nune plaque bleue il parait.<w15> Il y a\nplein de choses pratiques de nos jours !<w45>"
+1280:171,Zoe,"[Zoe]<l3>Oh...<w15>No matter how\nmany times I see it, the <kview>\nfrom here is unbeatable.<w45>","[Zoe]<l3>Oh...<w15> Peu importe le nombre\nde fois que je vois ça, la <kvue>\nqu'on a ici est inégalable.<w45>"
+1280:172,"extalk.KeyWait, keyword of a <k...> tag",view,vue
+1280:173,Zoe,"[Zoe]<l2>It may be a nice view, but you\nstill shouldn't peep on people!<w45>","[Zoe]<l3>C'est une belle vue, mais il ne\nfaut pas en profiter pour faire\ndu voyeurisme !<w45>"
+1280:174,Zoe,"[Zoe]<l3>You came to this planet\nby using the <korbital elevator>,\nright?<w45>",[Zoe]<l2>Vous êtes arrivée sur cette planète\npar <kl'ascenseur orbital> ?<w45>
+1280:175,"extalk.KeyWait, keyword of a <k...> tag",orbital elevator,l'ascenseur orbital
+1280:176,Zoe,"[Zoe]<l4>You may already know this, but\nthe orbital elevator tubes extend\nperpendicular from the planet's\nequator.<w45>","[Zoe]<l4>Vous devez déjà le savoir,\nmais les tubes de l'ascenseur\norbital s'étendent au niveau\nde l'équateur. <w45>"
+1280:177,Zoe,"[Zoe]<l2>In other words, this city is located\non the planet's equator.<w45>","[Zoe]<l2>Pour faire simple, cette ville est\nsituée au niveau de l'équateur.<w45>"
+1280:178,Zoe,"[Zoe]<l5>The reason why it's still pleasant\nto live here, despite being on the\nequator at a low elevation, is due\nto environmental bugs that keep\nthe climate optimized.<w45>","[Zoe]<l4>Malgrès qu'on soit au niveau de\nl'équateur, il fait toujours bon\ngrâce aux bogues environnementaux\nqui optimisent le climat.<w45>"
+1280:179,Zoe,[Zoe]<l2>I just got myself a new\n<kconnection gear>!<w45>,[Zoe]<l2>Je viens d'avoir un\nnouveau <kPDA>!<w45>
+1280:180,"extalk.KeyWait, keyword of a <k...> tag",connection gear,PDA
+1280:181,Zoe,[Zoe]<l4>But the agent character\nthat came with it is an\nannoying monkey.<w15>\nI wanted Bunnie.<w45>,[Zoe]<l3>Mais le procurateur qui est\ndedans est un singe agaçant.\n<w15>Je voulais Bunnie moi.<w45>
+1280:182,Zoe,[Zoe]<l3>I wonder what's up with that\n<kmonkey agent> that came\nwith my connection gear.<w45>,[Zoe]<l2>C'est quoi le problème de\nce <ksinge>sur mon PDA ?<w45>
+1280:183,"extalk.KeyWait, keyword of a <k...> tag",monkey agent,singe
+1280:184,Zoe,[Zoe]<l3>It keeps talking about dark\nrobots or something.<w15> It's\nreally creepy.<w45>,[Zoe]<l3>Il n'arrête pas de parler de\nrobots noirs ou je ne sais\nquoi.<w15> C'est flippant.<w45>
+1280:185,Agatha,"[Agatha]<l1>Daddy, I love the park!<w45>","[Agatha]<l1>Papa, j'adore venir au parc !<w45>"
+1280:186,Duke,"[Duke]<l2>Hahaha. Be careful\nnot to fall, now!<w45>",[Duke]<l2>Ah ah ah. Fais attention\nde ne pas tomber !<w45>
+1280:187,Agatha,"[Agatha]<l3>Don't worry!<w15> Even if\nI fall, the <ksoldiers> will\nhelp me!<w45>","[Agatha]<l2>Ne t'en fais pas !<w15> Si je tombe,\nles <ksoldats> viendront m'aider !<w45>"
+1280:188,"extalk.KeyWait, keyword of a <k...> tag",soldiers,soldats
+1280:189,Agatha,"[Agatha]<l3>I know about you! You're\nprotecting the peace\non this planet, right?<w45>","[Agatha]<l3>Je sais qui vous êtes !\nVous protégez cette\nplanète, pas vrai ?<w45>"
+1280:190,Duke,[Duke]<l2>Agatha! Don't say rude things\nto strangers!<w45>,[Duke]<l2>Agatha ! Ne parle pas comme\nça aux étrangers !<w45>
+1280:191,Agatha,"[Agatha]<l2>But, they looked\nreally cool.<w45>",[Agatha]<l2>Mais ils ont l'air\ntellement cool.<w45>
+1280:192,Agatha,"[Agatha]<l3>Daddy! Daddy!<w15> Next\nvacation, I want to go to the\nKukai Foundation!<w45>","[Agatha]<l3>Papa ! Papa !<w15> Aux prochaines\nvacances, je veux aller à la\nFondation Kukai !<w45>"
+1280:193,Duke,"[Duke]<l3>Hmm.<w15> All right. If you're\na good girl, Agatha, I'll take\nyou to that <kbeach>.<w45>","[Duke]<l3>Hum.<w15> D'accord. Si tu es sage,\nAgatha, je t'emmènerai\nsur cette <kplage>.<w45>"
+1280:194,"extalk.KeyWait, keyword of a <k...> tag",beach,plage
+1280:195,Agatha,[Agatha]<l4>I bet you wish you were me!<w15>\nThe Kukai Foundation beach\nisn't someplace you get to go\nevery day!<w45>,[Agatha]<l4>Je parie que tu aimerais être à\nma place !<w15> Tout le monde n'a\npas la chance d'aller à la plage\nde la Fondation Kukai.<w45>
+1280:196,Duke,[Duke]<l4>Only if you're a little kid.<w15> It's a\nhuge tourist spot. I'm sure everyone\nin the star cluster has been there at\nleast once!<w45>,"[Duke]<l3>C'est une grande attraction touristique,\ntu sais.<w15> J'imagine que tous les gens du\nsystème ont dû y aller au moins une fois.<w45>"
+1280:197,Agatha,[Agatha]<l3>You said you'd buy me\na connection gear!\nWhy won't you?!<w45>,[Agatha]<l3>Tu m'avais dit que tu\nm'achèterais un PDA !\nPourquoi tu ne veux pas ?!<w45>
+1280:198,Duke,[Duke]<l2>Kids <kdon't need> one.<w15> I'll buy\nyou one when you're a little older!<w45>,[Duke]<l3>Les enfants n'en ont <kpas besoin>.\n<w15>Je t'en achèterai un quand tu seras\nun peu plus grande !<w45>
+1280:199,"extalk.KeyWait, keyword of a <k...> tag",don't need,pas besoin
+1280:200,Agatha,[Agatha]<l3>You're mean!<w15>\nFine! I'll get Mom to\nbuy it!<w45>,[Agatha]<l3>Tu es méchant ! <w15>Bien !\nJe demanderai à Maman\nde m'en acheter un !<w45>
+1280:201,Duke,"[Duke]<l5>I don't think it's a good idea to access\nthe U.M.N. without precaution.<w15>\nThere's been a lot of net-based\nterrorism and such, so you just\ndon't know what might happen.<w45>","[Duke]<l5>Ce n'est pas une bonne idée d'accéder\nà l'U.M.N. sans précaution.\n<w15>Il y a beaucoup de piratages et\nautres, alors on ne sait pas ce\nqui peut arriver.<w45>"
+1280:202,Agatha,[Agatha]<l2>Grr!!<w15> Daddy won't get\nme anything I want!<w45>,[Agatha]<l2>Grr !!<w15> Mon père ne veut pas\nm'acheter ce que je veux !<w45>
+1280:203,Duke,[Duke]<l3>Do children these days\nthink they can just get <kanything>\nthey want?<w45>,[Duke]<l3>Les enfants de cette génération\npensent qu'ils peuvent avoir\n<ktout>ce qu'ils veulent ?<w45>
+1280:204,"extalk.KeyWait, keyword of a <k...> tag",anything,tout
+1280:205,Agatha,"[Agatha]<l3>I want to go to the curry\nrestaurant on Second Miltia,\njust once!<w45>",[Agatha]<l3>Je veux aller rien qu'une fois\nau restaurant qui fait du curry\nsur la Seconde Miltia !<w45>
+1280:206,Duke,"[Duke]<l3>If it's really that good, they\nshould start a franchise on\nFifth Jerusalem.<w45>","[Duke]<l3>Si c'est aussi bon que ça, ils\nn'ont qu'à démarrer une franchise\nsur la Cinquième Jérusalem.<w45>"
+1280:207,Paola,[Paola]<l2>Hurry up and open this\nwater gate!<w45>,[Paola]<l2>Dépêchez-vous d'ouvrir\ncette écluse !<w45>
+1280:208,Dario,"[Dario]<l4>Lady, if I <kopen> this, you plan\non leaping through, right?<w15>\nIt's too dangerous. I can't\nlet you do that!<w45>","[Dario]<l4>Madame, si je l'<kouvre>,\nvous allez la traverser.<w15>\nC'est trop dangereux. Je ne\npeux pas vous laisser faire !<w45>"
+1280:209,"extalk.KeyWait, keyword of a <k...> tag",open,ouvre
+1280:210,Dario,[Dario]<l4>This lady is telling me to open the\nwater gate!<w15> I came here to\nmaintain the aqueduct. I can't do\nsomething dangerous like that!<w45>,[Dario]<l4>Cette dame veut que j'ouvre\nl'écluse !<w15> Je suis ici pour\nentretenir l'aqueduc. Je ne peux\npas faire un truc aussi dangereux !<w45>
+1280:211,Paola,[Paola]<l2>This boy is giving an elderly\nwoman a hard time!<w45>,[Paola]<l2>Ce garçon va me donner du fil\nà retordre !<w45>
+1280:212,Paola,[Paola]<l3>Come on!<w15>\nGet that water gate\nopen!<w45>,[Paola]<l2>Allez !<w15>\nOuvrez cette écluse !<w45>
+1280:213,Dario,[Dario]<l4>Argh...<w15>I can't be rough\nwith her.<w15> I hope someone\nfrom her <kfamily> comes for\nher soon.<w45>,[Dario]<l4>Argh...<w15> Je ne dois pas m'énerver.<w15>\nJ'espère que quelqu'un de sa\n<kfamille> va très vite venir la\nchercher.<w45>
+1280:214,"extalk.KeyWait, keyword of a <k...> tag",family,famille
+1280:215,Hermie,[Hermie]<l2>Grandma!<w15> Honestly...<w15>\nWhat are you doing here?<w45>,[Hermie]<l2>Mamie !<w15> Franchement...<w15>\nQu'est-ce que tu fais ici ?<w45>
+1280:217,Paola,[Paola]<l2>Wh-wh-wh-what? What? This young\nwhippersnapper is badgering me!<w45>,[Paola]<l2>Qu-qu-qu-quoi ? Quoi ?\nCe jeune freluquet me harcèle !<w45>
+1280:218,Dario,"[Dario]<l4>Badgering you?<w15> Nothing\nof the sort!<w15> I came here\nto work on this aqueduct, but she's\nbeen interfering.<w45>","[Dario]<l4>Vous harceler ?<w15> Mais pas du tout !<w15>\nJe suis ici pour travailler sur cet\naqueduc, mais elle n'arrête pas\nde m'embêter.<w45>"
+1280:219,Hermie,[Hermie]<l1>I can easily imagine.<w15>,[Hermie]<l1>Je n'ai pas de mal à vous croire.<w15>
+1280:220,Hermie,[Hermie]<l2>Grandma!<w15> Apologize\nto them!<w45>,[Hermie]<l2>Mamie !<w15>\nExcuse-toi !<w45>
+1280:221,Paola,[Paola]<l3>Why should I have\nto apologize?!<w15>\nHumph!<w45>,[Paola]<l3>Pourquoi devrais-je\nm'excuser ?!<w15>\nHumpf !<w45>
+1280:222,Hermie,[Hermie]<l2>Hey! Grandma!<w15>\nWait!<w45>,[Hermie]<l2>Hé ! Mamie !<w15>\nAttends !<w45>
+1280:223,Hermie,[Hermie]<l2>You have my deepest\napologies.<w45>,[Hermie]<l2>Veuillez accepter mes\nplus plates excuses.<w45>
+1280:224,Dario,[Dario]<l2>Phew!<w15> Now I can\nfinally work in peace!<w45>,[Dario]<l2>Fiou !<w15> Je peux enfin\ntravailler en paix !<w45>
+1280:225,Dario,"[Dario]<l4>You're the one who brought the\nmember of her family, right?\nThanks!<w15> I wish I had something\nto give you.<w45>","[Dario]<l4>C'est vous qui avez ramené le\npetit fils de cette dame, non ?\nMerci !<w15> Comment vais-je\npouvoir vous récompenser ?<w45>"
+1280:226,Dario,"[Dario]<l3>Oh, I know!<w15> I don't\nhave much use for this, so\nI'll give it to you!<w45>","[Dario]<l3>Oh, je sais !<w15> Je n'en\nai pas l'utilité, alors\nje vous le donne !<w45>"
+1280:227,Dario,[Dario]<l2>I'm glad that's over!<w15> Now I\ncan get back to <kwork>!<w45>,[Dario]<l2>Merci encore !<w15> Je peux me remettre\nau <ktravail> maintenant !<w45>
+1280:228,"extalk.KeyWait, keyword of a <k...> tag",work,travail
+1280:229,Dario,"[Dario]<l4>If you strike that pipe with a heavy\nblow, it'll open the water gate! You\ncan go places you couldn't go in the\naqueducts!<w45>","[Dario]<l4>Si vous frappez fort sur ce conduit,\nça ouvrira l'écluse et vous pourrez\naccéder à une nouvelle partie de\nl'aqueduc !<w45>"

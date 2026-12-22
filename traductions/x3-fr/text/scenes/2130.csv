@@ -1,0 +1,25 @@
+id,context,original,text
+2130:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans les E.S. ?<f>
+2130:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2130:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre des E.S. ?<f>
+2130:127,Jr.,[Jr.]Okay! Now we can\nkeep going!,[Jr.]Ok ! Nous pouvons\ncontinuer !
+2130:128,chaos,[chaos]Yes. Let's go\nback down.,[chaos]Oui.\nRedescendons.
+2130:129,MOMO,[MOMO]We did it! Now we\ncan keep going.,[MOMO]Nous avons réussi !\nNous pouvons continuer maintenant.
+2130:130,Ziggy,[Ziggy]Okay! Let's go back down.,[Ziggy]Ok ! Retournons en bas.
+2130:131,KOS-MOS,[KOS-MOS]Target successfully destroyed.\nWe can now proceed.,[KOS-MOS]La cible a été détruite.\nNous pouvons passer.
+2130:132,Shion,"[Shion]Good job, KOS-MOS!\nLet's go back down.","[Shion]Bien joué, KOS-MOS !\nRetournons en bas."
+2130:133,Jin,[Jin]Now our path is clear.,[Jin]Maintenant la voie est dégagée.
+2130:134,Jin,"[Jin]Well, then, shall we go back down?","[Jin]Alors, devrions-nous redescendre ?"
+2130:135,Jr.,[Jr.]Okay!\nLet's go!,[Jr.]Okay !\nAllons-y !
+2130:136,MOMO,"[MOMO]Let's go, everyone.",[MOMO]C'est reparti.
+2130:137,Shion,"[Shion]Okay, here we go!","[Shion]Ok, et voilà !"
+2130:138,Jin,[Jin]Let's move on.,[Jin]Continuons
+2130:139,Shion,"[Shion]Hmm. So, if we hit the crystal with\nanother, we can destroy it.","[Shion]Hmm. Alors si nous frappons le cristal\navec un autre, nous pouvons le détruire."
+2130:140,Shion,[Shion]What's that?,[Shion]Qu'est-ce que c'est ?
+2130:141,KOS-MOS,[KOS-MOS]This is a Geocrystal.<f>,[KOS-MOS]C'est un Géocristal.<f>
+2130:142,Ziggy,[Ziggy]It seems we can't destroy it even\nwith the power of the E.S.s.,[Ziggy]On dirait que même un E.S. ne\npourrait le détruire.
+2130:143,Shion,[Shion]It looks like we could knock this ore\ndown if we shot it.,[Shion]Nous devrions pouvoir détruire ce\ngisement si nous tirons dessus.
+2130:144,MOMO,"[MOMO]There's a Geocrystal over there, too.<f>",[MOMO]Il y a un autre Géocristal ici.<f>
+2130:145,chaos,[chaos]It looks difficult to knock this ore down.<f>,[chaos]Ce minerai a l'air très robuste.<f>
+2130:146,Jr.,"[Jr.]Yeah. And if we did,\nit'd block our path.<f>","[Jr.]Ouais. Et si on arrive à le détruire,\nil y a de grande chance pour que\nla caverne s'effondre.<f>"
+2130:147,Jin,[Jin]We'll have to hit it with the\nother ore and destroy it.,[Jin]Nous devons le frapper avec un autre\ngisement pour le détruire.

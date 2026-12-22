@@ -1,0 +1,19 @@
+id,context,original,text
+E2_OMG15:0,bat.msgPut,$col7AF9FB;$zoom15;Nanomachine malfunction.,$col7AF9FB;$zoom15;Dysfonctionnement des nano-machines.
+E2_OMG15:1,bat.msgPut,$col7AF9FB;$zoom15;Regeneration complete.,$col7AF9FB;$zoom15;Régénération terminée.
+E2_OMG15:2,bat.namePut,$zoom13;Decapitation Contest (Pierce/Ice/L Weak),$zoom13;Concours de décapitation(Perforant/Glace/Faiblesse L)
+E2_OMG15:3,bat.namePut,$zoom13;Throes of the Beast (Strike),$zoom13;Agonie de la bête (Impact)
+E2_OMG15:4,bat.namePut,$zoom13;Apoptosis Program (Pierce),$zoom13;Programme Apoptosis (Perforant)
+E2_OMG15:5,bat.namePut,$zoom13;Quick,$zoom13;Rapide
+E2_OMG15:6,bat.namePut,$zoom13;Gravestone Bind (H Bind),$zoom13;Lien mortuaire (Immobilisation H)
+E2_OMG15:7,bat.namePut,$zoom13;HP Drain,$zoom13;Absorption PV
+E2_OMG15:8,bat.namePut,$zoom13;Recovery from Hades (Thunder),$zoom13;Guérison des enfers (Foudre)
+E2_OMG15:9,bat.namePut,$zoom13;Beginning Valor (H Lost),$zoom13;Vaillance du début (Confusion H)
+E2_OMG15:10,bat.namePut,$zoom13;Agneia (Fire),$zoom13;Agneia (Feu)
+E2_OMG15:11,bat.namePut,$zoom13;Medica 2,$zoom13;Médic 2
+E2_OMG15:12,bat.namePut,$zoom13;Refresh L,$zoom13;Champ D
+E2_OMG15:13,bat.namePut,$zoom13;Refresh H,$zoom15;$col7AF9FB;L'Ether autour de l'E.S. Issachar a été comprimé et \nune distorsion est apparue.$colc0c0c0;
+E2_OMG15:14,bat.namePut,$zoom13;Pulverize (Strike/L Slow),$zoom13;Pulvérisation (Impact/Lenteur L)
+E2_OMG15:15,bat.namePut,$zoom13;Traces of a Giant (Strike),$zoom13;Empreintes d'un géant (Impact)
+E2_OMG15:16,bat.namePut,$zoom13;Earthquake (Strike),$zoom13;Tremblement de terre (Impact)
+E2_OMG15:17,bat.namePut,$zoom13;H Boost Lock,$zoom13;Verrouillage turbo H

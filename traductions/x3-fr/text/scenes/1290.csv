@@ -1,0 +1,54 @@
+id,context,original,text
+1290:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1290:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1290:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1290:112,Nadezhda,"[Nadezhda]<l2>Say, have you heard\nthe rumor?<w45>","[Nadezhda]<l2>Dis, tu as entendu\nla rumeur ?<w45>"
+1290:113,Fyodor,[Fyodor]<l1>Hmm?<w15> What rumor?<w45>,[Fyodor]<l1>Hum ?<w15> Quelle rumeur ?<w45>
+1290:114,Nadezhda,"[Nadezhda]<l3>Lately, some people\njust suddenly turn\ninto <kmonsters>!<w45>","[Nadezhda]<l3>Dernièrement, des gens\nse seraient transformés\nen <kmonstres>!<w45>"
+1290:115,"extalk.KeyWait, keyword of a <k...> tag",monsters,monstres
+1290:116,Fyodor,"[Fyodor]<l2>Oh, please. That's\nridiculous.<w45>","[Fyodor]<l2>Oh, arrête.\nC'est ridicule.<w45>"
+1290:117,Nadezhda,[Nadezhda]<l2>My boyfriend refuses to\nbelieve anything I say!<w45>,[Nadezhda]<l2>Mon petit ami ne me\ncroit jamais !<w45>
+1290:118,Fyodor,"[Fyodor]<l3>Well, yeah. You'd have\nto be stupid to believe a\nrumor like that.<w45>",[Fyodor]<l3>Bah ouais. Il faut être\nidiote pour croire\nà ces rumeurs.<w45>
+1290:119,Kesar,[Kesar]<l4>Hey!<w15> I came all the way to\nFifth Jerusalem to eat those\n<kCarnelian eggs>!<w15> Where\nare they?!<w45>,[Kesar]<l4>Hé !<w15> J'ai fait tout ce chemin jusqu'à\nla Cinquième Jérusalem pour manger\ndes <kœufs en Cornaline>!<w15> Où\nsont-ils ?<w45>
+1290:120,"extalk.KeyWait, keyword of a <k...> tag",Carnelian eggs,œufs en Cornaline
+1290:121,Kesar,[Kesar]<l3>I heard I could eat Carnelian\negg cuisine if I came to the\nFederation capital!<w45>,"[Kesar]<l3>J'ai entendu dire qu'on pouvait\nmanger ces œufs ici, à la capitale\nde la Fédération !<w45>"
+1290:122,Kesar,[Kesar]<l3>I came all the way here\nfrom Second Miltia.<w15>\nIt's really not on the menu?<w45>,[Kesar]<l3>Je suis venu exprès de\nla Seconde Miltia.<w15> Et ils\nne seraient pas sur le menu ?<w45>
+1290:123,Kesar,[Kesar]<l2>I have a suspicion about that X\nmark on the menu there.<w45>,[Kesar]<l2>Mais j'ai des doutes quand à ce X\nmarqué sur le menu là.<w45>
+1290:124,Kesar,"[Kesar]<l3>I don't know what happened,\nbut their <ksecret menu>\nsuddenly appeared!<w45>","[Kesar]<l3>Je ne sais pas ce qui s'est\npassé, mais leur <kmenu secret>\nvient d'apparaître !<w45>"
+1290:125,"extalk.KeyWait, keyword of a <k...> tag",secret menu,menu secret
+1290:126,Kesar,"[Kesar]<l4>Just like I thought, their\nsecret menu is Carnelian\negg cuisine!<w15> Well,<w15>\ntime to dig in!<w45>","[Kesar]<l4>Comme je le pensais,\nil s'agit d'œufs en\nCornaline !<w15> Bon,<w15> il\nest temps d'y goûter !<w45>"
+1290:127,Kesar,"[Kesar]<l4>Hmm?<w15> Are you the\none that cracked the secret\nmenu?<w15> Here, take this\nas a token of my thanks!<w45>","[Kesar]<l4>Hum ?<w15> C'est vous qui avez\nrévélé le menu secret ?\n<w15>Tenez, c'est pour vous\nremercier !<w45>"
+1290:128,Kesar,[Kesar]<l3>Hey!<w15> What the hell?!<w15>\nAnd after I finally got access\nto that legendary menu!<w45>,[Kesar]<l4>Hé !<w15> Qu'est-ce qui vous\nprend ?!<w15> Juste au moment où\nj'avais enfin obtenu\nle plat légendaire !<w45>
+1290:129,Kesar,[Kesar]<l2>I can't believe this!<w15>\nMy poor <kfood>.<w45>,[Kesar]<l2>C'est pas vrai !<w15>\nMa pauvre <kassiette>.<w45>
+1290:130,"extalk.KeyWait, keyword of a <k...> tag",food,assiette
+1290:131,Kesar,[Kesar]<l3>And after some nice guy\nwent to the trouble of\nrevealing the secret menu...<w45>,[Kesar]<l4>Alors qu'une chouette\npersonne s'est donnée\ntant de mal à révéler\nle menu secret...<w45>
+1290:132,Boris,[Boris]<l3>So this is the place where\nyou can eat that legendary\n<kegg cuisine>?<w45>,[Boris]<l3>Alors c'est ici que l'on\npeut manger ce légendaire\n<kplat à base d'œufs>?<w45>
+1290:133,"extalk.KeyWait, keyword of a <k...> tag",egg cuisine,plat à base d'œufs
+1290:134,Boris,"[Boris]<l4>Supposedly, you could get the\neggs of these rare birds on Miltia,\nbut you know what happened.<w15>\nNow they're a rare delicacy!<w45>","[Boris]<l4>Supposons que vous puissiez récupérer\ndes œufs de ces oiseaux rares de Miltia,\nvous savez maintenant ce qu'il se passerait.<w15>\nIls sont d'un rare délice !<w45>"
+1290:135,Dasha,[Dasha]<l2>You're the one asking around about the\n<kCAT Testing Ground>.<w45>,[Dasha]<l2>Alors c'est vous qui posez des questions\nsur le <kTerrain d'Essai des TP>.<w45>
+1290:136,"extalk.KeyWait, keyword of a <k...> tag",CAT Testing Ground,Terrain d'Essai des TP
+1290:137,Dasha,[Dasha]<l3>How do I know that?<w15>\nMy husband works at the\nfacility on the coast.<w45>,[Dasha]<l3>Comment suis-je au courant ?<w15>\nMon mari travaille dans le\nbâtiment qui est sur la côte.<w45>
+1290:138,Risa,[Risa]<l3>The security at the <kfacility>\non the coast is really tight\nthese days.<w45>,[Risa]<l3>La sécurité du <kbâtiment>\nqui se trouve sur la côte a été\nrenforcée ces derniers jours.<w45>
+1290:139,"extalk.KeyWait, keyword of a <k...> tag",facility,bâtiment
+1290:140,Risa,"[Risa]<l4>The showroom in the next area\ngoes on and on about how safe it is,\nbut I still don't exactly understand\nwhat that facility is for.<w45>","[Risa]<l4>La salle d'exposition nous rabâche\nsans cesse que nous ne craignons\nrien, mais je ne sais toujours pas\nà quoi sert exactement ce bâtiment.<w45>"
+1290:141,Oksana,[Oksana]<l1>Welcome to <kCafé Stream>!<w45>,[Oksana]<l1>Bienvenue au <kCafé Stream>!<w45>
+1290:143,Oksana,"[Oksana]<l5>Well!<w15> I've never seen\nsuch a violent customer!<w15>\nIf you hadn't broken things,\nyou might have obtained\nsome useful <kinformation>.<w45>","[Oksana]<l5>Eh bien !<w15> Je n'ai jamais vu\nde client aussi violent !<w15>\nSi vous n'aviez rien cassé,\nvous auriez pu obtenir\ndes <kinformations> utiles.<w45>"
+1290:144,"extalk.KeyWait, keyword of a <k...> tag",information,informations
+1290:145,Oksana,[Oksana]<l1>Are you ready to order?<f>,[Oksana]<l1>Puis-je prendre votre commande ?<f>
+1290:146,"talk.Sel, choices",I don't want to order anything.\nI'm looking for the secret menu.,Je ne veux rien.\nJe veux le plat secret.
+1290:147,Oksana,"[Oksana]<l2>I see. Please,\ncome again.<w45>",[Oksana]<l1>D'accord. A bientôt.<w45>
+1290:148,Oksana,[Oksana]<l3>How did you?!...<w15>But I'm\nafraid you must first say the\npassword.<w45>,[Oksana]<l2>Comment savez-vous ?!...<w15>Mais vous\ndevez me donner le mot de passe.<w45>
+1290:149,Oksana,"[Oksana]<l2>Oh? You know the password?\nThen, tell me what it is!<f>",[Oksana]<l2>Oh ? Vous connaissez le mot de\npasse ? Alors dites-le moi !<f>
+1290:150,"talk.Sel, choices","Double whammy\nNo pain, no gain\nTime is money\nKeep your feet on the ground",Double malédiction\nOn n'a rien sans rien\nLe temps c'est de l'argent\nAvoir les pieds sur terre
+1290:151,Oksana,[Oksana]<l4>Wow!<w15> You got it!<w15>\nAll right.<w15> I'll add the\nCarnelian egg cuisine to the\nnormal menu.<w45>,[Oksana]<l3>Waouh !<w15> C'est bien ça !<w15>\nC'est parti.<w15> Je vais ajouter\nles œufs en Cornaline au menu.<w45>
+1290:152,Oksana,"[Oksana]I'll add our legendary dish, Carnelian\negg cuisine, to the menu!",[Oksana]Je viens d'ajouter notre plat légendaire\nau menu : Les œufs en Cornaline !
+1290:153,Oksana,"[Oksana]<l2>I'm sorry,<w15> that's not it.<w15>\nBetter go check again!<w45>","[Oksana]<l3>Je suis désolée,<w15> mais ce n'est\npas ça.<w15> Revenez nous voir quand\nvous l'aurez !<w45>"
+1290:154,Oksana,"[Oksana]<l3>You want to know what it is?<w15>\nWell, I'm not going to give it\nto violent people like you!<w45>","[Oksana]<l3>Vous voulez savoir ce que c'est ?<w15>\nEh bien, je ne le dirai pas\nà des brutes comme vous !<w45>"
+1290:155,Oksana,[Oksana]<l3>Wow!<w15> It looks like\n<kCarnelian egg cuisine> is\nreally popular!<w45>,[Oksana]<l3>Waouh !<w15> On dirait bien que\nnos <kœufs en Cornaline>\nsont très appréciés !<w45>
+1290:156,"extalk.KeyWait, keyword of a <k...> tag",Carnelian egg cuisine,œufs en Cornaline
+1290:157,Oksana,"[Oksana]<l4>If I'd known it'd be like this,\nI'd have suggested to the\nmanager to add it to our\nmenu earlier!<w45>","[Oksana]<l3>Si j'avais su, j'aurais suggéré\nau responsable de les ajouter\nau menu plus tôt !<w45>"
+1290:158,Oksana,[Oksana]<l2>Sir!<w15>Sir!<w15>\nRobbers!<w45>,[Oksana]<l2>Patron !<w15> Patron !<w15>\nDes voleurs !<w45>
+1290:159,Oksana,[Oksana]<l3>Don't damage the objects\nin the restaurant!<w15> I'll\ncall the manager!<w45>,[Oksana]<l3>N'abîmez pas les objets\ndu restaurant !<w15> Je vais\nappeler le gérant !<w45>
+1290:160,Oksana,"[Oksana]<l3>Oh, no!<w15> You're in\ntrouble now!<w15> Please,\nstop!<w45>","[Oksana]<l3>Oh, non !<w15> Vous allez avoir\ndes ennuis !<w15> Je vous en prie,\narrêtez !<w45>"
+1290:161,Oksana,"[Oksana]<l2>Please, don't do that!<w15>\nBe more gentle!<w45>","[Oksana]<l2>Ne faites pas ça, je vous en prie !<w15>\nUn peu de douceur !<w45>"
+1290:162,Oksana,[Oksana]<l2>What do you think you're doing?<w15>\nYou just destroyed the cash register!<w45>,[Oksana]<l2>Mais qu'est-ce que vous faites ?<w15>\nVous avez cassé la caisse !<w45>

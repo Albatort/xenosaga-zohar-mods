@@ -1,0 +1,53 @@
+id,context,original,text
+Tutorial:0,entry 0,Skill Tutorial,{{Didacticiel : les compétences}}
+Tutorial:3,entry 3,You can customize the abilities of your characters\nby learning skills.,Les compétences permettent de personnaliser les \ncapacités des personnages.
+Tutorial:5,entry 5,"Skills are organized into four levels, which are\nthen divided into classes.","Les compétences sont réparties en catégories qui, à \nleur tour, sont organisées en quatre niveaux."
+Tutorial:7,entry 7,"Class Levels 1-3 have eight classes, and Class Level 4\nhas four. Each class contains four skills.",Il y a 8 catégories pour les niveaux 1 à 3 et 4 catégories \npour le niveau 4. Chaque catégorie regroupe 4 \ncompétences.
+Tutorial:9,entry 9,"By using the Class Points and Skill Points earned\nfrom battles, characters are able to learn new\nabilities and grow more powerful.","En utilisant les [Points de catégorie] et les [Points de \ncompétence] gagnés lors des combats, les \npersonnages peuvent apprendre de nouvelles \ncompétences pour devenir plus puissants."
+Tutorial:12,entry 12,This tutorial will cover the following:$colFAB2AA;\nDisplay Info\nLearning Skills\nSkill Types  $colc0c0c0;,Ce didacticiel aborde les points suivants :$colFAB2AA;\nAffichage des infos\nApprentissage des compétences\nTypes de compétences  $colc0c0c0;
+Tutorial:15,entry 15,$colFAB2AA;Display Info$colc0c0c0;,$colFAB2AA;Affichage des infos
+Tutorial:18,entry 18,Skill Navigator: displays skills learned by\nthe character.,Navigateur compétences : affiche les compétences \nacquises par le personnage.
+Tutorial:20,entry 20,"The rings represent Class Levels 1-4, where Level 1\nis the outermost ring and Level 4 is the innermost\nring.","Les cercles représentent les catégories de niveaux 1 \nà 4, de l'extérieur vers l'intérieur."
+Tutorial:22,entry 22,Planets appear and change color as you unlock\nclasses and learn skills.,Une planète est ajoutée à chaque fois que tu \ndéverrouilles une catégorie.
+Tutorial:26,entry 26,Point Window: displays points and other information.,Fenêtre des points : affiche les points accumulés et \nd'autres informations.
+Tutorial:29,entry 29,[Class Lv] Class Level: displays highest level\navailable.,[Niv Cat] Niveau catégorie : affiche le plus haut \nniveau disponible.
+Tutorial:32,entry 32,[Learned S] Learned Skills: number of skills learned.,[C apprises] Compétences apprises : nombre de \ncompétences apprises.
+Tutorial:35,entry 35,[C.Pt] Class Points: current Class Points in possession.\nUse these to unlock classes.,[P.Ca] Points de catégorie : Points de catégorie \ndont on dispose pour déverrouiller des catégories.
+Tutorial:38,entry 38,[S.Pt] Skill Points: current Skill Points in possession.\nUse these to learn skills.,[P.Co] Points de compétence : Points de \ncompétence dont on dispose pour apprendre des \ncompétences.
+Tutorial:43,entry 43,Skill Window: view and learn skills here.,Fenêtre compétences : pour sélectionner et obtenir \ndes compétences.
+Tutorial:45,entry 45,"Use the up and down directional buttons to\nhighlight a level, class, or skill.",Utilise les touches directionnelles haut et bas pour \nsélectionner une catégorie.
+Tutorial:56,entry 56,Use the left and right directional buttons to switch\npages.,Utilise les touches directionnelles gauche et droite \npour faire défiler les pages.
+Tutorial:63,entry 63,Press &03 to select.,Appuie sur &03 pour sélectionner.
+Tutorial:65,entry 65,You can view the classes/skills at any time. Study the\ndifferent classes and plan out which skills to learn.\n$col7AF9FB;Grayed-out classes or skills cannot be unlocked or\nlearned until you have enough points.$colc0c0c0;,Tu peux voir cat. et comp. à tout moment. Etudie bien \nles cat. et choisis les comp. que tu veux apprendre.\n$col7AF9FB;Les comp. grisées ne peuvent pas être apprises \ntant que tu n'as pas assez de points.$colc0c0c0;
+Tutorial:70,entry 70,$colFAB2AA;Learning Skills$colc0c0c0;,$colFAB2AA;Obtenir des compétences$colc0c0c0;
+Tutorial:71,entry 71,We will use Class Level 1>Class A>Medica$colc0c0c0; as an\nexample.,Nous prendrons comme exemple les Catégories de \nniveau 1>Catégorie A>Medic$colc0c0c0;.
+Tutorial:77,entry 77,The Class Level in the Skill Window works in\nconjunction with the four rings of the\nSkill Navigator.,Le niveau de la catégorie dans la Fenêtre de \ncompétences est lié aux quatre cercles du \nNavigateur de compétence.
+Tutorial:80,entry 80,Class Level 1 Ring,Cercle de catégories de niveau 1
+Tutorial:83,entry 83,Class Level 2 Ring,Cercle de catégories de niveau 2
+Tutorial:86,entry 86,Class Level 3 Ring,Cercle de catégories de niveau 3
+Tutorial:89,entry 89,Class Level 4 Ring,Cercle de catégories de niveau 4
+Tutorial:92,entry 92,"Medica is a Class Level 1 skill. After highlighting the\nappropriate level, press the right directional button\nto switch from the Level page to the Class page.","Puisque Medic est une compétence appartenant à \nune catégorie de niveau 1, appuie sur la touche \ndirectionnelle droite pour ouvrir la catégorie \nappropriée."
+Tutorial:104,entry 104,There are eight different classes: $col7AF9FB;A B C D E F G H$colc0c0c0;.,Il y a huit catégories différentes : $col7AF9FB;A B C D E F G H$colc0c0c0;.
+Tutorial:106,entry 106,"Medica is in Class A, but you must first unlock\nClass A before you can learn the skill.","Medic est une compétence de Catégorie A, mais tu \ndois d'abord déverrouiller la Catégorie A avant de \npouvoir apprendre cette compétence."
+Tutorial:108,entry 108,We will unlock Class A by using Class Points.,Nous allons déverrouiller la Catégorie A grâce aux \npoints de Catégorie.
+Tutorial:119,entry 119,Class A is now open. You can view the skills by\npressing the right directional button.,La Catégorie A est maintenant accessible. Tu peux \nvoir la liste des compétences en appuyant sur la \ntouche directionnelle droite. 
+Tutorial:125,entry 125,We will learn Medica by using Skill Points.,Nous allons apprendre Medic grâce à des points de \ncompétence.
+Tutorial:137,entry 137,"As you can see, a planet has been added to the\nSkill Navigator...","Comme tu peux le constater, une planète a été \najoutée au navigateur de compétence..."
+Tutorial:141,entry 141,and [Learned S] in the Point Window has been\nchanged to 1. This shows that Medica has\nbeen learned.,et [C apprises] dans la Fenêtre de compétences indique \nmaintenant le chiffre 1. Cela indique que la \ncompétence Medic a été apprise. 
+Tutorial:150,entry 150,We will now learn all the skills under Class A.,Nous allons maintenant apprendre toutes les \ncompétences de Catégorie A.
+Tutorial:174,entry 174,"By learning all the skills under one class, you will\nearn additional Class Points. This is known as a\nClass Bonus.","En apprenant toutes les compétences d'une même \nCatégorie, tu gagneras des Points de Catégorie \nsupplémentaires qui déterminent le\n[Bonus de catégorie]."
+Tutorial:176,entry 176,"Be sure to utilize this effectively, as you cannot\nearn very many Class Points from battles.",Tire parti au maximum de ce point précis car tu ne \ngagneras pas beaucoup de Points de Catégorie en \ncombat.
+Tutorial:178,entry 178,$col7AF9FB;There are items that increase your Skill Points and\nClass Points. $colc0c0c0;Be sure to search dungeons carefully\nfor these rare treasures.,$col7AF9FB;Il existe des objets qui augmentent tes Points \nde compétence et tes Points de catégorie. $colc0c0c0;\nFouille bien les donjons pour découvrir ces rares trésors.
+Tutorial:182,entry 182,"Also, your Class Level will increase automatically\nwhen you learn all the skills under one class.","De plus, ton niveau de catégorie augmente \nautomatiquement quand tu apprends toutes les \ncompétences d'une même catégorie."
+Tutorial:196,entry 196,This allows you to learn the higher-level skills.,Cela te permet d'apprendre les compétences de plus \nhaut niveau.
+Tutorial:205,entry 205,$colFAB2AA;Skill Types$colc0c0c0;,$colFAB2AA;Types de compétences$colc0c0c0;
+Tutorial:208,entry 208,There are three types of skills:\nEquipped Skills\nEther Skills\nMastered Skills,Il y a trois types de compétences :\nLes compétences sélectionnables\nLes compétences Ether\nLes compétences maîtrisées
+Tutorial:220,entry 220,Equipped Skills     &10\nThese skills must be equipped in the Status\nmenu to have effect.,Compétences sélectionnables &10\nCes compétences doivent être sélectionnées dans \nle Menu d'état pour être effectives.
+Tutorial:232,entry 232,Ether Skills     &11\nThese Ethers must be selected during battle\nor from the Ether menu to have effect.,Compétences Ether &11\nCes compétences sont choisies au cours des \ncombats ou dans le Menu Ether pour être effectives. 
+Tutorial:238,entry 238,Mastered Skills     &12\nThese skills are in effect as soon as they\nare learned.,Compétences maîtrisées &12\nCes compétences sont effectives dès qu'elles sont \nacquises.
+Tutorial:240,entry 240,Please keep these different types in mind\nwhen learning a skill.,Rappelle-toi bien ces trois différentes familles de \ncompétences quand tu en apprends de nouvelles.
+Tutorial:242,entry 242,This is the end of the Skill Tutorial.,Fin du didacticiel consacré aux compétences.
+Tutorial:245,entry 245,Exit tutorial,Quitter le didacticiel
+Tutorial:246,entry 246,Start over from the beginning,Reprendre depuis le début
+Tutorial:249,entry 249,"Some skills are hidden, so be sure to explore\neverywhere.","Certaines compétences sont cachées, alors fais \nattention à bien tout explorer."
+Tutorial:252,entry 252,Starting the tutorial over from the beginning.,Relancer le didacticiel depuis le début.

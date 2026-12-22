@@ -1,0 +1,5 @@
+id,context,original,text
+4180:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+4180:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+4180:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+4180:126,Shion,[Shion]It looks like we have to make a path to keep going.\nWe need to consider the order.,[Shion]Nous devons rassembler les différentes parties de\nce pont pour poursuivre notre route.\nIl faut faire attention à l'ordre d'assemblage.

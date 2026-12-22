@@ -1,0 +1,53 @@
+id,context,original,text
+1450:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1450:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1450:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1450:112,Jr.,[Jr.]<l4>Dammit! Of all the times for\nthe E.S.s to <kstop working>!<w15>\nWhere the hell did the Vessels\nof Anima go?<w45>,[Jr.]<l4>Merde ! Il fallait que les E.S.\n<ktombent en panne>maintenant !<w15>\nOù les Réceptacles d'Anima\nont-ils bien pu aller ?<w45>
+1450:113,"extalk.KeyWait, keyword of a <k...> tag",stop working,tombent en panne
+1450:114,Jr.,"[Jr.]<l3>Right now, I guess all we\ncan do is pray that the Professor\nreally is a genius.<w45>","[Jr.]<l3>Tout ce qu'on peut faire, c'est\nprier pour que le Professeur\nsoit un génie.<w45>"
+1450:115,Theodore,"[Theodore]<l4>Man, that was rough!<w15>\nWe were delivering goods to the\nDurandal when Federation\n<ksoldiers attacked>!<w45>","[Theodore]<l4>C'était violent, mec !<w15>\nOn livrait les marchandises sur le\nDurandal lorsque les soldats de la\nFédération ont <kattaqué>!<w45>"
+1450:116,"extalk.KeyWait, keyword of a <k...> tag",soldiers attacked,attaqué
+1450:117,Theodore,[Theodore]<l2>Whoa!!<w15> Did you really\n<kcomplete> the segment file?<w45>,[Theodore]<l2>Waouh !<w15> Tu as vraiment <kterminé>\nle fichier fragmentaire ?<w45>
+1450:118,"extalk.KeyWait, keyword of a <k...> tag",complete,terminé
+1450:119,Theodore,"[Theodore]<l4>So, anyway, we managed to escape\nin the confusion and made it here,\nbut we don't mean to stay here for\nfree.<w45>","[Theodore]<l5>Donc, de toute façon, nous avons\nréussi à nous échapper pendant la\nconfusion et à nous réfugier ici,\nmais nous ne voulons pas rester\nsans rien faire.<w45>"
+1450:120,Theodore,"[Theodore]<l3>From mobile weapon maintenance\nto shoulder massages, we'll do anything!<w15>\nAfter all, we're...<w45>","[Theodore]<l4>De l'entretien des armes mobiles\naux massages de vos épaules,\nnous pouvons tout faire !<w15>\nAprès tout, nous sommes...<w45>"
+1450:121,Guinness,[Guinness]<l1>Really...,[Guinness]<l1>Vraiment...
+1450:122,Jason,[Jason]<l1>Dangerous!,[Jason]<l1>Dangereux !
+1450:123,Theodore,"[Theodore]<l2>Jokes aside, there's a secret\nin that segment file I gave you!<w45>","[Theodore]<l3>Blague à part, il y a un secret\ndans le fichier fragmentaire que\nje t'ai donné !<w45>"
+1450:124,Theodore,"[Theodore]<l3>Guess what?<w15> When you\ncomplete all the information, I've\ngot a present ready for you!<w45>","[Theodore]<l3>Devine quoi ?<w15> Si jamais tu\nremplis toutes les informations,\nj'aurai un cadeau pour toi !<w45>"
+1450:125,Theodore,"[Theodore]<l4>When you complete the\nsegment file, come tell me!<w15>\nI've got a present so special\nI have to keep it a secret!<w45>","[Theodore]<l4>Lorsque tu auras complété le fichier\nfragmentaire, viens me le dire !<w15>\nJ'ai un cadeau tellement spécial\nque je dois le garder secret !<w45>"
+1450:126,Theodore,"[Theodore]<l2>Well, a promise is a promise!<w15>\nI've give you my special present!<w45>","[Theodore]<l3>Eh bien, une promesse est une\npromesse !<w15> Voici mon cadeau\nspécial !<w45>"
+1450:127,Theodore,"[Theodore]<l2>How's that present I gave you?<w15>\nIt's really sexy, isn't it?<w45>","[Theodore]<l2>Comment trouves-tu mon cadeau ?<w15>\nIl est vraiment sexy, non ?<w45>"
+1450:128,Guinness,[Guinness]<l3>Wow! Way to go!<w15>\nYou <kcompleted> your\ndatabase!<w45>,[Guinness]<l3>Waouh ! Bravo !<w15>\nVous avez <krempli>\nvotre base de données !<w45>
+1450:129,"extalk.KeyWait, keyword of a <k...> tag",completed,rempli
+1450:130,Guinness,"[Guinness]<l3>In honor of the effort you put\nforth to complete it, I'll give you\na present!<w45>","[Guinness]<l3>En l'honneur des efforts que vous\navez fournis pour la remplir,\nje vais vous faire un cadeau !<w45>"
+1450:131,Guinness,"[Guinness]<l3>What do you think of\nmy present?<w15> It's really\nsomething, huh?<w45>","[Guinness]<l2>Que pensez-vous de mon cadeau ?<w15>\nImpressionnant, hein ?<w45>"
+1450:132,Valencia,[Valencia]<l2>Don't tell me you defeated\nthe <kspecial weapon>?!<w45>,[Valencia]<l2>Ne me dites pas que vous avez\nvaincu <kl'arme spéciale>?<w45>
+1450:133,"extalk.KeyWait, keyword of a <k...> tag",special weapon,l'arme spéciale
+1450:134,Valencia,[Valencia]<l3>I'll keep my promise.<w15> I'll fix\nyour Heaven's Door into an\nequippable item!<w45>,[Valencia]<l4>Alors je vais tenir ma promesse.<w15>\nJe vais modifier votre Heaven's\nDoor pour que vous puissiez\nl'équiper !<w45>
+1450:135,Valencia,[Valencia]<l2>What <keffect> does the\nHeaven's Door have?<w45>,[Valencia]<l2>Quel <keffet>à\nl'Porte du paradis ?<w45>
+1450:136,"extalk.KeyWait, keyword of a <k...> tag",effect,effet
+1450:137,Valencia,"[Valencia]<l3>Hahaha!<w15> Actually, not\neven its creator knew what effect\nit had until it was complete!<w45>","[Valencia]<l4>Ha ha ha !<w15> En fait, même son\ncréateur ne savait pas quel effet\nil avait jusqu'à ce qu'il soit\nterminé !<w45>"
+1450:138,Valencia,[Valencia]<l3>Do you know about the accessory\ncalled the <kHeaven's Door> that\nthe Little Master had?<w45>,[Valencia]<l3>Connaissez-vous l'accessoire\nnommé <kHeaven's Door>que possède\nle Petit Maître ?<w45>
+1450:140,Valencia,"[Valencia]<l4>You can't equip it.<w15> But with\nmy power, I can make it so that you\ncan equip it! <w45>\nAsk KAMIKAZE for the details.<w45>","[Valencia]<l5>Vous ne pouvez pas l'équiper.<w15>\nMais avec mon savoir-faire,\nje peux faire en sorte que\nvous le puissiez.<w45> Allez vous\nrenseigner auprès de KAMIKAZE.<w45>"
+1450:141,Valencia,"[Valencia]<l3>Of course, I can't do it for free.<w15>\nYou need to have enough skill\nto defeat a special weapon.<w45>","[Valencia]<l3>Bien sûr, ça ne sera pas gratuit.<w15>\nVous devez être assez compétent pour\nvenir à bout d'une arme spéciale.<w45>"
+1450:142,Valencia,[Valencia]<l3>What's the special weapon?<w15>\nTry searching all over the E.V.S.\nuntil you find it!<w45>,[Valencia]<l3>Quelle arme spéciale ?<w15>\nAllez vous promener dans\nl'E.V.S. pour la trouver !<w45>
+1450:143,Tovarich,[Tovarich]<l3>It's not easy servicing the hangar.<w15>\nI wish there was someone to <khelp>\nus droids!<w45>,[Tovarich]<l3>L'entretien du hangar est une lourde\ntâche.<w15> Si seulement quelqu'un pouvait\nvenir nous <kaider>!<w45>
+1450:144,"extalk.KeyWait, keyword of a <k...> tag",help,aider
+1450:145,Tovarich,[Tovarich]<l2>Hmm?<w15> Is that strange when droids\nwere made to help humans?<w45>,[Tovarich]<l3>Hmm ?<w15> N'est-ce pas surprenant vu\nque les droïdes ont été créés\npour aider les humains ?<w45>
+1450:146,Tovarich,[Tovarich]<l4>I guess those people are the new help\nfor the Elsa!<w15> They said that they'll\ngive you something if you <kcomplete>\nthe database!<w45>,[Tovarich]<l5>Je suppose que ces gens sont les\nnouvelles recrues de l'Elsa !<w15>\nIls ont dit qu'ils vous donneront\nquelque chose quand vous aurez\n<kterminé>la base de données !<w45>
+1450:147,Tovarich,"[Tovarich]<l3>Guinness was the one who said that.<w15>\nHe's not very talkative, so you should\ngo see him when you complete the database!<w45>","[Tovarich]<l4>C'est Guinness qui l'a dit.<w15>\nIl n'est pas très bavard, alors\nvous devriez aller le voir quand\nvous aurez terminé !<w45>"
+1450:162,E.S. Asher Elevator,[E.S. Asher Elevator]E.S. craft is currently undergoing maintenance\nand is unable to launch.,[Ascenseur de l'E.S. Asher]L'E.S. est en cours de maintenance et\nne peut décoller.
+1450:163,E.S. Zebulun Elevator,[E.S. Zebulun Elevator]E.S. craft is currently undergoing maintenance\nand is unable to launch.,[Ascenseur de l'E.S. Zebulun]L'E.S. est en cours de maintenance et\nne peut décoller.
+1450:164,E.S. Reuben Elevator,[E.S. Reuben Elevator]E.S. craft is currently undergoing maintenance\nand is unable to launch.,[Ascenseur de l'E.S. Reuben]L'E.S. est en cours de maintenance et\nne peut décoller.
+1450:165,E.S. Dinah Elevator,[E.S. Dinah Elevator]E.S. craft is currently undergoing maintenance\nand is unable to launch.,[Ascenseur de l'E.S. Dinah]L'E.S. est en cours de maintenance et\nne peut décoller.
+1450:166,E.S. Asher Elevator,[E.S. Asher Elevator]Launch?<f>,[Ascenseur de l'E.S. Asher]Décoller ?<f>
+1450:167,E.S. Zebulun Elevator,[E.S. Zebulun Elevator]Launch?<f>,[Ascenseur de l'E.S. Zebulun]Décoller ?<f>
+1450:168,E.S. Reuben Elevator,[E.S. Reuben Elevator]Launch?<f>,[Ascenseur de l'E.S. Reuben]Décoller ?<f>
+1450:169,E.S. Dinah Elevator,[E.S. Dinah Elevator]Launch?<f>,[Ascenseur de l'E.S. Dinah]Décoller ?<f>
+1450:170,E.S. Asher Elevator,[E.S. Asher Elevator]Incorrect craft. Please use the\ncorrect boarding elevator.,[Ascenseur de l'E.S. Asher]Utilisateur inconnu. Veuillez\nemprunter le bon ascenseur.
+1450:171,E.S. Zebulun Elevator,[E.S. Zebulun Elevator]Incorrect craft. Please use the\ncorrect boarding elevator.,[Ascenseur de l'E.S. Zebulun]Utilisateur inconnu. Veuillez\nemprunter le bon ascenseur.
+1450:172,E.S. Reuben Elevator,[E.S. Reuben Elevator]Incorrect craft. Please use the\ncorrect boarding elevator.,[Ascenseur de l'E.S. Reuben]Utilisateur inconnu. Veuillez\nemprunter le bon ascenseur.
+1450:173,E.S. Dinah Elevator,[E.S. Dinah Elevator]Incorrect craft. Please use the\ncorrect boarding elevator.,[Ascenseur de l'E.S. Dinah]Utilisateur inconnu. Veuillez\nemprunter le bon ascenseur.
+1450:174,Cockpit Direct Approach Elevator,[Cockpit Direct Approach Elevator]Launch?<f>,[Ascenseur d'Accès Direct au Cockpit]Décoller ?<f>
+1450:175,Cockpit Direct Approach Elevator,[Cockpit Direct Approach Elevator]E.S. craft is currently undergoing maintenance\nand is unable to launch.,[Ascenseur d'Accès Direct au Cockpit]L'E.S. est en cours de maintenance et\nne peut décoller.

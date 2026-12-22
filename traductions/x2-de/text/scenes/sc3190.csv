@@ -1,0 +1,7 @@
+id,context,original,text
+sc3190:1,Widder,"[Widder]Beyond this point is the Restricted Area, where research materials, data, and weapons of security level A or higher are stored. Currently, all of the Dämmerung is under security alert, so no one may enter without permission from the Security Division.","[Widder]Hier beginnt das Sperrgebiet, wo Forschungsmaterialien, Daten und Waffen der Sicherheitsstufe A oder höher gelagert werden. Im Moment herrscht auf der gesamten Dämmerung ein Sicherheitsalarm, daher traf es niemand ohne ausdrückliche Genehmigung der Zweiten Abteilung betreten."
+sc3190:2,Widder,"[Widder]Please be careful, especially at night, since security is tightened with robot sentries.","[Widder]Nachts ist besondere Vorsicht geboten, da im ganzen Gebiet Roboter patrouillieren."
+sc3190:4,Chad,[Chad]I'm sorry. You can't use this elevator as it is currently undergoing inspection. Please wait patiently until we finish working on it.,"[Chad]Tut mir Leid, ich muss diesen Fahrstuhl warten, daher ist er bis auf Weiteres außer Betrieb. Bitte warte, bis ich damit fertig bin."
+sc3190:5,Chad,"[Chad]I know it's terrible timing, but things just break down. I think we'll have it fixed soon, so hang on just a little longer.","[Chad]Mir ist klar, dass das schlechtes Timing ist, aber die Dinger gehen einfach kaputt. Ich glaube, dass die Reparatur nicht lange dauern wird, also warte einfach noch ein Weilchen."
+sc3190:6,talk.msgDtl,Go down?,Nach unten?
+sc3190:7,talk.menuAddItem,Yes\nNo,Ja\nNein

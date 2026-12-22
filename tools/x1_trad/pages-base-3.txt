@@ -1,0 +1,476 @@
+@@ 9161 Plan 31
+ Nom de code d'un ordre donné à la 474e flotte d'opérations spéciales de l'Organisation U-TIC.
+
+ Il semble désigner une action liée à la capture du Zohar. Nous espérons résoudre ce mystère d'ici l'arrivée de Jr.
+@@ 9162 Plan 401
+ Nom de code d'un ordre donné par Margulis.
+
+ Il s'agissait apparemment de prendre le contrôle de l'armée fédérale par des moyens politiques, sans recourir à la flotte de l'Organisation U-TIC.
+
+ Le but : encercler Miltia avec cette flotte et s'emparer des droits acquis de la planète.
+@@ 9163 Planète Ariadne
+ Planète membre de la Fédération Galactique, disparue pendant l'expérience sur l'Émulateur de Zohar. Elle comptait environ 1,5 milliard d'habitants.
+
+ L'Organisation U-TIC y possédait un laboratoire d'expérimentation. Cherenkov y a aussi vécu après sa correction de la personnalité.
+@@ 9164 Pleroma
+ L'une des bases d'opérations de l'Organisation U-TIC, faite de plusieurs astéroïdes reliés entre eux. C'est le poste de Margulis.
+
+ *Pleroma
+  Ce terme et cette notion se trouvent à la fois dans la psychologie de Jung et dans la doctrine gnostique.
+
+  Nous ne donnerons pas encore de réponses, mais le sujet mérite d'être creusé : il peut laisser entrevoir l'avenir de Xenosaga, ou éclairer les thèmes de l'histoire en cours.
+@@ 9165 PM
+ "Pistolet Makarova", l'arme que Gaignun a offerte à Jr.
+
+ Pistolet automatique fabriqué en ex-URSS, adopté par l'armée soviétique en 1951 en remplacement du Tokarev TT1933. Il tire une cartouche de 9x18 mm, plus lente et donc moins perforante que celle du vieux Tokarev. Il contient huit balles, plus une dans la chambre.
+
+ La petite histoire : cette arme, que Gaignun a acquise aux enchères, aurait été fabriquée par l'URSS pour être offerte à une personnalité étrangère.
+
+ Ce qu'on sait moins, c'est que Jr. avait déjà acheté un SPP-1 dans une autre vente, à l'insu de Gaignun...
+@@ 9166 Porteur
+ L'U.M.N. est aussi un support d'enregistrement, qui garde à jamais la trace de tous les événements et phénomènes de ce monde.
+
+ Les Porteurs sont des agents, des I.A. chargées de gérer et de conserver ces archives. Ceux de l'Agence de gestion de l'U.M.N., un organisme public, s'occupent en général des informations des particuliers ; les entreprises ont le plus souvent leurs propres Porteurs pour leurs archives.
+
+ Le terme désigne, au sens large, toute I.A. au comportement autonome dans le réseau. Le courrier, par exemple, est acheminé par une I.A. appelée Porteur de courrier.
+
+ Il y a autant de fonctions de Porteurs que de modèles économiques sur le réseau.
+@@ 9167 Réparations d'après-guerre
+ Politique d'indemnisation décidée à la fin du Conflit Miltian, qui a durement pesé sur toutes les parties.
+
+ Beaucoup de secteurs de divers États autonomes n'ont pourtant rien reçu et, 14 ans après, la question n'est toujours pas entièrement réglée.
+@@ 9168 Phénomènes potentiels
+ Expression employée par Nephilim.
+
+ Autrement dit, l'un des avenirs possibles. L'avenir n'étant pas encore fixé, rien n'est certain : il n'existe qu'une multitude de possibilités.
+@@ 9169 Chargeur motorisé
+ Machine humanoïde qui porte les lourdes charges à bord du Woglinde.
+
+ C'est un engin de manutention standard, utilisé dans toute la Fédération. Certains ont un lance-flammes au bras droit.
+@@ 9170 Marche sur amorces
+ Technique servant à détecter les traces d'ondes du Zohar.
+
+ Le terme vient d'une technique de séquençage de l'ADN.
+@@ 9171 Procurateur
+ Agent, sous forme d'I.A., qui va chercher dans l'U.M.N. les services demandés par l'utilisateur.
+
+ Il est indispensable pour se repérer dans l'immense réseau de l'U.M.N. et se charge de l'essentiel des tâches courantes à la place de l'utilisateur. L'envoi et la réception du courrier, par exemple, relèvent d'une I.A. appelée "Porteur de courrier".
+
+ Le Procurateur servant d'intermédiaire, il suffit de lui donner ses instructions pour envoyer ou recevoir du courrier, sans s'occuper du Porteur.
+
+ Il donne aussi accès au simulateur environnemental et à la base de données (avec le plug-in voulu).
+
+ On lui parle d'ordinaire de vive voix, mais certaines opérations complexes demandent un clavier.
+
+ Les appareils mobiles comme le PDA abritent un Procurateur plus petit. Les PDA de Vector, la série "RIOS", ont le leur, nommé ANGE.
+
+ Shion l'a d'ailleurs remplacé par un autre, qu'elle a créé elle-même : Bunnie.
+@@ 9172 Proto Merkabah
+ Immense complexe industriel construit sous la direction de Joachim Mizrahi.
+
+ On ignore son but, mais il peut absorber les Gnosis et les convertir en source d'énergie.
+
+ C'est aussi là que MOMO est née.
+@@ 9173 Éperon
+ Saillie à l'avant d'un navire, qui perce la coque des vaisseaux ennemis.
+
+ Celui du Durandal abrite à sa pointe des troupes prêtes à engager l'ennemi dès l'impact.
+@@ 9174 Salle du réacteur
+ La salle où se trouve la propulsion principale du Woglinde.
+
+ L'équivalent d'une salle des machines.
+@@ 9175 Realian
+ Un humain artificiel.
+
+ Merveille du génie bio-moléculaire, il prend des formes variées selon les besoins : des répliques d'humains à base de carbone, ou des corps à base de silicium ou de métal liquide. Beaucoup des Realians du Woglinde, fabriqués par Vector, sont des hybrides de carbone et de silicium.
+
+ Depuis le Conflit Miltian, il est interdit d'altérer les émotions d'un Realian. Seules exceptions : ceux de l'armée et des métiers dangereux comme la terraformation.
+
+ La loi leur reconnaît les mêmes droits fondamentaux qu'aux humains. Mais leur esprit reçoit au départ une légère orientation, si bien que tous ont des caractères assez semblables. Elle vise à prévenir les actes criminels, mais aussi à ménager les humains que leur "supériorité" inquiéterait (elle ne concerne pourtant que certaines compétences précises).
+
+ Plusieurs entreprises fabriquent des Realians, mais c'est Vector qui produit le programme de base (en d'autres termes, le système nerveux central) de tous.
+
+ Ce programme est une vraie boîte noire : au-delà de l'entretien et des réglages courants, seul Vector peut le modifier.
+@@ 9176 Mode réel
+ Procédure où les données sur les Gnosis sont intégrées à une simulation de combat.
+@@ 9177 Récupérateur
+ Personne qui ramasse des épaves dans l'espace et les revend à des courtiers, parfois après réparation.
+
+ Les lois varient d'un État à l'autre, mais cette activité est en général jugée illégale.
+
+ Matthews et son équipage la pratiquent en marge de leur travail.
+@@ 9178 Rechargement
+ Remettre des munitions dans une arme. Ici, il s'agit de refaire le plein d'énergie.
+@@ 9179 Fille du Rhin
+ Dernière-née des armes de Vector.
+
+ Elle tire son nom de {15 02 05 07}L'Or du Rhin{15 02 05 00}, prologue de {15 02 05 07}L'Anneau du Nibelung{15 02 05 00} de Wagner : les Filles du Rhin sont trois ondines qui gardent l'or magique au fond du fleuve.
+
+ Les trois vaisseaux qui portent cette arme s'appellent Woglinde, Wellgunde et Flosshilde, comme elles. Ce sont d'énormes bâtiments de plus de 8000 m de long, équipés de cette arme anti-Gnosis.
+@@ 9180 Rubedo
+ Dans {15 02 05 07}Psychologie et alchimie{15 02 05 00} (1944), C. G. Jung évoque le rubedo, ou "rougissement", l'une des étapes de l'individuation de l'homme, symbolisée en termes alchimiques.
+
+ C'est le surnom de l'U.R.T.V. numéro 666 (Jr.), le seul à avoir les cheveux rouge vif.
+
+ Jr. devrait son nom au fait d'être plus petit que Gaignun, d'où "Gaignun Jr."
+@@ 9181 Seconde Miltia
+ Planète-capitale du gouvernement actuel de l'État autonome de Miltia.
+
+ Son diamètre est de 13 200 km et sa gravité de 1,03. Terraformée récemment, elle est encore couverte de forêts. Dans l'océan, les nanomachines qui produisent l'atmosphère sont toujours actives : vue de l'espace, elle paraît donc vert clair.
+
+ La maison des parents de Shion s'y trouve.
+@@ 9182 Équipement secondaire
+ Partie de l'équipement de combat de KOS-MOS.
+
+ Il permet de changer des pièces comme le châssis ou le blindage.
+@@ 9183 Sellers
+ L'homme aux lunettes motorisées qui parlait du Zohar et de projets d'avenir avec Margulis, au centre de commandement de Pleroma.
+
+ À son allure et à ses manières, c'est une sorte de savant. Il parle à Margulis d'égal à égal : il est donc aussi très haut placé. Le reste est un mystère...
+@@ 9184 Senir
+ Planète membre de la Fédération Galactique.
+
+ D'après Cherenkov, il s'y trouverait un site lié à l'Organisation U-TIC.
+@@ 9185 Seraphim Sisters
+ Les idoles de Matthews.
+
+ À en juger par leur nom, il s'agirait d'un duo de chanteuses.
+@@ 9186 Shelley
+ NAISSANCE : T.C. 4745
+ ÂGE : 22 ans
+
+ Assistante du président de la Fondation Kukai, elle aide Jr. et Gaignun à la diriger.
+
+ Elle faisait partie d'un groupe de personnes "possédées" illégalement par une société pharmaceutique, qui s'en servait comme cobayes. Il y a douze ans, Gaignun l'a sauvée avec Mary. Elle vit depuis à la Fondation.
+
+ De son nom complet Shelley Godwin.
+@@ 9187 Shion Uzuki
+ NAISSANCE : T.C. 4745
+ ÂGE : 22 ans
+
+ Entrée à la Première Division R&D de Vector Industries à 18 ans, en T.C. 4763.
+
+ Son titre officiel est ingénieur en chef du projet KOS-MOS, au Centre de recherche sur les systèmes d'exploitation généraux de la Première Division R&D. De deux ans plus jeune qu'Allen, elle a un an d'ancienneté de plus que lui chez Vector.
+
+ Parfois maladroite en apparence, elle est en fait très sportive. Ses coups de pied hauts peuvent même assommer un homme adulte. Elle aurait aussi appris de son grand-père une sorte de jujitsu, qu'on ne voit malheureusement pas dans cet épisode.
+@@ 9188 Le père de Shion
+ Haut fonctionnaire du ministère de l'Énergie de la Fédération, il supervisait des opérations spéciales.
+
+ En quoi consistait son travail, et quelles étaient ces opérations ? On le saura dans les prochains épisodes.
+@@ 9189 Signal de suivi S.M.S.
+ Abréviation de "Somatic Monitoring System".
+
+ Système de surveillance dont se servent les agents de l'U-TIC pour suivre une personne.
+@@ 9190 S.O.C.E. (Sous-Comité de Contact)
+ "Subcommittee On Close Encounters" : groupe de chercheurs réuni par le gouvernement fédéral en T.C. 4754 pour faire face au phénomène Gnosis.
+
+ Ce n'est qu'un "sous"-comité, mais il compte plus de 2000 membres, issus d'organismes publics, d'entreprises et de divers domaines scientifiques. Sept personnes haut placées dans la Fédération en forment le noyau.
+
+ Juli Mizrahi, créatrice de MOMO, en fait partie.
+@@ 9191 Système Chanson de Nephilim
+ L'une des machines géantes créées par Joachim Mizrahi.
+
+ Elle émet une fréquence semblable à un chant, que seules certaines personnes entendent. On ignore encore à quoi elle sert.
+
+ Curieusement, elle revient tout au long de l'histoire : dans la "folie" dont parlent Jr. et Margulis, ou à travers une fillette du même nom. Et Shion l'a vue à Miltia quand elle était petite, ce qui ne fait qu'épaissir le mystère.
+@@ 9192 Loi de préservation de l'espèce
+ Loi adoptée pour relever le genre humain, dégradé par les effets néfastes de la Loi sur le Recyclage de la Vie.
+
+ Elle devait préserver et multiplier une lignée humaine pure, sans ingénierie génétique, clonage ni organes améliorés, et rétablir le code génétique d'origine, altéré par la loi précédente.
+
+ Mais son application étant laissée à chaque État autonome, elle est très inégale et peu efficace d'un territoire à l'autre.
+@@ 9193 Laboratoire de simulation tactique
+ Le "laboratoire de recherche sur les technologies de combat" de Vector.
+
+ Cette division évalue l'efficacité au combat de toutes les armes créées par l'entreprise. Il lui arrive aussi de mettre au point de nouvelles technologies.
+
+ Pour des raisons pratiques, elle est séparée des autres divisions R&D et installée à bord du Dämmerung.
+@@ 9194 Drone cible
+ Drone servant de cible dans les simulations de combat.
+@@ 9195 Télépathie
+ Faculté de converser par la seule transmission des pensées.
+@@ 9196 Télomérase
+ Enzyme qui restaure et allonge les télomères (le complexe protéique situé aux extrémités des chromosomes).
+@@ 9197 Tessedora
+ L'une des planètes membres de la Fédération Galactique.
+@@ 9198 Togashi
+ NAISSANCE : T.C. 4745
+ ÂGE : 22 ans
+
+ Un jeune collègue d'Allen.
+
+ Il est entré à la Première Division R&D de Vector juste après l'incident où KOS-MOS est devenue incontrôlable.
+
+ Il prend grand plaisir à taquiner Allen, son mentor.
+
+ Son passe-temps est le judo.
+ Et il est amoureux de Miyuki... peut-être.
+@@ 9199 Tony
+ NAISSANCE : T.C. 4738
+ ÂGE : 29 ans
+
+ Pilote du cargo à passagers Elsa.
+
+ D'ordinaire bel homme et charmeur, il change du tout au tout aux commandes. Reconnaissons-lui un talent de pilote hors pair : il a tiré l'Elsa d'innombrables dangers.
+
+ Un vrai homme à femmes.
+@@ 9200 ...trop près pour tirer au canon
+ Dans un combat spatial en apesanteur, une règle de base est de penser aux débris de la cible détruite, qui peuvent vous toucher.
+
+ Dans l'histoire, un officier s'écrie qu'on est trop près pour utiliser les canons : les Gnosis étaient si proches que leurs débris auraient endommagé le vaisseau.
+
+ (Même s'il avait plutôt l'air de tirer à tout va...)
+@@ 9201 Colonne commerciale
+ Les colonnes de l'U.M.N. se divisent en routes selon leur usage. La colonne commerciale est surtout empruntée par les cargos et les navires de passagers.
+
+ Dans l'histoire, Ziggy choisit celle-ci en espérant que le trafic brouillera la poursuite.
+@@ 9202 Système de transfert
+ Technique de transport de la matière qui exploite une particularité de l'U.M.N.
+
+ Elle est assez courante à cette époque. Mais transférer une matière dont l'information forme un réseau amorphe, c'est-à-dire un être vivant, est jugé presque impossible : cela altérerait gravement l'information que porte ce réseau, comme la personnalité ou les fonctions biologiques.
+
+ Pour un être vivant, il faut un bouclier. Vu la taille des générateurs, il faut donc aussi un véhicule, comme un vaisseau spatial. Voilà pourquoi celui de Matthews est à la fois cargo et navire de passagers.
+@@ 9203 Onde de transfert
+ Signal émis par les terminaux Auto-Tech de l'Organisation U-TIC pour indiquer des coordonnées de transfert.
+
+ Une fois l'Elsa infiltré, l'Auto-Tech a transféré ses drones, restés dehors, vers divers points du vaisseau.
+
+ Aucun n'est arrivé directement sur la passerelle : l'onde doit donc avoir une portée limitée.
+
+ On ignore encore pourquoi l'Auto-Tech a choisi d'occuper le hangar arrière.
+@@ 9204 Les douze apôtres
+ Les douze disciples de Jésus-Christ.
+@@ 9205 Procédure de correction de la personnalité, type 7
+ Procédure de contrôle de la personnalité appliquée à Cherenkov.
+
+ À cette époque, tout criminel violent dont les actes viennent d'une anomalie du cerveau la subit, sans exception.
+
+ Elle consiste à implanter dans le cerveau une nanomachine qui réprime les pulsions. Dans de rares cas cela ne suffit pas ; il existe alors des procédures plus extrêmes, les types 8 et 9.
+
+ On compte huit hommes pour deux femmes parmi ceux qui la subissent. La part des femmes a augmenté : elle est aujourd'hui d'une pour neuf hommes parmi les criminels violents aux pulsions anormales.
+@@ 9206 Drone cible de type G
+ Drone servant de cible dans les combats simulés.
+
+ À la différence des autres, il est programmé pour imiter les Gnosis.
+@@ 9207 Surhumains
+ À l'apogée de la Loi sur le Recyclage de la Vie, beaucoup ont choisi de se faire modifier pour renforcer leurs capacités physiques ou leur cerveau. Le terme les désigne, ainsi que leurs descendants.
+
+ Allen parle de "mutants", mais rien dans leur apparence ne les distingue des autres humains.
+
+ La loi fédérale interdit aujourd'hui toute discrimination à leur égard, mais l'hostilité reste vive dans bien des coins de la galaxie. La Fondation Kukai les protège et leur donne aussi les moyens de gagner leur vie.
+@@ 9208 U-DO
+ L'entité apparue comme une gigantesque onde de choc partie de l'Ancienne Miltia, dans la vision d'avenir que Nephilim montre à Shion.
+
+ D'après Gaignun, Helmer et Wilhelm, elle est clairement liée à l'incident survenu il y a 14 ans.
+
+ Pour Nephilim, cette onde est une conscience vivante, mais la vérité reste à découvrir...
+@@ 9209 Effet Hilbert à très grande portée
+ Déploiement de l'Effet Hilbert sur une zone immense.
+
+ D'ordinaire, celui de KOS-MOS couvre un rayon d'environ 300 000 km. Mais à la vue de l'énorme nuée de Gnosis qui approchait, Shion a décidé de le porter à plusieurs centaines d'UA (unités astronomiques).
+@@ 9210 U.M.N.
+ Abréviation de "Unus Mundus Network".
+
+ Réseau d'information qui couvre l'univers entier. Sa non-localité explique en grande partie son emploi dans la distorsion spatiale et les communications plus rapides que la lumière.
+
+ Le psychiatre C. G. Jung appelait {15 02 05 07}unus mundus{15 02 05 00}, littéralement "monde un", un état au-delà de ce monde, où s'expliquent toutes les contradictions de la physique, comme la synchronicité et le paradoxe EPR.
+
+ Un lieu où toute relation prend aussi sens, d'esprit à esprit comme d'esprit à matière.
+@@ 9211 Centre de contrôle de l'U.M.N.
+ Centre de gestion des portes de transfert de l'U.M.N., sur Seconde Miltia.
+
+ Comme tous les sites liés à l'U.M.N., il relève de l'Agence de gestion de l'U.M.N. Celle-ci contrôle donc pratiquement toute l'information de la Fédération Galactique, ce qui lui vaut une grande influence au sein du gouvernement central.
+
+ Elle dépend de Vector pour 98 % de ses installations et de ses ressources.
+@@ 9212 Impulsion U.M.N.
+ Signal de navigation émis en permanence par une colonne de transfert de l'U.M.N.
+
+ Chaque colonne a son impulsion propre. Lors d'un saut de porte, il faut donc recevoir celle de la colonne d'arrivée, ou celles de toutes les colonnes du trajet.
+@@ 9213 Colonne de transfert de l'U.M.N.
+ Les portes de transfert de l'U.M.N. ont des relais appelés colonnes, placés à intervalles réguliers dans l'hyperespace. Ces colonnes relient entre elles toutes les portes de la galaxie, un peu comme un réseau de neurones.
+
+ Chaque colonne a une zone d'influence limitée : en dehors, le saut de porte est impossible.
+@@ 9214 UNP
+ Abréviation de "U.M.N. phone", téléphone U.M.N.
+
+ Appareil de communication sans fil courant à cette époque.
+
+ Le PDA dont Shion se sert sans cesse permet aussi de communiquer, mais il coûte assez cher et tout le monde n'en a pas. Shion a également un téléphone U.M.N. en secours.
+
+ Le PDA passe par une ligne spéciale réservée à l'armée. Quand le système central du CIC (Centre d'information de combat) est saturé, il est donc plus facile de se connecter avec l'UNP.
+@@ 9215 U.R.T.V.
+ Abréviation de "U-DO Retro Virus".
+ Aussi appelé U-Rétrovirus.
+
+ Arme biologique dont l'onde vitale annule celle d'U-DO.
+
+ Feu le docteur Dmitri Yuriev, directeur de l'Institut Yuriev, en a créé 669.
+
+ Il est le père génétique des U.R.T.V.
+@@ 9216 Organisation U-TIC
+ Nom officiel : Unknown Territory Intervention and Creation Agency.
+
+ Organisation étroitement liée au Conflit Miltian, évoquée tout au long de l'Épisode {#ad}. Tombée dans l'ombre depuis des années, elle réapparaît en T.C. 4767, au début de cette histoire.
+
+ Elle est indépendante de la Fédération Galactique, mais sa technologie et sa puissance militaire dépassent de loin celles du gouvernement et de l'armée fédéraux.
+
+ Elle est issue de l'Institut Mizrahi de neurosciences : Joachim Mizrahi en est donc le fondateur. On ignore toutefois son lien avec Margulis.
+@@ 9217 Aire V4
+ L'une des aires visuelles du cerveau.
+
+ Le cerveau humain en compterait une trentaine ou plus. Une lésion des deux côtés de l'aire V4 rend totalement aveugle aux couleurs.
+@@ 9218 Variant
+ L'ordinateur central "Pietà" se compose de nombreux processeurs. Tous, sauf le principal, sont appelés variants.
+@@ 9219 Première Division R&D de Vector
+ Les employés de Vector disent "la Première Division".
+
+ Elle est née d'une société créée par l'État et le privé pour gérer l'U.M.N. C'est aujourd'hui un simple service de l'entreprise, mais elle a gardé son titre d'origine.
+
+ Depuis que la gestion de l'U.M.N. est revenue à l'État, elle conçoit surtout des puces et les logiciels associés pour les I.A. des superordinateurs industriels.
+
+ Le projet KOS-MOS, auquel travaillent Shion et son équipe, visait à créer un OS piloté par les émotions.
+@@ 9220 Bureau d'études navales de Vector
+ Service de la Seconde Division R&D de Vector, spécialisé dans les navires de guerre interstellaires.
+
+ C'est de là que vient aussi le Woglinde.
+@@ 9221 Vector Industries
+ Le plus grand conglomérat de la Fédération, et un rouage essentiel de la civilisation moderne.
+
+ Il produit et distribue presque tout : aliments, médicaments, logiciels, matériel, communications, armes.
+
+ Parmi ses nombreuses divisions, la Première, la Seconde et la Troisième Division R&D en forment le noyau.
+
+ Son histoire est très longue : il existait déjà aux débuts de la Fédération.
+@@ 9222 Seconde Division R&D de Vector
+ La division chargée du matériel.
+
+ Elle conçoit et produit notamment les vaisseaux de la flotte fédérale et les A.G.W.S.
+@@ 9223 Troisième Division R&D de Vector
+ L'une des trois divisions R&D centrales de Vector Industries.
+
+ Elle se consacre uniquement aux Realians : conception, production, formation et distribution.
+
+ Shion aurait demandé à y être mutée, pour des raisons que les autres ignorent.
+@@ 9224 ...une entorse au règlement
+ Les enregistrements du subconscient de KOS-MOS comptent parmi les informations les plus secrètes de Vector. Dans l'histoire, Allen rappelle que les copier sans autorisation est une violation flagrante du règlement.
+
+ En fait, il s'agit de laver de tout soupçon la Fondation (dont Vector est un des principaux investisseurs) et le gouvernement de la Seconde Miltia. Dans ces conditions, il est peu probable que l'autorisation soit refusée.
+
+ Il suffirait de masquer ce qui ne doit pas être rendu public (ce n'est pas considéré comme une falsification) et de filtrer l'enregistrement.
+
+ Mais Shion a jugé qu'il y avait urgence, et a pris sur elle d'agir sans autorisation préalable.
+@@ 9225 Chevauchée d'onde
+ Technique de pilotage qui fait se croiser le champ de force du vaisseau et la paroi interne de l'hyperespace pour gagner en vitesse.
+
+ Le vaisseau frôle alors la limite de l'hyperespace : il faut un talent de pilote hors du commun.
+@@ 9226 Realian de combat
+ Realian spécialement modifié pour le combat.
+
+ Ses sens et ses capacités physiques dépassent ceux des autres Realians. Il est conçu pour tenir longtemps sur le champ de bataille, et ses émotions sont modifiées pour que ni la peur ni d'autres sentiments nuisibles au combat n'apparaissent. (Les Realians en général sont conçus pour ignorer la peur, mais il y a parfois des anomalies.)
+
+ Ses armes ressemblent à celles des humains, mais leur calibre vaut celui d'un canon de char et elles tirent des munitions renforcées.
+@@ 9227 Les extraterrestres de Wells
+ Les Martiens en forme de pieuvre imaginés par H. G. Wells.
+
+ Dans le jeu, Shion y fait allusion à propos de l'obstination d'Allen :
+
+  "Avec ta logique et tes idées toutes faites, tu es si têtu d'habitude que j'avais peur que tu finisses comme un extraterrestre de Wells."
+
+ À tort ou à raison, Shion semble penser que les extraterrestres de Wells ont la tête très dure.
+@@ 9228 Blanchiment
+ Phénomène où un humain touché par un Gnosis devient tout blanc et tombe en poussière.
+
+ Shion et Cherenkov ont tous deux failli en être victimes. Cherenkov s'est ensuite transformé en Gnosis ; on ignore si Shion connaîtra le même sort.
+@@ 9229 Wilhelm
+ Fondateur et PDG du conglomérat interplanétaire Vector Industries.
+
+ Il a aussi été Directeur du Comité Exécutif de la Fédération Galactique, jusqu'à il y a dix ans.
+
+ Comme chaos, ses origines et son histoire sont enveloppées de mystère.
+
+ Un homme à la cape écarlate, son conseiller et assistant, ne le quitte jamais, et l'on entend toujours du Wagner dans son bureau.
+@@ 9230 Woglinde
+ Construit par Vector Industries et prêté au corps des Marines de la Fédération, c'est le premier cuirassé conçu spécialement pour combattre les Gnosis.
+
+ Vector lui a ajouté à la hâte une passerelle et une propulsion rudimentaire pour le vol d'essai, mais il reste inachevé à 80 %.
+
+ Comme c'est un prototype d'essai, il porte le logo de Vector à la place de l'insigne des Marines.
+
+ Sa structure originale à deux niveaux lui permet de se séparer en deux. La partie haute abrite la passerelle. La partie basse n'appartient pas vraiment au vaisseau : faite de matériaux de récupération, elle loge provisoirement le nouveau Logic Drive pendant le vol d'essai.
+
+ Longueur : 1000 m
+@@ 9231 Données Y
+ Série de données de recherche laissées par feu Joachim Mizrahi, que recherchent l'Organisation U-TIC et le S.O.C.E.
+
+ Dans l'histoire, elles se trouveraient dans la mémoire inconsciente de MOMO, mais ce n'est pas certain.
+
+ D'après les dialogues, elles sont essentielles au Projet Zohar.
+@@ 9232 Ziggurat 8
+ Cyborg de Ziggurat Industries, version 8.0.
+
+ L'arrivée des Realians a mis fin à la conception de nouveaux cyborgs, mais les modèles existants ont continué à évoluer.
+
+ La Loi de préservation de l'espèce y a mis un terme à son tour : la version 8.0 est donc la dernière de la série Ziggurat.
+@@ 9233 Ziggurat Industries
+ Entreprise spécialisée dans la cybernétique et les biotechnologies.
+
+ Après la Loi de préservation de l'espèce, elle a supprimé son service de cybernétique, en difficulté, pour se tourner vers les nanotechnologies.
+@@ 9234 Ziggy
+ NAISSANCE : T.C. 4637
+
+ Cyborg de combat chargé de retrouver et de protéger MOMO, la Realian d'observation de Série 100.
+
+ Mort en T.C. 4667, à 30 ans, il avait fait don de son corps à la science. Deux ans plus tard, il renaissait en cyborg de combat.
+
+ Son dernier grade était capitaine, au 1875e détachement des opérations spéciales de la police fédérale.
+
+ Il est actuellement affecté au S.O.C.E. Selon la loi fédérale, le corps d'un défunt devient "propriété publique" : il n'est donc plus maître de son sort. C'est peut-être pourquoi Ziggy se voit comme un simple équipement du S.O.C.E.
+
+ Il est tout l'opposé de MOMO, qui rêve d'être humaine : il cherche à devenir entièrement machine, en éliminant pièce après pièce ce qui lui reste d'humain.
+
+ Son apparence cache un très grand âge. Nourris par des années d'expérience, ses conseils sont concrets et précis.
+
+ Il s'appelait autrefois Jan Sauer.
+@@ 9235 Incident de Zoar
+ L'incident qui a déclenché au sein de la Fédération une guerre immense, dont le Conflit Miltian fut l'apogée.
+
+ On n'en connaît pas les détails, mais c'est vers cette époque que Cherenkov est né, en tant que supersoldat (arme biologique).
+@@ 9236 Zohar
+ Mystérieux objet doré, au centre de l'histoire dans toute la série Xenosaga.
+
+ Le mot vient du {15 02 05 07}Zohar ("Livre de la Splendeur"){15 02 05 00}, œuvre majeure de la {15 02 05 07}Kabbale{15 02 05 00}.
+@@ 9237 Projet Zohar
+ Projet réunissant entre autres la Fédération Galactique, le S.O.C.E., Seconde Miltia et Vector.
+
+ Quant à sa nature exacte, rendez-vous dans les prochains épisodes.
+@@ 9238 Unité d'observation de Série １００
+ Realians d'observation anti-Gnosis qui devaient embarquer sur le Woglinde.
+
+ Elles peuvent déployer l'Effet Hilbert.
+@@ 9239 Realian de Série １００
+ Autre nom des unités d'observation de Série 100.
+
+ Le système de Série 100, qui associe le D.S.S.S. à l'Effet Hilbert, est une technologie toute récente. L'ensemble pèse plus de 10 tonnes : impossible de le réduire à taille humaine. Celui livré à l'armée est donc en deux parties : le système principal (un bloc de 15 m sur 15, semblable à un superordinateur) et une Realian de Série 100, produite en série, qui sert de terminal.
+
+ Ce système et celui de KOS-MOS partagent la même technologie, ce qui laisse supposer un lien entre les deux.
+@@ 9240 １１７e division de Marines
+ Division du corps des Marines de la Fédération, chargée d'escorter le croiseur Woglinde.
+
+ Son QG étant loin des bases fédérales, son ravitaillement en équipement a pris du retard.
+@@ 9241 Lieutenant Virgil
+ NAISSANCE : T.C. 4735
+ ÂGE : 32 ans
+
+ Lieutenant du corps des Marines de la Fédération Galactique et brillant pilote d'A.G.W.S.
+
+ Il souffre d'une dépendance au DME (due à la consommation de tissus de Realian), comme le montre l'état de la peau de son visage.
+@@ 9242 Lieutenant Virgil (2)
+ KOS-MOS l'a abattu : comment a-t-il pu reparaître devant Shion ? On l'ignore. Une chose est sûre : il lui est arrivé quelque chose, et il a désormais des pouvoirs surhumains.
+
+ Il recevait ses ordres du conseiller de Wilhelm : il doit donc avoir un lien avec ce dernier.
+@@ 9243 Niveau ４００ du programme
+ Partie du programme qui sert à mesurer les capacités de combat de KOS-MOS.
+@@ 9244 ４７４e flotte d'opérations spéciales
+ La flotte qui a attaqué Jr. et ses compagnons.
+
+ Margulis l'a envoyée, prévoyant que la Fondation Kukai enquêterait sur l'affaire du Woglinde.

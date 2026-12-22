@@ -1,0 +1,15 @@
+id,context,original,text
+8740:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8740:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8740:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8740:115,Joachim,"[Joachim]Is this the result you wanted,\nSellers?<f>","[Joachim]Est-ce là le résultat que vous\nsouhaitiez, Sellers ?<f>"
+8740:117,Sellers,"[Sellers]What are you doing here, old man?\nDon't tell me you came here to stop\nthis now.<f>","[Sellers]Que fais-tu là, vieillard ? Ne me\ndis pas que tu es venu ici pour\narrêter ça maintenant.<f>"
+8740:119,Joachim,"[Joachim]Lemegeton, the words of God,\nmust not be recited! It isn't what\nwe believed it was!<f>","[Joachim]Lemegeton, les paroles de Dieu,\nne doit pas être récité ! Ce\nn'est pas ce que nous croyions !<f>"
+8740:121,Sellers,[Sellers]But it can activate the Zohar!<f>,[Sellers]Mais ça peut activer le Zohar !<f>
+8740:123,Joachim,[Joachim]The analysis of the Zohar is\nincomplete!<f>,[Joachim]Les analyses du Zohar sont\nincomplètes !<f>
+8740:125,Joachim,[Joachim]We must determine why it exists\nin this universe or there will be\nno future for us!<f>,[Joachim]Nous devons déterminer pourquoi\nil existe dans cet univers ou il\nn'y aura pas d'avenir pour nous !<f>
+8740:127,Joachim,[Joachim]Surely even you know what will\nhappen if you use it now in its\nincomplete state.<f>,[Joachim]Vous savez sûrement ce qui arrivera\nsi vous l'utilisez maintenant.<f>
+8740:129,Sellers,[Sellers]Heinlein doesn't care.<f>,[Sellers]Heinlein s'en moque.<f>
+8740:131,Sellers,"[Sellers]It doesn't matter what happens to this\nplanet, as long as we obtain the data.<f>","[Sellers]Peu importe ce qui arrivera à\ncette planète, tant que nous\nobtenons les données.<f>"
+8740:133,Sellers,"[Sellers]Or are you going to lecture to me?\nYou, who created this system?<f>","[Sellers]Ou vas-tu me faire la morale ?\nToi, qui as créé ce système ?<f>"
+8740:137,Sellers,[Sellers]It can no longer be stopped. It has\nall begun!<f>,[Sellers]On ne plus l'arrêter.\nCa a commencé !<f>

@@ -1,0 +1,20 @@
+id,context,original,text
+E2_MOM25:0,bat.namePut,$zoom13;Leap Attack (Slash/L Poison),$zoom13;Attaque sautée (Tranchant/Poison L)
+E2_MOM25:1,bat.namePut,$zoom13;Charge (Strike),$zoom13;Charge (Impact)
+E2_MOM25:2,bat.msgPut,$col7AF9FB;$zoom15;I loathe your beauty.,$col7AF9FB;$zoom15;Ta beauté me répugne
+E2_MOM25:3,bat.msgPut,$col7AF9FB;$zoom15;I loathe your strength.,$col7AF9FB;$zoom15;Je me moque de ta force.
+E2_MOM25:4,bat.msgPut,$col7AF9FB;$zoom15;I loathe your charm.,$col7AF9FB;$zoom15;Tes charmes m'écoeurent.
+E2_MOM25:5,bat.namePut,$zoom13;Piercing Gaze (Thunder),$zoom13;Regard pénétrant (Foudre)
+E2_MOM25:6,bat.namePut,$zoom13;Salem's Tear (L Weak),$zoom13;Larme de Salem (Faiblesse L)
+E2_MOM25:7,bat.namePut,$zoom13;Salem's Tear (L Slow),$zoom13;Larme de Salem (Lenteur L)
+E2_MOM25:8,bat.msgPut,$col7AF9FB;$zoom15;Overload (strength down).,$col7AF9FB;$zoom15;Surcharge (force réduite).
+E2_MOM25:9,bat.namePut,$zoom13;Enforcement (Slash),$zoom13;Sûreté (Tranchant)
+E2_MOM25:10,bat.namePut,$zoom13;Jack Ketch is a Killer (Slash),$zoom13;Jack Ketch est un tueur (Tranchant)
+E2_MOM25:11,bat.namePut,$zoom13;Power Enhancement,$zoom13;Puissance accrue
+E2_MOM25:12,bat.namePut,$zoom13;First Horn (Strike),$zoom13;Première corne (Impact)
+E2_MOM25:13,bat.msgPut,$col7AF9FB;$zoom15;Increased attack power of all allies!,$col7AF9FB;$zoom15;Puissance d'attaque de tous les alliés augmentée !
+E2_MOM25:14,bat.namePut,$zoom13;Second Horn,$zoom13;Seconde corne
+E2_MOM25:15,bat.namePut,$zoom13;Third Horn (L Poison),$zoom13;Troisième corne (Poison L)
+E2_MOM25:16,bat.namePut,$zoom13;Full Throttle (Fire),$zoom13;Pleine vitesse (Feu)
+E2_MOM25:17,bat.namePut,$zoom13;Proof of Friendship (Fire),$zoom13;Preuve d'amitié (Feu)
+E2_MOM25:18,bat.namePut,$zoom13;Boost Present,$zoom13;Turbo actuel

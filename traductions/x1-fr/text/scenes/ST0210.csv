@@ -1,0 +1,25 @@
+id,context,original,text
+ST0210:30,ST0210.<init>,"      ""Virtual Tutorial""
+","      ""Tutoriel Virtuel""
+"
+ST0210:49,ST0210.<init>,"During quests, you'll trigger a battle when you come in contact with an enemy. Here you'll need to talk to KOS-MOS, select from the menu, then approach the soldier to start the battle.","Pendant votre quête, vous débuterez une phase de combat si vous entrez en contact avec un ennemi. Maintenant, vous devez parler à KOS-MOS,
+sélectionner un programme dans le menu, et toucher le soldat pour commencer le combat."
+ST0210:60,Allen,"You want to move on to real combat? All right then, I'll transport you to your original location after the battle is over. Are you ready?","Vous voulez passer au Combat Réel ? Très bien, alors je vous transporterai à votre emplacement initial
+après le combat. Vous êtes prête ?"
+ST0210:53,Allen,"Oh yeah, Chief, almost forgot to mention about the body flashing phenomenon.","Oh ouais, Chef, j'allais presque oublié de vous parler de ce phénomène lorsque vous quittez un combat."
+ST0210:45,Allen,"After a battle, you'll flash for a few seconds. During this time, you won't trigger a new battle, even if you come in contact with the enemy. Remember this, okay?","Après un combat, vous clignotez pendant quelques instants. Pendant ce laps de temps, même si vous entrez en contact avec un ennemi, le combat ne débutera pas. Ne l'oubliez pas, ok ?"
+ST0210:57,KOS-MOS,Target input complete.,La cible est définie.
+ST0210:47,KOS-MOS,Changing targets.,Changement des cibles.
+ST0210:54,KOS-MOS,"Shion, please select ""Switch to Real Combat"" when you are ready.","Shion, veuillez sélectionner ""Passer au Combat Réel"" lorsque vous serez prête."
+ST0210:58,KOS-MOS,The battle program has been set. Entering battle mode. Please approach the target.,Le programme est en place. Mode de combat activé. Veuillez approcher de la cible.
+ST0210:46,KOS-MOS,Battle program has been set.,Le programme est en place.
+ST0210:52,ST0210.NewBatlleMenu,"Normal Attacks
+Tech Attacks
+Sub-Menus
+Switch to Real Combat","Les attaques basiques
+Les techniques
+Les sous-menus
+Passer au Combat Réel"
+ST0210:59,ST0210.NewBatlleMenu,"Yes
+No","Oui
+Non"

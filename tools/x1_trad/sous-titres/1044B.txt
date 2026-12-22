@@ -1,0 +1,67 @@
+# 1044B : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+18 103 Capitaine.\Serait-il possible de s'arrêter à Senir ?
+155 276 C'est sur le chemin de la colonne...\Environ à 3 jours d'Atalya.
+304 376 Si c'est votre destination,\oui, je peux vous y emmener.
+384 448 Je vois.\Et pour les frais... ?
+478 599 Aujourd'hui ce n'est pas mon jour...\et être avare ne m'apportera rien de bon.
+608 658 J'ajouterai ça à la note.
+682 714 J'apprécie cela.
+747 832 Ne vous en faites pas.\Vous êtes un marine.
+884 978 Disons juste que c'est un geste\que je fais pour le corps des marines.
+1216 1312 Un G, G, Gn, Gno, Gno...
+1312 1335 Un Gnosis I
+1350 1435 J'en étais sûr. Il en reste\quelques-uns qui traînent dans le coin !
+1522 1547 Il approche !
+1556 1592 Fils de pute !
+2022 2043 chaos !!
+2066 2091 Je sais.
+2163 2186 chaos !!
+2263 2297 Ca va aller.
+3481 3520 Le Gnosis...
+3560 3614 Mais que vient-il de faire ?
+3627 3739 Eh bien, c'est ce que je voulais dire\quand je disais qu'il nous sauvait souvent...
+3765 3849 Il vous sauve souvent ?!\Mais comment a-il fait ça ?
+3849 3920 Je n'ai jamais entendu parler d'un humain\capable de battre un Gnosis...
+3942 4055 Il y a ceux qui dessinent bien,\et ceux qui courent vite.
+4086 4245 Les talents de navigateur\d'Hammer sont exceptionnels et\sa connaissance du net est vaste.
+4271 4388 Le pilotage de Tony est inégalé et personne\ne lui arrive à la cheville.
+4406 4444 En tout cas c'est ce qu'il dit.
+4486 4512 Le Capitaine...
+4549 4657 Eh bien, personne n'amasse autant\de dettes que le Capitaine.
+4658 4729 Ha oui...\Héé, attends une seconde !
+4783 4938 Je crois que tout le monde a au moins un\talent où il excède par rapport aux autres.
+4938 5019 C'est quelque chose qui les définit.
+5035 5126 Shion...\Qu'est-ce qui te définit ?
+5140 5163 Hein ?
+5188 5215 Moi ?
+5243 5274 Eh bien, je...
+5301 5393 C'est pareil pour moi.\C'est juste quelque chose que je peux faire.
+5418 5468 Ouais, c'est tout ce qu'il y a à dire.
+5575 5690 Je vois.\Ok... je crois que j'ai compris !
+5721 5802 C'est plutôt logique\dit de cette façon.
+5833 5885 Ouaip c'est comme ça.
+5929 5995 Oui c'est tout...\Mais qu'est-ce... ?!
+6010 6075 Comment pouvez-vous\être convaincus par ça !
+6080 6172 C'était un Gnosis,\Chef, un Gnosis !!
+6205 6235 Bien, Capitaine.
+6235 6334 Nous devrions partir vers notre destination\avant qu'elle nous jette du vaisseau.
+6346 6425 On dirait qu'elle est stricte avec\les emplois du temps.
+6454 6587 Et merde... Je vais devoir\reporter mes plans grandioses.
+6592 6681 Après ce boulot, j'étais\supposé payer mes dettes,
+6681 6800 puis aller à Keltia pour voir\les Séraphim Sisters en concert...
+6818 6929 Mais vous devez trop à Maître Gaignun.\Vous ne pourrez jamais le rembourser.
+6939 7022 Et puis les Seraphim Sisters encore ?
+7036 7089 Vous êtes un gros fan en fait,\n'est-ce pas ?
+7099 7208 Capitaine... vous n'avez pas besoin\d'aller jusqu'à Keltia.
+7208 7306 Pourquoi ne pas vous connecter à\l'U.M.N. pour voir le concert plus tard ?
+7315 7355 Abruti.
+7367 7503 Avoir juste le visuel n'est rien\en comparaison d'une immersion\totale dans le concert !
+7507 7577 Il y a un gouffre énorme\entre les deux !
+7587 7642 Tout est dans la réalité !
+7651 7762 Vous plaisantez, c'est la\même chose ! Votre cerveau ne\peut pas faire la différence.
+7762 7851 Hé, toi...\Magne-toi et dégage-nous d'ici !
+7857 7912 Très bien.\J'ai compris.
+7927 8027 Bon. Je vais emmener\Shion et les autres dans leurs chambres.
+8052 8097 C'est très gentil de votre part.
+8109 8158 Très bien, fais cela.
+8212 8350 Et merde...\Aujourd'hui c'est vraiment pas mon jour...

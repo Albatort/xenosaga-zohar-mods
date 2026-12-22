@@ -1,0 +1,8 @@
+id,context,original,text
+E2_OMG02:0,bat.namePut,$zoom13;Tria Mist (Pierce),$zoom13;Trianebel (Schuss)
+E2_OMG02:1,bat.namePut,$zoom13;Quatro Tempest (Fire),$zoom13;Quatro-Sturm (Feuer)
+E2_OMG02:2,bat.namePut,$zoom13;Break Armor (L Weak),$zoom13;Panzerbruch (L Schwach)
+E2_OMG02:3,bat.namePut,$zoom13;Break Shield (L Ether DD),$zoom13;Schildbruch (L Äther VR)
+E2_OMG02:4,bat.msgPut,$zoom15;$col7AF9FB;Charging power.$colc0c0c0;,$zoom15;$col7AF9FB;Energieaufladung.$colc0c0c0;
+E2_OMG02:5,bat.namePut,$zoom13;Eques Gladius (Slash/Ice),$zoom13;Eques Gladius (Hieb/Eis)
+E2_OMG02:6,bat.namePut,$zoom13;Break Sensors (L Blind),$zoom13;Sensorbruch (L Blend)

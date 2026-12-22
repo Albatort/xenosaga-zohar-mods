@@ -1,0 +1,67 @@
+id,context,original,text
+1630:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1630:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1630:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1630:113,Dery,"[Dery]<l2>Just what kind of demonstration\nis taking place today, anyway?<w45>",[Dery]<l2>Et c'est quel type de\ndémonstration aujourd'hui ?<w45>
+1630:114,Dery,[Dery]<l3>It's gotta be something special\nif they're using the\n<kFourth Special Performance Ground>.<w45>,[Dery]<l2>Ca doit être spécial s'ils utilisent\nle <kTerrain d'Essai numéro Quatre>.<w45>
+1630:115,"extalk.KeyWait, keyword of a <k...> tag",Fourth Special Performance Ground,Terrain d'Essai numéro Quatre
+1630:116,Dery,"[Dery]<l3>Oh, I heard we were\nhaving visitors. That must\nbe you, huh?<w45>","[Dery]<l2>Oh, nous devions avoir des\nvisiteurs. C'est vous, hein ?<w45>"
+1630:117,Dery,"[Dery]<l4>The Galaxy Federation is running the\ndemonstration, right?<w15> Everything\nwas announced so quickly, so I\ndon't know the details.<w45>","[Dery]<l4>La Fédération Galactique organise une\ndémonstration, c'est ça ?<w15> Tout a été\nannoncé tardivement, alors je ne\nconnais pas tous les détails.<w45>"
+1630:118,Dery,[Dery]<l3>Hey! I heard the demonstration\nat the Fourth Performance\nGrounds is over.<w45>,[Dery]<l3>Ca y est ! La démonstration du\nTerrain d'Essai numéro Quatre\nest terminée.<w45>
+1630:119,Herald,"[Herald]<l3>Yeah, I heard that too.<w15>\nApparently, they even used\ncaptured <kGnosis>.<w45>","[Herald]<l3>Ouais, je sais.<w15> Et ils auraient\nmême utilisé des <kGnosis>\nqu'ils ont capturés.<w45>"
+1630:121,Dery,"[Dery]<l2>Oh, it's you.<w15> How was\nthe demonstration?<w45>","[Dery]<l3>Oh, c'est vous.<w15> Alors ?\nElle était comment cette\ndémonstration ?<w45>"
+1630:122,Herald,"[Herald]<l3>I don't want to hear about it, myself.<w15>\nThey may be captive, but I'll still pass\non coming face-to-face with Gnosis!<w45>","[Herald]<l4>Je ne veux pas en entendre parler.\n<w15>Ils ont peut-être été capturés,\nmais je n'aimerais pas me retrouver\nface à face avec des Gnosis !<w45>"
+1630:123,Herald,"[Herald]<l2>Man, maintaining the <kZMT>\nis no easy job!<w45>",[Herald]<l2>L'entretien des <kNTZ>\nn'est pas un boulot facile !<w45>
+1630:124,"extalk.KeyWait, keyword of a <k...> tag",ZMT,NTZ
+1630:125,Herald,[Herald]<l2>Does it seem strange that a facility\nthis big has only one entrance?<w45>,[Herald]<l3>Ca ne vous semble pas étrange\nqu'un bâtiment aussi énorme\nn'est qu'une seule entrée ?<w45>
+1630:126,Herald,"[Herald]<l3>When you consider this facility's\nimportance and security needs,\nit shouldn't be too surprising!<w45>",[Herald]<l3>Ce n'est pas surprenant vu\nl'importance de ce bâtiment\net de sa sécurisation !<w45>
+1630:127,Herald,[Herald]<l3>One of the reasons they built it\non the coast was to guard against\nintrusion from the outside!<w45>,[Herald]<l3>Une des raisons pour laquelle\nils l'ont construit sur la côte\nétait d'empêcher les intrusions !<w45>
+1630:128,Emilio,[Emilio]<l4>I'm not even supposed to be here today.\nWhy did they call me in? Is there some\nreally important <kdemonstration> going\non?<w45>,[Emilio]<l4>Je ne suis même pas censé être ici\naujourd'hui. Pourquoi m'ont-ils appelé ?\nEst-ce parce qu'il va y avoir une\n<kdémonstration>particulière ?<w45>
+1630:129,"extalk.KeyWait, keyword of a <k...> tag",demonstration,démonstration
+1630:130,Emilio,"[Emilio]<l2>Hmm? Are you with Vector?\nIf you've got any info, let me know!<w45>","[Emilio]<l2>Hum ? Vous faites partie de Vector ?\nSi vous avez des infos, dites le moi !<w45>"
+1630:131,Emilio,[Emilio]<l4>What?<w15> There was a special demonstration?<w15>\nAt the <kFourth Performance Ground>?<w15>\nNo one told me anything that big was going\ndown!<w45>,[Emilio]<l3>Quoi ?<w15> Il y a eu une démonstration ?<w15>\nAu <kTerrain d'Essai numéro Quatre>?\n<w15>Personne ne m'en a informé !<w45>
+1630:132,"extalk.KeyWait, keyword of a <k...> tag",Fourth Performance Ground,Terrain d'Essai numéro Quatre
+1630:133,Emilio,"[Emilio]<l3>If it was at the Fourth Performance\nGrounds, did they use captured\nGnosis, too?<w45>","[Emilio]<l3>Si c'était au Terrain d'Essai\nnuméro Quatre, ont-il utilisé des\nGnosis qu'ils avaient capturé ?<w45>"
+1630:134,Gustavo,[Gustavo]<l2>You want to ask about the\n<kintegrated weapon system>?<w45>,[Gustavo]<l2>Vous voulez en savoir plus\nsur le <ksystème d'armement>?<w45>
+1630:135,"extalk.KeyWait, keyword of a <k...> tag",integrated weapon system,système d'armement
+1630:136,Gustavo,[Gustavo]<l3>The integrated weapon system is a\ncombination of weapons being built\non the Merkabah and at this facility.<w45>,[Gustavo]<l3>Le système d'armement résulte de\nl'assemblage d'armes fabriquées sur\nle Merkabah et dans ce bâtiment.<w45>
+1630:137,Gustavo,"[Gustavo]<l4>What weapons, you ask?<w15>\nThat, you should see with your\nown eyes!<w15> Wait a minute,\nare you really affiliated with Vector?<w45>","[Gustavo]<l4>Quelles armes ?<w15> Ca, vous allez le voir\nde vos propres yeux !<w15> Attendez une\nminute, vous faites partie de Vector\nau moins ?<w45>"
+1630:138,Gustavo,"[Gustavo]<l3>Man, using captured <kGnosis>\nfor experiments...I'll never understand\nwhat's going on at the top.<w45>",[Gustavo]<l3>Utiliser des <kGnosis>dans des\nexpériences... Je ne comprendrai\njamais leurs décisions.<w45>
+1630:139,Gustavo,"[Gustavo]<l5>Apparently, they hold the Gnosis\nin a solidified state using something\ncalled a Hilbert cage.<w15> But who\nknows when that device might\nbreak down, you know?<w45>","[Gustavo]<l5>Apparemment, ils retiendraient\nles Gnosis dans un état solide\nen utilisant une cage Hilbert.\n<w15>Mais qui peut prévoir quand ce\nsystème va tomber en panne ?<w45>"
+1630:140,Luriel,[Luriel]<l2>This is the Zohar Project\n<kinformation booth>.<w45>,[Luriel]<l2>Vous voici au <kbureau d'accueil>\ndu Projet Zohar.<w45>
+1630:141,"extalk.KeyWait, keyword of a <k...> tag",information booth,bureau d'accueil
+1630:142,Luriel,[Luriel]<l1>What would you like to know about?<f>,[Luriel]<l1>Que puis-je faire pour vous ?<f>
+1630:143,"talk.Sel, choices",Entrance\nDemonstration Site\nGnosis Storage Section\nSpecial Weapon Development\nVector Section,Le hall d'entrée\nLa zone de test\nLa section de stockage des Gnosis\nLe développement des armes spéciales\nVector
+1630:144,Luriel,[Luriel]<l4>This is the entrance room.<w15>\nIt's possible to access other\nsectors by the transporter\nboarding area up ahead.<w45>,[Luriel]<l5>Vous êtes actuellement dans le\nhall d'entrée.<w15> L'accès aux autres\nsecteurs est possible en utilisant\nles navettes qui se trouvent\nderrière moi.<w45>
+1630:145,Luriel,[Luriel]<l3>It's where all of the performance\nground controls are located. It also\nfeatures monitoring seats for guests.<w45>,[Luriel]<l4>C'est là où se trouvent les contrôles\nde performances au sol. On y trouve\naussi des sièges avec des écrans de\nsurveillance pour les invités.<w45>
+1630:146,Luriel,[Luriel]<l3>It's a section where Gnosis are\nstored for research.<w15> This section\nis closed to the public.<w45>,[Luriel]<l3>C'est une section où sont stockés des\nGnosis qui sont utilisés pour des recherches.<w15>\nCette section est fermée au public.<w45>
+1630:147,Luriel,[Luriel]<l3>This section develops special\nweapons against the Gnosis.<w15>\nIt is closed to the public.<w45>,[Luriel]<l3>Cette section développe de l'armement\nspécifique pour lutter contre les Gnosis.<w15>\nElle est fermée au public.<w45>
+1630:148,Luriel,[Luriel]<l4>This facility was constructed as a joint\neffort between the Galaxy Federation\nand Vector.<w15> It's where anti-Gnosis\nweapon development takes place.<w45>,[Luriel]<l4>Ce bâtiment a été construit conjointement\nentre la Fédération Galactique et Vector.<w15>\nC'est à partir d'ici que le développement\nd'armes anti-Gnosis s'effectue.<w45>
+1630:149,Phillip,"[Phillip]<l2>They're nuts, deploying <kA.M.W.S.s>\nin a place like this.<w45>",[Phillip]<l2>C'est dingue ! Ils ont même\ndéployé des <kA.M.W.S.>.<w45>
+1630:150,"extalk.KeyWait, keyword of a <k...> tag",A.M.W.S.s,A.M.W.S.
+1630:151,Phillip,"[Phillip]<l3>There weren't any A.M.W.S.s deployed\nhere originally, but the security is really\ntight today, so that's why they're here.<w45>","[Phillip]<l3>Ils ne sont pas là d'habitude,\nmais la sécurité a été renforcée\npour aujourd'hui.<w45>"
+1630:152,Phillip,[Phillip]<l3>I heard the demonstration at\nthe Fourth Performance Grounds\nused <kGnosis>.<w45>,[Phillip]<l4>J'ai entendu dire qu'ils avaient\nutilisé des <kGnosis>pour la\ndémonstration du Terrain d'Essai\nnuméro Quatre.<w45>
+1630:153,Phillip,"[Phillip]<l4>Huh? You're affiliated with Vector,\naren't you?<w15> You should know more\nabout how the Hilbert cage works than\nI do.<w45>","[Phillip]<l4>Euh ? Vous travaillez pour Vector,\nnon ?<w15> Alors vous devez mieux\nsavoir que moi comment fonctionne\nla cage Hilbert.<w45>"
+1630:154,Yoko,"[Yoko]<l3>About that special demonstration today,\ndo you think there's any way that we could\nget in to see it, too?<w45>",[Yoko]<l2>Tu crois qu'on pourrait aller voir\nla démonstration d'aujourd'hui ?<w45>
+1630:155,Linus,[Linus]<l3>I wish. I heard it includes a\ntest of a weapon that surpasses\nVector's KP-X!<w45>,[Linus]<l3>Je l'espère. Il parait qu'il y\naura le test d'une arme qui\nsurpasse le KP-X de Vector !<w45>
+1630:156,Linus,[Linus]<l3>But the only way in there is\nthrough the <ktransporters>\nup ahead.<w45>,[Linus]<l2>Mais le seul moyen de s'y rendre\nest de prendre une des <knavettes>.<w45>
+1630:157,"extalk.KeyWait, keyword of a <k...> tag",transporters,navettes
+1630:158,Yoko,[Yoko]<l2>Yeah.<w15> If only we had\nconnections to one of the guests.<w45>,[Yoko]<l2>Oui.<w15> Si seulement on\nconnaissait l'un des invités.<w45>
+1630:159,Linus,"[Linus]<l4>Hmm? Are you by any chance\naffiliated with Vector? If you are,\nplease go watch the special\ndemonstration!<w45>","[Linus]<l4>Hum ? Faites-vous partie de\nVector par hasard ? Si c'est\nle cas, vous devriez aller\nvoir la démonstration !<w45>"
+1630:160,Yoko,[Yoko]<l4>You can get to the special\ndemonstration control room\nfrom the transporter boarding\narea up ahead!<w45>,[Yoko]<l4>Vous pouvez vous rendre dans\nla salle d'observation en prenant\nune navette qui se trouve un peu\nplus loin.<w45>
+1630:161,Yoko,[Yoko]<l3>Sometimes I see a <klittle boy>\ninside the research facility.\nWhat's he doing there?<w45>,[Yoko]<l4>Je croise parfois un\n<kpetit garçon>au centre\nde recherche. Que peut-il\nbien faire là-bas ?<w45>
+1630:162,"extalk.KeyWait, keyword of a <k...> tag",little boy,petit garçon
+1630:163,Ymir,"[Ymir]<l4>I've seen him, too!<w15> It's like he's always\ngazing off into the distance.<w15> He wears\na lab coat, so he's probably with one\nof the labs.<w15> I wonder if he's with his parents.<w45>",[Ymir]<l5>Moi aussi je l'ai vu !<w15> Il a toujours\nle regard perdu.<w15> Il porte une\ntenue du labo alors il doit en\nfaire partie.<w15> Je me demande où\npeuvent être ses parents.<w45>
+1630:164,Yoko,[Yoko]<l2>It's as if he doesn't\neven see us!<w45>,[Yoko]<l2>C'est comme s'il ne\nnous voyait pas !<w45>
+1630:165,Ymir,"[Ymir]<l4>When I saw him, he was\nwith Subcommittee Member\nMizrahi! I wonder what their\nrelationship is.<w45>","[Ymir]<l4>Lorsque je l'ai aperçu,\nil était avec Madame Mizrahi.\nJe me demande s'ils ont\nun lien de parenté.<w45>"
+1630:166,Linus,"[Linus]<l2>You saw the <kTP-XX>, didn't you? \nWhat was it like?<w45>",[Linus]<l2>Vous avez vu le <kTP-XX>?\nComment il était ?<w45>
+1630:168,Linus,"[Linus]<l4>I've heard rumors about the T-weapon,\nbut I've never seen the actual unit!<w15>\nI wish I'd been able to see the\ndemonstration like you did!","[Linus]<l5>J'ai entendu des rumeurs sur les\narmes-T, mais je ne l'ai encore\njamais vu ! J'espère pouvoir\nassister à une démonstration\ncomme vous !"
+1630:169,Ymir,"[Ymir]<l2>Oh, no!<w15> I forgot the\ntime of the next <kZMT>!<w45>","[Ymir]<l2>Oh, non !<w15> J'ai oublié l'heure\nde la prochaine <kNTZ>!<w45>"
+1630:170,Ymir,[Ymir]<l1>What? What's ZMT?<f>,[Ymir]<l1>Quoi ? Qu'est-ce qu'une NTZ ?<f>
+1630:171,"talk.Sel, choices",Please tell me what it is.\nI already know.,"Oui, s'il vous plait.\nJe le sais déjà."
+1630:172,Ymir,"[Ymir]<l2>ZMT stands for ""Zohar\nProject Multiple Transporter.""<w45>","[Ymir]<l2>NTZ signifie ""Navette de\nTransport du projet Zohar.""<w45>"
+1630:173,Ymir,[Ymir]<l3>It's a transportation system established\nto make movement through this vast\nfacility as efficient as possible.<w45>,[Ymir]<l3>C'est le moyen de transport le plus\nefficace pour relier les différentes\nzones de ce vaste complexe.<w45>
+1630:174,Ymir,[Ymir]<l1>Then I guess I don't need to tell you.<w45>,[Ymir]<l2>Alors ça ne sert à rien\nque je vous l'explique.<w45>
+1630:188,Entrance Station,[Entrance Station]Board the transporter?<f>,[Station d'entrée]Monter dans la navette ?<f>
+1630:189,"talk.Msg, talk window",Passage through this point is prohibited due to a\nlarge-scale demonstration taking place at the\nFourth Special Performance Grounds today.,Tout passage par cette porte est interdit en\nraison de la démonstration de grande envergure\nd'aujourd'hui qui a lieu sur le Terrain d'Essai\nnuméro Quatre.
+1630:195,Shion,"[Shion]<l2>Let's see,<w15> I suppose I'll return\nto the hotel for now.<w45>",[Shion]<l2>Je n'ai plus qu'à retourner\nà l'hôtel maintenant.<w45>

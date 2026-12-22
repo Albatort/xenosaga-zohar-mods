@@ -1,0 +1,10 @@
+id,context,original,text
+ST0419:124,ST0419.<init>,The ship monitor controls are broken.,Les commandes du moniteur sont cassées.
+ST0419:122,ST0419.<init>,No response.,Pas de réponse.
+ST0419:119,ST0419.<init>,Discovered Segment Address No. 16.,Vous avez découvert l'Adresse Fragmentaire No. 16.
+ST0419:121,ST0419.<init>,It is marked as Segment Address No. 16.,Il est inscrit Adresse Fragmentaire No. 16.
+ST0419:123,ST0419.<init>,"Segment Address No. 16, decoding complete.","Adresse Fragmentaire No. 16, décodage effectué."
+ST0419:120,ST0419.<init>,Exit the EVS (Environmental Simulator)?,Sortir de l'EVS (Simulateur Environnemental) ?
+ST0419:125,ST0419.evsExit,"Yes
+No","Oui
+Non"

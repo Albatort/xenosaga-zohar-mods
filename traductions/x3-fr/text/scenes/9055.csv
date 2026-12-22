@@ -1,0 +1,32 @@
+id,context,original,text
+9055:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9055:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9055:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9055:114,Shion,[Shion]What is this place?<f>,[Shion]Qu'est-ce que c'est que cet\nendroit ?<f>
+9055:116,Shion,[Shion]Augh!<f>,[Shion]Augh !<f>
+9055:118,Allen,"[Allen]Are you okay, Chief? Maybe you\nshould rest a little.<f>","[Allen]Ca va, Chef ? Vous devriez vous\nreposer un moment.<f>"
+9055:120,Shion,[Shion]I'm okay. It's already passed.<f>,[Shion]Ca va. C'est passé.<f>
+9055:122,Jr.,[Jr.]What is this? A dead end?<f>,[Jr.]C'est quoi ? Une impasse ?<f>
+9055:124,Ziggy,"[Ziggy]Jr., look at this. These letters.<f>","[Ziggy]Jr., regarde. Ces écritures.<f>"
+9055:126,Jr.,"[Jr.]Yeah, they're the same as the\nones we saw on that floating\nlandmass.<f>","[Jr.]Ouais, ce sont les mêmes que sur\nle morceau terrestre.<f>"
+9055:128,Jr.,"[Jr.]MOMO, can you read it?<f>","[Jr.]MOMO, tu arrives à les lire ?<f>"
+9055:130,MOMO,"[MOMO]""And the angel answered and\nsaid unto the women,<f>","[MOMO]""Et l'ange répondit et dit aux\nfemmes :<f>"
+9055:132,MOMO,"[MOMO]fear not ye: for I know that ye\nseek Jesus, which was crucified.<f>","[MOMO]Vous, n'ayez pas peur : car je\nsais que vous cherchez Jésus,\nqui a été crucifié.<f>"
+9055:134,MOMO,"[MOMO]He is not here: for he is risen,\nas he said.""<f>","[MOMO]Il n'est pas ici : car il est\nressuscité, comme il l'avait\ndit.""<f>"
+9055:136,MOMO,[MOMO]That's the only text I can\ndecipher. The rest isn't in my\ndata.<f>,[MOMO]Ce sont les seuls passages que\nje peux déchiffrer. Le reste n'est\npas dans mes données.<f>
+9055:138,Jin,"[Jin]Hmm, this material, is it crystal?<f>","[Jin]Hmm, ce matériau, c'est du\ncristal ?<f>"
+9055:140,Jin,[Jin]It feels like some sort of crystalline\nstructure.<f>,[Jin]Ca ressemble à une structure\ncristalline.<f>
+9055:142,KOS-MOS,[KOS-MOS]This structure has the same\ncomposition as Shion's pendant.<f>,[KOS-MOS]Cet édifice a la même composition\nque le pendentif de Shion.<f>
+9055:144,KOS-MOS,[KOS-MOS]I detect this compound throughout\nthe planet.<f>,[KOS-MOS]Je détecte ce composé sur toute\nla planète.<f>
+9055:146,Shion,[Shion]It's the same as this pendant?<f>,[Shion]La même composition que ce\npendentif ?<f>
+9055:148,Jr.,"[Jr.]In other words, it's definitely\nnot a normal room.<f>","[Jr.]Autrement dit, ce n'est\ncertainement pas une salle\nnormale.<f>"
+9055:150,Jr.,[Jr.]But this little room is what Ormus\nwanted to protect?<f>,[Jr.]Mais cette petite salle est ce\nqu'Ormus voulait protéger ?<f>
+9055:152,KOS-MOS,[KOS-MOS]This is not a dead-end. I detect a\nlarge energy source from beyond this\nroom.<f>,[KOS-MOS]Ce n'est pas une impasse. Je\ndétecte une grande source d'énergie\nde l'autre côté de cette salle.<f>
+9055:154,Ziggy,[Ziggy]But there's nothing resembling\na passage.<f>,[Ziggy]Mais il n'y a rien qui ressemble\nà un passage.<f>
+9055:156,Shion,[Shion]What is this?<f>,[Shion]Qu'est-ce que c'est ?<f>
+9055:158,MOMO,[MOMO]Shion?<f>,[MOMO]Shion ?<f>
+9055:160,Shion,[Shion]Someone's calling me.<f>,[Shion]Quelqu'un m'appelle.<f>
+9055:162,Jr.,"[Jr.]Hey, Shion, are you okay? You've\nbeen looking pretty sick ever\nsince we came to this room.<f>","[Jr.]Hé, Shion, ça va ? Tu n'as pas\nl'air d'aller bien depuis qu'on\nest entrés dans cette salle.<f>"
+9055:164,Shion,[Shion]N-no...<f>,[Shion]N... non...<f>
+9055:166,Jin,[Jin]Shion!<f>,[Jin]Shion !<f>
+9055:168,Allen,[Allen]Chief!<f>,[Allen]Chef !<f>

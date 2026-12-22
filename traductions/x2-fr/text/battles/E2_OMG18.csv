@@ -1,0 +1,43 @@
+id,context,original,text
+E2_OMG18:0,bat.msgPut,$zoom15;$col7AF9FB;The Wheel of Memory begins to move!$colc0c0c0;,$zoom15;$col7AF9FB;La Roue de la Mémoire commence à tourner !$colc0c0c0;
+E2_OMG18:1,bat.namePut,$zoom13;Wheel of Memory,$zoom13;Roue de la mémoire
+E2_OMG18:2,bat.msgPut,$zoom15;$colc0c0c0;White Robe awakens!,$zoom15;$colc0c0c0;La Robe Blanche se réveille !
+E2_OMG18:3,bat.msgPut,$zoom15;$colc0c0c0;The Mirror of Truth clears\nand reveals$col7AF9FB; chaos' soul$colc0c0c0;.$colc0c0c0;,$zoom15;$colc0c0c0;Le Miroir de Vérité révèle$col7AF9FB; l'âme du chaos$colc0c0c0;.$colc0c0c0;
+E2_OMG18:4,bat.namePut,$zoom13;Memories of Guadalupe,$zoom13;Souvenirs de Guadalupe
+E2_OMG18:5,bat.msgPut,$zoom15;$colc0c0c0;The Mirror of Truth clears\nand reveals$col7AF9FB; KOS-MOS' soul$colc0c0c0;.$colc0c0c0;,$zoom15;$colc0c0c0;Le Miroir de Vérité révèle$col7AF9FB; l'âme de KOS-MOS$colc0c0c0;.$colc0c0c0;
+E2_OMG18:6,bat.msgPut,$zoom15;$colc0c0c0;The Mirror of Truth clears\nand reveals$col7AF9FB; Shion's soul$colc0c0c0;.$colc0c0c0;,$zoom15;$colc0c0c0;Le Miroir de Vérité révèle$col7AF9FB; l'âme de Shion$colc0c0c0;.$colc0c0c0;
+E2_OMG18:7,bat.msgPut,$zoom15;$colc0c0c0;The Mirror of Truth clears\nand reveals$col7AF9FB; Jin's soul$colc0c0c0;.$colc0c0c0;,$zoom15;$colc0c0c0;Le Miroir de Vérité révèle$col7AF9FB; l'âme de Jin$colc0c0c0;.$colc0c0c0;
+E2_OMG18:8,bat.msgPut,$zoom15;$colc0c0c0;The Mirror of Truth clears\nand reveals$col7AF9FB; Ziggy's soul$colc0c0c0;.$colc0c0c0;,$zoom15;$colc0c0c0;Le Miroir de Vérité révèle$col7AF9FB; l'âme de Ziggy$colc0c0c0;.$colc0c0c0;
+E2_OMG18:9,bat.msgPut,$zoom15;$colc0c0c0;The Mirror of Truth clears\nand reveals$col7AF9FB; MOMO's soul$colc0c0c0;.$colc0c0c0;,$zoom15;$colc0c0c0;Le Miroir de Vérité révèle$col7AF9FB; l'âme de MOMO$colc0c0c0;.$colc0c0c0;
+E2_OMG18:10,bat.msgPut,$zoom15;$colc0c0c0;The Mirror of Truth clears\nand reveals$col7AF9FB; Jr.'s soul$colc0c0c0;.$colc0c0c0;,$zoom15;$colc0c0c0;Le Miroir de Vérité révèle$col7AF9FB; l'âme de Jr.$colc0c0c0;.$colc0c0c0;
+E2_OMG18:11,bat.msgPut,$zoom15;$col7AF9FB;The Mirror of Truth absorbed the soul!$colc0c0c0;,$zoom15;$col7AF9FB;Le Miroir de Vérité a absorbé l'âme !$colc0c0c0;
+E2_OMG18:12,bat.msgPut,$zoom15;$colc0c0c0;The Mirror of Truth darkens.$colc0c0c0;,$zoom15;$colc0c0c0;Le Miroir de Vérité s'assombrit.$colc0c0c0;
+E2_OMG18:13,bat.msgPut,$zoom15;$col7AF9FB;White Robe gazes at the land of healing.$colc0c0c0;,$zoom15;$col7AF9FB;La Robe Blanche observe la terre de guérison.$colc0c0c0;
+E2_OMG18:14,bat.msgPut,$zoom15;$colc0c0c0;Cry of the Rapture awakens!\n$col7AF9FB;Desire for females surges.$colc0c0c0;,$zoom15;$colc0c0c0;Eveil du Cri d'Extase !\n$col7AF9FB;Désir irrépressible pour des femelles .$colc0c0c0;
+E2_OMG18:15,bat.msgPut,$zoom15;$col7AF9FB;Target of desire disappeared!$colc0c0c0;,$zoom15;$col7AF9FB;Cible du désir disparaît !$colc0c0c0;
+E2_OMG18:16,bat.msgPut,$zoom15;$col7AF9FB;I have no interest in the wicked!$colc0c0c0;,$zoom15;$col7AF9FB;Les malfaisants ne m'intéressent pas !$colc0c0c0;
+E2_OMG18:17,bat.msgPut,$zoom15;$colc0c0c0;Call to Arms awakens!\n$col7AF9FB;Awakened the male's instinct to fight.,$zoom15;$colc0c0c0;Eveil d'Appel aux armes !\n$col7AF9FB;Eveille l'instinct masculin pour le combat.
+E2_OMG18:18,bat.msgPut,$zoom15;$col7AF9FB;I have no interest in the damned!$colc0c0c0;,$zoom15;$col7AF9FB;Les damnés ne m'intéressent pas !$colc0c0c0;
+E2_OMG18:19,bat.msgPut,$zoom21;$col7AF9FB;   3$colc0c0c0;,$zoom21;$col7AF9FB; 3$colc0c0c0;
+E2_OMG18:20,bat.msgPut,$zoom21;$col7AF9FB;   2$colc0c0c0;,$zoom21;$col7AF9FB; 2$colc0c0c0;
+E2_OMG18:21,bat.msgPut,$zoom21;$col7AF9FB;   1$colc0c0c0;,$zoom21;$col7AF9FB; 1$colc0c0c0;
+E2_OMG18:22,bat.msgPut,$zoom21;$col7AF9FB;   0$colc0c0c0;,$zoom21;$col7AF9FB; 0$colc0c0c0;
+E2_OMG18:23,bat.namePut,$zoom13;Love of the Virgin (Beam),$zoom13;Amour de la vierge (Rayon)
+E2_OMG18:24,bat.namePut,$zoom13;Sodom Quake (Strike),$zoom13;Séisme de Sodome (Impact)
+E2_OMG18:25,bat.namePut,$zoom13;Roar of Lucifer (Strike),$zoom13;Rugissement de Lucifer (Impact)
+E2_OMG18:26,bat.namePut,$zoom13;Four Shining Wheels (L Poison EP),$zoom13;Quatre roues brillantes (Poison EP L)
+E2_OMG18:27,bat.namePut,$zoom13;A Lily Bathed in Deception (L Weak),$zoom13;Un muguet de tromperie (Faiblesse L)
+E2_OMG18:28,bat.namePut,$zoom13;Heart Rending Despair (L Ether DD),$zoom13;Désespoir du coeur brisé (Ether DD L)
+E2_OMG18:29,bat.namePut,$zoom13;Advent of Sweet Whispers (L Stun),$zoom13;Venue des doux murmures (Etourdissement L)
+E2_OMG18:30,bat.namePut,$zoom13;Assumption of the Virgin,$zoom13;Ascension de la Vierge
+E2_OMG18:31,bat.namePut,$zoom13;Look of Rapture,$zoom13;Vision d'extase
+E2_OMG18:32,bat.msgPut,$zoom15;$col7AF9FB;Increased Ether Attack of\nCry of the Rapture.,$zoom15;$col7AF9FB;Attaque Ether Cri d'extase augmentée.
+E2_OMG18:33,bat.namePut,$zoom13;Purification of the Soul,$zoom13;Purification de l'âme
+E2_OMG18:34,bat.namePut,$zoom13;Instigate Massacre,$zoom13;Incitation au massacre
+E2_OMG18:35,bat.msgPut,$zoom15;$col7AF9FB;Increased Physical Attack of\nCall to Arms.,$zoom15;$col7AF9FB;Attaque physique d'Appel aux armes augmentée.
+E2_OMG18:36,bat.namePut,$zoom13;Gehenna (Fire),$zoom13;Géhenne (Feu)
+E2_OMG18:37,bat.namePut,$zoom13;Flame Blast,$zoom13;Projection de feu
+E2_OMG18:38,bat.namePut,$zoom13;Thunder Blast,$zoom13;Projection de foudre
+E2_OMG18:39,bat.namePut,$zoom13;Oracle of Healing,$zoom13;Oracle de guérison
+E2_OMG18:40,bat.namePut,$zoom13;Lament of Babel (Thunder),$zoom13;Lamentations de Babel  (Foudre)
+E2_OMG18:41,bat.namePut,$zoom13;Refresh H,$zoom13;Récupération H

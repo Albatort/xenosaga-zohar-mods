@@ -1,0 +1,5 @@
+id,context,original,text
+E2_OMG08:0,bat.namePut,$zoom13;Point Blank Rapid-Fire (Strike/Pierce),$zoom13;Schneller Nahangriff (Schlag/Schuss)
+E2_OMG08:1,bat.msgPut,$zoom15;$col7AF9FB;Increased laser output.,$zoom15;$col7AF9FB;Erhöhter Laserausstoß
+E2_OMG08:2,bat.namePut,$zoom13;Penetrating Laser (Beam),$zoom13;Durchdringender Laser (Strahl)
+E2_OMG08:3,bat.namePut,$zoom13;Head Hunt (Strike/Beam),$zoom13;Kopfjagd (Schlag/Strahl)

@@ -1,0 +1,6 @@
+id,context,original,text
+ST0231:158,ST0231.<init>,Exit the EVS (Environmental Simulator)?,Sortir de l'EVS (Simulateur Environnemental) ?
+ST0231:160,Shion,"Let's see, when you can select from two or more targets, you can use the L1/R1 Buttons to select.","Voyons, quand il y a plusieurs cibles, on choisit avec les touches L1/R1."
+ST0231:162,ST0231.evsExit,"Yes
+No","Oui
+Non"

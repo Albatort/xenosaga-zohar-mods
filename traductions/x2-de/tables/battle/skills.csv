@@ -1,0 +1,65 @@
+id,name,description
+1,HP Geist 10,HP-Erholung +10 %
+2,HP Geist 15,HP-Erholung +15 %
+3,STA Geist 10,Statuseffekterholung +10 %
+4,STA Geist 15,Statuseffekterholung +15 %
+5,Giftschutz,Giftwiderstand +25 %
+6,Verlorener Schutz,Verlustwiderstand +25 %
+7,Blendschutz,Blendwiderstand +25 %
+8,Schwerer Schutz,Schwerer Widerstand +25 %
+9,Schwacher Schutz,Schwacher Widerstand +25 %
+10,Langsamer Schutz,Verlangsamungswiderstand +25 %
+11,Betäubungsschutz,Betäubungswiderstand +25 %
+12,Äther-PR-Schutz,Äther-PR-Widerstand +25 %
+13,Äther-VR-Schutz,Äther-VR-Widerstand +25 %
+14,Gift ÄP Schutz,Gift-ÄP-Widerstand +25 %
+15,Erweiterungspack,Ein zusätzlicher Fähigkeitsplatz.
+16,Gedächtnis,Erinnerung an einmal gelernte feindliche Zonen.
+17,Brechen B10,Chance auf Brechenbonus +10 %.
+18,Brechen B15,Chance auf Brechenbonus +15 %.
+19,Verloren BEW,Volle Beweglichkeit nach Abwerfen von Äther.
+20,Schnelle Erholung,Regeneration x 2 während Reserve.
+21,Erfahrung Hoch 10,Erfahrungspunkte +10 %.
+22,Erfahrung Hoch 15,Erfahrungspunkte +15 %.
+23,Fähigkeit Hoch 10,Fähigkeitspunkte +10 %.
+24,Fähigkeit Hoch 15,Fähigkeitspunkte +15 %.
+25,Schutz,Schadensreduzierung +20 % bei Abwehr.
+26,Konzentration 1,Erholung von 10 % ÄP mit Befehl VORRAT.
+27,Konzentration 2,Erholung von 15 % ÄP mit Befehl VORRAT.
+28,Innerer Frieden,Ausweichsteigerung nach\nBefehl VORRAT.
+29,STÄ+2,Stä +2\nGesteigerter physischer Angriff.
+30,VIT+2,Vit +2\nGesteigerte physische Abwehr.
+31,GESCH+2,Gesch +2\nGesteigerte Geschicklichkeit.
+32,AUS+2,Aus +2\nGesteigertes Ausweichen.
+33,ÄANG+2,Äang +2\nGesteigerter Ätherangriff.
+34,ÄABW+2,Äabw +2\nGesteigerte Ätherabwehr.
+35,Begrenzung hoch,Steigerung max. HP & ÄP 10%.
+36,Verdopplung,Doppelte Parametereffekte.
+37,KRIT+5,Kritischer Treffer + 5 %.
+38,Selten +10,Finden seltener Objekte + 10 %.
+39,Selten +30,Finden seltener Objekte + 30 %.
+40,Schaden -10,Senkung jeglichen Schadens um 10 %.
+41,ÄP halbiert,ÄP-Verbrauch halbiert.
+42,STA verdoppelt,Dauer der Statuseffekte x2.
+43,Rächkraft,25 % Gegenturbo nach Erlangen eines kritischen Treffers\n(nur nach individuellem Angriff des Gegners).
+44,Comboturbo,"Turbo ist auch möglich, wenn\nCharaktersymbol angezeigt wird."
+45,ÄP-Regeneration,ÄP +2 in jeder Runde.
+46,Samuraiseele,"Gesteigerter Angriff, wenn Gruppenmitglied am Boden liegt."
+47,Nachtseele,"Gesteigerte Abwehr, wenn Gruppenmitglied am Boden liegt."
+48,Letzte Rache,Nach K.-O.-Schlag Gegenturbo mit\n1  HP und vollem Vorrat (nur 1 Mal).
+49,Ätherexplosion,"Doppelter Ätherangriffsschaden, aber\nauch doppelter ÄP-Verbrauch."
+50,Erste Combo,Vorrat + 1 bei Kampfbeginn.
+51,Rückschlag,Bei Befehl VORRAT 50%ige Chance\nauf Gegenturbo nach Abwehr oder Ausweichen.
+52,Überladung ,50%ige Chance auf Vorrat +2\nbei Befehl VORRAT.
+53,STA Widerstand 2,Statuseffektwiderstand +20 %
+54,STA Widerstand 3,Statuseffektwiderstand + 30 %.
+55,Flammenmantel,Feuerschaden gesenkt um 25 %.
+56,Eismantel,Eisschaden gesenkt um 25 %.
+57,Donnermantel,Donnerschaden gesenkt um 25 %.
+58,Auramantel,Auraschaden gesenkt um 25 %.
+59,Klingenmantel,Hiebschaden gesenkt um 25 %.
+60,Speermantel,Durchbohrschaden gesenkt um 25 %.
+61,Hammermantel,Schlagschaden gesenkt um 25 %.
+62,Strahlmantel,Strahlenschaden gesenkt um 25 %.
+63,Badeanzug,Bew. +1/Fähigkeitspunkte +10 %\nZusätzliche 10 - 15 % Schaden.
+64,-,

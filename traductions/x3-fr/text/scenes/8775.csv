@@ -1,0 +1,11 @@
+id,context,original,text
+8775:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8775:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8775:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8775:113,Matthews,[Matthews]Is it gone?<f>,[Matthews]Il est parti ?<f>
+8775:115,Hammer,[Hammer]Captain! There's a transmission from\nthe Durandal!<f>,[Hammer]Capitaine ! Nous avons reçu un\nmessage du Durandal !<f>
+8775:117,Matthews,[Matthews]What?! The Durandal's here?!<f>,[Matthews]Quoi ? Le Durandal ici ?<f>
+8775:119,Hammer,"[Hammer]Yes, sir. Looks like it's nearby. They\nsay they've spotted us and they're\ngonna pick us up.<f>","[Hammer]Oui, monsieur. On dirait qu'ils\nsont proches. Ils nous ont repérés\net ils viennent nous chercher.<f>"
+8775:121,Jr.,"[Jr.]They're okay, right?!<f>","[Jr.]Ils vont bien, pas vrai ?<f>"
+8775:123,Hammer,"[Hammer]Yeah, they're fine.<f>","[Hammer]Ouais, ils vont bien.<f>"
+8775:125,Jr.,[Jr.]Okay. Let's go ahead and join \nup with them.<f>,[Jr.]Ok. Allons les rejoindre.<f>

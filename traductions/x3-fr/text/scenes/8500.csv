@@ -1,0 +1,17 @@
+id,context,original,text
+8500:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8500:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8500:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8500:113,Allen,"[Allen]Chief, hey, wait a minute!<f>","[Allen]Chef, hé, attendez une minute !<f>"
+8500:115,Shion,[Shion]I can't bear just standing around.<f>,[Shion]Je ne supporte plus de rester\nici.<f>
+8500:117,Allen,[Allen]You can't interfere with this\nworld.<f>,[Allen]Il ne faut pas interférer avec\nce monde.<f>
+8500:119,Shion,[Shion]You can go tell on me if you want.<f>,[Shion]Tu peux me balancer si tu veux.<f>
+8500:121,Allen,[Allen]Chief...<f>,[Allen]Chef...<f>
+8500:123,Shion,[Shion]It's okay. I'm just going to go visit the\ncity.<f>,[Shion]T'inquiète pas. Je vais juste\nfaire un tour en ville.<f>
+8500:125,Shion,"[Shion]I'll be back in two or three hours, so\ntell the others not to worry.<f>","[Shion]Je serais revenue dans deux ou\ntrois heures, alors va dire aux\nautres de ne pas s'inquiéter.<f>"
+8500:127,Allen,"[Allen]According to the information we\nhave, the city is in a battle zone\nwith Federation descent troops.<f>","[Allen]Selon nos informations, la ville\nest en état de siège avec des\ntroupes de la Fédération.<f>"
+8500:129,Allen,[Allen]Why do you want to go there?<f>,[Allen]Pourquoi voulez-vous aller\nlà-bas ?<f>
+8500:131,Allen,[Allen]W-wait a minute. I'll go with you.<f>,[Allen]A... attendez une minute.\nJe pars avec vous.<f>
+8500:133,Shion,[Shion]That's okay.<f>,[Shion]Ca va aller.<f>
+8500:135,Allen,"[Allen]No, it's not. It's dangerous to go\nalone.<f>","[Allen]Non, ce n'est pas vrai.\nC'est dangereux d'y aller seule.<f>"
+8500:137,Allen,"[Allen]KOS-MOS isn't here, so I'm going\nto protect you!<f>","[Allen]KOS-MOS n'est plus là, alors\nje vais vous protéger !<f>"

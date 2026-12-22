@@ -1,0 +1,5 @@
+id,context,original,text
+2620:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2620:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2620:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2620:123,"talk.Msg, talk window",Disengaged lock.,Vous avez ouvert le verrou.

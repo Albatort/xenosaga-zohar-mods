@@ -1,0 +1,16 @@
+id,context,original,text
+3160:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3160:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3160:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3160:112,Mao,[Mao]<l2>Huh?<w15> What do I think about\nU-TIC's <kmilitarization>?<w45>,[Mao]<l2>Hein ?<w15> Qu'est-ce que je pense de\nla <kmilitarisation>de l'U-TIC ?<w45>
+3160:113,"extalk.KeyWait, keyword of a <k...> tag",militarization,militarisation
+3160:114,Mao,"[Mao]<l4>If you ask me, I'm in favor of it.<w15> I think\nthe Galaxy Federation is trying to\ndestroy the fruits of Professor Mizrahi's\nresearch.<w45>","[Mao]<l5>Si vous voulez mon avis, je suis\npour.<w15> Je pense que la Fédération\nGalactique cherche à détruire le\nfruit des recherches du Professeur\nMizrahi.<w45>"
+3160:115,Mao,[Mao]<l3><kProfessor Mizrahi>?<w15> I believe\nhe headed for Labyrinthos with\nMr. Winnicot.<w45>,[Mao]<l3>Le <kProfesseur Mizrahi>?<w15>\nJe crois qu'il est parti à\nLabyrinthos avec M. Winnicot.<w45>
+3160:116,"extalk.KeyWait, keyword of a <k...> tag",Professor Mizrahi,Professeur Mizrahi
+3160:117,Mao,"[Mao]<l4>If the link between the subject\nand Febronia goes well, the next\nphase will be the activation of\nthe Zohar.<w45>","[Mao]<l3>Si le lien entre le sujet et Febronia\nse passe bien, la prochaine phase sera\nl'activation du Zohar.<w45>"
+3160:118,Dickens,[Dickens]<l3>The Galaxy Federation is trying\nto eradicate all Realians with\nits <kdescent operation>.<w45>,[Dickens]<l3>La Fédération Galactique essaie\nd'éradiquer les Realians avec\nleur <kopération d'invasion>.<w45>
+3160:119,"extalk.KeyWait, keyword of a <k...> tag",descent operation,opération d'invasion
+3160:120,Dickens,[Dickens]<l3>They seriously believe that every\nsingle Realian is in danger of going\nout of control.<w45>,[Dickens]<l3>Ils croient sérieusement que\nchaque Realian risque de devenir\nincontrôlable.<w45>
+3160:121,Dickens,[Dickens]<l3>Information about the <ktest subject>\nfrom the Dabrye Mine?<w15> Sorry I\ndon't know.<w45>,"[Dickens]<l3>Des informations sur le <ksujet test>\nqui vient de la Mine Dabrye ?<w15>\nDésolé, je ne sais rien.<w45>"
+3160:122,"extalk.KeyWait, keyword of a <k...> tag",test subject,sujet test
+3160:123,Dickens,[Dickens]<l2>We send that sort of data to\nLabyrinthos after it's been collected.<w45>,[Dickens]<l3>Nous envoyons ce genre de données\nà Labyrinthos après qu'elles aient\nété collectées.<w45>

@@ -1,0 +1,4 @@
+id,context,original,text
+7475:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+7475:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+7475:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>

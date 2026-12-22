@@ -1,0 +1,27 @@
+id,context,original,text
+ST2090:111,ST2090.<init>,"You know, I'm just a part-timer here, so I don't know the details. But this family sure seems to love arguing.","Vous savez, je suis employée à mi-temps ici, alors je ne connais pas tous les détails. Mais cette famille a l'air d'aimer se disputer."
+ST2090:91,ST2090.<init>,"Inherit the shop, not inherit the shop. Then it's ""I'm leaving,"" ""No, I'm throwing you out."" I really don't know how they never get tired of it.","Hériter du magasin, ne pas hériter du magasin. Alors ça donne ""Je m'en vais"", ""Non, c'est moi qui te met dehors"". Je me demande comment ils font pour ne pas en avoir marre."
+ST2090:96,ST2090.<init>,"Oh, I'm just a part-timer here, so please don't tell people what I just said.","Oh, je ne suis qu'employée à mi-temps ici, alors, s'il te plaît, ne le répète à personne."
+ST2090:97,ST2090.<init>,"Oh, that prodigal son? He's a headache. He makes such a racket saying he'll run away from home and never come back whenever his mother scolds him.","Oh, ce fils prodigue ? Il me donne des mots de tête. Il se permet de faire du raquette en disant qu'il partira de la maison et qu'il ne reviendra jamais à chaque fois que sa mère le gronde."
+ST2090:87,ST2090.<init>,"And then, the very next day, he's right back home. He's such a troublemaker.","Et le jour suivant, il revient à la maison. C'est vraiment un voyou."
+ST2090:108,ST2090.<init>,"When he runs away from home, he always leaves using that ladder. He's probably got a good hiding place somewhere.","Quand il s'enfuit de la maison, il oublie toujours de remettre l'échelle en place. Il doit avoir une bonne cachette quelque part."
+ST2090:107,ST2090.<init>,"Um, you're in my way and I can't work. Would you mind moving?","Hum, vous êtes dans le passage et je suis en plein boulot. Voulez-vous bien vous écartez ?"
+ST2090:98,ST2090.<init>,"Really, that little troublemaker of mine...he never helps with work and just wanders off.","Vraiment, mon petit garnement... Il n'aide jamais et ne fait que s'échapper."
+ST2090:89,ST2090.<init>,"I wish he'd be a good son and take over the cleaners, but then he started talking about becoming a soldier. That boy's got no respect!","J'aurais souhaité qu'il soit un bon fils pour qu'il reprenne le pressing, mais il parlait de devenir soldat. Ce garçon n'a aucun respect !"
+ST2090:86,ST2090.<init>,All soldiers die horrible deaths! I'll never let him become one! It's out of the question! I'm going to make him take over this shop!,Tous les soldats meurent horriblement ! Je ne le laisserai jamais devenir soldat ! C'est hors de question ! Il reprendra ce magasin !
+ST2090:93,ST2090.<init>,Leave me alone!,Laissez-moi tranquille !
+ST2090:90,ST2090.<init>,"I'm going to become a soldier, no matter what it takes! Why are we running a cleaners in this day and age anyway?","Je deviendrai un soldat, quoi qu'il en coûte ! Pourquoi continuer à faire tourner un pressing de nos jours de toute façon ?"
+ST2090:110,ST2090.<init>,You can just leave that job to a laundry machine.,Alors que le boulot peut-être fait avec un lave-linge.
+ST2090:85,ST2090.<init>,A cleaners is so not cool!,"Les pressings, c'est ringard !"
+ST2090:95,ST2090.<init>,Mom doesn't understand how a man feels! I don't care about that stubborn fool! I'm leaving this house!,Maman ne comprend pas ce qu'un homme peut ressentir ! Je me fiche de cette entêtée ! Je quitte cette maison !
+ST2090:105,ST2090.<init>,There's something in the dryer.,Quelque chose se trouve dans le sèche-linge.
+ST2090:106,ST2090.<init>,There's something inside the pocket.,Il y a quelque chose dans la poche de ce smoking.
+ST2090:88,ST2090.<init>,Discovered Segment Address No. 3.,Vous avez découvert l'Adresse Fragmentaire No. 3.
+ST2090:92,ST2090.<init>,It is marked as Segment Address No. 3.,Il est inscrit Adresse Fragmentaire No. 3.
+ST2090:99,ST2090.<init>,"Segment Address No. 3, decoding complete.","Adresse Fragmentaire No. 3, décodage effectué."
+ST2090:100,ST2090.KickEvent,"Take it
+Don't take it","Le prendre
+Ne pas le prendre"
+ST2090:109,ST2090.yesno,"Yes
+No","Oui
+Non"

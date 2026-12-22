@@ -1,0 +1,48 @@
+id,context,original,text
+2950:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2950:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2950:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2950:114,Colin,"[Colin]<l4>You're the ones who got my balloon back,\naren't you?<w15> Thank you.<w15> I'm\n<kgoing back>...<w15>to the sky...<w15> just like...\n<w15>my balloon...<w45>","[Colin]<l4>C'est bien vous qui m'avez rapporté\nmon ballon, n'est-ce pas ?<w15> Merci.<w15>\n<kJe vais aller>...<w15> au ciel...<w15>\ncomme...<w15> mon ballon...<w45>"
+2950:115,"extalk.KeyWait, keyword of a <k...> tag",going back,Je vais aller
+2950:116,Colin,"[Colin]<l3>Thank you so much for that time...<w15>\nThis is...<w15>really...<w15>good-bye, isn't it...<w15>\n...Aaaugh!<w45>","[Colin]<l3>Merci infiniment...<w15>\nCette fois...<w15>c'est la...<w15>fin, non ?<w15>\n...Aaaugh!<w45>"
+2950:117,Colin,"[Colin]<l2>Oh, if only I had my <kballoon>, I could\nhave floated into the sky...<w45>","[Colin]<l2>Oh, si seulement j'avais mon <kballon>,\nj'aurais pu flotter dans le ciel...<w45>"
+2950:118,"extalk.KeyWait, keyword of a <k...> tag",balloon,ballon
+2950:119,Colin,[Colin]<l3>A kitten<w15> took my<w15> balloon...<w15> I<w15> wonder if...<w15>\nthe kitten...<w15> can...<w15>go to...<w15>\nheaven...<w45>,[Colin]<l3>Un chaton a pris<w15> mon ballon...<w15> Je<w15> me demande si...<w15>\n le chaton...<w15> peut...<w15> aller au...<w15>\nparadis...<w45>
+2950:120,McDowell,[McDowell]<l2>To think I'd lose my favorite spot\nlike this.<w15>What a <kwaste>...<w45>,[McDowell]<l3>Dire que je vais perdre mon lieu\nfavori de cette façon.<w15> Quel\n<kgâchis>...<w45>
+2950:121,"extalk.KeyWait, keyword of a <k...> tag",waste,gâchis
+2950:122,McDowell,"[McDowell]<l4>Now that I think about it,\nI don't need this file I\nreceived here anymore.<w15>\nI'll give it to you.<w45>","[McDowell]<l3>Maintenant que j'y pense, je n'ai\nplus besoin de ce dossier.<w15> Je vous\nle donne.<w45>"
+2950:123,Haramiya,"[Haramiya]<l4>Before this happened,\nI was seriously angry at\nyou for messing with\nmy store's <kshutter>!<w45>","[Haramiya]<l4>Avant que tout ça n'arrive,\nj'étais très en colère contre\nvous pour avoir joué avec\nle <kvolet>de mon magasin !<w45>"
+2950:124,"extalk.KeyWait, keyword of a <k...> tag",shutter,volet
+2950:125,Haramiya,"[Haramiya]<l4>But, now that I think about it,\nthanks to you, I was saved!<w15>\nHere, have this DX Ice Cream\nas thanks!<w45>","[Haramiya]<l4>Mais maintenant que j'y pense,\nc'est grâce à vous si je suis\nen vie !<w15> Tenez, prenez cette\nGlace DX en remerciement !<w45>"
+2950:126,Haramiya,[Haramiya]<l3>I lost my bet on life. I <kbet>\neverything on my ice cream...<w15>\nI'll come back!<w45>,[Haramiya]<l3>J'ai perdu mon pari sur la vie.\nJ'avais tout <kparié>sur mes glaces...<w15>\nJe reviendrai !<w45>
+2950:127,"extalk.KeyWait, keyword of a <k...> tag",bet,parié
+2950:128,Haramiya,[Haramiya]<l1>I've got my assistant Nena!<w45>,[Haramiya]<l1>Et j'ai Nena pour m'aider !<w45>
+2950:129,Nena,"[Nena]<l3>Yeah! I'm gonna help, so\nyou'll make great ice\ncream in no time!<w45>",[Nena]<l3>Ouais ! Je vais t'aider à\nréaliser une super glace\nen un rien de temps !<w45>
+2950:130,Haramiya,[Haramiya]<l3>...I lost my <kbet> on life. I bet\neverything on this business...\nHaramiya Ice Cream is finished.<w45>,[Haramiya]<l3>... J'ai perdu mon pari sur la vie.\nJ'avais tout <kparié>sur cette affaire...\nHaramiya Ice Cream est fini.<w45>
+2950:131,Haramiya,[Haramiya]<l2>Damn! I'll never see kids\nsmile again.,[Haramiya]<l2>Zut ! Je ne verrai plus jamais\nles enfants sourire...
+2950:132,Haramiya,[Haramiya]<l3>Thanks Nena for...<w15>\nhelping me...<w15>I guess...<w15>\nthis is it...<w45>,[Haramiya]<l3>Merci Nena de...<w15>\nm'avoir aidé...<w15> Je crois...<w15>\nque ça y est...<w45>
+2950:133,Nena,[Nena]<l2>Mr. Haramiya was saved because\nhe was a <kcoward>.<w45>,[Nena]<l2>M. Haramiya fut sauvé\npar sa <klâcheté>.<w45>
+2950:134,"extalk.KeyWait, keyword of a <k...> tag",coward,lâcheté
+2950:135,Nena,"[Nena]<l3>He's sad that he's store's gone, but\nonce he opens again, I'm gonna\nhelp him!<w45>","[Nena]<l3>Il est triste de ne plus avoir de\nmagasin, mais lorsqu'il réouvrira,\nje l'aiderai !<w45>"
+2950:136,Hartman,[Hartman]<l1>The <kexit> this way is closed.,[Hartman]<l1>Cette <kissue>est impraticable.
+2950:137,"extalk.KeyWait, keyword of a <k...> tag",exit,issue
+2950:138,Hartman,"[Hartman]<l4>Once you get out of here from\nthe other exit, don't come back\nhere!<w15> Oh, you should check out\nthe store before you go out!<w45>","[Hartman]<l4>Une fois que vous aurez emprunté\nl'autre accès, ne revenez pas !<w15>\nOh, vous devriez jeter un œil au\nmagasin avant de partir !<w45>"
+2950:139,Hartman,"[Hartman]Hey, you guys!<w45>","[Hartman]Hé, les gars !<w45>"
+2950:140,Hartman,[Hartman]The online shop got new items in stock.<w15>\nI suggest you check it out if you're gonna\ngo out of the city.,[Hartman]Le magasin a de nouveaux objets en stock.<w15>\nVous feriez bien d'y jeter un coup d'œil\navant de quitter la ville.
+2950:141,"extalk.Msg, balloon",Press <○>!<f>,Appuyez sur <○> !<f>
+2950:155,"talk.Msg, talk window",100G is needed to operate the binoculars.,Il faut payer 100G pour utiliser les jumelles.
+2950:156,"talk.Msg, talk window",Look through the binoculars?\nLeft analog stick: adjusts direction\nRight analog stick: adjusts zoom\n<×> button: cancel <f>,Utiliser les jumelles ?\nAnalogique gauche : direction\nAnalogique droite : zoom\ntouche <×> : annuler <f>
+2950:158,"talk.Msg, talk window",Press the switch?<f>,Appuyer sur le bouton ?<f>
+2950:159,Quincy's Select Shop,[Quincy's Select Shop]Thank you for visiting. Would you\nlike to make a purchase today?<f>,[Magasin de Quincy]Merci de nous rendre visite. Voulez-vous\nacheter quelque chose aujourd'hui ?<f>
+2950:160,Quincy's Select Shop,[Quincy's Select Shop]Logging in to the shop...,[Magasin de Quincy]Connexion au magasin...
+2950:161,Quincy's Select Shop,[Quincy's Select Shop]Please come again.,[Magasin de Quincy]A bientôt.
+2950:162,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]Welcome to the Challenge Coupon\nAssociation official shop!,[Distributeur Officiel de Tickets de Loterie]Bienvenue au magasin officiel\nde Tickets de Loterie !
+2950:163,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]The winning numbers for the 777th Challenge\nCoupon drawing have been announced!,[Distributeur Officiel de Tickets de Loterie]Les numéros gagnants du 777e tirage\nde Loterie ont été annoncés !
+2950:164,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]The timing of the next drawing has\nnot been decided yet.,[Distributeur Officiel de Tickets de Loterie]La date du prochain tirage n'a\npas encore été fixée.
+2950:165,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]The winning numbers are:\n1st Prize: 68\n2nd Prize: 37\n3rd Prize: 12,[Distributeur Officiel de Tickets de Loterie]Les numéros gagnants sont :\n1er Prix : 68\n2ème Prix : 37\n3ème Prix : 12
+2950:166,Challenge Coupon Association Official Shop,"[Challenge Coupon Association Official Shop]Congratulations. You've won first prize.\nYour prize is 50,000G.","[Distributeur Officiel de Tickets de Loterie]Félicitations. Vous avez gagné le 1er prix.\nVous avez gagné 50,000G."
+2950:167,Challenge Coupon Association Official Shop,"[Challenge Coupon Association Official Shop]Congratulations. You've won second prize.\nYour prize is 20,000G.","[Distributeur Officiel de Tickets de Loterie]Félicitations. Vous avez gagné le 2ème prix.\nVous avez gagné 20,000G."
+2950:168,Challenge Coupon Association Official Shop,"[Challenge Coupon Association Official Shop]Congratulations. You've won third prize.\nYour prize is 10,000G.","[Distributeur Officiel de Tickets de Loterie]Félicitations. Vous avez gagné le 3ème prix.\nVous avez gagné 10,000G."
+2950:169,Challenge Coupon Association Official Shop,"[Challenge Coupon Association Official Shop]Unfortunately, you do not have\nthe winning numbers.","[Distributeur Officiel de Tickets de Loterie]Malheureusement, vous n'avez\naucun numéro gagnant."
+2950:170,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]Thank you for playing. The timing of the\nnext drawing has not been decided yet.,[Distributeur Officiel de Tickets de Loterie]Merci d'avoir joué.\nLa date du prochain tirage n'a\npas encore été fixée.
+2950:171,Challenge Coupon Association Official Shop,[Challenge Coupon Association Official Shop]You've already turned in your tickets.\nThe timing of the next drawing has\nnot been decided yet.,[Distributeur Officiel de Tickets de Loterie]Vous avez déjà rendu vos tickets.\nLa date du prochain tirage n'a\npas encore été fixée.

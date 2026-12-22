@@ -1,0 +1,13 @@
+id,context,original,text
+8930:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8930:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8930:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8930:114,Jr.,[Jr.]What is this?<f>,[Jr.]Qu'est-ce que c'est ?<f>
+8930:116,MOMO,[MOMO]I feel an incredible amount of\nenergy.<f>,[MOMO]Je sens une incroyable quantité\nd'énergie.<f>
+8930:118,MOMO,[MOMO]The entire room is resonating\nwith the emulators.<f>,[MOMO]Cet endroit entier résonne avec\nles émulateurs.<f>
+8930:120,Ziggy,"[Ziggy]How does it look, Jr.? Is there a way\nto shut them down?<f>","[Ziggy]Comment ça se présente, Jr. ?\nY a-t-il un moyen de les arrêter ?<f>"
+8930:122,Jr.,"[Jr.]Hang on, I'll check it out.<f>","[Jr.]Attends, je vais jeter un œil.<f>"
+8930:125,MOMO,"[MOMO]Jr., look out!<f>","[MOMO]Jr., attention !<f>"
+8930:127,Jr.,[Jr.]What the hell is that?!<f>,[Jr.]C'est quoi ça ?<f>
+8930:129,MOMO,[MOMO]It appears to be an aggregation\nof Gnosis attached to the\nemulators.<f>,[MOMO]Ca a l'air d'être une\nagglutination de Gnosis\nsur les émulateurs.<f>
+8930:131,Ziggy,"[Ziggy]Jr., get back. You can't take it alone!<f>","[Ziggy]Jr., recule. Tu ne pourras pas\nt'en charger tout seul !<f>"

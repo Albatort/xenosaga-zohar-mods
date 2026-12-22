@@ -1,0 +1,57 @@
+id,context,original,text
+ST2170:207,ST2170.<init>,"Turn the crank?
+","Tourner la manivelle ?
+"
+ST2170:162,speaker's name,/[label(Mayor)],/[label(Maire)]
+ST2170:192,Mayor,"There are many people in the city that haven't been able to escape yet. Please, help them!!","Il y a plusieurs personnes dans la ville qui n'ont pas encore pu s'échapper. S'il vous plaît, aidez-les !!"
+ST2170:183,Mayor,"If there's anything you need, I'll sell it to you.","Si vous avez besoin de quoi que ce soit, je vous le vendrai."
+ST2170:181,Mayor,"Hey, now, there are still people in the city who haven't escaped. Please make sure to help them!","Hé, il y a encore des gens dans cette ville qui ne se sont pas échappés. Allez les aider !"
+ST2170:210,ST2170.<init>,You saved me! The monsters attacked so suddenly. All I could do was hide in here.,Vous m'avez sauvé ! Les monstres ont attaqué si brusquement. Je n'ai eu le temps que de me cacher ici.
+ST2170:182,ST2170.<init>,I thought I was going to die here in the trash. Thanks!,Je pensais que j'allais mourir dans les ordures. Merci !
+ST2170:185,ST2170.<init>,It's locked from the inside.,C'est fermé de l'intérieur.
+ST2170:196,Mayor,There are still 13 people who need to be rescued! I'm counting on you!,Il y a encore 13 personnes qui doivent être sauvés ! Je compte sur vous !
+ST2170:195,Mayor,There are still 12 people who need to be rescued! I'm counting on you!,Il y a encore 12 personnes qui doivent être sauvés ! Je compte sur vous !
+ST2170:194,Mayor,There are still 11 people who need to be rescued! I'm counting on you!,Il y a encore 11 personnes qui doivent être sauvés ! Je compte sur vous !
+ST2170:193,Mayor,There are still 10 people who need to be rescued! I'm counting on you!,Il y a encore 10 personnes qui doivent être sauvés ! Je compte sur vous !
+ST2170:204,Mayor,There are still 9 people who need to be rescued! I'm counting on you!,Il y a encore 9 personnes qui doivent être sauvés ! Je compte sur vous !
+ST2170:203,Mayor,There are still 8 people who need to be rescued! I'm counting on you!,Il y a encore 8 personnes qui doivent être sauvés ! Je compte sur vous !
+ST2170:202,Mayor,There are still 7 people who need to be rescued! I'm counting on you!,Il y a encore 7 personnes qui doivent être sauvés ! Je compte sur vous !
+ST2170:201,Mayor,There are still 6 people who need to be rescued! I'm counting on you!,Il y a encore 6 personnes qui doivent être sauvés ! Je compte sur vous !
+ST2170:200,Mayor,There are still 5 people who need to be rescued! I'm counting on you!,Il y a encore 5 personnes qui doivent être sauvés ! Je compte sur vous !
+ST2170:199,Mayor,There are still 4 people who need to be rescued! I'm counting on you!,Il y a encore 4 personnes qui doivent être sauvés ! Je compte sur vous !
+ST2170:198,Mayor,There are still 3 people who need to be rescued! I'm counting on you!,Il y a encore 3 personnes qui doivent être sauvés ! Je compte sur vous !
+ST2170:197,Mayor,There are still 2 people who need to be rescued! I'm counting on you!,Il y a encore 2 personnes qui doivent être sauvés ! Je compte sur vous !
+ST2170:205,Mayor,There is still 1 person who needs to be rescued! I'm counting on you!,Il y a encore 1 personne qui doivent être sauvés ! Je compte sur vous !
+ST2170:211,Mayor,"You were a great help. Thanks to you, everyone has managed to escape.","Vous avez été d'une grande aide. Merci, tout le monde a pu s'échapper."
+ST2170:178,Mayor,"Are you short on anything? If there's anything you need, I'll sell it to you.","Vous manque-t-il quelque chose ? Si vous avez besoin de quoi que ce soit, je vous le vendrai."
+ST2170:191,Mayor,"Thank you. I better get going soon myself.
+","Merci. Je ferais mieux de partir tout de suite.
+"
+ST2170:180,ST2170.<init>,Discovered Segment Address No. 1.,Vous avez découvert l'Adresse Fragmentaire No. 1.
+ST2170:184,ST2170.<init>,It is marked as Segment Address No.1.,Il est inscrit Adresse Fragmentaire No. 1.
+ST2170:188,ST2170.<init>,"Segment Address No. 1, decoding complete.","Adresse Fragmentaire No. 1, décodage effectué."
+ST2170:169,ST2170.<init>,13 more people left to go!,Encore 13 personnes à sauver !
+ST2170:168,ST2170.<init>,12 more people left to go!,Encore 12 personnes à sauver !
+ST2170:167,ST2170.<init>,11 more people left to go!,Encore 11 personnes à sauver !
+ST2170:166,ST2170.<init>,10 more people left to go!,Encore 10 personnes à sauver !
+ST2170:177,ST2170.<init>,9 more people left to go!,Encore 9 personnes à sauver !
+ST2170:176,ST2170.<init>,8 more people left to go!,Encore 8 personnes à sauver !
+ST2170:175,ST2170.<init>,7 more people left to go!,Encore 7 personnes à sauver !
+ST2170:174,ST2170.<init>,6 more people left to go!,Encore 6 personnes à sauver !
+ST2170:173,ST2170.<init>,5 more people left to go!,Encore 5 personnes à sauver !
+ST2170:172,ST2170.<init>,4 more people left to go!,Encore 4 personnes à sauver !
+ST2170:171,ST2170.<init>,3 more people left to go!,Encore 3 personnes à sauver !
+ST2170:170,ST2170.<init>,2 more people left to go!,Encore 2 personnes à sauver !
+ST2170:165,ST2170.<init>,1 more person left to go!,Encore 1 personne à sauver !
+ST2170:187,ST2170.<init>,Rescued everyone!,Sauvez tout le monde !
+ST2170:206,ST2170.KickEvent,"Turn
+Don't turn
+","Tourner
+Ne pas tourner
+"
+ST2170:179,ST2170.Talk_npc2,"Can I see it?
+No, I'm not really interested","Puis-je voir ce qu'il y a à vendre ?
+Non, je ne suis pas intéressé"
+ST2170:209,ST2170.yesno,"Yes
+No","Oui
+Non"

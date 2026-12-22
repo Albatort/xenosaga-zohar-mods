@@ -1,0 +1,69 @@
+id,context,original,text
+SCE01031:487,SCE01031.play,What's the status?,Qu'est-ce que ça donne ?
+SCE01031:486,SCE01031.play,"We've connected the main field
+generator and this block's sub-reactor.","Nous avons connecté le générateur
+du champ principal et le sous réacteur
+de ce bloc."
+SCE01031:431,SCE01031.play,"It'll only hold for three minutes, but
+we can move this ship under power.","Ca ne tiendra pas plus de trois minutes,
+mais ça nous permettra de déplacer
+le vaisseau."
+SCE01031:383,SCE01031.play,"Bypass connection to the
+Logic Drive secured.","Connexion dérivée au disque logique,
+sécurisée."
+SCE01031:492,SCE01031.play,"You can take control from
+this terminal.","Vous pouvez prendre le contrôle
+depuis ce terminal."
+SCE01031:474,SCE01031.play,"That's fine.
+Good work.","Parfait.
+Excellent travail."
+SCE01031:410,SCE01031.play,"Commander, I object.","Commandant, je ne suis pas d'accord."
+SCE01031:461,SCE01031.play,"Purging this entire block
+and executing a gate jump is suicide!","Purger l'intégralité du bloc et faire
+un saut de porte, c'est du suicide !"
+SCE01031:493,SCE01031.play,You know as well as I do what happens,"Vous savez aussi bien que moi
+ce qui se passe"
+SCE01031:584,SCE01031.play,"when a human body enters hyperspace
+unprotected.","lorsqu'un corps pénètre dans
+l'hyperespace sans protection !"
+SCE01031:373,SCE01031.play,"All that matters is that we get this
+to the Commander.","Tout ce qui compte, c'est qu'on apporte
+ceci au Commandant."
+SCE01031:485,SCE01031.play,"We'll be at the next column area
+in a matter of minutes.","Nous serons à la prochaine zone
+de colonne dans quelques minutes."
+SCE01031:476,SCE01031.play,There's no time.,On n'a pas le temps.
+SCE01031:419,SCE01031.play,"Get in the pod and evacuate
+with the others.","Montez dans la navette et
+évacuez avec les autres."
+SCE01031:382,SCE01031.play,"But Commander, the Gnosis are
+swarming all over the place!","Mais Commandant,
+il y a des Gnosis partout !"
+SCE01031:484,SCE01031.play,"We won't stand a chance
+even if we do evacuate!","Même si on évacue,
+on n'a aucune chance !"
+SCE01031:483,SCE01031.play,We should accompany you...,On devrait vous accompagner...
+SCE01031:438,SCE01031.play,Listen!,Ecoute-moi bien !
+SCE01031:475,SCE01031.play,The Gnosis are insignificant!/[wait(80)],Les Gnosis n'ont aucune importance !/[wait(80)]
+SCE01031:477,SCE01031.play,"They are nothing compared to
+what'll happen if IT awakes!","Ils ne sont rien par rapport à ce qui
+se produirait si ELLE se réveillait !"
+SCE01031:376,SCE01031.play,"As soon as you launch the escape pod,
+inject yourself with 8 mg of DIG-{#91}./[wait(120)]","Dès que tu auras lancé la navette de
+secours, injecte-toi 8 mg de DIG-{#91}./[wait(120)]"
+SCE01031:495,SCE01031.play,"You'll fall into a temporary
+near-death state, but that'll keep
+them from noticing you.","Tu entreras temporairement dans un état
+proche de la mort, et ils ne pourront
+pas te remarquer."
+SCE01031:465,SCE01031.play,"Reinforcements from
+central command will arrive
+in a few hours.","Les renforts du poste de
+commandement central seront là
+dans quelques heures."
+SCE01031:494,SCE01031.play,"You must survive
+until then!","Il faut que tu survives
+jusque là !"
+SCE01031:456,SCE01031.play,Or my death will be for nothing.,Sinon ma mort ne servira à rien.
+SCE01031:409,SCE01031.play,Commander!/[wait(28)],Commandant !/[wait(28)]
+SCE01031:421,SCE01031.play,Go now!,Partez !

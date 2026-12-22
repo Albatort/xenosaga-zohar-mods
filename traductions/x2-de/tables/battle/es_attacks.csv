@@ -1,0 +1,22 @@
+id,name,description
+1,Spiralfaust,Einzelgegner/Lang/P/Schlag\nEinarmiger Raketenschlag.
+2,Tornadofaust,Einzelgegner/Lang/P/Donner/Schlag\nZweiarmiger Raketenschlag.
+3,Doppeldrachen,Einzelgegner/Kurz/P/Hieb\nSchlitzt den Gegner wie ein aufsteigender Drache auf.
+4,Kettendetonation,Einzelgegner/Kurz/P/Aura/Schlag\nTrifft den Gegner mit Auraenergie.
+5,Meteorsturm,Einzelgegner/Lang/E/Feuer\nKonzentrierter Feuerballangriff.
+6,X-ZERSTÖRER,Ale Gegner/Lang/E/Strahl\nSpreizstrahlangriff.
+7,Eisenklinge,Einzelgegner/Lang/P/Aura/Hieb\nSchneidet Metall ohne es zu berühren.
+8,Regenpfeil,Alle Gegner/Lang/E/Schuss\nLichtpfeile fallen vom Himmel.
+9,Sternenpfeil,Einzelgegner/Lang/E/Schuss\nSternschnuppenartiger Lichtangriff.
+10,Goldener Bogen,"Einzelgegner/Lang/E/Aura/Schuss\nGöttlicher Bogenangriff, der auch Statuseffekte neutralisiert."
+11,Eisrondo,Einzelgegner/Kurz/P/Eis/Hieb\nDrehtritt mit Beinklingen
+12,Energietritt,Einzelgegner/Kurz/P/Feuer/Schlag\nZorniger Schnellfeuerangriff.
+13,Aird,Alle Gegner/Lang/E/Strahl\nStreustrahlangriff.
+14,Meteordetonation,Einzelgegner/Lang/E/Feuer\nGigantischer Meteorangriff.
+15,Schusszerstörer,Einzelgegner/Lang/E/Strahl\nFeuert einen speerartigen Strahl ab.
+16,Schnellfeuerdetonation,Einzelgegner/Lang/P/Schuss\nSchnellfeuervernichtung.
+17,Lichtflügel,Einzelgegner/Kurz/P/Aura/Hieb\nZwei Lichtstrahlen schlitzen den Gegner auf.
+18,Eissturm,Einzelgegner/Lang/E/Eis\nEine Detonation aus Eis und Wind
+19,Koronazerstörer,Einzelgegner/Lang/E/Feuer\nEine glühend heißer Kanonenschuss von oben.
+20,Odinzerstörer,Einzelgegner/Lang/E/Strahl\nSchießt gleichzeitig auf den Verstand des Angreifers
+21,Mondklinge,"Alle Gegner/Lang/E/Aura\nEin Schlag wie Mondlicht, reflektiert von einem Schwert."

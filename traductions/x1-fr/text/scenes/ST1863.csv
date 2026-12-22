@@ -1,0 +1,27 @@
+id,context,original,text
+ST1863$Mapunits:12,ST1863$Mapunits.Evt,Hangar,Hangar
+ST1863:91,ST1863.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1863:76,ST1863.<init>,Cancelled destination input.,Annulation de la destination.
+ST1863:85,ST1863.<init>,"Hello, Sir! No one has entered the armory under my watch!","Salut, Chef ! Personne n'est entré dans l'armurie pendant mon tour de garde !"
+ST1863:100,ST1863.<init>,"What is it?
+","Que voulez-vous ?
+"
+ST1863:97,ST1863.<init>,This is the armory. This place does not concern guests like you.,C'est l'armurerie. Cet endroit ne regarde pas les invités.
+ST1863:78,ST1863.<init>,"Damn, they go out the minute they come back. At this rate, we'll never be able to fix them.","Merde, à peine rentrés qu'ils sont déjà repartis. A ce rythme, nous ne pourrons jamais les réparer."
+ST1863:87,ST1863.<init>,Little Master! We finally got your A.G.W.S. repaired!,Petit Maître ! Nous avons enfin fini de réparer votre A.G.W.S. !
+ST1863:98,ST1863.<init>,"Try not to wreck it again so quickly, okay?","Essayez de ne pas l'abimer aussi rapidement la prochaine fois, ok ?"
+ST1863:96,ST1863.<init>,The battle outside is growing fiercer. Please be very careful.,La bataille devient de plus en plus féroce là dehors. Faites bien attention à vous.
+ST1863:86,ST1863.<init>,It's locked.,C'est fermé.
+ST1863:99,ST1863.<init>,Used /[color(0x329bbe)]Armory Key/[color(0x808080)].,Vous avez utilisé la /[color(0x329bbe)]Clé de l'Arsenal/[color(0x808080)].
+ST1863:72,ST1863.<init>,'Hangar Station','Station du Hangar'
+ST1863:90,ST1863.KickEvent,"Park
+Isolation Area
+Dock
+Residential Area
+Bridge
+Cancel","Parc
+Zone de Confinement
+Quai
+Zone Résidentielle
+Pont
+Annuler"

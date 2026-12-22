@@ -1,0 +1,696 @@
+id,context,original,text
+item_prefix_text,"the main program, src/main/e_battle_win_open.c",Item: ,Objet : 
+money_text,"the main program, src/main/e_battle_win_open.c",{01}Money,{01}Argent
+menu_file_load_text,"the main program, src/main/e_battle_win_open.c",Load,Charger
+menu_file_save_text,"the main program, src/main/e_battle_win_open.c",Save,Sauver
+menu_file_cancel_text,"the main program, src/main/e_battle_win_open.c",Cancel.,Annuler
+menu_file_hard_disk_drive_text,"the main program, src/main/e_battle_win_open.c",Hard Disk Drive,Disque dur
+rare_item_prefix_text,"the main program, src/main/e_battle_win_open.c",Rare Item: ,Objet rare : 
+weakness_prefix_text,"the main program, src/main/e_battle_win_open.c",Weakness: ,Faiblesse : 
+analysis_tag_text,"the main program, src/main/e_battle_win_open.c",Analysis,Analyse
+menu_file_hard_disk_drive_path,"the main program, src/main/e_battle_win_open.c",/Hard Disk Drive,/Disque dur
+agl_text,"the main program, src/main/menu_agws_para_set.c",{01}AGL,{01}AGI
+wag_text,"the main program, src/main/menu_agws_para_set.c",{01}WAGL,{01}WAGI
+menu_agws_para_set_weight_text,"the main program, src/main/menu_agws_para_set.c",{01}Weight,{01}Poids
+pilot_list_title_text,"the main program, src/main/menu_agws_para_set.c",Menu         Party,Menu         Groupe
+seisan_clear_time_text,"the main program, src/main/menu_agws_para_set.c",{01}Clear Time,{01}Temps
+seisan_no_items_text,"the main program, src/main/menu_agws_para_set.c",No items.,Aucun objet.
+seisan_item_acquired_text,"the main program, src/main/menu_agws_para_set.c",Item acquired!,Objet obtenu !
+seisan_level_up_text,"the main program, src/main/menu_agws_para_set.c",Level up,Niveau +1
+seisan_new_ether_text,"the main program, src/main/menu_agws_para_set.c",New Ether!,Nouvel éther !
+seisan_new_attack_text,"the main program, src/main/menu_agws_para_set.c",New attack!,Nouvelle attaque !
+remove_verb_text,"the main program, src/main/menu_agws_para_set.c",Remove ,Retirer 
+assign_verb_text,"the main program, src/main/menu_agws_para_set.c",Assign ,Affecter 
+left_alt_text,"the main program, src/main/menu_agws_para_set.c","L. Alt
+","Alt. G
+"
+right_alt_text,"the main program, src/main/menu_agws_para_set.c","R. Alt
+","Alt. D
+"
+left_arm_text,"the main program, src/main/menu_agws_para_set.c","L. Arm
+","Bras G
+"
+right_arm_text,"the main program, src/main/menu_agws_para_set.c","R. Arm
+","Bras D
+"
+menu_agws_para_set_yes_no_text,"the main program, src/main/menu_agws_para_set.c","Yes
+No","Oui
+Non"
+okay_question_text,"the main program, src/main/menu_agws_para_set.c",Okay?,OK ?
+select_window_title_text,"the main program, src/main/menu_agws_para_set.c",Select,Choix
+seisan_money_text,"the main program, src/main/menu_agws_para_set.c",{01}Money,{01}Argent
+seisan_party_text,"the main program, src/main/menu_agws_para_set.c",Party,Groupe
+seisan_end_hint_text,"the main program, src/main/menu_agws_para_set.c", : End, : Fin
+seisan_next_hint_text,"the main program, src/main/menu_agws_para_set.c", : Next, : Suite
+list_num_text,"the main program, src/main/menu_item.c",List{03 8d}Num,Liste{03 8d}Nb
+list_num3_num_text,"the main program, src/main/menu_item.c",List{03 99}Num{03 99}{03}3Num,Liste{03 99}Nb{03 99}{03}3Nb
+menu_item_msg00_1_0036_d698,"the main program, src/main/menu_item.c",List{03 8d}Num,Liste{03 8d}Nb
+sort_mode_choices_text,"the main program, src/main/menu_item.c","Categorical
+Numerical
+Alphabetical
+Back","Catégorie
+Numéro
+Alphabet
+Retour"
+rare_item_tag_text,"the main program, src/main/menu_item.c",Rare item,Objet rare
+location_tag_text,"the main program, src/main/menu_item.c",Location,Lieu
+sort_text,"the main program, src/main/menu_item.c",Sort,Trier
+item_cannot_be_used_here_text,"the main program, src/main/menu_item.c",This item cannot be used here.,Impossible d'utiliser cet objet ici.
+item_save_point_only_text,"the main program, src/main/menu_item.c",This item can only be used at save points.,Utilisable uniquement à un point de sauvegarde.
+sort_header_text,"the main program, src/main/menu_item.c",{0c 80 80 80}{1e}{02 a1}{a7}Sort,{0c 80 80 80}{1e}{02 a1}{a7}Trier
+movie_seek_error_text,"the main program, src/main/game_movie.c","{0b}{0d 03}A seek error has occured.
+
+
+{0c 80 20 20}○{0c 80 80 80}Button: Replay
+
+{0c 20 80 20}△{0c 80 80 80}Button: Skip","{0b}{0d 03}Erreur de lecture.
+
+
+{0c 80 20 20}○{0c 80 80 80} : Relancer
+
+{0c 20 80 20}△{0c 80 80 80} : Passer"
+game_pause_disp_msg1_1,"the main program, src/main/game_pause_disp.c",{0b}{0d 03}{0c 20 80 20}△{0c 80 80 80}{19 03} Button : Skip and proceed{19 02},{0b}{0d 03}{19 03}Touche {0c 20 80 20}△{0c 80 80 80} : Passer{19 02}
+game_pause_disp_msg2_2,"the main program, src/main/game_pause_disp.c",{0b}{0d 03}{19 03}START Button : Cancel PAUSE{19 02},{0b}{0d 03}{19 03}Touche START : Reprendre{19 02}
+game_end_save_question,"the main program, src/main/game_over.c","{0b}{19 03}{0d 00}Save clear data?
+
+{0c 80 20 20}○{0b}{19 03}{0d 00} Button: Yes
+
+{0c 20 20 80}×{0b}{19 03}{0d 00} Button: No{00}","{0b}{19 03}{0d 00}Sauver la partie ?
+
+{0c 80 20 20}○{0b}{19 03}{0d 00} : Oui
+
+{0c 20 20 80}×{0b}{19 03}{0d 00} : Non{00}"
+game_end_question,"the main program, src/main/game_over.c","{0b}{19 03}{0d 00}Are you sure you want to exit without saving?
+
+{0c 80 20 20}○{0b}{19 03}{0d 00} Button: Yes
+
+{0c 20 20 80}×{0b}{19 03}{0d 00} Button: No{00}{00}{00}{00}","{0b}{19 03}{0d 00}Quitter sans sauvegarder ?
+
+{0c 80 20 20}○{0b}{19 03}{0d 00} : Oui
+
+{0c 20 20 80}×{0b}{19 03}{0d 00} : Non{00}{00}{00}{00}"
+combatant_title_text,"the main program, src/main/seisan_count_init1.c",Combatant,Combattant
+menu_shop_cards_text,"the main program, src/main/seisan_count_init1.c",Cards,Cartes
+menu_shop_items_text,"the main program, src/main/seisan_count_init1.c",Items,Objets
+menu_shop_sell_text,"the main program, src/main/seisan_count_init1.c",Sell,Vendre
+menu_shop_buy_text,"the main program, src/main/seisan_count_init1.c",Buy,Acheter
+menu_shop_store_text,"the main program, src/main/seisan_count_init1.c",Shop,Boutique
+menu_shop_quit_text,"the main program, src/main/seisan_count_init1.c",Quit.,Quitter.
+menu_shop_select_text,"the main program, src/main/seisan_count_init1.c",Select ,Choisir 
+menu_shop_is_text,"the main program, src/main/seisan_count_init1.c", is , : 
+menu_shop_sold_text,"the main program, src/main/seisan_count_init1.c", sold.{1f},vendu(s).{1f}
+top_menu_command_list_text,"the main program, src/main/e_number_main.c","Items
+Ether
+Tech Attack
+Skills
+Characters
+A.G.W.S.
+Battle Formation
+U.M.N.
+Game Options","Objets
+Éther
+Techniques
+Compétences
+Personnages
+A.G.W.S.
+Formation
+U.M.N.
+Options"
+top_menu_save_load_description_text,"the main program, src/main/e_number_main.c",Save/Load data.,Sauver/Charger une partie.
+top_menu_game_options_description_text,"the main program, src/main/e_number_main.c",Set various game play options.,Régler les options du jeu.
+top_menu_umn_description_text,"the main program, src/main/e_number_main.c",Access the U.M.N. (Unus Mundus Network).,Accès à l'U.M.N. (Unus Mundus Network).
+top_menu_formation_description_text,"the main program, src/main/e_number_main.c",Select combatants and change battle formation.,Changer la formation de combat des personnages.
+top_menu_agws_description_text,"the main program, src/main/e_number_main.c",Equip A.G.W.S. weapons and accessories. Assign pilots.,Changer l'équipement des A.G.W.S. et leurs pilotes.
+top_menu_characters_description_text,"the main program, src/main/e_number_main.c",Equip character weapons and accessories. Change on-screen characters.,Équiper les personnages ou changer le leader du groupe.
+top_menu_skills_description_text,"the main program, src/main/e_number_main.c",Set skills and extract new skills from accessories.,Équiper des compétences ou les extraire des accessoires.
+top_menu_tech_description_text,"the main program, src/main/e_number_main.c",Set and improve Tech Attacks.,Équiper et améliorer les techniques.
+top_menu_ether_description_text,"the main program, src/main/e_number_main.c","Use, set, and evolve Ether. Transfer Ether to other characters.","Utiliser et faire évoluer l'éther, ou le transférer à un autre personnage."
+top_menu_items_description_text,"the main program, src/main/e_number_main.c","Use items. View your inventory of special items, weapons, and accessories.",Utiliser ou consulter les objets et l'équipement.
+top_menu_game_options_text,"the main program, src/main/e_number_main.c",Game Options,Options
+top_menu_battle_formation_text,"the main program, src/main/e_number_main.c",Battle Formation,Formation
+top_menu_characters_text,"the main program, src/main/e_number_main.c",Characters,Personnages
+top_menu_tech_attacks_text,"the main program, src/main/e_number_main.c",Tech Attacks,Techniques
+top_menu_reserve_text,"the main program, src/main/e_number_main.c",{01}Reserve,{01}Réserve
+menu_top_command_check_lv,"the main program, src/main/menu_top_command_check.c",{01}Lv,{01}Nv
+menu_top_command_check_nextlv,"the main program, src/main/menu_top_command_check.c",{01}Nextlv,{01}NvSuiv
+top_menu_skills_text,"the main program, src/main/menu_top_command_check.c",Skills,Compétences
+top_menu_ether_text,"the main program, src/main/menu_top_command_check.c",Ether,Éther
+top_menu_items_text,"the main program, src/main/menu_top_command_check.c",Items,Objets
+top_menu_money_text,"the main program, src/main/menu_top_command_check.c",{01}Money,{01}Argent
+top_menu_time_text,"the main program, src/main/menu_top_command_check.c",{01}Time,{01}Temps
+obtained_money_format,"the main program, src/main/create_evt_item_get_task.c",Obtained %d G.,%d G obtenus.
+evt_item_format_special,"the main program, src/main/create_evt_item_get_task.c",Obtained {0c 32 9b be}%s{0c 80 80 80}.,{0c 32 9b be}%s{0c 80 80 80} obtenu.
+evt_item_format_normal,"the main program, src/main/create_evt_item_get_task.c",Obtained %s.,%s obtenu.
+obtained_colored_item_format,"the main program, src/main/create_evt_item_get_task.c",Obtained %s {0c 32 9b be}%s{0c 80 80 80}.,%s {0c 32 9b be}%s{0c 80 80 80} obtenu.
+obtained_colored_count_item_format,"the main program, src/main/create_evt_item_get_task.c",Obtained %s%s {0c 32 9b be}%s{0c 80 80 80},%s%s {0c 32 9b be}%s{0c 80 80 80} obtenu
+obtained_count_item_format,"the main program, src/main/create_evt_item_get_task.c",Obtained %s%s %s,%s%s %s obtenus
+obtained_item_format,"the main program, src/main/create_evt_item_get_task.c",Obtained %s %s.,%s %s obtenu.
+elapsed_time_text,"the main program, src/main/init_drill.c",{0d 00}{19 03}Elapsed Time{15 02 04 01},{0d 00}{19 03}Temps écoulé{15 02 04 01}
+time_remaining_text,"the main program, src/main/init_drill.c",{0d 00}{19 03}Time Remaining{15 02 04 01},{0d 00}{19 03}Temps restant{15 02 04 01}
+yes_no_text,"the main program, src/main/file.c","Yes
+No","Oui
+Non"
+cancel_text,"the main program, src/main/file.c",Cancel,Annuler
+file_select_text,"the main program, src/main/file.c",Select,Choix
+file_money_text,"the main program, src/main/file.c",{01}Money,{01}Argent
+time_text,"the main program, src/main/file.c",{01}Time,{01}Temps
+slot_number_text,"the main program, src/main/file.c",No.,N°
+items_text,"the main program, src/main/file.c",Items,Objets
+menu_item_cancel_text,"the main program, src/main/file.c",Cancel.,Annuler
+card_remove_warning_text,"the main program, src/main/file.c",".
+Do not close the game.",".
+Ne fermez pas le jeu."
+power_off_warning_text,"the main program, src/main/file.c",".
+Do not close the game.",".
+Ne fermez pas le jeu."
+checking_card_text,"the main program, src/main/file.c",Checking save data,Vérification des sauvegardes
+select_slot_to_save_text,"the main program, src/main/file.c",Select where to save.,Choisir où sauvegarder.
+select_slot_to_load_text,"the main program, src/main/file.c",Select where to load from.,Choisir d'où charger.
+no_card_in_slot_text,"the main program, src/main/file.c",The save folder cannot be read,Le dossier de sauvegarde est illisible
+hdd_not_connected_text,"the main program, src/main/file.c",The save folder cannot be used.,Le dossier de sauvegarde est inutilisable.
+new_data_save_text,"the main program, src/main/file.c",New save data will be created,Créer une nouvelle sauvegarde
+overwrite_save_data_text,"the main program, src/main/file.c",Overwrite selected save data?,Écraser cette sauvegarde ?
+formatting_card_text,"the main program, src/main/file.c",Preparing the save folder,Préparation du dossier de sauvegarde
+save_complete_text,"the main program, src/main/file.c",Save complete! {1f},Sauvegarde terminée ! {1f}
+saving_to_card_text,"the main program, src/main/file.c",Saving,Sauvegarde en cours
+loading_from_card_text,"the main program, src/main/file.c",Loading,Chargement en cours
+saving_new_data_text,"the main program, src/main/file.c",Saving new game data.,Création de la sauvegarde.
+load_slot_prompt_text,"the main program, src/main/file.c",Load selected data,Charger cette sauvegarde
+load_complete_text,"the main program, src/main/file.c",Load complete! {1f},Chargement terminé ! {1f}
+load_slot_prompt_break_text,"the main program, src/main/file.c",Load selected data,Charger cette sauvegarde
+save_failed_text,"the main program, src/main/file.c",Save failed. {1f},Échec de la sauvegarde. {1f}
+save_data_corrupted_text,"the main program, src/main/file.c",Selected save data is corrupted and cannot be overwritten. {1f},Cette sauvegarde est corrompue et ne peut être écrasée. {1f}
+load_failed_text,"the main program, src/main/file.c",Load failed. {1f},Échec du chargement. {1f}
+load_failed_corrupted_text,"the main program, src/main/file.c",Load failed. Selected save data is corrupted. {1f},Échec du chargement. Sauvegarde corrompue. {1f}
+load_failed_not_found_text,"the main program, src/main/file.c",Load failed. Save data does not exist. {1f},Échec du chargement. Aucune sauvegarde. {1f}
+card_in_slot_text,"the main program, src/main/file.c",The save folder,Le dossier de sauvegarde
+format_card_text,"the main program, src/main/file.c",Prepare the save folder,Préparer le dossier de sauvegarde
+format_complete_text,"the main program, src/main/file.c",Formatting complete! {1f},Formatage terminé ! {1f}
+format_failed_text,"the main program, src/main/file.c",Formatting failed. {1f},Échec du formatage. {1f}
+unformatted_card_prefix_text,"the main program, src/main/file.c",The save folder,Le dossier de sauvegarde
+unformatted_suffix_text,"the main program, src/main/file.c", is not ready. {1f}, n'est pas prêt. {1f}
+cancel_save_text,"the main program, src/main/file.c",Cancel Save.,Annuler la sauvegarde.
+cancel_load_text,"the main program, src/main/file.c",Cancel load.,Annuler le chargement.
+cannot_be_accessed_text,"the main program, src/main/file.c","
+cannot be accessed. {1f}","
+est inaccessible. {1f}"
+insert_card_prompt_text,"the main program, src/main/file.c","The save folder cannot be used.
+Press {1e}{01} to continue. {1f}","Le dossier de sauvegarde est inutilisable.
+Appuyer sur {1e}{01} pour continuer. {1f}"
+insufficient_card_space_text,"the main program, src/main/file.c",Insufficient space in the save folder,Espace insuffisant dans le dossier de sauvegarde
+insufficient_free_space_text,"the main program, src/main/file.c","Insufficient free space to
+create save data. {1f}","Espace libre insuffisant pour
+créer une sauvegarde. {1f}"
+save_space_requirement_text,"the main program, src/main/file.c",". Xenosaga requires 165KB of free 
+space to save data. {1f}",". Xenosaga a besoin de 165 Ko libres
+pour sauvegarder. {1f}"
+max_save_files_exceeded_text,"the main program, src/main/file.c","Exceeds the maximum number of save files.
+Additional save files cannot be
+created. {1f}","Nombre maximal de sauvegardes atteint.
+Impossible d'en créer
+d'autres. {1f}"
+max_folders_exceeded_text,"the main program, src/main/file.c","Exceeds the maximum number of folders that
+may be created.
+Additional folders may not be created. {1f}","Nombre maximal de dossiers
+atteint.
+Impossible d'en créer d'autres. {1f}"
+not_enough_space_text,"the main program, src/main/file.c","Not enough free space exists to
+create save files. {1f}","Espace libre insuffisant pour
+créer une sauvegarde. {1f}"
+max_save_files_hdd_text,"the main program, src/main/file.c","Exceeds the maximum number of save
+files.","Nombre maximal de sauvegardes
+atteint."
+is_this_okay_text,"the main program, src/main/file.c",Is this okay?,Valider ?
+formatting_text,"the main program, src/main/file.c",Formatting...,Formatage...
+loading_text,"the main program, src/main/file.c",Loading...,Chargement...
+saving_text,"the main program, src/main/file.c",Saving...,Sauvegarde...
+shion_level_text,"the main program, src/main/file.c",Shion:Lv,Shion : Nv
+new_file_text,"the main program, src/main/file.c",New file,Nouveau fichier
+corrupt_data_text,"the main program, src/main/file.c",Corrupt data,Données corrompues
+cannot_save_text,"the main program, src/main/file.c",Cannot save,Sauvegarde impossible
+cannot_load_text,"the main program, src/main/file.c",Cannot load,Chargement impossible
+segment_file_text,"the main program, src/main/file.c",Segment File,Les Segments
+agws_ammo_text,"the main program, src/main/file.c",A.G.W.S. Ammo,A.G.W.S. Munitions
+agws_accessories_text,"the main program, src/main/file.c",A.G.W.S. Accessories,A.G.W.S. Accessoires
+agws_weapons_text,"the main program, src/main/file.c",A.G.W.S. Weapons,A.G.W.S. Armes
+character_ammo_text,"the main program, src/main/file.c",Character Ammo,Munitions
+character_accessories_text,"the main program, src/main/file.c",Character Accessories,Accessoires
+character_weapons_text,"the main program, src/main/file.c",Character Weapons,Armes
+menu_item_info_labels_text,"the main program, src/main/file.c",Special Items{00}{00}{00}Categorical Order{00}{00}{00}{00}{00}{00}{00}Numerical Order{00}Alphabetical Order{00}{00}{00}{00}{00}{00}Sort by ,Objets spéc.{00}{00}{00}Par catégorie{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}Par numéro{00}{00}{00}{00}{00}Par alphabet{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}Trier : 
+select_save_location_text,"the main program, src/main/file.c",Select location for save data.,Choisir l'emplacement de la sauvegarde.
+select_load_data_text,"the main program, src/main/file.c",Select the data you wish to load.,Choisir la sauvegarde à charger.
+save_data_not_exist_text,"the main program, src/main/file.c",Xenosaga save data does not exist. {1f},Aucune sauvegarde de Xenosaga. {1f}
+save_data_not_exist_card_text,"the main program, src/main/file.c",Xenosaga save data does not exist,Aucune sauvegarde de Xenosaga
+menu_shop_price_list_title_text,"the main program, src/main/menu_shop.c",List                   Price,Liste                  Prix
+menu_shop_bullet_title_text,"the main program, src/main/menu_shop.c",Bullet,Munitions
+menu_shop_buy_generator_text,"the main program, src/main/menu_shop.c",Buy Generator ,Acheter générateur 
+menu_shop_buy_frame_text,"the main program, src/main/menu_shop.c",Buy Frame,Acheter châssis
+menu_shop_fhp_restoration_text,"the main program, src/main/menu_shop.c",FHP Restoration,Réparation FHP
+menu_shop_agws_tuning_text,"the main program, src/main/menu_shop.c",A.G.W.S. Tuning,Réglage A.G.W.S.
+menu_shop_agws_ammo_text,"the main program, src/main/menu_shop.c",A.G.W.S. Ammo,A.G.W.S. Munitions
+menu_shop_agws_accessories_text,"the main program, src/main/menu_shop.c",A.G.W.S. Accessories,A.G.W.S. Accessoires
+menu_shop_agws_weapons_text,"the main program, src/main/menu_shop.c",A.G.W.S. Weapons,A.G.W.S. Armes
+menu_shop_character_ammo_text,"the main program, src/main/menu_shop.c",Character Ammo,Munitions
+menu_shop_character_accessories_text,"the main program, src/main/menu_shop.c",Character Accessories,Accessoires
+menu_shop_character_weapons_text,"the main program, src/main/menu_shop.c",Character Weapons,Armes
+menu_shop_buy_items_weapons_text,"the main program, src/main/menu_shop.c",Buy items and weapons.,Acheter des objets et des armes.
+menu_shop_sell_items_weapons_text,"the main program, src/main/menu_shop.c",Sell items and weapons.,Vendre des objets et des armes.
+menu_shop_tune_agws_text,"the main program, src/main/menu_shop.c",Tune A.G.W.S.,Régler les A.G.W.S.
+menu_shop_buy_items_text,"the main program, src/main/menu_shop.c",Buy items.,Acheter des objets.
+menu_shop_sell_items_text,"the main program, src/main/menu_shop.c",Sell items.,Vendre des objets.
+menu_shop_quantity_prompt_text,"the main program, src/main/menu_shop.c","quantity.
+Press {1e}{01} to accept.","la quantité.
+{1e}{01} pour valider."
+menu_shop_unit_of_text,"the main program, src/main/menu_shop.c", unit(s) of , x 
+menu_shop_buy_frame_description_text,"the main program, src/main/menu_shop.c",Buy an A.G.W.S. Frame.,Acheter un châssis d'A.G.W.S.
+menu_shop_buy_generator_description_text,"the main program, src/main/menu_shop.c",Buy an A.G.W.S. Generator.,Acheter un générateur d'A.G.W.S.
+menu_shop_restore_fhp_description_text,"the main program, src/main/menu_shop.c",Restore A.G.W.S. FHP.,Réparer les FHP des A.G.W.S.
+menu_shop_purchased_text,"the main program, src/main/menu_shop.c", purchased.{1f},acheté(s).{1f}
+menu_shop_fhp_fully_restored_text,"the main program, src/main/menu_shop.c", FHP will be fully restored., : les FHP seront entièrement réparés.
+menu_shop_equipped_with_text,"the main program, src/main/menu_shop.c", equipped with , équipé de 
+menu_shop_exchange_with_text,"the main program, src/main/menu_shop.c",Exchange with ,Échanger contre 
+menu_shop_possessive_frame_text,"the main program, src/main/menu_shop.c",'s frame , : châssis 
+menu_shop_possessive_generator_text,"the main program, src/main/menu_shop.c",'s generator , : générateur 
+menu_shop_exchanged_with_text,"the main program, src/main/menu_shop.c",has been exchanged with ,échangé contre 
+menu_shop_fhp_has_been_restored_text,"the main program, src/main/menu_shop.c", FHP has been fully restored. {1f}, : FHP entièrement réparés. {1f}
+menu_shop_restore_fhp_text,"the main program, src/main/menu_shop.c",Restore FHP ,Réparer FHP 
+menu_shop_buy_generator_command_text,"the main program, src/main/menu_shop.c",Buy Generator,Acheter générateur
+menu_shop_restore_it_prompt_text,"the main program, src/main/menu_shop.c", Restore it?, Réparer ?
+menu_shop_sell_it_prompt_text,"the main program, src/main/menu_shop.c", Sell it?, Vendre ?
+menu_shop_buy_it_prompt_text,"the main program, src/main/menu_shop.c", Buy it?, Acheter ?
+menu_shop_stock_column_text,"the main program, src/main/menu_shop.c",List{03 8d}{03 0c}Stock,Liste{03 8d}{03 0c}Stock
+menu_shop_price_column_text,"the main program, src/main/menu_shop.c",List{03 8d}{03 18}Price,Liste{03 8d}{03 18}Prix
+menu_shop_quit_text_2,"the main program, src/main/menu_shop.c",Quit,Quitter
+menu_shop_yes_no_text,"the main program, src/main/menu_shop.c","Yes
+No","Oui
+Non"
+menu_shop_select_tag_text,"the main program, src/main/menu_shop.c",Select,Choix
+menu_shop_price_text,"the main program, src/main/menu_shop.c",{01}Price,{01}Prix
+menu_shop_equip_text,"the main program, src/main/menu_shop.c",{01}Equip,{01}Équipé
+menu_shop_target_text,"the main program, src/main/menu_shop.c",{01}Target,{01}Cible
+menu_shop_money_text,"the main program, src/main/menu_shop.c",{01}Money,{01}Argent
+menu_shop_pay_text,"the main program, src/main/menu_shop.c",Pay,Payer
+menu_shop_result_text,"the main program, src/main/menu_shop.c",{01}Result,{01}Bilan
+menu_shop_target_tag_text,"the main program, src/main/menu_shop.c",Target,Cible
+menu_shop_agl_text,"the main program, src/main/menu_shop.c",{01}AGL,{01}AGI
+menu_shop_eva_text,"the main program, src/main/menu_shop.c",{01}EVA,{01}ESQ
+menu_shop_edef_text,"the main program, src/main/menu_shop.c",{01}EDEF,{01}DEFE
+menu_shop_eatk_text,"the main program, src/main/menu_shop.c",{01}EATK,{01}ATTE
+menu_shop_str_text,"the main program, src/main/menu_shop.c",{01}STR,{01}FOR
+menu_shop_wagl_text,"the main program, src/main/menu_shop.c",{01}WAGL,{01}WAGI
+menu_shop_hyams_maker_text,"the main program, src/main/menu_shop.c",Hyams Heavy Industries - AG Series,Hyams Heavy Industries - Série AG
+menu_shop_vector_maker_text,"the main program, src/main/menu_shop.c",Vector Industries - VX Series,Vector Industries - Série VX
+menu_ether_msg_0_0036_dc00_ether,"the main program, src/main/menu_ether.c",Ether,Éther
+menu_ether_msg_0_0036_dc00_use,"the main program, src/main/menu_ether.c",/Use,/Utiliser
+menu_ether_msg_0_0036_dc00_set,"the main program, src/main/menu_ether.c",/Set,/Équiper
+menu_ether_msg_0_0036_dc00_use_e_pts,"the main program, src/main/menu_ether.c",/Use E.Pts,/Dépenser E.Pts
+menu_ether_msg_0_0036_dc00_evolve,"the main program, src/main/menu_ether.c",/Evolve,/Évoluer
+menu_ether_msg_0_0036_dc00_transfer,"the main program, src/main/menu_ether.c",/Transfer,/Transférer
+ether_choose_character_text,"the main program, src/main/menu_ether.c",Choose a character.{00}{00}{00}{00}{00} cannot be chosen.{00}{00}{00}{00}{00},Choisir un perso.{00}{00}{00}{00}{00}{00}{00} : choix impossible.{00}{00}{00}
+ether_utilize_lead_text,"the main program, src/main/menu_ether.c",Utilize Ether available to ,Utiliser l'éther de 
+ether_set_help_text,"the main program, src/main/menu_ether.c",Set Ether. Caution: You must complete this step in order to utilize any Ether skill.,"Équiper l'éther. Attention : sans cela, aucun éther n'est utilisable."
+ether_use_points_help_text,"the main program, src/main/menu_ether.c",Use E.Pts to obtain new Ether skills and/or transfer them to other characters.,Dépenser des E.Pts pour obtenir de nouveaux éthers ou les transférer.
+ether_obtain_help_text,"the main program, src/main/menu_ether.c",Use E.Pts to obtain new Ether skills.,Dépenser des E.Pts pour obtenir de nouveaux éthers.
+ether_transfer_help_text,"the main program, src/main/menu_ether.c","Use E.Pts to transfer Ether skills to other characters.
+(Uses 1/2 E.Pt)","Dépenser des E.Pts pour transférer un éther à un autre personnage.
+(Coûte 1/2 des E.Pts)"
+ether_acquire_lead_text,"the main program, src/main/menu_ether.c","Acquire new Ether skill, ",Acquérir un nouvel éther : 
+ether_acquired_text,"the main program, src/main/menu_ether.c",You acquired ,Éther acquis : 
+ether_not_enough_points_text,"the main program, src/main/menu_ether.c",Not enough E.Pts.,Pas assez d'E.Pts.
+ether_max_level_text,"the main program, src/main/menu_ether.c",This is the highest level of evolution.,Niveau d'évolution maximal atteint.
+ether_already_acquired_text,"the main program, src/main/menu_ether.c",You have already acquired ,Éther déjà acquis : 
+ether_transferred_locked_text,"the main program, src/main/menu_ether.c",Transferred Ether skills cannot be evolved or transferred to others.,Un éther reçu ne peut ni évoluer ni être transféré.
+ether_battle_only_text,"the main program, src/main/menu_ether.c",This Ether skill is only available during battle.,Cet éther n'est utilisable qu'en combat.
+ether_no_transfer_text,"the main program, src/main/menu_ether.c",This Ether skill cannot be transferred.,Cet éther ne peut pas être transféré.
+ether_transfer_lead_text,"the main program, src/main/menu_ether.c",Transfer ,Transfert : 
+ether_cannot_transfer_text,"the main program, src/main/menu_ether.c",Cannot be transferred.,Transfert impossible.
+ether_char_already_acquired_text,"the main program, src/main/menu_ether.c",This character has already acquired ,Ce personnage possède déjà 
+ether_select_recipient_text,"the main program, src/main/menu_ether.c",".
+Select a recipient for this Ether skill.",".
+Choisir qui recevra cet éther."
+ether_cap_limit_text,"the main program, src/main/menu_ether.c","The maximum allotment 
+for Ether skills has been reached.","Nombre maximal d'éthers
+équipés atteint."
+ether_complete_text,"the main program, src/main/menu_ether.c", complete. {1f}, : terminé. {1f}
+ether_cancel_text,"the main program, src/main/menu_ether.c",Cancel.,Annuler
+ether_to_text,"the main program, src/main/menu_ether.c", to , vers 
+ether_of_text,"the main program, src/main/menu_ether.c",of ,éther 
+ether_evolve_menu_text,"the main program, src/main/menu_ether.c","Evolve
+Transfer
+Cancel","Évoluer
+Transférer
+Annuler"
+ether_use_menu_text,"the main program, src/main/menu_ether.c","Use
+Set
+Use E.Pts
+Cancel","Utiliser
+Équiper
+Dépenser E.Pts
+Annuler"
+ether_confirm_text,"the main program, src/main/menu_ether.c", Is this okay?, Valider ?
+ether_yes_no_text,"the main program, src/main/menu_ether.c","Yes
+No","Oui
+Non"
+ether_select_title_text,"the main program, src/main/menu_ether.c",Select,Choix
+ether_set_search_text,"the main program, src/main/menu_ether.c",{0c 80 80 80}{1e}{00}： Set Search,{0c 80 80 80}{1e}{00}： Équipés
+ether_wt_text,"the main program, src/main/menu_ether.c",{01}Wt,{01}Pds
+ether_list_ep_title_text,"the main program, src/main/menu_ether.c",List{03 9c}Ep,Liste{03 9c}Ep
+ether_list_wt_title_text,"the main program, src/main/menu_ether.c",List{03 9d}Wt,Liste{03 9d}Pds
+ether_list_e_points_title_text,"the main program, src/main/menu_ether.c",List{03 9c}E.Pts,Liste{03 9c}E.Pts
+ether_list_sub_title_text,"the main program, src/main/menu_ether.c",List{03 9a}E.Pts,Liste{03 9a}E.Pts
+ether_transfer_render_title,"the main program, src/main/menu_ether.c",TransferEther,Transfert
+ether_result_title_text,"the main program, src/main/menu_ether.c",Result,Bilan
+menu_tec_use_tp_text,"the main program, src/main/menu_ether.c",/Use T.Pts,/Dépenser T.Pts
+menu_tec_attacks_text,"the main program, src/main/menu_ether.c",Tech Attacks,Techniques
+menu_tec_set_text,"the main program, src/main/menu_ether.c",/Set,/Équiper
+skill_extract_command_text,"the main program, src/main/menu_skill.c",/Extract,/Extraire
+menu_skill_select_a_character,"the main program, src/main/menu_skill.c",Select a character.,Choisir un personnage.
+menu_skill_cannot_be_selected,"the main program, src/main/menu_skill.c", cannot be selected., ne peut pas être choisi.
+menu_skill_extract_skills_from_accessories,"the main program, src/main/menu_skill.c",Extract skills from accessories.,Extraire les compétences d'un accessoire.
+menu_skill_allocate_skills,"the main program, src/main/menu_skill.c",Allocate skills.,Allouer les compétences.
+menu_skill_cancel,"the main program, src/main/menu_skill.c",Cancel.,Annuler
+menu_skill_skill,"the main program, src/main/menu_skill.c",Skill: ,Compétence : 
+menu_skill_effect,"the main program, src/main/menu_skill.c","
+Effect: ","
+Effet : "
+menu_skill_has_been_extracted,"the main program, src/main/menu_skill.c", has been extracted. {1f}, a été extrait. {1f}
+menu_skill_skill_has_already_been_extracted,"the main program, src/main/menu_skill.c",Skill has already been extracted.,Cette compétence a déjà été extraite.
+menu_skill_skill_cannot_be_extracted_from,"the main program, src/main/menu_skill.c",Skill cannot be extracted from the selected item.,Impossible d'extraire une compétence de cet objet.
+skill_extract_set_cancel_text,"the main program, src/main/menu_skill.c","Extract
+Set
+Cancel","Extraire
+Équiper
+Annuler"
+skill_extract_question_text,"the main program, src/main/menu_skill.c", Extract skill?, Extraire la compétence ?
+skill_set_search_text,"the main program, src/main/menu_skill.c",{0c 80 80 80}{1e}{00}: Set Search,{0c 80 80 80}{1e}{00}: Équipées
+skill_set_list_text,"the main program, src/main/menu_skill.c",Set Skills,Set comp.
+skill_list_header_text,"the main program, src/main/menu_skill.c",List{03 90}S.Lv{03 07}S.Pts,Liste{03 90}S.Nv{03 07}S.Pts
+skill_yes_no_text,"the main program, src/main/menu_skill.c","Yes
+No","Oui
+Non"
+skill_level_text,"the main program, src/main/menu_skill.c",{01}S.Lv,{01}S.Nv
+skill_set_text,"the main program, src/main/menu_skill.c",Set,Équiper
+menu_tec_choose_a_character,"the main program, src/main/menu_tec.c",Choose a character.,Choisir un personnage.
+menu_tec_cannot_be_chosen,"the main program, src/main/menu_tec.c", cannot be chosen., ne peut pas être choisi.
+menu_tec_set_tech_attack_note_attacks,"the main program, src/main/menu_tec.c","Set Tech Attack. 
+Note: Attacks must be set to use.","Équiper une technique. 
+Note : seules les techniques équipées sont utilisables."
+menu_tec_use_t_pts_to_improve,"the main program, src/main/menu_tec.c",Use T.Pts to improve Tech Attacks.,Dépenser des T.Pts pour améliorer les techniques.
+menu_tec_cancel,"the main program, src/main/menu_tec.c",Cancel.,Annuler
+menu_tec_tech,"the main program, src/main/menu_tec.c",TECH,TECHNIQUE
+menu_tec_speed,"the main program, src/main/menu_tec.c",SPEED,VITESSE
+menu_tec_wait,"the main program, src/main/menu_tec.c",WAIT,ATTENTE
+menu_tec_xx_s_level,"the main program, src/main/menu_tec.c",XX's level,XX : niveau
+menu_tec_is_now_xx,"the main program, src/main/menu_tec.c",is now XX.{1f},devient XX.{1f}
+menu_tec_level_can_be_increased,"the main program, src/main/menu_tec.c",Level can be increased.,Le niveau peut être augmenté.
+menu_tec_increases_attack_power,"the main program, src/main/menu_tec.c","
+(Increases attack power)","
+(Augmente la puissance d'attaque)"
+menu_tec_enables_tech_attack_to_be,"the main program, src/main/menu_tec.c","
+(Enables Tech Attack to be set in HI Slot)","
+(Permet d'équiper la technique dans le slot HI)"
+menu_tec_recover_faster_after_using_tech,"the main program, src/main/menu_tec.c","
+(Recover faster after using Tech Attack)","
+(Récupération plus rapide après la technique)"
+menu_tec_you_do_not_have_enough,"the main program, src/main/menu_tec.c",You do not have enough T.Pts.,Pas assez de T.Pts.
+menu_tec_cannot_be_improved_any_further,"the main program, src/main/menu_tec.c", cannot be improved any further., ne peut plus être amélioré.
+menu_tec_will_be_changed_to,"the main program, src/main/menu_tec.c", will be changed to , passe à 
+menu_tec_is_now,"the main program, src/main/menu_tec.c", is now , devient 
+menu_tec_set_a_hi_speed_tech,"the main program, src/main/menu_tec.c",Set a HI SPEED Tech Attack in the HI Slot.,Équiper une technique de vitesse HI dans le slot HI.
+menu_tec_set_a_lw_or_hi,"the main program, src/main/menu_tec.c",Set a LW or HI SPEED Tech Attack in the LW Slot.,Équiper une technique de vitesse LW ou HI dans le slot LW.
+menu_tec_because_this_tech_attack_s,"the main program, src/main/menu_tec.c","Because this Tech Attack's SPEED is LW,
+it cannot be set in this slot.","La vitesse de cette technique est LW :
+elle ne peut pas aller dans ce slot."
+menu_tec_because_this_tech_attack_s_2,"the main program, src/main/menu_tec.c","Because this Tech Attack's SPEED is LW
+and it conflicts with the slot range,
+it cannot be set in this slot.","La vitesse de cette technique est LW
+et sa portée ne convient pas au slot :
+elle ne peut pas y être équipée."
+menu_tec_because_this_tech_attack_conflicts,"the main program, src/main/menu_tec.c","Because this Tech Attack conflicts with the slot range, it cannot be set here.",La portée de cette technique ne convient pas à ce slot.
+menu_tec_select,"the main program, src/main/menu_tec.c",Select,Choix
+menu_tec_set_lv_t_pts,"the main program, src/main/menu_tec.c","Set{03},Lv{03 12}T.Pts","Set{03},Nv{03 12}T.Pts"
+tech_set_menu_text,"the main program, src/main/menu_tec.c","Set
+Use T.Pts
+Cancel","Équiper
+Dépenser T.Pts
+Annuler"
+tech_confirm_question_text,"the main program, src/main/menu_tec.c", Is this okay?, Valider ?
+tech_list_title_text,"the main program, src/main/menu_tec.c",List{03}P{03}>Eqp,Liste{03}P{03}>Set
+spirits_absorbed_text,"the main program, src/main/menu_tec.c",Spirits Absorbed,Esprits absorbés
+number_defeated_text,"the main program, src/main/menu_tec.c",Number Defeated,Ennemis vaincus
+times_used_text,"the main program, src/main/menu_tec.c",Times Used,Utilisations
+set_list_hi_title_text,"the main program, src/main/menu_tec.c",SetList/HI,Set/HI
+set_list_lw_title_text,"the main program, src/main/menu_tec.c",SetList/LW,Set/LW
+complete_text,"the main program, src/main/menu_tec.c",Complete,Complet
+menu_system_option_help_text,"the main program, src/main/menu_tec.c","Game Options{00}{00}{00}{00}Set all sound output during game to stereo or mono. 
+Default: Stereo{00}{00}{00}{00}Remember cursor location.
+Default: On{00}{00}{00}Set vibration On/Off.
+Default: On{00}{00}{00}{00}{00}{00}{00}Set radar display On/Off.
+Default: On{00}{00}{00}Adjust game display position on TV monitor.{00}{00}{00}{00}{00}Set data location.
+On: Hard Disk Drive
+Off: DVD-ROM{00}{00}{00}{00}{00}Return to default settings.","Options{00}{00}{00}{00}{00}{00}{00}{00}{00}Régler le son du jeu en stéréo ou en mono.
+Défaut : stéréo{00}{00}{00}{00}{00}{00}{00}{00}Mémoriser le curseur.
+Défaut : On{00}{00}{00}{00}{00}Vibrations On/Off.
+Défaut : On{00}{00}{00}{00}{00}{00}{00}{00}{00}Afficher le radar.
+Défaut : On{00}{00}{00}{00}{00}{00}{00}{00}{00}Ajuster la position de l'image.{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}Emplacement.
+On : disque dur
+Off : DVD-ROM{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}{00}Réglages par défaut."
+confirm_yes_no_text,"the main program, src/main/menu_tec.c","Yes
+No","Oui
+Non"
+list_title_text,"the main program, src/main/menu_tec.c",List,Liste
+far_text,"the main program, src/main/menu_tec.c",Far,Loin
+near_text,"the main program, src/main/menu_tec.c",Near,Près
+wait_text,"the main program, src/main/menu_tec.c",{01}Wait,{01}Attente
+speed_text,"the main program, src/main/menu_tec.c",{01}Speed,{01}Vitesse
+tech_text,"the main program, src/main/menu_tec.c",{01}Tech,{01}Tech.
+menu_system_default_text,"the main program, src/main/menu_tec.c",Default,Défaut
+menu_system_stereo_text,"the main program, src/main/menu_tec.c",Stereo,Stéréo
+menu_system_yes_no_text,"the main program, src/main/menu_tec.c","Yes
+No","Oui
+Non"
+registered_reserve_text,"the main program, src/main/menu_1.c",Registered Reserve,Reserve
+registered_combatant_text,"the main program, src/main/menu_1.c",Registered Combatant,Combattants
+combatant_text,"the main program, src/main/menu_1.c",Combatant,Combattant
+menu_1_msg_12,"the main program, src/main/menu_1.c",No data.,Vide.
+to_text,"the main program, src/main/menu_1.c",To,Vers
+target_text,"the main program, src/main/menu_1.c",Target,Cible
+from_text,"the main program, src/main/menu_1.c",From,De
+user_text,"the main program, src/main/menu_1.c",User,Lanceur
+evasion_text,"the main program, src/main/menu_1.c",Evasion,Esquive
+eva_text,"the main program, src/main/menu_1.c",EVA,ESQ
+edef_text,"the main program, src/main/menu_1.c",EDEF,DEFE
+eatk_text,"the main program, src/main/menu_1.c",EATK,ATTE
+str_text,"the main program, src/main/menu_1.c",STR,FOR
+soldier_name,"the main program, src/main/menu_1.c",Soldier,Soldat
+none_name,"the main program, src/main/menu_1.c",None,Vide
+dexterity_text,"the main program, src/main/menu_1.c",Dexterity,Dextérité
+ether_defense_text,"the main program, src/main/menu_1.c",Ether Defense,Défense Éther
+ether_attack_text,"the main program, src/main/menu_1.c",Ether Attack,Attaque Éther
+vitality_text,"the main program, src/main/menu_1.c",Vitality,Vitalité
+strength_text,"the main program, src/main/menu_1.c",Strength,Force
+accessory_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Accessory,/Accessoire
+unequip_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Unequip,/Enlever
+characters_label,"the main program, src/main/menu_para_pt_rate_get.c",Characters,Personnages
+replace_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Replace,/Remplacer
+battle_formation_label,"the main program, src/main/menu_para_pt_rate_get.c",Battle Formation,Formation
+set_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Set,/Équiper
+draw_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Draw,/Afficher
+other_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Other,/Autre
+body_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Body,/Corps
+ammo_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Ammo,/Munitions
+weapon_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Weapon,/Arme
+list_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/List,/Liste
+skill_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Skill,/Compétence
+equip_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Equip,/Équiper
+menu_para_pt_rate_get_equip_weapons_and_accessories,"the main program, src/main/menu_para_pt_rate_get.c",Equip weapons and accessories.,Équiper armes et accessoires.
+menu_para_pt_rate_get_unequip_accessories,"the main program, src/main/menu_para_pt_rate_get.c",Unequip accessories.,Enlever les accessoires.
+menu_para_pt_rate_get_use_t_pts_to_improve,"the main program, src/main/menu_para_pt_rate_get.c",Use T.Pts to improve character stats.,Améliorer les stats avec les T.Pts.
+menu_para_pt_rate_get_empty_slot_a_weapon_can,"the main program, src/main/menu_para_pt_rate_get.c",Empty slot. A weapon can be equipped.,Emplacement vide. Une arme peut être équipée.
+menu_para_pt_rate_get_empty_slot_an_accessory_can,"the main program, src/main/menu_para_pt_rate_get.c",Empty slot. An accessory can be equipped.,Emplacement vide. Un accessoire peut être équipé.
+menu_para_pt_rate_get_accessory,"the main program, src/main/menu_para_pt_rate_get.c",Accessory,Accessoire
+menu_para_pt_rate_get_please_select_a_character,"the main program, src/main/menu_para_pt_rate_get.c",Please select a character.,Sélectionner un personnage.
+menu_para_pt_rate_get_can_t_be_chosen,"the main program, src/main/menu_para_pt_rate_get.c", can't be chosen., ne peut pas être choisi.
+menu_para_pt_rate_get_change_the_battle_formation_of,"the main program, src/main/menu_para_pt_rate_get.c",Change the battle formation of the combatant.,Changer la formation de combat.
+menu_para_pt_rate_get_replace_the_combatant_with_reserves,"the main program, src/main/menu_para_pt_rate_get.c",Replace the combatant with reserves.,Remplacer un combattant par un réserviste.
+menu_para_pt_rate_get_cancel,"the main program, src/main/menu_para_pt_rate_get.c",Cancel.,Annuler
+menu_para_pt_rate_get_select_a_new_location_for,"the main program, src/main/menu_para_pt_rate_get.c",Select a new location for your character and press {1e}{01}.,Choisir la nouvelle position du personnage et appuyer sur {1e}{01}.
+menu_para_pt_rate_get_change_places_with,"the main program, src/main/menu_para_pt_rate_get.c",Change places with ,Intervertir avec 
+menu_para_pt_rate_get_select_a_character_to_replace,"the main program, src/main/menu_para_pt_rate_get.c",Select a character to replace and press {1e}{01}.,Choisir le personnage à remplacer et appuyer sur {1e}{01}.
+menu_para_pt_rate_get_move,"the main program, src/main/menu_para_pt_rate_get.c",Move ,Déplacer 
+menu_para_pt_rate_get_press_to_accept,"the main program, src/main/menu_para_pt_rate_get.c","?
+Press {1e}{01} to accept.","?
+{1e}{01} pour valider."
+menu_para_pt_rate_get_here_press_to_accept,"the main program, src/main/menu_para_pt_rate_get.c"," here?
+Press {1e}{01} to accept."," ici ?
+{1e}{01} pour valider."
+menu_para_pt_rate_get_remove,"the main program, src/main/menu_para_pt_rate_get.c",Remove ,Retirer 
+menu_para_pt_rate_get_and_replace_with,"the main program, src/main/menu_para_pt_rate_get.c",and replace with ,et remplacer par 
+menu_para_pt_rate_get_press_to_accept_2,"the main program, src/main/menu_para_pt_rate_get.c",".
+Press {1e}{01} to accept.",".
+{1e}{01} pour valider."
+menu_para_pt_rate_get_press_to_accept_3,"the main program, src/main/menu_para_pt_rate_get.c","
+Press {1e}{01} to accept.","
+{1e}{01} pour valider."
+menu_para_pt_rate_get_improve,"the main program, src/main/menu_para_pt_rate_get.c",Improve ,Améliorer : 
+menu_para_pt_rate_get_please_specify_points,"the main program, src/main/menu_para_pt_rate_get.c","Please specify points. 
+","Indiquer les points. 
+"
+menu_para_pt_rate_get_the_maximum_for,"the main program, src/main/menu_para_pt_rate_get.c",The maximum for ,"Maximum, "
+menu_para_pt_rate_get_is,"the main program, src/main/menu_para_pt_rate_get.c", is , : 
+menu_para_pt_rate_get_will_be_increased_from,"the main program, src/main/menu_para_pt_rate_get.c", will be increased from , passera de 
+menu_para_pt_rate_get_to,"the main program, src/main/menu_para_pt_rate_get.c", to , à 
+menu_para_pt_rate_get_has_been_increased,"the main program, src/main/menu_para_pt_rate_get.c", has been increased. {1f}, augmente. {1f}
+menu_para_pt_rate_get_you_do_not_have_enough,"the main program, src/main/menu_para_pt_rate_get.c",You do not have enough T.Pts for further improvements.,Pas assez de T.Pts pour améliorer davantage.
+menu_para_pt_rate_get_this_is_the_maximum_for,"the main program, src/main/menu_para_pt_rate_get.c",This is the maximum for ,"C'est le maximum, "
+menu_para_pt_rate_get_select_a_character,"the main program, src/main/menu_para_pt_rate_get.c",Select a character.,Choisir un personnage.
+menu_para_pt_rate_get_a_new_on_screen_character,"the main program, src/main/menu_para_pt_rate_get.c",A new on-screen character has been chosen.,Ce personnage apparaîtra à l'écran.
+menu_para_pt_rate_get_reserves_cannot_be_chosen_as,"the main program, src/main/menu_para_pt_rate_get.c",Reserves cannot be chosen as on-screen characters.,Les réservistes ne peuvent pas être choisis.
+menu_para_pt_rate_get_this_is_the_current_on,"the main program, src/main/menu_para_pt_rate_get.c",This is the current on-screen character.,Ce personnage apparaît déjà à l'écran.
+menu_para_pt_rate_get_is_not_available_as_an,"the main program, src/main/menu_para_pt_rate_get.c", is not available as an on-screen character., ne peut pas être affiché à l'écran.
+draw_set_cancel_text,"the main program, src/main/menu_para_pt_rate_get.c","Draw
+Set
+Cancel","Afficher
+Équiper
+Annuler"
+formation_replace_cancel_text,"the main program, src/main/menu_para_pt_rate_get.c","Formation
+Replace
+Cancel","Formation
+Remplacer
+Annuler"
+equip_unequip_use_pts_text,"the main program, src/main/menu_para_pt_rate_get.c","{0c 80 80 80}Equip
+Unequip
+Use T.Pts","{0c 80 80 80}Équiper
+Enlever
+Dépenser T.Pts"
+confirm_prompt_text,"the main program, src/main/menu_para_pt_rate_get.c", Is this okay?, Valider ?
+set_lead_character_text,"the main program, src/main/menu_para_pt_rate_get.c",：Set lead character,：Choisir le leader
+current_text,"the main program, src/main/menu_para_pt_rate_get.c",{01}Current,{01}Actuel
+menu_agws_assign_pilot_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Assign Pilot,/Affecter pilote
+menu_agws_engine_unit_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Engine Unit,/Moteur
+menu_agws_accessory_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Accessory,/Accessoire
+menu_agws_left_shoulder_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/L. Shoulder,/Épaule G.
+menu_agws_right_shoulder_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/R. Shoulder,/Épaule D.
+menu_agws_unequip_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Unequip,/Enlever
+menu_agws_select_prompt_text,"the main program, src/main/menu_para_pt_rate_get.c",Select an A.G.W.S.,Choisir un A.G.W.S.
+menu_agws_view_help_text,"the main program, src/main/menu_para_pt_rate_get.c",View weapons and accessories for A.G.W.S.,Voir les armes et accessoires des A.G.W.S.
+menu_agws_assign_help_text,"the main program, src/main/menu_para_pt_rate_get.c",Assign pilots to A.G.W.S.,Choisir les pilotes des A.G.W.S.
+menu_agws_unequip_help_text,"the main program, src/main/menu_para_pt_rate_get.c",Unequip current weapons and accessories.,Enlever les armes et les accessoires.
+menu_agws_equip_help_text,"the main program, src/main/menu_para_pt_rate_get.c",Equip weapons and accessories.,Équiper armes et accessoires.
+menu_agws_left_shoulder_label,"the main program, src/main/menu_para_pt_rate_get.c",L. Shoulder,Épaule G.
+menu_agws_right_shoulder_label,"the main program, src/main/menu_para_pt_rate_get.c",R. Shoulder,Épaule D.
+menu_agws_accessory_available_text,"the main program, src/main/menu_para_pt_rate_get.c",Available for accessory equip.,Un accessoire peut être équipé.
+menu_agws_ammo_remove_blocked_text,"the main program, src/main/menu_para_pt_rate_get.c",Ammo alone cannot be removed.,Impossible d'enlever les munitions seules.
+menu_agws_nothing_equipped_text,"the main program, src/main/menu_para_pt_rate_get.c",Nothing equipped.,Rien d'équipé.
+menu_agws_weapon_available_text,"the main program, src/main/menu_para_pt_rate_get.c",Available for weapon equip.,Une arme peut être équipée.
+menu_agws_equip_weapon_on_text,"the main program, src/main/menu_para_pt_rate_get.c",Equip weapon on ,Équiper une arme : 
+menu_agws_and_equip_on_text,"the main program, src/main/menu_para_pt_rate_get.c", and equip on , et équiper : 
+menu_agws_remove_weapon_from_text,"the main program, src/main/menu_para_pt_rate_get.c",Remove weapon from ,Enlever l'arme : 
+menu_agws_and_equip_another_text,"the main program, src/main/menu_para_pt_rate_get.c", and equip another weapon., et en équiper une autre.
+menu_agws_as_pilot_of_this_text,"the main program, src/main/menu_para_pt_rate_get.c", as the pilot of this A.G.W.S., comme pilote de cet A.G.W.S.
+menu_agws_is_assigned_to_text,"the main program, src/main/menu_para_pt_rate_get.c", is assigned to , est affecté à 
+menu_agws_left_shoulder_slot_text,"the main program, src/main/menu_para_pt_rate_get.c","L. Shoulder
+","Épaule G.
+"
+menu_agws_right_shoulder_slot_text,"the main program, src/main/menu_para_pt_rate_get.c","R. Shoulder
+","Épaule D.
+"
+menu_agws_alt_slot_choices_text,"the main program, src/main/menu_para_pt_rate_get.c","R. Alt
+Lft. Alt","Alt. D.
+Alt. G."
+menu_agws_shoulder_slot_choices_text,"the main program, src/main/menu_para_pt_rate_get.c","R. Shoulder
+L. Shoulder","Épaule D.
+Épaule G."
+menu_agws_arm_slot_choices_text,"the main program, src/main/menu_para_pt_rate_get.c","R. Arm
+Lft. Arm","Bras D.
+Bras G."
+menu_agws_grayed_slot_choices_text,"the main program, src/main/menu_para_pt_rate_get.c","{0c 80 80 80}R. Arm
+{0c 80 80 80}L. Arm
+{0c 80 80 80}R. Shoulder
+{0c 80 80 80}L. Shoulder
+{0c 80 80 80}R. Alt
+{0c 80 80 80}L. Alt","{0c 80 80 80}Bras D.
+{0c 80 80 80}Bras G.
+{0c 80 80 80}Épaule D.
+{0c 80 80 80}Épaule G.
+{0c 80 80 80}Alt. D.
+{0c 80 80 80}Alt. G."
+menu_agws_confirm_prompt_text,"the main program, src/main/menu_para_pt_rate_get.c", Is this okay?, Valider ?
+menu_agws_pilot_choices_text,"the main program, src/main/menu_para_pt_rate_get.c","Assign pilot
+Remove pilot","Affecter pilote
+Retirer pilote"
+menu_agws_equip_unequip_cancel_text,"the main program, src/main/menu_para_pt_rate_get.c","Equip
+Unequip
+Cancel","Équiper
+Enlever
+Annuler"
+menu_agws_equip_unequip_pilot_text,"the main program, src/main/menu_para_pt_rate_get.c","Equip
+Unequip
+Pilot","Équiper
+Enlever
+Pilote"
+menu_agws_assign_remove_cancel_text,"the main program, src/main/menu_para_pt_rate_get.c","Assign
+Remove
+Cancel","Affecter
+Retirer
+Annuler"
+yes_no_choices_text,"the main program, src/main/menu_para_pt_rate_get.c","Yes
+No","Oui
+Non"
+select_title_label,"the main program, src/main/menu_para_pt_rate_get.c",Select,Choix
+weight_text,"the main program, src/main/menu_para_pt_rate_get.c",{01}Weight,{01}Poids
+agility_text,"the main program, src/main/menu_para_pt_rate_get.c",{01}Agl,{01}Agi
+menu_para_pt_rate_get_evasion_text,"the main program, src/main/menu_para_pt_rate_get.c",{01}Eva,{01}Esq
+menu_para_pt_rate_get_edef_text,"the main program, src/main/menu_para_pt_rate_get.c",{01}Edef,{01}Defe
+menu_para_pt_rate_get_eatk_text,"the main program, src/main/menu_para_pt_rate_get.c",{01}Eatk,{01}Atte
+menu_para_pt_rate_get_strength_text,"the main program, src/main/menu_para_pt_rate_get.c",{01}Str,{01}For
+list_window_tag,"the main program, src/main/menu_para_pt_rate_get.c",List,Liste
+menu_agws_remove_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Remove,/Retirer
+menu_agws_assign_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Assign,/Affecter
+menu_agws_ammo_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Ammo,/Munitions
+menu_agws_left_alt_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/L. Alt,/Alt. G.
+menu_agws_right_alt_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/R. Alt,/Alt. D.
+menu_agws_left_arm_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/L. Arm,/Bras G.
+menu_agws_right_arm_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/R. Arm,/Bras D.
+menu_agws_list_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/List,/Liste
+menu_agws_pilot_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Pilot,/Pilote
+menu_agws_equip_command_label,"the main program, src/main/menu_para_pt_rate_get.c",/Equip,/Équiper
+menu_agws_left_alt_label,"the main program, src/main/menu_para_pt_rate_get.c",L. Alt,Alt. G.
+menu_agws_right_alt_label,"the main program, src/main/menu_para_pt_rate_get.c",R. Alt,Alt. D.
+menu_agws_left_arm_label,"the main program, src/main/menu_para_pt_rate_get.c",L. Arm,Bras G.
+menu_agws_right_arm_label,"the main program, src/main/menu_para_pt_rate_get.c",R. Arm,Bras D.
+message_texts_set_all_sound_output_during,"the main program, src/main/menu_system.c","Set all sound output during game to stereo or mono. 
+Default: Stereo","Régler la sortie audio du jeu sur stéréo ou mono.
+Défaut : Stéréo"
+message_texts_remember_cursor_location_default,"the main program, src/main/menu_system.c","Remember cursor location.
+Default: On","Mémoriser la position du curseur.
+Défaut : On"
+message_texts_set_vibration_on_off_default,"the main program, src/main/menu_system.c","Set vibration On/Off.
+Default: On","Activer ou non les vibrations.
+Défaut : On"
+message_texts_set_radar_display_on_off,"the main program, src/main/menu_system.c","Set radar display On/Off.
+Default: On","Afficher ou non le radar.
+Défaut : On"
+message_texts_adjust_game_display_position_on,"the main program, src/main/menu_system.c",Adjust game display position on TV monitor.,Ajuster la position de l'image à l'écran.
+message_texts_set_data_location_on_hard,"the main program, src/main/menu_system.c","Set data location.
+On: Hard Disk Drive
+Off: DVD-ROM","Emplacement des données.
+On : disque dur
+Off : DVD-ROM"
+message_texts_return_to_default_settings,"the main program, src/main/menu_system.c",Return to default settings.,Revenir aux réglages par défaut.
+monitor_settings_text,"the main program, src/main/menu_system.c",Monitor Settings,Réglages écran
+radar_display_text,"the main program, src/main/menu_system.c",Radar Display,Radar
+vibration_text,"the main program, src/main/menu_system.c",Vibration,Vibrations
+cursor_location_memory_text,"the main program, src/main/menu_system.c",Cursor Location Memory,Mémoire du curseur
+sound_output_text,"the main program, src/main/menu_system.c",Sound Output,Sortie audio
+proceed_question_text,"the main program, src/main/menu_system.c", Proceed?, Continuer ?
+selection_text,"the main program, src/main/menu_system.c",Selection,Choix
+menu_skill_set_suffix_text,"the main program, src/main/menu_system.c",/Set,/Équiper
+menu_skill_title_text,"the main program, src/main/menu_system.c",Skills,Compétences
+autosave_slot_label,"the main program, src/main/tya.c",AUTOSAVE,SAUV. AUTO
+autosave_slot_empty,"the main program, src/main/tya.c",No autosave yet,Pas encore de sauvegarde auto
+autosave_slot_locked,"the main program, src/main/tya.c",Autosave: load only,Sauvegarde auto : chargement seul
+autosave_age_now,"the main program, src/main/tya.c",just now,à l'instant
+autosave_age_minutes,"the main program, src/main/tya.c",%d min ago,il y a %d min
+autosave_age_hours,"the main program, src/main/tya.c",%d h ago,il y a %d h
+autosave_age_days,"the main program, src/main/tya.c",%d days ago,il y a %d jours

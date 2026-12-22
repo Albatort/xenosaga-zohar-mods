@@ -1,0 +1,40 @@
+id,context,original,text
+1470:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1470:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1470:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1470:112,Jin,"[Jin]<l3>Hmm.<w15> If the Professor's theory\nis correct, the latent heat energy will\ncontinue to accumulate.<w45>","[Jin]<l3>Hmm.<w15> Si la théorie du Professeur\nest correcte, l'énergie va continuer\nde s'accumuler.<w45>"
+1470:113,Ziggy,"[Ziggy]<l3>Yes. That old man has his idiosyncrasies,\nbut I think he does grasp the current\nsituation.<w45>","[Ziggy]<l3>Oui. Ce vieil homme est un peu particulier,\nmais je pense que nous pouvons lui faire\nconfiance à ce sujet.<w45>"
+1470:114,Jin,"[Jin]<l4>If our existence here is a burden\non this world, then we must think\nof how to leave this place as quickly\nas possible.<w45>","[Jin]<l4>Si notre présence est un fardeau\npour ce monde, alors nous devons\nvite trouver comment quitter cet\nendroit.<w45>"
+1470:115,Ziggy,[Ziggy]<l2>I agree.<w15>\nBut...<w45>,[Ziggy]<l2>Je suis d'accord.<w15>\nMais...<w45>
+1470:116,Jin,[Jin]<l1>What is it?<w45>,[Jin]<l1>Qu'y a-t-il ?<w45>
+1470:117,Ziggy,"[Ziggy]<l3>Well, not interfering with this world\nwould surely be <kwise>,<w15> but will\nthat really work out?<w45>","[Ziggy]<l3>Il serait surement plus <ksage>\nde ne pas interférer avec ce monde,\n<w15>mais est-ce que ça suffira ?<w45>"
+1470:118,"extalk.KeyWait, keyword of a <k...> tag",wise,sage
+1470:119,Jin,"[Jin]<l2>Oh, Shion. What are\nyou doing there?<w45>","[Jin]<l2>Oh, Shion. Qu'est-ce\nque tu fais ici ?<w45>"
+1470:120,Ziggy,"[Ziggy]<l3>You must be tired, Shion.\nRight now, you should get\nsome rest.<w45>","[Ziggy]<l3>Tu dois être fatiguée Shion.\nPour le moment, tu devrais\naller te reposer.<w45>"
+1470:121,Juli,[Juli]<l3>Omega and Abel...<w15>\nDmitri Yuriev now has everything\nhe wanted.<w45>,[Juli]<l3>Omega et Abel...<w15>\nDmitri Yuriev a maintenant tout\nce qu'il voulait.<w45>
+1470:122,Juli,"[Juli]<l3>All that's left is the <koriginal Zohar> on\nMichtam.<w15> One he has that, he\nbelieves he can surpass even U-DO.<w45>","[Juli]<l3>Il ne lui reste que le <kZohar original>\nsur Michtam.<w15> Une fois qu'il l'aura, il\npense pouvoir surpasser même U-DO.<w45>"
+1470:123,"extalk.KeyWait, keyword of a <k...> tag",original Zohar,Zohar original
+1470:124,Juli,[Juli]<l2>His one hundred year plan is coming\nclose to fruition.<w45>,[Juli]<l2>Son plan centenaire est sur le point\nde se réaliser.<w45>
+1470:125,Juli,[Juli]<l4>But I don't think he himself\nunderstands the size of the\ncost we will have to pay\nin exchange.<w45>,[Juli]<l4>Mais je ne crois pas qu'il mesure\nlui-même le prix que nous\naurons à payer\nen échange.<w45>
+1470:126,Canaan,[Canaan]<l3>Hmm?<w15> Do you need\nsomething?<w15> This isn't the\ntime to be worried about me.<w45>,[Canaan]<l3>Hmm ?<w15> Vous avez besoin\nde quelque chose ?<w15> Ce n'est pas\nle moment de s'inquiéter pour moi.<w45>
+1470:127,Canaan,"[Canaan]<l2>Right now, only allow yourself to think of\n<knumbers and battle strategy>.<w45>","[Canaan]<l2>Pour l'instant, ne pensez qu'aux\n<kchiffres et stratégies de combat>.<w45>"
+1470:128,"extalk.KeyWait, keyword of a <k...> tag",numbers and battle strategy,chiffres et stratégies de combat
+1470:129,Canaan,[Canaan]<l1>Those don't sound like my words?<w45>,[Canaan]<l1>Ça ne me ressemble pas ?<w45>
+1470:130,Canaan,"[Canaan]<l2>For some reason, those words\nare burned into my mind.<w45>","[Canaan]<l2>Je ne sais pourquoi, ces mots\nsont gravés dans mon esprit.<w45>"
+1470:131,Mary,[Mary]<l2>I'm fine now!<w15> See?\nI'm in perfect shape.<w45>,[Mary]<l2>Je vais bien maintenant !<w15>\nTu vois ? Je suis en pleine forme.<w45>
+1470:132,Mary,[Mary]<l3>We let our guard down. I never\ndreamed someone could take\nover the <kDurandal>.<w45>,[Mary]<l4>Nous avons baissé notre garde.\nJe n'aurais jamais imaginé que\nquelqu'un puisse prendre le\ncontrôle du <kDurandal>.<w45>
+1470:134,Mary,[Mary]<l3>Yuriev will pay for this.\nHe's going to pay for what\nhe did to the Durandal!<w45>,[Mary]<l3>Yuriev va payer pour ça. Il va\npayer pour ce qu'il a fait au\nDurandal !<w45>
+1470:135,Mary,"[Mary]<l3>Are you still worried about me?<w15>\nThanks to the <knano-treatment>,\nI'm fully healed!<w45>","[Mary]<l3>Vous êtes toujours inquiets pour moi ?<w15>\nGrâce au <knano-traitement>, je suis\ncomplètement rétablie !<w45>"
+1470:136,"extalk.KeyWait, keyword of a <k...> tag",nano-treatment,nano-traitement
+1470:137,Mary,"[Mary]<l3>Actually, the Med Kits and stuff\nyou use are also nano-treatment\napplications. <w45>","[Mary]<l3>En fait, les Med Kits et tout ce\nque vous utilisez sont également\ndu nano-traitement.<w45>"
+1470:138,Mary,[Mary]<l4>Is it okay for you to be hanging\naround here?<w15> You'd better do\nsomething about that <kgiant thing>\nbefore it's too late!<w45>,[Mary]<l4>Pourquoi traînez-vous dans les parages ?<w15>\nVous feriez mieux de vous occuper de\ncette <kchose géante> avant qu'il ne soit\ntrop tard !<w45>
+1470:139,"extalk.KeyWait, keyword of a <k...> tag",giant thing,chose géante
+1470:140,Mary,"[Mary]<l4>That thing's a monster!<w15>\nIf we defeat that, I wonder if\nthe people who turned into\nGnosis will return normal.<w45>","[Mary]<l4>Cette chose est monstrueuse !<w15>\nSi nous la battons, je me demande\nsi les gens transformés en Gnosis\nredeviendront normaux.<w45>"
+1470:141,Jr.,"[Jr.]<l4>An infiltration mission, huh?<w15>\nWe should check our equipment\nbefore we go in.<w15> Once we're\nready to go, it's off to Labyrinthos!<w45>","[Jr.]<l4>Une mission d'infiltration, hein ?<w15>\nOn devrait vérifier notre équipement\navant d'y aller.<w15> Dès qu'on sera\nprêt, ce sera parti pour Labyrinthos !<w45>"
+1470:142,Shion,"[Shion]<l4>First, we should make sure we're\nprepared for this infiltration.<w15>\nOnce we're ready, we're heading\nstraight for Labyrinthos.<w45.","[Shion]<l4>D'abord, nous devons nous préparer\npour nous infiltrer.<w15> Une fois que\nnous serons prêts, nous irons\nà Labyrinthos.<w45."
+1470:143,KOS-MOS,[KOS-MOS]<l2>Please confirm our readiness before\nwe head into Labyrinthos.<w45>,[KOS-MOS]<l2>Veuillez confirmer que nous sommes\nprêts avant d'aller à Labyrinthos.<w45>
+1470:144,Jin,"[Jin]<l3>Labyrinthos, hmm...<w15> I think\nit'd be a good idea to go over our\nequipment.<w45>","[Jin]<l3>Labyrinthos, hmm...<w15> Je pense que\nce serait une bonne idée de revoir\nnotre équipement.<w45>"
+1470:145,MOMO,[MOMO]<l3>We're going to infiltrate Labyrinthos.<w15>\nMaybe we should check our equipment\none last time before we go.<w45>,[MOMO]<l4>Nous allons infiltrer Labyrinthos.<w15>\nNous devrions peut-être vérifier\nnotre équipement une dernière fois\navant d'y aller.<w45>
+1470:146,chaos,[chaos]<l4>We'll be going into Labyrinthos.<w15>\nIt won't hurt to be too careful.<w15>\nWe might want to check our\nequipment one more time.<w45>,[chaos]<l4>On va aller à Labyrinthos.<w15> Ca ne\nnous fera pas de mal d'être trop\nprudent.<w15> Nous pourrions vérifier\nnotre équipement une fois de plus.<w45>
+1470:147,Ziggy,[Ziggy]<l3>Infiltration of Labyrinthos...<w15>\nAny infiltration mission starts\nwith checking one's equipment.<w45>,[Ziggy]<l3>Infiltrer Labyrinthos...<w15> Toute\nmission d'infiltration commence par\nla vérification de son équipement.<w45>
+1470:161,Main Elevator,[Main Elevator]Go up to 1F?<f>,[Ascenseur Principal]Monter au niveau supérieur ?<f>

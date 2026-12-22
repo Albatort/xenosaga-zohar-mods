@@ -1,0 +1,760 @@
+@@ 0000 Lancement de nouveaux PDA
+
+■$7Communiqué de presse
+
+                            Vector Com., Inc.
+<n>
+  Vector Com., Inc. a le plaisir d'annoncer ses <w>nouveaux <r>PDA<w>, le "RIOS 680RR" et le "RIOS 650RS".<n>
+
+  Ces produits se connectent plus facilement aux nœuds d'accès de l'<r>U.M.N.<n>, une fonction très recherchée sur un PDA.
+
+                      {0c 6f 7f 7f}▽<n>
+
+@*<w>[[18
+<y>■ Fonction plug-in
+]]<n>
+  <w>Ajouter un <r>plug-in<w> est un moyen très simple d'enrichir les capacités logicielles.<n>
+
+  Les plug-ins permettent aussi de commander directement le matériel du RIOS.<n>
+
+                      {0c 6f 7f 7f}▽<n>
+
+<w>[[18
+<y>■ Écran holographique 3D haute déf.
+]]<n>
+  Un laser à ondes de particules produit des images 3D précises. Un mode fenêtre affiche aussi l'essentiel des informations en 2D.
+
+                      {0c 6f 7f 7f}▽<n>
+
+<w>[[18
+<y>■ Boîtier fin et léger
+]]<n>
+  Compact, il ne pèse que 60 grammes, mais réunit en un parfait équilibre toutes les fonctions essentielles d'un PDA.
+
+                      {0c 6f 7f 7f}▽<n>
+
+<w>[[18
+<y>■ CLAN/ForThinClient
+]]<n>
+  "CLAN/ftc" est le système de routage du RIOS, prévu pour les clients légers. "CLAN" est un système évolutif, adapté à des architectures de toutes tailles.
+
+  Avec "CLAN", vous utilisez des machines et un stockage imaginaires répartis dans l'U.M.N.<n>
+
+  Vous disposez ainsi de toute la puissance de calcul voulue, dans la limite de la bande passante du RIOS.
+
+                      {0c 6f 7f 7f}▽<n>
+
+<w>[[18
+<y>■ ANGE
+]]<n>
+  Le <r>Procurateur<n> emploie une petite I.A. nommée "ANGE", qui accélère la collecte et la recherche d'informations. Grâce à sa reconnaissance vocale améliorée, il vous comprend même quand vous restez vague.<w>
+
+|┏━━━━━━━━━━━━━━━━━━━┓
+|   Vector Com., Inc. Service commercial
+|   Contact : Brendan
+| ───────────────────
+|   COPYRIGHT (C) 4767 Vector Com., Inc.
+|   Tous droits réservés.
+|┗━━━━━━━━━━━━━━━━━━━┛
+@@ 0001 Comment vas-tu ?
+
+$7{0d 02}<n>  Shion,
+
+  Comment vas-tu ? Merci pour les données du <c>M.W.S.<n> (<w>l'arme que tu portais à la main gauche au combat<n>), recueillies pendant les tests avec KOS-MOS dans l'Encephalon.
+
+  Grâce à toi, mes projets grandioses ont avancé d'un pas ! Il ne me manque plus que... un vrai test !
+@*
+  <w>Je t'ai donc envoyé un vrai M.W.S.<n> Il devrait bientôt arriver.
+
+  Si les <c>Gnosis<n> attaquent maintenant, ils sont fichus ! En plus, ces tests font faire un peu d'exercice, et peut-être même perdre du poids. D'une pierre deux coups, en somme !
+
+  N'oublie pas d'aller le chercher quand il arrivera.
+
+  -Miyuki
+
+
+  ★P.S.
+    J'ai perdu 3 kilos ! Tu vois, je te l'avais dit. Le régime aux pommes, ça marche vraiment !
+@@ 0002 Courriel secret
+
+   $7<n>Shion,
+
+  Comment vas-tu ?
+
+  As-tu reçu le fruit de mon travail (le M.W.S.) ? Plutôt impressionnant, non ?
+
+  Quoi ?! Tu ne l'as pas encore essayé ? Il faut vraiment que tu le voies à l'œuvre.
+
+  Bref, j'ai une <w>histoire croustillante<n> à te raconter aujourd'hui. Elle devrait t'intéresser.
+
+  En fait, elle <w>concerne KOS-MOS<n>. (Je me disais bien que ça attirerait toute ton attention !)
+
+  Tu connais Boris, du groupe des armes légères de la Seconde Division ? Celui qui a déclenché par accident le générateur VS expérimental et qui a failli être renvoyé. Eh bien, il <w>n'a pas retenu la leçon : il prépare encore quelque chose en secret, dans le dos du Directeur<n>.
+
+  Je le trouvais louche, alors je l'ai tenu à l'œil, et mon intuition était bonne.
+
+  Je l'ai pressé de questions, et nous avons eu une petite conversation très intéressante. Il m'a tout dit, je crois, parce que je me taisais et le laissais parler. Hi hi hi...
+
+  @*Boris veut <w>"mettre au point l'<c>arme ultime<w> digne de KOS-MOS"<n>.
+
+  S'il arrive à exploiter tout son potentiel, <c>une seule attaque touchera tout le groupe ennemi<n> !
+
+  La conception de base est terminée. Il ne reste qu'un test de simulation. Mais le calculateur utilisé manque un peu de puissance. <w>Nous avons donc décidé de répartir les calculs entre plusieurs ordinateurs<n>.
+
+  En ce moment, nous recrutons en secret des amis et des gens de Vector. Quelques-uns de la Première Division R&D participent aussi. Nous avons une soixantaine de nœuds. Pas mal, hein ?
+
+  Tu as le tout dernier RIOS, non ? Alors, qu'en dis-tu ? Ça te tente ? Les calculs iraient sûrement bien plus vite...
+
+  Qu'en penses-tu ? Intéressant, non ? <w>Réponds-moi si tu veux participer.<n>
+
+  @*<w>Nous aimerions vraiment que KOS-MOS ait cette arme.<n>
+
+  Je t'enverrai le plug-in. Tu n'auras qu'à le connecter à ton PDA.
+
+  Ah, et fais-le le plus vite possible, d'accord ?
+
+  @*Si nous passons trop de temps à convaincre les gens, un supérieur finira par l'apprendre. Alors <w>réponds vite à ce courriel<n>.
+
+  Il suffit que ta réponse parte <w>tant que tu es sur le Woglinde<n>.
+
+  J'espère avoir bientôt de tes nouvelles.
+
+|                   -Miyuki
+@@ 0003 J'ai lu ton courriel secret
+
+@*$7<n>  Ton projet (enfin, celui de Boris) a l'air risqué, mais c'est ce qui le rend stimulant, non ?
+
+  Une fois l'arme de Boris terminée, KOS-MOS sera plus forte au combat. C'est une bonne raison d'aider : <w>j'ai décidé de participer.
+  <v>Envoie-moi le fichier nécessaire.
+@@ 0004 Hé !
+
+@*$7<n>  Je n'y crois pas ! Tu n'as rien de plus important à faire, Miyuki ?
+
+  Je suis <w>très occupée avec KOS-MOS<v>, alors arrête tes bêtises !
+@@ 0005 Ninja Assault{#47}
+
+$7<w>          Le jeu de tir de Namco{08 88 00 08}
+
+                 Ninja Assault{#47}
+<n>
+       @*Avec le Mach Gun et ses pouvoirs magiques, abattez de féroces ennemis. De superbes niveaux dans le Japon féodal des Provinces en guerre.
+
+
+
+
+
+
+
+
+
+
+
+            La version arcade complète.
+            <w>De nouveaux niveaux. Un contenu bien plus riche.<n>
+
+|           @*       <y>━＊━ ━＊━<n>
+
+         Un nouveau personnage inédit, <w>Aoi Kunoichi, fait son apparition.<n>
+
+|           @*       <y>━＊━ ━＊━<n>
+
+              <w>Nouvelle introduction ! <n>Scénario étoffé pour la maison.
+
+|           @*       <y>━＊━ ━＊━<n>
+
+          <w>32 missions en mini-jeux<n>, pour des heures de plaisir !
+
+|           @*       <y>━＊━ ━＊━<n>
+
+                <w>Compatible Guncon{#47}2<n>
+
+@@ 0006 Demande d'aide pour une traque
+
+$7<n>  Veuillez excuser ce message inattendu.
+
+  Je suis <r>Ange Roppa<n>, du centre de contrôle de Vector N.S.S. Nous assurons la sécurité des réseaux des entreprises du groupe Vector.
+
+  <w>Nous traquons actuellement un {0c 80 2a 2a}intrus<w> qui a piraté le cluster de machines imaginaires de la Seconde Division R&D.<n>
+
+  Un cluster de machines imaginaires est un calculateur qui relie entre eux des processeurs imaginaires à l'aide des ressources de l'U.M.N.
+
+  Celui de la Seconde Division s'appelle <w>Mercury et utilise son propre système, nommé Harbeck.<n>
+
+  Nous avons détecté le piratage de Mercury il y a environ un mois. Mais la restauration des journaux a montré que l'intrus y était entré cinq mois plus tôt.
+
+  Il agit toujours de la même façon : il se connecte toutes les 216 heures et repart en moins de 3 minutes. Au même moment, 4 096 des 260 000 processeurs du cluster se mettent en veille.
+
+  L'intrus <w>se branche en parallèle sur ces 4 096 processeurs libres et n'utilise le cluster que deux minutes. <n>Il a des droits d'administrateur, et <w>nous ne pouvons pas le déconnecter de notre terminal<n> : il coupe avant que toutes les commandes soient reçues. Harbeck lui-même se dérègle, infecté par un virus avant le démarrage.
+
+  Nous avons tenté une recherche inverse par algorithmes quantiques, en vain : les soixante nœuds intermédiaires de la connexion (60{18},28{12 10 10}{18 00}) étaient masqués par de fausses routes variables.
+
+  Isoler Mercury ne réglerait rien : l'intrus s'en prendrait sans doute à un autre cluster. <w>La seule solution est de le capturer.<n>
+
+  Son but n'est pas d'observer la charge des processeurs, mais bien de se servir du calculateur.
+
+  D'après notre grand système d'inférence quantique, <w>son but final <n>est, à 73,48 %, <w>de créer <r>une grande I.A. destinée à détruire<n>.
+
+  Nous ignorons ce qu'il ferait d'une telle I.A., et même s'il s'en servirait lui-même. Peut-être travaille-t-il sur commande.
+
+  En tout cas, nous voulons l'arrêter en plein calcul.
+
+  Le problème, c'est que <w>pour le prendre, il faut remonter toutes ses fausses routes variables et trouver le terminal d'où il se connecte.<n>
+
+  C'est presque impossible. Mais si ce qu'on m'a dit est vrai, il y a un moyen. Intelligente comme vous l'êtes, vous voyez sûrement de quoi je parle.
+
+  En effet. <w>La solution, c'est l'<r>intelligence artificielle<w> que vous auriez conçue.<n>
+
+  On dit que votre I.A. a démêlé en deux minutes des routes aussi complexes que celles-ci.
+
+  Une I.A. ordinaire en serait incapable. Je me demande même si c'en est vraiment une.
+
+  @*Si c'est exact, elle pourrait nous aider <w>à localiser l'intrus<n>.
+
+  Nous ne pouvons pas laisser naître une I.A. destructrice. Nous comptons sur votre aide pour l'empêcher.
+
+  Votre priorité reste votre travail à la Première Division R&D. Les tests sur le Woglinde se feraient dans l'Encephalon : cela doit être épuisant pour l'esprit.
+
+@*  Je sais que vous feriez cela sur votre temps libre. <w>Je vous laisse donc libre d'accepter ou non.<n>
+
+  Bien sûr, vous ne travailleriez pas pour rien. <w>Je vous promets une <r>rémunération<w> à la hauteur de la tâche. <n>J'espère une réponse favorable.
+
+  Enfin, <w>sans réponse de votre part, je considérerai que vous refusez.
+
+$SIG1
+@@ 0007 Je vais vous aider
+
+@*$7<n>  Créer une I.A. pour détruire, c'est incroyable ! <w>Il faut arrêter cet intrus par tous les moyens !<n>
+
+  Écrivez-moi dès qu'il se connecte. Je me lance aussitôt sur sa piste.
+@@ 0008 Je suis désolée
+
+@*$7<n>  Je m'en veux beaucoup, mais mes tâches sur le Woglinde me retiennent. Et je ne suis pas sûre de pouvoir vous être très utile.
+
+  Je suis désolée, mais <w>je ne peux pas vous aider.<n>
+@@ 0009 Ouverture de la base de données
+
+$7                       Omega Byte Store, Inc.
+
+  Mademoiselle Uzuki,
+<n>
+  Merci de vous être abonnée au service de <r>base de données<n> d'Omega Byte Store.
+
+  Un domaine vous y a été attribué.
+
+  Ce service utilise la fonction d'inspection de votre PDA : il recueille certaines informations et les envoie régulièrement à notre serveur central.
+
+  Vous avez choisi les catégories <r>Gnosis<w> et <r>Mots-clés<w>.<n>
+
+  Pour utiliser ce service, enregistrez le plug-in Base de données joint à ce courriel.
+
+  <r>Un plug-in<w> s'ajoute au PDA pour lui donner de nouvelles fonctions.<n>
+
+  À votre demande, <w>il sera enregistré automatiquement à l'envoi de ce courriel.<n>
+
+  Il conservera ensuite les données dans la base, au fur et à mesure des besoins.
+
+        <y>━━━━━━━━━━━━━━━━<n>
+
+  @*<r>◆ Pour voir les données Gnosis, suivez ces menus.<p>
+$TREE Menu|U.M.N.|Données|Gnosis
+
+  @*<r>◆ Pour voir les mots-clés, suivez ces menus.<p>
+$TREE Menu|U.M.N.|Données|Mots-clés
+
+        <y>━━━━━━━━━━━━━━━━<n>
+<n>
+  À très bientôt chez Omega Byte Store.
+
+|{0c 15 15 15}◆{0c 18 18 18}◆{0c}   ◆{0c}(((◆{0c}000◆{0c}888◆{0c}@@@◆{0c}EEE◆{0c}HHH◆{0c}MMM◆{0c}PPP◆{0c}UUU◆{0c}XXX◆{0c}]]]◆{0c}```◆{0c}eee◆{0c}hhh◆{0c}mmm◆{0c}ppp◆{0c}uuu◆
+  Omega Byte Store, Inc.
+      Service clients
+      Contact : Renee Silveria
+|{0c}uuu◆{0c}ppp◆{0c}mmm◆{0c}hhh◆{0c}eee◆{0c}```◆{0c}]]]◆{0c}XXX◆{0c}UUU◆{0c}PPP◆{0c}MMM◆{0c}HHH◆{0c}EEE◆{0c}@@@◆{0c}888◆{0c}000◆{0c}(((◆{0c}   ◆{0c 18 18 18}◆{0c 15 15 15}◆
+@@ 0010 SmashCourt Tennis{#47} est sorti{#52}
+{0d 00}$1
+                      Je viens d'acheter SMASHCOURT TENNIS{#47} PRO TOURNAMENT, et c'est des heures de plaisir sans interruption !
+
+                      Il y a cinq modes de jeu, et l'on peut incarner plusieurs légendes du tennis du XXIe siècle.
+
+  On joue en simple ou en double, et on peut même échanger ses gains contre toutes sortes de prix.
+
+  Tous les gestes sont issus de la capture de mouvements : on ressent chaque service, chaque volée, chaque smash. Ah, j'oubliais : la balle réagit différemment sur terre battue, sur herbe et sur dur. On se croirait vraiment dans les plus grands tournois.
+
+  Mes amis et moi, on s'amuse comme des fous, et toi aussi tu vas adorer !
+@@ 0011 Voici Sprinkle
+
+$1<n>$7  Super ! J'étais sûre que tu marcherais ! Hi hi...
+
+  @*Je t'envoie le fichier nécessaire. <w><c>Enregistre<w> bien le <c>fichier<w> joint à ce courriel.<n>
+
+  C'est un plug-in nommé <c>Sprinkle<n>, distribué gratuitement par l'éditeur Magnelli Systems.
+
+  Je t'explique vite fait comment il marche.
+
+  Il profite des cycles inutilisés du PDA, sans gêner ses fonctions habituelles : il ne travaille que quand tu ne te sers pas de l'appareil.
+
+  Le résultat des calculs <w>est envoyé tout seul à Boris et à notre "serveur secret".<n>
+
+  Voilà l'idée générale de Sprinkle.
+
+  Allez, <w>au travail !<n> Enfin, c'est surtout le PDA qui va travailler, hein !
+
+  -Miyuki
+
+
+  P.S.
+  J'y arriverai peut-être même sans ton aide.
+@@ 0012 Investissement - Produits médicaux
+
+<n>$7  Sugiyama Securities <w>lance le <c>Fonds UM<w>, un nouveau fonds de placement<n> ouvert à tous par l'U.M.N.<n>
+
+$FUNDINTRO
+
+@*<w>[[20
+<c> 1. Hasegawa Biochemical
+]]
+  <n>Hasegawa Biochemical domine le marché médical depuis quelques années. Mais les résultats du premier semestre montrent que le numéro deux, Vector-Tenan, gagne du terrain. Le mois dernier, un porte-parole de Vector s'est demandé, au vu des travaux de son centre de recherche, si cette tendance allait s'arrêter net.
+
+  Selon la rumeur, le nouveau médicament issu de ces recherches soignerait bien mieux que les produits actuels.
+
+  <w>En investissant dans Hasegawa Biochemical, vous raccourciriez la mise au point de ce médicament.<n>
+
+      <r>━━━━━━━━━━━━━━━━━━<n>
+<w>
+@*[[20
+<c> 2. Vector-Tenan Pharmaceuticals
+]]
+  <n>Vector-Tenan Pharmaceuticals est une grande coentreprise du secteur, née de Vector Biotechnology (numéro deux) et de Tenan Pharmaceuticals (numéro trois).
+
+  Avant cette alliance, Tenan était réputé pour ses médicaments agissant sur l'énergie mentale, mais n'avait pas les moyens de les produire. Vector Biotechnology, avec sa maison mère Vector Industries, disposait d'usines et d'un solide réseau de distribution, mais manquait de talents pour créer des produits compétitifs.
+
+  Leurs forces se complétaient : elles se sont unies, avec un grand succès pour les deux.
+
+  Vector-Tenan prépare un nouveau produit agissant sur l'énergie mentale et veut ouvrir un laboratoire pour cela. <w>Investir dans Vector-Tenan stimulera sa croissance et la mise au point de nouveaux produits.<n>
+
+      <r>━━━━━━━━━━━━━━━━━━<n>
+<w>
+@*[[20
+<c> 3. Dawson Pharmaceuticals
+]]
+  <n>Dawson Pharmaceuticals est la plus ancienne société que nous recommandons cette fois, et la sixième du marché. Malgré les remous du secteur, son activité est stable et saine depuis de longues années. Sa force est simple : elle se spécialise dans les remèdes contre les altérations d'état.
+
+  Dans ce domaine, Dawson est sans rival. Ses remèdes sont réputés plus efficaces que ceux des autres, ce qui a fait le renom de la marque.
+
+  Si vous cherchez le placement le plus stable, nous vous conseillons Dawson Pharmaceuticals. Vous aiderez à la mise au point de son <w>nouveau remède contre les altérations d'état, dont on parle déjà. <n>
+
+      <r>━━━━━━━━━━━━━━━━━━<n>
+
+@*  <w>Le montant est le même quelle que soit la société choisie.<w>
+
+   [[15
+ Montant à investir : <c>500G
+   ]]
+
+$FUNDEND
+$SIG2
+@@ 0013 J'investis dans Hasegawa
+
+  @*<n>$7 Avec le métier que je fais, les remèdes de <c>Hasegawa Biochemical<n> m'ont souvent rendu service. Ils sont indispensables les jours où je passe une nuit blanche.
+
+  <w>J'espère que mon investissement aidera Hasegawa à mettre au point un remède encore plus puissant.<n>
+
+@@ 0014 J'investis dans Vector
+
+$7  J'investis dans <c>@*Vector-Tenan Pharmaceuticals<w>.<n>
+
+  J'espère que cela enrichira leur gamme de produits comme le Pack éther.
+
+@@ 0015 J'investis dans Dawson
+
+@*$7<n>  L'offre que j'ai reçue semblait valoir la peine, alors j'y ai réfléchi un peu plus.
+
+  <w>J'ai décidé d'investir dans <c>Dawson Pharmaceuticals<w><n>, car j'aurai sans doute besoin un jour de leurs remèdes contre les altérations d'état.
+@@ 0016 Quelle déception...
+
+$7<v>  Quoiiiiiiiii ? Tu es sérieeeeeeuse ?
+
+  Quelle déception. Je suis un peu triste. Mais ton travail a l'air prenant, alors on n'y peut rien. Je renonce pour cette fois. Je t'enverrai l'arme de KOS-MOS quand elle sera prête.
+
+  Allez, bon courage pour ton travail.
+
+  -Miyuki
+
+
+  P.S.
+  Moi, au bureau, je m'en sors trèèèès bien toute seule !!
+@@ 0017 Plug-in EVS
+
+  $7 Je vous envoie la nouvelle version de l'<r>EVS (Simulateur Environnemental)<n>.
+
+  L'EVS calcule les valeurs numériques du milieu observé et reproduit des cartes imaginaires.
+<w>
+@* [[21
+ <c>Les cartes suivantes sont disponibles :
+ ├
+ ● Simulateur de KOS-MOS
+ ● Woglinde
+ ● Astéroïde Pleroma
+ ]]
+
+  L'EVS (Simulateur Environnemental) sera <r>enregistré<w> à l'envoi de ce courriel<w>.<v>
+
+        <y>━━━━━━━━━━━━━━━━<n>
+
+  <r>◆ Vous pourrez ensuite utiliser l'EVS (Simulateur Environnemental).
+<p>
+$TREE Menu|U.M.N.|EVS
+
+        <y>━━━━━━━━━━━━━━━━<n>
+
+  @*Pour cela, il faut relier le PDA à la plaque. <w>Placez votre personnage sur la plaque EVS.<n>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Dans les conditions indiquées ci-dessus, appuyez sur la touche Triangle : le menu principal s'ouvre et l'EVS de l'U.M.N. est utilisable.
+
+        <y>━━━━━━━━━━━━━━━━<n>
+
+  <r>@*◆ Vous pouvez vérifier ici que l'EVS est bien installé.<n>
+<p>
+$TREE Menu|U.M.N.|Plug-in
+
+        <y>━━━━━━━━━━━━━━━━<n>
+
+  Un courriel vous préviendra quand de nouvelles cartes seront accessibles.<w>
+
+$SIG3
+@@ 0018 Dividende de Hasegawa
+
+$7  À qui de droit,
+
+                          Sugiyama Securities
+<n>
+  <c>Hasegawa Biochemical<n> récolte avec le Medkit MAX le fruit de ses recherches. Moins d'une semaine après sa sortie, le Medkit P a perdu la première place des ventes, mettant fin à son long règne.
+
+  Tous ses utilisateurs devraient bientôt passer au Medkit MAX.
+
+  <w>Ce succès tient au bon usage de votre investissement, et à la rapidité avec laquelle la demande a changé.<n>
+  <w>
+@* [[19
+     Dividende de ce placement
+ ---
+Objet : <c>Medkit P <w>x 5
+ ]]
+<n>
+  L'arrivée du Medkit MAX a aussi lancé une guerre des prix. <w>Ils ont tous baissé de 10 pour cent<n>.
+$SIG2
+@@ 0019 Dividende de Vector
+
+$7  À qui de droit,
+
+                          Sugiyama Securities
+<n>
+  <c>Vector-Tenan Pharmaceuticals<n> vient d'annoncer l'achèvement du Dämmerung DRL, son laboratoire de recherche en construction depuis quelque temps.
+
+  Le laboratoire New Sendai de Tenan et le centre de R&D de Vector Biotechnology collaborent désormais à plusieurs projets.
+
+  Selon des sources bien informées, certains devraient bientôt donner de bons résultats.
+
+  Grâce à cette coopération au sein du groupe Vector, de nouveaux produits devraient vite arriver sur le marché.
+
+  Des fonds importants ont permis de gagner trois mois sur le chantier. Le temps de recherche, et celui nécessaire pour acquérir les connaissances, en ont été réduits d'autant.
+
+  <w>Tout cela, c'est grâce à votre investissement.
+<w>
+ @*[[19
+    Dividende de ce placement
+ ---
+Objet : <c>Pack éther P <w>x 5
+ ]]
+<n>
+  À la suite de cette annonce, toutes les autres sociétés ont baissé leurs prix. <w>Le prix de cet objet a lui aussi baissé d'environ 10 pour cent partout<n>.
+$SIG2
+@@ 0020 Dividende de Dawson
+
+$7  À qui de droit,
+
+                          Sugiyama Securities
+<n>
+  <c>Dawson Pharmaceuticals<n> met en vente son remède contre les altérations d'état, dont on parlait depuis quelque temps.
+
+  Selon son porte-parole, il est devenu un succès deux jours à peine après sa sortie. Hasegawa Biochemical, jusque-là en tête, passe deuxième. <w>Ce renversement est entièrement dû à votre investissement.
+<w>
+ @*[[19
+    Dividende de ce placement
+ ---
+Objet : <c>Réanimateur <w>x 5
+ ]]
+<n>
+  Toutes les sociétés ont donc baissé leurs prix. <w>Ils sont partout 10 pour cent plus bas qu'avant<n>.
+$SIG2
+@@ 0021 Votre aide serait la bienvenue
+$7<n>
+  Merci de bien vouloir participer à la recherche. Mais il y a une chose que je dois d'abord vous dire.
+
+  Dans environ 1200 secondes, l'I.A. en question sera terminée. Eh oui. <w>Le compte à rebours a déjà commencé, et il reste peu de temps.<n>
+
+  Je ne crois pas vous l'avoir dit dans mon courriel précédent. Pardonnez cet oubli.
+
+  Voici en quelques mots comment nous allons procéder. Nous surveillons Mercury jour et nuit. Nous savons à quelle heure l'intrusion doit avoir lieu, mais nous restons prudents.
+
+  @*<w>Je vous enverrai un courriel dès que l'intrus sera connecté.<n>
+
+  <w>Servez-vous de votre I.A. pour trouver son nœud d'accès. Si vous n'êtes pas sûre, donnez-moi une position approximative.<n>
+
+  Nous y enverrons nos enquêteurs. Nous pourrons ainsi resserrer l'étau autour du coupable.<w>
+
+$SIG1
+@@ 0022 Dommage
+$7<n>@*
+  Il est vraiment dommage que vous ne puissiez pas nous aider dans cette enquête. Mais vous avez votre propre travail, on n'y peut rien.
+
+  Concentrez-vous sur vos tâches ; nous chercherons l'intrus nous-mêmes.
+
+  P.S.
+  Si jamais vous appreniez quelque chose sur lui, prévenez-nous.<w>
+
+$SIG1
+@@ 0023 Collection automne-hiver 4767
+
+$1  Mademoiselle Uzuki,
+<t>
+|     ┏━━━━━━━━━━━━━━━┓
+|     ┃{0b}{0d 00}{19 03}La collection automne-hiver   <t>┃
+|     ┃{0b}{0d 00}{19 03}de Made in Galaxy sera en     <t>┃
+|     ┃{0b}{0d 00}{19 03}vente le 1er septembre 4767.  <t>┃
+| ┏━┻━━━━━━━━━━━━━┳━┛
+| ┃{0b}{0d 00}{19 03}Vos marques préférées de la   <t>┃
+| ┃{0b}{0d 00}{19 03}boutique "Confetti", celles   <t>┃
+| ┃{0b}{0d 00}{19 03}que vous avez déjà achetées,  <t>┃
+| ┃{0b}{0d 00}{19 03}arrivent aussi chez nous cet  <t>┃
+| ┃{0b}{0d 00}{19 03}automne.                      <t>┃
+| ┗━┳━━━━━━━━━━━━━┻━┓
+|     ┃{0b}{0d 00}{19 03}Nous vous attendons avec      <t>┃
+|     ┃{0b}{0d 00}{19 03}plaisir sur le réseau !       <t>┃
+|     ┗━━━━━━━━━━━━━━━┛
+
+|@* ╋━━┳━━━━━━━━━━━━━┳━━╋
+|       ┃{0b}{0d 00}{19 03}       Prêt-à-porter<t>      ┃
+| ╋━━┻━━━━━━━━━━━━━┻━━╋
+|   {0b}{0d 00}{19 03}Simons & Blancchino<t>
+| ╋ {0b}{0d 00}{19 03}Nathanian<t>                            ╋
+| {0b}{0d 00}{19 03}Costume General<t>
+| ╋ {0b}{0d 00}{19 03}Mestel<t>                               ╋
+| {0b}{0d 00}{19 03}AFV<t>
+| ╋ {0b}{0d 00}{19 03}Hiro Kurino<t>                          ╋
+| {0b}{0d 00}{19 03}Hazel & Mujik<t>
+| ╋ {0b}{0d 00}{19 03}Clara Sun<t>                            ╋
+| {0b}{0d 00}{19 03}Thriman & Elvis<t>
+| ╋━━━━━━━━━━━━━━━━━━━╋
+@@ 0024 Tekken{#49}4
+$1
+
+
+
+
+
+
+
+
+
+
+
+@*<w>  Salut Shion,
+
+  Je t'envoie une photo de mon dernier combat au <r>King of Iron Fist Tournament<w> ! Il n'avait aucune chance... J'étais bien trop fort et trop habile pour lui !
+
+  Mon fils, <r>Jin<w>, sera peut-être un adversaire plus digne de moi.
+
+  Je te tiens au courant, et j'espère te revoir bientôt.
+
+  <r>-Kazuya
+
+@@ 0025 Investissement - Secteur primaire
+
+  <n>$1 Voici des nouvelles du <w>Fonds UM<n>, le fonds de placement que propose <c>Sugiyama Securities<n>.
+
+$FUNDINTRO
+<w>
+@*[[20
+<c> 1. Venture Link
+]]
+<n>  Venture Link propose à tout l'univers son générateur de particules. Issu de la recherche sur les particules Rigel, il réunit un petit accélérateur très efficace et économe en énergie.
+
+  La société a achevé la mise au point d'un accélérateur de particules Rigel au bon rapport coût-efficacité.
+
+  <w>On suppose que l'arme à rayon préparée par Vector Industries l'utilisera aussi.<n>
+
+      <r>━━━━━━━━━━━━━━━━━━<n>
+<w>
+@*[[20
+<c> 2. Tesla Instruments
+]]
+<n>  En part de marché, Tesla Instruments est premier pour les puces de commande des robots polyvalents et cinquième pour les semi-conducteurs polyvalents.
+
+  <w>Les deux leaders de la robotique, Vector Industries et Hyams, utilisent ses commandes dans leurs produits.<n>
+
+      <r>━━━━━━━━━━━━━━━━━━<n>
+<w>
+@*[[20
+<c> 3. Chemical Union Distribution Center
+]]
+<n>  Le Chemical Union Distribution Center (C.U.D.C.) a été créé par plusieurs sociétés pharmaceutiques, pour fluidifier la distribution et réduire les coûts.
+
+  <w>Parmi les dix-sept fondatrices figurent Vector-Tenan Pharmaceuticals, Dawson Pharmaceuticals et Hasegawa Biochemical.<n>
+
+  Un plan est en cours pour rendre ce centre plus efficace.
+
+      <r>━━━━━━━━━━━━━━━━━━<n>
+
+  @*<w>Le montant est le même quelle que soit la société choisie.<w>
+
+   [[15
+ Montant à investir : <c>1000G
+   ]]
+<n>
+$FUNDEND
+$SIG2
+@@ 0026 J'investis dans Venture Link
+
+$1
+@*<n>  Si Vector s'intéresse à son accélérateur de particules Rigel, c'est que Venture Link maîtrise bien sa technologie. On en entendra sûrement bientôt parler.
+
+  <w>J'ai donc décidé d'investir dans <c>Venture Link<w>.
+@@ 0027 J'investis dans Tesla
+
+<n>$1  Si Tesla commence à fournir Hyams, c'est que ses circuits intégrés sont compétitifs. Et sa grosse part de marché compte aussi.
+
+  <w>Cette fois, j'investis dans <c>Tesla Instruments<w>.
+@@ 0028 J'investis dans C.U.D.C.
+
+@*$1<w>  Si ce nouveau plan aboutit, le prix des produits médicaux devrait chuter<n>, et ils me seront sûrement utiles pendant ce voyage.<v>
+
+<w>  J'investis dans <c>Chemical Union Distribution Center (C.U.D.C.)<w><w>.<v>
+
+@@ 0029 Intrus confirmé
+
+$7<v>  L'intrus vient de se connecter.
+
+  Accédez au Dämmerung et à la Seconde Division R&D par le réseau de Vector N.S.S.
+
+  Pour y entrer, il faut donner un code d'accès au <w>"gardien"<v>.
+
+  Le code est <w>AHQ9Y5L336GV<v>.
+
+  De notre côté, nous continuons la surveillance.
+
+  Nous comptons sur vous.<w>
+
+$SIG1
+@@ 0030 Liste des lieux suspects
+
+$7  <n>L'intrus n'est pas passé par les installations de l'administration. Il s'est sans doute relié directement à l'U.M.N. <w>depuis un lieu équipé d'un grand appareil de communication laser.<n>
+
+  Ce genre d'appareil consomme beaucoup. <w>Seuls une planète, un astéroïde ou un satellite producteur d'énergie peuvent l'alimenter.<n>
+
+  Deux lieux de ce secteur conviennent : l'<r>Astéroïde Lutz<w>, où Hamilton extrait du minerai, et le<r> Satellite énergétique LS13<w> de Light Spindle.<n>
+
+  Il peut aussi s'agir de l'un des <r>cargos spatiaux<w> amarrés à Lutz<n>. (Un laser peut passer par le moyeu du quai et être commandé à distance.)<w>
+
+         <y>━━━━━━━━━━━━━━━<n>
+<w>
+@*[[19
+Lieu 1 : <c>Astéroïde Lutz
+├
+・Propriétaire :
+  <n>Hamilton Heavy Industries
+---
+・Usage :
+  <n>Extraction des ressources de la
+  <n>planète gazeuse Zol (hélium 3,
+  <n>hydrogène, méthane, etc.)
+---
+・Employés :
+  <n>337
+---
+・Connexion au réseau :
+  <n>Émetteur laser
+---
+・Système de sécurité :
+  <n> 2 vaisseaux armés sans porte
+  <n> 6 croiseurs spatiaux
+  <n>12 Auto-Techs
+  <n> 2 canons électromagnétiques
+]]<n>
+<n>
+  <w>Les installations sont automatisées par une I.A. ; <n>les humains ne font que la gérer.
+
+  <w>C'est le lieu le mieux pourvu en logements et en loisirs. <n>Mais le plus étonnant, c'est sa défense. La Charte fédérale limite peu l'armement des entreprises, mais cela paraît tout de même excessif. Il est vrai que la prudence est de mise : les planètes minières attirent les yakuzas.
+
+  <w>Le terminal U.M.N. est à la pointe.<n>
+
+  Avec un tel arsenal, on s'y sent en sécurité. <w>Mais il est difficile de s'en échapper<n>. <w>Un vaisseau en fuite serait à coup sûr abattu par les canons.<n>
+
+  Cela dit, notre intrus est prévoyant : il pourrait <w>déjouer ces défenses<n>.
+
+          <y>━━━━━━━━━━━━━━━<n>
+<w>
+@*[[20
+Lieu 2 : <c>Satellite énergétique LS13
+├
+・Propriétaire :
+  <n>Light Spindle
+---
+・Usage :
+  <n>Production d'électricité
+---
+・Employés :
+  <n>0
+---
+・Connexion au réseau :
+  <n>Émetteur laser
+---
+・Système de sécurité :
+  <n>Société de surveillance,
+  <n>24 heures sur 24
+]]<n>
+<n>
+  Ce satellite est géré par une I.A. Une équipe de Light Spindle vient l'entretenir une fois par semaine. Le logement, réservé à l'équipe, n'a rien d'extraordinaire. La connexion à l'<w>U.M.N. ne pose aucun problème, même pour une I.A. pirate<n>.
+
+  Personne ne pourrait vivre longtemps caché dans un lieu si étroit. <w>L'intrus accosterait plutôt le satellite en vaisseau pour se connecter<n>. Mais le carburant lui coûterait cher.
+
+  <w>Un vaisseau qui s'en approcherait hors plan de vol aurait du mal à passer inaperçu<n>.
+
+  <w>Cette piste n'est pas très convaincante.<n>
+
+        <y>━━━━━━━━━━━━━━━<n>
+<w>
+
+@*[[19
+Lieu 3 : <c>Cargo sur l'astéroïde Lutz
+├
+・Propriétaire :
+  <n>Selon le cargo
+---
+・Usage :
+  <n>Transport du minerai
+---
+・Connexion au réseau :
+  <n>Appareil relié à la plaque EC
+---
+・Système de sécurité :
+  <n>Selon l'équipement du cargo
+]]<n>
+<n>
+  La connexion est à peu près la même que sur Lutz : un cargo peut passer par le réseau de l'astéroïde et commander le laser. <w>Mais une autre piste que Lutz est à peine plus probable, car il n'aurait pas le temps de trouver une issue.<n>
+
+        <y>━━━━━━━━━━━━━━━<n>
+
+  @*<w>Pour moi, <w>l'Astéroïde Lutz est le lieu le plus probable<n>.
+

@@ -1,0 +1,44 @@
+id,context,original,text
+8602:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8602:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8602:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8602:113,Joachim,[Joachim]Hmm? Who are you? This isn't a place\nfor children.<f>,[Joachim]Hmm ? Qui es-tu ? Les enfants\nn'ont rien à faire ici.<f>
+8602:115,MOMO,"[MOMO]Uh, um, I'm sorry, I got lost.<f>","[MOMO]Euh... Hum... Je suis désolée,\nje suis perdue.<f>"
+8602:117,Joachim,"[Joachim]You're not very good at lying, young\nlady.<f>","[Joachim]Tu n'es pas une très bonne\nmenteuse, jeune fille.<f>"
+8602:119,Joachim,[Joachim]Do you think you could give me a\nhand?<f>,[Joachim]Penses-tu pouvoir m'aider ?<f>
+8602:121,MOMO,"[MOMO]Oh, okay!<f>","[MOMO]Oh, ok !<f>"
+8602:123,MOMO,"[MOMO]What kind of research are you\ndoing, Professor?<f>","[MOMO]Quelle sorte de recherche\nfaites-vous, Professeur ?<f>"
+8602:125,Joachim,[Joachim]Hm?<f>,[Joachim]Hm ?<f>
+8602:127,Joachim,"[Joachim]Actually, I'm making a Realian like\nyou.<f>","[Joachim]En fait, je fabrique un Realian\ncomme toi.<f>"
+8602:129,MOMO,[MOMO]What?! I-I'm not a--<f>,[MOMO]Quoi ? Je... Je ne suis pas un...<f>
+8602:131,Joachim,[Joachim]You don't have to hide it. I can tell.<f>,[Joachim]Tu n'as pas à le cacher.\nCa se voit.<f>
+8602:133,Joachim,[Joachim]I lost my daughter to illness.<f>,[Joachim]J'ai perdu ma fille à cause\nd'une maladie.<f>
+8602:135,Joachim,"[Joachim] I thought that if I could retrieve\nher consciousness,<f>","[Joachim]Je pensais que si je pouvais\nrécupérer sa conscience,<f>"
+8602:137,Joachim,[Joachim]I might be able to return her to life.<f>,[Joachim]je pourrais la ramener à la vie.<f>
+8602:139,Joachim,"[Joachim]So I studied the U.M.N., the Zohar,\nand U-DO for that purpose.<f>","[Joachim]Alors j'ai étudié l'U.M.N.,\nle Zohar, et U-DO dans ce but.<f>"
+8602:141,MOMO,[MOMO]Reviving the consciousness of the\ndead?<f>,[MOMO]Ranimer la conscience des morts ?<f>
+8602:143,Joachim,"[Joachim]Yes. The Unus Mundus Network, just\nas its name implies,<f>","[Joachim]Oui. L'Unus Mundus Network, tel\nque son nom l'indique,<f>"
+8602:145,Joachim,[Joachim]is a collective subconscious that's\nexisted since the moment the\nuniverse was born.<f>,[Joachim]est un subconscient collectif\nqui existe depuis la naissance\nde l'univers.<f>
+8602:147,Joachim,"[Joachim]It's a fundamental part of nature.\nThrough my research of the\nZohar,<f>","[Joachim]C'est une partie fondamentale de\nla nature. Au cours de mes\nrecherches sur le Zohar,<f>"
+8602:149,Joachim,[Joachim]I discovered the existence of what\nappears to be human consciousness\nwithin the U.M.N.<f>,[Joachim]j'ai découvert l'existence de ce\nqui semble être la conscience\nhumaine au sein de l'U.M.N..<f>
+8602:151,Joachim,"[Joachim]Consciousnesses are born from the\nU.M.N., and they return to the U.M.N.<f>","[Joachim]Les consciences naissent de\nl'U.M.N., et retournent à l'U.M.N..<f>"
+8602:153,Joachim,"[Joachim]If I could discover that process, I could\nfulfill my wish.<f>","[Joachim]Si je pouvais découvrir ce\nprocessus, je pourrais réaliser\nmon vœu.<f>"
+8602:155,Joachim,[Joachim]But my daughter's consciousness has\ndisappeared.<f>,[Joachim]Mais la conscience de ma fille\na disparu.<f>
+8602:157,Joachim,[Joachim]The new consciousness which is\ngrowing is not hers.<f>,[Joachim]La nouvelle conscience qui grandit\nn'est pas la sienne.<f>
+8602:161,Joachim,[Joachim]But I think that's all right.<f>,[Joachim]Mais je crois que ça va aller.<f>
+8602:163,Joachim,[Joachim]This child will surely become the hope\nof all Realians.<f>,[Joachim]Cette enfant deviendra l'espoir\nde tous les Realians.<f>
+8602:165,Joachim,[Joachim]That hope may become a way to stop\nthe looming threat of the expansion\nof the universe.<f>,[Joachim]Cet espoir pourrait devenir un\nmoyen d'arrêter la menace imminente\nde l'expansion de l'univers.<f>
+8602:167,Joachim,[Joachim]Our second daughter. I'm sure Sakura\nwould have wanted that.<f>,[Joachim]Notre seconde fille. Je suis sûr\nque Sakura l'aurait voulu.<f>
+8602:169,MOMO,[MOMO]Her name was Sakura?<f>,[MOMO]Elle s'appelait Sakura ?<f>
+8602:171,Joachim,"[Joachim]Yes. My wife and I came up with the\nname together. She was a cute child,\njust like you.<f>","[Joachim]Oui. Ma femme et moi l'avons\nchoisi ensemble. Elle était\nadorable, tout comme toi.<f>"
+8602:173,Joachim,[Joachim]This world must continue to exist for\nyou and others.<f>,[Joachim]Ce monde doit continuer d'exister\npour toi et les autres.<f>
+8602:175,Joachim,[Joachim]I must stop them.<f>,[Joachim]Je dois les arrêter.<f>
+8602:177,MOMO,[MOMO]Who?<f>,[MOMO]Qui ?<f>
+8602:179,Joachim,"[Joachim]Oh, I'm sorry for making you listen to\nthe ramblings of an old man.<f>","[Joachim]Oh, je suis désolé de t'avoir\nfait écouter les divagations\nd'un vieil homme.<f>"
+8602:181,Joachim,"[Joachim]Now, go. I'm sure there are people\nworried about you.<f>","[Joachim]Maintenant, va. Je suis sûr que\ndes personnes s'inquiètent à\nton sujet.<f>"
+8602:183,MOMO,[MOMO]Daddy...<f>,[MOMO]Papa...<f>
+8602:185,Jr.,"[Jr.]MOMO, are you okay?<f>","[Jr.]MOMO, tu vas bien ?<f>"
+8602:187,MOMO,[MOMO]I talked with Daddy. He called me his\nsecond daughter.<f>,[MOMO]J'ai parlé à Papa. Il m'a appelé\nsa seconde fille.<f>
+8602:189,MOMO,[MOMO]He said he's going to protect the\nworld for us.<f>,[MOMO]Il a dit qu'il allait protéger\nle monde pour nous.<f>
+8602:191,MOMO,[MOMO]I-I...<f>,[MOMO]Je... Je...<f>
+8602:193,Jr.,"[Jr.]Yeah. I'm happy for you, MOMO.<f>","[Jr.]Ouais. Je suis content pour toi,\nMOMO.<f>"

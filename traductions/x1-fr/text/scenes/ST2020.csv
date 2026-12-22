@@ -1,0 +1,30 @@
+id,context,original,text
+ST2020:120,Allen,"Well, I'm going to go back to the Elsa to check on KOS-MOS.
+","Je retourne sur l'Elsa pour faire des vérifications sur KOS-MOS.
+"
+ST2020:94,Allen,Are you sure you will be all right? Chief...,Vous êtes sûre que ça va aller ? Chef...
+ST2020:121,Shion,Yeah...sorry for losing it earlier.,Oui... désolé de m'être emportée tout à l'heure.
+ST2020:101,Shion,I don't...have very good memories of thunder...,Je n'ai pas... de bons souvenirs du tonnerre...
+ST2020:99,Allen,Chief...,Chef...
+ST2020:102,Shion,"I'm a little tired, so maybe I'll rest at a hotel in City Sector 27. I'll go to the Elsa after I get a little rest. Please take care of KOS-MOS until then.","Je suis fatiguée, alors je vais peut-être aller me reposer dans un hôtel dans le Secteur 27 de la Ville. Je retournerai ensuite sur l'Elsa. Prends bien soin de KOS-MOS en attendant."
+ST2020:92,Allen,All right.,D'accord.
+ST2020:119,Allen,"Um, Chief?","Hum, Chef ?"
+ST2020:109,Allen,Please don't push yourself too hard.,N'en faites pas trop.
+ST2020:123,Shion,"Yes, I know.","Oui, je sais."
+ST2020:98,ST2020.<init>,Caught a small fish!,Vous avez attrapé un petit poisson !
+ST2020:96,ST2020.<init>,Caught a big fish!,Vous avez attrapé un gros poisson !
+ST2020:105,ST2020.<init>,Nothing...,Rien...
+ST2020:97,ST2020.<init>,Caught a fish that looks familiar.,Vous avez attrapé un poisson qui vous semble familier.
+ST2020:124,ST2020.<init>,You can catch fish if you use the /[color(0x329bbe)]Fish Detector/[color(0x808080)].,Vous pouvez attraper des poissons si vous utilisez le /[color(0x329bbe)]Détecteur de Poissons/[color(0x808080)].
+ST2020:100,ST2020.<init>,Go catch fish?,Aller attraper des poissons ?
+ST2020:106,MOMO,"Oh, Ziggy!","Oh, Ziggy !"
+ST2020:103,Shion,Is there something wrong?,Quelque chose ne va pas ?
+ST2020:104,Ziggy,"No, I just came to see how you were doing...","Non ça va, je venais juste voir comment vous alliez..."
+ST2020:110,Jr.,"Sure that's what you say, but the real reason why you came here is because you wanted to play, right?","Ca c'est ce que tu dis, mais la vérité c'est que tu es venu ici parce que tu voulais jouer avec nous, pas vrai ?"
+ST2020:93,Ziggy,Are you all right? You don't look well.,Ca va ? Tu n'as pas l'air bien.
+ST2020:107,Shion,"Oh, it's nothing really. I'm completely fine.","Oh, ce n'est rien. Je vais très bien."
+ST2020:108,Ziggy,"Okay. If you say so, but it's better not to push yourself too much.","Ok. Si tu le dis, mais il vaut mieux ne pas trop t'épuiser."
+ST2020:118,ST2020.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST2020:122,ST2020.KickEvent,"Yes
+No","Oui
+Non"

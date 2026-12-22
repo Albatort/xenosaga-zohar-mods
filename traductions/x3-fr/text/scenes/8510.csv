@@ -1,0 +1,17 @@
+id,context,original,text
+8510:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8510:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8510:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8510:113,Allen,[Allen]Things don't look very friendly here.<f>,[Allen]Ca n'a pas l'air très amical ici.<f>
+8510:115,Shion,[Shion]No surprise there. The Federation\nfront line is only twenty kilometers\naway.<f>,[Shion]Ce n'est pas surprenant. La ligne\nde front de la Fédération n'est\nqu'à vingt kilomètres.<f>
+8510:117,Shion,"[Shion]$zoom15,16;Although, the fact that they haven't\ndeclared martial law yet must\nmean they're not too concerned.$zoom16;<f>","[Shion]$zoom15,16;Quoique le fait qu'ils n'ont pas\nencore déclaré la loi martial montre\nqu'ils ne sont pas trop inquiétés.$zoom16;<f>"
+8510:119,Allen,[Allen]Why doesn't the Federation just\nattack?<f>,[Allen]Pourquoi la Fédération n'attaque\npas tout simplement ?<f>
+8510:121,Shion,[Shion]They can't.<f>,[Shion]Ils ne peuvent pas.<f>
+8510:123,Shion,[Shion]The Realian troops that compose\nthe Federation's main force can't\nbe used.<f>,[Shion]Les troupes Realians qui composent\nla principale force de la Fédération\nne peuvent être utilisées.<f>
+8510:125,Allen,[Allen]Why not?<f>,[Allen]Pourquoi pas ?<f>
+8510:127,Shion,[Shion]Have you forgotten?<f>,[Shion]Tu as oublié ?<f>
+8510:129,Shion,[Shion]The U-TIC Organization has the\nability to make Realians lose\ncontrol.<f>,[Shion]L'Organisation U-TIC a la capacité\nde rendre les Realians\nincontrôlables.<f>
+8510:131,Shion,[Shion]Though I don't think they've\nbeen able to expand to the whole\nstar cluster.<f>,[Shion]Bien que je ne pense pas qu'ils\naient pu s'étendre dans toute\nla galaxie.<f>
+8510:133,Allen,[Allen]The Song of Nephilim!<f>,[Allen]La Chanson de Nephilim !<f>
+8510:135,Shion,"[Shion]Yes. On top of that, there are\na lot of civilians here, as well as\nthe Zohar.<f>","[Shion]C'est ça. En plus, il y a beaucoup\nde civils ici, ainsi que le Zohar.<f>"
+8510:137,Shion,[Shion]They can't just hit the city with\ninterstellar weapons.<f>,[Shion]Ils ne peuvent pas tirer sur\nla ville avec des armes\ninterstellaires.<f>

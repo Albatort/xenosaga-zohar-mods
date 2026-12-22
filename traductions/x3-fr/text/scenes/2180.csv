@@ -1,0 +1,33 @@
+id,context,original,text
+2180:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2180:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2180:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2180:140,"talk.Msg, talk window",Move?<f>,Utiliser l'ascenseur ?<f>
+2180:142,"talk.Msg, talk window",Open communications to Jr.?<f>,Contacter Jr. ?<f>
+2180:143,"talk.Msg, talk window",Open communications to Shion?<f>,Contacter Shion ?<f>
+2180:144,"talk.Msg, talk window",Unable to open communications.,Communication impossible.
+2180:145,"talk.Msg, talk window",Place a hand on the pedestal?<f>,Poser une main sur le piédestal ?<f>
+2180:148,Shion,[Shion]The blue light disappeared!\nIs there insufficient energy\nto control the blue light?,[Shion]La lumière bleue a disparu !\nIl n'y aurait pas assez d'énergie\npour réguler la lumière bleue ?
+2180:149,Shion,[Shion]That device in the center area\nis amplifying the blue light's\nenergy.,[Shion]L'appareil au centre amplifie\nl'énergie de la lumière bleue.
+2180:151,Jr.,[Jr.]That device in the center area\nis amplifying the blue light's\nenergy.,[Jr.]Le dispositif au centre amplifie\nla lumière bleue.
+2180:153,Jr.,[Jr.]The blue light disappeared!\nDoes it need more energy\nto control the blue light?,[Jr.]La lumière bleue a disparu !\nFaudrait-il plus d'énergie pour\nréguler la lumière bleue ?
+2180:154,Shion,[Shion]Blue particles...,[Shion]Des particules bleues...
+2180:155,KOS-MOS,"[KOS-MOS]Shion, I detect energy amplification of the\nsame level as the previous device.","[KOS-MOS]Shion, je détecte une amplification d'énergie\ndu même niveau que l'appareil précédent."
+2180:156,Shion,"[Shion]I see. With this, we can control the\nblue light at a distance.","[Shion]Je vois. Avec ça, on peut contrôler\nla lumière à distance."
+2180:157,Jr.,[Jr.]Blue particles...,[Jr.]Des particules bleues...
+2180:158,MOMO,"[MOMO]Jr., there's energy amplification of the\nsame level as that previous device.","[MOMO]Jr., il y a une amplification d'énergie du\nmême niveau que le dispositif précédent."
+2180:159,Jr.,[Jr.]I see. This means we can control\nthe blue light from a distance.,[Jr.]Je vois. Ce qui veut dire qu'on peut\ncontrôler la lumière à distance.
+2180:160,Shion,[Shion]What's this? It looks like\nsome sort of device.,[Shion]Qu'est-ce que c'est ? Ca a l'air\nd'être une sorte d'appareil.
+2180:162,Shion,[Shion]There doesn't seem to be anything special about it.,[Shion]Ca n'a rien de spécial.
+2180:163,Shion,[Shion]What's this blue light?,[Shion]C'est quoi cette lumière bleue ?
+2180:164,Shion,[Shion]Can it take human weight?,[Shion]Est-ce que ça peut supporter le\npoids d'un humain ?
+2180:165,Shion,[Shion]It looks safe.,[Shion]Ca a l'air sans danger.
+2180:166,Shion,"[Shion]The same sort of device is here, too.",[Shion]Il y a le même genre d'appareil ici.
+2180:167,Shion,[Shion]But it looks like this one\nhas a switch.,[Shion]Mais celui-ci a un interrupteur.
+2180:168,Shion,[Shion]The blue light disappeared!,[Shion]La lumière bleue a disparu !
+2180:169,Shion,"[Shion]Hey, Jr.!","[Shion]Hé, Jr. !"
+2180:170,Jr.,"[Jr.]They're not gonna let us go back, huh...","[Jr.]Ils ne vont pas nous laisser rentrer, hein..."
+2180:171,Jr.,"[Jr.]Shion, can you hear me?","[Jr.]Shion, tu m'entends ?"
+2180:172,Jr.,"[Jr.]<s9>...<w20><s4>Gotcha. If we use the device,\nwe can control the blue light?","[Jr.]<s9>...<w20><s4>Pigé. En utilisant l'appareil, nous pourrons\ncontrôler la lumière bleue ?"
+2180:173,Jr.,[Jr.]Let's give it a try.,[Jr.]Ca vaut le coup d'essayer.
+2180:174,Jr.,"[Jr.]When two blue lights interfere with each other,\nit looks like one of them gets destroyed.","[Jr.]Lorsque deux lumières bleues interfèrent,\non dirait que l'une d'elles est détruite."

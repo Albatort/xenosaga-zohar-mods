@@ -1,0 +1,10 @@
+id,context,original,text
+8068:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8068:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8068:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8068:113,Gaignun,[Gaignun]Where am I?<f>,[Gaignun]Où suis-je ?<f>
+8068:116,Gaignun,[Gaignun]What? G-get away!\nStop! Stay back!<f>,[Gaignun]Quoi ? Allez vous-en !\nArrêtez ! N'approchez pas !<f>
+8068:118,Gaignun,[Gaignun]Stop! Stop it! Stop it!\nDon't touch me!<f>,[Gaignun]Stop ! Non ! Arrêtez !\nNe me touchez pas !<f>
+8068:120,Gaignun,[Gaignun]Stop it! Don't talk to me! I refuse\nto acknowledge you! Stop\ntalking to me!<f>,[Gaignun]Arrêtez ! Ne me parlez pas ! Vous\nn'existez pas ! Arrêtez\nde me parler !<f>
+8068:122,Gaignun,[Gaignun]Stop it! I won't do what you\nwant! I-I...<f>,[Gaignun]Arrêtez ! Je ne ferais pas ce\nque vous voulez ! Je... je...<f>
+8068:124,Gaignun,[Gaignun]U...U-DO<f>,[Gaignun]U... U-DO<f>

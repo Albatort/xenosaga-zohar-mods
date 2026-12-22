@@ -1,0 +1,16 @@
+id,context,original,text
+E2_KML06:0,bat.namePut,$zoom13;5.66mm U-TIC Shell (Pierce),$zoom13;Obus 5.66mm U-TIC (Perforant)
+E2_KML06:1,bat.namePut,$zoom13;Hyams M87R (Pierce),$zoom13;Hyams M87R (Perforant)
+E2_KML06:2,bat.namePut,$zoom13;EAP Shell (Beam),$zoom13;Obus EAP (Rayon)
+E2_KML06:3,bat.msgPut,$zoom15;$colc0c0c0;Read the target's vitality.\n$col7AF9FB;Physical attack power increased.,$zoom15;$colc0c0c0;Permet de voir la vitalité de la cible.\n$col7AF9FB;Augmentation de la puissance des attaques \nphysiques.
+E2_KML06:4,bat.msgPut,$zoom15;$colc0c0c0;Read the target's mind.\n$col7AF9FB;Ether attack power increased.,$zoom15;$colc0c0c0;Lire l'esprit de l'adversaire.\n$col7AF9FB;Augmentation de la puissance des attaques Ether.
+E2_KML06:5,bat.msgPut,$zoom15;$colc0c0c0;Power of telepathy weakened.,$zoom15;$colc0c0c0;Affaiblissement du pouvoir de télépathie.
+E2_KML06:6,bat.namePut,$zoom13;Grips Claw (Slash),$zoom13;Griffe broyeuse (Tranchant)
+E2_KML06:7,bat.namePut,$zoom13;Fire Breath (Fire),$zoom13;Souffle de feu (Feu)
+E2_KML06:8,bat.namePut,$zoom13;Evil Glare (H Stop),$zoom13;Regard maléfique (Arrêt H)
+E2_KML06:9,bat.namePut,$zoom13;Evil Eye (L Stun),$zoom13;Oeil maléfique(Etourdissement L)
+E2_KML06:10,bat.namePut,$zoom13;Refresh L,$zoom13;Récupération L
+E2_KML06:11,bat.namePut,$zoom13;Refresh H,$zoom13;Récupération H
+E2_KML06:12,bat.namePut,$zoom13;Telepathy (HP Drain),$zoom13;Télépathie (Absorption PV)
+E2_KML06:13,bat.namePut,$zoom13;Telepathy (EP Drain),$zoom13;Télépathie (Absorption PE)
+E2_KML06:14,bat.namePut,$zoom13;Flame Blast,$zoom13;Projection de feu

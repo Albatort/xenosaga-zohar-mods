@@ -1,0 +1,21 @@
+id,context,original,text
+sc4090:0,Amber,[Amber]Are you ready? Go! ,[Amber]Seid ihr bereit? Los! 
+sc4090:1,Amber,[Amber]Time's up!,[Amber]Die Zeit ist um!
+sc4090:2,Amber,"[Amber]Hey, not bad at all! That's it! Leave the unconscious mice to me and hurry back to Sheila!","[Amber]Hm, gar nicht übel! Das war's! Überlasst mir die bewusstlosen Mäuse und geht schnell zurück zu Sheila!"
+sc4090:3,Amber,"[Amber]Oh, one more thing! I found this while cleaning this room! Go ahead and give it to Sheila while you're at it!","[Amber]Oh, da wäre noch etwas! Ich habe dies beim Putzen dieses Zimmers gefunden! Gebt das Sheila, wenn ihr mit ihr redet!"
+sc4090:4,talk.msgDtl,You obtained the Secret Box!,Du hast die Geheimkiste erhalten!
+sc4090:5,Amber,[Amber]Good job!,[Amber]Gute Arbeit!
+sc4090:6,Amber,[Amber]Too bad!,[Amber]Schade!
+sc4090:7,Amber,[Amber]Whoops! I can't let you go past here! Sheila told me to keep an eye on the mice!,"[Amber]Ups! Ich kann euch nicht hier durchlassen! Sheila sagte, ich soll die Mäuse im Auge behalten!"
+sc4090:8,Amber,[Amber]It's strange. Why are there all these mice here?,[Amber]Es ist seltsam. Was wollen diese Mäuse hier bloß?
+sc4090:9,Amber,[Amber]What's that? You're here to deal with the mice? Do you know what a VT is?,"[Amber]Wie bitte? Ihr seid hier, um euch um die Mäuse zu kümmern? Wisst ihr, was ein VT ist?"
+sc4090:10,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc4090:11,Amber,"[Amber]Well, that makes things simple! Are you going to start dealing with the mice now?","[Amber]Nun, das macht die Sache leichter! Wollt ihr euch jetzt um diese Mäuse kümmern?"
+sc4090:12,Amber,"[Amber]Here're the rules! You can shoot the VT by pressing <□>! You do it the same way you blow up objects in your way! You have 1 minute 30 seconds! What I want you to do is catch all the mice within that time! From my own observations, there are a total of ten mice. Here we go!","[Amber]Das sind die Regeln: Ihr schießt mit dem VT, indem ihr <□> drückt! So sprengt ihr auch Objekte, die euch im Weg stehen! Ihr habt 1 Minute und 30 Sekunden Zeit! In dieser Zeit müsst ihr alle Mäuse fangen! Soweit ich sehen kann, sind es insgesamt 10 Mäuse. Und los geht's!"
+sc4090:13,Amber,[Amber]Come talk to me when you're ready!,"[Amber]Kommt wieder zu mir, wenn ihr bereit seid!"
+sc4090:14,Amber,"[Amber]You know about the Galaxy Federation's Species Preservation Act, right? Well, simply put, it's a law that says it's bad to kill things and modify DNA and such when it's not necessary! And it's not just for humans, but for everything. Even for mice! So, in order to take care of pests without killing them, the VT was developed! You use it a bit like a tranquilizer gun! Yang in the next district knows a lot about it, so ask her if you want more details! So, are you ready to start dealing with the mice now?","[Amber]Ihr kennt doch das Artenschutzgesetz der galaktischen Föderation, nicht wahr? Also einfach ausgedrückt besagt dieses Gesetz, dass es schlecht ist, Wesen zu töten und die DNS oder so etwas zu modifizieren, wenn es nicht unbedingt notwendig ist! Und es gilt nicht nur für Menschen, sondern für alles. Sogar für Mäuse! Um diese Schädlinge zu bekämpfen, ohne sie zu töten, wurde das VT entwickelt! Man benutzt es wie ein Betäubungsgewehr! Yang im nächsten Bezirk weiß eine Menge darüber, also fragt sie, wenn ihr mehr wissen wollt! Seid ihr jetzt bereit, euch um die Mäuse zu kümmern?"
+sc4090:15,Amber,[Amber]What are you doing?! Hurry back to Sheila!,[Amber]Was macht ihr?! Geht schnell zurück zu Sheila!
+sc4090:16,Amber,[Amber]What is it? Are you still concerned about the mice?,[Amber]Was ist? Macht ihr euch immer noch Sorgen wegen der Mäuse?
+sc4090:17,Amber,"[Amber]Okay, here we go!","[Amber]O. K., dann kann's ja losgehen!"
+sc4090:18,Amber,"[Amber]If you're ever concerned about the mice, come talk to me any time!","[Amber]Wenn ihr euch Sorgen wegen der Mäuse macht, dann kommt wieder zu mir!"
+sc4090:20,talk.smsg,Go down?,Nach unten?

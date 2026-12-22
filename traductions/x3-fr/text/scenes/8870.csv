@@ -1,0 +1,11 @@
+id,context,original,text
+8870:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8870:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8870:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8870:113,Matthews,"[Matthews]It's no good, Little Master. The remote\ncontrol isn't working.<f>","[Matthews]Ca ne sert à rien, Petit Maître.\nLa commande à distance ne\nfonctionne pas.<f>"
+8870:115,Matthews,[Matthews]We can't perform it from here.<f>,[Matthews]Nous ne pouvons pas le faire\nd'ici.<f>
+8870:117,Jr.,[Jr.]Then we'll just have to do it by\nhand!<f>,[Jr.]Alors on devra le faire à la\nmain !<f>
+8870:119,Matthews,[Matthews]That's insane. A regular person\nwould be caught up in the explosion\ncaused by the purge!<f>,[Matthews]C'est de la folie. Une personne\nordinaire serait prise dans\nl'explosion causée par la purge !<f>
+8870:121,Hammer,"[Hammer]Hey, there's someone outside!<f>","[Hammer]Hé, il y a quelqu'un dehors !<f>"
+8870:123,Matthews,[Matthews]It's chaos and KOS-MOS!<f>,[Matthews]C'est chaos et KOS-MOS !<f>
+8870:125,Shion,[Shion]What is she doing?<f>,[Shion]Qu'est-ce qu'elle fait ?<f>

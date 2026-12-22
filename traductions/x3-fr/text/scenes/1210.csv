@@ -1,0 +1,15 @@
+id,context,original,text
+1210:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1210:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1210:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1210:123,"talk.Msg, talk window",You must have permission\nto enter this facility.,Vous devez avoir une autorisation\npour entrer dans ce bâtiment.
+1210:128,"talk.Msg, talk window",The road is blocked due to an\naccident involving a delivery truck.,La route est bloquée à cause d'un accident\nimpliquant un camion de livraison.
+1210:136,Shion,"[Shion]<l6>Let's see.<w15> According to the map\nAllen gave me,<w15> the way to the\nMöbius Hotel is...<w15>""Go south\nwhen you get off the orbital elevator.<w15>\nIt's the tallest building in the First\nBusiness District.""<w45>","[Shion]<l6>Bon.<w15> D'après les indications\nd'Allen,<w15> pour me rendre à l'hôtel\nMöbius, je dois : <w15>""Allez vers\nle sud depuis l'ascenseur orbital.<w15>\nC'est le plus grand bâtiment du Premier\nQuartier Commercial"".<w45>"
+1210:138,Allen,"[Allen]The Consolidated Advanced Technology\nTesting Ground is on the east bay.<w15>\nIt's a white, unusual building, so it's\neasy to spot.",[Allen]Le Terrain d'Essai des Technologies de Pointe\nse trouve sur la côte Est.<w15>\n\nC'est un grand bâtiment blanc assez particulier.\nIl est facile à repérer.
+1210:139,Shion,[Shion]All right.<w15> Let's go.,[Shion]D'accord.<w15> Allons-y.
+1210:140,Jr.,[Jr.]<l2>Damn.<w15> I guess\nwe can't enter.<w45>,[Jr.]<l2>Mince.<w15> On dirait qu'on\nne peut pas entrer.<w45>
+1210:141,Shion,[Shion]<l2>I guess the visitor pass \nhas expired.<w45>,[Shion]<l2>Mon accès visiteur doit\nêtre expiré.<w45>
+1210:143,Jin,[Jin]<l2>Hmm...<w15> I guess we\nshould go back.<w45>,[Jin]<l2>Hmm...<w15> Nous ferions\nmieux de faire demi-tour.<w45>
+1210:144,MOMO,[MOMO]<l2>I guess we can't enter<w15>\nwithout permission.<w45>,[MOMO]<l2>On ne peut pas entrer<w15>\nsans autorisation.<w45>
+1210:145,chaos,[chaos]<l3>I guess you can't enter\nwithout permission.<w15>\nWe'll come back later.<w45>,[chaos]<l3>On ne peut pas entrer\nsans autorisation.<w15>\nRevenons plus tard.<w45>
+1210:146,Ziggy,[Ziggy]<l2>It seems we should come\nback later.<w45>,[Ziggy]<l2>Il semble qu'il faille\nrevenir plus tard.<w45>

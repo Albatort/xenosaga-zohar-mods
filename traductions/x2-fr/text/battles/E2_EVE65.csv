@@ -1,0 +1,17 @@
+id,context,original,text
+E2_EVE65:5,bat.namePut,$zoom13;Sentenza (Strike/L Slow),$zoom13;Sentenza (Impact/Lenteur L)
+E2_EVE65:6,bat.namePut,$zoom13;Fine Ray (Beam),$zoom13;Rayon radieux (Rayon)
+E2_EVE65:7,bat.namePut,$zoom13;Sentenza (Strike),$zoom13;Sentenza (Impact)
+E2_EVE65:8,bat.namePut,$zoom13;Refresh L,$zoom13;Récupération L
+E2_EVE65:9,bat.namePut,$zoom13;Refresh H,$zoom13;Récupération H
+E2_EVE65:10,bat.namePut,$zoom13;Down Dex (L Blind),$zoom13;Réduction Dex (Aveuglement L)
+E2_EVE65:11,bat.namePut,$zoom13;Medica,$zoom13;Médic
+E2_EVE65:12,bat.namePut,$zoom13;Armor Field,$zoom13;Champ blindé
+E2_EVE65:13,bat.namePut,$zoom13;Lightning's Grace,$zoom13;Elégance de la foudre
+E2_EVE65:14,bat.msgPut,$zoom15;$col7AF9FB;Sentenza is filled with thunder Ether.$colc0c0c0;,-
+E2_EVE65:20,bat.namePut,$zoom13;Impulsion (Pierce/L Weak),$zoom13;Impulsion (Perforant/Faiblesse L)
+E2_EVE65:21,bat.namePut,$zoom13;Egalite Launcher (Fire),$zoom13;Lanceur Egalite (Feu)
+E2_EVE65:22,bat.namePut,$zoom13;Attacker,$zoom13;Attaquant
+E2_EVE65:23,bat.msgPut,$zoom15;$col7AF9FB;Autonomous program shifts to attack-mode.$colc0c0c0;,$zoom15;$col7AF9FB;Programme autonome passe en mode attaque.$colc0c0c0;
+E2_EVE65:24,bat.namePut,$zoom13;Transfer Additional Ammo,$zoom13;Transfert de munitions supplémentaires
+E2_EVE65:25,bat.msgPut,$zoom15;$col7AF9FB;Additional ammo transferred to Egalite.$colc0c0c0;,$zoom15;$col7AF9FB;Munitions supplémentaires transférées à l'Egalite.$colc0c0c0;

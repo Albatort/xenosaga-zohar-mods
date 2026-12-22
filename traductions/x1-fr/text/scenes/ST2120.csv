@@ -1,0 +1,100 @@
+id,context,original,text
+ST2120:78,ST2120.<init>,Flag ON (for debugging),Flag ON (débogage)
+ST2120:125,ST2120.<init>,Welcome! Count on us for all your A.G.W.S. needs! How may I help you?,Bienvenue ! Vous pouvez compter sur nous pour tout ce dont vos A.G.W.S. ont besoin ! En quoi puis-je vous être utile ?
+ST2120:114,ST2120.<init>,Thank you very much. We look forward to serving you again!,Merci beaucoup. Nous serons ravis de vous revoir !
+ST2120:126,ST2120.<init>,"Welcome! We will remain open, regardless of whether we are under attack, as long as there are customers! How may I help you?","Bienvenue ! Peu importe que nous soyons attaqués ou non, nous resterons ouvert tant qu'il y aura des clients ! En quoi puis-je vous aider ?"
+ST2120:104,ST2120.<init>,"Take a look at this. It's Vector's popular model, the VX Series. It's awesome. Those beautiful lines are irresistible!","Regardez-moi ça. C'est le modèle de chez Vector, le Série VX. Il est incroyable. Ces magnifiques lignes sont irrésistibles ! "
+ST2120:80,ST2120.<init>,"Hey, don't bother me! The enemy is right on our doorstep. I don't have time to be fooling around with you!","Hé, ne me dérangez pas ! L'ennemi est à nos portes. Je n'ai pas le temps de batifoler avec vous !"
+ST2120:84,ST2120.<init>,I have to get this ready so we're ready to launch at a moment's notice. It'll be too late after the enemy attacks!,Je dois préparer cet A.G.W.S. pour qu'il soit prêt à décoller à tout moment. Ce sera trop tard s'il n'est prêt qu'après l'attaque !
+ST2120:113,ST2120.<init>,Thank goodness. I don't know what I would've done if this brand new one got scratched up. I want it to stay in mint condition.,Grâce au ciel. Je ne sais pas ce j'aurais fait si cet A.G.W.S. flambant neuf avait été égratigné. Je veux qu'il reste en parfait état.
+ST2120:116,ST2120.<init>,"The facilities here are first-rate, even comparable to the military's hangars.","Nos installations sont de premier ordre, même par rapport aux hangars militaires."
+ST2120:123,ST2120.<init>,"We have plenty of different parts, and we can even restore FHP.","Nous avons plein de pièces détachées, et nous pouvons même reconstituer les FHP."
+ST2120:91,ST2120.<init>,"Oh, be careful. That's dangerous! The A.G.W.S. are preparing for launch right now.","Oh, faites attention. C'est dangereux ! Les A.G.W.S. vont décoller d'un instant à l'autre."
+ST2120:77,ST2120.<init>,"Fight the Gnosis?! No, don't be ridiculous. We're moving them to a safe place so they don't get damaged.","Combattre les Gnosis ?! Non, ne soyez pas ridicule. Nous les déplaçons dans un endroit sûr pour qu'ils ne soient pas endommagés."
+ST2120:87,ST2120.<init>,"Man, you were a great help.",Vous avez été d'un grand secours.
+ST2120:86,ST2120.<init>,"Look. Thanks to you people, all the goods are safe. The store is hardly damaged as well. Now I can focus my efforts on my business.","Regardez. Grâce à vous, tout a été sauvé. Le magasin a subi de gros dégâts quand même. Maintenant je peux concentrer mes efforts sur mon affaire."
+ST2120:76,ST2120.<init>,Did you try that quiz game?,vous avez essayé le quiz ?
+ST2120:118,ST2120.<init>,"There're quite a number of difficult questions. I've tried
+beating it several times, but I can't do it at all.","Il y a de nombreuses questions difficiles. J'ai essayé
+plusieurs fois, mais je n'y arrive pas."
+ST2120:75,ST2120.<init>,"Damn, I was so close to beating it, but now I have to start over again because of the Gnosis!","Merde, j'avais presque gagné, mais je vais devoir recommencer encore une fois à cause des Gnosis !"
+ST2120:85,ST2120.<init>,I'm not going anywhere until I beat that game!,Je n'irai nulle part tant que je n'aurais pas gagné à ce jeu !
+ST2120:90,ST2120.<init>,"Oh, be careful with those. All those lined up there are weapons for A.G.W.S. They're all incredibly powerful and could easily blow this shop away.","Oh, attention avec ça. Ce sont des armes pour A.G.W.S. Elles ont toutes une puissance incroyable et pourraient facilement réduire ce magasin en cendre."
+ST2120:89,ST2120.<init>,Not that they're things that people could operate by hand anyway.,Ce ne sont pas des choses que les gens peuvent faire fonctionner à la main de toute façon.
+ST2120:83,ST2120.<init>,"Hey, stay away! All the weapons are loaded for the Gnosis battle. If you mess with them in the wrong way, you could get blown to bits.","Hé, reculez ! Toutes les armes sont en charge pour le combat contre les Gnosis. Si vous les manipulez de la mauvaise façon, vous pourriez être réduit en morceaux."
+ST2120:119,ST2120.<init>,"They're all so cool! Which one should I pick? I like Vector's VX Series, but the AG Type that the Federation officially employs is awesome too. Since the Military
+uses them, AGs have a certain sense of safety behind them. Which one do you think is better?","Ils sont tous si cool ! Lequel devrais-je prendre ? J'aime le Série VX de chez Vector, mais le Type AG que la Fédération utilise est incroyable aussi. Depuis que l'Armée
+les utilise, les AG sont une marque de sécurité. Lequel est le mieux à votre avis ?"
+ST2120:74,ST2120.<init>,"Damn, I never thought the Gnosis would attack before I could get an A.G.W.S. I shouldn't have been so indecisive! Oh, what should I do?","Mince, je n'aurais jamais cru que les Gnosis attaqueraient avant que j'ai pu obtenir un A.G.W.S.. Je ne devrais pas être si indécis ! Oh, que devrais-je faire ?"
+ST2120:100,ST2120.<init>,Should I still buy it now? What do you think?,Dois-je toujours en acheter un maintenant ? Qu'en pensez-vous ?
+ST2120:99,ST2120.<init>,"Say, I hear yelling and laughing from the bottom of those stairs. It's apparently an A.G.W.S. factory, but it's still creepy, you know?","Dites, j'ai entendu des cris et des rires venant d'en bas. C'est visiblement une usine A.G.W.S. ici, mais c'est quand même effrayant."
+ST2120:121,ST2120.<init>,This is creepy...! The laughter and weird voices from below those stairs are getting louder! Are there Gnosis down there or something?!,C'est effrayant... ! Les rires et les voix étranges qui viennent d'en dessous sont de plus en plus forts ! Il y a des Gnosis ou quoi ?!
+ST2120:115,ST2120.<init>,"That's weird...the Gnosis are gone, but the weird voices from downstairs haven't ceased!","C'est bizarre... Les Gnosis sont partis, mais les voix étranges d'en bas n'ont pas cessé !"
+ST2120:120,ST2120.<init>,This is bad. There's probably something really nasty nesting down there.,C'est mauvais signe. Il y a probablement quelque chose de vraiment louche en bas.
+ST2120:79,ST2120.<init>,"Hey, could you get out of the way? I'm doing a camera test right now. Please don't interfere.","Hé, pouvez-vous ne pas rester là ? Je fais un essai photo. Ne vous en mêlez pas."
+ST2120:81,ST2120.<init>,"Hey, get away from there! We're taking off really soon, so get out of the way. I won't be able to escape if the enemy comes! Move!","Hé, éloignez-vous de là ! On décolle bientôt, alors dégagez. Si l'ennemi arrive, je ne pourrai plus m'enfuir ! Bougez !"
+ST2120:62,ST2120.<init>,...zzz...zzz. Mmm... zzzzzz.,... zzz... zzz. Mmm... zzzzzz.
+ST2120:117,ST2120.<init>,There is a game machine. Would you like to play?,Il y a une borne d'arcade. Voulez-vous y jouer ?
+ST2120:124,ST2120.<init>,Welcome to the world of Destroy Runner! This is just a simple quiz game that requires absolutely no strength or reflex skills.,Bienvenue dans le monde de Destroy Runner ! Il s'agit seulement d'un quiz qui ne requière pas de force ou de réflexe.
+ST2120:94,ST2120.<init>,Question 1,Question 1
+ST2120:130,ST2120.<init>,What's the name of the parts shop on the Dock Colony?,Quel est le nom du magasin sur la Colonie ?
+ST2120:73,ST2120.<init>,Correct!,Correct !
+ST2120:95,ST2120.<init>,Question 2,Question 2
+ST2120:128,ST2120.<init>,What's the name of the eccentric professor at the Foundation Robot Academy?,Quel est le nom du professeur excentrique de l'Académie des Robots de la Fondation ?
+ST2120:96,ST2120.<init>,Question 3,Question 3
+ST2120:127,ST2120.<init>,"What kind of clothing is hanging second from the
+left on the wall at the cleaners?","De quel type est le deuxième vêtement à partir de la gauche qui est accroché
+sur le mur, en l'air, dans le pressing ?"
+ST2120:97,ST2120.<init>,Question 4,Question 4
+ST2120:131,ST2120.<init>,Who's all fired up about the drill?,Qui est tout excité en parlant de forage ?
+ST2120:98,ST2120.<init>,Question 5,Question 5
+ST2120:129,ST2120.<init>,"What's the name of the girl that can't speak at the
+Dock Clinic, the medical clinic on the Dock Colony?","Quel est le nom de la fille qui ne peut pas parler,
+qui se trouve à la Clinique de la Colonie ?"
+ST2120:133,ST2120.<init>,You answered all the questions correctly!,Vous avez bien répondu à toutes les questions !
+ST2120:103,ST2120.<init>,"Ta-da! Congratulations, you win! A luxurious item will be given to the winner as a prize.","Ta-da ! Félicitations, vous avez gagné ! Un objet luxueux sera donné au gagnant pour récompense."
+ST2120:132,ST2120.<init>,Wrong!,Faux !
+ST2120:71,ST2120.<init>,Are you kidding me?!,Tu te moques de moi ?!
+ST2120:88,ST2120.<init>,No response. It seems to be broken...,Rien ne s'affiche. Ca a l'air d'être cassé...
+ST2120:92,ST2120.KickEvent,"Play
+Don't play","Jouer
+Ne pas jouer"
+ST2120:102,ST2120.KickEvent,"TAKE TO ME
+TALK TO ME
+SOCK IT TO ME","TAKE TO ME
+TALK TO ME
+SOCK IT TO ME"
+ST2120:93,ST2120.KickEvent,"Professor
+Scott
+Tom
+Vanderkam","Professeur
+Scott
+Tom
+Vanderkam"
+ST2120:122,ST2120.KickEvent,"Unattractive tuxedo
+Irresistible leopard print bathing suit
+Smelly-looking purple t-shirt
+Stylish black suit
+Sexy Chinese dress","Smoking peu attrayant
+Maillot de bain léopard irrésistible
+T-shirt violet malodorant
+Costume noir élégant
+Robe chinoise sexy"
+ST2120:101,ST2120.KickEvent,"Swaine
+Svaine
+Swine
+Holder
+Holgar","Swaine
+Svaine
+Swine
+Holder
+Holgar"
+ST2120:72,ST2120.KickEvent,"Bunnie
+Pink Bug
+Luty
+King
+Lovely MOMO","Bunnie
+Pink Bug
+Luty
+King
+Lovely MOMO"

@@ -1,0 +1,4 @@
+id,context,original,text
+sc5910:3,talk.smsg,Forbidden Device initialization complete. Dive out and return to Second Miltia?,Initialisierung des verbotenen Gerätes komplett. Auftauchen und nach Zweit-Miltia zurückkehren?
+sc5910:4,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc5910:5,talk.smsg,Canceling dive-out.,Auftauchen abgebrochen.

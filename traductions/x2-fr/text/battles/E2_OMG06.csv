@@ -1,0 +1,22 @@
+id,context,original,text
+E2_OMG06:0,bat.namePut,$zoom13;Wash Away Sins (Strike/Aura/L Stun),$zoom13;Absolution des pêchés (Impact/Aura/Etourdissement L)
+E2_OMG06:1,bat.namePut,$zoom13;Bewilderment (Slash),$zoom13;Perplexité (Tranchant)
+E2_OMG06:2,bat.namePut,$zoom13;Offense: Hypocrisy (Strike),$zoom13;Offense : Hypocrisie (Impact)
+E2_OMG06:3,bat.namePut,$zoom13;The Lord's Sword,$zoom13;L'épée du seigneur
+E2_OMG06:4,bat.namePut,$zoom13;Giudecca's Breath,$zoom13;Souffle de Giudecca
+E2_OMG06:5,bat.namePut,$zoom13;Gaia's Tremor (Pierce),$zoom13;Colère de Gaia (Perforant)
+E2_OMG06:6,bat.namePut,$zoom13;Fury (Pierce),$zoom13;Fureur (Perforant)
+E2_OMG06:7,bat.namePut,$zoom13;Malacoda's Betrayal,$zoom13;Trahison de Malacoda
+E2_OMG06:8,bat.namePut,$zoom13;Tria Mist (Pierce),$zoom13;Brume Tria (Perforant)
+E2_OMG06:9,bat.namePut,$zoom13;Quatro Tempest (Fire),$zoom13;Tempête Quatro (Feu)
+E2_OMG06:10,bat.namePut,$zoom13;Break Armor (L Weak),$zoom13;Brise-armure (Faiblesse L)
+E2_OMG06:11,bat.namePut,$zoom13;Break Shield (L Ether DD),$zoom13;Brise-bouclier (Ether DD L)
+E2_OMG06:12,bat.msgPut,$zoom15;$col7AF9FB;Charging power.$colc0c0c0;,$zoom15;$col7AF9FB;Puissance en charge.$colc0c0c0;
+E2_OMG06:13,bat.namePut,$zoom13;Eques Gladius (Slash/Ice),$zoom13;Eques Gladius (Tranchant/Glace)
+E2_OMG06:14,bat.namePut,$zoom13;Break Sensors (L Blind),$zoom13;Brise-senseurs (Aveuglement L)
+E2_OMG06:15,bat.namePut,$zoom13;Quatro Tempest (Fire/L Heavy),$zoom13;Tempête Quatro (Feu/Masse L)
+E2_OMG06:16,bat.namePut,$zoom13;H Boost Lock,$zoom13;Verrouillage turbo H
+E2_OMG06:17,bat.namePut,$zoom13;Point Blank Rapid-Fire (Strike/Pierce),$zoom13;Tir rapide à bout portant (Impact/Perforant)
+E2_OMG06:18,bat.msgPut,$zoom15;$col7AF9FB;Increased laser output.,$zoom15;$col7AF9FB;Laser à rendement accru.
+E2_OMG06:19,bat.namePut,$zoom13;Penetrating Laser (Beam),$zoom13;Laser perforant (Rayon)
+E2_OMG06:20,bat.namePut,$zoom13;Head Hunt (Strike/Beam),$zoom13;Chasse tête (Impact/Rayon)

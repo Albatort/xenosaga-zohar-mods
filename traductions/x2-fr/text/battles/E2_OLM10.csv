@@ -1,0 +1,22 @@
+id,context,original,text
+E2_OLM10:0,bat.namePut,$zoom13;Maximilian G4 (Pierce),$zoom13;Maximilian G4 (Perforant)
+E2_OLM10:1,bat.namePut,$zoom13;Grenade (Fire),$zoom13;Grenade (Feu)
+E2_OLM10:2,bat.namePut,$zoom13;Hyams P88R (Pierce),$zoom13;Hyams P88R (Perforant)
+E2_OLM10:3,bat.namePut,$zoom13;Flash Grenade (L Blind),$zoom13;Grenade flash (Aveuglement L)
+E2_OLM10:4,bat.namePut,$zoom13;Double Tap (Pierce),$zoom13;Double frappe(Perforant)
+E2_OLM10:5,bat.namePut,$zoom13;Full Magazine Shot (Pierce),$zoom13;Vider le chargeur (Perforant)
+E2_OLM10:6,bat.namePut,$zoom13;Operation A,$zoom13;Opération A
+E2_OLM10:7,bat.namePut,$zoom13;Retreat (Fire),$zoom13;Retraite (Feu)
+E2_OLM10:8,bat.namePut,$zoom13;Medica,$zoom13;Médic
+E2_OLM10:9,bat.namePut,$zoom13;Chain Gun (Pierce),$zoom13;Mitrailleuse lourde (Perforant)
+E2_OLM10:10,bat.namePut,$zoom13;Energy Bomb (Thunder),$zoom13;Bombe à énergie (Foudre)
+E2_OLM10:11,bat.namePut,$zoom13;Medeia (Pierce/L Poison),$zoom13;Médée (Perforant/Poison L)
+E2_OLM10:12,bat.namePut,$zoom13;Ismene (Beam),$zoom13;Ismène (Rayon)
+E2_OLM10:13,bat.namePut,$zoom13;Antigone (Beam),$zoom13;Antigone (Rayon)
+E2_OLM10:14,bat.namePut,$zoom13;Iphigeneia,$zoom13;Iphigénie
+E2_OLM10:15,bat.msgPut,$col7AF9FB;$zoom15;Anti-attribute voltage increases!,$col7AF9FB;$zoom15;Augmentation du voltage anti-caractéristiques !
+E2_OLM10:16,bat.msgPut,$col7AF9FB;$zoom15;Anti-attribute voltage at maximum!,$col7AF9FB;$zoom15;Voltage anti-caractéristiques au maximum !
+E2_OLM10:17,bat.namePut,$zoom13;Clytemnestra (Pierce/Fire/L Slow),$zoom13;Clytemnestre (Perforant/Fzu/Lenteur L)
+E2_OLM10:18,bat.namePut,$zoom13;Elektra (Ice),$zoom13;Elektra (Glace)
+E2_OLM10:19,bat.namePut,$zoom13;Muscle Break (L Heavy),$zoom13;Déchirure musculaire (Masse L)
+E2_OLM10:20,bat.namePut,$zoom13;Break Spirit (L Ether PD),$zoom13;Rupture psychique(Ether PD L)

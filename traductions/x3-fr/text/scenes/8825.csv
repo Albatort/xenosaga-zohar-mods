@@ -1,0 +1,66 @@
+id,context,original,text
+8825:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8825:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8825:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8825:113,Sellers,[Sellers]Looking for someone?<f>,[Sellers]Vous cherchez quelqu'un ?<f>
+8825:115,Sellers,"[Sellers]I'm sorry, but I don't think you'll find\nthe results you desire here.<f>","[Sellers]Je suis désolé, mais je ne pense pas que\nvous trouverez ce que vous désirez ici.<f>"
+8825:117,Jin,[Jin]Dr. Sellers?<f>,[Jin]Dr. Sellers ?<f>
+8825:119,Jin,[Jin]I see. So you're the one behind\nYuriev.<f>,[Jin]Je vois. Alors c'est vous qui\nagissez derrière Yuriev.<f>
+8825:121,Jin,[Jin]I thought you'd been currying\nfavor with Ormus. Why are you\nback with Yuriev?<f>,[Jin]Je pensais que vous cherchiez à\nvous attirer les faveurs d'Ormus.\nPourquoi être revenu avec Yuriev ?<f>
+8825:123,Sellers,[Sellers]I don't care what the vessel is.<f>,[Sellers]Je me fiche de savoir avec qui\nje suis.<f>
+8825:125,Sellers,[Sellers]I will make use of all available options\nto obtain what I desire.<f>,[Sellers]J'utiliserai toutes les options\ndont je dispose pour obtenir ce\nque je désire.<f>
+8825:127,Sellers,[Sellers]I've always built my own path.<f>,[Sellers]J'ai toujours suivi ma propre voie.<f>
+8825:129,Jr.,[Jr.]Do you realize how many\ninnocent people you've\ndragged into your schemes?!<f>,[Jr.]Réalisez-vous le nombre de gens\ninnocents qui ont été entrainés\ndans vos délires ?<f>
+8825:131,Sellers,"[Sellers]You're no different, URTV.<f>","[Sellers]Tu n'es pas différent, URTV.<f>"
+8825:133,Sellers,[Sellers]How many comrades did you sacrifice\nso that you could live?<f>,[Sellers]Combien de camarades as-tu\nsacrifiés pour pouvoir vivre ?<f>
+8825:135,Jr.,[Jr.]I...<f>,[Jr.]Je...<f>
+8825:137,Sellers,"[Sellers]Exactly. To accomplish great things,\nit's only natural to ignore trivial\nsacrifices.<f>","[Sellers]Exactement. Pour accomplir de grandes\nchoses, il est naturel d'ignorer\nles sacrifices insignifiants.<f>"
+8825:139,Sellers,[Sellers]But I was still unable to reach the\nlevel of that man.<f>,[Sellers]Mais j'étais encore loin\nd'atteindre le niveau de cet\nhomme.<f>
+8825:141,Sellers,[Sellers]Everything I built was nothing more\nthan pale imitations.<f>,[Sellers]Tout ce que j'ai conçu n'était rien\nde plus qu'une pâle imitation.<f>
+8825:143,Sellers,[Sellers]Why?! How much of a difference\ncould there be between him and\nme?!<f>,[Sellers]Pourquoi ? Quelle différence\ny a-t-il entre lui et moi ?<f>
+8825:145,Sellers,"[Sellers]No, perhaps this is exactly the\ndifference between us.<f>","[Sellers]Non, peut-être que c'est exactement\nla différence entre nous.<f>"
+8825:147,Sellers,"[Sellers]In the end, I, too, was that man's\npale imitation.<f>","[Sellers]En fin de compte, moi aussi, je\nn'étais qu'une pâle imitation de\ncet homme.<f>"
+8825:149,Jr.,"[Jr.]Sorry, but we don't have time to\nlisten to an old man's ramblings.\nWhere's my father?!<f>","[Jr.]Désolé, mais on n'a pas le temps\nd'écouter les délires d'un\nvieillard. Où est mon père ?<f>"
+8825:151,Sellers,"[Sellers]How should I know? You should be\nable to tell without asking me,\nshouldn't you, URTV.<f>","[Sellers]Comment le saurais-je ? Tu devrais\npouvoir le dire sans me le demander,\nnon ? URTV.<f>"
+8825:153,Jr.,[Jr.]What do you mean?<f>,[Jr.]Que voulez-vous dire ?<f>
+8825:155,Sellers,"[Sellers]You URTVs are connected to each\nother, right?<f>","[Sellers]Vous, les URTV, êtes connectés\nles uns aux autres, pas vrai ?<f>"
+8825:157,Sellers,[Sellers]Then just search to see where your\ncomrade is now.<f>,[Sellers]Alors tu n'as qu'à chercher où\nse trouve ton camarade.<f>
+8825:159,Jr.,"[Jr.]Gaignun?! No, it can't be!<f>","[Jr.]Gaignun ? Non, ce n'est pas\npossible !<f>"
+8825:161,Sellers,"[Sellers]Hmm. So, you really didn't know\nwhat 669's real purpose was.<f>",[Sellers]Hmm. Donc tu ne savais vraiment\npas quel était le véritable\nobjectif du 669.<f>
+8825:163,Jr.,[Jr.]His real purpose?<f>,[Jr.]Son véritable objectif ?<f>
+8825:165,Sellers,[Sellers]URTVs 668 and 669...<f>,[Sellers]Les URTV 668 et 669...<f>
+8825:167,Sellers,"[Sellers]Their real purpose was to destroy\nunit 666, the Red Dragon--you.<f>","[Sellers]Leur mission était de détruire\nl'unité 666, le Dragon Rouge...\ntoi.<f>"
+8825:169,Jr.,[Jr.]Huh!?!<f>,[Jr.]Hein ?<f>
+8825:171,Sellers,"[Sellers]And the final model, 669, also had\nan additional purpose: the\nrebirth of Dmitri Yuriev.<f>","[Sellers]Et le dernier modèle, 669, avait\naussi un autre objectif :\nla renaissance de Dmitri Yuriev.<f>"
+8825:173,Jr.,[Jr.]What?!<f>,[Jr.]Quoi ?<f>
+8825:175,Sellers,[Sellers]A large number of designer\nchildren were created<f>,[Sellers]Un grand nombre d'enfants ont été\ncréés<f>
+8825:177,Sellers,[Sellers]for the live transfer experiments\nof organic beings during the\nearly stages of the U.M.N.<f>,[Sellers]pour les expériences de transfert\nd'êtres organiques au cours des\npremiers stades de l'U.M.N..<f>
+8825:179,Sellers,[Sellers]Dmitri Yuriev was one of them.\nThat man is the original Salvator.<f>,[Sellers]Dmitri Yuriev était l'un d'eux.\nCet homme est le Salvator original.<f>
+8825:181,Jr.,[Jr.]My father is the original Salvator?!<f>,[Jr.]Mon père est le Salvator\noriginal ?<f>
+8825:183,Sellers,[Sellers]He's the only one who ever\nreturned alive from the transfer\nexperiments.<f>,[Sellers]C'est le seul qui revint vivant\ndes expériences de transfert.<f>
+8825:185,Sellers,"[Sellers]He made contact with U-DO\nwithin the U.M.N., and was\novercome with fear.<f>","[Sellers]Il entra en contact avec U-DO à\nl'intérieur de l'U.M.N., et fut\nsubmergé par la peur.<f>"
+8825:187,Sellers,"[Sellers]But in exchange, he also gained a\nspecial power...<f>","[Sellers]Mais en échange, il bénéficia\nd'un pouvoir spécial...<f>"
+8825:189,Sellers,[Sellers]the same one that all URTVs\nhave.<f>,[Sellers]le même que celui des URTV.<f>
+8825:191,Sellers,[Sellers]The ability to transfer his mind\nto others.<f>,[Sellers]La capacité de transférer son\nesprit aux autres.<f>
+8825:193,Jr.,[Jr.]Huh!<f>,[Jr.]Huh !<f>
+8825:195,Sellers,"[Sellers]669, Nigredo, was born to be\nYuriev's vessel.<f>","[Sellers]669, Nigredo, était né pour\ndevenir l'enveloppe de Yuriev.<f>"
+8825:197,Jr.,[Jr.]Grrr!<f>,[Jr.]Grrr !<f>
+8825:199,Sellers,"[Sellers]In order to overcome his fear of\nU-DO, Dmitri continues to live to\nthis day by mental transfer.<f>","[Sellers]Pour surmonter sa peur d'U-DO,\nDmitri continua de vivre par\ntransfert mental.<f>"
+8825:201,Sellers,"[Sellers]And once he obtained the\nY-Data, he found the method\nto defeat the fear.<f>","[Sellers]Et dès qu'il obtenu les Données Y,\nil trouva la méthode pour vaincre\nla peur.<f>"
+8825:203,Sellers,"[Sellers]Fortunately, your people took\nvery good care...<f>","[Sellers]Heureusement, votre peuple a pris\ngrand soin...<f>"
+8825:205,Sellers,[Sellers]of one of the things necessary\nto accomplish that.<f>,[Sellers]d'une des choses nécessaires\npour y parvenir.<f>
+8825:207,Jr.,[Jr.]The Zohar emulators.<f>,[Jr.]Les émulateurs Zohar.<f>
+8825:209,Sellers,[Sellers]Mizrahi didn't create the emulators\njust for decoration.<f>,[Sellers]Mizrahi n'a pas créé les émulateurs\npour faire de la décoration.<f>
+8825:211,Sellers,[Sellers]In each one is a record of the wave\npattern data of its corresponding\nVessel of Anima.<f>,[Sellers]Chacun d'eux recèle un enregistrement\nde la configuration du Réceptacle\nd'Anima correspondant.<f>
+8825:213,Sellers,[Sellers]They're like an ignition laser for\nactivating the original.<f>,[Sellers]C'est comme un laser d'allumage\npour activer l'original.<f>
+8825:215,Jr.,[Jr.]Damn. He's after the Durandal!<f>,[Jr.]Merde. Il en a après\nle Durandal !<f>
+8825:217,Sellers,"[Sellers]Of course, it's too late for you to do\nanything about it.<f>","[Sellers]Bien sûr, il est trop tard pour\nque vous fassiez quoi que ce soit.<f>"
+8825:219,Jr.,[Jr.]You're insane!<f>,[Jr.]T'es cinglé !<f>
+8825:221,Sellers,[Sellers]Insane?<f>,[Sellers]Cinglé ?<f>
+8825:223,Sellers,"[Sellers]Oh, but of course. You can't change\nthe world without a little insanity!<f>","[Sellers]Oh, mais bien sûr. On ne peut pas\nchanger le monde sans un peu de\nfolie !<f>"
+8825:225,Jr.,[Jr.]Damn you to hell!<f>,[Jr.]Va te faire foutre !<f>
+8825:227,Sellers,[Sellers]Don't get all excited. I have no\nintention of fighting you.<f>,[Sellers]Ne vous excitez pas trop. Je n'ai\naucunement l'intention de me\nbattre.<f>
+8825:229,Sellers,"[Sellers]My role was merely to buy time.\nThat's all I can do, after all.<f>","[Sellers]Mon rôle était simplement de\ngagner du temps. C'est tout ce\nque je peux faire, après tout.<f>"
+8825:231,Sellers,"[Sellers]Now, get out of here. Or would you\nrather stay and be absorbed by\nAbel's Ark?<f>","[Sellers]Maintenant, partez.\nOu préférez-vous rester et être\nabsorbés par l'Arche d'Abel ?<f>"
+8825:233,Jr.,[Jr.]Grr!<f>,[Jr.]Grr !<f>
+8825:235,Ziggy,"[Ziggy]It's a waste of time, Jr. He's beyond\nreason. We need to get out of here.<f>","[Ziggy]On perd notre temps, Jr. Il a perdu\nla raison. Nous devons partir d'ici.<f>"

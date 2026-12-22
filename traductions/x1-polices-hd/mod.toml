@@ -1,0 +1,8 @@
+id = "x1-polices-hd"
+name = "Xenosaga Episode I - HD Fonts"
+version = "1.0"
+game = "x1"
+font_shadow = false
+font_margin = 3
+author = "Adaptation for Zohar"
+description = "Sharper letters for the dialogue, cutscene and menu fonts (4x). Needs a higher internal resolution. Works with any Latin-alphabet text mod."

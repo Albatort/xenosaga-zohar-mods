@@ -1,0 +1,16 @@
+id,context,original,text
+ST1853$Mapunits:13,ST1853$Mapunits.Evt,Park,Parc
+ST1853:71,ST1853.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1853:60,ST1853.<init>,Cancelled destination input.,Annulation de la destination.
+ST1853:58,ST1853.<init>,'Park Station','Station du Parc'
+ST1853:68,ST1853.KickEvent,"Isolation Area
+Dock
+Residential Area
+Bridge
+Hangar
+Cancel","Zone de Confinement
+Quai
+Zone Résidentielle
+Pont
+Hangar
+Annuler"

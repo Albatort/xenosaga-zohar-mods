@@ -1,0 +1,16 @@
+id,context,original,text
+8470:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8470:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8470:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8470:113,Shion,[Shion]KOS-MOS!<f>,[Shion]KOS-MOS !<f>
+8470:115,Shion,"[Shion]Huh?! No, it can't be.<f>","[Shion]Hein ? Non, ce n'est pas\npossible.<f>"
+8470:117,Allen,[Allen]Her core was damaged during\nthe fight with T-elos.<f>,[Allen]Son cœur a été endommagé\npendant le combat contre\nT-elos.<f>
+8470:119,Shion,[Shion]Huh!<f>,[Shion]Huh !<f>
+8470:121,Allen,"[Allen]We can repair damage to her\nframe or her control program,<f>","[Allen]Nous pouvons réparer son châssis\nou son programme de régulation,<f>"
+8470:123,Allen,[Allen]but there's nothing we can do\nabout the black box once it's\nbroken.<f>,[Allen]mais il n'y a rien à faire\nconcernant sa boite noire une\nfois qu'elle est cassée.<f>
+8470:125,Shion,[Shion]That's not true. We can fix her.<f>,[Shion]C'est faux. Nous pouvons la\nréparer.<f>
+8470:127,Shion,[Shion]You're here! And so's the Professor!<f>,[Shion]Tu es là ! Ainsi que le\nProfesseur !<f>
+8470:129,Allen,"[Allen]Chief! You know the only one\nwho could repair the core is\nKevin, the designer.<f>","[Allen]Chef ! Vous savez que le seul qui\nen était capable était son\nconcepteur, Kevin.<f>"
+8470:131,Allen,[Allen]KOS-MOS will never move\nagain.<f>,[Allen]KOS-MOS ne bougera plus jamais.<f>
+8470:133,Shion,[Shion]KOS-MOS?<f>,[Shion]KOS-MOS ?<f>
+8470:135,Shion,"[Shion]No, open your eyes, KOS-MOS.<f>","[Shion]Non, ouvre les yeux, KOS-MOS.<f>"

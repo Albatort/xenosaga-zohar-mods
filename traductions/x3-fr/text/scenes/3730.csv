@@ -1,0 +1,9 @@
+id,context,original,text
+3730:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3730:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3730:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3730:126,Shion,[Shion]That's the Core Area. Let's hurry.,[Shion]Nous y voilà. Dépêchons-nous.
+3730:127,Jin,[Jin]That's the Core Area.\nWe should hurry.,[Jin]C'est le noyau.\nNous devrions nous dépêcher.
+3730:128,Jr.,[Jr.]That's the Core Area.\nI'll get you old man.,"[Jr.]On y est.\nJe vais l'avoir, le vieux."
+3730:129,MOMO,[MOMO]That's the Core Area. We should hurry.,[MOMO]C'est le noyau. On devrait se dépêcher.
+3730:130,"talk.Msg, talk window",This door is currently locked. Press the\nswitch within the Core Area to open it.,Cette porte est verrouillée. Appuyez sur le bouton\nse situant dans le Noyau pour l'ouvrir.

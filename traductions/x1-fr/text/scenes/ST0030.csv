@@ -1,0 +1,51 @@
+id,context,original,text
+ST0030:158,ST0030.<init>,Who the hell are you? What is a civilian doing wandering around in here?,Mais qui êtes-vous ? Et qu'est-ce qu'un civil peut bien faire ici ?
+ST0030:118,ST0030.<init>,"Humph...Vector R&D, huh? Then do your job and don't meddle in other people's business!","Pff... R&D de Vector, hein ? Alors faites votre boulot et ne venez pas vous mêler des affaires des autres !"
+ST0030:129,ST0030.<init>,"If you have no business here, hurry up and leave.","Si vous n'avez rien à faire ici, dépêchez-vous de partir."
+ST0030:156,ST0030.<init>,"Um, excuse me...is the Lieutenant Commander still here? Is he still barking orders?","Hum, excusez-moi... Est-ce que le Lieutenant est encore là ? Est-ce qu'il donne encore ses ordres en aboyant ?"
+ST0030:123,ST0030.<init>,I just happened to be away from my post. This is not good...,Je me suis éloigné de mon poste. Ce n'est pas bon...
+ST0030:120,ST0030.<init>,I don't want to know what he's gonna say to me if he finds out I wasn't here while he was giving orders...,Je ne veux pas savoir ce qu'il va me dire s'il se rend compte que je n'étais pas là quand il a donné les ordres...
+ST0030:112,ST0030.<init>,Damn. This is frustrating. The Woglinde is OUR ship. ,Mince. C'est frustrant. Le Woglinde est NOTRE vaisseau. 
+ST0030:132,ST0030.<init>,"Man, ever since we picked up that overgrown plywood, the guys in the Investigations Unit are suddenly acting
+like big shots...","Mec, depuis que nous avons récupéré ce morceau de contreplaqué démesuré, les gars de l'Unité d'Investigations jouent
+les gros bras..."
+ST0030:122,ST0030.<init>,I heard they're asking the Captain to make this area accessible by permission only. Equipment inspection is a pain already...,J'ai entendu dire qu'ils voulaient que le Capitaine donne un accès restreint à cette zone. Déjà que fouiller l'équipement est assez chiant comme ça...
+ST0030:150,ST0030.<init>,There's just something wrong with this situation. We were originally dispatched to investigate the planetary disappearance. ,"Quelque chose ne tourne pas rond. A l'origine, nous devions enquêter sur la disparition de la planète."
+ST0030:111,ST0030.<init>,But it seems as though those Investigations Unit guys expected this flotsam to be here., Mais il semblerait que les gars de l'Unité d'Investigations s'attendaient à trouver ce morceau d'épave.
+ST0030:121,ST0030.<init>,I have no idea what's going on.,Je n'ai pas la moindre idée de ce qui se trame.
+ST0030:127,ST0030.<init>,"I've been a Marine for a long time, but I don't recognize any of them. I wonder which division they belong to?","J'ai été un Marine pendant un bon moment, mais je n'en reconnais aucun. Je me demande à quelle division ils appartiennent..."
+ST0030:153,ST0030.<init>,Those Investigations Unit guys live in separate quarters and even eat separately. They're really a mysterious lot.,Ces gars de l'Unité d'Investigations sont logés et mangent dans des quartiers séparés des nôtres. Ils sont vraiment mystérieux.
+ST0030:151,ST0030.<init>,"They seem to be friendly with the First Officer, Commander Cherenkov, though. Maybe they get along because they're both so overbearing.","Cependant, ils ont l'air amicaux avec le Premier Officier, le Commandant Cherenkov. Peut-être qu'ils s'entendent bien car ils sont tous aussi autoritaires."
+ST0030:136,ST0030.<init>,"Oh, you're one of Vector's engineers, right? How are you?!","Oh, vous êtes ingénieur chez Vector, n'est-ce pas ? Comment allez-vous ?!"
+ST0030:152,ST0030.<init>,"This is actually my first mission, so I've never even seen the enemy yet. I've heard that the enemy is an unknown life-form called ""Gnosis.""","En fait, il s'agit de ma première mission, donc je n'ai pas encore vu l'ennemi. J'ai entendu dire que c'est une forme de vie inconnue appelée ""Gnosis""."
+ST0030:124,ST0030.<init>,I wonder what the enemy hopes to accomplish by attacking us?,Je me demande bien ce qu'ils espèrent obtenir en nous attaquant ?
+ST0030:135,ST0030.<init>,"Oh, these things here are escape pods. We maintain these carefully so that we can rely on them at any time!","Oh, ce sont des capsules de sauvetage. Nous les bichonnons pour pouvoir compter dessus à tout moment !"
+ST0030:157,ST0030.<init>,"Well, it's odd for someone in maintenance to say this, but considering that these pods will only be used if something terrible happens to the Woglinde,","C'est étrange de dire ça pour quelqu'un qui fait partie de la maintenance, mais en considérant que ces capsules ne vont servir que si quelque chose de
+terrible arrive au Woglinde,"
+ST0030:125,ST0030.<init>,I'd be happiest if they never got used at all.,Je serai heureux qu'elles ne nous servent jamais.
+ST0030:105,speaker's name,/[label(Lieutenant Commander)],/[label(Lieutenant Commandant)]
+ST0030:116,Lieutenant Commander,"Hey! You there, missy!!","Hé ! Vous là, la demoiselle !!"
+ST0030:115,Lieutenant Commander,Don't you get it when I tell you to stay away from there?!,Vous ne m'avez pas compris quand je vous ai dit de rester loin d'ici ?!
+ST0030:114,Lieutenant Commander,"Don't you ever ignore my orders again! I have no sense of mercy, not even for women or children!!","N'ignorez pas mes ordres une fois de plus ! Je n'ai aucune pitié, même pour une femme ou un enfant !!"
+ST0030:149,ST0030.<init>,There are no lines for the 2nd time yet.,Pas encore de texte pour la 2e fois.
+ST0030:128,Shion,"If I go this way, I'll wind up in the KOS-MOS lab again.","Si je vais par là, je vais retourner dans le labo de KOS-MOS."
+ST0030:119,Shion,I better hurry to the bridge.,Je devrais me dépêcher d'aller sur le pont.
+ST0030:133,ST0030.<init>,"Miss, I've got some information I'd like to share with you. Well? Are you interested in hearing about it? No, no. It won't be much trouble for you at all.","Mademoiselle, j'ai des informations que j'aimerais vous partager. Bon ? Etes-vous intéressée de savoir de quoi il s'agit ? Non, non. Ca ne va pas du tout vous apporter des ennuis."
+ST0030:117,ST0030.<init>,How about it?,Qu'en pensez-vous ?
+ST0030:110,ST0030.<init>,"Ah, wonderful! Well then, first, could you please give me your email address?","Ah, merveilleux ! Bien, premièrement, pouvez-vous me donner votre adresse email ?"
+ST0030:134,ST0030.<init>,"No, no, you never know who might be listening in, right? The safest way to share a secret is through email.","Non, non, on ne sait jamais qui peut écouter, pas vrai ? Le moyen le plus sûr est d'échanger un secret par email."
+ST0030:113,ST0030.<init>,"Don't worry, you won't regret it. Well now, it's settled then.","Ne vous inquiétez pas, vous ne le regretterez pas. Bon, c'est décidé alors."
+ST0030:130,ST0030.<init>,Let's see...everything appears to be in order!,Voyons voir... tout a l'air en ordre !
+ST0030:126,ST0030.<init>,"I'll send you an email in a little while. Don't worry, it won't take too long. Please be on the lookout for it.","Je vous enverrai un email dans quelque temps. Ne vous inquiétez pas, ça ne va pas être très long. Restez à l'affût."
+ST0030:148,ST0030.<init>,"That's too bad. Well, I'll be here for a while, so if you change your mind, let me know.","C'est dommage. Bon, je serai ici pendant encore un moment, alors si vous changez d'avis, faites-le moi savoir."
+ST0030:109,ST0030.<init>,"Ah, so you changed your mind? No, no. I understand. Curiosity got to you, right?","Ah, alors vous avez changée d'avis ? Non, non, Je comprend. Vous êtes curieuse, c'est ça ?"
+ST0030:137,ST0030.<init>,"Please be on a lookout for the email. Oh, and one more thing -- please don't tell anyone about this.","Veuillez surveiller vos emails. Oh, et encore une chose -- n'en parlez à personne."
+ST0030:155,ST0030.Talk_npc13_1,"Uh, only if it's quick
+I'm sorry but I'm in a hurry","Euh, seulement si c'est rapide
+Désolée, mais je suis pressée"
+ST0030:140,ST0030.Talk_npc13_1,"Sure, that's fine
+Um, no thanks","Bien sûr, voilà
+Heu, non merci"
+ST0030:159,ST0030.Talk_npc13_2,"Yes, curiosity got to me
+I'll pass","Oui, je suis curieuse
+Je vais faire l'impasse"

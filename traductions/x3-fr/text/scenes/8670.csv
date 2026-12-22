@@ -1,0 +1,33 @@
+id,context,original,text
+8670:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8670:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8670:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8670:113,Margulis,[Margulis]The staff and test subjects are already\nbeing moved to the evacuation\nshelters.<f>,[Margulis]L'équipe et les sujets test sont\ntransférés vers les abris.<f>
+8670:115,Margulis,[Margulis]We'll also seal this block just in case.\nYou should evacuate immediately\nas well.<f>,[Margulis]Nous scellerons également ce bloc\nau cas où. Vous devriez évacuer\nimmédiatement vous aussi.<f>
+8670:117,Suou,"[Suou]Commander Margulis, what\nhappened to Febronia?<f>","[Suou]Commandant Margulis, qu'est-il\narrivé à Febronia ?<f>"
+8670:119,Sellers,[Sellers]I heard she went outside.<f>,[Sellers]Elle est sortie.<f>
+8670:121,Suou,[Suou]What's she thinking at a time\nlike this?!<f>,[Suou]A quoi pensait-elle pour sortir\ndans un moment pareil !<f>
+8670:123,Sellers,[Sellers]There's no need to worry about that\nprototype Realian. We have all the\ndata we need.<f>,[Sellers]Vous n'avez pas à vous inquiéter\npour ce prototype. Nous avons\ntoutes les données qu'il nous faut.<f>
+8670:125,Sellers,"[Sellers]Still, the Federation's advance is\nfaster than I expected, and their\nnumbers are great.<f>","[Sellers]Pourtant, la progression de la\nFédération est plus rapide que ce\nà quoi je m'attendais, et ils sont\nnombreux.<f>"
+8670:127,Sellers,[Sellers]I don't see any sign of our defensive\ntroops being deployed yet.<f>,[Sellers]Je ne vois aucun signe de\ndéploiement de nos troupes.<f>
+8670:129,Margulis,[Margulis]There's no need for concern.\nProto Omega is going out to\nintercept them.<f>,[Margulis]Il n'y a pas lieu de s'inquiéter.\nProto Omega va les intercepter.<f>
+8670:131,Sellers,[Sellers]Proto Omega? You're going to\nuse that?<f>,[Sellers]Proto Omega ? Tu vas l'utiliser ?<f>
+8670:133,Margulis,[Margulis]It is the will of Patriarch Sergius.<f>,[Margulis]A la demande du Patriarche\nSergius.<f>
+8670:135,Margulis,"[Margulis]And this time, the 27-Series\nwill be deployed as well.<f>","[Margulis]Et cette fois, les Séries-27\nseront aussi déployés.<f>"
+8670:137,Margulis,"[Margulis]If they're as capable as you've\nestimated, the Federation\nsoldiers will last only minutes.<f>","[Margulis]S'ils sont aussi performants que\ntu les as estimés, les soldats de\nla Fédération ne résisteront que\nquelques minutes.<f>"
+8670:139,Suou,[Suou]You're a fool to jump ahead like that.\nThe 27-Series isn't ready yet.\nYou must reconsider!<f>,[Suou]Vous êtes idiot de vendre la peau\nde l'ours avant de l'avoir tué.\nLes Séries-27 ne sont pas prêts.\nVous devez renoncer !<f>
+8670:141,Margulis,"[Margulis]Winnicot is the one responsible\nfor the design,<f>","[Margulis]C'est Winnicot qui les a conçus,<f>"
+8670:143,Margulis,[Margulis]and says they're ready and will\nperform to expectation.<f>,[Margulis]et il dit qu'ils sont prêts et\nqu'ils fonctionneront comme\nprévu.<f>
+8670:145,Suou,"[Suou]It's true that their capability itself far\nexceeds that of previous combat\nRealians,<f>","[Suou]C'est vrai que leur capacité\ndépasse de loin celle des\nprécédents Realians de combat,<f>"
+8670:147,Suou,[Suou]but those things can no longer even\nbe called Realians. They're\ndangerous even to us.<f>,"[Suou]mais ces choses ne sont même plus\ndes Realians. Ils sont dangereux,\nmême pour nous.<f>"
+8670:149,Sellers,"[Sellers]It doesn't matter. By using them, we\ncan obtain even more accurate data.<f>","[Sellers]C'est sans importance. En les\nutilisant, nous pouvons obtenir\ndes données encore plus précises.<f>"
+8670:151,Sellers,"[Sellers]Besides, we've already completed\npreparations to use the Song of\nNephilim.<f>","[Sellers]De plus, nous avons déjà terminé\nles préparatifs pour utiliser la\nChanson de Nephilim.<f>"
+8670:153,Sellers,"[Sellers]Once the Zohar is activated, the\nFederation will no longer be our\nconcern.<f>","[Sellers]Dès que le Zohar sera activé,\nla Fédération ne sera plus un\nsouci pour nous.<f>"
+8670:155,Suou,[Suou]Are you all crazy?! Professor Mizrahi\ncanceled the Lemegeton translation\nwork!<f>,[Suou]Vous êtes fous ? Le Professeur\nMizrahi a annulé la traduction\ndu Lemegeton !<f>
+8670:157,Suou,[Suou]Do you really intend to use the\nincomplete Song?<f>,[Suou]Vous avez vraiment l'intention\nd'utiliser la Chanson incomplète ?<f>
+8670:159,Suou,[Suou]It'll destroy this planet!<f>,[Suou]Cela va détruire la planète !<f>
+8670:161,Margulis,[Margulis]Why do you hesitate? Everything\nwe've done is for our ideal\nreality.<f>,[Margulis]Pourquoi hésitez-vous ? Tout ce\nque nous avons fait est pour\nnotre idéal.<f>
+8670:163,Margulis,[Margulis]That's what this project is for.<f>,[Margulis]C'est à ça que sert ce projet.<f>
+8670:167,Sellers,[Sellers]I can't leave things to that madman\nany longer.<f>,[Sellers]Je ne peux plus laisser faire\nce fou.<f>
+8670:169,Sellers,[Sellers]I'm going to do as I please as well.<f>,[Sellers]Je ferai aussi ce que bon\nme semble.<f>
+8670:171,Suou,[Suou]Ah!<f>,[Suou]Ah !<f>

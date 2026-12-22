@@ -1,0 +1,11 @@
+id,context,original,text
+1050:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1050:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1050:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1050:112,"talk.Msg, talk window",Move?<f>,Se téléporter ?<f>
+1050:127,"talk.Msg, talk window",Press the switch?<f>,Appuyer sur le bouton ?<f>
+1050:129,"talk.Msg, talk window",No response.,Rien ne s'affiche.
+1050:133,Shion,"[Shion]Sometimes enemies are transferred when\nobjects are destroyed, so I better be\ncareful when I'm low on HP.",[Shion]Les ennemis sont parfois transférés\nlorsque des objets sont détruits.\nJe dois donc être prudente si mes PV sont bas.
+1050:134,Shion,[Shion]So this is Sector 3.<f>,[Shion]Voici le Secteur 3.<f>
+1050:135,Shion,"[Shion]Vector's S-Line Division is comprised of\nfive sectors, so I guess we're at the\nhalfway point.<f>","[Shion]La Division S-Line de Vector est composée de\ncinq secteurs, nous avons donc fait la\nmoitié du chemin.<f>"
+1050:136,Shion,[Shion]Let's hurry!,[Shion]Dépêchons-nous !

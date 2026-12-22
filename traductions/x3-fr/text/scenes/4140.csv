@@ -1,0 +1,5 @@
+id,context,original,text
+4140:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+4140:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+4140:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+4140:126,Shion,[Shion]This looks very similar to the last\nplace. I wonder if it's connected.,[Shion]On dirait la copie conforme du lieu d'où on vient.\nJe me demande s'ils sont connectés d'une quelconque\nmanière.

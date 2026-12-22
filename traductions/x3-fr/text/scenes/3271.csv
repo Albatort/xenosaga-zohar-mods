@@ -1,0 +1,20 @@
+id,context,original,text
+3271:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3271:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3271:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3271:112,Morgan,[Morgan]<l3>I received a report that <ksuspicious people>\ninfiltrated the facility the other day\ndisguised as staff members!<w45>,[Morgan]<l4>On m'a informé que des <kpersonnes>\ndéguisées en membres du personnel\ns'étaient infiltrées l'autre jour\ndans le bâtiment !<w45>
+3271:113,"extalk.KeyWait, keyword of a <k...> tag",suspicious people,personnes
+3271:114,Morgan,"[Morgan]<l4>If you're not staff, you shouldn't hang\naround here, either.<w15> If you do\nanything suspicious, we're prepared\nto take you into custody.<w45>","[Morgan]<l5>Si vous ne faites pas partie du\npersonnel, vous ne devriez pas\nrester ici.<w15> Si vous faites quelque\nchose de suspect, nous vous\nmettrons en détention.<w45>"
+3271:115,Ioan,[Ioan]<l2>Hmm?<w15> What are civilians\ndoing <khere>?<w45>,[Ioan]<l2>Hmm ?<w15> Que font des civils\n<kici>?<w45>
+3271:116,"extalk.KeyWait, keyword of a <k...> tag",here,ici
+3271:117,Ioan,"[Ioan]<l4>They're currently storing power reactors\nfor a new type of enemy weapon.<w15>\nNeedless to say, security \nhas been tightened appropriately.<w45>","[Ioan]<l4>Ils stockent des réacteurs pour\nun nouveau type d'arme.<w15> Evidemment,\nla sécurité a été renforcée comme\nil se doit.<w45>"
+3271:129,Jr.,[Jr.]<l2>We don't have time to turn back!<w15> We\nhave to do something about Shion!<w45>,[Jr.]<l3>Nous n'avons pas le temps d'y\nretourner !<w15> Nous devons faire\nquelque chose pour Shion !<w45>
+3271:131,KOS-MOS,[KOS-MOS]<l2>Our current objective is\nto rescue Shion.<w45>,[KOS-MOS]<l2>Notre objectif est\nde secourir Shion.<w45>
+3271:132,Jin,[Jin]<l2>Shion...<w15>We must hurry\nand rescue her.<w45>,[Jin]<l2>Shion...<w15> Nous devons nous\ndépêcher d'aller la sauver.<w45>
+3271:133,MOMO,[MOMO]<l1>We have to save Shion!<w45>,[MOMO]<l1>Nous devons sauver Shion !<w45>
+3271:134,chaos,[chaos]<l2>What we need to do right now\nis save Shion.<w45>,[chaos]<l2>Il faut qu'on aille tout\nde suite sauver Shion.<w45>
+3271:135,Ziggy,[Ziggy]<l3>Our current objective is to\nrescue Shion.<w15> We must\nnot delay.<w45>,[Ziggy]<l3>Notre objectif est\nde secourir Shion.\n<w15>Nous ne devons pas tarder.<w45>
+3271:137,Security Management,[Security Management]You are blocking the path of emergency vehicles.\nPlease step back for your own safety.,[Sécurité]Vous bloquez le passage des véhicules d'urgence.\nVeuillez vous écarter pour votre sécurité.
+3271:138,Jin,"[Jin]According to Febronia's information,\nShion is held captive in Labyrinthos's\ntest subject transport area.<f>","[Jin]Selon les informations de Febronia,\nShion serait retenue captive dans la\nzone de transport des sujets test.<f>"
+3271:139,Jin,[Jin]It's beyond a door numbered 13.,[Jin]Il faut passer par une porte ayant\nle numéro 13.
+3271:140,Allen,"[Allen]I doubt I'll be much help, but I'll join\nthe fight to save the Chief. I'm\ngoing to save her!","[Allen]Je doute de pouvoir vous aider, mais je vais\nprendre part au combat pour sauver le Chef.\nJe vais la sauver !"

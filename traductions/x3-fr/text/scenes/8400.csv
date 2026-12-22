@@ -1,0 +1,8 @@
+id,context,original,text
+8400:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8400:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8400:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8400:113,Shion,[Shion]Huh!<f>,[Shion]Huh !<f>
+8400:115,MOMO,[MOMO]Gunshots!<f>,[MOMO]Des coups de feu !<f>
+8400:117,Jr.,[Jr.]Over there!<f>,[Jr.]Par là !<f>
+8400:119,chaos,[chaos]Let's go!<f>,[chaos]Allons-y !<f>

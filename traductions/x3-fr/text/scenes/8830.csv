@@ -1,0 +1,24 @@
+id,context,original,text
+8830:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8830:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8830:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8830:113,Dmitri,"[Dmitri]Hello, or should I say, pleased to\nmeet you? Mary and Shelley\nGodwin.<f>","[Dmitri]Bonjour, ou devrais-je dire,\nenchanté de vous rencontrer ?\nMary et Shelley Godwin.<f>"
+8830:115,Mary,[Mary]Ugh!<f>,[Mary]Ugh !<f>
+8830:117,Shelley,[Shelley]That body. Is it Master Gaignun's?!<f>,[Shelley]Ce corps. C'est celui de\nMaître Gaignun ?<f>
+8830:119,Dmitri,"[Dmitri]This body's quite convenient. Once\nI got used to it, it was extremely\neasy to use.<f>","[Dmitri]Ce corps est très pratique. Une\nfois que je m'y suis habitué, il\nfut extrêmement facile à utiliser.<f>"
+8830:121,Dmitri,"[Dmitri]As you can see, this ship is\nalready under Salvator's control.<f>","[Dmitri]Comme vous pouvez le voir, ce\nvaisseau est déjà sous le contrôle\nde Salvator.<f>"
+8830:123,Mary,[Mary]What do you think you're doing?!\nThis ship is under the jurisdiction\nof the Miltian government!<f>,[Mary]Qu'est-ce que vous faites ? Ce\nvaisseau est sous la juridiction\ndu gouvernement Miltian !<f>
+8830:125,Shelley,[Shelley]Yes. This action is in violation of\nthe Federation Charter.<f>,[Shelley]Oui. Cette mesure va à l'encontre\nde la Charte de la Fédération.<f>
+8830:127,Shelley,[Shelley]It will be dealt with appropriately\nby the Miltian government.<f>,[Shelley]Le gouvernement Miltian s'en\noccupera comme il se doit.<f>
+8830:129,Dmitri,"[Dmitri]Do as you please, though I\ndoubt Helmer has that kind\nof power left.<f>","[Dmitri]Faites comme vous voulez, bien\nque je doute qu'Helmer ait encore\nce genre de pouvoir.<f>"
+8830:131,Mary,[Mary]Ungh!<f>,[Mary]Ungh !<f>
+8830:133,Dmitri,[Dmitri]Now...<f>,[Dmitri]Maintenant...<f>
+8830:135,Dmitri,"[Dmitri]I'd like to put an end to this\nwithout making you suffer,<f>","[Dmitri]J'aimerais mettre un terme à cela\nsans vous faire souffrir,<f>"
+8830:137,Dmitri,[Dmitri]but I'm afraid that's not an\noption.<f>,[Dmitri]mais je crains que ce ne soit\npas une option.<f>
+8830:139,Dmitri,[Dmitri]There're things I need you to\ntell me.<f>,[Dmitri]Il y a des choses que vous devez\nme dire.<f>
+8830:141,Shelley,[Shelley]What do you want?!<f>,[Shelley]Que voulez-vous ?<f>
+8830:143,Dmitri,[Dmitri]The Arbiter code.<f>,[Dmitri]Le code Arbiter.<f>
+8830:145,Dmitri,"[Dmitri]It's inside you, isn't it?<f>","[Dmitri]Il est en vous, n'est-ce pas ?<f>"
+8830:147,Dmitri,"[Dmitri]That Helmer, he truly is\nsomething,<f>","[Dmitri]Ce Helmer, c'est vraiment\nquelqu'un,<f>"
+8830:149,Dmitri,[Dmitri]hiding the release code inside\nsuch cute young ladies.<f>,[Dmitri]cacher le code d'autorisation\nà l'intérieur de si jolies\ndemoiselles.<f>
+8830:151,Shelley,[Shelley]Ugh!<f>,[Shelley]Ugh !<f>

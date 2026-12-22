@@ -1,0 +1,7 @@
+id,context,original,text
+2320:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2320:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2320:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2320:148,Business District Gate,[Business District Gate]Please enter password to proceed.<f>,[Porte du Quartier Commercial]Veuillez entrer le mot de passe pour continuer.<f>
+2320:150,Business District Gate,[Business District Gate]Password confirmed. Opening gate.,[Porte du Quartier Commercial]Mot de passe confirmé. Ouverture de la porte.
+2320:151,Business District Gate,[Business District Gate]Password confirmation failed.,[Porte du Quartier Commercial]Échec de la confirmation du mot de passe.

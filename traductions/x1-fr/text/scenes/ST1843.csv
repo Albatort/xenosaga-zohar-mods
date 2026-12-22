@@ -1,0 +1,44 @@
+id,context,original,text
+ST1843$Mapunits:13,ST1843$Mapunits.Evt,Residential Area,Zone Résidentielle
+ST1843:101,ST1843.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1843:82,ST1843.<init>,Cancelled destination input.,Annulation de la destination.
+ST1843:121,Axle,We of the security teaaam!!,Nous de l'équipe de sécuritééé !!
+ST1843:120,Axle,We hereby sweeear!!,Nous jurons soleeennellement !!
+ST1843:113,Axle,That we will give our aaall!!,Que nous allons nous donner à fooond !!
+ST1843:119,Axle,To the Durandaaal!!,Pour le Durandaaal !!
+ST1843:114,Axle,The principle of the security teaaam!!,Le principe de l'équipe de sécuritééé !!
+ST1843:92,Axle,Issss!!,Estttt !!
+ST1843:118,Axle,To aid anyooone!!,D'aider tout ceuuux !!
+ST1843:122,Axle,Who is in troubleee!!,Qui ont un problèmeee !!
+ST1843:95,Riggs,Little Captain? Please overlook the fact that our leader tries too hard.,Petit Capitaine ? Faites abstraction du fait que notre chef en fait trop.
+ST1843:123,Riggs,Yo! You tell him for me too! Tell him he's trying too hard to be a leader.,Yo ! Dites-lui pour moi aussi ! Dites à notre chef qu'il en fait trop.
+ST1843:93,ST1843.<init>,"It's great that there's more life to the ship ever since the people from the Foundation came here, but there seem to be more weirdos now too.","C'est génial qu'il y ait plus de vie sur ce vaisseau depuis que les gens de la Fondation nous ont rejoint, mais il y a aussi plus de tarés."
+ST1843:80,ST1843.<init>,An absentminded old person and now a weird lost girl. What the heck was going on over on the Foundation?,Une personne âgée lunatique et maintenant une fille perdue qui a l'air bizarre. Mais que se passe-t-il sur la Fondation ?
+ST1843:94,ST1843.<init>,Jr.! Please do something about this impudent brat!,Jr. ! Vous voulez bien vous occuper de cette petite morveuse !
+ST1843:103,ST1843.<init>,She's trying to provoke me with her charms!,Elle essaie de me provoquer en usant de ses charmes !
+ST1843:102,ST1843.<init>,"Really, I'm a little worried about the future of the Foundation.","Vraiment, je suis un peu inquiet du futur de la Fondation."
+ST1843:73,McLane,"'lo!!
+","'lo !!
+"
+ST1843:99,McLane,"One thing we have going for us is our strength, so we cannot afford to ease up on our training.","Notre principal atout, c'est notre force, alors nous ne pouvons pas échapper à notre entraînement."
+ST1843:90,McLane,Hmm? What? An incident?!,Hum ? Quoi ? Un incident ?!
+ST1843:79,McLane,A lost kid this time? The crew members here have it rough.,Une enfant perdue cette fois ? Les membres d'équipage ont vraiment fort à faire.
+ST1843:96,ST1843.<init>,Little Master? The security staff is pretty nice. They'll do anything from shopping to repairing drainpipes if you ask them!,"Petit Maître ? Le personnel de sécurité est assez agréable. Ils font de tout, du shopping jusqu'à réparer les tuyaux d'écoulement si vous leur demandez !"
+ST1843:115,ST1843.<init>,The security staff?,L'équipe de sécurité ?
+ST1843:117,ST1843.<init>,They must be people who just can't say no. None of them have ever turned down my request.,Ce sont juste des types qui ne savent pas dire non. Ils n'ont jamais rejeté mes demandes.
+ST1843:124,ST1843.<init>,You see the security staff over there?,Vous voyez l'équipe de sécurité là-bas ?
+ST1843:116,ST1843.<init>,There were four of them last time I looked. I wonder where the fourth one is?,Ils étaient quatre la dernière fois que j'ai regardé. Je me demande bien où est passé le quatrième.
+ST1843:98,ST1843.<init>,"Oh, you're my type! Wanna get some coffee with me sometime?","Oh, tu es tout à fait mon type ! Veux-tu aller prendre un café avec moi ?"
+ST1843:91,ST1843.<init>,I came here in search of a boyfriend! The people working on the Durandal are so wonderful. They're all my type!!,Je suis venue ici pour me trouver un petit ami ! Les gens qui travaillent sur le Durandal sont si merveilleux. Ils sont tous mon type de garçon !!
+ST1843:72,ST1843.<init>,'Residential Area Station','Station de la Zone Résidentielle'
+ST1843:81,ST1843.KickEvent,"Bridge
+Hangar
+Park
+Isolation Area
+Dock
+Cancel","Pont
+Hangar
+Parc
+Zone de Confinement
+Quai
+Annuler"

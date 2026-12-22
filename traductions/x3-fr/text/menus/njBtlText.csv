@@ -1,0 +1,37 @@
+id,context,original,text
+njBtlText:0:0,"block 0, text 0",HP,PV
+njBtlText:0:1,"block 0, text 1",EP,PE
+njBtlText:0:4,"block 0, text 4",LV,NIV
+njBtlText:0:5,"block 0, text 5",NO.,NB.
+njBtlText:0:8,"block 0, text 8",TECH LIST,LISTE DES TECH.
+njBtlText:0:9,"block 0, text 9",ETHER LIST,LISTE DES ETHER
+njBtlText:0:10,"block 0, text 10",ITEM LIST,LISTE DES OBJETS
+njBtlText:0:11,"block 0, text 11",SPECIAL ATTACK,ATT. SPECIALES
+njBtlText:0:12,"block 0, text 12",CHANGE,CHANGER
+njBtlText:0:13,"block 0, text 13",SELECT WEAPON,SELECTIONNEZ ARME
+njBtlText:0:14,"block 0, text 14",HITS,COUPS
+njBtlText:0:16,"block 0, text 16",OPERATION,OPÉRATION
+njBtlText:0:17,"block 0, text 17",BREAK,RUPTURE
+njBtlText:0:18,"block 0, text 18",CRITICAL,CRITIQUE
+njBtlText:0:19,"block 0, text 19",S-GUARD,S-DEF
+njBtlText:0:20,"block 0, text 20",S-MISS,S-RATE
+njBtlText:0:21,"block 0, text 21",GUARD,GARDE
+njBtlText:0:22,"block 0, text 22",MISS,RATE
+njBtlText:0:23,"block 0, text 23",COUNTER,CONTRE
+njBtlText:0:24,"block 0, text 24",REVENGE,VENGEANCE
+njBtlText:0:26,"block 0, text 26",FINISH,COUP
+njBtlText:0:27,"block 0, text 27",STRIKE,FINAL
+njBtlText:0:28,"block 0, text 28",STR,FOR
+njBtlText:0:29,"block 0, text 29",EATK,EATQ
+njBtlText:0:34,"block 0, text 34",SP,PC
+njBtlText:0:36,"block 0, text 36",ITEM,OBJET
+njBtlText:0:40,"block 0, text 40",Status,Etat
+njBtlText:0:41,"block 0, text 41",Boost,Turbo
+njBtlText:0:42,"block 0, text 42",Attack,Attaque
+njBtlText:0:43,"block 0, text 43",TGT,CIB
+njBtlText:0:44,"block 0, text 44",Attribute,Attribut
+njBtlText:0:45,"block 0, text 45",Null,Nul
+njBtlText:0:46,"block 0, text 46",Weak,Faible
+njBtlText:0:47,"block 0, text 47",Strong,Fort
+njBtlText:0:48,"block 0, text 48",Absorb,Absorbe
+njBtlText:0:50,"block 0, text 50",DAMAGE,DEGATS

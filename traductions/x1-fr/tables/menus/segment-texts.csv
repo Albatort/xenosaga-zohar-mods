@@ -1,0 +1,83 @@
+id,text
+description:1,Pièce de rebut qui a l'air utile.
+description:2,Pièce de rebut évoquant un dragon.
+description:3,"Pièce de rebut, sans doute d'un ensemble."
+description:4,+10 % de chances d'objet rare
+description:5,"Double Technique □○○, △○○ possible"
+description:6,"Empêche les ""Coups critiques"""
+description:7,Pièce de rebut aux multiples usages.
+description:8,"Pièce de rebut, sans doute d'un ensemble."
+description:9,Pièce de rebut aux multiples usages.
+description:10,Turbo +1 au début du combat
+description:11,Dégâts de type I réduits de 20 %
+description:12,"""Confusion"" contre types B et G"
+description:13,Taux de contre +10 %
+description:14,Vitesse +25 %
+description:15,Consommation d'EP 1/2
+description:16,Attaque physique +50 %
+description:17,"Arme légendaire, la meilleure de toutes"
+description:18,Dégâts de type L réduits de 20 %
+description:19,Attaque aérienne. À invoquer au combat.
+description:20,Attaque à la lame. À invoquer au combat.
+description:21,Pièce d'assemblage. Non invocable.
+description:22,Char ultra-lourd. À invoquer au combat.
+description:23,Robot géant indestructible. À invoquer.
+item:1,Tête de Robot
+item:2,Buste de robot
+item:3,Jambe dr. Robot
+item:4,Anneau de voleur
+item:5,Double Buster
+item:6,Plaque trauma
+item:7,Bras dr. Robot
+item:8,Jambe g. Robot
+item:9,Bras g. Robot
+item:10,Pack Turbo
+item:11,Manteau・Glace
+item:12,Sceptre marteau W
+item:13,Cœur de samouraï
+item:14,Bottes de vitesse
+item:15,Anneau d'ange
+item:16,Stimulant DX
+item:17,BLOOD9
+item:18,Manteau・Foudre
+item:19,Seraphim Bird
+item:20,Throni Blade
+item:21,Kelbim Dragon
+item:22,Dominion Tank
+item:23,Erde Kaiser
+place:1,"Fondation
+Toit de l'hôtel"
+place:2,"Colonie
+Sous-sol de la casse"
+place:3,"Fondation
+Blanchisserie, RdC"
+place:4,"Pleroma
+Chemin du sanctuaire 2F"
+place:5,"Encephalon
+Sortie du métro du parc"
+place:6,"Proto Merkabah
+Salle de contrôle"
+place:7,"Woglinde
+Face au Sgt Swaine"
+place:8,"Elsa
+Couloir B2F"
+place:9,"Vaisseau-Cathédrale
+Laboratoire 3F"
+place:10,"Simulateur de KOS-MOS
+Dans le bâtiment 1F"
+place:11,"Cuirassé de l'U-TIC
+Salle des soldats"
+place:12,"Chanson de Nephilim
+Deuxième tour 3F"
+place:13,"Vaisseau-Cathédrale
+Réserve du magasin 1F"
+place:14,"Elsa
+Pont de la catapulte"
+place:15,"Encephalon
+Guichet du métro"
+place:16,"Woglinde
+Couloir des transmissions"
+place:17,"Proto Merkabah
+Laboratoire 43F"
+place:18,"Woglinde
+Couloir de Shion"

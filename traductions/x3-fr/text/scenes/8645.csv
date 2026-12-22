@@ -1,0 +1,6 @@
+id,context,original,text
+8645:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8645:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8645:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8645:113,MOMO,[MOMO]Febronia! What's wrong?<f>,[MOMO]Febronia !\nQu'est-ce qui ne va pas ?<f>
+8645:115,Febronia,[Febronia]I have something I need to tell\neveryone. There's no time. Hurry!<f>,[Febronia]J'ai quelque chose à dire à tout\nle monde. Pas de temps à perdre.\nVite !<f>

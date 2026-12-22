@@ -1,0 +1,16 @@
+id,context,original,text
+E2_EVE70:0,bat.msgPut,$zoom15;$col7AF9FB;D Field disappeared.$colc0c0c0;,$zoom15;$col7AF9FB;Champ D a disparu.$colc0c0c0;
+E2_EVE70:2,bat.msgPut,$zoom15;$col7AF9FB;The distortion slowed down the missiles!$colc0c0c0;,$zoom15;$col7AF9FB;La distorsion a ralenti les missiles !$colc0c0c0;
+E2_EVE70:7,bat.namePut,$zoom13;Day of Judgment,$zoom13;Jour du Jugement
+E2_EVE70:9,bat.namePut,$zoom13;Vicious Crimson (Pierce),$zoom13;Cramoisi malveillant (Perforant)
+E2_EVE70:10,bat.namePut,$zoom13;Merciless Rain (Strike),$zoom13;Pluie implacable (Impact)
+E2_EVE70:11,bat.namePut,$zoom13;Angel Tower (HP Drain),$zoom13;Tour angélique (Absorption PV)
+E2_EVE70:12,bat.namePut,$zoom13;Falling Rose (Fire),$zoom13;Rose fanée (Feu)
+E2_EVE70:13,bat.namePut,$zoom13;Genesis (Thunder),$zoom13;Genèse (Foudre)
+E2_EVE70:14,bat.namePut,$zoom13;Falling Rose II (Fire/L Ether DD),$zoom13;Rose fanée II (Feu/Ether L DD)
+E2_EVE70:15,bat.namePut,$zoom13;Gungnir's Blow (Pierce),$zoom13;Attaque de Gungnir (Perforant)
+E2_EVE70:16,bat.namePut,$zoom13;Refresh L,$zoom13;Récupération L
+E2_EVE70:17,bat.namePut,$zoom13;Refresh H,$zoom13;Récupération H
+E2_EVE70:18,bat.namePut,$zoom13;Boost Up,$zoom13;Hausse turbo
+E2_EVE70:19,bat.namePut,$zoom13;D Field,$zoom13;Champ D
+E2_EVE70:20,bat.msgPut,$zoom15;$col7AF9FB;The Ether around the E.S. Issachar compressed\nand a distortion appeared.$colc0c0c0;,$zoom15;$col7AF9FB;L'Ether autour de l'E.S. Issachar a été comprimé et \nune distorsion est apparue.$colc0c0c0;

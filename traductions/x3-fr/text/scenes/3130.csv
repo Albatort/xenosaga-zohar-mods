@@ -1,0 +1,9 @@
+id,context,original,text
+3130:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3130:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3130:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3130:125,Security Management,[Security Management]The passage ahead is currently sealed.,[Sécurité]Ce passage est actuellement fermé.
+3130:127,Security Management,[Security Management]ID check at the guard station is required to proceed.,[Sécurité]Vérification d'identité obligatoire au poste\nde garde.
+3130:129,Security Management,[Security Management]The use of elevators within the facility is currently \nrestricted in accordance with the declaration of \nmartial law. Please use the emergency exits.,[Sécurité]L'utilisation des ascenseurs est actuellement restreinte\nconformément à la déclaration de la loi martiale.\nVeuillez emprunter les issues de secours.
+3130:130,Security Management,[Security Management]Push the main power switch to the barrier door?<f>,[Sécurité]Appuyer sur  le bouton d'alimentation de la porte ?<f>
+3130:132,Security Management,[Security Management]ID check confirmed.\nPermission granted.,[Sécurité]Identité confirmée.\nPermission accordée.

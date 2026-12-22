@@ -1,0 +1,19 @@
+id,context,original,text
+ST1850$Mapunits:13,ST1850$Mapunits.Evt,Park,Parc
+ST1850:75,ST1850.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1850:63,ST1850.<init>,Cancelled destination input.,Annulation de la destination.
+ST1850:71,ST1850.<init>,"Huh? A little girl? Come to think of it, I saw one go up to the observation room.","Hein ? Une petite fille ? Ah oui, j'en ai vu une monter vers la salle d'observation."
+ST1850:76,ST1850.<init>,"She seemed really sad somehow. You're her older sister, right? You should try to be nicer to her!!","Elle avait l'air très triste. Vous êtes sa grande sœur, pas vrai ? Vous devriez être plus gentille avec elle !!"
+ST1850:61,ST1850.<init>,'Park Station','Station du Parc'
+ST1850:78,ST1850.<init>,There's an email for Shion,Il y a un email pour Shion
+ST1850:72,ST1850.KickEvent,"Isolation Area
+Dock
+Residential Area
+Bridge
+Hangar
+Cancel","Zone de Confinement
+Quai
+Zone Résidentielle
+Pont
+Hangar
+Annuler"

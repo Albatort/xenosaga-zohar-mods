@@ -1,0 +1,10 @@
+id,context,original,text
+sc2130:5,talk.msgDtl,You unlocked Protection 06!,Vous avez déverrouillé la Protection 06 !
+sc2130:6,Hugo's Memo,"[Hugo's Memo]Heh, not bad! And I was pretty confident about that protection, too. Well, let's go to the next one! The next protection is set ""inside the rotten tree."" You can unlock trap protection 07 there!","[Bloc mémo d'Hugo]Hé, pas mal ! Et pourtant j'étais assez sûr de cette protection. Allez, passons à une autre  ! La protection suivante se trouve ""à l'intérieur de l'arbre pourri."" C'est là que vous pourrez déverrouiller la protection 07 !"
+sc2130:7,Hugo's Memo,"[Hugo's Memo]The next protection is set ""inside the rotten tree."" You can unlock trap protection 07 there!","[Bloc mémo d'Hugo]La protection suivante se trouve ""à l'intérieur de l'arbre pourri."" C'est là que vous pourrez déverrouiller la protection 07 !"
+sc2130:9,talk.smsg,"""Forbidden Device""...It appears to be an Encephalon dive device.",Machine interdite.....cela semble être un appareil de plongée virtuelle Encephalon.
+sc2130:10,talk.smsg,"""Forbidden Device"" initialization complete. Commence Encephalon dive?",Initialisation de la machine interdite terminée. Initialiser la plongée Encephalon ?
+sc2130:11,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc2130:12,talk.msgDtl,Commencing Encephalon dive.,Lancement de la plongée Encephalon.
+sc2130:14,talk.smsg,Canceling Encephalon dive.,Annulation de la plongée Encephalon.
+sc2130:15,talk.smsg,Commence Encephalon dive?,Initier la plongée Encephalon ?

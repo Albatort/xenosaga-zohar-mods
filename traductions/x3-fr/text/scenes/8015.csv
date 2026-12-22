@@ -1,0 +1,52 @@
+id,context,original,text
+8015:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8015:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8015:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8015:113,Miyuki,"[Miyuki]Well, we completed our mission.<f>",[Miyuki]Eh bien... Mission réussie.<f>
+8015:115,Shion,[Shion]Although someone made it\nmore complicated than it\nshould've been.<f>,[Shion]Même si quelqu'un l'a rendue\nplus compliqué que prévu.<f>
+8015:117,Miyuki,"[Miyuki]Oh, come on, Shion. I promise it\nwon't happen again.<f>","[Miyuki]Oh, allez, Shion. Je te promets\nque ça n'arrivera plus.<f>"
+8015:119,Shion,"[Shion]Anyway, how's the data? Don't\ntell me we lost it in the end.<f>","[Shion]Bref, ça donne quoi pour les\ndonnées ? Ne me dis pas que nous\nles avons perdues finalement.<f>"
+8015:121,Canaan,[Canaan]It's fine. The backup completed\nwith .002 nanoseconds to spare.<f>,[Canaan]C'est bon. La sauvegarde a été\neffectuée avec .002 nanosecondes\nd'avance.<f>
+8015:123,Shion,[Shion]Good.<f>,[Shion]Bien.<f>
+8015:125,Doctus,"[Doctus]Not bad, former Chief of \nVector's First Division.<f>",[Doctus]Pas mal pour l'ancien Chef de\nla Première Division de Vector.<f>
+8015:127,Doctus,[Doctus]You and your brother are\nboth good.<f>,[Doctus]Vous vous débrouillez bien\ntoi et ton frère.<f>
+8015:129,Shion,"[Shion]The translation method was\nsloppy and a bit lagging, but\nthanks to you, we made it.<f>","[Shion]La méthode de traduction était\nlente et un peu saccadée, mais\nmerci à toi, tu y es arrivée.<f>"
+8015:131,Doctus,[Doctus]I'm going to start analyzing the\nbacked up data.<f>,[Doctus]Je vais commencer l'analyse\ndes données.<f>
+8015:133,Doctus,[Doctus]I'll let you know if I find anything--\nalong with that other thing you\nasked.<f>,[Doctus]Je te tiens au courant si je trouve\nquelque chose concernant l'autre\nchose que tu m'as demandée.<f>
+8015:135,Shion,[Shion]Thanks.<f>,[Shion]Merci.<f>
+8015:137,Doctus,"[Doctus]Start the data transfer, Realian.<f>","[Doctus]Commence le transfert des\ndonnées, le Realian.<f>"
+8015:139,Canaan,[Canaan]It's Canaan.<f>,[Canaan]C'est Canaan.<f>
+8015:141,Canaan,[Canaan]You seem to have a defect in\nyour memory.<f>,[Canaan]J'ai l'impression que ta mémoire\nest défectueuse.<f>
+8015:145,Miyuki,"[Miyuki]Um, uh, Shion, you aren't mad, \nare you?<f>","[Miyuki]Hum... Euh... Shion...\nTu n'es pas en colère, hein ?<f>"
+8015:147,Shion,[Shion]No. Everything turned out all\nright. I don't make a habit of\nfussing over details.<f>,[Shion]Non. Tout s'est plutôt bien passé.\nJe n'ai pas pour habitude de\nm'occuper des détails.<f>
+8015:149,Miyuki,"[Miyuki]Oh, good!<f>","[Miyuki]Oh, parfait !<f>"
+8015:151,Shion,"[Shion]No, it's not good.<f>","[Shion]Non, ce n'est pas parfait.<f>"
+8015:153,Shion,[Shion]I'm sending you text on basic\nstructure later and I want you\nto answer them.<f>,[Shion]Je t'envois un texte sur les\nfondamentaux et je veux que\ntu y répondes.<f>
+8015:155,Miyuki,"[Miyuki]Aww, again?<f>","[Miyuki]Ohh, encore ?<f>"
+8015:157,Shion,[Shion]Your method is unable to adapt to\nthe language because you skipped\nthe basics during assembly.<f>,[Shion]Ta méthode ne s'adapte pas au\nlangage parce que tu as omis les\nbases lors de l'assemblage.<f>
+8015:159,Miyuki,"[Miyuki]Yes, ma'am.<f>","[Miyuki]Oui, m'dame.<f>"
+8015:161,Miyuki,"[Miyuki]Shion, is what we are doing really\nokay?<f>","[Miyuki]Shion, est-ce que ce que nous\nfaisons est juste ?<f>"
+8015:163,Shion,[Shion]You're asking me now? You're\nthe one who demanded we let\nyou help.<f>,[Shion]C'est maintenant que tu le\ndemandes ? C'est toi qui as\nvoulu nous aider.<f>
+8015:165,Miyuki,"[Miyuki]I mean, well, what we're doing is\na crime.<f>","[Miyuki]Oui, mais... ce que nous faisons\nest illégal.<f>"
+8015:167,Shion,"[Shion]Yes, but that was before the\nGnosis terrorism.<f>","[Shion]Oui, mais ça date d'avant\nla terreur Gnosis.<f>"
+8015:169,Shion,[Shion]We know that the Gnosis\nphenomenon is symbiotically\nlinked to the U.M.N.<f>,[Shion]Nous savons que le phénomène\nGnosis est en symbiose avec\nl'U.M.N.<f>
+8015:171,Shion,[Shion]So the U.M.N. as it stands now is\ndangerous.<f>,"[Shion]A l'heure actuelle, l'U.M.N.\nest dangereux.<f>"
+8015:173,Shion,"[Shion]Just like Doctus said, Gnosis\nmay not have been called by\nProfessor Mizrahi,<f>","[Shion]Comme Doctus l'a dit, les Gnosis\nn'ont peut-être pas été appelés\npar le Professeur Mizrahi,<f>"
+8015:175,Shion,"[Shion]and the U-TIC Organization,\nor even the Immigrant Fleet,<f>","[Shion]l'Organisation U-TIC ou même\nla Flotte des Immigrants,<f>"
+8015:177,Shion,"[Shion]but rather Vector, the\nconstructor of the U.M.N.<f>","[Shion]mais par Vector,\nqui a construit l'U.M.N.<f>"
+8015:179,Shion,"[Shion]If that's true, there may be an\nulterior motive in KOS-MOS's\ndevelopment as well.<f>","[Shion]Si c'est vrai, il pourrait aussi\ny avoir une raison cachée quant\nau développement de KOS-MOS.<f>"
+8015:181,Miyuki,[Miyuki]Is that why you're having \nScientia investigate the\nMiltian Conflict?<f>,[Miyuki]C'est pour ça que Scientia\nenquête sur le Conflit Miltian ?<f>
+8015:183,Miyuki,[Miyuki]Because your father might have\nbeen involved?<f>,[Miyuki]Parce que ton père pourrait\nêtre impliqué ?<f>
+8015:185,Shion,[Shion]I don't know for certain...<f>,[Shion]Je n'en suis pas sûre...<f>
+8015:187,Shion,[Shion]but I think someone has to do\nsomething.<f>,[Shion]mais je pense que quelqu'un\ndoit faire quelque chose.<f>
+8015:189,Shion,[Shion]And I don't want KOS-MOS to\nsuffer.<f>,[Shion]Et je ne veux pas que KOS-MOS\nen souffre.<f>
+8015:191,Miyuki,"[Miyuki]Shion, you still can't forget\nabout her?<f>","[Miyuki]Shion, tu n'arrives toujours\npas à l'oublier ?<f>"
+8015:195,Miyuki,"[Miyuki]You quit the company without\nany hesitation, so I thought\nyou'd be over it by now.<f>","[Miyuki]Tu es partie d'un seul coup,\nalors je pensais que tu étais\npassée à autre chose.<f>"
+8015:197,Shion,[Shion]It takes a lot of courage to\nrenounce everything you've\nworked for.<f>,[Shion]Ca demande un sacré courage de\nrenoncer à tous ceux pour quoi\non a travaillé.<f>
+8015:199,Miyuki,"[Miyuki]Anyway, if there's any\ndevelopments over here, I'll let\nyou know.<f>","[Miyuki]De toute façon, si ça bouge\npar ici, je te tiendrais au\ncourant.<f>"
+8015:201,Shion,[Shion]Right. But be careful.<f>,[Shion]D'accord. Mais fais attention.<f>
+8015:203,Shion,[Shion]You're in more danger than the\nrest of us since you are where\nyou are.<f>,[Shion]Tu es encore plus en danger que\nnous puisque tu es là-bas.<f>
+8015:205,Miyuki,"[Miyuki]Oh, Shion, stop trying to scare\nme.<f>","[Miyuki]Oh, Shion, arrête d'essayer\nde me faire peur.<f>"
+8015:207,Shion,"[Shion]Nephilim, you're still--<f>","[Shion]Nephilim, tu es toujours...<f>"
+8015:210,Shion,[Shion]That's happening a lot lately.<f>,[Shion]Ca m'arrive souvent en ce\nmoment.<f>
+8015:212,Shion,[Shion]I wonder if I'm just worn out.<f>,[Shion]Je suis peut-être tout simplement\népuisée.<f>

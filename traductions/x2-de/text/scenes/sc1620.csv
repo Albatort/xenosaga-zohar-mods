@@ -1,0 +1,5 @@
+id,context,original,text
+sc1620:0,talk.msgDtl,Attempt the power distribution repair job?,Den Kraftwerkreparaturjob annehmen?
+sc1620:1,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc1620:2,talk.msgDtl,Further work is too dangerous. Operation aborted.,Weitere Arbeiten sind zu gefährlich. Operation abgebrochen.
+sc1620:3,talk.smsg,Safety device activation confirmed. Restoring power distribution to nominal values.,Aktivierung des Sicherheitsgerätes bestätigt. Energieversorgung wird wieder auf Normalwert gesetzt. 

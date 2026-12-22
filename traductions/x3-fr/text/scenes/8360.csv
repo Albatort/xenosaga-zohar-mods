@@ -1,0 +1,16 @@
+id,context,original,text
+8360:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8360:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8360:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8360:114,Jr.,[Jr.]Where are we? Did we come out\non the surface?<f>,[Jr.]Où est-ce qu'on est ?\nOn est remontés à la surface ?<f>
+8360:116,Jr.,"[Jr.]Man, how the hell can something\nlike this be floating out in space?<f>",[Jr.]Mais comment ça se peut qu'un\nendroit pareil dérive dans\nl'espace ?<f>
+8360:118,Shion,[Shion]Huh!? This...is...<f>,[Shion]Euh ? C'est...<f>
+8360:120,Jr.,"[Jr.]What's up, Shion?<f>",[Jr.]Qu'y a-t-il Shion ?<f>
+8360:122,Shion,[Shion]I've seen this place before.<f>,[Shion]J'ai déjà vu cet endroit.<f>
+8360:124,Shion,[Shion]It's the place in my dream.<f>,[Shion]Dans un rêve.<f>
+8360:126,Shion,[Shion]Nephilim?<f>,[Shion]Nephilim ?<f>
+8360:129,Shion,"[Shion]Oh, my head--<f>","[Shion]Oh, ma tête...<f>"
+8360:131,chaos,[chaos]Shion?<f>,[chaos]Shion ?<f>
+8360:133,chaos,[chaos]Are you all right?<f>,[chaos]Tout va bien ?<f>
+8360:135,chaos,[chaos]What's wrong?<f>,[chaos]Qu'est-ce qui ne va pas ?<f>
+8360:137,Shion,[Shion]I-I'm fine. It's nothing.<f>,[Shion]Ca... ça va. Ce n'est rien.<f>

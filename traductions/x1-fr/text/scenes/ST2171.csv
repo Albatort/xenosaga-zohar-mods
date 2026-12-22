@@ -1,0 +1,33 @@
+id,context,original,text
+ST2171:150,ST2171.<init>,Turn the crank?,Tourner la manivelle ?
+ST2171:127,ST2171.<init>,"Man, I just finished packing. Now, I have to start all over again?","Oh non ! Je venais de tout charger. Maintenant, je dois tout recommencer ?"
+ST2171:126,ST2171.<init>,Just what are those gruesome monsters?! What do they have against us?,Mais que sont ces horribles monstres ?! Qu'est-ce qu'ils nous veulent ?
+ST2171:152,ST2171.<init>,"What? Why is everyone so cheerful? Well, it's because there's no point in being depressed.",Quoi ? Pourquoi tout le monde est si joyeux ? C'est parce que ça ne sert à rien d'être dépressif.
+ST2171:151,ST2171.<init>,We were originally a group of jobless people anyway.,Nous étions un groupe de personnes sans travail de toute façon.
+ST2171:135,ST2171.<init>,So maybe we're used to tough times.,Alors nous avons l'habitude des moments difficiles.
+ST2171:121,ST2171.<init>,"Hey, move your hands, not your mouth!","Hé, active tes mains, pas ta bouche !"
+ST2171:119,ST2171.<init>,Common sense dictates the car should be fixed before you load the cargo!,Le bon sens t'aurait fait comprendre qu'il faut réparer la voiture avant de la charger !
+ST2171:133,ST2171.<init>,"Sheesh, they sure did a number on us. We won't even be able to sleep unless we fix everything first.","Pfff, ils ont dû se moquer de nous. Nous ne pourrons plus dormir jusqu'à ce que nous ayons tout réparé."
+ST2171:125,ST2171.<init>,Just watch. This city will be reborn again. It's sure to become a wonderful city because everyone is working so hard.,Regardez. Cette ville va renaître encore une fois. Elle sera certainement une ville merveilleuse parce que tout le monde travaille très dur.
+ST2171:128,ST2171.<init>,"Oh, I'm so busy! You're in my way!","Oh, je suis débordé ! Vous me gênez !"
+ST2171:134,ST2171.<init>,Sightseeing at a time like this? You're so lucky to have so much free time.,Faire du tourisme maintenant ? Vous devez être chanceux pour avoir autant de temps libre.
+ST2171:122,ST2171.<init>,"I don't have time to play with you! I'm busy, so could you please get out of my way?","Je n'ai pas le temps de jouer avec vous ! Je suis occupée, alors pouvez-vous vous écarter de mon chemin ?"
+ST2171:148,ST2171.<init>,"They're still duking it out outside, right? Well, even if this place got attacked again, we'd get it back to normal again right away.","Ils se battent toujours à l'extérieur, n'est-ce pas ? Même si cet endroit est de nouveau attaqué, nous remettrons tout en état juste après."
+ST2171:123,ST2171.<init>,I hear the neighboring precinct was damaged pretty badly too. But they are all working hard to help the injured.,J'ai entendu dire que l'enceinte voisine a été sévèrement endommagée aussi. Mais ils travaillent tous énormément pour panser les blessures.
+ST2171:129,ST2171.<init>,"Pitching in to clean up as a group is fun! Everyone is working really hard, so don't you slack off either.","Nettoyer tous ensemble est marrant ! Tout le monde travaille très dur, alors ne faites pas les fainéants."
+ST2171:155,ST2171.<init>,"Yo, thanks for what you did earlier. I can work without any worries thanks to you guys.","Yo, merci pour tout ce que vous avez fait. Je peux travailler sans souci grâce à vous."
+ST2171:120,ST2171.<init>,Discovered Segment Address No. 1.,Vous avez découvert l'Adresse Fragmentaire No. 1.
+ST2171:124,ST2171.<init>,It is marked as Segment Address No. 1.,Il est inscrit Adresse Fragmentaire No. 1.
+ST2171:132,ST2171.<init>,"Segment Address No. 1, decoding complete.","Adresse Fragmentaire No. 1, décodage effectué."
+ST2171:147,ST2171.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST2171:149,ST2171.KickEvent,"Turn
+Don't turn
+","Tourner
+Ne pas tourner
+"
+ST2171:131,ST2171.KickEvent,"Read email
+Don't read email","Lire l'email
+Ne pas lire l'email"
+ST2171:154,ST2171.yesno,"Yes
+No","Oui
+Non"

@@ -1,0 +1,8 @@
+# 1041_1 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+28 88 Vas-y, essaye toujours !
+101 269 Les vitres avant de l'Elsa sont prévues pour\résister à des débris de plus de 6 mm !
+295 373 Un coup de poing d'une fillette telle\que toi ne pourrait même pas...
+433 498 Encore un coup,\et cette vitre éclatera.
+513 584 On dirait qu'aucun de vous ne\porte de combinaison spatiale.
+612 695 Gardez à l'esprit que je fais cette\proposition en toute sympathie.
+707 825 Je pourrais simplement vous jeter dans\l'espace et prendre ce vaisseau.

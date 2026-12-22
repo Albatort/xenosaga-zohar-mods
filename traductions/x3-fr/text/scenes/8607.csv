@@ -1,0 +1,35 @@
+id,context,original,text
+8607:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8607:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8607:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8607:113,Shion,[Shion]What's this?<f>,[Shion]Qu'est-ce que c'est ?<f>
+8607:115,chaos,[chaos]Looks like his private room.<f>,[chaos]Ca doit être son bureau.<f>
+8607:117,MOMO,[MOMO]Shion! It's a list of the test subjects.<f>,[MOMO]Shion ! C'est une liste des\nsujets test.<f>
+8607:119,Shion,"[Shion]So, he really was involved with\nU-TIC.<f>",[Shion]Alors il était réellement\nimpliqué avec l'U-TIC.<f>
+8607:121,MOMO,[MOMO]Shion! This name!<f>,[MOMO]Shion ! Ce nom !<f>
+8607:123,Shion,"[Shion]Yes, it's my mother's name. She\nwas one of the victims of the\nexperiments performed here.<f>","[Shion]Oui, c'est le nom de ma mère.\nElle fut une des victimes des\nexpériences réalisées ici.<f>"
+8607:125,Shion,[Shion]She was put here by the hands\nof the one she trusted.<f>,[Shion]Elle a été internée ici par\ncelui en qui elle avait le plus\nconfiance.<f>
+8607:127,MOMO,"[MOMO]No, below that!<f>","[MOMO]Non, celui en dessous !<f>"
+8607:129,Shion,[Shion]Below?<f>,[Shion]En dessous ?<f>
+8607:131,Shion,[Shion]Shion Uzuki?!<f>,[Shion]Shion Uzuki ?<f>
+8607:133,Shion,[Shion]What? Why is my name here?!<f>,[Shion]Quoi ? Pourquoi mon nom y est ?<f>
+8607:135,Shion,[Shion]Jin! What does this mean?!<f>,[Shion]Jin ! Qu'est-ce que ça signifie ?<f>
+8607:137,Shion,"[Shion]You know something, don't you?!<f>","[Shion]Tu sais quelque chose, toi ?<f>"
+8607:141,Shion,[Shion]No. You're the same as Dad.<f>,[Shion]Non. Tu es comme Papa.<f>
+8607:143,Shion,"[Shion]You knew everything, and still you let\nthem do that to Mom.<f>","[Shion]Tu savais tout, et tu les as\nlaissés faire ça à Maman.<f>"
+8607:145,Jin,"[Jin]No! Shion, it's not like that!<f>","[Jin]Non ! Shion, ce n'est pas\nce que tu crois !<f>"
+8607:147,Shion,"[Shion]Then what is it?! If you haven't done\nanything wrong, then explain it to\nme!<f>","[Shion]Alors quoi ? Si tu n'as rien à\nte reprocher, explique-moi !<f>"
+8607:151,Shion,[Shion]Nhuh!<f>,[Shion]Nhuh !<f>
+8607:153,Shion,[Shion]What?! That's...it can't be.<f>,[Shion]Quoi ? C'est...\nCe n'est pas possible.<f>
+8607:155,Professor,[Professor]Hmm. Are those combat Realians?<f>,[Professeur]Hmm. Ce sont des Realians\nde combat ?<f>
+8607:157,Jr.,[Jr.]No doubt about it.<f>,[Jr.]Pas de doute.<f>
+8607:159,Jr.,[Jr.]Those are the prototype combat\nRealians the U-TIC Organization used\nduring the Miltian Conflict.<f>,[Jr.]Ce sont les prototypes des Realians\nde combat de l'U-TIC utilisés\npendant le Conflit Miltian.<f>
+8607:161,Shion,[Shion]Those are the Realians that killed Mom.\nWhy are they here?<f>,[Shion]Ce sont les Realians qui ont tué\nMaman. Pourquoi sont-ils là ?<f>
+8607:163,Professor,[Professor]Why? I'd imagine they were\ndeveloped here.<f>,[Professeur]Pourquoi ? J'imagine qu'ils ont\nété développés ici.<f>
+8607:165,Shion,"[Shion]No, it can't be. Kevin killed Mom?<f>","[Shion]Non, c'est impossible.\nKevin a tué Maman ?<f>"
+8607:167,Shion,[Shion]There's no way that can be true!<f>,[Shion]Ca ne peut pas être vrai !<f>
+8607:169,Jr.,[Jr.]Shion!<f>,[Jr.]Shion !<f>
+8607:171,Jin,[Jin]Are you all right? We could\ncancel this operation.<f>,[Jin]Est-ce que ça va ? On peut\ntoujours annuler cette opération.<f>
+8607:173,Shion,[Shion]I'm fine. I just got a little worked up.<f>,[Shion]Je vais bien. Je me suis juste\nun peu énervée.<f>
+8607:175,Shion,"[Shion]When the Conflict starts, this place\nwill be part of the battlefield. It'll be\ntoo late then.<f>","[Shion]Lorsque le Conflit commencera, cet\nendroit fera partie du champ de\nbataille. Il sera alors trop tard.<f>"
+8607:177,Shion,"[Shion]If we miss this chance, it'll be impossible\nto get the Vessels of Anima.<f>","[Shion]Si nous manquons cette chance,\nil sera impossible d'obtenir\nles Réceptacles d'Anima.<f>"

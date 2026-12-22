@@ -1,0 +1,10 @@
+id,context,original,text
+1030:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1030:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1030:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1030:112,"talk.Msg, talk window",Move?<f>,Se téléporter ?<f>
+1030:126,"talk.Msg, talk window",Reset?<f>,Réinitialiser ?<f>
+1030:127,"talk.Msg, talk window",No response.,Ca ne fonctionne pas.
+1030:133,Shion,[Shion]All right! Let's go to the next sector.,[Shion]Parfait ! Passons au secteur suivant.
+1030:134,Shion,[Shion]So this is the last security checkpoint\nfor Sector 1.,[Shion]Voici le dernier contrôle de sécurité\ndu Secteur 1.
+1030:135,Shion,"[Shion]According to Miyuki, this security is\ndisengaged by color input.","[Shion]D'après Miyuki, cette sécurité se déverrouille\nen utilisant les couleurs dans le bon ordre."

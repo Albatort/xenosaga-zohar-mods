@@ -1,0 +1,14 @@
+id,context,original,text
+E2_EXD01:0,bat.msgPut,$col7AF9FB;$zoom15;Kaiser Shield cracked!,$col7AF9FB;$zoom15;Bouclier de Kaiser fendu !
+E2_EXD01:1,bat.msgPut,$col7AF9FB;$zoom15;Fools! Your impatience will be your doom!,$col7AF9FB;$zoom15;Imbéciles ! Votre impatience causera votre perte !
+E2_EXD01:2,bat.msgPut,$col7AF9FB;$zoom15;Kaiser Shield is destroyed!,$col7AF9FB;$zoom15;Bouclier de Kaiser détruit !
+E2_EXD01:3,bat.namePut,$zoom13;Dark Knuckle (Strike),$zoom13;Sombre articulation (Impact)
+E2_EXD01:4,bat.namePut,$zoom13;Dark Cyclone (Slash),$zoom13;Cyclone de ténèbres (Tranchant)
+E2_EXD01:5,bat.namePut,$zoom13;Dark Chaos Flame (Fire),$zoom13;Sombre flamme du chaos (Feu)
+E2_EXD01:6,bat.namePut,$zoom13;Lost Mist (H Lost),$zoom13;Brume d'égarement (Confusion H)
+E2_EXD01:7,bat.namePut,$zoom13;Quick,$zoom13;Célérité
+E2_EXD01:8,bat.namePut,$zoom13;Shadow Bind (H Bind),$zoom13;Immobilisation des ombres (Immobilisation H)
+E2_EXD01:9,bat.namePut,$zoom13;Kaiser Shield,$zoom13;Bouclier Kaiser
+E2_EXD01:10,bat.namePut,$zoom13;Flame Veil,$zoom13;Voile de feu
+E2_EXD01:11,bat.namePut,$zoom13;Aura Veil,$zoom13;Voile d'aura
+E2_EXD01:12,bat.namePut,$zoom13;Dark Wave (L Ether DD),$zoom13;Sombre vague (Ether DD L)

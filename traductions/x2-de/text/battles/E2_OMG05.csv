@@ -1,0 +1,13 @@
+id,context,original,text
+E2_OMG05:0,bat.namePut,$zoom13;Wash Away Sins (Strike/Aura/L Stun),$zoom13;Sünden fortwaschen (Schlag/Aura/L Betäubung)
+E2_OMG05:1,bat.namePut,$zoom13;Bewilderment (Slash),$zoom13;Verwirrung (Hieb)
+E2_OMG05:2,bat.namePut,$zoom13;Offense: Hypocrisy (Strike),$zoom13;Angriff: Heuchelei (Schlag)
+E2_OMG05:3,bat.namePut,$zoom13;The Lord's Sword,$zoom13;Das Schwert des Herrn
+E2_OMG05:4,bat.namePut,$zoom13;Giudecca's Breath,$zoom13;Giudeccas Atem
+E2_OMG05:5,bat.namePut,$zoom13;Gaia's Tremor (Pierce),$zoom13;Gaias Zittern (Schuss)
+E2_OMG05:6,bat.namePut,$zoom13;Fury (Pierce),$zoom13;Zorn (Schuss)
+E2_OMG05:7,bat.namePut,$zoom13;Malacoda's Betrayal,$zoom13;Malacodas Verrat
+E2_OMG05:8,bat.namePut,$zoom13;Point Blank Rapid-Fire (Strike/Pierce),$zoom13;Schneller Nahangriff (Schlag/Schuss)
+E2_OMG05:9,bat.msgPut,$zoom15;$col7AF9FB;Increased laser output.,$zoom15;$col7AF9FB;Erhöhter Laserausstoß
+E2_OMG05:10,bat.namePut,$zoom13;Penetrating Laser (Beam),$zoom13;Durchdringender Laser (Strahl)
+E2_OMG05:11,bat.namePut,$zoom13;Head Hunt (Strike/Beam),$zoom13;Kopfjagd (Schlag/Strahl)

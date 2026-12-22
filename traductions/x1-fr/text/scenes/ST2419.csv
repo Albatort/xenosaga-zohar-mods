@@ -1,0 +1,12 @@
+id,context,original,text
+ST2410:59,ST2410.<init>,It's locked.,C'est fermé.
+ST2410:56,ST2410.<init>,"'←Forest
+","'←Forêt
+"
+ST2410:55,ST2410.<init>, →Church', →Eglise'
+ST2410:61,ST2410.<init>,There's a disturbance in space-time. ,Il y a une distorsion spatio-temporelle.
+ST2410:60,ST2410.<init>,Jump into it?,Sauter dedans ?
+ST2410:58,ST2410.<init>,Exit the EVS (Environmental Simulator)?,Sortir de l'EVS (Simulateur Environnemental) ?
+ST2410:62,ST2410.evsExit,"Yes
+No","Oui
+Non"

@@ -1,0 +1,10 @@
+id,context,original,text
+sc2130:5,talk.msgDtl,You unlocked Protection 06!,Du hast Schutz 06 entriegelt!
+sc2130:6,Hugo's Memo,"[Hugo's Memo]Heh, not bad! And I was pretty confident about that protection, too. Well, let's go to the next one! The next protection is set ""inside the rotten tree."" You can unlock trap protection 07 there!","[Hugos Memo]He, gar nicht übel! Und ich war mir so sicher wegen dieses Schutzes. Nun, dann weiter zum nächsten! Der nächste Schutz befindet sich ""im verrotteten Baum"". Dort kannst du Fallenschutz 07 öffnen!"
+sc2130:7,Hugo's Memo,"[Hugo's Memo]The next protection is set ""inside the rotten tree."" You can unlock trap protection 07 there!","[Hugos Memo]Der nächste Schutz befindet sich ""im verrotteten Baum"". Dort kannst du Fallenschutz 07 öffnen!"
+sc2130:9,talk.smsg,"""Forbidden Device""...It appears to be an Encephalon dive device.",Verbotenes Gerät ... Es scheint ein Encephalon-Tauchgerät zu sein.
+sc2130:10,talk.smsg,"""Forbidden Device"" initialization complete. Commence Encephalon dive?",Initialisierung des verbotenen Gerätes komplett. Encephalon-Tauchgang fortsetzen?
+sc2130:11,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc2130:12,talk.msgDtl,Commencing Encephalon dive.,Encephalon-Tauchgang wird fortgesetzt.
+sc2130:14,talk.smsg,Canceling Encephalon dive.,Encephalon-Tauchgang wird abgebrochen.
+sc2130:15,talk.smsg,Commence Encephalon dive?,Encephalon-Tauchgang fortsetzen?

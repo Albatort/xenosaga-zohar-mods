@@ -1,0 +1,34 @@
+id,context,original,text
+1720:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1720:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1720:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1720:113,Thanders,"[Thanders]<l4>Committee Member Mizrahi informed\nus that you'd be coming. Nevertheless,\nthis is <kSection 7>, so please refrain\nfrom imprudent behavior.<w45>","[Thanders]<l5>Madame Mizrahi nous a informé de\nvotre visite. Néanmoins, vous\nêtes dans la <kSection 7>, alors\nil vous faudra respecter le\nprotocole.<w45>"
+1720:115,Thanders,[Thanders]<l3>The area past Section 7 could be\ncalled the true development area\nfor the integrated weapon system.<w45>,[Thanders]<l4>La zone qui suit la Section 7\nest le véritable lieu de\ndéveloppement du système\nd'armement intégré.<w45>
+1720:116,Thanders,[Thanders]<l3>Even we security force members\nhave to submit to a strict body\nsearch before going on shift.<w45>,[Thanders]<l4>Même les agents de sécurité\ndoivent se soumettre à\nune fouille corporelle avant\nd'aller bosser.<w45>
+1720:117,Thanders,"[Thanders]<l3>I wonder how construction\nis going on the <kMerkabah>,\nthe core of the Zohar Project.<w45>",[Thanders]<l3>Je me demande si la construction du\n<kMerkabah>avance bien. C'est\nquand même le cœur du Projet Zohar.<w45>
+1720:119,Thanders,[Thanders]<l2>Do you know who created the\nbasic design for that?<f>,[Thanders]<l1>Savez-vous qui l'a conçu ?<f>
+1720:120,Thanders,"[Thanders]<l2>Ah, so you do.<w15>\nYes, that's correct.<w45>","[Thanders]<l2>Ah, vous le savez.<w15>\nOui, c'est bien ça.<w45>"
+1720:121,Thanders,[Thanders]<l3>Its prototype was called Proto\nMerkabah.<w15> It was designed\nby Professor Joachim Mizrahi.<w45>,[Thanders]<l4>Le prototype s'appelait :\nProto Merkabah.<w15>\nIl a été conçu par le\nProfesseur Joachim Mizrahi.<w45>
+1720:122,Elias,[Elias]<l2>It looks like <kOmega> still\nneeds adjustment.<w45>,[Elias]<l2>On dirait qu'<kOmega>a\nencore besoin d'être réglé.<w45>
+1720:124,Elias,"[Elias]<l3>The pilot is having trouble,\nright?<w15> The risk is too high\nto deploy it against the Gnosis!<w45>","[Elias]<l3>Le pilote a eu des problèmes,\nnon ?<w15> Le risque est trop important\npour l'utiliser contre des Gnosis !<w45>"
+1720:125,Elias,[Elias]<l2>What do you think? Surprised\nat how <kbig> the facility is?<w45>,[Elias]<l2>Qu'en pensez-vous ? La <ktaille>\nde ce bâtiment vous surprend ?<w45>
+1720:126,"extalk.KeyWait, keyword of a <k...> tag",big,taille
+1720:127,Elias,[Elias]<l2>What is it?\nAre you lost?<f>,[Elias]<l2>Qu'y a-t-il ?\nVous vous êtes perdue ?<f>
+1720:128,"talk.Sel, choices",Where's the Special Weapons Development Sector?\nWhere can we view information about Omega?,Où est la Section de Développement des Armes Spéciales ?\nOù peut-on obtenir des informations sur Omega ?
+1720:129,Elias,[Elias]<l2>What?!<w15> There's no way\nI can tell you that!<w45>,[Elias]<l2>Quoi ?!<w15> Il n'est pas question\nque je vous réponde !<w45>
+1720:130,Cobretty ,[Cobretty ]<l4>Who the hell are you?<w15>\nNo civilians besides those\naffiliated with <kVector> are\npermitted past this point!<w45>,[Cobretty ]<l3>Qu'est-ce que vous faites ici ?\n<w15>Seuls les membres de <kVector>\nsont autorisés à passer !<w45>
+1720:132,Cobretty ,"[Cobretty ]<l4>You're with Vector?!<w15> I apologize.<w15>\nIf you're looking for the joint\nresearch facility, it's two blocks\nahead.<w45>","[Cobretty ]<l4>Vous êtes de Vector ?!\n<w15>Je m'excuse.<w15> Si vous cherchez\nle centre de recherche,\nil est à deux blocs d'ici.<w45>"
+1720:133,Cobretty ,[Cobretty ]<l1>I feel sorry for the <kVector staff>.<w45>,[Cobretty ]<l1>Je plains <kl'équipe de Vector>.<w45>
+1720:134,"extalk.KeyWait, keyword of a <k...> tag",Vector staff,l'équipe de Vector
+1720:135,Cobretty ,[Cobretty ]<l4>I heard a little about what\nhappened. They were scrambling\nto deal with having to move\nback to the Dämmerung.<w45>,[Cobretty ]<l3>J'ai su ce qui s'était passé.\nIls ont dû se résigner à\nretourner sur le Dämmerung.<w45>
+1720:136,Lei,[Lei]<l2>Did you hear the news about\nthe Panarion star system?<w45>,[Lei]<l2>Tu as entendu les infos\nconcernant le système Panarion ?<w45>
+1720:137,Joffer,"[Joffer]<l3>The <kGnosis> got to it, right?\nYeah, that's been happening\na lot lately.<w45>","[Joffer]<l3>Les <kGnosis> l'ont attaqué,\nc'est ça ? Ca arrive souvent\nces temps-ci.<w45>"
+1720:139,Lei,[Lei]<l4>It's only a matter of time before\nthey reach this planet.<w15> I wonder\nif the integrated weapon system\nwill make it in time.<w45>,[Lei]<l5>Ce n'est qu'une question de temps\navant qu'ils ne débarquent sur\ncette planète. J'espère que le\nsystème d'armement intégré sera\nprêt.<w45>
+1720:140,Joffer,[Joffer]<l2>Yeah.<w15> They could come\nattacking at any time.<w45>,[Joffer]<l2>Oui.<w15> Ils pourraient attaquer\nà tout moment.<w45>
+1720:141,Lei,"[Lei]<l3>When this facility was built, they used\na vehicle called a <kmono-carrier> to\nbring in the necessary materials.<w45>","[Lei]<l4>Lorsque ce bâtiment fut construit,\nils ont utilisé ce qu'ils appelaient\nun <kmonorail>pour le transport des\nmarchandises.<w45>"
+1720:142,"extalk.KeyWait, keyword of a <k...> tag",mono-carrier,monorail
+1720:143,Lei,"[Lei]<l3>Apparently the mono-carrier\nis still there, but who knows\nwhere the boarding area is.<w45>","[Lei]<l3>Apparemment, le monorail existe\ntoujours, mais personne ne sait\noù se trouve le quai d'embarquement.<w45>"
+1720:144,Joffer,"[Joffer]<l3>For the past few days, a <kyoung woman>\nfrom Vector has been wandering around\ninside here.<w15> I wonder what she's doing.<w45>",[Joffer]<l4>Une <kjeune femme>de Vector\ntrainait dans le coin ces derniers\njours.<w15> Je me demande bien ce\nqu'elle faisait.<w45>
+1720:145,"extalk.KeyWait, keyword of a <k...> tag",young woman,jeune femme
+1720:146,Joffer,[Joffer]<l3>I think she said her name\nwas Miyuki Itsumi.<w15> She\nwas cute.<w45>,[Joffer]<l3>Je crois qu'elle s'appelait\nMiyuki Itsumi.<w15> Elle était\nplutôt mignonne.<w45>
+1720:158,Vector Section Station,[Vector Section Station]Board the transporter?<f>,[Station Vector]Monter dans la navette ?<f>

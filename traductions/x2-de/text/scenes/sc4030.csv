@@ -1,0 +1,133 @@
+id,context,original,text
+sc4030:2,Layla,"[Layla]Oh, hi! It's so nice to see you! ♪ Thank you for rescuing me the other day!","[Layla]Oh, hallo! Es ist so schön, dich zu sehen! ♪ Vielen Dank, dass du mich neulich gerettet hast!"
+sc4030:3,Layla,[Layla]The safe? I changed the pass code after the Gnosis attack!,[Layla]Der Safe? Ich habe den Zugangskode nach dem Angriff der Gnosis geändert!
+sc4030:4,Layla,[Layla]The safe's pass code? That's a secret!,[Layla]Der Zugangskode für den Safe? Das ist ein Geheimnis!
+sc4030:5,Layla,[Layla]There's something very important inside it! ,[Layla]Da ist etwas sehr Wichtiges drin! 
+sc4030:6,Layla,"[Layla]I'm truly grateful for you saving me the other day, but a lot of things have happened since then. There's been a never-ending stream of people trying to buy this hotel.","[Layla]Ich bin wirklich dankbar für meine Rettung neulich, aber seitdem ist viel geschehen. Ständig kommen neue Leute und wollen mir das Hotel abkaufen."
+sc4030:7,Layla,"[Layla]Honestly, there are a lot of adults who can't be trusted. Oh, but I don't mean the people from the Foundation! They're all really nice to me!","[Layla]Ehrlich gesagt kann man den meisten Erwachsenen nicht trauen. Oh, ich meine natürlich nicht die Leute aus der Stiftung! Die sind alle sehr nett zu mir!"
+sc4030:8,Layla,"[Layla]I don't think all adults are bad, but I just can't tell my secret to an adult. I'm sorry.","[Layla]Ich denke nicht, dass alle Erwachsenen schlecht sind, aber ich kann mein Geheimnis einfach keinem Erwachsenen anvertrauen. Tut mir Leid."
+sc4030:9,Layla,[Layla]Please find the location where that photo was taken!,"[Layla]Bitte finde den Ort, an dem das Foto gemacht wurde!"
+sc4030:10,Layla,[Layla]The photo is on the third floor. Maybe there's a clue on it somewhere.,[Layla]Das Foto ist auf der dritten Etage. Vielleicht gibt es dort irgendwo noch einen weiteren Hinweis.
+sc4030:11,Layla,"[Layla]Oh, hello! You know, I've finally learned that I can't keep distrusting adults forever!","[Layla]Oh, hallo! Endlich habe ich gelernt, dass ich den Erwachsenen nicht bis in alle Ewigkeit misstrauen kann!"
+sc4030:12,Layla,"[Layla]If you see the person who took the photo, please say thank you for me!","[Layla]Wenn ihr die Person findet, die das Foto gemacht hat, dankt ihr bitte von mir!"
+sc4030:13,Mickey,[Mickey]I know you! You're the one who found our engagement ring!,[Mickey]Ich kenne euch! Ihr habt meinen Verlobungsring gefunden!
+sc4030:14,Mickey,"[Mickey]Thanks to you, Mallory and I are closer than ever! I'm really grateful!",[Mickey]Dank euch sind Mallory und ich uns nun näher als je zuvor! Ich bin euch wirklich dankbar!
+sc4030:15,Mickey,"[Mickey]But, I'm a little worried. You can't tell by looking at her, but Mallory is kind of absent-minded. Of course, that's what makes her cute. ♪","[Mickey]Aber ich bin auch ein wenig besorgt. Man sieht es ihr zwar nicht an, aber Mallory ist ein wenig geistesabwesend. Natürlich macht sie das auch noch niedlicher. ♪"
+sc4030:16,Mickey,"[Mickey]Oh, man, listen to this! Mallory's hiding something from me. Can you believe it?","[Mickey]Oh nein, hört euch das an! Mallory verbirgt etwas vor mir. Könnt ihr euch das vorstellen?"
+sc4030:17,Mickey,"[Mickey]It looks like I was just jumping to conclusions about Mallory hiding things from me! Thanks to you, Mallory and I will be together forever!","[Mickey]Ich war wohl ein wenig voreilig anzunehmen, dass Mallory etwas vor mir verbirgt! Dank euch werden Mallory und ich für immer zusammenbleiben!"
+sc4030:18,Jost,"[Jost]That girl Mallory staying on the second floor's a little absent-minded...no, make that a lot!","[Jost]Dieses Mädchen Mallory, das auf der zweiten Etage wohnt, ist ein wenig geistesabwesend ... also eigentlich nicht nur ein wenig!"
+sc4030:19,Jost,"[Jost]You know that Mickey guy there? It turns out, Mallory's his wife! Can a weird couple like that work out?","[Jost]Kennst du diesen Mickey? Es hat sich herausgestellt, dass Mallory seine Frau ist! Das ist wirklich ein seltsames Paar; ob das wohl gut geht?"
+sc4030:20,Jost,[Jost]I heard you found Mallory's engagement ring when she lost it!,"[Jost]Ich habe gehört, dass du Mallorys Verlobungsring gefunden hast, den sie verloren hatte!"
+sc4030:21,Jost,[Jost]Have you heard about Josephine?,[Jost]Hast du schon von Josephine gehört?
+sc4030:22,talk.menuAddItem,"Who's Josephine?\nYes, I've heard.","Wer ist Josephine?\nJa, das habe ich."
+sc4030:23,Jost,"[Jost]It's King's pet cat! It's been acting strange lately. For that matter, so has King.",[Jost]Das ist Kings Katze! Sie benimmt sich in letzter Zeit ziemlich merkwürdig. Das gilt allerdings auch für King.
+sc4030:24,Jost,"[Jost]Oh. Well, then. Sounds like even King has his troubles, huh?","[Jost]Oh. Na dann. Anscheinend hat selbst King seine Probleme, was?"
+sc4030:25,Jost,[Jost]I think Layla's a strange little girl. She has some sort of secret that she won't tell adults.,"[Jost]Ich finde, dass Layla ein komisches Mädchen ist. Sie hat ein Geheimnis, das sie keinem Erwachsenen verraten will."
+sc4030:26,Jost,"[Jost]If Layla has something troubling her, she should tell us about it. Well, I guess you can't blame her for being quiet. She did lose both of her parents.","[Jost]Wenn Layla etwas belastet, dann sollte sie es uns sagen. Aber man kann ihr auch nicht übel nehmen, dass sie es nicht sagt. Sie hat schließlich ihre Eltern verloren."
+sc4030:27,Jost,"[Jost]There's got to be some way to bring back the old, smiling Layla we knew! I hope time will take care of it.","[Jost]Es muss doch einen Weg geben, Layla wieder wie früher zum Lächeln zu bringen! Hoffentlich heilt die Zeit ihre Wunden."
+sc4030:28,Randal,"[Randal]Why, if it isn't the Little Master! Are you worried about Layla, too?",[Randal]Na wenn das mal nicht der Kleine Meister ist! Machst du dir auch Sorgen um Layla?
+sc4030:29,Randal,"[Randal]Layla just might tell her secret to you, Little Master!","[Randal]Vielleicht verrät Layla dir ja ihr Geheimnis, Kleiner Meister!"
+sc4030:30,Randal,"[Randal]No matter how much we adults talk to her, she always just says, ""I'm fine, now. ♪ Thanks."" But when she's by herself, she looks so sad! She must be trying her best not to worry us.","[Randal]Wie sehr wir Erwachsenen uns auch bemühen, sie sagt immer nur: ""Es geht mir gut. ♪ Danke."" Aber wenn sie allein ist, sieht sie so traurig aus! Sie will wohl, dass wir uns keine Sorgen machen."
+sc4030:31,Randal,[Randal]My daughter's asking me for a birthday present.,[Randal]Ich brauche ein Geburtstagsgeschenk für meine Tochter.
+sc4030:32,Randal,[Randal]I think you may be about my daughter's age. What kinds of things do girls your age want?,[Randal]Du bist etwa in ihrem Alter. Was wünschen sich Mädchen in eurem Alter denn so?
+sc4030:33,Randal,[Randal]Maybe I'll go take a look at Toy's Universe. I'm sure they have lots of things kids want.,"[Randal]Vielleicht sollte ich mal zu Toy's Universe gehen, dort gibt es bestimmt vieles, was sich Kinder wünschen."
+sc4030:34,Randal,"[Randal]Is it true that the composer, Margoyles, is staying at this hotel?","[Randal]Stimmt es, dass der Komponist Margoyles in diesem Hotel abgestiegen ist?"
+sc4030:35,Randal,"[Randal]Wow! I know it's weird for someone my age to say this, but I'm a huge fan!","[Randal]Wow! Ich weiß, dass es sich bei jemandem in meinem Alter komisch anhört, aber ich bin ein großer Fan von ihm!"
+sc4030:36,Randal,"[Randal]But that's strange. According to a net-mag, he disappeared after falling into a slump. Oh! Oh, could it be?!","[Randal]Aber das ist seltsam. Laut eines Netzmagazins soll er in einer Krise sein und ist verschwunden. Oh! Oh, kann das denn möglich sein?!"
+sc4030:37,Pickett,[Pickett]Hmm? The previous mayor? I remember him well! He was a hero who protected us all!,[Pickett]Hmm? Der frühere Bürgermeister? Ich erinnere mich noch gut an ihn! Er war ein Held und hat uns alle beschützt!
+sc4030:38,Pickett,"[Pickett]I remember his daughter, Janet, used to play with me all the time.","[Pickett]Ich weiß noch, dass ich immer mit seiner Tochter Janet gespielt habe."
+sc4030:39,Pickett,"[Pickett]Janet's secret? Little Master, why are you asking me that? I don't know anything about that!","[Pickett]Janets Geheimnis? Warum fragst du mich das, Kleiner Meister? Ich weiß überhaupt nichts darüber!"
+sc4030:40,Pickett,[Pickett]Is this your first time on the Foundation?,[Pickett]Bist du zum ersten Mal in der Stiftung?
+sc4030:41,talk.menuAddItem,"Yes, it's my first time here!\nNo, I've been here many times!","Ja, ich bin zum ersten Mal hier!\nNein, ich bin schon öfter hier gewesen!"
+sc4030:42,Pickett,"[Pickett]I bet you're surprised at all the strange people here! They're all very interesting people, so don't hesitate to talk to them!","[Pickett]Du wunderst dich bestimmt über die seltsamen Leute hier! Es sind alles sehr interessante Menschen, also zögere nicht, sie anzusprechen!"
+sc4030:43,Pickett,[Pickett]The city looks very different now because of all the reconstruction work after the Gnosis attack. Take a walk around! You might discover something new!,[Pickett]Die Stadt sieht jetzt aufgrund des Wiederaufbaus nach dem Gnosisangriff völlig anders aus. Sieh dich ruhig einmal um! Du könntest etwas neues entdecken!
+sc4030:44,Pickett,[Pickett]Did you talk to Kramer? He's washing the windows on the second floor.,[Pickett]Habt ihr schon mit Kramer gesprochen? Er putzt die Fenster auf der zweiten Etage.
+sc4030:45,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc4030:46,Pickett,"[Pickett]Isn't he amazing? I'm sure he needs money, but he's working for free just to help Layla! He's really something!","[Pickett]Ist er nicht erstaunlich? Ich bin mir sicher, dass er Geld braucht, aber er arbeitet umsonst, um Layla zu helfen! Er ist schon was ganz Besonderes!"
+sc4030:47,Pickett,[Pickett]He's such a great guy. You have to talk to him!,[Pickett]Er ist ein toller Kerl. Ihr müsst mit ihm reden!
+sc4030:48,Destroy Runner: Revenge,"[Destroy Runner: Revenge]The ultimate quiz game that comes at you at nowhere near the speed of sound!!\nThe current champion is ""Simon: 12 Years Old.""","[Zerstörungsläufer: Rache]Das ultimative Quiz, das mit Schallgeschwindigkeit aus dem Nichts zu dir kommt!!\nDer momentane Champion ist ""Simon: 12 Jahre alt."""
+sc4030:49,Destroy Runner: Revenge,[Destroy Runner: Revenge]Use the Free Play Token?,[Zerstörungsläufer: Rache]Die Freispielmarke benutzen?
+sc4030:50,Destroy Runner: Revenge,[Destroy Runner: Revenge]Token inserted...\nReady...go!,[Zerstörungsläufer: Rache]Marke eingeworfen ...\nUnd los geht's!
+sc4030:51,Question 1,[Question 1]How many U.M.N. communications booths are there at the Miltia Space Port?,[Frage 1]Wie viele U.M.N.-Kommunikationszellen gibt es im miltianischen Raumhafen?
+sc4030:52,Question 1,[Question 1]Correct! Moving on to question 2.,[Frage 1]Richtig! Weiter zu Frage 2.
+sc4030:53,Question 2,[Question 2]The model number on the red Encephalon dive seat at Vector's Second Division is VR what?,[Frage 2]Die Modellnummer auf dem roten Encephalon-Tauchsitz in Vectors zweiter Abteilung lautet VR ...  und wie weiter?
+sc4030:54,Question 2,[Question 2]Correct! Moving on to question 3.,[Frage 2]Richtig! Weiter zu Frage 3.
+sc4030:55,Question 3,[Question 3]What's the ship number on the direct-flight launch to the Foundation?,[Frage 3]Wie lautet die Schiffnummer des Direktflugs zur Stiftung?
+sc4030:56,Question 3,[Question 3]Correct! Moving on to question 4.,[Frage 3]Richtig! Weiter zu Frage 4.
+sc4030:57,Question 4,[Question 4]Ironman's mascot is Iron what?,[Frage 4]Ironmans Maskottchen ist Iron ... und wie weiter?
+sc4030:58,Question 4,[Question 4]Correct! Moving on to question 5.,[Frage 4]Richtig! Weiter zu Frage 5.
+sc4030:59,Question 5,[Question 5]The publishing agency on Miltia is the Area what?,[Frage 5]Der Verlag auf Miltia heißt Area ... und wie weiter?
+sc4030:60,Question 5,[Question 5]Correct! Moving on to question 6.,[Frage 5]Richtig! Weiter zu Frage 6.
+sc4030:61,Question 6,[Question 6]What's the address written on the wall of the Foundation? Something LOANS ST...,[Frage 6]Welche Adresse steht an der Mauer der Stiftung? Irgendwas LOANS ST...
+sc4030:62,Question 6,[Question 6]Correct! Moving on to question 7.,[Frage 6]Richtig! Weiter zu Frage 7.
+sc4030:63,Question 7,"[Question 7]Not including Axel, how many employees work at the Smile Bakery?",[Frage 7]Wie viele Angestellte arbeiten neben Axel in der Smile Bakery?
+sc4030:64,Question 7,[Question 7]Correct! Moving on to question 8.,[Frage 7]Richtig! Weiter zu Frage 8.
+sc4030:65,Question 8,[Question 8]The number on King's warehouse is EAST what?,[Frage 8]Die Nummer von Kings Lager ist EAST ... und wie weiter?
+sc4030:66,Question 8,[Question 8]Correct! Moving on to question 9.,[Frage 8]Richtig! Weiter zu Frage 9.
+sc4030:67,Question 9,[Question 9]How many mice are there in the attic of the cleaners on the Foundation?,[Frage 9]Wie viele Mäuse sind im Keller unter der Reinigung in der Stiftung?
+sc4030:68,Question 9,[Question 9]Correct! Moving on to question 10.,[Frage 9]Richtig! Weiter zu Frage 10.
+sc4030:69,Question 10,[Question 10]How many seats are there on the bridge of the Elsa?,[Frage 10]Wie viele Sitze gibt es auf der Brücke der Elsa?
+sc4030:70,Question 10,[Question 10]Correct! Moving on to question 11.,[Frage 10]Richtig! Weiter zu Frage 11.
+sc4030:71,Question 11,"[Question 11]If you add up the letters in the names of the Durandal and Elsa, how many are there? ","[Frage 11]Wenn du die Buchstaben der Namen Durandal und Elsa zusammenzählst, welche Zahl erhältst du dann? "
+sc4030:72,Question 11,[Question 11]Correct! Moving on to question 12.,[Frage 11]Richtig! Weiter zu Frage 12.
+sc4030:73,Question 12,[Question 12]How many bookshelves in the Uzuki residence can you actually move?,[Frage 12]Wie viele Bücherregale kannst du im Uzuki-Haus tatsächlich bewegen?
+sc4030:74,Question 12,[Question 12]Correct! Moving on to question 13.,[Frage 12]Richtig! Weiter zu Frage 13.
+sc4030:75,Question 13,"[Question 13]In the room with the most containers in the Dämmerung's Restricted Area, how many are indestructible?",[Frage 13]Wie viele Container sind in dem Raum mit den meisten Containern im Sperrgebiet der Dämmerung unzerstörbar?
+sc4030:76,Question 13,[Question 13]Correct! Moving on to question 14.,[Frage 13]Richtig! Weiter zu Frage 14.
+sc4030:77,Question 14,[Question 14]How many red Vector logos are painted in Vector's Second Division?,[Frage 14]Wie viele rote Vector-Logos siehst du in Vectors zweiter Abteilung?
+sc4030:78,Question 14,[Question 14]Correct! Moving on to question 15.,[Frage 14]Richtig! Weiter zu Frage 15.
+sc4030:79,Question 15,[Question 15]What's the number printed on the train that runs through the Durandal?,"[Frage 15]Welche Zahl steht auf dem Zug, der durch die Durandal fährt?"
+sc4030:80,Question 15,[Question 15]Correct! Moving on to question 16.,[Frage 15]Richtig! Weiter zu Frage 16.
+sc4030:81,Question 16,[Question 16]King claims to be the man who controls the Foundation from behind the scenes. How old is he?,"[Frage 16]King behauptet, er würde die Stiftung aus dem Hintergrund kontrollieren. Wie alt ist er?"
+sc4030:82,Question 16,[Question 16]Correct! Moving on to question 17.,[Frage 16]Richtig! Weiter zu Frage 17.
+sc4030:83,Question 17,[Question 17]The name of the dock area stop on the Durandal is DOCK-what?,[Frage 17]Der Name der Haltestelle im Dockgebiet ist DOCK-... und wie weiter?
+sc4030:84,Question 17,[Question 17]Correct! Moving on to question 18.,[Frage 17]Richtig! Weiter zu Frage 18.
+sc4030:85,Question 18,[Question 18]How many of the Mass-produced 100-Series Observational Units on the Durandal can you talk to?,[Frage 18]Mit vielen massenproduzierten Observationseinheiten der 100er-Serie kannst du dich auf der Durandal unterhalten?
+sc4030:86,Question 18,[Question 18]Correct! Moving on to question 19.,[Frage 18]Richtig! Weiter zu Frage 19.
+sc4030:87,Question 19,[Question 19]How many tables does the Ironman currently have?,[Frage 19]Wie viele Tische gibt es momentan im Ironman?
+sc4030:88,Question 19,[Question 19]Correct! Moving on to question 20.,[Frage 19]Richtig! Weiter zu Frage 20.
+sc4030:89,Question 20,"[Question 20]If you add the numbers from the answers to questions 1 through 19 of this quiz game, what do you get?","[Frage 20]Wenn du die Zahlen aus den Antworten der Fragen 1 bis 19 addierst, welches Ergebnis erhältst du dann?"
+sc4030:90,Question 20,[Question 20]Correct!,[Frage 20]Richtig!
+sc4030:91,Destroy Runner: Revenge,[Destroy Runner: Revenge]You've answered every single question correctly! A new quiz champion is born!,[Zerstörungsläufer: Rache]Du hast jede einzige Frage korrekt beantwortet! Wir haben einen neuen Quizchampion!
+sc4030:92,Question 20,[Question 20]Too bad! We await your next challenge!,[Frage 20]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:93,Question 19,[Question 19]Too bad! We await your next challenge!,[Frage 19]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:94,Question 18,[Question 18]Too bad! We await your next challenge!,[Frage 18]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:95,Question 17,[Question 17]Too bad! We await your next challenge!,[Frage 17]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:96,Question 16,[Question 16]Too bad! We await your next challenge!,[Frage 16]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:97,Question 15,[Question 15]Too bad! We await your next challenge!,[Frage 15]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:98,Question 14,[Question 14]Too bad! We await your next challenge!,[Frage 14]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:99,Question 13,[Question 13]Too bad! We await your next challenge!,[Frage 13]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:100,Question 12,[Question 12]Too bad! We await your next challenge!,[Frage 12]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:101,Question 11,[Question 11]Too bad! We await your next challenge!,[Frage 11]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:102,Question 10,[Question 10]Too bad! We await your next challenge!,[Frage 10]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:103,Question 9,[Question 9]Too bad! We await your next challenge!,[Frage 9]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:104,Question 8,[Question 8]Too bad! We await your next challenge!,[Frage 8]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:105,Question 7,[Question 7]Too bad! We await your next challenge!,[Frage 7]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:106,Question 6,[Question 6]Too bad! We await your next challenge!,[Frage 6]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:107,Question 5,[Question 5]Too bad! We await your next challenge!,[Frage 5]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:108,Question 4,[Question 4]Too bad! We await your next challenge!,[Frage 4]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:109,Question 3,[Question 3]Too bad! We await your next challenge!,[Frage 3]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:110,Question 2,[Question 2]Too bad! We await your next challenge!,[Frage 2]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:111,Question 1,[Question 1]Too bad! We await your next challenge!,[Frage 1]Schade! Wir freuen uns auf die nächste Herausforderung!
+sc4030:112,Destroy Runner: Revenge,[Destroy Runner: Revenge]Destroy Runner: Revenge is always ready to take you on!,[Zerstörungsläufer: Rache]Zerstörungsläufer: Rache ist jederzeit bereit es mit dir aufzunehmen!
+sc4030:113,Destroy Runner: Revenge,[Destroy Runner: Revenge]A new champion is born!,[Zerstörungsläufer: Rache]Wir haben einen neuen Champion!
+sc4030:114,Destroy Runner: Revenge,[Destroy Runner: Revenge]Fantastic! I'm sure a day will come to challenge you once again!,"[Zerstörungsläufer: Rache]Fantastisch! Der Tag wird gewiss kommen, an dem ich dich erneut herausfordern kann!"
+sc4030:115,talk.smsg,Release key check failed. Please insert the correct release key.,Überprüfung des Freigabeschlüssels gescheitert. Bitte den korrekten Schlüssel eingeben.
+sc4030:116,talk.smsg,Please enter the pass code.,Bitte den Zugangskode eingeben.
+sc4030:117,talk.msgDtl,Pass code confirmed.,Zugangskode bestätigt.
+sc4030:118,talk.smsg,Pass code confirmation failed.,Zugangskodebestätigung gescheitert.
+sc4030:119,Layla,"[Layla]The photo hanging on the third floor is the only one with all three members of my family in it, but I don't know where it was taken! I'm trying to remember the fun times I spent with my parents, but there's no way I can remember since I was just a baby. I recently learned that the photo was used in a pamphlet somewhere. Do you think you could find out where that photo was taken for me?","[Layla]Das Foto das auf der dritten Etage hängt, ist das einzige, auf dem alle drei Familienmitglieder sind, aber ich weiß nicht, wo es aufgenommen wurde! Ich versuche, mich an die schöne Zeit mit meinen Eltern zu erinnern, aber das bringt nichts, da ich damals noch ein Baby war. Ich habe vor kurzem erfahren, dass das Foto in einem Prospekt veröffentlicht worden ist. Könnt ihr vielleicht für mich herausfinden, wo das Foto aufgenommen wurde?"
+sc4030:120,Layla,[Layla]Thank you so much!,[Layla]Vielen Dank!
+sc4030:122,Layla,[Layla]There should be a clue somewhere on that photograph.,[Layla]Irgendwo auf dem Foto müsste auch ein Hinweis sein.
+sc4030:123,Layla,[Layla]Oh. Okay.,[Layla]Oh. O. K.
+sc4030:124,Layla,[Layla]What?! You met with the person who took that photograph?!,"[Layla]Was?! Ihr habt die Person getroffen, die das Foto gemacht hat?!"
+sc4030:126,Layla,[Layla]Where was it taken?! The Second Miltia Space Port?! Thank you! Please take this as a token of my appreciation.,[Layla]Wo wurde es aufgenommen?! Am Raumhafen von Zweit-Miltia?! Vielen Dank! Bitte nehmt dies als kleines Dankeschön.
+sc4030:127,talk.msgDtl,You obtained the Vault Key!,Du hast den Tresorschlüssel erhalten.
+sc4030:128,Layla,"[Layla]I guess there are some adults who are nice, too. I think I'll try to trust them a bit more.","[Layla]Anscheinend gibt es hier auch ein paar nette Erwachsene. Ich werde versuchen, ihnen ab jetzt mehr zu vertrauen."
+sc4030:129,talk.msgDtl,The vibration checker is reacting. What would you like to do?,Der Vibrationsprüfer reagiert. Was möchtest du jetzt tun?
+sc4030:130,talk.menuAddItem,Check the reaction again.\nLeave it alone.\nRegister it as the matching ring and pick it up.,Erneut Reaktion prüfen.\nIgnorieren.\nIhn als passenden Ring anerkennen und aufheben.
+sc4030:131,talk.smsg,Reaction check complete.,Reaktionstest beendet.
+sc4030:132,talk.smsg,You left the ring alone.,Du lässt den Ring liegen.
+sc4030:133,talk.msgDtl,"Once you pick up a ring, the vibration checker will cease functioning. You will not be able to search for rings anymore. Are you sure?","Sobald du einen Ring aufhebst, funktioniert der Vibrationsprüfer nicht mehr. Du kannst dann nicht länger nach Ringen suchen. Bist du dir sicher?"
+sc4030:134,talk.menuAddItem,"Yes.\nNo, don't pick it up.","Ja.\nNein, nicht aufheben."
+sc4030:135,talk.smsg,You obtained an Engagement Ring!,Du hast einen Verlobungsring gefunden!

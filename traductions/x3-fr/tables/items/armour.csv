@@ -1,0 +1,52 @@
+id,description,name
+6,VIT: 30  EDEF: 28  FOR: 10\nLR: 40,KAP-NAR
+8,VIT: 38  EDEF: 37  FOR: 20,KAP-SAN
+9,VIT: 37  EDEF: 38  EATQ: 20,KAP-VEN
+10,VIT: 46  EDEF: 45  AGI: 10\nLR: 100,KAP-VEL
+15,VIT: 17  EDEF: 16  FOR: 10,Armure Gustav
+16,VIT: 27  EDEF: 23  FOR: 15\nLR: 60,Gilet d'assaut
+18,VIT: 35  EDEF: 29   FOR: 20,ZIG-Muscle
+19,VIT: 35  EDEF: 29   LR: 90,ZIG-Squelette
+20,VIT: 43  EDEF: 35   AGI: 12\nLR: 120,Squelette top secret
+24,VIT: 15  EDEF: 10  FOR: 6\nEVA: 5,Double v{ea}tement
+28,VIT: 24  EDEF: 15  FOR: 12,Cape de seigneur
+29,VIT: 33  EDEF: 22  FOR: 20\nLR: 80,Robe de Sarasvati
+30,VIT: 33  EDEF: 22  EVA: 15\nLR: 80,Jade v{e9}ritable
+35,VIT: 5  EDEF: 6  EATQ: 3,Corset de m{e9}tal
+38,VIT: 12  EDEF: 14  FOR: 7,Bustier de platine
+39,VIT: 9  EDEF: 14  LR: 30,Cape Kajic
+41,VIT: 11  EDEF: 18  LR: 50,Tenue papillon
+42,VIT: 18  EDEF: 20   FOR: 10,Bustier dragon
+43,VIT: 14  EDEF: 22  EATQ: 10,Manteau Gorgone
+44,VIT: 17  EDEF: 26  EATQ: 15\nLR: 80,Blouse Kajic
+45,VIT: 22  EDEF: 24  CHAN: 10\nLR: 80,Panier de velours
+46,VIT: 5  EDEF: 5  EVA: 20\nCHAN: 15,Body miel
+47,VIT: 5  EDEF: 5  EVA: 20\nCHAN: 15,Body de plong{e9}e
+49,VIT: 3  EDEF: 3,Tenue de Combat
+50,VIT: 6  EDEF: 6  FOR: 4,Tenue de survie
+52,VIT: 11  EDEF: 9  FOR: 4,Tissu Techtron
+53,VIT: 9  EDEF: 11  EATQ: 4,N{e9}o-protecteur
+54,VIT: 12  EDEF: 10   EVA: 6\nCHAN: 4,Demi-manteau
+55,VIT: 15  EDEF: 13  FOR: 8,Blouson double
+56,VIT: 13  EDEF: 15   EATQ: 8,Brigandine
+57,VIT: 16  EDEF: 18  AGI: 6\nCHAN: 6,Metal Sprint
+59,VIT: 23  EDEF: 24   EVA: 12\nLR: 40,Manteau Hardy
+60,VIT: 23  EDEF: 25  FOR: 6\nEATQ: 6,Vector Cross
+61,VIT: 26  EDEF: 20   LR: 60,"$zoom13,16;Chemise antichoc$zoom16;"
+63,VIT: 29  EDEF: 31  CHAN: 8\nLR: 80,Cuir Union
+64,VIT: 31  EDEF: 29  AGI: 10\nLR: 100,Long Horn
+65,AGI: 5  CHAN: 30\n$col284680;Armure sp{e9}ciale qui change\nl'apparence du personnage.,Maillot de bain de Shion
+66,AGI: 5  CHAN: 30\n$col284680;Armure sp{e9}ciale qui change\nl'apparence du personnage.,Maillot de bain de Jin
+67,AGI: 5  CHAN: 30\n$col284680;Armure sp{e9}ciale qui change\nl'apparence du personnage.,Maillot de bain de MOMO
+68,AGI: 5  CHAN: 30\n$col284680;Armure sp{e9}ciale qui change\nl'apparence du personnage.,Maillot de bain de Ziggy
+69,AGI: 5  CHAN: 30\n$col284680;Armure sp{e9}ciale qui change\nl'apparence du personnage.,Maillot de bain de KOS-MOS
+70,AGI: 5  CHAN: 30\n$col284680;Armure sp{e9}ciale qui change\nl'apparence du personnage.,Maillot de bain de chaos
+71,AGI: 5  CHAN: 30\n$col284680;Armure sp{e9}ciale qui change\nl'apparence du personnage.,Maillot de bain de Jr.
+72,AGI: 5  CHAN: 30\n$col284680;Armure sp{e9}ciale qui change\nl'apparence du personnage.,Maillot de bain de Miyuki
+73,AGI: 5  CHAN: 30\n$col284680;Armure sp{e9}ciale qui change\nl'apparence du personnage.,Maillot de bain de Canaan
+74,AGI: 5  CHAN: 30\n$col284680;Armure sp{e9}ciale qui change\nl'apparence du personnage.,Maillot de bain d'Allen
+75,CHAN: 60\n$col284680;Armure sp{e9}ciale qui change\nl'apparence du personnage.,Chemise blanche
+76,VIT: 3  EDEF: 3   AGI: 30\n$col284680;Armure sp{e9}ciale qui change\nl'apparence du personnage.,Uniforme de recherche
+77,VIT: 3  EDEF: 3   LR: 120\n$col284680;Armure sp{e9}ciale qui change\nl'apparence du personnage.,Uniforme Vector
+78,VIT: 3  EDEF: 3   EATQ: 20\n$col284680;Armure sp{e9}ciale qui change\nl'apparence du personnage.,Impeccable
+79,VIT: 5  EDEF: 5   FOR: 5\nEATK: 5 $col284680;Armure sp{e9}ciale qui\nchange l'apparence du personnage.,Unit{e9} D V1

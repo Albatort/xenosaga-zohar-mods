@@ -1,0 +1,33 @@
+id,context,original,text
+8540:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8540:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8540:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8540:113,Shion,[Shion]Excuse us. We've brought the data.<f>,[Shion]Excusez-nous. Nous vous rapportons\nles données.<f>
+8540:115,Suou,[Suou]Ah. Set it down there.<f>,[Suou]Ah. Posez-les là.<f>
+8540:117,Shion,[Shion]D-Dad?<f>,[Shion]P... papa ?<f>
+8540:119,Suou,[Suou]We're pressed for time. What's\nthe status of the link with\nFebronia?<f>,[Suou]Nous manquons de temps. Qu'en\nest-il du lien avec Febronia ?<f>
+8540:121,U-TIC Researcher,[U-TIC Researcher]Values on the test subject side aren't\nstable. Febronia probably hasn't fully\nrecovered yet.<f>,[Chercheur de l'U-TIC]Les valeurs du sujet test ne sont\npas stables. Febronia ne s'en est\npas encore complètement remise.<f>
+8540:123,Suou,[Suou]Some amount of stress is\nacceptable. We'll continue the\nexperiment.<f>,[Suou]Un certain niveau de stress\nest acceptable. Continuons\nl'expérience.<f>
+8540:125,Shion,[Shion]Mom!<f>,[Shion]Maman !<f>
+8540:127,Suou,"[Suou]You there, forward the analysis\ndata log. I want to confirm the\nerror in sequence 306.<f>","[Suou]Vous là, transmettez le registre\nde données. Je veux vérifier\nl'erreur dans la séquence 306.<f>"
+8540:129,Shion,[Shion]What is this? Mom is being used in\nan experiment?<f>,[Shion]Quoi ? Il se sert de Maman dans\nune expérience ?<f>
+8540:131,Suou,[Suou]What's wrong? Hurry up and\nconfirm the data!<f>,[Suou]Qu'est-ce qui ne va pas ?\nDépêchez-vous de vérifier\nles données !<f>
+8540:133,Shion,[Shion]Isn't she a member of your\nfamily?<f>,[Shion]Ne fait-elle pas partie de\nvotre famille ?<f>
+8540:135,Suou,[Suou]Hmm?<f>,[Suou]Hmm ?<f>
+8540:137,Shion,[Shion]What kind of experiment is this?\nHow can you use a member of\nyour family as a test subject?!<f>,[Shion]Quel genre d'expérience est-ce ?\nComment peux-tu te servir d'un\nmembre de ta fille comme cobaye ?<f>
+8540:139,Allen,[Allen]Ch-Chief!<f>,[Allen]Ch... chef !<f>
+8540:141,Suou,[Suou]I don't know what you're talking\nabout.<f>,[Suou]Je ne sais pas de quoi vous\nparlez.<f>
+8540:143,Shion,[Shion]I'm talking about the atrocity of\nusing a member of your own\nfamily as a test subject!<f>,[Shion]Je te parle de l'atrocité commise\nen utilisant un propre membre de\nsa famille en tant que cobaye !<f>
+8540:145,Shion,[Shion]And not just her. How many\nothers have you people done\nthis to?!<f>,[Shion]Et pas seulement elle. Combien\nd'autres personnes en sont passées\npar là ?<f>
+8540:147,Suou,[Suou]They're here because it's necessary.\nThat's all there is to it.<f>,[Suou]Ils sont là parce que c'est\nnécessaire. C'est tout.<f>
+8540:149,Shion,[Shion]How is it necessary? Have you\neven studied this personal\ndata?<f>,[Shion]Nécessaire ? As-tu au moins\nétudié son dossier ?<f>
+8540:151,Shion,[Shion]It's clear that they're suffering\nsubconsciously! How can you use\nthe sick and injured like this.<f>,[Shion]Il est clair qu’ils souffrent\ninconsciemment ! Comment peux-tu\nfaire ça ?<f>
+8540:153,Suou,[Suou]Nonsense. That's just an issue with\nthe numbers.<f>,[Suou]C'est absurde. Ce n'est qu'un\nproblème de chiffres.<f>
+8540:155,Suou,[Suou]You merely see what you want to\nsee.<f>,[Suou]Vous vous faites des idées.<f>
+8540:157,Suou,[Suou]She doesn't feel anything. She doesn't\nsay anything.<f>,[Suou]Elle ne sent rien.\nElle ne dit rien.<f>
+8540:159,Suou,[Suou]This is nothing more than peripheral\nnerve reflexes.<f>,[Suou]Ce ne sont que des réflexes\nnerveux périphériques.<f>
+8540:161,Shion,[Shion]You're just distorting the truth to\nrationalize what you're doing!<f>,[Shion]Tu déformes la vérité pour\nrationaliser ce que tu fais !<f>
+8540:163,Suou,[Suou]What? You're the one who's distorting\nthings.<f>,[Suou]Quoi ? C'est vous qui déformée\nles choses.<f>
+8540:165,Suou,"[Suou]To begin with, since when does a mere\nstaff member like you have the right to\ncriticize this project?<f>","[Suou]Pour commencer, ce n'est pas à un\nsimple employé de se permettre\nde critiquer ce projet.<f>"
+8540:167,Suou,[Suou]Know your place!<f>,[Suou]Restez à votre place !<f>
+8540:169,Shion,[Shion]Ah--<f>,[Shion]Ah...<f>

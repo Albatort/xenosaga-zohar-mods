@@ -1,0 +1,6 @@
+id,context,original,text
+ST0409:52,ST0409.<init>,There's something on the ground. Would you like to take it?,Il y a quelque chose sur le sol. voulez-vous le prendre ?
+ST0409:51,ST0409.<init>,Exit the EVS (Environmental Simulator)?,Sortir de l'EVS (Simulateur Environnemental) ?
+ST0409:53,ST0409.KickEvent,"Yes
+No","Oui
+Non"

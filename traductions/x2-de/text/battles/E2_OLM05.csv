@@ -1,0 +1,16 @@
+id,context,original,text
+E2_OLM05:0,bat.msgPut,$zoom15;$col7AF9FB;D Field disappeared.$colc0c0c0;,$zoom15;$col7AF9FB;Das V-Feld ist verschwunden.$colc0c0c0;
+E2_OLM05:2,bat.msgPut,$zoom15;$col7AF9FB;The distortion slowed down the missiles!$colc0c0c0;,$zoom15;$col7AF9FB;Die Verzerrung verlangsamt die Raketen!$colc0c0c0;
+E2_OLM05:7,bat.namePut,$zoom13;Day of Judgment,$zoom13;Tag des jüngsten Gerichts
+E2_OLM05:9,bat.namePut,$zoom13;Vicious Crimson (Pierce),$zoom13;Grausames Purpur (Schuss)
+E2_OLM05:10,bat.namePut,$zoom13;Merciless Rain (Strike),$zoom13;Gnadenloser Regen (Schlag)
+E2_OLM05:11,bat.namePut,$zoom13;Angel Tower (HP Drain),$zoom13;Engelturm (HP-Entzug)
+E2_OLM05:12,bat.namePut,$zoom13;Falling Rose (Fire),$zoom13;Fallende Rose (Feuer)
+E2_OLM05:13,bat.namePut,$zoom13;Genesis (Thunder),$zoom13;Genesis (Donner)
+E2_OLM05:14,bat.namePut,$zoom13;Falling Rose II (Fire/L Ether DD),$zoom13;Fallende Rose II (Feuer/L Äther VR)
+E2_OLM05:15,bat.namePut,$zoom13;Gungnir's Blow (Pierce),$zoom13;Gugnirs Stoß (Schuss)
+E2_OLM05:16,bat.namePut,$zoom13;Refresh L,$zoom13;L auffrischen
+E2_OLM05:17,bat.namePut,$zoom13;Refresh H,$zoom13;H auffrischen
+E2_OLM05:18,bat.namePut,$zoom13;Boost Up,$zoom13;Turbo Hoch
+E2_OLM05:19,bat.namePut,$zoom13;D Field,$zoom13;V-Feld
+E2_OLM05:20,bat.msgPut,$zoom15;$col7AF9FB;The Ether around the E.S. Issachar compressed\nand a distortion appeared.$colc0c0c0;,$zoom15;$col7AF9FB;Der Äther um die E.S. Issachar zog sich zusammen und \neine Verzerrung erschien.$colc0c0c0;

@@ -1,0 +1,42 @@
+id,context,original,text
+8445:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8445:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8445:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8445:114,Shion,[Shion]Is someone there?<f>,[Shion]Il y a quelqu'un ?<f>
+8445:116,old man,"[old man]Hmm? Newcomers, eh?<f>","[vieil homme]Hmm ? Des nouveaux, hein ?<f>"
+8445:118,old man,[old man]Don't you people get tired of\nharassing me?<f>,[vieil homme]Vous n'êtes pas fatigués de\ntoujours venir me harceler ?<f>
+8445:120,Shion,"[Shion]Um, sir, are you in charge of this\nplace?<f>","[Shion]Hum, monsieur, c'est vous le\nresponsable ?<f>"
+8445:122,old man,[old man]Mheh?<f>,[vieil homme]Moi ?<f>
+8445:124,old man,[old man]You aren't with U-TIC?<f>,[vieil homme]Vous ne faites pas partie de\nl'U-TIC ?<f>
+8445:126,Jr.,[Jr.]U-TIC? Don't be insulting!<f>,[Jr.]L'U-TIC ? Ne nous insultez pas !<f>
+8445:128,chaos,[chaos]Sounds like something's going on\nhere.<f>,[chaos]Quelque chose ne tourne pas\nrond ici.<f>
+8445:130,old man,"[old man]If you're not with U-TIC, then it's\nnone of your business.<f>","[vieil homme]Si vous ne faites pas partie de\nl'U-TIC, alors ça ne vous regarde\npas.<f>"
+8445:132,old man,[old man]Leave now!<f>,[vieil homme]Partez !<f>
+8445:134,Jin,"[Jin]I'm sorry, but we have our own\nbusiness.<f>","[Jin]Veuillez m'excuser, mais nous\navons nos problèmes à régler.<f>"
+8445:136,Jin,[Jin]We must go past here.<f>,[Jin]Nous devons entrer.<f>
+8445:138,old man,[old man]Past here? Hmm?<f>,[vieil homme]Entrer ? Hmm ?<f>
+8445:140,old man,"[old man]Ah, have you come to\ninvestigate that ship?<f>","[vieil homme]Ah, vous êtes venus pour\nce vaisseau ?<f>"
+8445:142,chaos,[chaos]Our friends are on board.<f>,[chaos]Nos amis sont à bord.<f>
+8445:144,old man,[old man]Hmm. That's not going to be\neasy.<f>,[vieil homme]Hmm. Ca ne va pas être facile.<f>
+8445:146,old man,"[old man]My granddaughter Mai is\ninvestigating it now,<f>","[vieil homme]Ma petite fille, Mai, est allée\nvoir,<f>"
+8445:148,old man,[old man]but I imagine U-TIC soldiers are\nalready crawling around inside.<f>,[vieil homme]mais j'imagine que les soldats\nde l'U-TIC sont déjà en train de\ntourner autour.<f>
+8445:150,Jr.,[Jr.]U-TIC soldiers?<f>,[Jr.]Les soldats de l'U-TIC ?<f>
+8445:152,old man,[old man]Yes. I'll never forgive U-TIC!<f>,[vieil homme]Oui. Je ne leur pardonnerai\njamais !<f>
+8445:154,old man,[old man]They took everything!<f>,[vieil homme]Ils nous ont tout pris !<f>
+8445:156,old man,"[old man]All the valuable resources from\nthe mine, the livelihood of the\npeople who depended on it,<f>","[vieil homme]Toutes les ressources précieuses\nde la mine qui nous permettaient\nde survivre,<f>"
+8445:158,old man,"[old man]and even the life of my son,\nTethlla.<f>","[vieil homme]ainsi que la vie de mon fils,\nTethlla.<f>"
+8445:160,Jr.,[Jr.]A-a cave-in?!<f>,[Jr.]Ca... ça venait de la grotte ?<f>
+8445:162,MOMO,"[MOMO]No, this explosion was caused by\nweapons!<f>","[MOMO]Non, cette explosion provenait\nd'une arme !<f>"
+8445:164,old man,[old man]That's Leupold. I told that girl time\nand again to avoid combat.<f>,[vieil homme]C'est Leupold. J'ai déjà dit\nmaintes fois à cette fille\nd'éviter les combats.<f>
+8445:166,chaos,[chaos]Leupold?<f>,[chaos]Leupold ?<f>
+8445:168,old man,[old man]Leupold is the Auto-Tech Tethlla\nused. Mai believes her father's\nsoul lives on in that machine.<f>,[vieil homme]Leupold est l'Auto-Tech\nqu'utilisait Tethlla. Mai pense\nque l'âme de son père réside\ndans cette machine.<f>
+8445:170,old man,"[old man]Together with Leupold, she\nprotects this land.<f>","[vieil homme]Avec Leupold, elle protège\ncet endroit.<f>"
+8445:172,Ziggy,[Ziggy]One Auto-Tech is hardly enough to\ntake on U-TIC.<f>,[Ziggy]Un Auto-Tech ne suffira pas\nà venir à bout de l'U-TIC.<f>
+8445:174,Ziggy,[Ziggy]What do you want to do?<f>,[Ziggy]Qu'est-ce qu'on fait ?<f>
+8445:176,MOMO,[MOMO]Shion!<f>,[MOMO]Shion !<f>
+8445:178,Shion,"[Shion]Sir, I'm afraid we have to go into\nthose caves.<f>","[Shion]Monsieur, nous allons devoir\nentrer dans cette grotte.<f>"
+8445:180,Shion,[Shion]Is that all right?<f>,[Shion]C'est d'accord ?<f>
+8445:182,old man,[old man]Should be fine.<f>,[vieil homme]Si vous voulez.<f>
+8445:184,old man,"[old man]If you run into Mai, tell her to\nstop fighting and come back.<f>","[vieil homme]Si vous croisez Mai, dites-lui\nd'arrêter de se battre et de\nrentrer.<f>"
+8445:186,Shion,"[Shion]Will do. By the way, we never asked\nyour name.<f>","[Shion]Nous le ferons. Au fait, nous ne\nvous avons pas demandé votre nom.<f>"
+8445:188,old man,[old man]My name? It's Aizen Magus.<f>,[vieil homme]Mon nom ? Je m'appelle\nAizen Magus.<f>

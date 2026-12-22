@@ -1,0 +1,6 @@
+id,context,original,text
+ST0330:32,ST0330.<init>,Would you like to rest?,Voulez-vous vous reposer ?
+ST0330:31,ST0330.<init>,HP & EP restored!!,HP & EP récupérés !!
+ST0330:33,ST0330.KickEvent,"Yes
+No","Oui
+Non"

@@ -1,0 +1,15 @@
+id,context,original,text
+1760:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1760:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1760:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1760:113,Roald,[Roald]<l4>I'm analyzing the record\nof today's mock battle.<w15>\n<kTP-XX> has frighteningly\nhigh potential.<w45>,[Roald]<l4>J'analyse les données\ndu test d'aujourd'hui.<w15>\nLe <kTP-XX>est vraiment\ntrès prometteur.<w45>
+1760:115,Roald,"[Roald]<l4>If that had fought against\nOmega Res Novae, Omega\nmight not have made it out\nin one piece.<w45>","[Roald]<l3>S'il avait combattu Omega Res\nNovae, Omega ne s'en serait pas\nsorti en un seul morceau.<w45>"
+1760:116,Joss,[Joss]<l3><kRoth Mantel> was here just a\nmoment ago. He's not a very\nlikeable man.<w45>,[Joss]<l3><kRoth Mantel> vient de partir.\nOn ne peut pas dire qu'il soit\nsympathique.<w45>
+1760:118,Joss,"[Joss]<l3>What?! His reason for\ncoming here?<w15> Uh, well\nthat's um...<w45>","[Joss]<l3>Quoi ?! Pourquoi est-il\nvenu ici ?<w15> Euh...\nEh bien, c'est que...<w45>"
+1760:119,Togashi,"[Togashi]<l3>Oh! You're still here?\nEr, not to sound rude, sorry.<w15>\nSo, did you talk to <kChief Ridgeley>?<w45>","[Togashi]<l4>Oh ! Vous êtes encore là ? Je ne\nvoulais pas paraître grossier,\ndésolé.<w15> Vous avez parlé au\n<kChef Ridgeley> ?<w45>"
+1760:120,"extalk.KeyWait, keyword of a <k...> tag",Chief Ridgeley,Chef Ridgeley
+1760:121,Togashi,"[Togashi]<l2>Oh, nothing, nothing.\nWell, time to get back to work!<w45>","[Togashi]<l3>Oh, pour rien, pour rien.\nBien, il temps de me\nremettre au boulot !<w45>"
+1760:122,Allen,[Allen]<l3>Chief!<w15> You must be tired!\nLeave <kKOS-MOS> to us and\nget some rest at the hotel.<w45>,[Allen]<l4>Chef !<w15> Vous devez être fatiguée !\nLaissez-nous nous occuper de\n<kKOS-MOS>et allez vous reposer\nà l'hôtel.<w45>
+1760:124,Allen,"[Allen]<l2>KOS-MOS...<w15> Oh!\nUh, just talking to myself.<w45>",[Allen]<l2>KOS-MOS...<w15> Oh ! Euh... Je\nréfléchissais à voix haute.<w45>
+1760:125,Allen,"[Allen]<l2>Anyway, don't forget about\ntomorrow evening at seven!<w45>",[Allen]<l2>Et n'oubliez pas !\nDemain à 19 heures !<w45>
+1760:137,"talk.Msg, talk window",Move to the Joint Development\nResearch Ward entrance?<f>,Utiliser l'ascenseur ?<f>

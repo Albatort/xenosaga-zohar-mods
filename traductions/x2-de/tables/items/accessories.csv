@@ -1,0 +1,41 @@
+id,name,description
+1,Hilfsrüstung A,Rüstung +30\nphysische Abwehr steigern.
+2,Hilfsrüstung B,Rüstung +40\nphysische Abwehr steigern.
+3,-,-
+4,-,-
+5,-,-
+6,ÄABW-Schaltkreis A,Äabw +20\nÄtherabwehr steigern.
+7,ÄABW-Schaltkreis B,Äabw + 30\nÄtherabwehr steigern.
+8,-,-
+9,-,-
+10,-,-
+11,Anti-Feuer-Rüstung,Feuerschaden gesenkt um 25 %.
+12,Anti-Eis-Rüstung,Eisschaden gesenkt um 25 %.
+13,Anti-Donner-Rüst.,Donnerschaden gesenkt um 25 %.
+14,Anti-Strahl-Rüstung,Strahlenschaden gesenkt um 25 %.
+15,Getunter Schaltkreis,Beweglichkeit +1.
+16,Ladungsturbo,Befehl VORRAT steigert Ladung um 25 %.
+17,Ladungslöschung,Befehl VORRAT löscht alle Statuseffekte.
+18,Ladungserholung,Befehl VORRAT erholt 5 % der maximalen HP.
+19,Energieschild,Schadensreduzierung um +20 % bei Abwehr.
+20,G Langsamer Schutz,Langsamer Widerstand +25 %.
+21,G Giftschutz,Giftwiderstand +25 %.
+22,G Blendschutz,Blendwiderstand +25 %.
+23,G Schwerer Schutz,Schwerer Widerstand +25 %.
+24,G Schwacher Schutz,Schwacher Widerstand +25 %.
+25,G Betäubungsschutz,Betäubungswiderstand +25 %.
+26,G Äther PR Schutz,Äther PR Widerstand +25 %.
+27,G Äther VR Schutz,Äther VR Widerstand + 25 %.
+28,G Bindschutz,Bindungswiderstand +25 %.
+29,G Verlorener Schutz,Verlustwiderstand +25 %.
+30,G Turboschutz,Turbosperrwiderstand +25 %.
+31,G Gift ÄP Schutz,Gift ÄP Widerstand +25 %.
+32,G Energieschutz,Ladungsverlustwiderstand +25 %.
+33,G Energieladung,Standhalten aller Statuseffekte + 25 %.
+34,G STA Verdopplung,2x Dauer von Statuseffekten.
+35,Schnellladung,100 % Energieladung bei Kampfbeginn.
+36,EMAX300,Maximalladung 300 %.
+37,Autoerholung,Wiederherstellung von 50 % HP bei 0 HP.
+38,-,-
+39,-,-
+40,-,-

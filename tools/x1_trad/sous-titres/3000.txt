@@ -1,0 +1,106 @@
+# 3000 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+905 970 Gaignuuuun !
+1646 1707 Gaignun...
+2319 2438 Ne dis rien...\C'est fini...
+2486 2524 Tout est fini...
+2722 2772 Al... bedo...
+3664 3691 Et merde !
+3758 3906 --- Le jour suivant ---
+3995 4056 C'est quoi, cet endroit ?
+4122 4224 Les contrôles environnementaux\ont l'air extrêmement strictes...
+4239 4290 C'est si grand...
+4329 4442 Six de chaque côté,\et un juste en face...
+4460 4494 Ca fait treize en tout.
+4512 4585 On dirait qu'il y a un nom\gravé sur chaque bloc.
+4679 4719 Tu as des yeux de lynx !
+4730 4770 Voyons voir...
+4815 4977 Pierre... André... Boanergès...
+4985 5064 Thomas... John...
+5187 5361 Philippe, Matthieu, Barthélémy,\Jacques, Matthias, Simon, Judas.
+5405 5437 Et le dernier...
+5511 5585 On dirait que c'est Marienkind.
+5643 5684 Marienkind...
+5734 5781 J'ai l'impression d'avoir déjà entendu ça\quelque part...
+5838 5917 Ca signifie, "l'enfant de Marie".
+5944 6029 C'est ici que nous entreposons\tous les objets dangereux.
+6073 6110 Des trucs comme ça...
+6410 6439 Des Zohars ?!
+6439 6532 En fait, ce sont tous des Emulateurs.
+6547 6641 Et ils ont tous été scellés, y compris\celui que nous venons de récupérer.
+6669 6716 Que font tous ces Zohars ici ?
+6744 6831 Notre corporation touche\un peu à tout.
+6837 6879 Et de nos jours,
+6880 6977 on ne peut plus vivre sans\avoir affaire aux Gnosis.
+6978 7096 Et on ne peut pas se\payer le luxe d'attendre que la\Fédération décide de se bouger.
+7127 7208 Et qu'est-ce qu'il y a dans la pièce là-bas ?
+7239 7298 Rien de très joli à voir.
+7342 7386 Vous n'allez pas nous le montrer ?
+7416 7443 Faites-moi confiance,
+7444 7501 ce n'est pas quelque chose\que vous voudriez voir.
+7538 7636 Même si nous prenons en\compte la diversité de vos affaires,
+7637 7697 vous êtes toujours une\fondation, n'est-ce pas ?
+7699 7823 Car l'armement de ce vaisseau dépasse\n'importe quel vaisseau militaire...
+7851 7900 Qui êtes-vous réellement ?
+7915 7997 Nous étions plus ou moins une\organisation gouvernementale, auparavant.
+8012 8100 Bon, si vous voulez à ce point la voir...
+8677 8702 Qu'est-ce que c'est ?
+8812 8907 Je vous avais prévenu\que vous n'alliez pas aimer cela.
+8908 9036 Tous ces specimens semblent\être des humains dont leur corps\se sont transformés en Gnosis.
+9043 9086 Des corps transformés...
+9109 9153 J'en avais seulement entendu parlé...
+9190 9274 La plupart des gens vire\au blanc et éclate en morceau,
+9289 9380 mais il y a des exceptions...\et ils finissent comme cela.
+9391 9445 Nous l'avons appelée Betty.
+9503 9559 Il est difficile de les\regarder droit dans les yeux...
+9575 9665 Mais je refuse de les nommer par des\numéros ou bien des noms de code.
+9687 9785 Ce n'est pas normal de traiter\les morts comme des objets.
+9837 9880 Est-ce une femme ?
+9910 10019 C'était une petite fille...\la dernière fois que nous l'avons vu.
+10054 10108 Des gens qui se transforment en Gnosis... ?
+10152 10204 Avez-vous appris des choses sur eux ?
+10234 10266 Pas grand chose.
+10298 10396 Jusqu'à maintenant, plein de restes de\Gnosis ont été récupérés,
+10396 10460 mais personne n'en\a rien appris.
+10491 10537 Savez-vous de quoi\ils sont composés ?
+10618 10704 Du chlorure de sodium... du bon vieux sel.
+10731 10786 Même leur corps translucide...
+10800 10881 est principalement composé\d'eau et d'hydroxyde de sodium.
+10914 11020 Comment des composants si ordinaires\peuvent former des créatures comme ça ?
+11043 11130 Personne ne sait vraiment pourquoi ceux qui\survivent à un affrontement avec les Gnosis
+11130 11180 se transforment toujours comme eux.
+11211 11315 Des gens pensent qu'il s'agit d'un\nouveau virus ; d'autres disent
+11319 11444 que ce sont des êtres\d'une autre dimension qui prennent\temporairement forme dans la nôtre.
+11547 11640 Toujours... ?\Il n'y a pas d'exception ?
+11662 11745 Non.\Pas que je sache.
+11871 11938 Alors ils pourraient\venir d'une autre dimension ?
+11951 12046 Cela ne voudrait-il pas dire que leur vraie\forme pourrait exister ailleurs... ?
+12075 12112 Peut-être.
+12152 12238 La seule chose qui est sûre\c'est qu'ils sont hostiles envers les humains.
+12269 12340 Bien que ce sentiment\ne leur soit pas propre.
+12445 12564 Chef, quelque chose ne va pas ?\Vous n'avez pas l'air bien.
+12592 12608 Hein ?
+12658 12708 Non, ne t'en fais pas...
+12756 12785 Ce n'est rien...
+12825 12927 Alors... quand est-ce\que tout a commencé... ?
+12958 13068 Officieusement, des phénomènes comme\celui-là sont arrivés de temps en temps
+13069 13108 au cours des derniers siècles.
+13154 13306 Mais... après un certain incident, les Gnosis\ont pris une importance historique...
+13346 13381 Quel incident ?
+13397 13438 Le Conflit Miltian.
+13484 13536 Joachim Mizrahi...
+13560 13698 C'est lui qui a ouvert la Boîte de Pandore et\qui a libéré les Gnosis dans la galaxie...
+13706 13762 Et nous payons tous les frais\de ses ambitions.
+13797 13856 Joachim Mizrahi...
+13877 13987 Le brillant scientifique qui\a fondé l'Organisation U-TIC...
+14012 14077 Brillant ?\Il était cinglé oui.
+14092 14218 Incapable de supporter sa curiosité,\il a invité les Gnosis dans notre monde.
+14257 14290 Cinglé... ?
+14314 14412 La Fondation a été créée après\la guerre, par le gouvernement
+14413 14549 nouvellement formé de la Seconde\Miltia, pour nettoyer et enquêter\sur les causes de cet incident.
+14585 14636 En principe, c'est ça notre boulot.
+14676 14760 Le problème est que les fonds se\font maigres en période de paix.
+14761 14880 En plus de cela, le fonctionnement de la\Fondation coûte une somme astronomique,
+14880 14957 et l'entretien des Zohars\n'est pas gratuit non plus.
+14966 15105 Alors nous avons fini par faire\nos propres opérations et nous\sommes devenus une fondation.
+15106 15215 Nous n'aurions jamais imaginé\que nos affaires parallèles\auraient un si gros impact.
+15386 15484 Papa.\Papa n'était pas comme ça...

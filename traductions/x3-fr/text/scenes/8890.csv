@@ -1,0 +1,37 @@
+id,context,original,text
+8890:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8890:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8890:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8890:113,Matthews,"[Matthews]I know we have to do something,<f>","[Matthews]Je sais que nous devons faire\nquelque chose,<f>"
+8890:115,Matthews,[Matthews]but just how are we supposed to get\nclose to that thing?<f>,[Matthews]mais comment sommes-nous censés\nnous en approcher ?<f>
+8890:117,Tony,[Tony]We don't even know the enemy's\nlocation. What part do you want\nme to stick this ship in?<f>,[Tony]Nous ne savons même pas où se\ntrouve l'ennemi. A quel endroit\nvoulez-vous que j'accoste ?<f>
+8890:119,Canaan,[Canaan]How about you stop talking and use\nyour heads a little?<f>,[Canaan]Et si tu arrêtais de parler pour\nutiliser un peu ta tête ?<f>
+8890:121,Doctus,"[Doctus]Indeed. You've got all these people\nhere, and yet none of them are\nuseful.<f>","[Doctus]En effet. Vous êtes nombreux, et\npourtant, aucun n'est utile.<f>"
+8890:123,Shion,[Shion]Doctus?! Why are you--<f>,[Shion]Doctus ? Pourquoi es-tu...<f>
+8890:125,Jr.,[Jr.]Who's that?<f>,[Jr.]Qui est-ce ?<f>
+8890:127,Jin,[Jin]She's an extremely skilled Scientia\nagent.<f>,[Jin]C'est un agent de Scientia\nextrêmement expérimenté.<f>
+8890:129,Doctus,"[Doctus]Oh, is that you, Jin? You have\nthe same enigmatic expression\non your face you always do.<f>","[Doctus]Oh, c'est toi, Jin ? Tu as\ntoujours la même expression\nénigmatique sur ton visage.<f>"
+8890:131,Jin,"[Jin]And I see you haven't changed, either.\nIt's rather unusual for you to\nshow your face here.<f>","[Jin]Et je vois que tu n'as pas changé,\ntoi non plus. C'est plutôt\ninhabituel pour toi de te\nmontrer ici.<f>"
+8890:133,Canaan,[Canaan]I contacted her.<f>,[Canaan]C'est moi qui l'ai contactée.<f>
+8890:135,Jr.,[Jr.]What?!<f>,[Jr.]Quoi ?<f>
+8890:137,Jr.,[Jr.]Why would you contact someone\nlike her?<f>,[Jr.]Pourquoi avoir contacté quelqu'un\ncomme elle ?<f>
+8890:139,Doctus,"[Doctus]My, are you sure you want to\nbe that rude to me? You'll\nregret it later.<f>","[Doctus]Ca alors, êtes-vous sûrs de vouloir\nêtre aussi impoli avec moi ?\nVous risquez de le regretter.<f>"
+8890:141,Canaan,[Canaan]She has a plan that can solve\nour current dilemma. That's\nwhy I called her.<f>,[Canaan]Elle a un plan qui peut résoudre\nnotre dilemme. C'est pourquoi\nje l'ai appelée.<f>
+8890:143,Jr.,[Jr.]What plan?<f>,[Jr.]Quel plan ?<f>
+8890:145,Doctus,[Doctus]A way to get inside that thing.<f>,[Doctus]Un moyen d'entrer dans cette\nchose.<f>
+8890:147,Jr.,[Jr.]Huh?!<f>,[Jr.]Hein ?<f>
+8890:149,Doctus,[Doctus]It's simple. You just need to gate\nout inside of it.<f>,[Doctus]C'est simple. Vous devez juste\nsauter à l'intérieur.<f>
+8890:151,Doctus,[Doctus]That way you can infiltrate it\nand no one can stop you.<f>,"[Doctus]De cette façon, vous pourrez\nl'infiltrer et personne ne pourra\nvous arrêter.<f>"
+8890:153,Jr.,[Jr.]A short jump within the same\nsignal? Can that be done at\nthis short a range?!<f>,[Jr.]Un saut très court à l'intérieur\ndu même signal ? Ca peut se faire\nd'aussi près ?<f>
+8890:155,Doctus,"[Doctus]If it's us, yes.<f>","[Doctus]Pour nous, oui.<f>"
+8890:157,Jr.,"[Jr.]Even if we do that, we don't\nknow where Dad is.<f>","[Jr.]Même si nous y arrivons, nous\nne savons pas où est Papa.<f>"
+8890:159,Doctus,[Doctus]You should be able to tell where\nGaignun is.<f>,[Doctus]Tu devrais pouvoir dire où se\ntrouve Gaignun.<f>
+8890:161,Doctus,[Doctus]Right? URTV.<f>,[Doctus]N'est-ce pas ? URTV.<f>
+8890:163,Jr.,[Jr.]Ah!<f>,[Jr.]Ah !<f>
+8890:165,Doctus,"[Doctus]I gave my gift to that Realian.\nThe rest is up to you. Don't\ndisappoint me, now.<f>","[Doctus]J'ai offert mon cadeau à cette\nRealian. A vous de faire le reste.\nNe me décevez pas, maintenant.<f>"
+8890:167,Canaan,"[Canaan]MOMO, analyze this.<f>","[Canaan]MOMO, analyse-le.<f>"
+8890:169,MOMO,[MOMO]This is the gate out interference\nprogram that Scientia uses!<f>,[MOMO]C'est le programme d'interférence\nde saut que Scientia utilise !<f>
+8890:171,MOMO,"[MOMO]With this, we can ignore the\nsignal and dive out by force!<f>","[MOMO]Avec cela, nous pouvons ignorer\nle signal et forcer le saut !<f>"
+8890:173,Jr.,"[Jr.]Well, isn't she clever? So we use this\nto get to Dad, huh?<f>","[Jr.]Eh bien, elle est plutôt maligne.\nNous utilisons donc cela pour\natteindre Papa, hein ?<f>"
+8890:175,Jr.,"[Jr.]Okay. Hammer, replace the gate\njump program.<f>","[Jr.]Ok. Hammer, remplace le programme\nde saut.<f>"
+8890:177,Jr.,[Jr.]We don't have much time. Get it\nready now!<f>,[Jr.]Nous n'avons pas beaucoup de\ntemps. Tout de suite !<f>

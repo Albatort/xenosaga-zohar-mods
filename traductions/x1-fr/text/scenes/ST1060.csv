@@ -1,0 +1,19 @@
+id,context,original,text
+ST1060:223,ST1060.<init>,Operate Door No. 5 switch?,Appuyer sur l'interrupteur de la Porte Numéro 5 ?
+ST1060:212,Jr.,"Door No. 5. Damn, it's locked.
+","Porte Numéro 5. Mince, elle est fermée.
+"
+ST1060:219,Jr.,"It says,",Il est écrit :
+ST1060:208,Jr.,"'Emergency!
+","'Alerte !
+"
+ST1060:214,Jr.,"Emergency!
+","Alerte !
+"
+ST1060:225,Jr.,Prepare for close-quarter combat.',Préparez-vous au combat rapproché.'
+ST1060:218,Jr.,It says,Il est écrit
+ST1060:227,Jr.,"Well, no need to read any further.","Bon, il n'y a besoin de le lire d'avantage."
+ST1060:226,Jr.,They've sounded the emergency alarm.,Ils ont enclenché le signal d'alarme.
+ST1060:228,ST1060.DefaultMenu,"Yes
+No","Oui
+Non"

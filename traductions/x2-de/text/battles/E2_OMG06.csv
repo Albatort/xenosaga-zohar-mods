@@ -1,0 +1,22 @@
+id,context,original,text
+E2_OMG06:0,bat.namePut,$zoom13;Wash Away Sins (Strike/Aura/L Stun),$zoom13;Sünden fortwaschen (Schlag/Aura/L Betäubung)
+E2_OMG06:1,bat.namePut,$zoom13;Bewilderment (Slash),$zoom13;Verwirrung (Hieb)
+E2_OMG06:2,bat.namePut,$zoom13;Offense: Hypocrisy (Strike),$zoom13;Angriff: Heuchelei (Schlag)
+E2_OMG06:3,bat.namePut,$zoom13;The Lord's Sword,$zoom13;Das Schwert des Herrn
+E2_OMG06:4,bat.namePut,$zoom13;Giudecca's Breath,$zoom13;Giudeccas Atem
+E2_OMG06:5,bat.namePut,$zoom13;Gaia's Tremor (Pierce),$zoom13;Gaias Zittern (Schuss)
+E2_OMG06:6,bat.namePut,$zoom13;Fury (Pierce),$zoom13;Zorn (Schuss)
+E2_OMG06:7,bat.namePut,$zoom13;Malacoda's Betrayal,$zoom13;Malacodas Verrat
+E2_OMG06:8,bat.namePut,$zoom13;Tria Mist (Pierce),$zoom13;Trianebel (Schuss)
+E2_OMG06:9,bat.namePut,$zoom13;Quatro Tempest (Fire),$zoom13;Quatro-Sturm (Feuer)
+E2_OMG06:10,bat.namePut,$zoom13;Break Armor (L Weak),$zoom13;Panzerbruch (L Schwach)
+E2_OMG06:11,bat.namePut,$zoom13;Break Shield (L Ether DD),$zoom13;Schildbruch (L Äther VR)
+E2_OMG06:12,bat.msgPut,$zoom15;$col7AF9FB;Charging power.$colc0c0c0;,$zoom15;$col7AF9FB;Energieaufladung.$colc0c0c0;
+E2_OMG06:13,bat.namePut,$zoom13;Eques Gladius (Slash/Ice),$zoom13;Eques Gladius (Hieb/Eis)
+E2_OMG06:14,bat.namePut,$zoom13;Break Sensors (L Blind),$zoom13;Sensorbruch (L Blend)
+E2_OMG06:15,bat.namePut,$zoom13;Quatro Tempest (Fire/L Heavy),$zoom13;Quatro-Sturm (Feuer/L Schwer)
+E2_OMG06:16,bat.namePut,$zoom13;H Boost Lock,$zoom13;H Turbosperre
+E2_OMG06:17,bat.namePut,$zoom13;Point Blank Rapid-Fire (Strike/Pierce),$zoom13;Schneller Nahangriff (Schlag/Schuss)
+E2_OMG06:18,bat.msgPut,$zoom15;$col7AF9FB;Increased laser output.,$zoom15;$col7AF9FB;Erhöhter Laserausstoß
+E2_OMG06:19,bat.namePut,$zoom13;Penetrating Laser (Beam),$zoom13;Durchdringender Laser (Strahl)
+E2_OMG06:20,bat.namePut,$zoom13;Head Hunt (Strike/Beam),$zoom13;Kopfjagd (Schlag/Strahl)

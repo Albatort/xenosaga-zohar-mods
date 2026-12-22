@@ -1,0 +1,39 @@
+id,context,original,text
+8460:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8460:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8460:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8460:113,Mai,"[Mai]You're even going to take Leupold\nfrom me, aren't you?<f>",[Mai]Vous allez aussi m'enlever\nLeupold ?<f>
+8460:115,Mai,[Mai]I know what comes next.<f>,[Mai]Je sais ce que vous allez faire.<f>
+8460:117,Mai,[Mai]I'm ready for it. Go ahead and kill me!<f>,"[Mai]Je suis prête.\nAllez-y, tuez-moi !<f>"
+8460:119,Mai,[Mai]Just like you killed my father and\nthe people from the mine!<f>,[Mai]Tout comme vous avez tué mon père\net d'autres personnes de la mine !<f>
+8460:121,Jr.,"[Jr.]Get a grip! If we wanted to kill\nyou, we'd have done it a long\ntime ago.<f>","[Jr.]Ressaisis-toi ! Si nous voulions\nte tuer, ce serait fait depuis\nlongtemps.<f>"
+8460:123,chaos,[chaos]Don't worry.<f>,[chaos]Ne t'en fais pas.<f>
+8460:125,chaos,[chaos]Our attacks on Leupold were just\nenough to temporarily interfere\nwith its drive system.<f>,[chaos]Nos attaques sur Leupold ne vont\nque temporairement perturber\nses systèmes.<f>
+8460:127,chaos,[chaos]It should be back to normal soon.<f>,[chaos]Il devrait bientôt refonctionner.<f>
+8460:129,Mai,[Mai]I don't need your pity!<f>,[Mai]Je ne veux pas de votre pitié !<f>
+8460:131,Shion,[Shion]We're not pitying you!<f>,[Shion]Ce n'est pas une question de\npitié !<f>
+8460:133,Jr.,"[Jr.]Whoa, Shion?<f>","[Jr.]Whaou, Shion ?<f>"
+8460:135,Shion,"[Shion]Our friends are on that ship. And if\nyou keep getting in our way, we're\nnot gonna hold back!<f>","[Shion]Nos amis se trouvent sur ce\nvaisseau. Et si tu nous empêches\nde les rejoindre, nous ne nous\nretiendrons pas !<f>"
+8460:137,Shion,[Shion]That ship is as important to us as this\nplace is to you.<f>,[Shion]Ce vaisseau est aussi important\npour nous que cet endroit l'est\npour toi.<f>
+8460:139,Shion,[Shion]You of all people should understand\nour feelings.<f>,[Shion]Tu devrais nous comprendre.<f>
+8460:141,Mai,[Mai]Hunh...<f>,[Mai]Euh...<f>
+8460:143,Aizen,[Aizen]Mai! Mai!<f>,[Aizen]Mai ! Mai !<f>
+8460:145,Mai,[Mai]Grandfather?!<f>,[Mai]Grand-père ?<f>
+8460:147,Aizen,"[Aizen]Oh, you're hurt! You foolish tomboy!<f>","[Aizen]Oh, tu es blessée ! Arrête de\nfaire la garçonne !<f>"
+8460:149,Mai,[Mai]I'm sorry.<f>,[Mai]Je suis désolée.<f>
+8460:151,Mai,"[Mai]They talked about you, so I\nthought these U-TIC soldiers\nhad gotten you, too.<f>","[Mai]Ils ont parlé de toi, alors j'ai\ncru que ces soldats de l'U-TIC\nt'avaient fait du mal.<f>"
+8460:153,Aizen,[Aizen]These people have nothing to do\nwith U-TIC.<f>,[Aizen]Ces gens n'ont rien à voir avec\nl'U-TIC.<f>
+8460:155,Aizen,"[Aizen]Ohh, I swear, your rashness is going\nto be the death of me.<f>","[Aizen]Ohh, je te jure, ton imprudence\nva avoir raison de moi.<f>"
+8460:157,Aizen,[Aizen]Can't you be a little more ladylike?<f>,[Aizen]Ne pourrais-tu pas être un peu\nplus féminine ?<f>
+8460:159,Mai,[Mai]The mine workers all ran away in\nfear of U-TIC!<f>,[Mai]Les mineurs se sont enfuis parce\nqu'ils avaient peur de l'U-TIC !<f>
+8460:161,Mai,"[Mai]If I don't protect this place,\nwho will?<f>","[Mai]Si je ne protège pas cet endroit,\nqui va le faire ?<f>"
+8460:163,Mai,[Mai]And besides Daddy was--<f>,[Mai]Et en plus Papa était...<f>
+8460:165,Shion,"[Shion]This place connects you to your\nfather, doesn't it?<f>","[Shion]Cet endroit te rapproche de ton\npère, pas vrai ?<f>"
+8460:167,Shion,[Shion]Don't worry. We won't tread on\nyour memories.<f>,[Shion]Ne t'inquiète pas. Nous ne\nbafouerons pas les souvenirs de\nton père.<f>
+8460:169,Mai,[Mai]Your ship should be up ahead.<f>,[Mai]Votre vaisseau devrait se trouver\nun peu plus loin.<f>
+8460:173,Mai,"[Mai]If you're done here, then go.<f>","[Mai]Si vous en avez fini ici, partez.<f>"
+8460:175,Mai,[Mai]I don't need any more trouble.<f>,[Mai]Je ne veux plus d'ennui.<f>
+8460:177,Shion,[Shion]Thank you.<f>,[Shion]Merci.<f>
+8460:179,Mai,[Mai]Hmph!<f>,[Mai]Hmph !<f>
+8460:181,Jr.,"[Jr.]Geez, she's just as stubborn and\naggressive as a certain someone\nelse we know, right Shion?<f>","[Jr.]Bon sang, elle est aussi bornée et\naggressive que quelqu'un que je\nconnais, n'est-ce pas Shion ?<f>"
+8460:183,Shion,[Shion]Why are you looking at me?<f>,[Shion]Pourquoi tu me regardes ?<f>

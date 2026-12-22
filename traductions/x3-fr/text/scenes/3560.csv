@@ -1,0 +1,4 @@
+id,context,original,text
+3560:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3560:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3560:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>

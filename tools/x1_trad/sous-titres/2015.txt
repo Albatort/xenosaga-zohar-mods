@@ -1,0 +1,23 @@
+# 2015 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+32 132 Merci d'avoir choisi\les portes de transfert U.M.N..
+185 267 Nous voudrions confirmer\l'immatriculation de votre vaisseau.
+279 422 Organisation : Fondation Kukai. Classe\du vaisseau : Vaisseau Cargo de type II.
+422 655 Numéro du vaisseau : MFHE-59824751.\Nom du vaisseau : Elsa.
+666 743 Capitaine : M. Matthews.\Est-ce correct ?
+743 791 Ouais.\C'est bien ça.
+809 879 Veuillez me transmettre vos plans de vol\s'il vous plaît.
+986 1016 Merci bien.
+1054 1186 Cargaison constituée de pièces d'attachées.\Destination : le système stellaire de Miltia.
+1210 1304 Ho, il semble que vous ayez\un excès de poids dans votre cargaison.
+1312 1387 Il y aura une surtaxe sur la
+1387 1479 Il y aura une surtaxe sur la\note envoyée à la Fondation Kukai.
+1480 1504 Est-ce que ça ira ?
+1520 1565 Ouais, c'est bon.
+1585 1664 Très bien.\Je vous souhaite un bon voyage.
+1815 1891 j'en étais sûr qu'ils remarqueraient.
+1902 1976 On a pris un peu trop de débris en plus.
+1995 2117 Il y a pas à s'en faire, non ? On dépasse\toujours la limite de toute façon.
+2132 2168 C'est vrai.
+2169 2218 Vous auriez pu envoyer la note à Vector.
+2242 2269 T'es folle !
+2282 2368 Les choses sont déjà\suffisamment compliquées comme ça.

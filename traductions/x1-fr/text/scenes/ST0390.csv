@@ -1,0 +1,17 @@
+id,context,original,text
+ST0390:85,ST0390.<init>,What? The Connection Gear's Vaporizer Plug-in?,Quoi ? Le Plug-in Vaporisateur pour le PDA ?
+ST0390:72,ST0390.<init>,A wrecked vehicle is blocking the corridor? Here! Take it!,Une épave bloque l'accès ? Tiens ! Prends-le !
+ST0390:74,ST0390.<init>,Don't mind me! Hurry up and get out of here!!,Ne vous en faites pas pour moi ! Dépêchez-vous de vous sauver !!
+ST0390:77,ST0390.<init>,"It's crawling with Gnosis up ahead, too!! Do you need any emergency provisions?",Ca grouille de Gnosis là-dehors !! Avez-vous besoin de quelque chose ?
+ST0390:88,ST0390.<init>,You're still wandering around here?!,Vous êtes toujours dans les parages ?!
+ST0390:75,ST0390.<init>,He's dead.,Il est mort.
+ST0390:87,ST0390.<init>,"You know all about destroying things in your way using this, right?!","Vous savez tout à propos de ce Plug-in, pas vrai ?!"
+ST0390:86,ST0390.<init>,"You already know about destroying objects on the map with the □ Button, right?! When the blue cursor appears over an object, it means you can break it!","Vous savez déjà comment détruire des objets sur la carte avec la touche □, non ?! Quand la cible bleue apparait sur un objet, ça signifie que vous pouvez le détruire !"
+ST0390:76,ST0390.<init>,"If there are several objects to destroy, a dark blue cursor will appear.","S'il y a plusieurs objets destructibles, une cible bleue foncée apparaitra."
+ST0390:84,ST0390.<init>,Use the R1/L1 Buttons to choose which one to break first!,Utilisez les touches R1/L1 pour choisir lequel détruire !
+ST0390:69,ST0390.<init>,"...Hey, what the heck are they? With one blow, they wrecked a container that the Vaporizer Plug-in couldn't even destroy!","... Hé, mais qu'est-ce qu'ils sont ? En un coup, ils ont pulvérisé un container que même le Plug-in Vaporisateur ne pourrait pas détruire !"
+ST0390:73,ST0390.<init>,"But you know, I just saw them caught in the electromagnetic net.","Mais vous savez, je les ai vus se faire prendre dans le filet électromagnétique."
+ST0390:78,ST0390.<init>,Just leave me alone. There isn't a single comrade left to fight with me now.,Laissez-moi. Il n'y a plus un seul camarade pour combattre avec moi maintenant.
+ST0390:83,ST0390.TalkNPC1,"Umm...I forgot
+Of course I remember","Hum... J'ai oublié
+Oui, je m'en souviens"

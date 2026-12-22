@@ -1,0 +1,107 @@
+id,context,original,text
+1240:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1240:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1240:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1240:112,Kunert,[Kunert]<l1>Welcome to <kFifth Jerusalem>!<w45>,[Kunert]<l1>Bienvenue sur la <kCinquième Jérusalem>!<w45>
+1240:113,"extalk.KeyWait, keyword of a <k...> tag",Fifth Jerusalem,Cinquième Jérusalem
+1240:114,Kunert,[Kunert]<l2>This is the capital planet\nof the Galaxy Federation.<w45>,[Kunert]<l2>Nous sommes dans la capitale\nde la Fédération Galactique.<w45>
+1240:115,Kunert,[Kunert]<l3>A variety of projects are\ncurrently being developed\nhere.<w45>,[Kunert]<l3>Un grand nombre de projets\nsont développés sur cette\nplanète.<w45>
+1240:116,Kunert,[Kunert]<l3>It's amazing!<w15> My son is\nfinishing level after level in\n<kHaKox>!<w45>,[Kunert]<l3>Il est incroyable !<w15> Mon fils\nfinit niveau après niveau sur\n<kHaKox>!<w45>
+1240:118,Kunert,[Kunert]<l4>You know how sometimes\nyou can win unbelievable prizes?<w15>\nI'm thinking we can use this\nto build a fortune!<w45>,"[Kunert]<l4>Vous pouvez y gagner de fabuleuses\nrécompenses, vous savez !<w15>\nJe pense même qu'on pourrait s'en\nservir pour faire fortune !<w45>"
+1240:119,Kunert,[Kunert]<l4>Now do you understand the scope\nof the Zohar Project?<w15> Do you\nunderstand how the <kfate> of the\nstar cluster rests with that facility?<w45>,[Kunert]<l4>Mesurez-vous l'importance du Projet\nZohar ?<w15> Est-ce que vous réalisez que\nle <kdestin>du système tout entier\nrepose sur cette installation ?<w45>
+1240:120,"extalk.KeyWait, keyword of a <k...> tag",fate,destin
+1240:121,Kunert,"[Kunert]<l4>To tell you the truth,<w15> looking\nat the Merkabah brings back \nmemories of Miltia fifteen\nyears ago.<45>","[Kunert]<l3>A dire vrai,<w15> le fait de regarder\nle Merkabah me rappelle Miltia\nil y a quinze ans.<45>"
+1240:122,Kunert,[Kunert]<l2>I heard the <kresults> of the\njoint demonstration are in.<w45>,[Kunert]<l2>Les <krésultats>de la\ndémonstration sont tombés.<w45>
+1240:123,"extalk.KeyWait, keyword of a <k...> tag",results,résultats
+1240:124,Kunert,[Kunert]<l3>It led to the disposal of\nthe older model android.<w15>\nPoor thing...<w45>,[Kunert]<l3>Ils aboutissent à la destruction\nde l'ancien modèle d'androïde.<w15>\nC'est triste...<w45>
+1240:125,Kitora,[Kitora]<l3>The north sector of the First Business\nDistrict is ahead. It has a <khotel> and\neven a park!<w45>,[Kitora]<l3>Le secteur nord du Premier Quartier\nCommercial est par là. Il y a un <khôtel>\net même un parc !<w45>
+1240:126,"extalk.KeyWait, keyword of a <k...> tag",hotel,hôtel
+1240:127,Kitora,"[Kitora]<l3>Oh yeah, I just saw some\nguy from Vector head to\nthe hotel!<w45>","[Kitora]<l3>Oh oui, je viens de voir\nun gars de chez Vector\nse diriger vers l'hôtel !<w45>"
+1240:128,Kitora,[Kitora]<l5>See that restaurant over there?<w15>\nRumor has it they'll treat you\nto the <kultimate delicacy>. It's\na rare dish that's really hard\nto come by!<w45>,[Kitora]<l5>Vous voyez ce restaurant là-bas ?<w15>\nLa rumeur court qu'ils serviraient\nle <kmets le plus raffiné> qui\nsoit. Ce serait un plat rare et\nexceptionnel !<w45>
+1240:129,"extalk.KeyWait, keyword of a <k...> tag",ultimate delicacy,mets le plus raffiné
+1240:130,Kitora,[Kitora]<l3>Though I'm sure it's just\na synthetic food that\ntastes similar.<45>,[Kitora]<l3>Quoique je sois sûr qu'il\ndoit s'agir d'une nourriture\nsynthétique.<45>
+1240:131,Kitora,[Kitora]<l2>You ever wondered about\nwhat Realians <keat>?<w45>,[Kitora]<l2>Ne vous êtes vous jamais demandé\nce que <kmange>les Realians ?<w45>
+1240:132,"extalk.KeyWait, keyword of a <k...> tag",eat,mange
+1240:133,Kitora,"[Kitora]<l5>Basically, all they need to do is\nabsorb the nutrients they need\nto maintain their bodies, but\nhumanoid Realians eat just like\npeople!<w45>","[Kitora]<l6>Normalement ils n'ont besoin\nd'absorber que les nutriments\nessentiels au fonctionnement de\nleur corps, mais finalement ces\nhumanoïdes mangent comme tout le\nmonde !<w45>"
+1240:134,Kitora,"[Kitora]<l4>Though it's not like Realians\nare rare these days, so I'm\nsure you've already seen\nthem eating.<45>","[Kitora]<l3>Il n'est pas rare de voir des\nRealians de nos jours, alors vous\navez déjà dû en voir un manger.<45>"
+1240:135,Kitora,"[Kitora]<l3>It does seem kind of weird when\nyou think about Realians eating\nsynthetic food, though.<w45>",[Kitora]<l3>C'est vrai que ça ferait bizarre\nde voir un Realian manger de la\nnourriture synthétique.<w45>
+1240:136,Kitora,[Kitora]<l3>What?<w15> <kOmega>?<w15>\nThat's our trump card\nagainst the Gnosis?<w45>,[Kitora]<l3>Quoi ?<w15> <kOmega><w15>serait\nnotre atout contre les\nGnosis ?<w45>
+1240:138,Kitora,"[Kitora]<l4>Is that thing really going to\nprove itself?<15> If you ask me,\nA.G.W.S. seems more useful\nthan that thing.<w45>","[Kitora]<l4>Cette chose est-elle vraiment\nfiable ?<15> Si vous voulez mon\navis, les A.G.W.S. m'ont l'air plus\nefficace.<w45>"
+1240:139,Adel,[Adel]<l2>Have you ever ridden the\norbital elevator?<w45>,[Adel]<l2>Tu es déjà monté dans\nl'ascenseur orbital ?<w45>
+1240:140,Hong,[Hong]<l2>Nope.\nWhy do you ask?<w45>,[Hong]<l2>Non. Pourquoi\ntu me demandes ça ?<w45>
+1240:141,Adel,"[Adel]<l3>I'm going to ride it soon. That\nthing has a max speed of several\nkilometers per hour, right?<w45>","[Adel]<l4>Je vais bientôt monter dedans.\nCet engin atteint une vitesse de\nplusieurs kilomètres par heure,\nnon ?<w45>"
+1240:142,Hong,"[Hong]<l2>Oh, and they guarantee\n100% safety.<w45>","[Hong]<l2>Oh, et c'est garantie\n100% sûr.<w45>"
+1240:143,Adel,[Adel]<l1>That's a relief to hear.<45>,[Adel]<l1>C'est rassurant.<45>
+1240:144,Hong,"[Hong]<l2>Of course, in the end, it's\nstill built by humans.<w45>","[Hong]<l2>Bien sûr, ça a été créé par\nles hommes après tout.<w45>"
+1240:145,Adel,"[Adel]<l3>Hey, are you trying\nto reassure me or\nscare me?<45>","[Adel]<l3>Hé, tu essaies de\nme rassurer ou de\nm'effrayer ?<45>"
+1240:146,Hong,"[Hong]<l2>Well, I think it's about\ntime for lunch.<w45>","[Hong]<l2>Bon, il est temps\nd'aller manger.<w45>"
+1240:147,Adel,[Adel]<l2>Café Stream? What's\ntheir specialty?<w45>,[Adel]<l2>Au Café Stream ? C'est\nquoi leur spécialité ?<w45>
+1240:148,Hong,[Hong]<l2>Hamburgers made with\n<kCarnelian eggs>!<w45>,[Hong]<l2>Les Hamburgers faits avec\ndes <kœufs en Cornaline>!<w45>
+1240:149,"extalk.KeyWait, keyword of a <k...> tag",Carnelian eggs,œufs en Cornaline
+1240:150,Adel,[Adel]<l1>Really? Wow!<w45>,[Adel]<l1>Vraiment ? Wahou !<w45>
+1240:151,Hong,[Hong]<l2>Yeah! It's the most popular food\non the planet right now!<w45>,[Hong]<l2>Oui ! C'est le plat le plus apprécié\nsur la planète en ce moment !<w45>
+1240:152,Adel,[Adel]<l2>I'm glad I came with\nyou!<w45>,[Adel]<l2>Je suis contente d'être\nvenue avec toi !<w45>
+1240:153,Hong,"[Hong]<l3>They say they have a legendary\ntaste, but I don't know if it's really\ntrue.<w45>","[Hong]<l3>Ils disent qu'ils ont un goût\nlégendaire, mais je ne sais pas\nsi c'est vrai.<w45>"
+1240:154,Adel,"[Adel]<l3>I heard about them a long\ntime ago, but I've never seen\na restaurant serving them.<w45>","[Adel]<l3>J'en avais déjà entendu parler\nil y a longtemps, mais je n'avais\njamais vu un restaurant en servir.<w45>"
+1240:155,Adel,"[Adel]<l2>If we're going to eat, how\nabout waiting until dinner?<w45>","[Adel]<l3>Si nous allons manger ensemble,\npourquoi ne pas attendre l'heure\ndu souper ?<w45>"
+1240:156,Hong,[Hong]<l3>What?<w15> How come?<w15>\nIs there <ksomeplace else>\nyou want to go?<w45>,[Hong]<l3>Quoi ?<w15> Comment ça ?<w15>\nTu voulais faire\n<kquelque chose> avant ?<w45>
+1240:157,"extalk.KeyWait, keyword of a <k...> tag",someplace else,quelque chose
+1240:158,Adel,[Adel]<l4>I want to see the view from\nthe park at night!<w15> I heard\nthe night view of the lit-up\ncity is really beautiful.<w45>,[Adel]<l4>J'aimerais contempler la vue du\nparc de nuit !<w15> Il parait que\nles illuminations de la ville sont\nvraiment belles.<w45>
+1240:159,Hong,"[Hong]<l1>But, uh...what about dinner?<w45>","[Hong]<l1>Mais, euh... et pour le resto ?<w45>"
+1240:160,Adel,[Adel]<l1>I'm not all that hungry right now.<w45>,[Adel]<l2>Je n'ai pas tellement faim\npour le moment.<w45>
+1240:161,Hong,[Hong]<l3>Are you serious?<w15>\nNow I have to cancel\nthe reservation.<w45>,[Hong]<l3>T'es sérieuse ?<w15>\nJe dois annuler\nla réservation ?<w45>
+1240:162,Adel,[Adel]<l2>All you ever talk about is food!<w15>\nCan't you hold a serious conversation?<w45>,[Adel]<l2>Tu ne parles toujours que de manger !<w15>\nTu ne pourrais pas être plus sérieux ?<w45>
+1240:163,Hong,"[Hong]<l3>Hmm, let's see.<w15> That new\nanti-Gnosis <kweapon system> is\na hot topic at the moment.<w45>","[Hong]<l4>Hum, voyons.<w15> Ce nouveau\n<ksystème d'armement>\nanti-Gnosis est sur toutes\nles lèvres en ce moment.<w45>"
+1240:164,"extalk.KeyWait, keyword of a <k...> tag",weapon system,système d'armement
+1240:165,Adel,[Adel]<l3>I heard they're holding a\nhuge demonstration at\nthe facility by the coast.<w45>,[Adel]<l3>Il va y avoir une grande\ndémonstration dans le\nbâtiment sur la côte.<w45>
+1240:166,Hong,"[Hong]<l3>You're right.<w15> It should start\nabout now.<w15> Man, I envy the\nguys that get to go and see it!<w45>",[Hong]<l4>Oui.<w15> Et ça devrait bientôt\ncommencer.<w15> J'aimerais bien être\nà la place de ceux qui peuvent y\nassister !<w45>
+1240:167,Adel,[Adel]<l3>It sounds like everyone\nin town is talking about the\njoint demonstration!<w45>,[Adel]<l2>Tout le monde en ville ne parle\nque de la démonstration !<w45>
+1240:168,Hong,[Hong]<l4>Yeah.<w15> What really surprised\nme was hearing they'd been\nkeeping <kGnosis> inside the\nZohar Project facility!<w45>,"[Hong]<l4>Oui.<w15> Mais ce qui m'a le plus\nsurpris, c'est qu'il gardait\ndes <kGnosis>à l'intérieur\ndu bâtiment du Projet Zohar !<w45>"
+1240:170,Adel,[Adel]<l2>Really?<w15> Is that\neven possible?<w45>,[Adel]<l2>Vraiment ?<w15>\nC'est possible ?<w45>
+1240:171,Hong,[Hong]<l3>I guess they must be\nkeeping a Hilbert Effect\nup at all times.<w45>,[Hong]<l3>Je suppose qu'ils doivent\nutiliser l'Effet Hilbert\n24h/24.<w45>
+1240:172,Pete,[Pete]<l3>Hmm.<w15> You know things\nare bad when they start selling\n<kweapons> in towns.<w45>,[Pete]<l3>Hum.<w15> On sait que les choses\nvont mal quand ils commencent à\nvendre des <karmes> en ville.<w45>
+1240:173,"extalk.KeyWait, keyword of a <k...> tag",weapons,armes
+1240:174,Pete,[Pete]<l2>What is it?<w15> Do you\nwant some of my items?<f>,[Pete]<l2>Qu'y a-t-il ?<w15> Vous voulez\nm'acheter quelque chose ?<f>
+1240:175,Pete,"[Pete]<l4>What are you, stupid?<w15>\nWhy would I have anything\nlike that?<w15> Go buy\nthem at that counter.<w45>",[Pete]<l3>Vous êtes stupide ?<w15>\nPourquoi j'en aurais à vendre ?<w15>\nAllez à ce comptoir plutôt.<w45>
+1240:179,Pete,"[Pete]<l1>I see, I see.<w45>","[Pete]<l1>Je vois, je vois.<w45>"
+1240:180,Wyme,[Wyme]<l1>Yeah!<w45>,[Wyme]<l1>Ouais !<w45>
+1240:181,Era,[Era]<l1>Wait for me! ♪<w45>,[Era]<l1>Attends-moi ! ♪<w45>
+1240:182,Wyme,[Wyme]<l2>Do you know about the \nsecret menu at Café Stream?<w45>,[Wyme]<l2>Tu connais la spécialité\ndu Café Stream ?<w45>
+1240:183,Era,"[Era]<l2>Of course! It's the <kCarnelian egg>\ndish, right?<w45>","[Era]<l2>Evidemment ! Ce sont les <kœufs en Cornaline>,\nc'est ça ?<w45>"
+1240:184,"extalk.KeyWait, keyword of a <k...> tag",Carnelian egg,œufs en Cornaline
+1240:185,Wyme,[Wyme]<l2>I heard they'll buy it from you\nfor a lot of money.<w45>,[Wyme]<l2>Ils en achètent pour une grosse\nsomme d'argent.<w45>
+1240:186,Era,"[Era]<l2>There's no way!<w15> I mean\nthey're all extinct, right?<w45>","[Era]<l2>Ce n'est pas possible !<w15> Ils\nont tous disparu, non ?<w45>"
+1240:187,Wyme,[Wyme]<l2>Know what? I saw a green plate\nthat looks just like that yellow one!<w45>,[Wyme]<l2>Tu sais... j'ai vu une plaque verte\nqui ressemble à la jaune !<w45>
+1240:188,Era,[Era]<l1>Really?!<w15> What does it <kdo>?<w45>,[Era]<l1>Vraiment ?!<w15> A quoi elle <ksert>?<w45>
+1240:189,"extalk.KeyWait, keyword of a <k...> tag",do,sert
+1240:190,Wyme,"[Wyme]<l3>Well,<w15> it felt like\nI could go to places I'd\nbeen before!<w45>","[Wyme]<l4>Eh bien,<w15> j'ai l'impression\nque je pouvais retourner\naux endroits auxquels\nj'avais déjà été !<w45>"
+1240:191,Era,"[Era]<l3>Hmm.<w15> Well, if you\nfind it again, let me know.\nI want to give it a try, too.<w45>","[Era]<l3>Hum.<w15> Si jamais tu en revois une,\npréviens-moi. J'aimerais essayer\nmoi aussi.<w45>"
+1240:192,Wyme,[Wyme]<l2>My uncle's a segment\nfile collector!<w45>,[Wyme]<l2>Mon oncle est collectionneur\nde fichiers fragmentaires !<w45>
+1240:193,Era,"[Era]<l3>No way!<w15> If he's\na <kcollector>, he must\nhave a lot of cool stuff!<w45>","[Era]<l3>C'est pas vrai !<w15> Si c'est un\n<kcollectionneur>, il doit\navoir plein de trucs cool !<w45>"
+1240:194,"extalk.KeyWait, keyword of a <k...> tag",collector,collectionneur
+1240:195,Wyme,"[Wyme]<l2>I heard if you fill up the file,\nyou get something really cool!<w45>","[Wyme]<l3>Il parait que si tu remplis les\nfichiers, tu obtiens quelque\nchose de vraiment cool !<w45>"
+1240:196,Era,"[Era]<l4>I wish I could get that.<w15>\nIf I had a segment file,\nI'd make sure to collect\nall of it.<w45>","[Era]<l3>Si seulement j'en avais un.\n<w15>Si j'avais un fichier fragmentaire,\nje pourrais tous les remplir.<w45>"
+1240:197,Wyme,[Wyme]<l3>Are those guys from\nIceman Shipping gonna\nstay here?<w45>,[Wyme]<l3>Est-ce que les gars\nd'Iceman Shipping\nvont rester ?<w45>
+1240:198,Era,"[Era]<l3>Who knows.<w15> They're\ndelivery people, so they might\ngo off <ksomewhere>.<w45>","[Era]<l3>Qui sait ?<w15> Ils sont livreurs,\nalors ils pourraient être\namenés à aller <kailleurs>.<w45>"
+1240:199,"extalk.KeyWait, keyword of a <k...> tag",somewhere,ailleurs
+1240:200,Wyme,"[Wyme]<l3>I was afraid of that.<w15>\nThey're fun, so I want them\nto stay here.<w45>","[Wyme]<l3>Je m'en doutais.<w15> Ils sont\nrigolos, alors j'aurais\naimé qu'ils restent.<w45>"
+1240:201,Era,[Era]<l3>They were saying they\nhad to deliver stuff to\nthe Durandal.<w45>,[Era]<l3>Ils ont dit qu'ils avaient\nune livraison à faire sur\nle Durandal.<w45>
+1240:202,Eleonora,[Eleonora]<l3>Hmm? I don't think\nI've seen you before.<w15>\nThis is <kFifth Jerusalem>.<w45>,[Eleonora]<l3>Hum ? Je ne crois pas\nvous avoir déjà vu avant.<w15>\nVoici la <kCinquième Jérusalem>.<w45>
+1240:203,Eleonora,[Eleonora]<l2>Is this the first time\nyou've been here?,[Eleonora]<l2>C'est la première fois\nque vous venez ici ?
+1240:204,Eleonora,"[Eleonora]<l4>A lot of ships come and go on\nthis planet, so they discontinued\nlaunching by mass drivers for\nsafety reasons.<w45>","[Eleonora]<l5>Un grand nombre de vaisseaux\nvont et viennent sur cette planète,\nalors ils ont cessé de lancer\ndes transporteurs pour des raisons\nde sécurité.<w45>"
+1240:205,Eleonora,[Eleonora]<l2>It's too bad since I loved the feeling of\npower when those launched.<w45>,[Eleonora]<l2>C'est dommage car j'aime le sentiment de\npuissance qui s'en dégage au lancement.<w45>
+1240:206,Eleonora,"[Eleonora]<l2>Even at my age, I still can't\nforget how exciting it was!<w45>","[Eleonora]<l2>Même à mon âge, je n'ai pas oublié\ncombien c'était excitant !<w45>"
+1240:207,Eleonora,[Eleonora]<l3>Oh.<w15> Then I guess\nyou weren't very surprised\nby that orbital elevator.,[Eleonora]<l3>Oh.<w15> Alors vous\nn'avez pas été surprise\npar cet ascenseur orbital.
+1240:208,Eleonora,[Eleonora]<l3>I heard there's going to be\na <klarge-scale experiment> at\nthat facility by the coast.<w45>,[Eleonora]<l3>Il va y avoir une <kexpérience>\nde grande envergure dans le\nbâtiment qui est sur la côte.<w45>
+1240:209,"extalk.KeyWait, keyword of a <k...> tag",large-scale experiment,expérience
+1240:210,Eleonora,"[Eleonora]<l4>The Zohar Project is important to not\nonly the people of this planet, but to\nthe entire star cluster.<w15> Even old\nfolks like me are interested in it.<w45>",[Eleonora]<l5>Le Projet Zohar est important non\nseulement pour le peuple de cette\nplanète mais aussi pour tout le\nsystème.<w15> Même les vieux comme moi\ns'y intéresse.<w45>
+1240:211,Eleonora,[Eleonora]<l2>Hmm? Have you finished\nvisiting the <kfacility>?<w45>,[Eleonora]<l2>Hum ? Vous avez fini de\nvisiter le <kbâtiment>?<w45>
+1240:212,"extalk.KeyWait, keyword of a <k...> tag",facility,bâtiment
+1240:213,Eleonora,[Eleonora]<l3>It's not often one gets a chance\nto watch a demonstration of the\nZohar Project!<w45>,[Eleonora]<l3>Ce n'est pas tous les jours\nqu'on a la chance de voir une\ndémonstration du Projet Zohar !<w45>
+1240:214,Eleonora,[Eleonora]<l2>You want to know if there's <kanother way> to enter\nthe Zohar Project facility besides the main gate?<w45>,[Eleonora]<l3>Vous me demandez s'il existe un <kautre accès>que\nla porte principale pour entrer dans le bâtiment\ndu Projet Zohar ?<w45>
+1240:215,"extalk.KeyWait, keyword of a <k...> tag",another way,autre accès
+1240:216,Eleonora,[Eleonora]<l4>I think there was a carrier route\nbeneath the main bridge that was\nused for transporting supplies.<w15>\nI wonder if it's still usable.<w45>,[Eleonora]<l5>Il y avait bien cette voie de\ntransport sous le pont principal\nqui servait à acheminer la\nmarchandise.<w15> Je ne sais pas si\nelle est toujours praticable.<w45>
+1240:217,Quincy's Select Shop,[Quincy's Select Shop]Welcome. Will you be\nshopping today?,[Magasin de Quincy]Bienvenue. Voulez-vous\nacheter quelque chose ?
+1240:218,Quincy's Select Shop,[Quincy's Select Shop]Connecting to the shop...,[Magasin de Quincy]Connexion au magasin...
+1240:219,Quincy's Select Shop,[Quincy's Select Shop]Please come again.,[Magasin de Quincy]A bientôt.
+1240:220,"extalk.Msg, balloon",Press <○>!<f>,Appuyez sur <○> !<f>

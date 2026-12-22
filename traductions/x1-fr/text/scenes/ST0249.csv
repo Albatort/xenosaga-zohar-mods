@@ -1,0 +1,28 @@
+id,context,original,text
+ST0241:152,Shion,"Not I can unlock the door!
+","Maintenant je peux déverrouiller la porte !
+"
+ST0241:141,Shion,"Ah, here it is...
+","Ah, la voilà...
+"
+ST0241:155,Shion,"This should be the room.
+","Ca doit être cette salle.
+"
+ST0241:149,Shion,"Let's see, to open this door...
+","Voyons voir, pour ouvrir cette porte...
+"
+ST0241:150,Shion,"Looks like I need a Mission Key to open this door.
+","On dirait que j'ai besoin d'une Carte d'Accès pour ouvrir cette porte.
+"
+ST0241:147,Shion,It won't open from this side. I think it's locked.,Ca ne s'ouvrira pas de ce côté. La porte est verrouillée.
+ST0241:151,Shion,"Looks like there's nothing else.
+","On dirait qu'il n'y a rien d'autre.
+"
+ST0241:157,Allen,You need to insert the Mission Key into the card slot on the right!,Vous devez insérer la Carte d'Accès dans le lecteur de carte sur la droite !
+ST0241:145,ST0241.<init>,"Inserted the Mission Key!
+","Carte d'Accès insérée !
+"
+ST0241:143,ST0241.<init>,Discovered Segment Address No. 10.,Vous avez découvert l'Adresse Fragmentaire No. 10.
+ST0241:146,ST0241.<init>,It is marked as Segment Address No. 10.,Il est inscrit Adresse Fragmentaire No. 10.
+ST0241:153,ST0241.<init>,"Segment Address No. 10, decoding complete.","Adresse Fragmentaire No. 10, décodage effectué."
+ST0241:135,ST0241.KeyGet,/[color(0x329bbe)]Mission Key/[color(0x808080)] obtained!/[waitkey(64)]/[close()],/[color(0x329bbe)]Carte d'Accès/[color(0x808080)] obtenue !/[waitkey(64)]/[close()]

@@ -1,0 +1,37 @@
+# 1017 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+78 165 ...C'était une grave erreur,\Cherenkov.
+177 323 Je croyais vous avoir expliqué à\quel point le Zohar était dangereux.
+337 441 Vous auriez dû être plus\prudent en le récupérant.
+487 534 Oui, Chef.
+534 582 J'ai bien peur\qu'il n'y ait aucune excuse
+582 668 pour ce qui s'est\passé pendant l'extraction.
+671 702 Mais nous pouvons...
+702 775 Cela n'a pas d'importance.\Oubliez ça.
+787 970 Le problème, c'est que ces gens\ont touché le Zohar et ont disparu...
+982 1057 Et... en plus de tout cela,
+1060 1195 vous continuez à le transporter\tout en étant exposé à l'espace normal.
+1263 1396 C'est pour cette raison que nous avons\dû faire avancer le plan de deux phases.
+1396 1506 Nous ne pouvons laisser le Zohar tomber\entre les mains du gouvernement.
+1545 1674 Deux phases ?\Mais pourquoi est-ce que vous...
+1704 1833 Nous avons détecté de l'activité U.M.N.\locale sur notre radar EPR.
+1846 1985 La flotte saute de colonne en colonne\vers l'endroit où se trouve votre convoi.
+1992 2127 Ils vont croiser votre Vecteur\dans cinq heures, 22 minutes.
+2139 2223 Non, ça ne peut pas être... Eux ?!!
+2228 2309 Je vous l'ai dit,\vous avez commis une grave erreur.
+2325 2439 Nous avons envoyé\des renforts il y a une heure.
+2447 2546 Alors protégez-le jusqu'à l'arrivée\des renforts.
+2549 2616 A-Arriveront-ils à temps ?
+2620 2700 Protégez-le jusqu'à leur\arrivée, c'est tout.
+2705 2856 Même si pour cela, vous devez\l'envoyer dans l'hyperespace.
+2856 3000 Vous avez de la chance,\cette arme se trouve dans votre vaisseau.
+3002 3073 Je ne sais pas\ce que mijote Vector,
+3073 3191 mais tirez parti de\la situation si vous le pouvez...
+3191 3228 E-Excusez moi, Chef,
+3228 3324 mais ils n'ont pas encore\commencé les tests sur le terrain !
+3365 3414 C'est bien trop risqué !
+3449 3553 Vous, au moins, vous devriez\être conscient de sa puissance.
+3584 3693 Je m'en fou que ce soit instable.\Qu'ils se dépêchent !
+3717 3778 Mais, mais Chef...
+3778 3813 Ce sera tout.
+3835 3884 Commandant, attendez !
+3903 3964 Commandant Margulis !

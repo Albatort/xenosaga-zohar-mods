@@ -1,0 +1,15 @@
+id,context,original,text
+ST0380:64,ST0380.<init>,"There's a switch. Pressing it?
+","Il y a un interrupteur. Appuyer ?
+"
+ST0380:63,ST0380.<init>,Opening airlock.,Ouverture du sas.
+ST0380:57,ST0380.<init>,Canceling opening of airlock.,Ouverture du sas annulée.
+ST0380:58,ST0380.<init>,Damn it!! I can't believe I forgot something in a place like that!!,Bon sang !! Oublier quelque chose dans un endroit pareil !!
+ST0380:60,ST0380.<init>,"If only I could stop that monster, I could get that thing I forgot.","Si seulement je pouvais arrêter ce monstre, je récupérerais ce que j'ai oublié."
+ST0380:55,ST0380.<init>,A key is required to ,Il faut une clé pour 
+ST0380:68,ST0380.<init>,get into the subroute. ,accéder à la voie secondaire. 
+ST0380:59,ST0380.<init>,"I want to move on ahead, but ","Je veux avancer, mais "
+ST0380:69,ST0380.<init>,the car is in the way. ,le véhicule bloque le passage. 
+ST0380:65,ST0380.KickEvent,"Yes
+No","Oui
+Non"

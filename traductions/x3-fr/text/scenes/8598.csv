@@ -1,0 +1,12 @@
+id,context,original,text
+8598:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8598:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8598:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8598:113,Shion,[Shion]That number.<f>,[Shion]Ce numéro.<f>
+8598:115,KOS-MOS,"[KOS-MOS]What is it, Shion?<f>","[KOS-MOS]Qu'y a-t-il, Shion ?<f>"
+8598:117,Shion,"[Shion]KOS-MOS, do you know where this\ndoor leads?<f>","[Shion]KOS-MOS, sais-tu où mène\ncette porte ?<f>"
+8598:119,KOS-MOS,"[KOS-MOS]If it is the same as fifteen years\nago, the special equipment\ntransport elevator,<f>","[KOS-MOS]Si rien n'a changé en quinze ans,\nc'est l'ascenseur de transport\nd'équipement spécial<f>"
+8598:121,KOS-MOS,[KOS-MOS]which connects to the Acute\nNeurosis Treatment Facility lies\nahead.<f>,[KOS-MOS]qui est relié au bâtiment de\nTraitement des Névroses aiguës.<f>
+8598:123,Shion,[Shion]I knew it. It connects to Mom's room.<f>,[Shion]Je le savais.\nCa rejoint la chambre de Maman.<f>
+8598:125,Jr.,"[Jr.]Hey, what's up? Something\nhappen?<f>","[Jr.]Hé, quoi ?\nIl s'est passé quelque chose ?<f>"
+8598:127,Shion,"[Shion]No, nothing. Let's go.<f>","[Shion]Non, rien. Allons-y.<f>"

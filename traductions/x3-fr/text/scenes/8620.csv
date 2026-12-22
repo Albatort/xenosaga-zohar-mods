@@ -1,0 +1,19 @@
+id,context,original,text
+8620:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8620:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8620:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8620:113,U-TIC Soldier,[U-TIC Soldier]The Vessels of Anima have been\nstolen!<f>,[Soldat de l'U-TIC]Les Réceptacles d'Anima ont\nété volés !<f>
+8620:115,U-TIC Soldier,[U-TIC Soldier]Impossible! How?!<f>,[Soldat de l'U-TIC]Impossible ! Comment ?<f>
+8620:117,Pellegri,[Pellegri]What's the commotion?<f>,[Pellegri]Pourquoi cette agitation ?<f>
+8620:119,U-TIC Soldier,[U-TIC Soldier]Someone has infiltrated the\nfacility and stolen three Vessels\nof Anima!<f>,[Soldat de l'U-TIC]Quelqu'un a infiltré notre\nstructure et a volé trois\nRéceptacles d'Anima !<f>
+8620:121,Pellegri,[Pellegri]Vessels of Anima? Is it Federation\nsoldiers?<f>,[Pellegri]Des Réceptacles d'Anima ? Ce sont\ndes soldats de la Fédération ?<f>
+8620:123,U-TIC Soldier,[U-TIC Soldier]We don't know.<f>,[Soldat de l'U-TIC]Nous ne savons pas.<f>
+8620:125,U-TIC Soldier,[U-TIC Soldier]The enemy moved the Vessels\nonto unknown A.M.W.S.s and\nare currently on the run.<f>,[Soldat de l'U-TIC]Les ennemis ont déplacé les\nRéceptacles dans des A.M.W.S.\ninconnus et ont pris la fuite.<f>
+8620:127,Pellegri,[Pellegri]They moved Vessels of Anima into\nA.M.W.S. craft?<f>,[Pellegri]Ils ont mis les Réceptacles d'Anima\ndans des vaisseaux A.M.W.S. ?<f>
+8620:129,Pellegri,[Pellegri]So they've completed the E.S. before\nwe did?<f>,[Pellegri]Alors ils ont terminé les E.S.\navant nous ?<f>
+8620:131,U-TIC Soldier,[U-TIC Soldier]What shall we do?<f>,[Soldat de l'U-TIC]Que devons-nous faire ?<f>
+8620:133,Pellegri,[Pellegri]Prepare the interstellar strategic\nintegrated weapon system!<f>,[Pellegri]Préparez notre système d'armement\ninterstellaire !<f>
+8620:135,U-TIC Soldier,[U-TIC Soldier]What?!<f>,[Soldat de l'U-TIC]Quoi ?<f>
+8620:137,Pellegri,"[Pellegri]I said, get ready to launch!\nIs there a problem?<f>",[Pellegri]J'ai dit :\nPréparez-vous au lancement !\nIl y a un problème ?<f>
+8620:139,U-TIC Soldier,[U-TIC Soldier]It's still in testing phase. It's too risky\nto use in real combat.<f>,[Soldat de l'U-TIC]Il est encore en phase de test.\nC'est trop risqué de l'utiliser\nen combat réel.<f>
+8620:141,Pellegri,[Pellegri]I don't care! Capture those\nA.M.W.S.s at any cost!<f>,[Pellegri]Je m'en moque ! Capturez ces\nA.M.W.S. coûte que coûte !<f>

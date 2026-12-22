@@ -1,0 +1,38 @@
+id,context,original,text
+1480:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1480:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1480:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1480:112,Matthews,"[Matthews]<l2>Huh? We're not supposed to get involved,\nso don't do anything <kstupid>!<w45>","[Matthews]<l2>Hein ? Nous ne devons pas influer ce monde,\nalors ne fais rien de <kstupide>!<w45>"
+1480:113,"extalk.KeyWait, keyword of a <k...> tag",stupid,stupide
+1480:114,Matthews,[Matthews]<l2>Hey! There's no way I'd go\nout there and get involved!<w45>,[Matthews]<l2>Hé ! Aucune chance que j'aille\ndehors pour quoi que ce soit !<w45>
+1480:115,Matthews,[Matthews]<l2>Damn <kU-TIC>...<w15> There's\na name I'd rather forget.<w30>,[Matthews]<l2>Maudit <kU-TIC>...<w15> Il y a un nom\nque j'aimerais oublier.<w30>
+1480:117,Matthews,[Matthews]<l2>What? Never mind! It's just\nsomething in the past.<w45>,[Matthews]<l2>Quoi ? Laisse tomber ! Ce n'est\nqu'un souvenir du passé.<w45>
+1480:118,Tony,"[Tony]<l4>Dammit! The Professor ordered us\nto stay inside!<w15> I don't have anything\nto do, and I'm bored stiff!<w15> Wish I could \ngo out to the <kcity> or something!<w45>","[Tony]<l4>Merde ! Le Professeur nous a ordonné de\nrester à l'intérieur !<w15> Je n'ai rien à\nfaire, et ça me prend la tête !<w15>  Moi\nqui croyait pouvoir aller en <kville>!<w45>"
+1480:119,"extalk.KeyWait, keyword of a <k...> tag",city,ville
+1480:120,Tony,[Tony]<l2>Hmm! I can smell it!<w15>\nIt's strong!<w45>,[Tony]<l2>Hmm ! Je le sens !<w15>\nC'est puissant !<w45>
+1480:121,Tony,[Tony]<l3>The great Tony's sixth sense\nis telling me that this city\nis full of cute girls!<w45>,[Tony]<l3>Mon formidable sixième sens me\ndit que cette ville est pleine\nde jolies filles !<w45>
+1480:122,Hammer,[Hammer]<l3>The Captain and that idiot \nTony are both irritated.<w15> There's\nno point in getting <kworked up>!<w45>,[Hammer]<l3>Le Capitaine et cet idiot de Tony\nsont fâchés.<w15> Ca ne sert à rien\nde <ks'énerver>!<w45>
+1480:123,"extalk.KeyWait, keyword of a <k...> tag",worked up,s'énerver
+1480:124,Hammer,"[Hammer]<l2>If MOMO's right, then the city\nshould be crawling with U-TIC.<w45>","[Hammer]<l2>Si MOMO a raison, la ville doit\nregorger de soldats de l'U-TIC.<w45>"
+1480:125,Hammer,[Hammer]<l2>Going to a place like that\nwouldn't be any fun!<w45>,[Hammer]<l3>Aller dans un endroit pareil\nne doit pas être une partie\nde plaisir !<w45>
+1480:126,Adonis,[Adonis]<l2>Know what?<w15> I have\na really <kpretty stone>!<w45>,[Adonis]<l2>Vous savez quoi ?<w15> J'ai une\n<kpierre vraiment très jolie>!<w45>
+1480:127,"extalk.KeyWait, keyword of a <k...> tag",pretty stone,pierre vraiment très jolie
+1480:128,Adonis,[Adonis]<l2>I won't give it to anyone.<w15>\nI'm proud of it!<w45>,[Adonis]<l2>Je ne la donnerai à personne.<w15>\nJ'y tiens trop !<w45>
+1480:129,Adonis,"[Adonis]<l3>About that <kpretty stone> I had...<w15>\nSince we went to Abel's Ark, it's been\nacting strange!<w45>","[Adonis]<l5>A propos de cette\n<kpierre vraiment très jolie>...<w15>\nDepuis que nous sommes allés sur\nl'Arche d'Abel, elle réagit\nétrangement !<w45>"
+1480:130,Adonis,"[Adonis]<l3>It's as if it's resonating with Abel's Ark.<w15>\nI'll lend it to you, so do you think you can\ncheck it out for me?<w45>",[Adonis]<l4>C'est comme si elle entrait en\nrésonnance avec l'Arche d'Abel.<w15>\nTu pourrais aller vérifier si\nje te la prête ?<w45>
+1480:131,Adonis,[Adonis]<l2>I guess <kthat stone> wasn't something\nwe droids should have.<w45>,"[Adonis]<l3>Je suppose que <kcette pierre>\nn'est pas faite pour, nous,\nles droïdes.<w45>"
+1480:132,"extalk.KeyWait, keyword of a <k...> tag",that stone,cette pierre
+1480:133,Adonis,[Adonis]<l3>The way it resonated\nwith Abel's Ark is very\nmysterious.<w45>,[Adonis]<l3>La façon dont elle résonne\navec l'Arche d'Abel est très\nmystérieuse.<w45>
+1480:134,Spumoni,"[Spumoni]<l3>A new <kMedium> stage has been\nadded to the popular HaKox game, and\nthere are new characters to use!<w45>","[Spumoni]<l3>Un nouveau niveau <kMoyen>a été\najouté à HaKox, et de nouveaux\npersonnages sont utilisables !<w45>"
+1480:135,"extalk.KeyWait, keyword of a <k...> tag",Medium,Moyen
+1480:136,Spumoni,"[Spumoni]<l4>When you completely clear each stage,\nyou get an item as a reward!<w15> Rumor\nhas it that some of them are very\nvaluable!<w45>","[Spumoni]<l4>Lorsque vous terminez un stage,\nvous gagnez quelque chose !<w15>\nLa rumeur court qu'il y aurait\nde fabuleuses récompenses !<w45>"
+1480:137,Spumoni,"[Spumoni]<l3>New stages will continue\nto be released, so come on\nover and give it a try!<w45>","[Spumoni]<l3>De nouveaux niveaux vont continués\nà être ajoutés, alors n'hésitez pas\nà y retourner de temps en temps !<w45>"
+1480:138,Spumoni,"[Spumoni]<l4>A new <kAdvanced> stage has been\nadded to the popular HaKox game, and\nthere are even more new characters to\nuse!<w45>","[Spumoni]<l3>Un nouveau niveau <kAvancé>a été ajouté\nà HaKox, et de nouveaux personnages\nsont disponibles !<w45>"
+1480:139,"extalk.KeyWait, keyword of a <k...> tag",Advanced,Avancé
+1480:140,Spumoni,"[Spumoni]<l4>A new <kExpert> stage has been\nadded to the popular HaKox game,\nand there are more new characters\nto choose from!<w45>","[Spumoni]<l3>Un nouveau niveau <kExpert>a été ajouté\nà HaKox, et vous pouvez choisir\nde nouveaux personnages !<w45>"
+1480:142,Spumoni,"[Spumoni]<l2>The final stage, <kExtreme>, has been\nadded to the popular HaKox game!<w45>","[Spumoni]<l2>Le dernier niveau, <kExtrême>,\na été ajouté à HaKox !<w45>"
+1480:143,"extalk.KeyWait, keyword of a <k...> tag",Extreme,Extrême
+1480:144,Spumoni,[Spumoni]<l3>Rumor has it there's some things in\nthere that are so fantastic it's scary!<w15>\nCome try it sometime!<w45>,[Spumoni]<l4>Il paraît qu'il y a là-dedans\ndes choses si fantastiques que\nc'en est effrayant !<w15>\nVenez essayer un jour !<w45>
+1480:145,HaKox,[HaKox]Welcome to the world of HaKox!\nLog in?<f>,[HaKox]Bienvenue dans le monde d'HaKox !\nSe connecter ?<f>
+1480:146,HaKox,[HaKox]Logging in to HaKox...,[HaKox]Connexion à HaKox...
+1480:147,HaKox,[HaKox]Login canceled.,[HaKox]Connexion annulée.

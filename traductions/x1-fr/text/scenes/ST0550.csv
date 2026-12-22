@@ -1,0 +1,44 @@
+id,context,original,text
+ST0550:67,Shion,"Good morning, Commander!
+","Bonjour, Commandant !
+"
+ST0550:89,Cherenkov,Yes.,Oui.
+ST0550:80,Shion,"Really, Commander!
+","Franchement, Commandant !
+"
+ST0550:61,Shion,Don't you think even a soldier could give a decent morning greeting?,"Même un soldat pourrait dire bonjour convenablement, vous ne croyez pas ?"
+ST0550:58,Cherenkov,"Ah, yes.
+","Ah, oui.
+"
+ST0550:90,Cherenkov,You're right.,Vous avez raison.
+ST0550:65,Shion,Go-od mor-ning.,Bon-jour.
+ST0550:62,Cherenkov,"G-good...morning.
+","B-bon... jour.
+"
+ST0550:66,Shion,Good morning!,Bonjour !
+ST0550:59,Shion,"Commander, I know what happened on the Woglinde was truly horrific. But this is a civilian passenger freighter, and we are simply here as guests. I don't think you
+need to be such a stickler to the ways of the military.","Commandant, je sais que ce qui s'est passé sur le Woglinde fut vraiment horrible. Mais c'est un vaisseau cargo civil et nous ne sommes que des invités. Je ne pense pas que tu ais besoin de garder tes manières de l'armée."
+ST0550:69,Cherenkov,I see...That's true. I'll try to be more careful.,Je vois... C'est vrai. Je ferai plus attention.
+ST0550:88,Cherenkov,What's wrong?,Qu'est-ce qui ne va pas ?
+ST0550:77,Shion,"Oh, I'm going to see what's wrong with the catapult.","Oh, je vais voir ce qui cloche avec la catapulte."
+ST0550:87,Cherenkov,There's something wrong? How bad is it?,Il y a un problème ? C'est mauvais à quel point ?
+ST0550:76,Shion,"No, I don't think it's anything serious. But I'm going to check it out just to be safe.","Non, je pense qu'il n'y a rien de sérieux. Mais je vais juste m'assurer que tout fonctionne bien."
+ST0550:68,Cherenkov,I see...,Je vois...
+ST0550:70,Cherenkov,"I'm sure you know this, but seemingly insignificant things can lead to huge accidents. Be very careful.","Je suis sûr que tu dois le savoir, mais de petites choses apparemment insignifiantes peuvent produire de graves accidents. Fais très attention."
+ST0550:52,speaker's name,/[label(Warning)],/[label(Avertissement)]
+ST0550:78,Warning,Operating slide deck. Workers within its moving range should retreat to a safe area immediately.,Passerelle en mouvement. Les ouvriers se trouvant à proximité de la passerelle sont priés de se mettre en sécurité immédiatement.
+ST0550:86,ST0550.<init>,There is a slide deck switch.,Il y a un bouton de commande de la passerelle.
+ST0550:71,ST0550.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"
+ST0550:60,ST0550.<init>,Discovered Segment Address No. 8.,Vous avez découvert l'Adresse Fragmentaire No. 8.
+ST0550:73,ST0550.<init>,It is marked as Segment Address No. 8.,Il est inscrit Adresse Fragmentaire No. 8.
+ST0550:82,ST0550.<init>,"Segment Address No. 8, decoding complete.","Adresse Fragmentaire No. 8, décodage effectué."
+ST0550:85,Warning,The slide deck is currently locked and cannot be operated.,La passerelle est verrouillée et ne peut être déplacée.
+ST0550:72,Warning,"In order to operate the slide deck, you will need a /[color(0x329bbe)]Disarm Key/[color(0x808080)].","Pour déplacer la passerelle, vous aurez besoin d'une /[color(0x329bbe)]Disarm Key/[color(0x808080)]."
+ST0550:81,Warning,Releasing the slide deck lock.,Déverrouillage de la passerelle.
+ST0550:63,ST0550.<init>,Go to the upper level?,Monter à l'échelle ?
+ST0550:79,ST0550.KickEvent,"Press
+Don't press","Appuyer
+Ne pas appuyer"
+ST0550:64,ST0550.Talk_npc21,"Go up
+Stay here","Monter
+Rester ici"

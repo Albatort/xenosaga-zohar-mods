@@ -1,0 +1,53 @@
+id,context,original,text
+ST0110:116,Shion,Please excuse me for being late.,Veuillez m'excuser pour le retard.
+ST0110:89,Moriyama,Don't worry about it.,Ne vous inquiétez pas pour ça.
+ST0110:111,Moriyama,"Now that you're here, can you please show us KOS-MOS' data?","Maintenant que vous êtes là, pouvez-vous nous montrer les données sur KOS-MOS ?"
+ST0110:146,Shion,"Yes, Sir. Right away.","Oui, Monsieur. Tout de suite."
+ST0110:149,Cherenkov,You're 10 minutes late. It's no wonder that your research is behind schedule.,Vous avez 10 minutes de retard. Il n'est guère surprenant que vos recherches ont du retard.
+ST0110:102,Shion,I'm sorry.,Je suis désolée.
+ST0110:105,Cherenkov,"Instead of taking up more time with your apologies, you should hurry up and present your report to the Captain.","Au lieu de perdre plus de temps avec vos excuses, vous devriez vous dépêcher de faire votre rapport au Capitaine."
+ST0110:113,ST0110.<init>,"Oh, umm...it was K-KOS-MOS, right? The battle android?","Oh, hum... C'était K-KOS-MOS, pas vrai ? L'androïde de combat ?"
+ST0110:104,ST0110.<init>,I-I hope it does well...,Je-J'espère que ça se passera bien...
+ST0110:142,ST0110.<init>,What? Umm...I'm sorry. Android you said? It's an android that looks like a human? I-I've only read about them in classical literature. Why are we building something like that now?,Quoi ? Hum... Je suis désolée. Un androïde ? Un androïde qui ressemble à un humain ? J-J'ai seulement lu des trucs là-dessus dans des classiques de la littérature. Pourquoi construisons-nous quelque chose comme ça maintenant ?
+ST0110:114,ST0110.<init>,"Oh, you're from Vector aren't you? How are you enjoying the Woglinde so far? She's a great ship isn't she?","Oh, vous êtes de Vector, non ? Comment trouvez-vous le Woglinde ? C'est un superbe vaisseau, vous ne trouvez pas ?"
+ST0110:148,ST0110.<init>,"You know...you'd be better off working on something more practical, like naval engineering.","Vous savez... vous feriez mieux de travailler dans quelque chose de plus important, comme l'ingénierie naval."
+ST0110:107,ST0110.<init>,"It sure must be nice...you guys get to conduct your research while getting red carpet treatment on a military ship. On top of that, you'll get credit for
+active duty as well.","Ca doit être sympa... Vous dirigez vos recherches pendant qu'on vous déroule le tapis rouge sur un vaisseau militaire. En plus de cela, vous allez
+obtenir des crédits pour service actif."
+ST0110:87,ST0110.<init>,"By the way, we aren't counting on some prototype that was built as a hobby. Leave it to the pros if the enemy shows up.","Soit dit en passant, nous ne comptons pas sur un quelconque prototype qui a été construit en tant que passe-temps. Laissez faire les pros si l'ennemi se montre."
+ST0110:137,ST0110.<init>,Those floating objects are console pods built exclusively for the new 100-Series Observational Unit Realians.,Ces objets flottants sont des nacelles construites pour les nouveaux Realians d'Observation de Série-100.
+ST0110:138,ST0110.<init>,"Unfortunately, the 100-Series Observational Units haven't been issued yet. It'd be helpful if they were, but we're just fine on our own for now.","Malheureusement, les Unités d'Observation de Série-100 n'ont pas encore été distribuées. Elles nous auraient bien aidés, mais nous arrivons à nous débrouiller pour le moment."
+ST0110:112,ST0110.<init>,"Oh, hi there. You're quite young for a Chief Engineer.","Oh, salut. Vous êtes plutôt jeune pour un Ingénieur en Chef."
+ST0110:136,ST0110.<init>,They sure do things differently in large corporations like Vector.,Ils font les choses différemment dans les grandes entreprises comme Vector.
+ST0110:91,ST0110.<init>,For such a young person to be given the opportunity to develop an android weapon...Private companies sure have a lot of money to throw around.,Donner l'opportunité de développer un androïde de combat à quelqu'un d'aussi jeune... Les sociétés privés ont beaucoup d'argent à jeter par les fenêtres.
+ST0110:103,ST0110.<init>,I'm sorry. I hope you'll forgive their rude remarks. Everyone's feeling a bit uneasy about the information blackout surrounding this mission.,Je suis désolée. J'espère que vous pardonnerez ces remarques grossières. Tout le monde est inquiet à propos du manque d'information de cette mission.
+ST0110:108,ST0110.<init>,It's just that your department is an easy target for people to vent their frustrations against.,C'est juste que votre département est une cible facile pour les gens qui veulent évacuer leur frustration.
+ST0110:86,ST0110.<init>,"As military personnel, they really ought to maintain their decorum regardless of their personal concerns over the mission.","En tant que militaire, ils doivent vraiment maintenir leur décorum indépendamment de leurs préoccupations personnelles."
+ST0110:109,ST0110.<init>,Looks like we came in contact with something in hyperspace. The outer coating on the port side was damaged.,On dirait que nous avons heurté quelque chose dans l'hyperespace. Le revêtement extérieur du côté bâbord a été endommagé.
+ST0110:96,ST0110.<init>,"Hmm, I wonder if it'll hold out? I suppose we can call in a picket or AWACS for escort and support if things get hairy.","Hum, je me demande si ça va tenir. Nous pourrions faire appel à un piquet ou à l'AWACS pour l'escorte et nous aider si ça craint."
+ST0110:98,ST0110.<init>,I hear that Gnosis are extremely mobile. I'm not so certain that this ship's FCS is even capable of pursuing them...,J'ai entendu dire que les Gnosis étaient extrêmement mobiles. Je ne suis pas certain que le FCS de ce vaisseau soit capable de les poursuivre...
+ST0110:119,ST0110.<init>,"T-this isn't good! It looks like they used low-grade coal and the exhaust is too thick -- at this rate, they'll see us coming from beyond the horizon.","C-Ce n'est pas bon ! Il semblerait qu'ils ont utilisé du charbon de mauvaise qualité et l'échappement est trop épais -- A ce rythme, ils vont nous voir venir de très loin."
+ST0110:94,ST0110.<init>,"Ha ha ha, just kidding. The main engine on this ship is the Zuisei Model 2, a cutting-edge logical drive. It doesn't use coal!","Ah ah ah, je plaisante. Le moteur principal de ce vaisseau est le Zuisei modèle 2, une transmission logique dernier cri. Il n'y a pas besoin de charbon !"
+ST0110:118,ST0110.<init>,"Shoot, we're low on hypergol. Hey, you got any good oxidizer?","Zut, nous sommes à court d'hypergol. Hé, vous avez un bon comburant ?"
+ST0110:100,ST0110.<init>,"I'm just kidding. This ship doesn't use chemical propulsion either, it's completely free from the limitations of Newtonian dynamics.","Je plaisante. Ce vaisseau n'utilise pas non plus une propulsion chimique, il est complètement libre des limitations des forces Newtonienne."
+ST0110:85,ST0110.<init>,"A modern warship cannot exist without a network. A fleet...no, the military itself is like a giant living entity.","Un vaisseau de guerre moderne ne peut exister sans réseau. La flotte... non, l'armée est comme une entité géante."
+ST0110:84,ST0110.<init>,A mere link with this ship can mobilize several thousand troops. And that's just through one synapse.,Un simple lien avec ce vaisseau peut mobiliser plusieurs milliers de troupes. Et uniquement par une seule synapse.
+ST0110:115,ST0110.<init>,"Our Communications Department is quite knowledgable in the use of hardware, and the entire staff is fluent in several languages.","Notre Département des Communications est bien informé sur l'utilisation du matériel, et toute le personnel parle couramment plusieurs langues."
+ST0110:134,ST0110.<init>,"The work itself though, is not very fulfilling at times.",Le travail n'est pas très bien réalisé de temps en temps.
+ST0110:93,Moriyama,Good work. Now go and get some rest.,Bon boulot. Maintenant allez vous reposer.
+ST0110:90,Moriyama,"Don't worry about the Commander. He's one of the best, but he's a bit on the anxious side.","Ne vous en faites pas pour le Commandant. C'est un des meilleurs, mais il est un peu anxieux."
+ST0110:95,Moriyama,He tends to take out his worries on others.,Il a tendance à extérioriser ses soucies sur les autres.
+ST0110:141,Moriyama,"What's the matter? You've been pushing yourself too hard lately, haven't you?","Qu'est-ce qu'il y a ? Vous y avez été fort dernièrement, n'est-ce pas ?"
+ST0110:92,Moriyama,Go back to your quarters and get some rest.,Retournez dans vos quartiers et reposez vous.
+ST0110:110,ST0110.<init>,No need to worry. Just one more gate jump and this operation will pretty much be over.,Pas la peine de s'inquièter. Plus qu'un seul saut de porte et cette opération sera presque terminée.
+ST0110:140,ST0110.<init>,We won't have to resort to that unfinished weapon either.,"Nous n'aurons pas, non plus, à recourir à cette arme inachevée."
+ST0110:139,ST0110.<init>,"Vector's Headquarters is located on the ""Dämmerung,"" right?","Le Quartier Général de Vector se trouve sur le ""Dämmerung"", non ?"
+ST0110:147,ST0110.<init>,"You can take your time completing your weapon, once you get there.","Vous aurez tout votre temps pour finir votre arme, une fois que vous serez là-bas."
+ST0110:144,ST0110.<init>,Would you like to go to the lower level?,Voulez-vous aller à l'étage inférieur ?
+ST0110:135,ST0110.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST0110:145,ST0110.KickEvent,"Yes
+No","Oui
+Non"
+ST0110:117,ST0110.KickEvent,"Read email
+Don't read email","Lire l'email
+Ne pas lire l'email"

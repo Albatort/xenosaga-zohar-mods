@@ -1,0 +1,31 @@
+id,context,original,text
+ST2230:140,ST2230.<init>,Wait! Why am I being targeted?!,Attendez ! Pourquoi je suis prise pour cible ?!
+ST2230:132,ST2230.<init>,I'm not even an important character! I'm just a part-timer!!,Je ne suis même pas quelqu'un d'important ! Je ne suis qu'une employée à mi-temps !!
+ST2230:142,ST2230.<init>,"What should I do? My son...my son's run away from home! If I don't find him, those monsters will eat him!","Que dois-je faire ? Mon fils... mon fils a fugué ! Si je ne le retrouve pas, ces monstres vont le manger !"
+ST2230:143,ST2230.<init>,"What?! You'll look for him? Oh, thank goodness. I'm counting on you! Please save him!","Quoi ?! Vous allez le chercher ? Oh, merci mon dieu. Je compte sur vous ! Sauvez-le, s'il vous plaît !"
+ST2230:141,ST2230.<init>,"What did you say?! You found him? Oh, I'm so relieved. Thank you!","Comment ?! Vous l'avez retrouvé ? Oh, quel soulagement. Merci !"
+ST2230:131,ST2230.<init>,Discovered Segment Address No. 3.,Vous avez découvert l'Adresse Fragmentaire No. 3.
+ST2230:133,ST2230.<init>,It is marked as Segment Address No. 3.,Il est inscrit Adresse Fragmentaire No. 3.
+ST2230:135,ST2230.<init>,"Segment Address No. 3, decoding complete.","Adresse Fragmentaire No. 3, décodage effectué."
+ST2230:139,ST2230.<init>,There's something in the pocket.,Il y a quelque chose dans la poche de ce smoking.
+ST2230:130,ST2230.<init>,Aaaah! No! Stay away!!,Aaaah ! Non ! N'approche pas !
+ST2230:121,ST2230.<init>,13 more people left to go!,Encore 13 personnes à sauver !
+ST2230:120,ST2230.<init>,12 more people left to go!,Encore 12 personnes à sauver !
+ST2230:119,ST2230.<init>,11 more people left to go!,Encore 11 personnes à sauver !
+ST2230:118,ST2230.<init>,10 more people left to go!,Encore 10 personnes à sauver !
+ST2230:129,ST2230.<init>,9 more people left to go!,Encore 9 personnes à sauver !
+ST2230:128,ST2230.<init>,8 more people left to go!,Encore 8 personnes à sauver !
+ST2230:127,ST2230.<init>,7 more people left to go!,Encore 7 personnes à sauver !
+ST2230:126,ST2230.<init>,6 more people left to go!,Encore 6 personnes à sauver !
+ST2230:125,ST2230.<init>,5 more people left to go!,Encore 5 personnes à sauver !
+ST2230:124,ST2230.<init>,4 more people left to go!,Encore 4 personnes à sauver !
+ST2230:123,ST2230.<init>,3 more people left to go!,Encore 3 personnes à sauver !
+ST2230:122,ST2230.<init>,2 more people left to go!,Encore 2 personnes à sauver !
+ST2230:117,ST2230.<init>,1 more person left to go!,Encore 1 personne à sauver !
+ST2230:134,ST2230.<init>,Rescued everyone!,Tout le monde est sauvé !
+ST2230:136,ST2230.KickEvent,"Take it
+Don't take it","Le prendre
+Ne pas le prendre"
+ST2230:144,ST2230.yesno,"Yes
+No","Oui
+Non"

@@ -1,0 +1,30 @@
+id,context,original,text
+E2_EVE71:0,bat.namePut,$zoom13;Homing Laser (Beam),$zoom13;Ziellaser (Strahl)
+E2_EVE71:1,bat.namePut,$zoom13;Break Armor (L Weak),$zoom13;Panzerbruch (L Schwach)
+E2_EVE71:3,bat.msgPut,$zoom15;$col7AF9FB;Defense shield down 50%.$colc0c0c0;,$zoom15;$col7AF9FB;Abwehrschild runter auf 50 %.$colc0c0c0;
+E2_EVE71:5,bat.msgPut,$zoom15;$col7AF9FB;Defense shield down!$colc0c0c0;,$zoom15;$col7AF9FB;Abwehrschild ausgefallen!$colc0c0c0;
+E2_EVE71:7,bat.namePut,$zoom13;Defense Shield,$zoom13;Abwehrschild
+E2_EVE71:8,bat.msgPut,$zoom15;$col7AF9FB;Defense shield deployed.\nAll damage reduced.●$colc0c0c0;,$zoom15;$col7AF9FB;Abwehrschild aktiviert.\nAlle Schäden reduziert.●$colc0c0c0;
+E2_EVE71:9,bat.msgPut,$zoom15;$colc0c0c0;Defense shield power is redirected\nto other areas $col7AF9FB;during this Event Slot$colc0c0c0;!●,$zoom15;$colc0c0c0;Abwehrschildenergie wird anderen Bereichen \nzugewiesen $col7AF9FB;während dieses Ereignisplatzes.$colc0c0c0;!●
+E2_EVE71:11,bat.msgPut,$zoom15;$col7AF9FB;Confirming damage...$colc0c0c0;,$zoom15;$col7AF9FB;Schäden werden bestätigt ...$colc0c0c0;
+E2_EVE71:13,bat.msgPut,$zoom15;$colc0c0c0;Ether engine room damaged.\n$col7AF9FB;Unable to use Ether skills.$colc0c0c0;,$zoom15;$colc0c0c0;Äthermaschinenraum ist beschädigt.\n$col7AF9FB;Einsatz von Ätherfähigkeiten unmöglich.$colc0c0c0;
+E2_EVE71:15,bat.msgPut,$zoom15;$colc0c0c0;Transport room is damaged.\n$col7AF9FB;Unable to transport Autotechs.$colc0c0c0;,$zoom15;$colc0c0c0;Transporterraum ist beschädigt.\n$col7AF9FB;Transport von Autotechs unmöglich.$colc0c0c0;
+E2_EVE71:17,bat.msgPut,$zoom15;$colc0c0c0;Lower hull breach.\n$col7AF9FB;Massive flooding in the lower decks!$colc0c0c0;,$zoom15;$colc0c0c0;Hüllenbruch.\n$col7AF9FB;Flutung der unteren Decks!$colc0c0c0;
+E2_EVE71:19,bat.msgPut,$zoom15;$col7AF9FB;Transporting Autotechs.$colc0c0c0;,$zoom15;$col7AF9FB;Transport der Autotechs.$colc0c0c0;
+E2_EVE71:20,bat.msgPut,$zoom15;$colc0c0c0;Captain Vanderkam is frustrated.,$zoom15;$colc0c0c0;Captain Vanderkam ist frustriert.
+E2_EVE71:22,bat.msgPut,$zoom15;$col7AF9FB;Ether engine room repairs complete.\nNaglfar's EP recovered.$colc0c0c0;,$zoom15;$col7AF9FB;Reparatur des Äthermaschinenraums beendet.\nNaglfars ÄP wiederhergestellt.$colc0c0c0;
+E2_EVE71:24,bat.msgPut,$zoom15;$col7AF9FB;Readying main cannon.$colc0c0c0;,$zoom15;$col7AF9FB;Hauptkanone wird vorbereitet.$colc0c0c0;
+E2_EVE71:26,bat.msgPut,$zoom15;$col7AF9FB;Readying next shot.$colc0c0c0;,$zoom15;$col7AF9FB;Bereit für den nächsten Schuss.$colc0c0c0;
+E2_EVE71:28,bat.msgPut,$zoom15;$col7AF9FB;Energy load at 50%.$colc0c0c0;,$zoom15;$col7AF9FB;Energieladung bei 50 %.$colc0c0c0;
+E2_EVE71:30,bat.msgPut,$zoom15;$col7AF9FB;Ether generator reached its limit.$colc0c0c0;,$zoom15;$col7AF9FB;Äthergenerator erreicht Limit.$colc0c0c0;
+E2_EVE71:33,bat.msgPut,$zoom15;$col7AF9FB;Energy load at 100%.$colc0c0c0;,$zoom15;$col7AF9FB;Energieladung bei 100 %.$colc0c0c0;
+E2_EVE71:35,bat.msgPut,$zoom15;$col7AF9FB;Completed repair to transport room.\nAble to transport Autotechs.$colc0c0c0;,$zoom15;$col7AF9FB;Transporterraum ist vollständig repariert.\nTransport der Autotechs möglich.$colc0c0c0;
+E2_EVE71:37,bat.msgPut,$zoom15;$col7AF9FB;Ship hull repairs complete.$colc0c0c0;,$zoom15;$col7AF9FB;Reparatur der Schiffshülle komplett.$colc0c0c0;
+E2_EVE71:38,bat.msgPut,$zoom15;$colc0c0c0;Damage to the Ether engine room.\n$col7AF9FB;Ether skills are unusable due to reserve shortage.$colc0c0c0;,$zoom15;$colc0c0c0;Schaden im Äthermaschinenraum.\n$col7AF9FB;Aufgrund von Reserveknappheit stehen keine \nÄtherfähigkeiten zur Verfügung.$colc0c0c0;
+E2_EVE71:39,bat.msgPut,$zoom15;$col7AF9FB;Defense shield down!$colc0c0c0;,$zoom15;$col7AF9FB;Abwehrschild ausgefallen!$colc0c0c0;
+E2_EVE71:40,bat.msgPut,$zoom15;$col7AF9FB;Accessing auxiliary fuel.$colc0c0c0;,$zoom15;$col7AF9FB;Greife auf Hilfstreibstoff zurück.$colc0c0c0;
+E2_EVE71:42,bat.msgPut,$zoom15;$col7AF9FB;Naglfar crew abandoning ship!\nMain cannon charge at 50%.$colc0c0c0;,$zoom15;$col7AF9FB;Naglfarcrew verlässt das Schiff!\nHauptkanonenladung bei 50 %.$colc0c0c0;
+E2_EVE71:44,bat.namePut,$zoom13;Fire Cannon 1 (Beam),$zoom13;Feuerkanone 1 (Strahl)
+E2_EVE71:45,bat.namePut,$zoom13;Fire Cannon 2 (Beam),$zoom13;Feuerkanone 2 (Strahl)
+E2_EVE71:46,bat.namePut,$zoom13;Fire Cannon 3 (Beam),$zoom13;Feuerkanone 3 (Strahl)
+E2_EVE71:47,bat.namePut,$zoom13;Full Cannon Barrage (Beam),$zoom13;Volles Kanonensperrfeuer (Strahl)

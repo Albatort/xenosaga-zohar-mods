@@ -1,0 +1,6 @@
+id,context,original,text
+8660:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8660:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8660:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8660:114,Jin,[Jin]Looks like the Federation's\ndescent operation's begun. I\nmust have taken too much time.<f>,[Jin]L'opération d'invasion de la\nFédération a commencé. Je n'ai\npas été assez rapide.<f>
+8660:116,Jin,[Jin]I guess I don't have a choice.\nI'll have to retreat for now.<f>,[Jin]Je n'ai pas le choix.\nJe dois battre en retraite.<f>

@@ -1,0 +1,8 @@
+# 1040 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+1749 1776 ...Affirmatif.
+1811 1887 L'objet cible\n'était pas l'Original.
+1954 1979 ...Affirmatif.
+2014 2055 C'était un Emulateur.
+2187 2218 ...Bien reçu.
+2268 2360 Une fois le dispositif de suivi déployé,\je partirai immédiatement.
+2368 2480 Comme prévu à l'origine,\je me dirigerai vers la Seconde Miltia.

@@ -1,0 +1,6 @@
+id,context,original,text
+sc5510:0,talk.msgDtl,Board the E.S.?,Monter à bord de l'E.S. ?
+sc5510:1,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc5510:2,talk.msgDtl,Exit the E.S.?,Quitter l'E.S. ?
+sc5510:9,talk.smsg,Forbidden Device initialization complete. Dive out and return to the Ormus Stronghold?,Initialisation de la machine interdite terminée. Plongée virtuelle et retour à la forteresse d'Ormus ?
+sc5510:10,talk.smsg,Canceling dive-out.,Annulation de la plongée virtuelle.

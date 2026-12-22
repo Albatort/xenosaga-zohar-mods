@@ -1,0 +1,9 @@
+id,context,original,text
+sc5040:0,talk.msgDtl,Board the E.S.?,Monter à bord de l'E.S. ?
+sc5040:1,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc5040:2,talk.msgDtl,Exit the E.S.?,Quitter l'E.S. ?
+sc5040:5,talk.msgDtl,Where would you like to go?,Où voudriez-vous aller ?
+sc5040:6,talk.menuAddItem,Stop\nUp\nDown,Stop\nEn haut\nEn bas
+sc5040:7,talk.msgDtl,Use the elevator?,Utiliser l'ascenseur ?
+sc5040:8,talk.msgDtl,Push the button?,Appuyer sur le bouton ?
+sc5040:9,talk.smsg,It appears you cannot cross the bridge in an E.S.,Il semble que vous ne puissiez franchir le pont avec un E.S..

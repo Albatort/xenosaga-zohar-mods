@@ -1,0 +1,19 @@
+id,context,original,text
+8760:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8760:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8760:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8760:114,Sellers,"[Sellers]Mizrahi, what are you doing?!<f>","[Sellers]Mizrahi, que fais-tu ?<f>"
+8760:116,Sellers,"[Sellers]Don't be stupid! If you do that, we\nmay lose control of the Zohar!<f>","[Sellers]Ne sois pas stupide. Si tu fais\nça, nous risquons de perdre le\ncontrôle du Zohar !<f>"
+8760:118,Joachim,"[Joachim]I know, but this is the only way\nto stop this phenomenon.<f>","[Joachim]Je sais, mais c'est le seul moyen\nd'arrêter ce phénomène.<f>"
+8760:120,Joachim,"[Joachim]I must save the universe,\neven if it means destroying\nthis planet.<f>","[Joachim]Je dois sauver l'univers, même si\nça doit détruire cette planète.<f>"
+8760:122,Sellers,[Sellers]Are you crazy?! Stop!<f>,[Sellers]Es-tu dingue ? Stop !<f>
+8760:124,Joachim,[Joachim]You and the others are the ones\nwho don't realize what you're\ndoing.<f>,[Joachim]C'est vous et les autres qui ne\nréalisez pas ce que vous faites.<f>
+8760:126,Joachim,[Joachim]That thing is beyond human\ncontrol.<f>,[Joachim]Cette chose échappe au contrôle\nhumain.<f>
+8760:128,Sellers,[Sellers]Are you upset because you failed to\nrevive your daughter?<f>,[Sellers]Es-tu bouleversé parce que tu n'as\npas su ressusciter ta fille ?<f>
+8760:130,Joachim,[Joachim]Failed? It's true that I was unable\nto bring my daughter back to life.<f>,[Joachim]Pas su ? C'est vrai que j'ai été\nincapable de ramener ma fille à\nla vie.<f>
+8760:132,Joachim,[Joachim]But a new potential was born.<f>,[Joachim]Mais un nouveau potentiel est né.<f>
+8760:134,Joachim,"[Joachim]For that, I will--<f>","[Joachim]Pour ça, je vais...<f>"
+8760:136,Sellers,[Sellers]Stop! Mizrahi!<f>,[Sellers]Stop ! Mizrahi !<f>
+8760:138,Sellers,[Sellers]Uh!<f>,[Sellers]Uh !<f>
+8760:140,Joachim,[Joachim]Watch closely. This is how I take\nmy responsibility!<f>,[Joachim]Regardez attentivement.\nC'est ainsi que je prends\nmes responsabilités !<f>
+8760:142,Sellers,[Sellers]Mizrahi!<f>,[Sellers]Mizrahi !<f>

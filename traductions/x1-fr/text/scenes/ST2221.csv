@@ -1,0 +1,16 @@
+id,context,original,text
+ST2221:90,ST2221.<init>,I'm working right now...,Je travaille là...
+ST2221:103,ST2221.<init>,What is it? Stop staring at me like that.,Qu'y a-t-il ? Arrêtez de me fixer pas comme ça.
+ST2221:104,ST2221.<init>,"Whew, it's finally back the way it was. It really bothers me if their position gets changed even in the slightest!","Waouh, c'est enfin ranger comme c'était avant. Ca m'agace vraiment quand tout change de position, même juste un peu !"
+ST2221:94,ST2221.<init>,"Oh, please don't break that!","Oh, s'il vous plaît, ne dérangez rien !"
+ST2221:89,ST2221.<init>,"I'm just not in the mood to clean up. Well, it was kinda like this before, so I guess I'm done!","Je ne suis pas d'humeur à nettoyer. C'était déjà en désordre avant, alors ça doit être bon !"
+ST2221:87,ST2221.<init>,"Heh heh heh, look at the boss! He's surrounded by kids and his face is beet red.","Hé hé hé, regardez le chef ! Il est entouré de gamins et sa tête est rouge comme une tomate."
+ST2221:93,ST2221.<init>,"Oh, he's frozen and his mouth is twitching. Heh heh heh...","Oh, il est gelé et il a un tic à sa bouche. Hé hé hé..."
+ST2221:102,ST2221.<init>,This is fun! I never knew this was how bread was made!,C'est fun ! Je n'ai jamais su que c'était comme ça qu'on faisait le pain !
+ST2221:86,ST2221.<init>,Boss! Teach us how to make A.G.W.S. bread next!,Chef ! Dis-nous comment on fait le pain A.G.W.S. !
+ST2221:92,ST2221.<init>,"Look, I'm making bread for everyone.","Regarde, je fais du pain pour tout le monde."
+ST2221:85,ST2221.<init>,Boss asked me to help because he was making bread for everyone.,Le Chef m'a demandé de l'aider car il fait du pain pour toute la ville.
+ST2221:88,ST2221.<init>,I'm going to become a kind baker like boss too!,Je vais devenir un gentil boulanger comme le chef !
+ST2221:105,ST2221.DefaultMenu,"Yes
+No","Oui
+Non"

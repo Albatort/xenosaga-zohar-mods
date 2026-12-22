@@ -1,0 +1,62 @@
+id,context,original,text
+ST0620:102,Tony,"It's not here.
+","Elle n'est pas ici.
+"
+ST0620:109,Tony,"Nor there.
+","Ou là.
+"
+ST0620:116,Tony,Or anywhere.,Ou n'importe où.
+ST0620:104,Tony,"Man, where the heck is it? Damn, you should be more organized. Whoever's responsible, come on out!","Mais bon sang, où est-ce qu'elle peut être ? Merde, tu devrais être plus organisé. Celui qui est responsable de ça, sortez !"
+ST0620:129,Tony,That would be me! I'm the one responsible!,Ca doit être moi ! Je suis le responsable !
+ST0620:114,Tony,"Okay, this is not the time to be doing these kinds of stupid things!","Ok, ce n'est pas le moment de faire ce genre de trucs stupides !"
+ST0620:133,Shion,Umm...is something the matter?,Hum... Quelque chose ne va pas ?
+ST0620:90,Tony,"Hmm? Oh, Shion, it's you.","Hum ? Oh, Shion, c'est toi."
+ST0620:94,Tony,"I was just looking for something, but I just can't find it. How about it? You wanna help out little ol' me?","Je cherche quelque chose, mais je ne la trouve pas. Ca te dirait de m'aider ?"
+ST0620:118,Tony,"Really? Shion, you're the one I can always count on to be there.","Vraiment ? Shion, tu es bien celle sur qui je peux toujours compter."
+ST0620:120,Shion,So what are you looking for?,"Alors, tu cherches quoi ?"
+ST0620:101,Tony,"It's a map of all the hazardous sectors in space. The Captain went and lost it, and now he's yelling at me to find it.","Une carte avec tous les secteurs dangereux de l'espace. Le Capitaine l'a perdue, et maintenant il hurle pour que je la retrouve."
+ST0620:135,Tony,"Well, I figure it's gotta be somewhere on this ship.
+","Bon, j'imagine qu'elle doit se trouver quelque part sur ce vaisseau.
+"
+ST0620:84,Shion,"A /[color(0x329bbe)]Hazardous Area Map/[color(0x808080)]? Sure, I'll look for it.","Une /[color(0x329bbe)]Carte des Zones Dangereuses/[color(0x808080)] ? Bien sûr, je vais la chercher."
+ST0620:127,Tony,"Thanks, you're a great help. Find it as quick as you can!","Merci, ton aide est précieuse. Trouve-la aussi vite que possible !"
+ST0620:111,Tony,"Oh, I see how it is...I know now what kind of person you are.","Oh, je vois... Je sais maintenant quel genre de personne tu es."
+ST0620:137,Tony,What? You're really going to help me after all?!,Quoi ? tu vas vraiment m'aider finalement ?!
+ST0620:119,Tony,So did you find it?,Tu l'as trouvée ?
+ST0620:130,Tony,"The /[color(0x329bbe)]Hazardous Area Map/[color(0x808080)]. Come on, check every corner!","La /[color(0x329bbe)]Carte des Zones Dangereuses/[color(0x808080)]. Allez, regarde dans tous les coins !"
+ST0620:89,Tony,"Hey, you found it! Attagirl, Shion! Where the heck was it?","Hé, tu l'as trouvée ! C'est bien, Shion ! Mais où était-elle ?"
+ST0620:132,Shion,"Um, that's the weird thing. The Captain had it.","Hum, c'est ce qui est étrange. C'est le Capitaine qui l'avait."
+ST0620:138,Tony,What?!,Quoi ?!
+ST0620:128,Tony,"That stupid, senile jackass! Did a Gnosis suck out his brain or something? He ordered me to find it while he had it all along?! What?! Sheesh!!",Ce stupide crétin sénile ! Un Gnosis a sucé son cerveau ou quoi ? Il m'a ordonné de la trouver alors qu'il l'avait sur lui ?! Quoi ?! Pffff !!
+ST0620:112,Tony,"Oh, sorry. It's got nothing to do with you.","Oh, désolé. Tu n'as rien à voir là-dedans."
+ST0620:126,Tony,Thanks for finding it. Hang on to this.,Merci de l'avoir retrouvée. Tiens.
+ST0620:141,Tony,"Yo, Shion! Thanks for helping me earlier.","Yo, Shion ! Merci de m'avoir aidé tout à l'heure."
+ST0620:142,Tony,"You know, the Captain should quit getting us further into debt and spend some time getting organized instead!","Tu sais, le Capitaine devrait arrêter de nous endetter toujours plus et passer plus de temps à s'organiser !"
+ST0620:131,Shion,"This is Hangar 1, a hangar exclusively for A.G.W.S. They let me store mine here too.","Voici le Hangar 1, c'est un hangar exclusivement réservé aux A.G.W.S.. Ils m'ont laissé mettre le mien ici aussi."
+ST0620:100,MOMO,It's a beautiful A.G.W.S. I've never seen an A.G.W.S. like it before.,Ton A.G.W.S. est splendide. Je n'en avais jamais vu un comme ça.
+ST0620:103,Shion,It's one of our prototypes.,C'est un de nos prototypes.
+ST0620:99,Shion,"It was supposed to be tested during Woglinde's trial run, but I never imagined it would actually come into use.","Il devait être testé pendant l'essai du Woglinde, mais je n'aurais jamais imaginé l'utiliser."
+ST0620:139,MOMO,Whose A.G.W.S. is that one over there?,A qui est l'autre A.G.W.S. ?
+ST0620:113,Shion,"Oh, that's the Elsa's A.G.W.S. It seems chaos pilots it for the most part. I heard that Hammer put it together himself from junk parts salvaged from battlefields.","C'est celui de l'Elsa. C'est chaos qui doit le piloter le plus souvent. Apparemment, Hammer l'a assemblé à partir de pièces trouvées sur les champs de bataille."
+ST0620:117,MOMO,Really? Hammer is very skilled.,Vraiment ? Hammer est très compétent.
+ST0620:93,Shion,"I think he does all the repairs on the Elsa too. Someone like Hammer's a rare find. There aren't too many people like that, even in Vector Second R&D Division.","Je pense que c'est lui qui fait toutes les réparations de l'Elsa. Les gens comme Hammer sont précieux. Je n'en connais pas beaucoup, même à la Seconde Division R&D de Vector."
+ST0620:134,ST0620.<init>,Use the lift?,Utiliser l'ascenseur ?
+ST0620:97,ST0620.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"
+ST0620:96,ST0620.<init>,I'm the hardest worker on this ship.,Je suis celui qui travaille le plus sur ce vaisseau.
+ST0620:91,ST0620.<init>,I even installed the locks on the slide deck.,J'ai même installé les verrous de la passerelle mouvante.
+ST0620:87,ST0620.<init>,"But when I was cleaning one of the cabins, I lost the /[color(0x329bbe)]Disarm Key/[color(0x808080)].",Mais j'ai perdu la /[color(0x329bbe)]Disarm Key/[color(0x808080)] en nettoyant les cabines.
+ST0620:110,ST0620.<init>,"Oh boy, oh no...",Oh non...
+ST0620:98,ST0620.<init>,It should be easy to find though. All I need to do is press the ○ Button.,Elle devrait être facile à trouver. Il faut juste appuyer sur la touche ○.
+ST0620:86,ST0620.<init>,But it's such a pain because the cabin's huge.,Mais c'est pénible car la cabine est immense.
+ST0620:145,ST0620.<init>,hellO! i am in charge of maintaining this shiP!,saluT ! je suis en charge de ce vaisseaU !
+ST0620:146,ST0620.<init>,is there anything you neeD? i will sell you anything on this ship for cheaP! i'd appreciate your patronage so the captaiN can repay his debtS!,as-tu besoin de quelque chosE ? je vends tout ce qui se trouve sur ce vaisseau pour pas cheR ! J'apprécierai votre mécénat pour que le Capitaine puisse payer ses detteS !
+ST0620:147,ST0620.<init>,thank yoU! thank you very mucH! i look forward to your next visiT!,mercI ! merci beaucouP ! J'attendrais votre prochaine visitE !
+ST0620:79,speaker's name,/[label(Ship Intercom)],/[label(Intercom de bord)]
+ST0620:88,Ship Intercom,"Hey, Ms. Vector! If you're just lounging around, come to the bridge for a sec!","Hé, Melle Vector ! Si tu traines dans le coin, viens une seconde sur le pont !"
+ST0620:136,Shion,What could it be? I wonder if something happened?,De quoi pourrait-il s'agir ? Je me demande ce qui se passe ?
+ST0620:140,ST0620.KickEvent,"Yes
+No","Oui
+Non"
+ST0620:95,ST0620.help_sel,"I'll help
+I don't have time","Je vais l'aider
+Je n'ai pas le temps"

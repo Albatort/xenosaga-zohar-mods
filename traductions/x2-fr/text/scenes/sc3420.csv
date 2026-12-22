@@ -1,0 +1,7 @@
+id,context,original,text
+sc3420:4,talk.smsg,"""Forbidden Device""...It appears to be an Encephalon dive device.",Machine interdite... Il semble que ce soit un système de plongée virtuelle Encephalon.
+sc3420:5,talk.smsg,"""Forbidden Device"" initialization complete. Commence Encephalon dive?",Initialisation de la machine interdite terminée. Initialiser la plongée Encephalon ?
+sc3420:6,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc3420:7,talk.msgDtl,Commencing Encephalon dive.,Lancement de la plongée Encephalon.
+sc3420:9,talk.smsg,Canceling Encephalon dive.,Annulation de la plongée Encephalon.
+sc3420:10,talk.smsg,Commence Encephalon dive?,Lancer la plongée Encephalon?

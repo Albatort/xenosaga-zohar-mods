@@ -1,0 +1,64 @@
+id,context,original,text
+8175:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8175:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8175:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8175:113,Togashi,[Togashi]Chief!<f>,[Togashi]Chef !<f>
+8175:115,Vector Researcher,"[Vector Researcher]Welcome back, Chief.<f>","[Chercheur de Vector]On est content de vous revoir,\nChef.<f>"
+8175:117,Shion,[Shion]I'm glad everyone is looking well.\nToo bad about what happened\ndown there.<f>,[Shion]Je me réjouis de voir que tout le\nmonde va bien. C'est vraiment\ndommage pour le test.<f>
+8175:119,Togashi,"[Togashi]Well, considering what she was fighting,\nI think she did a pretty good job.<f>","[Togashi]Vu ce qu'elle a dû combattre,\nje trouve qu'elle s'en est plutôt\nbien sortie.<f>"
+8175:121,Shion,"[Shion]Yes, you're right.<f>","[Shion]Oui, tu as raison.<f>"
+8175:123,Shion,"[Shion]By the way, could you stop\ncalling me Chief? I don't work\nhere anymore.<f>","[Shion]Au fait, pourriez-vous arrêter de\nm'appeler Chef ? Je ne travaille\nplus ici désormais.<f>"
+8175:125,Togashi,"[Togashi]No matter where you go or what you\nbecome, you're still our dear Chief.<f>","[Togashi]Peu importe où vous allez ou ce\nque vous faites, vous resterez\nnotre Chef adoré.<f>"
+8175:127,Togashi,"[Togashi]Right, Chief Ridgeley?<f>","[Togashi]Pas vrai, Chef Ridgeley ?<f>"
+8175:129,Allen,"[Allen]Huh? Oh, uh, well, yeah.<f>",[Allen]Hein ? Oh... euh... ouais.<f>
+8175:131,Shion,"[Shion]Thanks, guys.<f>","[Shion]Merci, tout le monde.<f>"
+8175:133,Shion,[Shion]Where's KOS-MOS?<f>,[Shion]Où est KOS-MOS ?<f>
+8175:135,Togashi,"[Togashi]She got beat up pretty badly, so she's\nundergoing maintenance.<f>",[Togashi]Elle a été sévèrement endommagée\nalors elle est en cours de\nmaintenance.<f>
+8175:137,Shion,"[Shion]KOS-MOS, you're still doing\nyour best.<f>","[Shion]KOS-MOS, tu fais toujours\nde ton mieux.<f>"
+8175:139,Shion,[Shion]But what am I doing?<f>,[Shion]Mais qu'est-ce que je fais là ?<f>
+8175:141,Shion,[Shion]What would you think of me if\nyou saw me now?<f>,[Shion]Que penserais-tu de moi si\ntu me voyais maintenant ?<f>
+8175:143,Allen,[Allen]Chief...<f>,[Allen]Chef...<f>
+8175:145,Shion,[Shion]Hmm?<f>,[Shion]Hmm ?<f>
+8175:147,Allen,[Allen]I guess you're concerned about\nKOS-MOS.<f>,[Allen]Je vois bien que vous êtes\npréoccupée par KOS-MOS.<f>
+8175:149,Shion,"[Shion]Oh, it's not that, I--<f>","[Shion]Oh, ce n'est pas ça, je...<f>"
+8175:151,Shion,"[Shion]After seeing KOS-MOS and\neveryone, I just feel like you've\nall left me behind.<f>","[Shion]Après avoir vu KOS-MOS et tous\nles autres, j'ai l'impression\nd'avoir été mise sur la touche.<f>"
+8175:153,Shion,[Shion]That's all.<f>,[Shion]C'est tout.<f>
+8175:156,Shion,[Shion]I'm sorry. I think I'll be going.\nThanks for everything today.<f>,[Shion]Je suis désolée.\nJe crois que je vais rentrer.\nMerci pour tout.<f>
+8175:158,Allen,"[Allen]Chief! Um, tomorrow!<f>","[Allen]Chef ! Hum, demain !<f>"
+8175:161,Allen,"[Allen]T-tomorrow, would you like to go\nout for a bite in the city?<f>","[Allen]D... demain, aimeriez-vous manger\nun morceau avec moi en ville ?<f>"
+8175:163,Allen,[Allen]I found this great restaurant the\nother day and--<f>,[Allen]J'ai découvert un super restaurant\nl'autre jour et...<f>
+8175:165,Shion,"[Shion]Sure, sounds good.<f>","[Shion]Oui, ça serait parfait.<f>"
+8175:167,Allen,"[Allen]Yeah, I figured you'd be busy.\nThen, maybe next time--<f>","[Allen]Ouais, je me doutais que vous\nétiez fort occupée. Alors,\npeut-être une prochaine fois...<f>"
+8175:169,Shion,"[Shion]I said, sure!<f>",[Shion]J'ai dit : oui !<f>
+8175:171,Allen,[Allen]Huh? What?<f>,[Allen]Heu ? Quoi ?<f>
+8175:173,Allen,[Allen]R-really?<f>,[Allen]V... vraiment ?<f>
+8175:175,Shion,[Shion]Yeah. When would be a good time?\nI'm free all day.<f>,[Shion]Vraiment. A quelle heure ?\nJe suis libre toute la journée.<f>
+8175:177,Allen,"[Allen]Uh, um, okay, let's meet in the\nhotel lobby at 7PM.<f>","[Allen]Euh... Hum... ok, rendez-vous\ndans le hall de l'hôtel à 19h.<f>"
+8175:179,Allen,[Allen]I'll come get you.<f>,[Allen]Je passerai vous prendre.<f>
+8175:181,Shion,[Shion]Okay. I'll be waiting.<f>,[Shion]Ok. Je t'attendrai.<f>
+8175:183,Allen,[Allen]Th-th-thank you! See you then!\nGood night!<f>,"[Allen]M... m... merci !\nA demain, alors !\nBonne nuit !<f>"
+8175:185,Shion,[Shion]Good night.<f>,[Shion]Bonne nuit.<f>
+8175:187,Roth,[Roth]Excuse me.<f>,[Roth]Veuillez me pardonner.<f>
+8175:189,Roth,[Roth]Is this the KOS-MOS\nmaintenance room?<f>,[Roth]Mais on est bien dans la salle\nde maintenance de KOS-MOS ?<f>
+8175:191,Roth,[Roth]It's smaller-scale than I\nexpected.<f>,[Roth]C'est plus petit que\nje ne pensais.<f>
+8175:193,Togashi,[Togashi]Special Advisor Roth Mantel?<f>,[Togashi]Conseiller Spécial Roth Mantel ?<f>
+8175:195,Togashi,[Togashi]Why are you here? Did you come to\ngloat to the losers?<f>,[Togashi]Que faites-vous ici ? Vous venez\nvous moquer des perdants ?<f>
+8175:197,Allen,"[Allen]Calm down, Togashi.<f>","[Allen]Du calme, Togashi.<f>"
+8175:199,Allen,[Allen]I apologize. What can we do for\nyou?<f>,[Allen]Veuillez l'excuser.\nQue puis-je faire pour vous ?<f>
+8175:201,Roth,"[Roth]Oh, that's quite all right. What he\nsaid isn't exactly wrong.<f>","[Roth]Oh, ce n'est rien. Ce qu'il a\ndit n'est pas totalement faux.<f>"
+8175:203,Allen,[Allen]Excuse me?<f>,[Allen]Pardon ?<f>
+8175:205,Roth,"[Roth]I mean, I came here to finish off the\nlosers.<f>",[Roth]Je suis venu ici pour en finir\navec les perdants.<f>
+8175:207,Roth,[Roth]I need you to gather your things\ntogether at once.<f>,[Roth]Vous devez rassembler\nvos affaires.<f>
+8175:209,Togashi,[Togashi]Wait a minute! What about KOS-MOS's\nrepairs?<f>,[Togashi]Attendez une minute !\nQu'en est-il des réparations\nde KOS-MOS ?<f>
+8175:211,Roth,[Roth]There's no need.<f>,[Roth]Ca ne sert à rien.<f>
+8175:213,Roth,[Roth]KOS-MOS will never awaken\nagain.<f>,[Roth]KOS-MOS ne se réveillera\nplus jamais.<f>
+8175:215,Allen,[Allen]What are you talking--<f>,[Allen]Qu'est-ce que vous racontez...<f>
+8175:217,Roth,[Roth]This will explain it.<f>,[Roth]Ceci vous éclaircira.<f>
+8175:219,Allen,[Allen]What?<f>,[Allen]Quoi ?<f>
+8175:221,Allen,[Allen]Decision to dispose of KOS-MOS...<f>,[Allen]L'abandon de KOS-MOS...<f>
+8175:223,Allen,[Allen]What the hell is this?!<f>,[Allen]C'est quoi ça ?!<f>
+8175:225,Roth,[Roth]It's exactly what it says. The\nSubcommittee voted on the\ndecision a short while ago.<f>,[Roth]Ce qui est écrit. Le Sous-comité\nvient de le voter il y a quelques\ninstants.<f>
+8175:227,Roth,[Roth]There is no need for us to waste\nour resources.<f>,[Roth]Nous ne pouvons pas gaspiller\ndavantage nos ressources.<f>
+8175:229,Roth,"[Roth]So, we're pouring it all into\nT-elos's development.<f>",[Roth]Alors nous mettons le paquet\ndans le développement de T-elos.<f>
+8175:231,Roth,"[Roth]I'm sorry, but I'm afraid she's\ngoing to be scrapped.<f>","[Roth]Je suis désolé, mais j'ai bien\npeur qu'elle soit envoyée à\nla casse.<f>"
+8175:233,Allen,[Allen]I can't believe it. How can they scrap\nKOS-MOS?<f>,[Allen]Je n'arrive pas à y croire.\nComment peuvent-ils abandonner\nKOS-MOS ?<f>

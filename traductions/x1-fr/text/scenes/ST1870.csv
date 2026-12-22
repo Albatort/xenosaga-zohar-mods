@@ -1,0 +1,22 @@
+id,context,original,text
+ST1870:51,Shion,I'm really tired now...I think I'll call it a day.,Je suis épuisée... Je crois que je vais arrêter là pour aujourd'hui.
+ST1870:55,Shion,Pushing ourselves too hard is bad for our health. We should turn in for the night.,Ne pas se ménager n'est pas bon pour la santé. Nous devrions nous mettre au lit.
+ST1870:52,Shion,It's a large ship. I think I'll go have some more fun.,C'est un énorme vaisseau. je crois que je vais encore m'amuser un peu.
+ST1870:49,Shion,I was a little too cold towards Allen earlier. I better apologize to him in person.,J'ai été un peu brusque avec Allen tout à l'heure. Je ferais mieux d'aller lui faire des excuses.
+ST1870:50,Shion,I wonder where he went?,Où a-t-il bien pu aller ?
+ST1870:67,ST1870.<init>,what do you wanT? you look like a little braT.,que veux-tU ? tu m'as l'air d'être un petit morveuX.
+ST1870:66,ST1870.<init>,"if you want to rest, go to your own beD!!","si tu veux te reposer, va dans ton propre liT !!"
+ST1870:63,ST1870.<init>,"heY! well well, what do we have here, a customeR?","hE ! Bien bien, qu'avons-nous là ? Un clienT ?"
+ST1870:65,ST1870.<init>,"i'lL watch over you, even when i'M sleepinG!","je veillErai sur tOi, même si je suis en veIlLe !"
+ST1870:68,ST1870.<init>,"you again, squirT? You're the captaiN of this shiP?","encore toI, minuS ? c'est toI, le capitainE de ce vaisseaU ?"
+ST1870:69,ST1870.<init>,you think i believe rubbish like thaT?,tu me croiS assez bêtE pour avaler çA ?
+ST1870:64,ST1870.<init>,"hello therE! your friend, the little runt, is a bit of a punK!","salutationS ! Votre ami, le petit avorton, est un vaurieN !"
+ST1870:47,ST1870.<init>,Get some rest?,Se reposer ?
+ST1870:48,ST1870.<init>,HP & EP restored!!,HP & EP récupérés !!
+ST1870:58,ST1870.<init>,There's an email for Shion!!,Il y a un email pour Shion !!
+ST1870:53,ST1870.KickEvent,"It's best to rest when you're tired
+I'll search a little while longer","Il est préférable de se reposer
+Je vais encore chercher un peu"
+ST1870:59,ST1870.KickEvent,"Yes
+No","Oui
+Non"

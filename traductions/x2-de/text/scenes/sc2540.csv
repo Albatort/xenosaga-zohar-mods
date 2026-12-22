@@ -1,0 +1,46 @@
+id,context,original,text
+sc2540:1,Information,[Information]☆1F\nBridge\nCabin 1\nCabin 2\nRestaurant\nElevator A To B1\nElevator B To Mobile Weapon Hangar\n☆B1\nRobo-Foundry\nWeapon Shop\nElevator A To 1F\n☆B2\nRobot Academy,[Information]☆1. Etage\nBrücke\nKabine 1\nKabine 2\nRestaurant\nFahrstuhl A nach B1\nFahrstuhl B zum Mobile-Waffen-Hangar\n☆B1\nRobo-Gießerei\nFahrstuhl A zur 1. Etage\n☆B2\nRoboter-Akademie
+sc2540:2,talk.smsg,Continue exploring the Elsa?,Die Elsa weiter erkunden?
+sc2540:3,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc2540:4,talk.smsg,"This is the direct elevator to the mobile weapons deck. We are currently in pursuit of the enemy, so mobile weapons may not be launched at this time.","Dies ist der direkte Fahrstuhl zum Mobile-Waffen-Deck. Wir verfolgen momentan den Feind, daher können jetzt keine mobilen Waffen gestartet werden."
+sc2540:5,talk.smsg,"This is the direct elevator to the mobile weapons deck. We are currently docked with the Durandal, so mobile weapons may not be launched at this time.","Dies ist der direkte Fahrstuhl zum Mobile-Waffen-Deck. Wir sind momentan an der Durandal angedockt, daher können jetzt keine mobilen Waffen gestartet werden."
+sc2540:6,talk.smsg,"This is the direct elevator to the mobile weapons deck. We are currently in port, so mobile weapons may not be launched at this time.","Dies ist der direkte Fahrstuhl zum Mobile-Waffen-Deck. Wir sind momentan im Raumhafen, daher können jetzt keine mobilen Waffen gestartet werden."
+sc2540:7,ABDOUGH,"[ABDOUGH]AWW, WE NEED PERIODIC MAINTENANCE.","[ABDOUGH]ACH, WIR MÜSSEN REGELMÄSSIG GEWARTET WERDEN."
+sc2540:8,ABDOUGH,[ABDOUGH]YOU WANT TO KNOW WHERE WE GET MAINTENANCE? IN THE ROBO-FOUNDRY ON B1.,"[ABDOUGH]IHR WOLLT WISSEN, WO WIR GEWARTET WERDEN? IN DER ROBOTER-GIESSEREI AUF B1."
+sc2540:9,ABDOUGH,"[ABDOUGH]EVEN IF THIS STEEL BODY OF MINE IS BROKEN, THEY HAVE FACILITIES THAT CAN REPAIR ME QUICKLY.","[ABDOUGH]SELBST WENN MEIN STAHLKÖRPER ZERBROCHEN IST, KÖNNEN SIE MICH DENNOCH SCHNELL REPARIEREN."
+sc2540:10,ABDOUGH,"[ABDOUGH]MOSCOW MULE IS SUCH AN IMPULSIVE DROID. WHEN WE VISIT PLACES THAT HAVE CITIES, HE ALWAYS HAS TO GO OUT AND PLAY SOMEWHERE.","[ABDOUGH]RUSSENESEL IST SO EIN IMPULSIVER DROIDE. WENN WIR IN ANDERE STÄDTE KOMMEN, MUSS ER IMMER RAUSGEHEN UND IRGENDWO SPIELEN."
+sc2540:11,ABDOUGH,[ABDOUGH]MOSCOW MULE IS OUT AT THE MOMENT. HE'S ALWAYS WANDERING AROUND.,[ABDOUGH]RUSSENESEL IST GERADE NICHT DA. ER WANDERT IMMER IRGENDWO UMHER.
+sc2540:12,ABDOUGH,[ABDOUGH]IT SEEMS MOSCOW MULE IS WORKING LIKE HE SHOULD. THAT'S SUCH A RELIEF!,"[ABDOUGH]ANSCHEINEND ARBEITET RUSSENESEL, WIE ER ES TUN SOLLTE. WAS FÜR EINE ERLEICHTERUNG!"
+sc2540:13,DAIQUIRI,"[DAIQUIRI]WELL, YOU KNOW ME...I LOVE SWIMSUITS!",[DAIQUIRI]IHR KENNT MICH DOCH ... ICH LIEBE BADEANZÜGE!
+sc2540:14,DAIQUIRI,[DAIQUIRI]THERE ARE A WIDE VARIETY OF SWIMSUITS IN THE WORLD. ♪,[DAIQUIRI]ES GIBT SO VIELE VERSCHIEDENE BADEANZÜGE AUF DER WELT. ♪
+sc2540:15,CINZANO,"[CINZANO]THE OTHER DAY, THE PROFESSOR CAME TO ME AND SAID, ""E.S. ZEBULUN CONTAINS FUNCTIONALITY NOT PRESENT IN ANY OTHER E.S.! ACCORDING TO THE RESULTS OF MY SUPERCOMPUTER ANALYSIS, THE E.S. ZEBULUN REACTS TO SOME OF ITS PILOT'S ETHER SKILLS, AND ALLOWS THEM TO BE USED EVEN WHILE PILOTING THE E.S.!"" THE E.S. SPACECRAFT ARE TRULY MYSTERIOUS MACHINES.","[CINZANO]NEULICH KAM DER PROFESSOR ZU MIR UND SAGTE: ""E.S. ZEBULUN BESITZT FUNKTIONEN WIE KEIN ANDERES E.S.! LAUT DER ERGEBNISSE MEINER ANALYSE MIT DEM SUPERCOMPUTER REAGIERT E.S. ZEBULUN AUF DIE ÄTHERFÄHIGKEITEN SEINES PILOTEN, DIE DIESER SOGAR ANWENDEN KANN, WÄHREND ER DEN E.S. FLIEGT!"" DIE E.S.-RAUMSCHIFFE SIND WIRKLICH WUNDERSAME MASCHINEN."
+sc2540:16,MOSCOW MULE,[MOSCOW MULE]DANGER AHEAD! WE ARE CURRENTLY HEADED FOR OLD MILTIA! ,[RUSSENESEL]GEFAHR VORAUS! WIR FLIEGEN GERADE NACH ALT-MILTIA! 
+sc2540:17,MOSCOW MULE,[MOSCOW MULE]AREN'T YOU INTERESTED IN THE NEW ELSA?,[RUSSENESEL]INTERESSIERT IHR EUCH NICHT FÜR DIE NEUE ELSA?
+sc2540:18,MOSCOW MULE,[MOSCOW MULE]HEADING INTO THE ENEMY MOBILE FORTRESS ON FOOT IS DANGEROUS! WE WILL COUNTERATTACK WITH MOBILE WEAPON CRAFTS!,"[RUSSENESEL]ES IST GEFÄHRLICH, ZU FUSS IN DIE MOBILE FESTUNG DES FEINDES ZU GEHEN! WIR WERDEN EINEN GEGENANGRIFF MIT DEN MOBILWAFFEN STARTEN! "
+sc2540:19,MOSCOW MULE,"[MOSCOW MULE]HMM, COUNTERATTACK? WEREN'T WE THE ONES WHO RAMMED INTO THEM?","[RUSSENESEL]HMM, GEGENANGRIFF? WAREN WIR NICHT DIEJENIGEN, DIE SIE GERAMMT HABEN?"
+sc2540:20,MOSCOW MULE,"[MOSCOW MULE]THIS WORLD IS SO GLOOMY. ACCORDING TO MY DATA, MILTIA WAS ONCE A BEAUTIFUL PLANET.",[RUSSENESEL]DIESE WELT IST SO DÜSTER. LAUT MEINEN DATEN WAR MILTIA EINST EIN WUNDERSCHÖNER PLANET.
+sc2540:21,MOSCOW MULE,"[MOSCOW MULE]HUMANS ARE FOOLISH. EVEN AFTER SEEING THE TRAGEDY THAT HAPPENED TO THIS PLANET, THEY CONTINUE TO FIGHT EACH OTHER.","[RUSSENESEL]MENSCHEN SIND DUMM. SELBST NACHDEM SIE DIE TRAGÖDIE GESEHEN HABEN, DIE SICH AUF DIESEM PLANETEN ZUGETRAGEN HAT, BEKÄMPFTEN SIE SICH WEITER."
+sc2540:22,MOSCOW MULE,[MOSCOW MULE]HMM? IS DR. UZUKI NOT WITH YOU? THEN YOU REALLY SHOULDN'T GO OUTSIDE ON FOOT!,[RUSSENESEL]HMM? IST DR. UZUKI NICHT BEI EUCH? DANN SOLLTET IHR WIRKLICH NICHT ZU FUSS DA RAUS GEHEN!
+sc2540:23,MOSCOW MULE,"[MOSCOW MULE]DR. UZUKI IS A GOOD MAN. UNLIKE THE CAPTAIN, HE UNDERSTANDS THE ROBOT HEART.",[RUSSENESEL]DR. UZUKI IST EIN GUTER MANN. ANDERS ALS DER CAPTAIN VERSTEHT ER DAS HERZ EINES ROBOTERS.
+sc2540:24,MOSCOW MULE,"[MOSCOW MULE]THE CURSED, SEALED WEAPON. THE ONLY WAY TO DESTROY THAT THING IS TO GET INSIDE IT!","[RUSSENESEL]DIE VERFLUCHTE, VERSIEGELTE WAFFE. DAS DING KANN MAN NUR VON INNEN HERAUS ZERSTÖREN!"
+sc2540:25,MOSCOW MULE,"[MOSCOW MULE]OBVIOUSLY, LEAVING THE SHIP UNDER THESE CIRCUMSTANCES WOULD BE RECKLESS.","[RUSSENESEL]ES WÄRE TOLLKÜHN, DAS SCHIFF UNTER DIESEN BEDINGUNGEN ZU VERLASSEN."
+sc2540:26,MOMO,[MOMO]What in the world happened? I was so surprised when I detected KOS-MOS' presence!,"[MOMO]Was ist passiert? Ich war so überrascht, als ich KOS-MOS' Anwesenheit bemerkte!"
+sc2540:27,MOMO,[MOMO]Is that white craft an E.S. built specifically for KOS-MOS? It's so beautiful!,"[MOMO]Ist dieses weiße Schiff ein E.S., das speziell für KOS-MOS gebaut wurde? Es ist so wunderschön!"
+sc2540:28,Ziggy,"[Ziggy]I see you're in trouble as usual. Do you know who attacked you? It didn't look like the Federation, the Immigrant Fleet, or U-TIC.","[Ziggy]Wie immer steckt ihr in Schwierigkeiten. Wisst ihr, wer euch angegriffen hat? Es sah weder nach der Föderation, der Immigrantenflotte noch der U-TIC aus."
+sc2540:29,Ziggy,[Ziggy]I wonder who it was. It almost seemed to enjoy toying with you.,"[Ziggy]Ich frage mich, wer das war. Es schien ihm fast zu gefallen, mit euch zu spielen."
+sc2540:30,Professor,[Professor]Oh! You're here! Excellent! ,[Professor]Oh! Ihr seid hier! Hervorragend! 
+sc2540:31,KOS-MOS,"[KOS-MOS]Professor, what is it?","[KOS-MOS]Professor, was ist los?"
+sc2540:32,Ziggy,"[Ziggy]Hmm? What is it, Professor? It's unusual to see you away from the Academy.","[Ziggy]Hmm? Was ist, Professor? Es ist so ungewöhnlich, Sie außerhalb der Akademie zu sehen."
+sc2540:33,Shion,"[Shion]Oh, Professor, what are you doing here?","[Shion]Oh Professor, was machen Sie denn hier?"
+sc2540:34,MOMO,"[MOMO]Hi, Professor! What's going on?","[MOMO]Hallo, Professor! Was geht hier vor sich?"
+sc2540:35,chaos,"[chaos]What happened, Professor? Did you discover something?","[Chaos]Was ist passiert, Professor? Haben Sie etwas entdeckt?"
+sc2540:36,Jr.,"[Jr.]Huh? You planning another crazy scheme, you old kook?","[Jr.]Hä? Haben Sie wieder etwas Verrücktes vor, Sie alter Dummkopf?"
+sc2540:37,Jin,"[Jin]Hello, Professor. What is it?","[Jin]Hallo, Professor. Was gibt's?"
+sc2540:38,Professor,[Professor]I have something important to talk to you about! Will you come with me?,[Professor]Ich muss mit euch über etwas sehr wichtiges reden! Kommt ihr mit mir?
+sc2540:39,talk.smsg,Go down to B1?,Nach B1?
+sc2540:40,talk.msgDtl,Going down to B1.,Runter nach B.
+sc2540:41,talk.smsg,Launch?,Starten?
+sc2540:42,talk.msgDtl,Launching E.S.,E.S. wird gestartet.
+sc2540:43,talk.smsg,Situation1,Situation 1
+sc2540:44,talk.smsg,Situation3,Situation 3
+sc2540:45,talk.smsg,Situation6,Situation 6

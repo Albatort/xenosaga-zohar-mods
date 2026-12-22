@@ -1,0 +1,9 @@
+id,context,original,text
+E2_SUI02:0,bat.msgPut,$zoom15;$col7AF9FB;Charging power.$colc0c0c0;,$zoom15;$col7AF9FB;Energieaufladung.$colc0c0c0;
+E2_SUI02:1,bat.namePut,$zoom13;Furka Sal (Pierce),$zoom13;Furka Sal (Schuss)
+E2_SUI02:2,bat.namePut,$zoom13;Exemplar 88 (Strike/Fire/L Weak),$zoom13;Exemplar 88 (Schlag/Feuer/L Schwach)
+E2_SUI02:3,bat.namePut,$zoom13;Launch Pod,$zoom13;Kapsel starten
+E2_SUI02:4,bat.namePut,$zoom13;Homing Laser (Beam),$zoom13;Ziellaser (Strahl)
+E2_SUI02:5,bat.namePut,$zoom13;Break Armor (L Weak),$zoom13;Panzerbruch (L Schwach)
+E2_SUI02:6,bat.namePut,$zoom13;Self-Annihilation Mode (Strike/Fire),$zoom13;Selbstvernichtungsmodus (Schlag/Feuer)
+E2_SUI02:7,bat.namePut,$zoom13;Self-Destruct Mode (Beam),$zoom13;Selbstzerstörungsmodus (Strahl)

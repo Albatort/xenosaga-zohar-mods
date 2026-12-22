@@ -1,0 +1,17 @@
+id,context,original,text
+8170:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8170:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8170:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8170:113,Shion,[Shion]This is Nephilim.<f>,[Shion]C'est Nephilim.<f>
+8170:115,Shion,[Shion]How does he know what she looks\nlike?<f>,[Shion]Comment peut-il savoir à quoi\nelle ressemble ?<f>
+8170:118,Juli,"[Juli]Well, it looks like T-elos's data\nfeedback is done.<f>",[Juli]On dirait que la récupération des\ndonnées de T-elos est terminée.<f>
+8170:120,Juli,[Juli]Now I have to go entertain\ngovernment officials.<f>,[Juli]Je vais devoir aller divertir\nles hauts responsables.<f>
+8170:122,Juli,"[Juli]Honestly, I can't believe I'm spending\ntime on something like that.<f>","[Juli]Honnêtement, Je n'arrive pas à\ncroire que je perds mon temps\navec ça.<f>"
+8170:124,Shion,[Shion]Heh heh heh.<f>,[Shion]Hé hé hé.<f>
+8170:126,Juli,"[Juli]Oh, Shion. Why don't you go see\nyour friends?<f>","[Juli]Oh, Shion. Pourquoi n'irais-tu\npas voir tes amis ?<f>"
+8170:128,Shion,[Shion]What? But that's--<f>,[Shion]Quoi ? Mais c'est...<f>
+8170:130,Juli,"[Juli]The areas past section 7 are security\nlevel B, but you shouldn't have any\nproblem.<f>","[Juli]Les zones qui suivent la section 7\nont le niveau de sécurité B, mais\nil ne devrait pas y avoir de\nproblème.<f>"
+8170:132,Juli,"[Juli]After all, you were a major\ncontributor to the KOS-MOS project.\nI'll contact security.<f>","[Juli]Après tout, tu as beaucoup\ncontribué au projet KOS-MOS.\nJe vais contacter la sécurité.<f>"
+8170:134,Shion,[Shion]Thank you.<f>,[Shion]Merci.<f>
+8170:136,Juli,[Juli]Use the transporter from the terminal\nup ahead.<f>,[Juli]Prends la navette depuis le quai\nsitué après la salle d'observation.<f>
+8170:138,Juli,[Juli]You should be able to get to Vector's\nresearch wing from there.<f>,[Juli]Tu devrais pouvoir te rendre dans\nl'aile de recherche de Vector.<f>

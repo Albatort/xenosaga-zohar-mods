@@ -1,0 +1,9 @@
+id,context,original,text
+3320:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3320:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3320:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3320:112,Observer Communications Console,[Observer Communications Console]Check the data?<f>,[Console de Communication du Superviseur]Consulter les données ?<f>
+3320:113,Observer Communications Console,[Observer Communications Console]The business district gate entrance\npassword is 5150.,[Console de Communication du Superviseur]Le mot de passe de la porte du quartier\ncommercial est 5150.
+3320:114,Observer Communications Console,[Observer Communications Console]Data check canceled.,[Console de Communication du Superviseur]Consultation des données annulée.
+3320:115,"extalk.Msg, balloon",Press <○>!<f>,Appuyer sur <○> !<f>
+3320:127,Security Management,"[Security Management]Due to declaration of martial law, entry\nto personal areas is prohibited.","[Sécurité]En raison de la déclaration de la loi martiale,\nl'entrée dans les zones personnelles est interdite."

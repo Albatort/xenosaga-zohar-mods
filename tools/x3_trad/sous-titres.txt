@@ -1,0 +1,7 @@
+## Sous-titres que l'appariement par horaire laisse sans traduction (voir x3_importe.captions).
+@ text/captions/evt/s060100.csv
+#s060100:2 = Eh bien !
+@ text/captions/mov/s020000.csv
+#s020000:53 = avec l'Organisation U-TIC,
+#s020000:54 = et l'Organisation U-TIC
+#s020000:55 = était liée à Ormus.

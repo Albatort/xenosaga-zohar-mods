@@ -1,0 +1,25 @@
+id,context,original,text
+8630:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8630:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8630:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8630:113,Shion,[Shion]The red Testament...<f>,[Shion]Le Testament rouge...<f>
+8630:115,Shion,[Shion]That was Kevin.<f>,[Shion]C'était Kevin.<f>
+8630:117,Shion,[Shion]Kevin is dead. Was that just an\nillusion?<f>,[Shion]Kevin est mort.\nEtait-ce une illusion ?<f>
+8630:119,Shion,"[Shion]No, Lieutenant Virgil was really\nthere, too.<f>","[Shion]Non, le Lieutenant Virgil était\nréellement là, lui.<f>"
+8630:121,Shion,"[Shion]People who are dead, are\nrevived as Testaments.<f>",[Shion]Les morts ressuscitent en\nTestaments.<f>
+8630:123,Shion,[Shion]Kevin said he came for me.<f>,[Shion]Kevin a dit qu'il était venu\npour moi.<f>
+8630:125,Shion,[Shion]Does this mean the Testaments\naren't our enemies?<f>,[Shion]Alors les Testaments ne seraient\npas nos ennemis ?<f>
+8630:127,Margulis,[Margulis]Is that her? She's part of the\ngroup that stole the Vessels of\nAnima?<f>,[Margulis]C'est elle ? Elle fait partie\ndu groupe qui nous a volé\nles Réceptacles d'Anima ?<f>
+8630:129,Pellegri,[Pellegri]Yes. She's been babbling things to\nherself and ignoring our questions.<f>,[Pellegri]Oui. Elle soliloque et ignore\nnos questions.<f>
+8630:131,Margulis,"[Margulis]Pellegri, did you notice?<f>","[Margulis]Pellegri, as-tu remarqué ?<f>"
+8630:133,Margulis,[Margulis]Those eyes. They look just like\nhis.<f>,[Margulis]Ces yeux. Elle a les mêmes yeux.<f>
+8630:135,Pellegri,[Pellegri]Huh?<f>,[Pellegri]Hein ?<f>
+8630:137,Margulis,[Margulis]They're the eyes of one who\ncontinues to defy us.<f>,[Margulis]Ce sont les yeux de celui qui\ncontinue de nous défier.<f>
+8630:139,Margulis,[Margulis]Call Supervisor Uzuki and Kevin\nWinnicot. Have them join me for\nthe interrogation.<f>,[Margulis]Appelez le Superviseur Uzuki et\nKevin Winnicot. Demandez-leur de\nse joindre à moi pour\nl'interrogatoire.<f>
+8630:141,U-TIC Soldier,"[U-TIC Soldier]Yes, sir!<f>","[Soldat de l'U-TIC]Oui, monsieur !<f>"
+8630:143,Pellegri,[Pellegri]You're calling the Supervisor to the\ninterrogation? Why?<f>,[Pellegri]Vous souhaitez que le Superviseur\nassiste à l'interrogatoire ?\nPourquoi ?<f>
+8630:145,Margulis,[Margulis]It seems this woman attempted\nto make contact with both of\nthem not long ago.<f>,[Margulis]Il semblerait que cette femme ait\nessayé de rentrer en contact avec\neux il n'y a pas si longtemps.<f>
+8630:147,Margulis,[Margulis]Then the theft of the Vessels of\nAnima occurred.<f>,[Margulis]Puis le vol des Réceptacles\nd'Anima a eu lieu.<f>
+8630:149,Margulis,[Margulis]The operation was performed\nquite smoothly.<f>,[Margulis]Cette opération s'est déroulée\nsans problème.<f>
+8630:151,Pellegri,[Pellegri]Do you mean they have inside\ninformation?<f>,[Pellegri]Vous pensez que nous avons\nune taupe ?<f>
+8630:153,Margulis,"[Margulis]Whatever the case, if we don't\nverify her identity, our future\nplans could be in jeopardy.<f>","[Margulis]Dans tous les cas, si nous ne\nvérifions pas son identité, nos\nplans pourraient être compromis.<f>"

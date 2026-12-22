@@ -1,0 +1,67 @@
+# 2051 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+270 363 ... actuellement,\on ne connaît pas l'origine de l'accusé.
+376 452 Cette information a été perdue\dans le chaos de la guerre...
+452 520 Peut-être délibérément...
+544 646 On pourrait dire que les circonstances\entourant l'accusé
+646 758 font de lui une victime\de la Loi de recyclage de la vie.
+767 902 Dans ce cas, est-il normal qu'il\soit la première victime d'un\système de punition capitale
+902 983 qui a été abandonné\depuis des milliers d'années ?
+1007 1096 L'accusé doit payer pour ses crimes.
+1124 1241 Avec tous les progrès réalisés\dans le domaine des sciences\et l'étude de l'esprit humain,
+1241 1371 il existe certainement d'autres façons\pour lui de payer sa dette à la société ?
+1387 1491 S'il vous plaît... Je vous demande de\rendre un jugement humain et sage.
+1565 1714 Le tribunal condamne l'accusé,\Andrew Cherenkov,
+1742 1864 à subir un reconditionnement\de personnalité de niveau 7.
+1936 2035 Votre personnalité actuelle\va donc disparaître...
+2047 2140 Mais cela marquera également\le début d'une nouvelle vie pour vous !
+2219 2267 Si on fêtait ça ?
+2691 2734 Qu'est-ce que ça veut dire ?
+2774 2849 Pourquoi on ne peut pas\avoir un enfant à nous ?
+2904 3023 Oh, ça suffit.\Qu'est-ce que tu voudrais lui léguer ?
+3038 3144 Ne me dis pas que tu voudrais\lui faire don de ton ADN anormal.
+3186 3261 La nanotechnologie\n'est pas parfaite, tu sais.
+3262 3348 Elle n'arrive toujours pas\à corriger les mutations des génomes.
+3358 3416 Tu es en train de dire que c'est ma faute ?
+3465 3622 Tu es pathétique... Quelques\gouttes d'acide nucléique qui\s'accrochent désespérément à la vie.
+3645 3735 Tu es toujours\le même.
+3745 3769 Mais...
+3795 3848 c'est ce qui fait de toi qui tu es.
+3874 3946 Pourquoi m'avoir épousé, dans ce cas ?
+3977 4007 Pour ça.
+4029 4107 Tu sais le travail que\m'a demandé ce permis ?
+4189 4256 C'est pour ça que je me suis portée\volontaire pour m'occuper de toi.
+4300 4365 Quoi ? Tu croyais que c'était\de l'amour ?
+4375 4513 Arrête de faire l'enfant. Je peux avoir\tout l'amour dont j'ai besoin avec ce truc !
+4675 4728 N'oublie pas de prendre tes médicaments...
+4751 4855 Si tu ne le fais pas, c'est moi qui\en serai tenue responsable.
+5671 5719 En accord avec les lois de la Fédération,
+5725 5839 l'accusé va à présent subir\un reconditionnement de\personnalité de niveau 8.
+5845 6003 Les droits humains de l'accusé n° 12584\seront donc révoqués,
+6006 6077 et celui-ci\sera traité comme
+6078 6156 une forme de vie\appartenant à la Fédération.
+6164 6243 Les réglementations actuelles stipulent\que cette sentence octroie à l'accusé
+6243 6350 les mêmes droits et\privilèges que ceux d'un Realian.
+7698 7728 Ordure.
+8136 8235 Je dois admettre que... Je n'ai jamais\vu un réseau neuronal aussi têtu...
+8269 8341 Il a rejeté la procédure de niveau 8.
+8373 8440 Quoi qu'il en soit,\il reste un atout pour nous.
+8455 8549 Nous pouvons l'utiliser comme\sujet test pour la procédure de niveau 9...
+9327 9426 Alors c'est toi qui as assassiné\tous les ouvriers qui travaillaient ici,
+9426 9528 et anéanti trois escadrons des\Forces Spéciales de la Fédération ?
+9544 9600 J'avais hâte de te rencontrer.
+9655 9766 Mais toi...\Tu as l'air un peu perdu.
+9807 9878 C'est vraiment toi qui as fait ça ?
+10349 10404 Une variante de vie recyclée...
+10447 10521 Pas étonnant que la police de la Fédération\n'ait pas réussi à te maîtriser...
+10569 10620 Je te tire mon chapeau pour ça...
+10643 10667 Cependant...
+10946 11004 La réalité est cruelle, n'est-ce pas ?
+11008 11098 Commandant Margulis, la\308e division de Vulgata est...
+11117 11198 Je sais.\On l'emmène avec nous.
+11205 11265 Chef... Vous n'êtes pas sérieux ?
+11304 11370 Il pourra nous être. utile.
+11389 11406 Mais...
+11473 11585 La seule chose qui t'as toujours intéressé,\c'est laisser quelque chose après toi.
+11622 11648 N'est-ce pas ?
+11723 11819 Donne-moi la preuve de ton existence...
+11837 11877 Rien qu'à moi...

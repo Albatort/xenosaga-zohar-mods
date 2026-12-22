@@ -1,0 +1,14 @@
+id,context,original,text
+E2_EXB04:0,bat.namePut,$zoom13;Seed Bomb (Aura),$zoom13;Bombe psychique (Aura)
+E2_EXB04:1,bat.namePut,$zoom13;Quick,$zoom13;Célérité
+E2_EXB04:2,bat.namePut,$zoom13;Down Force (L Heavy),$zoom13;Assaut sublime (Aura)
+E2_EXB04:3,bat.namePut,$zoom13;Down Ether (L Ether PD),$zoom13;Raid aérien (Impact/Etourdissement L)
+E2_EXB04:4,bat.namePut,$zoom13;Down P Def (L Weak),$zoom15;$colc0c0c0;Deion commence à renifler partout !
+E2_EXB04:5,bat.namePut,$zoom13;Down E Def (L Ether DD),$zoom15;$colc0c0c0;Se précipite vers l'odeur!
+E2_EXB04:6,bat.namePut,$zoom13;Medica,$zoom13;Coup de queue (Tranchant)
+E2_EXB04:7,bat.msgPut,$zoom15;$colc0c0c0;Broke the Sanchin stance!,$zoom15;$colc0c0c0;Position du Sanchin annulée !
+E2_EXB04:8,bat.namePut,$zoom13;Low Right Roundhouse Kick (Strike),$zoom13;Balayage droit (Impact)
+E2_EXB04:9,bat.namePut,$zoom13;Revised Rakshasa 27F (Strike),$zoom13;Rakshasa 27F amélioré (Impact)
+E2_EXB04:10,bat.namePut,$zoom13;Sanchin Stance,$zoom13;Position de Sanchin
+E2_EXB04:11,bat.msgPut,$zoom15;$colc0c0c0;Sanchin stance! Taking a counterattack stance.,$zoom15;$colc0c0c0;Position du Sanchin ! Adopte une position de \ncontre-attaque.
+E2_EXB04:12,bat.namePut,$zoom13;Battle Focus,$zoom13;Concentration au combat

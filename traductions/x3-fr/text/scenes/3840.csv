@@ -1,0 +1,15 @@
+id,context,original,text
+3840:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3840:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3840:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3840:113,Jr.,[Jr.]<l2>Alby.<w15> Why did you\ncome here?<w45>,[Jr.]<l2>Alby.<w15> Pourquoi es-tu\nvenu ici ?<w45>
+3840:114,Shion,[Shion]<l2>?<w15> The park...<w15>\nwhat could be here?<w45>,[Shion]<l2>?<w15> Le parc...<w15>\nQu'y a-t-il ici ?<w45>
+3840:115,KOS-MOS,[KOS-MOS]<l2>We should capture it\nquickly.<w45>,[KOS-MOS]<l2>Nous devrions le capturer\nrapidement.<w45>
+3840:116,Jin,"[Jin]<l2>The park?<w15> Hmm,\nwhat to do now?<w45>","[Jin]<l2>Le parc ?<w15> Hmm,\nque faire maintenant ?<w45>"
+3840:117,MOMO,[MOMO]<l2>The park?<w15> I knew this was\nwhere he wanted to come.<w45>,[MOMO]<l2>Le parc ?<w15> Je savais\nqu'il viendrait ici.<w45>
+3840:118,chaos,[chaos]<l2>The park...<15>looks like\nI had the right idea.<w45>,[chaos]<l2>Le parc...<15> on dirait\nque j'avais vu juste.<w45>
+3840:119,Ziggy,[Ziggy]<l2>I figured it was the park. We\nshould hurry and catch him.<w45>,[Ziggy]<l2>Je savais qu'il était au parc.\nNous devrions vite l'attraper.<w45>
+3840:133,Durandal Loop Line,[Durandal Loop Line]Please enter your destination.<f>,[Ligne du Durandal]Veuillez entrer votre destination.<f>
+3840:134,"talk.Sel, choices",Bridge\nThird Residential Area\nDock\nIsolation Area\nCancel entry,Pont\nTroisième Quartier Résidentiel\nQuai\nZone de Confinement\nAnnuler
+3840:135,Durandal Loop Line,[Durandal Loop Line]Destination entry canceled.,[Ligne du Durandal]Destination annulée.
+3840:136,Park Station,[Park Station]Park ahead.,[Station du Parc]Entrée du Parc.

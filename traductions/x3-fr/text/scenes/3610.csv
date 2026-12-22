@@ -1,0 +1,6 @@
+id,context,original,text
+3610:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3610:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3610:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3610:131,Jr.,"[Jr.]Damn, the 27-series Asuras are\nalready functional.<f>","[Jr.]Merde, les Asuras série-27 sont\ndéjà opérationnels.<f>"
+3610:132,Jr.,[Jr.]It doesn't look like they've got\nany control over them.,[Jr.]Ils ne semblent pas être en\nmesure de les contrôler.

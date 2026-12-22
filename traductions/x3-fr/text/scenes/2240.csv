@@ -1,0 +1,6 @@
+id,context,original,text
+2240:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+2240:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+2240:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+2240:126,"talk.Msg, talk window",Move?<f>,Utiliser l'ascenseur ?<f>
+2240:127,"talk.Msg, talk window",Place a hand on the pedestal?<f>,Poser une main sur le piédestal ?<f>

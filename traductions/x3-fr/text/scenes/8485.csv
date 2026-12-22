@@ -1,0 +1,7 @@
+id,context,original,text
+8485:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8485:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8485:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8485:113,Shion,[Shion]Was I dreaming?<f>,[Shion]Etait-ce un rêve ?<f>
+8485:115,Shion,"[Shion]Yes, I remember, that boy saved\nhim.<f>","[Shion]Oui, je me souviens que c'est\nce garçon qui l'avait sauvé.<f>"
+8485:117,Shion,[Shion]Jin and the others weren't there\nthen.<f>,[Shion]Jin et les autres n'étaient pas\nlà.<f>

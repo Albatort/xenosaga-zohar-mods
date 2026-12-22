@@ -1,0 +1,11 @@
+id,context,original,text
+ST1490:96,speaker's name,/[label(Information)],/[label(Renseignements)]
+ST1490:110,Information,"This elevator is currently in emergency shut-off mode.
+","Cet ascenseur est en arrêt d'urgence.
+"
+ST1490:107,Information,Please confirm the safety of the surrounding area and disarm the six safety devices located on each floor if you wish to reactivate it./[waitkey(64)]/[close()],Veuillez vérifier la sécurité autour de l'ascenseur et enlever les verrous situés à chaque étage si vous voulez le réactiver./[waitkey(64)]/[close()]
+ST1490:109,ST1490.<init>,There's a button. Press it?,Il y a un bouton. Appuyer ?
+ST1490:106,ST1490.<init>,Go to the lower level?,Aller à l'étage du dessous ?
+ST1490:111,ST1490.yesno,"Yes
+No","Oui
+Non"

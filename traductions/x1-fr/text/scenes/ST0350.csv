@@ -1,0 +1,13 @@
+id,context,original,text
+ST0350$People:1,ST0350$People.talk,"Take it
+Leave it","Prendre
+Laisser"
+ST0350:28,speaker's name,/[label(Sailor (E))],/[label(Matelot (E))]
+ST0350:37,Sailor (E),Looks like just a corpse...,"Ce n'est qu'un cadavre, on dirait..."
+ST0350:39,Sailor (E),There's a key. Pick it up?,Il y a une clé. La ramasser ?
+ST0350:34,Sailor (E),He's dead...,Il est mort...
+ST0350:36,ST0350.<init>,It is locked.,C'est verrouillé.
+ST0350:38,ST0350.<init>,The door opened.,La porte s'est ouverte.
+ST0350:29,speaker's name,/[label(Sailor (F))],/[label(Matelot (F))]
+ST0350:33,Sailor (F),Aaaah! Stay away! Go away!!,Aaaah ! N'approchez pas ! Allez vous-en !!
+ST0350:35,Sailor (F),"I don't want to die yet! As the old adage goes, ""Slow and steady wins the race,"" right?!","Je ne veux pas encore mourir ! Comme le dit le vieille adage, ""Rien ne sert de courir"", pas vrai ?!"

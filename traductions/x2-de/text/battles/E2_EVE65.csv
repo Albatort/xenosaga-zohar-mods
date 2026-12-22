@@ -1,0 +1,16 @@
+id,context,original,text
+E2_EVE65:5,bat.namePut,$zoom13;Sentenza (Strike/L Slow),$zoom13;Sentenza (Schlag/L Langsam)
+E2_EVE65:6,bat.namePut,$zoom13;Fine Ray (Beam),$zoom13;Guter Strahl (Strahl)
+E2_EVE65:7,bat.namePut,$zoom13;Sentenza (Strike),$zoom13;Sentenza (Schlag)
+E2_EVE65:8,bat.namePut,$zoom13;Refresh L,$zoom13;Auffrischen L
+E2_EVE65:9,bat.namePut,$zoom13;Refresh H,$zoom13;Auffrischen H
+E2_EVE65:10,bat.namePut,$zoom13;Down Dex (L Blind),$zoom13;Gesch. Runter (L Blend)
+E2_EVE65:12,bat.namePut,$zoom13;Armor Field,$zoom13;Panzerfeld
+E2_EVE65:13,bat.namePut,$zoom13;Lightning's Grace,$zoom13;Blitzes Gnade
+E2_EVE65:14,bat.msgPut,$zoom15;$col7AF9FB;Sentenza is filled with thunder Ether.$colc0c0c0;,-
+E2_EVE65:20,bat.namePut,$zoom13;Impulsion (Pierce/L Weak),$zoom13;Impuls (Schuss/L Schwach)
+E2_EVE65:21,bat.namePut,$zoom13;Egalite Launcher (Fire),$zoom13;Egalitwerfer (Feuer)
+E2_EVE65:22,bat.namePut,$zoom13;Attacker,$zoom13;Angreifer
+E2_EVE65:23,bat.msgPut,$zoom15;$col7AF9FB;Autonomous program shifts to attack-mode.$colc0c0c0;,$zoom15;$col7AF9FB;Autonomes Programm wechselt in Angriffsmodus.$colc0c0c0;
+E2_EVE65:24,bat.namePut,$zoom13;Transfer Additional Ammo,$zoom13;Zusätzliche Munition transferieren
+E2_EVE65:25,bat.msgPut,$zoom15;$col7AF9FB;Additional ammo transferred to Egalite.$colc0c0c0;,$zoom15;$col7AF9FB;Zusätzliche Munition zum Egalit transferiert.$colc0c0c0;

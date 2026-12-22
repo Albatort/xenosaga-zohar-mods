@@ -1,0 +1,12 @@
+id,context,original,text
+1070:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1070:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1070:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1070:112,"talk.Msg, talk window",Move?<f>,Se téléporter ?<f>
+1070:126,Information,[Information]Logging in to the main server.,[Information]Connexion au serveur principal.
+1070:128,"talk.Msg, talk window",No response.,Ca ne fait rien.
+1070:130,Information,[Information]Second Miltia Main Server Room ahead.\nAccess to the main server is currently restricted.\nAll security must be disengaged in order to login.\n,[Information]Accès à la salle du Serveur Principal de la Seconde\nMiltia. L'accès au serveur principal est restreint.\nToutes les sécurités doivent être désactivées\npour vous connecter.\n
+1070:132,Information,[Information]Disengaging primary security.,[Information]Désactivation de la sécurité primaire.
+1070:135,Information,[Information]Secondary security must be disengaged\nfirst in order to disengage primary security.,[Information]La sécurité secondaire doit être désactivée pour\nprocéder à la désactivation de la sécurité primaire.
+1070:137,Information,[Information]Disengaging secondary security.,[Information]Désactivation de la sécurité secondaire.
+1070:140,Shion,[Shion]We made it. Now's the hard part.,[Shion]Nous y sommes. C'est maintenant que ça va se corser.

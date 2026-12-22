@@ -1,0 +1,55 @@
+id,context,original,text
+8610:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8610:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8610:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8610:113,Jr.,"[Jr.]Hey, there's someone there.<f>","[Jr.]Hé, il y a quelqu'un là-bas.<f>"
+8610:115,chaos,"[chaos]Shh. Quiet, Jr. If they find us, it's\nall over.<f>","[chaos]Shh. silence, Jr. S'ils nous\ntrouvent, c'est fini.<f>"
+8610:117,Jr.,[Jr.]Sorry.<f>,[Jr.]Désolé.<f>
+8610:119,Shion,[Shion]That's Dad!<f>,[Shion]C'est Papa !<f>
+8610:123,Margulis,[Margulis]How is it progressing? Lord\nHeinlein is concerned.<f>,[Margulis]On en est où ? Monseigneur\nHeinlein est inquiet.<f>
+8610:125,Suou,[Suou]Lord Heinlein? I thought this\nproject was under Lord Sergius's\njurisdiction.<f>,[Suou]Monseigneur Heinlein ? Je pensais\nque ce projet était sous la\nresponsabilité du Seigneur Sergius.<f>
+8610:127,Margulis,[Margulis]Lord Sergius is only interested in\nProto Omega. It's too powerful\na toy for that fool.<f>,[Margulis]Le Seigneur Sergius n'a qu'un\ncertain attrait pour Proto Omega.\nC'est un jouet trop puissant pour\ncet imbécile.<f>
+8610:129,Suou,"[Suou]So, while the Federation is easy\nto deceive, Ormus leaders are\nless likely to be fooled.<f>","[Suou]Ainsi, alors que la Fédération est\nfacile à tromper, les dirigeants\nd'Ormus sont moins susceptibles\nd'être dupés.<f>"
+8610:131,Margulis,[Margulis]The Federation's operation will\nsoon begin. The system must be\nactivated at the same time.<f>,[Margulis]L'opération de la Fédération va\nbientôt commencer. Le système\ndoit être activé simultanément.<f>
+8610:133,young Kevin,[young Kevin]The project has already entered the\nfinal phase.<f>,[jeune Kevin]Le projet est déjà entré dans\nsa phase finale.<f>
+8610:135,young Kevin,[young Kevin]Dr. Sellers is in charge of the system.\nI'm calibrating the Vessels of Anima.<f>,[jeune Kevin]Le Dr. Sellers s'occupe du système.\nEt moi de calibrer les Réceptacles\nd'Anima.<f>
+8610:137,Margulis,[Margulis]The artifacts of God scattered\nthroughout space with the\ndisappearance of Lost Jerusalem.<f>,[Margulis]Les artefacts de Dieu se sont\ndispersés dans l'espace avec la\ndisparition de la Jérusalem Perdue.<f>
+8610:139,Margulis,[Margulis]Our objective is to return them\nto their proper form so we may\nreturn to our holy land.<f>,[Margulis]Notre objectif est de leur redonner\nleur aspect afin que nous puissions\nretourner sur notre terre sainte.<f>
+8610:141,Margulis,[Margulis]That is the reason the Zohar and \nthe Vessels of Anima were created.<f>,[Margulis]C'est la raison pour laquelle le\nZohar et les Réceptacles d'Anima\nont été créés.<f>
+8610:143,Suou,"[Suou]So, that's the Zohar.<f>","[Suou]Donc, c'est le Zohar.<f>"
+8610:145,Margulis,[Margulis]Yes. The Zohar and the Vessels\nof Anima were once one whole.<f>,[Margulis]Oui. Le Zohar et les Réceptacles\nd'Anima ne faisaient qu'un.<f>
+8610:147,Margulis,"[Margulis]No, it would be better to say that\nthey were intended to be one\nwhole.<f>","[Margulis]Non, il vaudrait mieux dire\nqu'ils étaient destinés à être\nun tout.<f>"
+8610:149,Margulis,[Margulis]I understand that the link\nexperiment has been delayed.<f>,[Margulis]J'ai constaté que l'expérience de\nliaison avait été retardée.<f>
+8610:151,Margulis,"[Margulis]Perhaps this project is beyond\nMizrahi's capability, Supervisor\nUzuki.<f>","[Margulis]Peut-être que ce projet dépasse\nles compétences de Mizrahi,\nSuperviseur Uzuki.<f>"
+8610:153,Suou,[Suou]Professor Mizrahi isn't the\nreason.<f>,[Suou]Le Professeur Mizrahi n'est\npas en cause.<f>
+8610:155,Suou,[Suou]We have to be careful since\nFebronia is the only usable\ntransgenic type unit we have.<f>,[Suou]Nous devons être prudents car\nFebronia est la seule unité\ntransgénique que nous ayons.<f>
+8610:157,young Kevin,[young Kevin]She's still disposable. We can always\nmake another.<f>,[jeune Kevin]Elle n'est pas primordiale. On\npeut toujours en créer une autre.<f>
+8610:159,Margulis,[Margulis]Why do you insist on using\nRealians? You could use those\npatients for the experiment.<f>,[Margulis]Pourquoi insistez-vous pour\nutiliser des Realians ? Vous\npourriez utiliser ces patients\npour l'expérience.<f>
+8610:161,young Kevin,[young Kevin]Because of fear.<f>,[jeune Kevin]A cause de la peur.<f>
+8610:163,Margulis,[Margulis]Fear?<f>,[Margulis]La peur ?<f>
+8610:165,young Kevin,"[young Kevin]Unlike humans, Realians feel no fear.\nThat's why we can use them.<f>","[jeune Kevin]Contrairement aux humains, les\nRealians ne ressentent pas la\npeur. C'est pour cela que nous\nles utilisons.<f>"
+8610:167,Margulis,[Margulis]I've heard that Realians feel\nfear as well.<f>,[Margulis]J'avais entendu dire que les\nRealians ressentaient aussi de la\npeur.<f>
+8610:169,young Kevin,[young Kevin]All things fear their own death.<f>,[jeune Kevin]Toutes choses craignent leur\nmort.<f>
+8610:171,young Kevin,[young Kevin]But Realians are strongly connected\nto each other by their subconscious.<f>,[jeune Kevin]Mais les Realians sont fortement\nconnectés les uns aux autres par\nleur subconscient.<f>
+8610:173,young Kevin,[young Kevin]They never reject each other.<f>,[jeune Kevin]Ils ne se rejettent jamais.<f>
+8610:175,young Kevin,"[young Kevin]Even if their body disappears, they are\nstill connected at the subconscious\nlevel.<f>","[jeune Kevin]Même si leur corps disparaît, ils\nsont toujours connectés au niveau\nsubconscient.<f>"
+8610:177,young Kevin,[young Kevin]That's what makes them different from\npeople.<f>,[jeune Kevin]C'est ce qui les différencie\ndes hommes.<f>
+8610:179,Suou,"[Suou]In order to control the Zohar,<f>","[Suou]Pour contrôler le Zohar,<f>"
+8610:181,Suou,[Suou]we must use Lemegeton and\nconvey human will from the\nVessels of Anima via the U.M.N.<f>,[Suou]nous devons utiliser Lemegeton et\ntransmettre la volonté humaine des\nRéceptacles d'Anima via l'U.M.N..<f>
+8610:183,Suou,[Suou]But that results in direct contact\nwith U-DO and U-DO invokes\nprimal fear in human beings.<f>,[Suou]Mais cela se traduit par un contact\ndirect avec U-DO et U-DO invoque\nla peur primaire chez les êtres\nhumains.<f>
+8610:185,Suou,[Suou]Humans reject others. Those who\nare rejected are overcome with\nfear of isolation.<f>,[Suou]Les humains rejettent les autres.\nCeux qui sont rejetés sont\nsubmergés par la peur d'être\nisolés.<f>
+8610:187,Suou,[Suou]That fear is even stronger than\nthat of death since humans\nare weak.<f>,[Suou]Cette peur est encore plus forte\nque celle de la mort car les\nhumains sont faibles.<f>
+8610:189,Suou,"[Suou]If we had the original source of\nthe Lemegeton, then things\nmight be different.<f>","[Suou]Si nous avions la source d'origine\ndu Lemegeton, alors les choses\npourraient être différentes,<f>"
+8610:191,Suou,[Suou]but we are limited in what we\ncan do with this emulation that's\nbased on incomplete data.<f>,[Suou]mais nous sommes limités dans ce\nque nous pouvons faire avec cette\némulation basée sur des données\nincomplètes.<f>
+8610:193,Suou,"[Suou]And because of that deficiency,\nwe've already wasted one\ntransgenic type unit.<f>","[Suou]Et à cause de cette carence,\nnous avons déjà gaspillé une\nunité transgénique.<f>"
+8610:195,Shion,[Shion]Lemegeton?!<f>,[Shion]Lemegeton ?<f>
+8610:197,young Kevin,[young Kevin]The Realian consciousness unavoidably\nsuffers stress<f>,[jeune Kevin]La conscience du Realian souffre\ninévitablement de stress<f>
+8610:199,young Kevin,[young Kevin]since it acts as a wall to suppress the\nhuman fear of U-DO.<f>,[jeune Kevin]car elle agit comme un mur pour\nsupprimer la peur humaine d'U-DO.<f>
+8610:201,Suou,"[Suou]At any rate, we'll take care of\nthe problems. There's nothing\nto worry about.<f>","[Suou]Quoi qu'il en soit, nous nous\noccuperons des problèmes. Aucune\nraison de s'inquiéter.<f>"
+8610:203,Suou,"[Suou]A certain company has agreed\nto support us as well. Of course,\nit's all unofficial.<f>","[Suou]Une certaine entreprise a également\naccepté de nous soutenir. Bien sûr,\nce n'est pas officiel.<f>"
+8610:205,Margulis,"[Margulis]Vector, I presume. Is it safe?<f>","[Margulis]Vector, je suppose. Ce n'est pas\ndangereux ?<f>"
+8610:207,Suou,[Suou]All that matters are results.\nThat's the only thing any\nbusiness cares about.<f>,[Suou]Seuls les résultats comptent.\nC'est la seule chose qui intéresse\nles entreprises.<f>
+8610:209,Suou,"[Suou]But if that Lord Sergius learns of\nVector's involvement, he's not\ngoing to be happy.<f>","[Suou]Mais si ce Monseigneur Sergius\napprend l'implication de Vector,\nil ne sera pas content.<f>"
+8610:211,Margulis,[Margulis]Then he won't know. And we will have\na new master soon enough.<f>,[Margulis]Alors il ne saura rien. Et nous\naurons bientôt un nouveau maître.<f>
+8610:213,Suou,"[Suou]I'd be careful saying things like\nthat, commander. The walls have\nears, you know.<f>","[Suou]A votre place je serais plus\nprudent, Commandant. Les\nmurs ont des oreilles.<f>"
+8610:215,Shion,"[Shion]Dad, I can't believe you. You betrayed\nMom and me and everyone.<f>","[Shion]Papa, je ne peux pas croire ça. Tu\nas trahi Maman, moi et tout le\nmonde.<f>"

@@ -1,0 +1,48 @@
+# 1022 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+152 206 C'est impossible !
+215 272 Hé !\Mais qu'est-ce qui se passe ?!
+272 315 Je ne sais pas !
+315 416 C'est arrivé si soudainement.\Nous vérifions ça tout de suite!
+416 535 Alerte de l'état de KOS-MOS, niveau 1 !\Les connexions sont coupées !
+535 627 Merde !\Ca démarre tout seul !
+627 694 Le compte à rebours a déjà commencé!
+694 753 Mais qu'est-ce...?!
+782 847 Pourquoi si soudainement...?!
+1742 1835 Le compte à rebours ?!\Comment est-ce possible ?!
+2429 2515 Nous sommes\en urgence niveau 3.
+2515 2622 Cette liaison est réservée aux\utilisateurs de classes A et B.
+2622 2722 Utilisateurs de catégorie C,\veuillez réessayer plus tard.
+2775 2898 ...Oh, allez !\Pourquoi me faire ça maintenant !
+2915 2996 Quelqu'un aurait activé KOS-MOS...?
+3068 3135 Attends, mais c'est impossible.
+3144 3249 KOS-MOS n'est pas censée se\réveiller avant que j'ai pu\entrer les codes d'activation
+3249 3373 depuis ce terminal...\C'est la sécurité que nous avons intégrée.
+3440 3577 Ca...\Ca ne peut pas arriver...
+3577 3639 ...pas encore...!
+4109 4174 Ca arrive vraiment...
+4215 4305 C'est exactement comme\la dernière fois....
+4956 5026 Oh non ! Quoi encore ?!
+5283 5344 Quoi encore ?!
+5344 5432 Nous détectons une grosse\distorsion spatiale devant nous !
+5432 5493 Une masse énorme est en train de sortir !
+5493 5523 Impossible !
+5523 5610 Nous sommes toujours\en dehors de la zone de la colonne ! C'est...
+5610 5715 Il y a une brèche dans\la structure géodésique de l'U.M.N. !
+5715 5836 La cible... Il semble qu'elle intéragisse\d'une façon ou d'une autre avec l'U.M.N. !
+5836 5900 C'est un piratage ?!\Impossible ?!
+5900 6016 Fluctuations massives de la\gravité ! Formation d'anomalies\de surface dans l'espace-temps !
+6016 6085 Impossible !\Ca défie toutes les lois de la physique !
+6085 6176 Calcul de la masse... Les chiffres\sont complètement incohérents !
+6176 6266 Je ne peux pas obtenir de résultats précis !\En tout cas, c'est énorme !
+6266 6294 L'amplitude...!
+6301 6380 ...On dirait un raz-de-marée !
+6380 6452 Ca se rapproche !\Elle entre dans l'espace normale !
+6452 6467 Capitaine !!
+6467 6487 -- Capitaine !!\Capitaine !!
+6534 6598 Droit devant !!
+6598 6663 Les Gnosis !!
+8604 8729 Passage en alerte de sécurité 1.\Virgil, amène ton équipe au secteur D.
+8729 8821 Empêche les ennemis\d'entrer dans la salle du réacteur.
+9038 9127 Ils partent au combat\sans unité A.G.W.S.
+9127 9277 De braves petits soldats... Ca me donne\presque envie de pleurer, tiens...
+9277 9369 On va voir comment ils s'en\tirent en tant que boucliers.

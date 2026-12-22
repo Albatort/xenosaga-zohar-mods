@@ -1,0 +1,43 @@
+id,context,original,text
+1250:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1250:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1250:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1250:116,Allen,"[Allen]<l4>Oh, Chief! It's almost time, isn't it? We're \ngoing to infiltrate the <kCAT Testing Grounds>. \nThe others should show up once it gets dark, \nso let's wait here in the hotel until then.<w45>","[Allen]<l6>Oh, Chef ! Il est presque l'heure d'y aller,\nnon ? Nous allons nous infiltrer dans le\n<kbâtiment des Technologies de Pointe>.\nLes autres vont nous rejoindre à la tombée\nde la nuit, alors restons un peu à l'hôtel\nen attendant.<w45>"
+1250:117,"extalk.KeyWait, keyword of a <k...> tag",CAT Testing Grounds,bâtiment des Technologies de Pointe
+1250:118,Allen,[Allen]<l2>Miyuki should be helping\nus out on site.<w45>,[Allen]<l2>Miyuki devrait nous aider\nune fois sur place.<w45>
+1250:119,Allen,[Allen]<l4>I think it'd be best if we don't\nleave the hotel together.\nIt'll cut down on drawing attention\nto us. Is that all right?<f>,[Allen]<l4>Je pense qu'il serait préférable\nde quitter l'hôtel séparément\npour ne pas attirer l'attention.\nC'est d'accord ?<f>
+1250:120,Allen,"[Allen]<l2>Then we'll wait for nightfall, until\nthe start of the mission.<w45>",[Allen]<l3>Alors nous n'avons plus qu'à\nattendre la tombée de la nuit\npour commencer notre mission.<w45>
+1250:121,Allen,"[Allen]<l4>If you need to get ready,\nnow would be a good time.<w15>\nPlease don't do anything to\nattract attention!<w45>",[Allen]<l4>C'est le moment ou jamais de\nvous préparer.<w15> Ne faites rien\nqui pourrait attirer l'attention\nsur nous !<w45>
+1250:122,Farrin,[Farrin]<l3>Please board the elevator\nand it will take you to\nyour room <kautomatically>.<w45>,[Farrin]<l3>Veuillez monter dans l'ascenseur et\nil vous emmènera <kautomatiquement>\njusqu'à votre chambre.<w45>
+1250:123,"extalk.KeyWait, keyword of a <k...> tag",automatically,automatiquement
+1250:124,Farrin,[Farrin]<l3>This state-of-the-art gondola elevator\nis the pride of Möbius Hotel.<w15> It provides\na completely private space for our guests.<w45>,[Farrin]<l3>Cet ascenseur dernier cri fait la fierté\nde l'Hôtel Möbius.<w15> Il fournit une discrétion\ntotale pour nos invités.<w45>
+1250:128,Giddy,[Giddy]<l4>Ms. Shion Uzuki? We have a\nreservation for you.<w15> All\nexpenses have already been\npaid for by <kVector Industries>.<w45>,[Giddy]<l4>Melle Shion Uzuki ? Nous avons\nune réservation pour vous.<w15> Tous\nles frais ont déjà été réglés\npar <kVector Industries>.<w45>
+1250:130,Giddy,"[Giddy]<l4>Oh, excuse me!<w15> It's actually\nlisted as being paid for by Vector\nIndustries Second R&D Division\nemployee Mr. Allen Ridgeley.<w45>","[Giddy]<l4>Oh, excusez-moi !<w15> C'est en fait\nun employé de la Seconde Division\nR&D de Vector Industries du nom\nd'Allen Ridgeley qui a tout payé.<w45>"
+1250:134,Hermie,"[Hermie]<l4>My <kgrandmother> said she really\nwanted to see the Federation capital\nplanet, so I brought her here, but\nnow we've gotten separated.<w45>","[Hermie]<l5>Ma <kgrand-mère> disait vouloir\nvisiter la planète capitale de la\nFédération, alors nous sommes\nvenus, mais elle m'a faussé\ncompagnie.<w45>"
+1250:135,"extalk.KeyWait, keyword of a <k...> tag",grandmother,grand-mère
+1250:136,Hermie,"[Hermie]<l3>My grandmother's name?<w15>\nIt's Paola.<w15> She loves to fool\naround, so I'm worried about her.<w45>",[Hermie]<l3>Comment s'appelle ma grand-mère ?<w15>\nPaola.<w15> Elle adore faire des bêtises\nalors je suis plutôt inquiet.<w45>
+1250:137,Hermie,"[Hermie]<l2>If you find her, please\ngrab her for me.<w45>","[Hermie]<l2>Si vous la trouvez, pouvez-vous\nme la ramener s'il vous plaît ?<w45>"
+1250:138,Hermie,[Hermie]<l2>Hmm.<w15> Where did\n<kGrandma Paola> go?<w45>,[Hermie]<l2>Hum.<w15> Où est allée\n<kgrand-mère Paola> ?<w45>
+1250:139,"extalk.KeyWait, keyword of a <k...> tag",Grandma Paola,grand-mère Paola
+1250:140,Hermie,"[Hermie]<l4>What am I going to do\nwith you, Grandma?!<w15>\nStop causing trouble for\nother people!<w45>","[Hermie]<l4>Que vais-je faire\nde toi, Mamie ?!<w15>\nArrête d'embêter\ntout le monde!<w45>"
+1250:141,Paola,"[Paola]<l4>Yes, yes, I hear you.<w15> But,\nyou know, there's a <ksecret>\neven that waterway employee\nhasn't noticed!<w45>","[Paola]<l4>Oui, oui, j'ai compris.<w15> Mais,\ntu sais, il y a un <ksecret>\nque même cet ouvrier n'a pas\nremarqué !<w45>"
+1250:143,Hermie,"[Hermie]<l2>That's enough, Grandma!<w15>\nDon't cause any more trouble!<w45>","[Hermie]<l2>Ca suffit, Mamie !<w15>\nEvite de t'attirer des ennuis !<w45>"
+1250:144,Paola,"[Paola]<l4>It's true.<w15> I heard a rumor\nthat if you break what's at the\nend of that aqueduct, something\nwill come out!<w45>",[Paola]<l4>Mais c'est vrai.<w15> La rumeur court\nqu'on peut trouver un trésor si\non détruit ce qu'il y a au bout\nde l'aqueduc !<w45>
+1250:146,Mahsa,[Mahsa]<l4>I came to this planet because\nmy husband wanted me to see\nhis <kworkplace>.<w15> It's pretty\nnice here.<w60>,[Mahsa]<l4>Je suis venue sur cette planète\ncar mon mari voulait que je vois\nson <klieu de travail>.<w15> Et je dois\navouer que c'est plutôt jolie.<w60>
+1250:147,"extalk.KeyWait, keyword of a <k...> tag",workplace,lieu de travail
+1250:148,Mahsa,"[Mahsa]<l3>Plus, I'm getting to tour the\ncapital planet for the first\ntime. I'm glad I came.<w45>","[Mahsa]<l3>En plus, je vais visiter la planète\ncapitale pour la première fois.\nJe suis ravie d'être venue.<w45>"
+1250:152,"talk.Msg, talk window",Something is stuck.,Il y a quelque chose de coincé.
+1250:153,"talk.Msg, talk window",Kick it?<f>,Le décoincer ?<f>
+1250:154,C.A.T. Testing Ground Information Board,[C.A.T. Testing Ground Information Board]Display the information?<f>,[Panneau d'Affichage du Terrain d'Essai des T.P.]Afficher les informations ?<f>
+1250:155,C.A.T. Testing Ground Information Board,[C.A.T. Testing Ground Information Board]The Consolidated Advanced Technology\nTesting Ground is located east of the\ncity area.,[Panneau d'Affichage du Terrain d'Essai des T.P.]Le Terrain d'Essai des Technologies de Pointe\nest situé à l'Est de la ville.
+1250:156,C.A.T. Testing Ground Information Board,[C.A.T. Testing Ground Information Board]Canceled information display.,[Panneau d'Affichage du Terrain d'Essai des T.P.]Annulation de l'affichage des informations.
+1250:157,Allen,"[Allen]<l3>Chief!<w45> Before we go to the Consolidated\nAdvanced Technology Testing Ground, I have\nsome information for you!<w45>","[Allen]<l3>Chef !<w45> Avant de nous rendre au bâtiment\ndes Technologies de Pointe, j'ai des\ninformations à vous donner !<w45>"
+1250:158,Shion,[Shion]<l1>Information?<w15> What is it?<w45>,[Shion]<l1>Quels genres d'informations ?<w45>
+1250:159,Allen,"[Allen]<l3>It's not that I don't trust\nMiyuki, but you know what\nthat place is like!<w45>","[Allen]<l4>Ce n'est pas que je ne fais pas\nconfiance à Miyuki, mais vous\nsavez qu'il pourrait y avoir du\ngrabuge !<w45>"
+1250:160,Allen,[Allen]<l3>It'll give us an advantage\nin battle in case we still wind\nup having to fight!<w45>,[Allen]<l2>Ca nous donnera un avantage au\ncas où on devrait se battre !<w45>
+1250:161,Allen,"[Allen]<l1>Well, that's about it.<w45>",[Allen]<l1>C'est à peu près tout.<w45>
+1250:162,Allen,"[Allen]<l3>I've got an idea!<w15> I'll give you\nmy skill points, so go ahead and try\nthem out!<w45>",[Allen]<l3>J'ai une idée !<w15> Et si je vous\ndonnais mes points de compétences\npour que vous puissiez essayer !<w45>
+1250:163,"talk.Sys, system window",Shion received 20 skill points from Allen!,Shion reçoit 20 PC de la part d'Allen !
+1250:164,Allen,"[Allen]<l4>Also, Chief, I've sent this\nexplanation to your database.\nJust in case you want to\nhear it again!<w45>","[Allen]<l5>Une dernière chose, Chef. J'ai\nenvoyé ces explications dans votre\nbase de données (BDD) au cas où\nvous voudriez les consulter de\nnouveau !<w45>"
+1250:186,"talk.Msg, talk window",Go to room 701?,Aller dans la chambre 701 ?
+1250:187,"extalk.Msg, balloon",Press <○>!<f>,Appuyez sur <○> !<f>

@@ -1,0 +1,12 @@
+id,context,original,text
+9130:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+9130:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+9130:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+9130:116,Wilhelm,"[Wilhelm]Stubborn, aren't we? How long\ncan you stand it?<f>",[Wilhelm]Quel entêtement ! Combien de\ntemps pourras-tu supporter ça ?<f>
+9130:118,Shion,[Shion]Aaaaaaaaaaaaaaaah!<f>,[Shion]Aaaaaaaaaaaaaaaah !<f>
+9130:120,Allen,[Allen]Chief!<f>,[Allen]Chef !<f>
+9130:122,Allen,"[Allen]Stop! Stop it! If you don't stop,\nshe'll...<f>","[Allen]Arrêtez ! Arrêtez ça ! Si vous\nn'arrêtez pas, elle va...<f>"
+9130:124,Allen,[Allen]KOS-MOS! Help her! Hurry!<f>,[Allen]KOS-MOS ! Aide-là ! Vite !<f>
+9130:128,Wilhelm,"[Wilhelm]Mary, I forbid you to interfere, \nunderstand?<f>","[Wilhelm]Marie, je t'interdis\nd'intervenir, compris ?<f>"
+9130:132,Allen,"[Allen]KOS-MOS, what's wrong?!\nHurry!<f>","[Allen]KOS-MOS, qu'est-ce qui ne va\npas ? Vite !<f>"
+9130:134,Wilhelm,[Wilhelm]You're wasting your breath. Mary\nunderstands what must be done\nto save this universe.<f>,[Wilhelm]Tu te fatigues pour rien. Marie\nconnaît les sacrifices à faire\npour sauver cet univers.<f>

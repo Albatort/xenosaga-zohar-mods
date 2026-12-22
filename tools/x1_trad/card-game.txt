@@ -1,0 +1,673 @@
+## Les codes de début ({0b}{19 03}{0d 00}...) sont repris seuls de l'original. $N, $B, $R, $O, $X, $T, $S, $C : voir MACROS.
+Finished opening cards?{00} = Fini d'ouvrir ?{00}
+You don't have any card packs to open. = Vous n'avez aucun paquet à ouvrir.
+Open = Ouvrir
+Open  = Ouvrir 
+Okay = OK
+Number of packs:  = Paquets : 
+You can only hold up to 3 identical cards. = Vous pouvez garder 3 cartes identiques au plus.
+ cards sold at  =  cartes vendues à 
+Please select a deck to load. = Choisissez un deck à charger.
+Is this deck okay? = Ce deck vous convient ?
+Select deck to save in. = Sauvegarder dans quel deck ?
+Select deck to load. = Charger quel deck ?
+PM Card A = Carte PM A
+PM Card B = Carte PM B
+PM Card C = Carte PM C
+PM Card D = Carte PM D
+PM Card E = Carte PM E
+PM Card F = Carte PM F
+PM Card G = Carte PM G
+PM Card H = Carte PM H
+PM Card I = Carte PM I
+PM Card J = Carte PM J
+PM Card K = Carte PM K
+PM Card L = Carte PM L
+PM Card M = Carte PM M
+PM Card N = Carte PM N
+PM Card O = Carte PM O
+PM Card P = Carte PM P
+PM Card Q = Carte PM Q
+Starter Set = Pack initial
+Card Pack {#82}1 = Paquet {#82}1
+Card Pack {#82}2 = Paquet {#82}2
+Cards to be discarded: = Cartes à défausser :
+Where do you want to put it? = Où voulez-vous la poser ?
+ Please select a Lv10 Shion. =  Choisissez une Shion Nv10.
+ Please select a card to be returned to the hand. =  Choisissez une carte à reprendre en main.
+ Please select a card to be added to the hand. =  Choisissez une carte à prendre en main.
+ Please select a card to discard from the hand. =  Choisissez une carte de la main à défausser.
+ Please select a card to be replaced. =  Choisissez la carte à remplacer.
+ Please select a card to recover its HP. =  Choisissez la carte à soigner.
+ Please select a card to double its ATK. =  Choisissez la carte dont doubler l'ATQ.
+ Please select a card to attack. =  Choisissez la carte à attaquer.
+ Please select a card to down. =  Quelle carte mettre à terre ?
+ Please select a card to remove down status. =  Choisissez la carte à terre à relever.
+ Please select a card to be discarded. =  Choisissez la carte à défausser.
+ Please select a weapon card to be discarded. =  Choisissez la carte Arme à défausser.
+ Please select a card to return to the standby area. =  Choisissez une carte à ramener en zone d'attente.
+ １P will draw a card. =  １P pioche une carte.
+ １P can exchange a card in their hand. =  １P peut échanger une carte en main.
+ １P can move the battle cards on the field. =  １P peut déplacer ses cartes Combat.
+ １P can use a battle or situation card. =  １P peut poser Combat ou Situation.
+ １P can use an event card or the card text. =  １P peut jouer un Événement ou un effet.
+ １P can use an event card. =  １P peut jouer un Événement.
+ ２P can use an event card. =  ２P peut jouer un Événement.
+ Engaging in battle. =  Le combat commence.
+ ２P will draw a card. =  ２P pioche une carte.
+ ２P can exchange a card in their hand. =  ２P peut échanger une carte en main.
+ ２P can move the battle cards on the field. =  ２P peut déplacer ses cartes Combat.
+ ２P can use a battle or situation card. =  ２P peut poser Combat ou Situation.
+ ２P can use an event card or the card text. =  ２P peut jouer un Événement ou un effet.
+Phase Error = Erreur phase
+Placement Error = Erreur de pose
+Move Error = Erreur dépl.
+Command Error = Erreur ordre
+Placement/Usage Error = Erreur pose/usage
+End of Phase = Fin de phase
+Event Block = Blocage
+Use Card Effect = Effet de carte
+Select Card = Choix carte
+Exchange Cards = Echange cartes
+Use Text Effect = Effet du texte
+Congratulations! = Bravo !
+You can't use this card = Cette carte ne peut pas
+in this phase. = servir ici.
+You can't put this card on = On ne peut pas la poser
+the field in this phase. = dans cette phase.
+You already have a battle = Il y a déjà une carte
+#em_mess011_txt = {0b}{19 03}{0d 00}Combat en jeu.
+This battle card is limited = Cette carte Combat : une
+to one per turn. = seule par tour.
+You already have a situation = Il y a déjà une carte
+#em_mess015_txt = {0b}{19 03}{0d 00}Situation.
+This situation card is = Carte Situation : une
+limited to one per turn. = seule par tour.
+There is no open space = Il n'y a pas de place
+to put the card. = pour la carte.
+You have no playable cards. = Aucune carte jouable.
+End of phase. = Fin de phase.
+There are cards still = Il reste des cartes
+available to play. = jouables.
+The requirements to use = Les conditions de cette
+this card are not met. = carte manquent.
+You can't move any cards = Déplacement impossible :
+due to a card effect. = effet de carte.
+You can't use this card's text. = L'effet est inutilisable.
+You can't use this card's = L'effet est inutilisable
+text at this time. = pour l'instant.
+Skipping battle phase = Pas de combat :
+You can't put two of these = On ne peut pas en poser
+cards on the field. = deux sur le terrain.
+You can only exchange cards = Échange possible seulement
+inside the battlefield. = en zone de combat.
+Block your opponent's = Bloquer l'Événement
+event card? = adverse ?
+Using this card's effect. = Effet de cette carte.
+Is this card okay? = Cette carte ?
+Throw away this card? = Défausser la carte ?
+Add this card to your hand? = Prendre cette carte en main ?
+You don't have any cards = Vous n'avez aucune carte
+to play in this phase. = à jouer ici.
+Event successful. = Effet réussi.
+You can use this card's effect. = L'effet de la carte agit.
+Event blocked. = Effet bloqué.
+This event has been blocked. = Cet Événement est bloqué.
+This card has been discarded. = Carte défaussée.
+Is this hand okay? = Cette main va ?
+You have 3 more chances to = Encore 3 essais pour
+You have 2 more chances to = Encore 2 essais pour
+You have 1 more chance to = Encore 1 essai pour
+exchange your initial hand. = échanger votre main.
+Executing this card's text. = Effet de la carte en cours.
+The text effect has been lost. = L'effet du texte est perdu.
+You can't use a card's text = Pas d'effet pour une carte
+while it is down. = à terre.
+End this phase? = Finir la phase ?
+#em_mess901_txt = \u3000\u3000{0c 80 40 40}○ $NOui\u3000{0d 00}{0c 40 40 80}× $NNon
+#em_mess903_txt = \u3000{0c 80 40 40}○ $NGarder\u3000{0c 40 40 80}× $NChanger
+Ending this phase. = Fin de la phase.
+#em_mess990_txt = {0b}{19 03}{0d 01}P gagne.
+#em_mess991_txt = {0b}{19 03}{0d 02}P gagne.
+Cards to be discarded: ２ = Cartes à défausser : ２
+Cards to be discarded: １ = Cartes à défausser : １
+Block this event? = Bloquer l'effet ?
+Event blocked. Block further? = Bloqué. Bloquer encore ?
+#cgp_block_select_card_hint = $NSi oui, choisir : {0d 04}{0c 80 40 40}○ $NNon : {0d 04}{0c 40 40 80}×
+Help Index = Index
+Topics = Sujets
+#card_deck_chk_card_prompt_accept_cancel = {0d 04}{0c 80 40 40}○ $NValider\u3000{0d 04}{0c 40 40 80}× $NAnnuler
+#card_play_sound1_yes_no = {0d 02}{0c 80 40 40}○ $NOui\u3000{0d 02}{0c 40 40 80}× $NNon
+#mode_end_mess1 = {0d 04}{0c 80 40 40}○ $NQuitter\u3000{0d 04}{0c 40 40 80}× $NRester
+#mode_end_mess3 = {0d 04}{0c 80 40 40}○ $NQuitter\u3000{0d 04}{0c 40 40 80}× $NRester
+#mode_cont_mess0 = {0d 04}{0c 80 40 40}○ $NRester\u3000{0d 04}{0c 40 40 80}× $NQuitter
+#mode_cont_mess1 = {0d 04}{0c 80 40 40}○ $NValider\u3000{0d 04}{0c 40 40 80}× $NChanger
+Finished? = Terminé ?
+Do you wish to exit the game? = Quitter la partie ?
+Load deck on 1P side = Deck du côté 1P
+Load deck on 2P side = Deck du côté 2P
+Junk = Junk
+ Options =  Options
+   End Phase =    Fin phase
+ Game Over =  Fin partie
+1P: Auto = 1P : Auto
+1P: Manual = 1P : Manuel
+2P: Auto = 2P : Auto
+2P: Manual = 2P : Manuel
+ Turn indicator on =  Tour affiché
+ Turn indicator off =  Tour masqué
+Auto spin off = Rotation non
+Auto spin on = Rotation oui
+ Game =  Jeu
+ Card =  Cartes
+ Exit =  Quitter
+Exhibition = Exhibition
+Tournament = Tournoi
+2P Battle = Duel 2J
+Change BG = Décor
+Create deck = Créer deck
+Open card = Ouvrir
+View cards = Voir cartes
+Tutorial = Tutoriel
+Help = Aide
+ Help =  Aide
+Exit game? = Quitter ?
+The prize is 1 Card Pack if you stop here. = En arrêtant là, vous gagnez 1 paquet.
+The prize is 2 Card Packs if you stop here. = En arrêtant là, vous gagnez 2 paquets.
+The prize is 3 Card Packs if you stop here. = En arrêtant là, vous gagnez 3 paquets.
+The prize is 4 Card Packs if you stop here. = En arrêtant là, vous gagnez 4 paquets.
+Select an opponent. = Choisissez un adversaire.
+Is this ok? = D'accord ?
+Entering the second round. = Deuxième tour.
+Entering the third round. = Troisième tour.
+Entering the fourth round. = Quatrième tour.
+Entering the final round. = Finale.
+Congratulations. Your prize is:  = Bravo. Vous gagnez : 
+１ Promotional Card = １ carte promotionnelle
+Tuned Circuit = Réglage des circuits
+Sorry, you lost. Your prize is:  = Perdu. Vous gagnez : 
+Nothing. = Rien.
+Your prize is 1 Card Pack {#82}1. = Vous gagnez 1 paquet {#82}1.
+Your prize is 1 Card Pack {#82}2. = Vous gagnez 1 paquet {#82}2.
+Exit deck building mode? = Quitter la création de deck ?
+Load deck? = Charger un deck ?
+Save Mode = Sauvegarde
+1P Deck = Deck 1P
+2P deck = Deck 2P
+Game play = Partie
+Text error = Erreur texte
+#card_play_sound1_card_menu_mess_txt00 = Jouer aux cartes, en trois modes : Exhibition, Duel à 2 joueurs et Tournoi. La touche SELECT ouvre l'aide à tout moment de la partie.
+Create decks, unseal cards, and view cards. = Créer un deck, ouvrir ou voir ses cartes.
+#card_play_sound1_card_menu_mess_txt02 = Tutoriel et manuel du jeu de cartes. En partie, la touche SELECT répond à vos questions.
+Quit Xeno Card. = Quitter.
+Play a single-player card game. = Une partie à un joueur.
+Play a single elimination tournament against five players. = Un tournoi éliminatoire contre cinq joueurs.
+Play a card game with two players. = Une partie à deux joueurs.
+Select the 40 cards you will use in the game. = Choisir les 40 cartes de votre deck.
+Open card box or card pack. = Ouvrir boîte ou paquet.
+View your cards. = Voir ses cartes.
+Change the background. = Changer le décor.
+Change the game mat. = Changer le tapis.
+This is the card game tutorial. = Le tutoriel du jeu de cartes.
+#card_play_sound1_card_menu_mess_txt31 = Le manuel du jeu de cartes. En partie, la touche SELECT répond à vos questions.
+#card_play_sound1_card_exit_mess_txt00 = Ouvre l'aide. La touche SELECT explique\nla phase en cours.
+#card_play_sound1_card_exit_mess_txt02 = Termine la phase. La touche □ aussi.
+Exit game. = Quitter.
+#card_play_sound1_card_exit_mess_txt01 = Déroulement des phases\nManuel : chaque étape.\nAuto : saute les phases vides.
+#card_play_sound1_card_exit_mess_txt10 = Déroulement des phases (P1)\nManuel : chaque étape.\nAuto : saute les phases vides.
+#card_play_sound1_card_exit_mess_txt11 = Déroulement des phases (P2)\nManuel : chaque étape.\nAuto : saute les phases vides.
+#card_play_sound1_card_exit_mess_txt12 = Indicateur de tour\nAffiché : conseillé aux débutants.\nMasqué : l'indicateur n'apparaît plus.
+#card_play_sound1_card_exit_mess_txt13 = Dans le duel à deux, le tapis pivote vers le joueur dont c'est le tour.
+You do not have enough cards. = Il manque des cartes.
+You do not have enough cards to make a deck. = Pas assez de cartes pour un deck.
+You can't add any more cards to the deck. = Le deck est complet.
+This card can't be placed in the deck because the card has not been acquired. = Vous ne possédez pas cette carte : elle ne peut pas aller dans le deck.
+There are 3 of the same cards already in the deck. You can't add any more to the deck. = Le deck contient déjà 3 exemplaires de cette carte : impossible d'en ajouter.
+１P Draw Phase = １P : Pioche
+１P Move Phase = １P : Mouvement
+１P Set Phase = １P : Pose
+１P Event Phase = １P : Événement
+１P Block Phase = １P : Blocage
+１P Battle Phase = １P : Combat
+１P Adjust Phase = １P : Ajustement
+２P Draw Phase = ２P : Pioche
+２P Move Phase = ２P : Mouvement
+２P Set Phase = ２P : Pose
+２P Event Phase = ２P : Événement
+２P Block Phase = ２P : Blocage
+２P Battle Phase = ２P : Combat
+２P Adjust Phase = ２P : Ajustement
+Player 1 wins = Joueur 1 gagne
+Player 2 wins = Joueur 2 gagne
+Drawing card. = Pioche.
+You can't place any more cards. = Il n'y a plus de place.
+The requirements of the battlefield are not met. = Conditions de la zone de combat non remplies.
+#card_play_sound1_card_play_d_mess_txt03 = \\13{19 03}{0d 00}Conditions du terrain non remplies.
+The requirement of the discarded card are not met. = Conditions de défausse non remplies.
+You can't place this card because the same card is already on the field. = La même carte est déjà sur le terrain : pose impossible.
+You can't play this card in this phase. = Carte injouable dans cette phase.
+You can't play in this phase. = Rien à jouer ici.
+You have no cards to play. = Aucune carte à jouer.
+Too many cards in your hand. = Trop de cartes en main.
+Select card to discard. = Carte à défausser ?
+WHAT IS XENO CARD? = QU'EST-CE QUE C'EST ?
+CONTROLS = COMMANDES
+CARD OUTLINE = LES CARTES
+GAME PROGRESSION = DEROULEMENT
+GAME PROGRESSION: PHASE = DEROULEMENT : PHASE
+GAME PROGRESSION: TURN = DEROULEMENT : TOUR
+CARD POSITIONING = PLACER LES CARTES
+DECK = DECK
+LOST PILE = PILE LOST
+HAND = MAIN
+JUNK PILE = PILE JUNK
+STANDBY AREA = ZONE ATTENTE
+SITUATION AREA = ZONE SITUATION
+BATTLEFIELD = ZONE DE COMBAT
+FIELD = TERRAIN
+CARD = CARTE
+BATTLE CARD = CARTE COMBAT
+EVENT CARD = CARTE EVENEMENT
+SITUATION CARD = CARTE SITUATION
+#card_disp_title3_03_txt = CARTE EVENEM.
+#card_disp_title3_04_txt = CARTE SITUAT.
+DETAILS = DETAILS
+TYPES = TYPES
+NAMES = NOMS
+ATTRIBUTES = ATTRIBUTS
+REQUIREMENTS = CONDITIONS
+COST = COUT
+ATK = ATQ
+ATTACK TYPE = TYPE D'ATTAQUE
+TEXT = TEXTE
+HOW TO PLAY = COMMENT JOUER
+1P AND 2P TURNS = TOURS 1P ET 2P
+DRAW PHASE = PHASE PIOCHE
+MOVE PHASE = PHASE MOUVEM.
+EVENT PHASE = PHASE EVENEM.
+SET PHASE = PHASE POSE
+BLOCK PHASE = PHASE BLOCAGE
+BATTLE PHASE = PHASE COMBAT
+ADJUST PHASE = PHASE AJUSTEM.
+SPECIAL CARD = CARTE SPECIALE
+BATTLE CARD: WEAPONS = CARTE COMBAT : ARMES
+BATTLE CARD: GNOSIS = CARTE COMBAT : GNOSIS
+TERMINOLOGY = LEXIQUE
+PENETRATE = PENETRATION
+DOWN = TERRE
+E MARK = SIGNE E
+EVENT BLOCK = BLOCAGE
+OPENING CARDS = OUVRIR
+VIEWING CARDS = VOIR
+CREATING DECKS = CREER UN DECK
+SAVING DECKS = GARDER UN DECK
+2-PLAYER BATTLE = DUEL A DEUX
+SELECTING DECKS = CHOISIR UN DECK
+XENO CARD OUTLINE = LE JEU XENO CARD
+CARDS = CARTES
+SPECIAL CARDS = CARTES SPEC.
+OTHERS = DIVERS
+## Pages d'aide : lignes repliées par le script ; "> 1/3" est la dernière ligne de la page
+@@ card_disp_help1_01_txt
+Un jeu de cartes à collectionner tiré de l'univers de Xenosaga.
+
+Avec plus de 140 cartes, créez votre série de 40 (un "deck") et affrontez un adversaire muni du sien.
+
+Jouez-y pour explorer encore l'univers de Xenosaga !
+@@ card_disp_help1_02_txt
+$O: choisir, prendre ou poser une carte, utiliser son pouvoir.
+$X: annuler.
+{0c 40 ff 40}△ $N: détails de la carte choisie.
+{0c c0 28 68}□ $N: finir la phase.
+
+$BSTART $N: ouvrir le menu.
+$BSELECT $N: ouvrir l'aide.
+@@ card_disp_help1_03_txt
+Il y a trois grands groupes de cartes.
+
+$BCarte Combat$N : elle livre les combats.
+
+$BCarte Événement$N : elle aide vos cartes ou gêne l'adversaire.
+
+$BCarte Situation$N : même rôle, mais son effet reste sur le terrain.
+@@ card_disp_help1_04_txt
+Le jeu avance par phases et par tours.
+
+Le type d'une carte dit où la jouer. Le premier joueur à court de cartes dans son deck perd.
+> 1/3
+@@ card_disp_help1_05_txt
+Une phase est une étape du jeu : piocher, déplacer, poser, combattre...
+
+La phase en cours est affichée pendant la partie. En bleu, celles du joueur 1 (phase P1) ; en rouge, celles du joueur 2 (phase P2).
+> 2/3
+@@ card_disp_help1_06_txt
+Un tour est un cycle complet de phases.
+
+Votre tour et celui de l'adversaire en forment un.
+> 3/3
+@@ card_disp_help2_01_txt
+Le tapis offre bien des places, mais chaque carte a sa zone.
+
+Les deux côtés du tapis sont identiques.
+
+Les explications qui suivent valent pour le côté P1. On joue en posant des cartes sur le terrain selon la phase.
+@@ card_disp_help2_02_txt
+Le deck, mélangé, est posé face cachée sur DECK.
+
+On pioche en principe une carte par tour. Si le deck est touché, autant de cartes que de points de dégâts passent dans la pile LOST.
+
+Le but : épuiser le deck de l'adversaire.
+@@ card_disp_help2_03_txt
+La zone LOST reçoit, face cachée, les cartes que le deck perd sous les attaques adverses ou pour payer le coût d'une action.
+
+Quand un effet regarnit le deck, les cartes viennent de cette pile.
+@@ card_disp_help2_04_txt
+Votre main est placée sur HAND. Elle compte six cartes au départ.
+
+À chaque tour, vous piochez une carte, puis jouez avec celles de votre main.
+
+À la fin du tour, la main est limitée à six cartes : il faut défausser celles qui sont en trop.
+@@ card_disp_help2_05_txt
+La zone JUNK reçoit les cartes défaussées.
+
+S'y placent, face visible, les cartes détruites, les Événements joués et le surplus de la main.
+@@ card_disp_help2_06_txt
+La zone d'attente est la première étape des cartes Combat au sortir de la main.
+
+Une carte Combat normale ne se pose que là.
+
+Quatre cartes au plus y tiennent : choisissez bien.
+@@ card_disp_help2_07_txt
+Les cartes Situation se posent ici.
+
+Quatre cartes au plus y tiennent : choisissez bien.
+@@ card_disp_help2_08_txt
+Les cartes Combat agissent dans la zone de combat. Toute carte posée ici se bat automatiquement.
+
+On y voit leurs HP, leur ATQ et un compteur pour celles qui attaquent un tour sur deux.
+@@ card_disp_help2_09_txt
+Hors main, JUNK, deck et LOST, tout le tapis forme le "terrain".
+
+Y placer une carte de sa main, c'est la "poser sur le terrain".
+@@ card_disp_help3_01_txt
+Il y a trois types de cartes, chacun avec son usage.
+
+Voyons cela en détail.
+@@ card_disp_help3_02_txt
+Les cartes Combat livrent les combats.
+
+Leur nombre sur le terrain décide des cartes jouables.
+
+$R(Voir Carte : Conditions)
+
+$NElles vont en zone d'attente ou de combat, et peuvent se déplacer.
+
+Sans elles, impossible de jouer à Xeno Card.
+@@ card_disp_help3_03_txt
+Précieuse, la carte Événement peut rendre des HP à vos cartes ou gêner l'adversaire.
+
+Ses usages sont nombreux. Une fois jouée, elle va dans la pile JUNK.
+@@ card_disp_help3_04_txt
+Comme l'Événement, la carte Situation peut soigner vos cartes ou gêner l'adversaire.
+
+Elle se pose en zone Situation. L'Événement part aussitôt en pile JUNK ; la Situation, elle, reste sur le terrain.
+@@ card_disp_help3_05_txt
+Voici ce qui est écrit sur les cartes.
+
+Toutes indiquent :
+$BType\nNom\nCondition\nCoût\nTexte
+
+$NLes cartes Combat ont aussi :
+$BAttribut\nHP\nATQ\nType d'attaque
+@@ card_disp_help3_06_txt
+Le type de la carte : Combat, Événement ou Situation.
+
+$R(Voir Carte : Combat)
+(Voir Carte : Événement)
+(Voir Carte : Situation)
+@@ card_disp_help3_07_txt
+Le nom de la carte. Un deck contient trois cartes du même nom au plus.
+
+Si une carte Combat porte un nom propre (Ziggy, Shion...), une seule peut être sur le terrain.
+
+Détruite ou retirée du terrain, elle peut être remplacée.
+@@ card_disp_help3_08_txt
+Chaque carte Combat a un attribut, signalé par une icône :
+   ＝$B"H" $NHumain
+    Shion et les autres.
+   ＝$B"M" $NMécanique
+    A.G.W.S. et vaisseaux.
+   ＝$B"G" $NGnosis
+    Les Gnosis.
+   ＝$B"R" $NRealian
+    MOMO et les Realians.
+   ＝$B"W" $NArme
+    S'ajoute à une\n    autre carte.
+   ＝$B"U" $NInconnu
+    Nature inconnue.
+@@ card_disp_help3_09_txt
+Une carte exige certaines conditions pour être jouée.
+
+Des attributs les indiquent : il faut des cartes de ces attributs dans votre zone de combat ou d'attente.
+
+Ainsi, une Shion Nv 10 demande trois cartes "H" dans ces zones.
+> 1/2
+@@ card_disp_help3_10_txt
+Il y a des cas spéciaux.
+
+La carte Bunnie, à droite,
+montre une condition\nprésentée ainsi :
+
+N'importe quel attribut convient. Il faut ici deux cartes Combat sur le terrain, quelles qu'elles soient. Parfois, la condition est dans le texte : lisez bien.
+> 2/2
+@@ card_disp_help3_11_txt
+Jouer une carte a un coût.
+
+Le chiffre à côté de "cost" est le nombre de cartes qui passent du deck à la pile LOST. Prudence : à court de cartes, vous perdez.
+@@ card_disp_help3_12_txt
+La résistance des cartes Combat est indiquée par "HP".
+
+Elle baisse à chaque attaque. À zéro, la carte est détruite et va dans la pile JUNK.
+
+Pensez à rendre des HP à vos cartes. Le chiffre inscrit sur la carte est le maximum.
+@@ card_disp_help3_13_txt
+ATK est la puissance d'attaque.
+
+Ce chiffre donne les dégâts que la carte inflige.
+
+Ils réduisent les HP des cartes ou le deck de l'adversaire.
+@@ card_disp_help3_14_txt
+Il y a quatre types d'attaque :
+
+$BHand
+$NFrappe l'ennemi juste en face.
+$BBallistic
+$NFrappe l'ennemi dans la ligne de tir ou, s'il n'y en a pas, le deck adverse.
+$BSpread
+$NTouche toute la zone de combat adverse.
+$BHoming
+$NFrappe directement le deck.
+@@ card_disp_help3_15_txt
+Chaque carte porte un texte, que la touche {0c 08 40 08}△ $Naffiche à tout moment.
+
+Il décrit les pouvoirs spéciaux de la carte.
+
+Ses effets l'emportent sur les règles du jeu.
+@@ card_disp_help4_01_txt
+Le jeu avance par phases et par tours.
+
+Au début, les deux decks sont mélangés et posés face cachée.
+
+Seul, vous êtes PLAYER 1. À deux, celui qui commence est $BPLAYER 1$N, l'autre $BPLAYER 2$N.
+@@ card_disp_help4_02_txt
+Sept phases forment un tour, comme on le voit à droite.
+
+Le premier joueur voit $B１P TURN$N et le second $B２P TURN$N.
+
+On appelle parfois "tour" les deux tours réunis.
+
+Les joueurs jouent chacun leur tour, avec les mêmes actions à chaque phase.
+> 1/2
+@@ card_disp_help4_03_txt
+Pour les distinguer, on dit "mon tour" et "tour adverse".
+
+De même pour les phases : "ma phase" et "phase adverse".
+> 2/2
+@@ card_disp_help4_04_txt
+La pioche est automatique : une carte passe du deck à votre main. S'il n'en reste plus ensuite dans le deck, vous perdez.
+
+On distingue "ma pioche" et "pioche adverse".
+
+Sans précision, il s'agit des deux. Cela vaut pour les autres phases.
+@@ card_disp_help4_05_txt
+Cette phase permet de déplacer les cartes Combat entre attente et combat. Les envoyer au combat est un déploiement, les ramener un repli.
+
+Choisissez une carte avec les touches directionnelles et $O, menez-la où vous voulez, puis validez avec $O.
+@@ card_disp_help4_06_txt
+Jouez ici autant d'Événements de votre main que vous voulez, ou aucun.
+
+Choisissez la carte avec les touches directionnelles, puis $O.
+
+Chaque carte a ses conditions.
+
+$R(Voir Carte : Conditions)$N
+> 1/3
+@@ card_disp_help4_07_txt
+Un Événement adverse peut annuler le vôtre, et inversement.
+
+On parle alors de "blocage". Un blocage peut lui aussi être bloqué.
+
+Cela continue tant qu'il reste des cartes pour bloquer.
+> 2/3
+@@ card_disp_help4_08_txt
+On peut aussi utiliser les cartes spéciales du terrain, dont le texte dit par exemple "Défausser cette carte en phase Événement pour...".
+
+Choisissez-en une avec les touches directionnelles, puis $O, et suivez les indications.
+> 3/3
+@@ card_disp_help4_09_txt
+Posez ici une carte Combat ou Situation, si ses conditions sont remplies.
+
+$R(Voir Carte : Conditions)
+
+$NUne seule Situation et une seule carte Combat par tour (phase).
+> 1/2
+@@ card_disp_help4_10_txt
+Choisissez une carte de la main avec les touches directionnelles, puis $O.
+
+Les cartes Combat vont en zone d'attente et les Situations dans leur zone.
+
+Pour les attributs G et W, c'est vous qui choisissez la place.
+> 2/2
+@@ card_disp_help4_11_txt
+Ici, on peut jouer un Événement pendant le tour adverse. L'adversaire peut le bloquer s'il a la carte qu'il faut et remplit les conditions.
+
+$R(Voir Carte : Conditions)$N
+@@ card_disp_help4_12_txt
+Le combat est automatique.
+
+L'ordre dépend du type d'attaque : Hand, Ballistic, Spread, puis Homing. À type égal, les cartes agissent de 1 à 4.
+
+$R(Voir Carte : Type d'attaque)$N
+> 1/2
+@@ card_disp_help4_13_txt
+Une carte Combat dont les HP tombent à 0 est détruite et va en pile JUNK.
+
+Si le deck est touché, il perd autant de cartes que de points de dégâts. S'il est vide, vous perdez.
+
+La clé : protéger son deck et ses cartes Combat.
+> 2/2
+@@ card_disp_help4_14_txt
+Au-delà de six cartes en main, défaussez le surplus.
+
+Si un effet fait piocher en fin de tour, l'ajustement vient après.
+
+Le tour est fini. Celui de l'adversaire se joue de même.
+@@ card_disp_help5_01_txt
+Nous avons vu la plupart des cartes.
+
+$R(Voir Carte)
+(Voir Comment jouer)
+
+$NVoici deux cartes Combat spéciales : W et G.
+@@ card_disp_help5_02_txt
+Une carte Arme ne peut pas servir seule.
+
+Elle s'ajoute à une carte Combat compatible déjà posée, en attente ou au combat : on l'"équipe".
+
+Une fois équipée, l'arme ne s'enlève plus ; on peut seulement la remplacer.
+> 1/2
+@@ card_disp_help5_03_txt
+Choisissez l'arme dans la main avec les touches directionnelles, puis $O. Désignez ensuite la carte à équiper et validez avec $O.
+
+La carte équipée perd sa propre attaque : seule celle de l'arme compte.
+> 2/2
+@@ card_disp_help5_04_txt
+Les cartes Combat G (Gnosis) peuvent se poser ailleurs qu'en zone d'attente.
+
+En échange, il faut défausser des cartes Combat. Leur nombre est indiqué dans le texte.
+
+Choisissez à l'écran les cartes à défausser, puis la place de la carte.
+@@ card_disp_help6_01_txt
+Quelques termes spéciaux :
+
+Pénétration
+
+À terre
+
+Signe E
+
+Blocage
+@@ card_disp_help6_02_txt
+Le texte d'une carte Combat peut parler de "pénétration".
+
+D'ordinaire, une attaque s'arrête à la carte touchée. Avec la pénétration, les dégâts en trop passent aux cartes ou au deck placés derrière.
+@@ card_disp_help6_03_txt
+Le texte d'une carte peut parler de mettre une carte "à terre".
+
+Un signe l'indique alors.
+
+Une carte à terre n'attaque plus et son texte est sans effet. Elle se relève à la fin de votre phase Combat.
+@@ card_disp_help6_04_txt
+Une carte Combat ou Situation qui vient d'être posée porte un signe E.
+
+Il disparaît juste avant votre phase Combat. Certaines attaques visent ces cartes : prudence.
+
+Une carte au signe E ne bouge pas et son texte est sans effet.
+@@ card_disp_help6_05_txt
+Annuler un Événement s'appelle un "blocage".
+
+Deux cartes en sont capables : "Miyuki's Email" et "Song of the Mysterious Girl".
+
+On peut bloquer un blocage : la première carte bloquée agit alors. Et ainsi de suite, tant qu'il reste de ces cartes.
+@@ card_disp_help7_01_txt
+Les cartes du jeu s'obtiennent dans certaines boutiques.
+
+Il faut ouvrir les paquets avant de s'en servir, avec "Ouvrir" dans le menu du jeu.
+
+Attention : trois exemplaires de chaque carte au plus ; le surplus est revendu.
+@@ card_disp_help7_02_txt
+"Voir cartes" montre toutes vos cartes.
+
+Il y en a 148 : essayez de toutes les réunir !
+@@ card_disp_help7_03_txt
+Un bon deck est essentiel pour gagner.
+
+À gauche, vos cartes ; à droite, le deck en création.
+
+Choisissez avec les touches directionnelles, puis $Opour ajouter une carte ou $Xpour en retirer une.
+@@ card_disp_help7_04_txt
+Vous pouvez garder jusqu'à cinq decks.
+
+Le jeu de cartes ne les sauvegarde pas : ils sont perdus si vous quittez.
+
+Pour les conserver, sauvegardez à un point de sauvegarde.
+@@ card_disp_help7_05_txt
+Dans un duel, la manette 2P commande le second joueur.
+
+Quand un joueur regarde ses cartes, l'autre devrait détourner les yeux.
+@@ card_disp_help7_06_txt
+Avant de jouer, il faut choisir un deck.
+
+Utilisez les touches directionnelles pour en prendre un parmi les cinq enregistrés.
+
+$R(Voir Divers : Créer un deck)

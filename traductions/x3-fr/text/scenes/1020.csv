@@ -1,0 +1,13 @@
+id,context,original,text
+1020:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1020:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1020:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1020:129,Shion,[Shion]There're two breakable objects.,[Shion]Il y a deux objets destructibles.
+1020:132,Shion,"[Shion]When there are multiple breakable\nobjects, switch between the targets\nby pressing <L1> or <R1>.","[Shion]Lorsque plusieurs objets peuvent être détruits, vous\npouvez changer de cible en appuyant sur <L1> ou <R1>."
+1020:133,"talk.Msg, talk window",Reset?<f>,Réinitialiser ?<f>
+1020:134,"talk.Msg, talk window",No response.,Rien.
+1020:135,Shion,[Shion]All right! Let's keep going.,[Shion]Bien ! Continuons.
+1020:136,Shion,[Shion]I guess I need to get each key plate into \nthe correct socket in order to disengage\nthe security.,[Shion]Il faut vraisemblablement positionner ces plaques\ndans leur connecteur correspondant pour déverrouiller\nla sécurité.
+1020:137,Shion,"[Shion]I better think about the order I'll destroy\nthe objects. I guess this console will\nallow me to reset it, even if I mess up.",[Shion]Je ferais mieux de réfléchir sur l'ordre dans lequel je\nvais les détruire. Ce terminal devrait me permettre de\nréinitialiser le processus si je me plante.
+1020:138,Shion,[Shion]This is a Segment Address. I guess\nthey exist even here.<f>,[Shion]C'est une Adresse Fragmentaire.\nOn dirait qu'elles existent ici aussi.<f>
+1020:139,Shion,"[Shion]But I can't open this without the\ndecoder associated with it. Oh, well.","[Shion]Mais je ne peux l'ouvrir sans le décodeur approprié.\nBon, tant pis."

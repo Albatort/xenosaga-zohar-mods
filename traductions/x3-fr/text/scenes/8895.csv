@@ -1,0 +1,30 @@
+id,context,original,text
+8895:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8895:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8895:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8895:113,chaos,"[chaos]Canaan, we have to move out\nright away. What is it?<f>","[chaos]Canaan, nous devons partir tout\nde suite. Qu'y a-t-il ?<f>"
+8895:115,chaos,[chaos]Are you checking something out?<f>,[chaos]Tu vérifies quelque chose ?<f>
+8895:117,Canaan,"[Canaan]chaos, have you ever wondered why\nyou exist?<f>","[Canaan]chaos, t'es-tu déjà demandé\npourquoi tu existais ?<f>"
+8895:119,chaos,[chaos]One's reason for existing.\nThat's a difficult question.<f>,[chaos]Une raison d'exister. C'est une\nquestion difficile.<f>
+8895:121,chaos,"[chaos]I'd like to think it's for the\npeople I care about, for\neveryone,<f>","[chaos]J'aime à penser que c'est pour\nles gens que j'aime, pour tout\nle monde,<f>"
+8895:123,chaos,[chaos]but my existence doesn't\nnecessarily mean people will be\nhappy.<f>,[chaos]mais mon existence ne signifie\npas nécessairement que les gens\nseront heureux.<f>
+8895:125,Canaan,[Canaan]Yes. Sometimes just existing can\nhurt others.<f>,"[Canaan]Oui. Parfois, le simple fait\nd'exister peut blesser les autres.<f>"
+8895:127,Canaan,"[Canaan]chaos, you know, don't you? That\nI am such an existence.<f>","[Canaan]chaos, tu le sais, n'est-ce pas ?\nQue je suis dans ce cas.<f>"
+8895:129,chaos,[chaos]You remember?<f>,[chaos]Tu t'en souviens ?<f>
+8895:131,Canaan,"[Canaan]Yes, with the information on Program\nCanaan...<f>","[Canaan]Oui, avec les informations du\nProgramme Canaan...<f>"
+8895:133,Canaan,"[Canaan]and all this data, there's no way I\nwouldn't remember.<f>","[Canaan]et toutes ces données, je ne\npourrais pas l'oublier.<f>"
+8895:135,chaos,"[chaos]Codename ""Lactis.""<f>","[chaos]Nom de code ""Lactis"".<f>"
+8895:137,Canaan,[Canaan]Yes. That's my reason for existence.<f>,[Canaan]Oui. C'est ma raison d'être.<f>
+8895:139,chaos,[chaos]But you didn't desire that.<f>,[chaos]Mais tu ne l'as pas souhaité.<f>
+8895:141,chaos,[chaos]It's not by your own will.<f>,[chaos]Ce n'est pas de ta propre\nvolonté.<f>
+8895:143,chaos,[chaos]You're not responsible.<f>,[chaos]Tu n'es pas responsable.<f>
+8895:145,Canaan,"[Canaan]Even if it's all happening in my\nsubconscious, it's still my\nresponsibility.<f>","[Canaan]Même si tout se passe dans mon\nsubconscient, c'est toujours ma\nresponsabilité.<f>"
+8895:147,Canaan,[Canaan]I was created for that purpose.<f>,[Canaan]J'ai été créé dans ce but.<f>
+8895:149,"talk.EvtMsg, event message",[]To reject Program Canaan is to\nreject my own existence.<f>,"[]Rejeter le Programme Canaan,\nc'est rejeter ma propre existence.<f>"
+8895:151,chaos,"[chaos]You could hide who you are and\ncontinue to live,<f>","[chaos]Tu pourrais cacher qui tu es et\ncontinuer à vivre,<f>"
+8895:153,chaos,"[chaos]but that's not the answer you\nseek, is it?<f>","[chaos]mais ce n'est pas la réponse que\ntu cherches, n'est-ce pas ?<f>"
+8895:155,Canaan,[Canaan]Correct. I cannot deny myself.<f>,[Canaan]Exact. Je ne peux pas me renier.<f>
+8895:157,Canaan,[Canaan]I am a Realian.<f>,[Canaan]Je suis un Realian.<f>
+8895:159,Canaan,[Canaan]The only one who can give me a\nreason to exist is the one who\ncreated me.<f>,[Canaan]Le seul qui peut me donner une\nraison d'exister est mon créateur.<f>
+8895:161,Canaan,"[Canaan]chaos, if only that had been you.<f>","[Canaan]chaos, si seulement ça avait été\ntoi.<f>"
+8895:163,Canaan,[Canaan]What should I do now?<f>,[Canaan]Que devrais-je faire maintenant ?<f>

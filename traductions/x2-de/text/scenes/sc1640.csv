@@ -1,0 +1,36 @@
+id,context,original,text
+sc1640:5,talk.smsg,Valve 1 is already open.,Ventil 1 ist bereits offen.
+sc1640:6,talk.smsg,Valve 2 is already open.,Ventil 2 ist bereits offen.
+sc1640:7,talk.smsg,Valve 3 is already open.,Ventil 3 ist bereits offen.
+sc1640:8,talk.smsg,Turning valve 3 at this time will not control the water flow.,"Wenn du jetzt an Ventil 3 drehst, wird das Wasser davon nicht beeinflusst."
+sc1640:9,talk.smsg,Valve 4 is already open.,Ventil 4 ist bereits offen.
+sc1640:10,talk.smsg,Valve 5 is already open.,Ventil 5 ist bereits offen.
+sc1640:11,talk.smsg,Valve 6 is already open.,Ventil 6 ist bereits offen.
+sc1640:12,talk.smsg,Turning valve 6 at this time will not control the water flow.,"Wenn du jetzt an Ventil 6 drehst, wird das Wasser davon nicht beeinflusst."
+sc1640:13,talk.smsg,The slide deck is operational.,Das Gleitdeck ist in Betrieb.
+sc1640:14,talk.smsg,The water gate is closed.,Das Wassertor ist geschlossen.
+sc1640:15,talk.smsg,The water flow seems to have improved.,Der Fluss des Wassers scheint sich verbessert zu haben.
+sc1640:16,talk.smsg,You cannot use the hover platform.,Du kannst du Schwebeplattform nicht benutzen.
+sc1640:17,Second Miltia Water Works,[Second Miltia Water Works]A release key is required to open the partition to water conditioning tank B.,[Zweit-Miltia-Wasserwerk]Um den Teil des Wasserreinigungstanks B zu öffnen wird ein Freigabeschlüssel benötigt.
+sc1640:18,talk.smsg,Use Water Tank B Key?,Schlüssel für Wassertank B benutzen?
+sc1640:19,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc1640:20,Second Miltia Water Works,[Second Miltia Water Works]A release key is required to open the partition to water conditioning tank B. Please place the water conditioning tank B key near the sensor on the right.,[Zweit-Miltia-Wasserwerk]Um den Teil des Wasserreinigungstanks B zu öffnen wird ein Freigabeschlüssel benötigt. Bitte den Schlüssel für Wasserreinigungstank B an den Sensor rechts halten.
+sc1640:21,Second Miltia Water Works,[Second Miltia Water Works]Water conditioning tank B is currently sealed.,[Zweit-Miltia-Wasserwerk]Wasserreinigungstank B ist momentan versiegelt.
+sc1640:22,talk.smsg,Go to B1?,B1 gehen?
+sc1640:23,talk.msgDtl,Going to B1.,Nach B1.
+sc1640:24,talk.smsg,Turn valve 1?,Ventil 1 drehen?
+sc1640:25,talk.msgDtl,Rotate the right analog stick clockwise 15 times!,Drehe den rechten Analog-Stick 15-mal im Uhrzeigersinn.
+sc1640:26,talk.msgDtl,You opened water gate 1!,Du hast Wassertor 1 geöffnet!
+sc1640:29,talk.smsg,Turn valve 2?,Ventil 2 drehen?
+sc1640:30,talk.msgDtl,You opened water gate 2!,Du hast Wassertor 2 geöffnet!
+sc1640:31,talk.smsg,Turn valve 3?,Ventil 3 drehen?
+sc1640:32,talk.msgDtl,You opened water gate 3!,Du hast Wassertor 3 geöffnet!
+sc1640:33,talk.smsg,Turn valve 4?,Ventil 4 drehen?
+sc1640:34,talk.msgDtl,You opened water gate 4!,Du hast Wassertor 4 geöffnet.
+sc1640:35,talk.smsg,Turn valve 5?,Ventil 5 drehen?
+sc1640:36,talk.msgDtl,You opened water gate 5!,Du hast Wassertor 5 geöffnet!
+sc1640:37,talk.smsg,Turn valve 6?,Ventil 6 drehen?
+sc1640:38,talk.msgDtl,Rotate the right analog stick clockwise 30 times!,Drehe den rechten Analog-Stick 30-mal im Uhrzeigersinn.
+sc1640:39,talk.msgDtl,You opened the last water gate!,Du hast das letzte Wassertor geöffnet!
+sc1640:42,talk.msgDtl,Activate the hover platform?,Die Schwebeplattform aktivieren?
+sc1640:44,talk.msgDtl,Push the button?,Den Knopf drücken?

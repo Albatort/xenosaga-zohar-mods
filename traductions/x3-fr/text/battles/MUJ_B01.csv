@@ -1,0 +1,25 @@
+id,context,original,text
+MUJ_B01:14,"bat.msgOpen, battle message",Erde Kaiser Σ is observing the situation.,Erde Kaiser Σ observe la situation.
+MUJ_B01:15,"bat.msgOpen, battle message",Erde Kaiser Σ activated Kaiser Shield I!,Erde Kaiser Σ a activé Bouclier Kaiser I !
+MUJ_B01:16,"bat.msgOpen, battle message","Kaiser Shield I, activation complete.","Bouclier Kaiser I, activation terminée."
+MUJ_B01:17,"bat.msgOpen, battle message",Erde Kaiser Σ activated Kaiser Shield II!,Erde Kaiser Σ a activé Bouclier Kaiser II !
+MUJ_B01:18,"bat.msgOpen, battle message","Kaiser Shield II, activation complete.","Bouclier Kaiser II, activation terminée."
+MUJ_B01:19,"bat.msgOpen, battle message",Erde Kaiser Σ activated Kaiser Shield III!,Erde Kaiser Σ a activé Bouclier Kaiser III !
+MUJ_B01:20,"bat.msgOpen, battle message","Kaiser Shield III, activation complete.","Bouclier Kaiser III, activation terminée."
+MUJ_B01:22,"bat.msgOpen, battle message",Explanation:\nThe Kaiser Shield is an invisible elemental defense \nsystem that surrounds the Σ! There is a secret \nto breaking this defense system!■,Explication :\nLe Bouclier Kaiser est un système de défense\nélémentaire invisible entourant Σ ! La façon de\npercer ce système de défense reste un mystère !■
+MUJ_B01:23,"bat.msgOpen, battle message",Erde Kaiser Σ changed to Kaiser Shield I!,Erde Kaiser Σ est passé au Bouclier Kaiser I !
+MUJ_B01:24,"bat.msgOpen, battle message",Erde Kaiser Σ changed to Kaiser Shield II!,Erde Kaiser Σ est passé au Bouclier Kaiser II !
+MUJ_B01:25,"bat.msgOpen, battle message",Erde Kaiser Σ changed to Kaiser Shield III!,Erde Kaiser Σ est passé au Bouclier Kaiser III !
+MUJ_B01:26,"bat.msgOpen, battle message",All Kaiser Shields have been disengaged!,Tous les Boucliers Kaiser ont été désactivés !
+MUJ_B01:29,"bat.msgOpen, battle message",Erde Kaiser Σ is getting serious!,Erde Kaiser Σ va passer aux choses sérieuses !
+MUJ_B01:30,"bat.msgOpen, battle message",Erde Kaiser Σ is preparing for a special attack.,Erde Kaiser Σ se prépare à lancer une attaque spéciale.
+MUJ_B01:31,"bat.msgOpen, battle message",Erde Kaiser Σ assumed a consecutive-attack stance.,Erde Kaiser Σ se prépare à lancer plusieurs attaques.
+MUJ_B01:33,"bat.msgOpen, battle message","Explanation:\nWhen the eyes of Erde Kaiser shine, its special \ntechnique, Kaiser Victory Spark, is activated!","Explication:\nLorsque les yeux d'Erde Kaiser brillent, sa technique\nspéciale, Kaiser Victory Spark, est activée !"
+MUJ_B01:34,"bat.msgOpen, battle message",Boost charge rate increased greatly!,Le taux de turbo a augmenté considérablement !
+MUJ_B01:35,"bat.msgOpen, battle message",Critical hits now guaranteed!,Coups critiques garantis !
+MUJ_B01:36,"bat.msgOpen, battle message",Erde Kaiser Σ's EP below 50%,PE d'Erde Kaiser Σ en dessous de 50%
+MUJ_B01:37,"bat.msgOpen, battle message",Erde Kaiser Σ's EP below 25%,PE d'Erde Kaiser Σ en dessous de 25%
+MUJ_B01:40,"bat.msgOpen, battle message",Erde Kaiser Σ is out of EP,Erde Kaiser Σ n'a plus d'EP
+MUJ_B01:46,"bat.msgOpen, battle message",Kaiser Shield I has been disengaged!,Bouclier Kaiser I a été désactivé !
+MUJ_B01:49,"bat.msgOpen, battle message",Kaiser Shield II has been disengaged!,Bouclier Kaiser II a été désactivé !
+MUJ_B01:52,"bat.msgOpen, battle message",Kaiser Shield III has been disengaged!,Bouclier Kaiser III a été désactivé !

@@ -1,0 +1,8 @@
+id,context,original,text
+sc5090:0,talk.msgDtl,Board the E.S.?,Monter à bord de l'E.S. ?
+sc5090:1,talk.menuAddItem,Yes\nNo,Oui\nNon
+sc5090:2,talk.msgDtl,Exit the E.S.?,Quitter l'E.S. ?
+sc5090:5,【A.M.W.S. Elevator Power Switch】,[【A.M.W.S. Elevator Power Switch】]Turn the power on?,[【Alimentation en énergie de l'ascenseur A.M.W.S.】] Brancher le courant ?
+sc5090:6,talk.smsg,The A.M.W.S. elevator is now operational.,L'ascenseur A.M.W.S. est désormais opérationnel.
+sc5090:7,【A.M.W.S. Elevator Power Switch】,[【A.M.W.S. Elevator Power Switch】]The power is already on.,[【Alimentation en énergie de l'ascenseur A.M.W.S.】]Le courant est déjà mis.
+sc5090:8,talk.msgDtl,Use the elevator?,Utiliser l'ascenseur ?

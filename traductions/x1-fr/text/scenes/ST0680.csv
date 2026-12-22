@@ -1,0 +1,8 @@
+id,context,original,text
+ST0680:118,ST0680.<init>,Would you like to go to 1F?,Aller au 1er étage ?
+ST0680:115,ST0680.<init>,The anti-intruder program has been activated. Crew is prohibited from entering affected sectors.,Le programme d'anti-intrusion a été activé. L'équipage n'est pas autorisé à entrer dans la zone affectée.
+ST0680:109,speaker's name,/[label(Warning)],/[label(Avertissement)]
+ST0680:117,Warning,Use of cargo elevator is only authorized for the transportation of cargo.,L'utilisation du monte-charge est réservée uniquement au transport de marchandises.
+ST0680:119,ST0680.KickEvent,"Yes
+No","Oui
+Non"

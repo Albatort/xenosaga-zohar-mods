@@ -1,0 +1,5 @@
+HARD MODE = MODE DUR
+Cannot equip for battle = Inutilisable au combat
+Cannot equip together = Incompatible ensemble
+Confirm = Valider
+Cancel = Annuler

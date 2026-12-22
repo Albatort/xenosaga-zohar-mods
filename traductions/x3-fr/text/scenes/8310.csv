@@ -1,0 +1,11 @@
+id,context,original,text
+8310:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8310:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8310:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8310:114,chaos,[chaos]I think we can use this.<f>,[chaos]Nous devrions pouvoir nous en\nservir.<f>
+8310:116,Jr.,[Jr.]One sec.<f>,[Jr.]Une seconde.<f>
+8310:118,Jr.,"[Jr.]Yeah, it's connected to the\nexercise area. Looks good.<f>","[Jr.]Oui, il conduit à la zone\nd'exercice. Ca a l'air bon.<f>"
+8310:121,Jin,"[Jin]Shion, are you all right? You\ndon't look well.<f>","[Jin]Shion, tu es sûre que ça va ?\nTu n'as pas l'air en forme.<f>"
+8310:123,Shion,[Shion]What? It's nothing. I'm...fine--<f>,[Shion]Quoi ? Ce n'est rien. Je vais... bien...<f>
+8310:125,Jin,[Jin]Shion!<f>,[Jin]Shion !<f>
+8310:127,Allen,[Allen]Aheh?<f>,[Allen]Hé ?<f>

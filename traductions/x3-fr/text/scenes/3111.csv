@@ -1,0 +1,6 @@
+id,context,original,text
+3111:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3111:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3111:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3111:126,Central Elevator 1,[Central Elevator 1]Go to Labyrinthos?<f>,[Ascenseur 1]Aller à Labyrinthos ?<f>
+3111:127,Security Management,[Security Management]The passage ahead is currently sealed.,[Sécurité]Ce passage est fermé.

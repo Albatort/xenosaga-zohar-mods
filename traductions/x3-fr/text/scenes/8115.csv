@@ -1,0 +1,27 @@
+id,context,original,text
+8115:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8115:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8115:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8115:114,Shion,"[Shion]I'm sorry, Allen. I'll make it up\nto you later.<f>","[Shion]Désolée, Allen. Je te revaudrai\nça plus tard.<f>"
+8115:116,Allen,[Allen]Don't worry about it. Shall we go?<f>,[Allen]Ca ne fait rien. On y va ?<f>
+8115:118,Shion,[Shion]What's wrong? You're awfully quiet.\nIs something on your mind?<f>,[Shion]Ca ne va pas ? Tu es bien calme.\nQu'est-ce qui ne va pas ?<f>
+8115:120,Allen,"[Allen]Oh, uh, yeah. Something's been\nbothering me.<f>",[Allen]Oh... euh... ouais.\nQuelque chose me préoccupe.<f>
+8115:122,Shion,[Shion]Huh?<f>,[Shion]Hein ?<f>
+8115:124,Shion,[Shion]Sounds like something's up.<f>,[Shion]Quelque chose se trame ?<f>
+8115:126,Allen,"[Allen]You know Dmitri Yuriev, right?<f>",[Allen]Vous connaissez Dmitri Yuriev ?<f>
+8115:128,Shion,"[Shion]The former Parliament member?\nHe's Jr.'s father, right? What about him?<f>","[Shion]L'ancien Député ? C'est le père\nde Jr., non ? Qu'est-ce qu'il a ?<f>"
+8115:130,Allen,"[Allen]Well, the Contact Subcommittee\nis no longer in charge of the\nZohar Project.<f>","[Allen]Eh bien, le Sous-comité de\nContact n'est plus en charge\ndu Projet Zohar.<f>"
+8115:132,Allen,[Allen]It's been transferred to the\nmilitary and is now headed by\nDmitri Yuriev.<f>,[Allen]Il a été récupéré par l'armée et\nc'est Dmitri Yuriev qui dirige\nle projet.<f>
+8115:134,Allen,[Allen]The development of the next-\ngeneration key unit in this mock\nbattle is also under his command.<f>,[Allen]Le développement de l'unité de\nnouvelle génération pour cette\nsimulation de combat est aussi\nsous son commandement.<f>
+8115:136,Shion,[Shion]The military took over from the\nSubcommittee? That sounds pretty\nfishy.<f>,[Shion]L'armée a pris la relève du\nSous-comité ? C'est louche.<f>
+8115:138,Allen,[Allen]Yes. I've heard a lot of ominous\nthings about this next-gen unit.<f>,[Allen]Oui. J'ai entendu pas mal de\nchoses inquiétantes sur cette\nunité nouvelle génération.<f>
+8115:140,Allen,[Allen]I've also heard the KOS-MOS\nproject was canceled due to\npressure from the government.<f>,[Allen]J'ai entendu aussi que le\ngouvernement avait fait pression\npour annuler le projet KOS-MOS.<f>
+8115:142,Allen,[Allen]I have a feeling something bad is\ngoing on up there.<f>,[Allen]J'ai le sentiment que quelque\nchose ne va pas.<f>
+8115:144,Shion,"[Shion]Yuriev was a very charismatic\nmember of the Federation\nParliament, right?<f>","[Shion]Yuriev était un membre important\ndu Parlement de la Fédération,\nnon ?<f>"
+8115:146,Allen,[Allen]I heard he also had the ears of\nthe military.<f>,[Allen]Il parait qu'il avait\nl'attention de l'armée.<f>
+8115:148,Shion,[Shion]So that's where the pressure came\nfrom.<f>,[Shion]Alors c'est de là que vient\nla pression.<f>
+8115:150,Shion,"[Shion]Still, what I did had some weight on\nwhat happened with KOS-MOS.<f>","[Shion]Cependant, ce que j'ai fait a eu\ndes conséquences sur ce qui est\narrivé à KOS-MOS.<f>"
+8115:152,Shion,[Shion]Don't you think you are jumping\nto conclusions?<f>,[Shion]Ne crois-tu pas que tes\nconclusions sont un peu hâtives ?<f>
+8115:154,Allen,"[Allen]I'd like to think that, but--<f>","[Allen]J'aimerais que ce soit le cas,\nmais...<f>"
+8115:156,Shion,[Shion]You sound worried.<f>,[Shion]Tu es contrarié.<f>
+8115:158,Allen,"[Allen]You'll understand when you see\nit, Chief.<f>","[Allen]Vous comprendrez quand vous la\nverrez, Chef.<f>"

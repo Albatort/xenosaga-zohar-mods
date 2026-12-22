@@ -1,0 +1,501 @@
+id,context,original,text
+ST2110:942,ST2110.<init>,"[Professor's Giant Robot Training Hall]
+","[Salle d'entraînement du Robot Géant du Professeur]
+"
+ST2110:499,ST2110.<init>,Chapter 1,Chapitre 1
+ST2110:556,ST2110.<init>,"Genius scientist appears!!
+","Le scientifique de génie apparaît !!
+"
+ST2110:540,ST2110.<init>,"Episode:
+","Episode :
+"
+ST2110:581,ST2110.<init>,His name is...,Il s'appelle...
+ST2110:500,ST2110.<init>,Chapter 2,Chapitre 2
+ST2110:553,ST2110.<init>,Foundation Robot Academy!,Académie des Robots de la Fondation !
+ST2110:501,ST2110.<init>,Chapter 3,Chapitre 3
+ST2110:597,ST2110.<init>,Hyper Assistant Scott Appears!!,L'apparition de l'Hyper Assistant Scott !!
+ST2110:502,ST2110.<init>,Chapter 4,Chapitre 4
+ST2110:520,ST2110.<init>,Crisis!! A Dark Shadow Befalls the Robot Lab?!,C'est la crise !! Une Sombre Histoire s'Abat sur le Laboratoire ?!
+ST2110:547,ST2110.<init>,Final Chapter-Part 1,Chapitre Final - Partie 1
+ST2110:445,ST2110.<init>,A Friendship in Crisis!,Une Amitié en Péril !
+ST2110:548,ST2110.<init>,Final Chapter-Part 2,Chapitre Final - Partie 2
+ST2110:555,ST2110.<init>,Friendships are Forever...,Amis pour la Vie...
+ST2110:813,ST2110.<init>,"The Messenger of Love, Justice, and Courage!!
+","Le Messager de l'Amour, de la Justice, et du Courage !!
+"
+ST2110:541,ST2110.<init>,Erde Kaiser is Here!,Erde Kaiser est Là !
+ST2110:844,Shion,This place permeates some kind of fondness for the past...,Cet endroit est comme figé dans le passé...
+ST2110:843,Ziggy,This place is really rundown.,Cet endroit n'est vraiment pas entretenu.
+ST2110:840,chaos,"This atmosphere...it feels sort of familiar. In a sense, I feel safe here...",Cette atmosphère... elle m'est familière. Je me sens plutôt en sécurité ici...
+ST2110:845,MOMO,This seems like a fun place.,Cet endroit a l'air agréable.
+ST2110:894,Jr.,What the heck is this place? When the hell did they put something like this on the Foundation?!,Mais on est où ici ? Quand est-ce qu'ils ont construit ça à la Fondation ?!
+ST2110:431,speaker's name,/[label(Mysterious Old Man)],/[label(Vieil Homme Mystérieux)]
+ST2110:895,Mysterious Old Man,"What's going on?! This is no place for the likes of you.
+No siiir!!","Que se passe-t-il ?! Vous n'avez rien à faire ici.
+Non monsiiiieur !!"
+ST2110:545,Shion,"Excuse me, what is this place?","Excusez-moi, à quoi sert cet endroit ?"
+ST2110:580,Ziggy,"Hey, old man, what are you doing here?","Hé, vieil homme, que faites-vous ici ?"
+ST2110:544,chaos,"Excuse me, what is this place for?",Pardonnez-moi mais... à quoi sert cet endroit ?
+ST2110:890,KOS-MOS,What is manufactured in this place?,Que fabriquez-vous dans cet endroit ?
+ST2110:543,MOMO,"Excuse me, what do you do here, sir?","Excusez-moi, que faites-vous ici, monsieur ?"
+ST2110:578,Jr.,"Hey, Mister. What are you doing here?","Hé, Monsieur. Que faites-vous ici ?"
+ST2110:452,Mysterious Old Man,Ahem! Very good of you to ask!!,Hum ! Très bonne question !!
+ST2110:842,Mysterious Old Man,"This is the amazing, stupendous, absolutely fantabulous, Foundation Robot Academy!!","C'est l'incroyable, prodigieuse, absolument fabuleuse, Académie des Robots de la Fondation !!"
+ST2110:487,Mysterious Old Man,But this is no time for me to be talking to you.,Mais je n'ai pas le temps de parler avec vous.
+ST2110:687,Mysterious Old Man,No siiiiir!!!!!,Non monsiiiiieur !!!!!
+ST2110:652,Shion,"It sort of seems like an A.G.W.S. factory, but it's a little different.","On dirait une usine pour A.G.W.S., mais légèrement différente."
+ST2110:657,Ziggy,It wouldn't be possible to manufacture A.G.W.S. here.,Ca ne serait pas possible de construire des A.G.W.S. ici.
+ST2110:654,chaos,It sort of seems like an A.G.W.S. factory...maybe not quite.,On dirait une usine pour A.G.W.S.... mais pas tout à fait.
+ST2110:462,KOS-MOS,An outdated facility. It is not possible to manufacture A.G.W.S. here.,L'installation est vétuste. Il n'est pas possible de construire un A.G.W.S. ici.
+ST2110:653,MOMO,"It sort of seems like an A.G.W.S. factory, but maybe it's a little different.","On dirait une usine pour A.G.W.S., mais peut-être en un peu différent."
+ST2110:519,Jr.,"Considering the way the facility looks, it doesn't seem like it's an A.G.W.S. factory.","Au regard de l'équipement stocké ici, cette usine n'a pas l'air d'être une usine pour A.G.W.S.."
+ST2110:449,Mysterious Old Man,A.G.W.S. you say?!,Vous avez dit A.G.W.S. ?!
+ST2110:526,Mysterious Old Man,"Don't you dare compare this to those children's
+toys. No siiir!!","Vous osez comparer ça à des jouets ?!
+Non monsiiieur !!"
+ST2110:504,Shion,Children's toys...,Des jouets...
+ST2110:833,Shion,Then what in the world do you make here?,Mais qu'est-ce que vous fabriquez ici ?
+ST2110:503,Ziggy,"Children's toys, huh?","Des jouets, hein ?"
+ST2110:834,Ziggy,Then what is it that you make here?,Alors que fabriquez-vous dans cet endroit ?
+ST2110:505,chaos,Children's toys?,Des jouets ?
+ST2110:832,KOS-MOS,Then what do you manufacture here?,Alors que fabriquez-vous ?
+ST2110:919,MOMO,You consider them as children's toys?,Vous les considérez comme des jouets ?
+ST2110:506,Jr.,"Children's toys? Humph, aren't we the big shot.","Des jouets ? Humpf, j'aurais plutôt dit que c'est le top du top."
+ST2110:877,Jr.,"Well in that case, what the heck do you make here?","Dans ce cas, qu'est-ce vous trafiquez ici ?"
+ST2110:590,Mysterious Old Man,Hmm? All you keep doing is asking questions.,Hum ? Vous n'arrêtez pas de poser des questions.
+ST2110:935,Mysterious Old Man,"You're all some kind of spies, aren't you?! Who do you work for?!","Vous êtes des espions, n'est-ce pas ?! Pour qui travaillez-vous ?!"
+ST2110:774,Shion,Spies? We're nothing of the sort!,Des espions ? Mais pas du tout !
+ST2110:603,Shion,"I have a little interest in machines is all, so I thought I'd ask.","Je m'intéresse un peu aux machines, c'est tout."
+ST2110:776,Ziggy,Spies? You're a funny old man.,"Des espions ? Vous êtes drôle, vieil homme."
+ST2110:626,Ziggy,"I'm just a little interested in machines, so I thought I'd ask.","C'est juste que je m'intéresse aux machines, alors je pose des questions."
+ST2110:773,chaos,Spies? We aren't anything like that.,"Des espions ? Non, nous ne sommes rien de ce genre."
+ST2110:777,KOS-MOS,"Spying? It is more like something on the order of ""curiosity"" in human terms.","Des espions ? Il s'agirait plus de quelque chose de l'ordre de la ""curiosité"" en termes humain."
+ST2110:607,MOMO,"I just have some interest in machines, so I thought I'd ask.","Je m'intéresse aux machines, voilà tout !"
+ST2110:775,Jr.,"Spies? What're you talking about, old man?!","Des espions ? Mais qu'est-ce que vous racontez, vieillard ?!"
+ST2110:606,Jr.,I just asked because I have a little interest in machines!,"Je pose des questions car je m'intéresse juste un peu aux machines, voilà tout !"
+ST2110:587,Mysterious Old Man,"Hmm...interested in machines, you say.",Hum... vous vous intéressez aux machines...
+ST2110:453,Mysterious Old Man,"All right then! I'll tell you! I'm building an invincible giant
+robot!","Très bien ! Je vais vous répondre ! Je construis un robot géant
+invincible !"
+ST2110:557,Shion,Giant robot?!,Un robot géant ?!
+ST2110:690,Mysterious Old Man,"No, you got it wrong!!","Non, vous n'avez pas compris !!"
+ST2110:422,Mysterious Old Man,/[code(18)]/[code(20)]/[code(20)]IN-VIN-CIBLE/[code(18)]/[code(16)]/[code(16)] giant robot!    ,Un robot géant /[code(18)]/[code(20)]/[code(20)]IN-VIN-CIBLE/[code(18)]/[code(16)]/[code(16)] !    
+ST2110:639,Shion,Invincible giant robot...,Un robot géant invincible...
+ST2110:640,Ziggy,Invincible giant robot?,Un robot géant invincible ?
+ST2110:638,chaos,"Invincible giant robot, huh?","Un robot géant invincible, hein ?"
+ST2110:920,Mysterious Old Man,You don't believe me!! Then I'll tell you an extra special secret!,Vous ne me croyez pas !! Alors je vais vous dire un secret ultra spécial !
+ST2110:858,Mysterious Old Man,Wanna hear it?,Vous voulez le connaître ?
+ST2110:808,Shion,That's okay.,"non, ça va aller."
+ST2110:691,Ziggy,No.,Non.
+ST2110:622,chaos,I'll decline.,Je vais devoir refuser.
+ST2110:806,KOS-MOS,That will not be necessary.,Ce ne sera pas nécessaire.
+ST2110:419,MOMO,...That's okay.,"... Non, ça va aller."
+ST2110:688,Jr.,No thanks.,Non merci.
+ST2110:680,Mysterious Old Man,Listen.,Ecoutez.
+ST2110:820,Mysterious Old Man,The hopes and dreams mankind lost have been scattered across the universe!!,Les espoirs et les rêves perdus de l'humanité ont été dispersés à travers tout l'univers !!
+ST2110:679,Mysterious Old Man,"Likewise, there are giant robot parts that we have forgotten in the past floating around aimlessly in the universe!!",De même que les différentes parties du robot géant que nous avons oubliées et qui flottent sans but dans l'univers !!
+ST2110:524,Mysterious Old Man,Do you understand?,Vous comprenez ?
+ST2110:602,Shion,I don't understand.,Je ne comprend absolument rien.
+ST2110:645,Ziggy,It makes no sense.,Ca n'a aucun sens.
+ST2110:599,MOMO,I do not understand.,Je ne comprends pas.
+ST2110:898,Jr.,What...?,De quoi... ?
+ST2110:546,Mysterious Old Man,Figure it out.,Faites un effort.
+ST2110:762,Mysterious Old Man,"So I am gathering together those dream fragments in
+an attempt to bring the giant robot back into this world!!","Alors je rassemble les fragments de rêve
+pour redonner vie au robot géant !!"
+ST2110:531,Shion,Dream fragments scattered across the universe...what a romantic notion.,Des fragments de rêve répartis dans tout l'univers... C'est romantique.
+ST2110:567,Ziggy,"Heh, you're quite the romanticist.","Hé, vous êtes un vrai romantique."
+ST2110:529,chaos,Dream fragments scattered across the universe...that's sort of poetic.,Des fragments de rêve répartis dans tout l'univers... Ca a un côté poétique.
+ST2110:530,KOS-MOS,Dream fragments scattered across the universe...this is an illogical human notion.,Des fragments de rêve répartis dans tout l'univers... C'est une notion humaine illogique.
+ST2110:527,MOMO,Dream fragments scattered across the universe...how romantic.,Des fragments de rêve répartis dans tout l'univers... Comme c'est romantique.
+ST2110:528,Jr.,"Dream fragments scattered across the universe...pretty slick, old man!","Des fragments de rêve répartis dans tout l'univers... Plutôt brillant, vieillard !"
+ST2110:746,Mysterious Old Man,Right?,N'est-ce pas ?
+ST2110:552,Mysterious Old Man,"For being modern young people, you show some promise.","Pour des jeunes gens modernes, vous êtes prometteurs."
+ST2110:458,Mysterious Old Man,"All right, that settles it! I've decided to entrust you
+with a part of my dream!!","Voilà, c'est réglé ! J'ai décidé de vous confier
+une partie de mon rêve !!"
+ST2110:536,Shion,Entrust us? With what?,De nous confier quoi ?
+ST2110:539,Ziggy,Entrust? With what?,De nous confier quoi ?
+ST2110:538,KOS-MOS,Entrust? What will you entrust us with?,Confier ? Qu'est-ce que vous allez nous confier ?
+ST2110:537,MOMO,Entrust? What do you mean?,Confier ? Que voulez-vous dire ?
+ST2110:535,Jr.,Entrust us? What do you mean?,De nous confier une partie de votre rêve ? Que voulez-vous dire ?
+ST2110:618,Mysterious Old Man,I want you to find the robot parts that I've been in search of for years!!,Je veux que vous retrouviez les différentes parties du robot que je recherche depuis des années !!
+ST2110:686,Mysterious Old Man,My research has revealed that there are six kinds of robot parts in the world.,Mes recherches ont révélé que le robot est composé de six parties distinctes.
+ST2110:701,Mysterious Old Man,"Of course, you won't be doing it for free! If you find them for me, I'll prepare a special reward for you!!","Bien sûr, vous n'allez pas le faire gratuitement ! Si vous en trouvez, je vous récompenserai !!"
+ST2110:393,Shion,"(He's pretty pushy...)
+","(Il est du genre tenace...)
+"
+ST2110:551,Shion,"Fine, if we find these robot parts, we'll bring them to you!","Très bien, si nous trouvons des parties du robot, nous vous les ramènerons !"
+ST2110:403,Ziggy,"(What a pushy old man.)
+","(Ce vieil homme est vraiment tenace.)
+"
+ST2110:757,Ziggy,"Roger that. If we find these robot parts, we will bring them to you.","Bien reçu. Si nous trouvons des parties du robot, nous vous les ramènerons."
+ST2110:395,chaos,"(Hmm, he's sort of pushy.)
+","(Hum, il est du genre tenace.)
+"
+ST2110:455,chaos,"All right! If we find some robot parts, we'll bring them to you!","Très bien ! Si nous trouvons des parties du robot, nous vous les rapporterons !"
+ST2110:851,KOS-MOS,"Understood. Orders from Shion will take priority, however. If this is acceptable, we will look for the robot parts.","Compris. Cependant les ordres de Shion restent ma priorité. Si cette option est acceptable, nous chercherons les différentes parties du robot."
+ST2110:391,MOMO,"(He is rather pushy.)
+","(Il est plutôt insistant.)
+"
+ST2110:715,MOMO,"Okay! If we find some robot parts, we will bring them to you!","Ok ! Si nous trouvons des parties du robot, nous vous les rapporterons !"
+ST2110:402,Jr.,"(What a pushy guy.)
+","(Ce gars est vraiment tenace.)
+"
+ST2110:550,Jr.,"Fine, if we find some robot parts, we'll bring them to you!","C'est d'accord, si nous trouvons des parties du robot, nous vous les ramènerons !"
+ST2110:659,Mysterious Old Man,It's a promise!!,C'est une promesse !!
+ST2110:722,Mysterious Old Man,"Oops, I almost forgot to say this! Some robot parts are useless by themselves!","Oups, j'allais oublier ! Certaines parties du robot sont inutiles toutes seules !"
+ST2110:658,Mysterious Old Man,It'd be helpful if you come back here each time you find some robot parts!,Il vaudrait mieux me rapporter une partie dès que vous la trouverez !
+ST2110:515,Shion,Come back here each time...All right.,Revenir ici à chaque fois... Très bien.
+ST2110:493,Shion,"By the way, what is your name?","Au fait, comment vous appelez-vous ?"
+ST2110:514,Ziggy,Come back here each time. Understood.,Revenir ici à chaque fois. Compris.
+ST2110:495,Ziggy,"By the way, what's your name?","Au fait, comment vous appelez-vous ?"
+ST2110:512,chaos,"Come back here each time, huh? All right.","Revenir ici à chaque fois, hein ? Très bien."
+ST2110:892,KOS-MOS,What is your name?,Comment vous appelez-vous ?
+ST2110:615,MOMO,I should come back here each time then? All right.,Je devrais revenir ici à chaque fois ? Très bien.
+ST2110:513,Jr.,"Come back here each time. All right, fine.",Revenir ici à chaque fois. Très bien.
+ST2110:491,Jr.,"By the way, old man, you got a name?","Au fait, vieillard, comment vous appelez-vous ?"
+ST2110:433,speaker's name,/[label(Professor)],/[label(Professeur)]
+ST2110:682,Professor,Me?,Moi ?
+ST2110:730,Professor,Professor!,Professeur !
+ST2110:735,Shion,Professor! We've found what you wanted!!,Professeur ! Nous avons trouvé ce que vous recherchiez !!
+ST2110:733,chaos,Professor! We found some robot parts!,Professeur ! Nous avons trouvé des parties du robot !
+ST2110:870,KOS-MOS,We located some robot parts.,Nous avons localisé des parties du robot.
+ST2110:863,Ziggy,We brought some robot parts that we found.,Voici des parties du robot que nous avons trouvées.
+ST2110:866,MOMO,"We found some robot parts, so we brought them!!","Nous avons trouvé des parties du robot, alors nous les avons rapportés !!"
+ST2110:865,Jr.,"We found some robot parts, so we brought them for you!","Nous avons trouvé des parties du robot, alors nous vous les rapportons !"
+ST2110:878,Professor,Well!! You already found some?!,Vous en avez vraiment trouvées ?!
+ST2110:841,Professor,This is much faster than I'd anticipated!!,Vous avez été plus rapide que ce que j'avais prévu !!
+ST2110:685,Shion,"Much faster than you anticipated? We went through a lot of trouble, you know!","Plus rapide que ce que vous aviez prévu ? ça n'a pas été si simple, vous savez !"
+ST2110:928,Shion,"You made us a promise! You're going to give us a special reward, right?","Vous nous avez fait une promesse ! Vous aviez prévu de nous donner une récompense spéciale, non ?"
+ST2110:872,chaos,"We ran into quite a few difficulties, but we managed to find them!","Nous avons eu quelques problèmes, mais nous avons réussi à les trouver !"
+ST2110:931,chaos,"You promised us. You're going to give us a special reward, right?","Vous nous aviez fait une promesse. Vous allez nous donner une récompense spéciale, pas vrai ?"
+ST2110:619,KOS-MOS,I was built to carry out my missions faithfully.,J'ai été créée pour effectuer mes missions scrupuleusement.
+ST2110:697,KOS-MOS,"Now, please give us the special reward, as was agreed.","Maintenant, veuillez nous donner notre récompense spéciale, comme convenu."
+ST2110:656,Ziggy,It was easy.,Ce fut facile.
+ST2110:696,Ziggy,"Now, let's have the special reward, as was agreed upon.","Maintenant, donnez-nous notre récompense spéciale, comme convenu."
+ST2110:873,MOMO,We worked hard!,Nous avons beaucoup travailler !
+ST2110:771,MOMO,"So...um, what is the special reward that you promised...?","Alors... hum, quelle est cette récompense spéciale que vous nous avez promise... ?"
+ST2110:929,Jr.,"You make it sound like we got them easily, but it was actually pretty tough!","Vous faites comme-ci nous les avions eu facilement, mais ça a été plutôt difficile !"
+ST2110:699,Jr.,"Now, where's the special reward that we agreed on? You better give it to us like you promised.","Et maintenant, où est notre récompense spéciale ? Vous feriez mieux de nous la donner comme vous nous l'aviez promis."
+ST2110:714,Professor,Oh? What is this about?,Oh ? De quoi vous parlez ?
+ST2110:398,Shion,"(Sheesh, he's playing dumb...)
+","(Pfff, il joue la sourde oreille...)
+"
+ST2110:454,Shion,All right then. This deal is off!,"Si c'est comme ça, notre accord ne tient plus !"
+ST2110:628,Shion,I'm sure these parts should fetch a good price at a junk store.,Je suis sûre que nous en obtiendrons un bon prix dans une casse.
+ST2110:405,chaos,"(Why is he playing dumb?)
+","(Pourquoi fait-il la sourde oreille ?)
+"
+ST2110:616,chaos,I understand.,Je comprends.
+ST2110:665,chaos,It's too bad that we will have to sell these rare robot parts to a junk store.,Ce serait dommage de revendre ces parties de robot si rares à une casse.
+ST2110:914,KOS-MOS,You are in breach of contract.,Vous avez rompu notre contrat.
+ST2110:854,KOS-MOS,Very well then. We will sell these robot parts to a junk store.,Très bien. Nous allons vendre les parties du robot à une casse.
+ST2110:915,Ziggy,You broke our agreement.,Vous ne respectez pas notre accord.
+ST2110:612,Ziggy,I see. We will sell these robot parts to a junk store.,Je vois. Nous allons donc vendre ces parties de robot dans une casse.
+ST2110:901,MOMO,What? You were lying?,Quoi ? Vous mentiez ?
+ST2110:613,MOMO,I see...we will just give these robot parts away to whoever wants them.,Je vois... Alors nous allons les donner à n'importe qui.
+ST2110:576,Jr.,Hey! You tricked us?!,Hé ! Tu nous as dupés ?!
+ST2110:704,Jr.,Oh well...we'll go pawn these robot parts to a junk store or something.,Oh bon... Nous irons les mettre en gage ou en faire autre chose.
+ST2110:857,Professor,"Wait, wait! It was just a little joke!","Attendez, attendez ! Je ne faisais que plaisanter !"
+ST2110:486,Professor,But the thing is...,Mais...
+ST2110:490,Shion,But?,Mais ?
+ST2110:925,KOS-MOS,You have more demands?,Vous avez d'autres revendications ?
+ST2110:837,Ziggy,There's more?,Vous voulez autre chose ?
+ST2110:489,MOMO,But...but what?,Mais... Mais quoi ?
+ST2110:889,Jr.,"What is it, old man?! You still want something?!","Qu'y a-t-il, vieillard ?! Vous voulez autre chose ?!"
+ST2110:816,Professor,"The factory is so dirty, I don't feel like working!!","L'usine est tellement encombrée, ça ne me donne pas envie de travailler !!"
+ST2110:604,Professor,I have a small favor to ask. Can you help me clean up the factory?,J'ai une petite faveur à vous demander. Pourriez-vous m'aider à nettoyer l'usine ?
+ST2110:569,Shion,Help you? You're going to make us do more work?!,Vous aider ? Vous allez encore nous faire travailler ?!
+ST2110:568,chaos,Help you? What do you want us to do?,Vous aider ? Que voulez-vous que nous fassions ?
+ST2110:507,KOS-MOS,Clean the factory? Would it be fine if I use my own method?,Nettoyer l'usine ? Ca vous irait si je le faisais à ma façon ?
+ST2110:508,Ziggy,"Cleaning? I don't mind helping, if you don't care what happens.","Nettoyer ? Ca ne me dérange pas de vous aider, si vous vous moquez de ce qui pourrait arriver."
+ST2110:509,MOMO,Cleaning? What should I clean?,Nettoyer ? Que dois-je nettoyer ?
+ST2110:510,Jr.,Cleaning?! What the heck are we supposed to clean?!,Nettoyer ?! Qu'est-ce que nous pouvons bien nettoyer ?!
+ST2110:930,Professor,"You people have Connection Gear, right?","Vous avez un PDA, n'est-ce pas ?"
+ST2110:852,Professor,"Use the Vaporizer Plug-in to blast away the clutter in the factory. Bam, bam, bam!!","Utilisez le Plug-in Vaporisateur pour nettoyer tout ce fouillis dans l'usine. Bam, bam, bam !!"
+ST2110:633,Professor,"If you do that for me, there's no stopping my creativity...","Si vous faites ça pour moi, il n'y aura plus rien pour stopper ma créativité..."
+ST2110:394,Shion,"(He's so self-centered...)
+","(Il est tellement égoïste...)
+"
+ST2110:456,Shion,All right!!,Très bien !!
+ST2110:484,Shion,"But in exchange, we're holding you to your promise!!","Mais en échange, vous tiendrez votre promesse !!"
+ST2110:392,chaos,"(He's awfully rude...)
+","(Il ne manque pas d'air...)
+"
+ST2110:483,chaos,"But in exchange, we're going to hold you to your promise.","Mais en échange, nous vous obligerons à tenir votre promesse."
+ST2110:853,KOS-MOS,Very well then.,Très bien.
+ST2110:485,KOS-MOS,But please make sure you do not violate our agreement.,Mais faites en sorte de ne pas violer notre accord.
+ST2110:850,Ziggy,Understood.,Compris.
+ST2110:482,Ziggy,"But in exchange, we will take our compensation.","Mais en échange, nous aurons notre récompense."
+ST2110:728,MOMO,Please keep your promise!,Mais veuillez respecter votre promesse !
+ST2110:879,Jr.,"Well, I guess we have no choice!",Je suppose que nous n'avons pas le choix !
+ST2110:488,Jr.,But you better keep your promise!,Mais vous avez intérêt à tenir votre promesse !
+ST2110:700,Professor,Of course!! Lies and oversweet coffee are the two things I hate most!!,Bien sûr !! Les mensonges et le café trop sucré sont les deux choses que je déteste le plus !!
+ST2110:620,Professor,I will transform the robot parts that you brought into a special reward!!,Je vais transformer les parties du robot que vous m'avez ramenées en une récompense spéciale !!
+ST2110:713,Shion,Oh? This place seems livelier.,Oh ? Ca a l'air plus vivant ici.
+ST2110:586,chaos,Hmm. This place seems somewhat livelier.,Hum. Cet endroit à l'air un peu plus vivant.
+ST2110:835,KOS-MOS,There is a slight change in the environment.,Il y a eu une légère modification dans l'environnement.
+ST2110:591,Ziggy,Hmm? Things seem to be brighter than usual.,Hum ? Les choses ont l'air plus radieuses que d'habitude.
+ST2110:712,MOMO,Oh? Something seems different than usual.,Oh ? On dirait que quelque chose a changé.
+ST2110:592,Jr.,Hmm?! It's definitely livelier today!,Hum ?! C'est vraiment plus vivant ici !
+ST2110:560,Professor,Good of you to notice!!,C'est gentil de votre part de l'avoir remarqué !!
+ST2110:450,Professor,"Actually, I have an assistant now!!","En fait, j'ai désormais un assistant !!"
+ST2110:461,Shion,An assistant?,Un assistant ?
+ST2110:460,chaos,An assistant...?,Un assistant... ?
+ST2110:475,Ziggy,Assistant?,Un assistant ?
+ST2110:476,Jr.,Assistant?!,Un assistant ?!
+ST2110:471,Professor,Argh!! Don't you know what an assistant means?!,Argh !! Vous ne savez pas ce qu'est un assistant ?!
+ST2110:459,Professor,An assistant is a status symbol for a genius scientist!!,Un assistant est une marque de prestige pour un scientifique de génie !!
+ST2110:827,Professor,The time has finally come for me to make my mark in the universe!,Le temps est venu pour moi d'apposer ma touche personnelle dans l'univers !
+ST2110:588,Shion,Hmm...make your mark...?,Hum... votre touche personnelle... ?
+ST2110:611,chaos,I see. Make your mark in the universe...,Je vois. Apposer votre touche dans l'univers...
+ST2110:681,KOS-MOS,Make your mark in the universe...?,Apposer votre touche dans l'univers... ?
+ST2110:582,Jr.,"Hmm, make your mark in the universe? Well, aren't we the ambitious one!","Hum, apposer votre touche dans l'univers ? C'est nous qui sommes ambitieux !"
+ST2110:891,Professor,What is this?! What is with your attitude?!,Quoi ?! C'est quoi cette attitude ?!
+ST2110:768,Professor,So why did you come here today?,Alors pourquoi vous êtes venus aujourd'hui ?
+ST2110:711,Shion,"Oh, that's right. We found more robot parts!","Oh, c'est vrai. Nous avons trouvé d'autres parties de robot !"
+ST2110:708,chaos,"Oh, right. We found some more robot parts!","Oh, c'est vrai. Nous avons trouvé d'autres parties de robot !"
+ST2110:869,KOS-MOS,We located more robot parts.,Nous avons localisé d'autres parties de robot.
+ST2110:862,Ziggy,We brought some more robot parts that we found.,Voici d'autres parties du robot que nous avons trouvées.
+ST2110:705,MOMO,"Oh! I forgot. We found robot parts again, so we brought them!!","Oh ! J'allais oublier. Nous avons encore trouvé des parties de robot, alors nous vous les rapportons !!"
+ST2110:706,Jr.,"Oh! That's right! We found some robot parts, so we brought them!!","Oh ! C'est vrai ! Nous avons trouvé des parties du robot, alors nous vous les avons ramenées !!"
+ST2110:881,Professor,"Well, well...You guys are pretty good.","Bon, bon... Vous êtes plutôt doués."
+ST2110:871,Professor,We must show this to Assistant Scott too!,Nous devons faire voir ça à l'Assistant Scott !
+ST2110:572,Professor,Hey! Assistant Scott!!,Hé ! Assistant Scott !!
+ST2110:912,Assistant Scott,"Yes, what is it, Professor?","Oui, qu'y a-t-il, Professeur ?"
+ST2110:839,Professor,"These guys are my loyal underlings, and by my orders, they are collecting robot parts!!","Ces personnes sont mes fidèles serviteurs, et sous mes ordres, ils vont collecter des parties de robot !!"
+ST2110:649,Professor,It seems they've brought a new robot part today!,Il semblerait qu'ils nous ramènent un nouveau composant du robot aujourd'hui !
+ST2110:905,Assistant Scott,Wow! So you people are the professor's underlings?,Waouh ! Alors vous êtes les subalternes du professeur ?
+ST2110:414,Shion,"...Fine, if that's what he wants to call us.","... C'est ça, si c'est comme ça qu'il veut nous appeler."
+ST2110:765,Shion,So what should I call you? Can I just call you Scott?,Alors comment je dois vous appeler ? Puis-je vous appeler Scott ?
+ST2110:421,chaos,"...We'll leave it at that for now.
+","... Nous en resterons là pour le moment.
+"
+ST2110:763,chaos,So how should we refer to you? Would just Scott be all right?,"Alors comment faut-il vous appeler ? Scott, ça ira ?"
+ST2110:521,KOS-MOS,"Currently, my only commander is Shion, but please consider us as such in order to save face.","Actuellement, je ne reçois des ordres que de Shion, mais considérez-nous comme tel pour vous sauver la face."
+ST2110:494,KOS-MOS,"By the way, what is your name? If you do not have a specific rank, I shall refer to you simply as Scott.","A propos, quel est votre nom ? Si vous n'avez pas de rang particulier, je vous appellerai simplement Scott."
+ST2110:874,Ziggy,We'll just let the old man say what he wants.,Nous laissons juste le vieil homme dire ce qu'il a envie de dire.
+ST2110:764,Ziggy,So what do we call you? Is just Scott all right?,"Alors comment devons-nous vous appeler ? Scott, c'est ça ?"
+ST2110:600,MOMO,I don't ever remember becoming the professor's underling...,Je ne me souviens pas être devenue le subalterne du professeur...
+ST2110:766,MOMO,So what should I call you? Is Scott okay?,Comment devrais-je t'appeler ? Scott ?
+ST2110:819,Jr.,The guy sure says whatever he feels like.,Le vieux parle selon son humeur.
+ST2110:767,Jr.,So what should we call you? Is Scott okay?,"Comment doit-on vous appeler ? Scott, ça va ?"
+ST2110:910,Assistant Scott,"Yes, please call me whatever you like.","Oui, vous pouvez m'appeler comme il vous plaira."
+ST2110:689,Professor,No!! Assistant Scott is Assistant Scott!!,Non !! L'Assistant Scott doit s'appeler l'Assistant Scott !!
+ST2110:497,Professor,Calling Assistant Scott just Scott would be like calling me Profe or Pro!,Appeler l'Assistant Scott uniquement Scott reviendrait à m'appeler Profe ou Pro !
+ST2110:466,Professor,"And since I am neither Profe nor Pro, Assistant Scott is Assistant Scott!!","Et vu que je ne m'appelle pas Profe ou Pro, l'assistant Scott s'appelle Assistant Scott !!"
+ST2110:913,Shion,"Yes, yes, all right. By the way, are you going to modify the robot parts for us today too?","Oui, oui, d'accord. Autrement, vous allez modifier les parties du robot aujourd'hui ou pas ?"
+ST2110:629,chaos,"I-I see. By the way, will you be modifying the robot parts for us today too?","Je-Je vois. Et sinon, vous allez modifier les parties du robot aujourd'hui ?"
+ST2110:804,KOS-MOS,That was an illogical argument. It is pointless to discuss this issue any further.,C'est un argument illogique. Il est inutile d'en discuter davantage.
+ST2110:864,KOS-MOS,We came today to have more robot parts modified.,Nous sommes venus pour faire d'autres modifications sur les parties du robot.
+ST2110:838,Ziggy,There's no talking sense with this old man.,Ce vieil homme ne veut pas entendre raison.
+ST2110:769,Ziggy,"So you are going to modify the robot part for us today too, correct?","Alors vous allez modifier le composant du robot, correct ?"
+ST2110:627,MOMO,I'm sorry...,Je suis désolée...
+ST2110:492,MOMO,"By the way, we came to have more robot parts modified.","Bon, nous sommes venus pour que vous modifiez les parties de robot."
+ST2110:457,Jr.,"All right, all right!","D'accord, d'accord !"
+ST2110:770,Jr.,"So you're going to modify more robot parts for us, right?","Alors vous allez les modifier ces parties du robot, oui ?"
+ST2110:909,Professor,Yes!! That's right!!,Oui !! C'est exact !!
+ST2110:831,Professor,Then let's go! Assistant Scott!!,Alors c'est parti ! Assistant Scott !!
+ST2110:805,Assistant Scott,That was the last straw!,C'est la goutte d'eau qui fait déborder le vase !
+ST2110:896,Shion,What's the matter?!,Que se passe-t-il ?!
+ST2110:523,chaos,Did something happen?!,Il est arrivé quelque chose ?!
+ST2110:836,KOS-MOS,There seems to be a commotion. What happened?,Il y a de l'agitation ici. Qu'est-ce qui vous arrive ?
+ST2110:664,Ziggy,It's rather rowdy here. Is something the matter?,C'est plutôt bruyant ici. Quelque chose ne va pas ?
+ST2110:522,MOMO,Did something happen?,Il est arrivé quelque chose ?
+ST2110:566,Jr.,"Heh, look at them go! What happened?! Want me to lend you a hand too?","Hé, regardez-les tous les deux ! Que s'est-il passé ?! Vous avez besoin d'un coup de main ?"
+ST2110:888,Professor,"What happened?! He's just an assistant, and he dares to defy me, the professor!!","Qu'est-ce qui nous arrive ?! Il n'est qu'assistant, et il ose me défier, moi, le professeur !!"
+ST2110:610,Assistant Scott,I said what I said because I'm worried about you!!,J'ai dit ça parce que je m'inquiète pour vous !!
+ST2110:574,Shion,Hey! Just what happened?,Hé ! Mais qu'est-ce qu'il s'est passé ?
+ST2110:480,chaos,"Both of you, calm down. Please tell us what happened!!","Calmez-vous, tous les deux. S'il vous plaît, dites-nous ce qu'il s'est passé !!"
+ST2110:646,KOS-MOS,It may be possible to bring things under control if you would explain the situation.,Il sera peut-être possible de reprendre le contrôle des événements si vous nous expliquez la situation.
+ST2110:481,Ziggy,"Both of you, just calm down! What happened?",Du calme tous les deux ! Qu'est-il arrivé ?
+ST2110:729,MOMO,Please stop fighting!! What in the world is going on?,Arrêtez de vous disputer s'il vous plaît !! Que se passe-t-il ?
+ST2110:534,Jr.,"Enough, both of you! What the heck happened?","Assez, tous les deux ! Qu'est-ce qui s'est passé ?"
+ST2110:472,Professor,Assistant Scott here has forgotten his position as an assistant ,L'assistant Scott ici présent a oublié sa position d'assistant 
+ST2110:945,Professor,and is ordering me to quit drinking!,et il m'a ordonné d'arrêter de boire !
+ST2110:924,Professor,You guys talk to him and help me put him in his place!,Parlez-lui et aidez-moi à le remettre à sa place !
+ST2110:617,Assistant Scott,"I used to admire you, Professor. But lately, all you do is drink all day!","Je vous admirais, Professeur. Mais ces derniers temps, vous n'avez fait que boire toute la journée !"
+ST2110:926,Assistant Scott,You haven't been doing any research!!,Vous n'avez fait aucune recherche !!
+ST2110:420,Shion,...The professor is definitely in the wrong.,... Le professeur prend une mauvaise direction.
+ST2110:416,chaos,...I think the professor is clearly in the wrong here.,... Je pense que le professeur est clairement en tort.
+ST2110:849,KOS-MOS,"Under the circumstances, there is an 82.256% chance that the professor is at fault.","Au vue des circonstances, il y a 82.256% de chance que le professeur soit en faute."
+ST2110:418,Ziggy,"...No matter how you look at it, isn't the professor the one at fault?","... Peu importe la façon dont vous le regardez, n'est-ce pas le professeur qui est en tort ?"
+ST2110:601,MOMO,"I don't know all the details, but from what I've heard, I feel that the professor is at fault.","Je ne connais pas tous les détails, mais de ce que j'ai entendu, j'ai le sentiment que c'est le professeur qui est en tort."
+ST2110:579,Jr.,"Hey, hey! No matter how you look at it, you're the one at fault here, old man!","Hé, hé ! Ce n'est pas la peine de le regarder comme ça, vous êtes en tort, le vieux !"
+ST2110:886,Professor,Wha?! You agree with him?,Quo ?! Vous êtes d'accord avec lui ?
+ST2110:561,Professor,"Grrr!! It's your fault for saying incoherent things, Assistant Scott!!","Grrr !! C'est parce que tu as dit des choses incohérentes. C'est de ta faute, Assistant Scott !!"
+ST2110:932,Professor,You stupid tattletale!!,Espèce de stupide balance !!
+ST2110:778,Assistant Scott,Stupid? Did you just call me stupid?,Stupide ? Vous venez de dire que je suis stupide ?
+ST2110:632,Assistant Scott,"If I'm stupid, then you're stupid stupid!!","Si je suis stupide, alors vous êtes doublement stupide !!"
+ST2110:933,Assistant Scott,"You stupid, stupid professor!",Vous êtes le professeur stupide stupide !
+ST2110:401,Shion,(Umm...they're both pretty similar.),(Hum... il se ressemble tous les deux.)
+ST2110:400,Ziggy,(This is too absurd for words.),(C'est tout de même insensé.)
+ST2110:396,MOMO,(I don't think that's going to help this situation...),(je ne pense pas que ça va arranger la situation...)
+ST2110:404,Jr.,(What?! His reasoning makes absolutely no sense!),(Quoi ?! Son raisonnement n'a absolument aucun sens !)
+ST2110:693,Professor,"Now I'm mad!! I'm very, very mad now!!","Maintenant je suis en colère !! Je suis très, très en colère maintenant !!"
+ST2110:936,Professor,You're dismissed!!,Tu es renvoyé !!
+ST2110:807,Assistant Scott,That's fine with me! I'm sick of being your assistant!,Ca me va très bien ! J'en suis malade d'être votre assistant !
+ST2110:927,Assistant Scott,"You just go enjoy your liquor! Well then, if you will excuse me!!","Appréciez bien votre liqueur ! Eh bien, si vous voulez bien m'excuser !!"
+ST2110:702,Shion,"Oh boy...Assistant Scott left, Professor. Are you sure you don't want to stop him?","Oh non... L'assistant Scott est parti, Professeur. Vous êtes sûr de ne pas vouloir le rattraper ?"
+ST2110:473,chaos,Assistant Scott left. Maybe you should have stopped him.,L'assistant Scott est parti. Vous devriez peut-être aller le rattraper.
+ST2110:518,KOS-MOS,"Considering his importance and his low probability of returning on his own, I recommend that you try to stop him.","En considérant son importance et le peu de probabilité qu'il revienne par lui-même, je vous recommande d'essayer de le rattraper."
+ST2110:563,Ziggy,He left. Are you sure you don't need to stop him?,Il est parti. Etes-vous bien sûr de ne pas devoir le rattraper ?
+ST2110:474,MOMO,Assistant Scott left. Shouldn't you stop him?,L'assistant Scott est parti. Ne devriez-vous pas le rattraper ?
+ST2110:848,Jr.,Uh-oh...that guy took off! Shouldn't you go after him?,Euh-oh... Il est parti ! Ne devriez-vous pas le rattraper ?
+ST2110:666,Professor,Just leave him alone! He'll eventually come crying back!!,Laissez-le ! Il reviendra un jour en pleurant !!
+ST2110:564,Professor,"He'll beg to me, ""Professor, please forgive me!"" More importantly, you brought more robot parts today, right? I'll get right to work on those!!","Il me suppliera : ""Professeur, pardonnez-moi !"". Il y a plus important, vous avez ramené d'autre parties du robot, non ? Je m'y met tout de suite !!"
+ST2110:732,Shion,Professor! We finally got it!! The last robot part!!,Professeur ! Nous l'avons finalement trouvée !! La dernière partie du robot !!
+ST2110:741,chaos,Professor. We found the last robot part.,Professeur. Nous avons trouvé la dernière partie du robot.
+ST2110:742,KOS-MOS,Professor. We have successfully obtained the last robot part.,Professeur. Nous avons récupéré le dernier composant du robot.
+ST2110:738,Ziggy,"Professor, we found the last robot part.","Professeur, nous avons trouvé la dernière partie du robot."
+ST2110:734,MOMO,Professor! We located the last robot part!!,Professeur ! Nous avons localisé la dernière partie du robot !!
+ST2110:718,Jr.,Old man! We brought the last robot part for you!!,Hé le vieux ! Nous avons ramené le dernier composant du robot pour vous !!
+ST2110:721,Professor,Ooh! Good job!,Ooh ! Bien joué !
+ST2110:692,Professor,Now I can complete the giant robot that I've yearned for...,Je peux maintenant finir le robot géant que j'ai tant désiré...
+ST2110:408,Professor,*Sigh...*,*Pfff...*
+ST2110:923,Shion,You don't seem very cheerful. Is it because of what happened with Assistant Scott?,Vous n'avez pas l'air très joyeux. Est-ce à cause de ce qui s'est passé avec l'Assistant Scott ?
+ST2110:922,chaos,You don't seem very cheerful. Does it have something to do with Assistant Scott?,Vous n'avez pas l'air très joyeux. Ca a quelque chose à voir avec l'Assistant Scott ?
+ST2110:614,KOS-MOS,I sense irregularities in your beta wave. Are you worried about your assistant?,Je sens des irrégularités dans vos ondes beta. Etes-vous inquiet pour votre assistant ?
+ST2110:583,Ziggy,"Hmm, you seem a bit down. Are you worried about that young man after all?","Hum, vous avez l'air un peu déprimé. Etes-vous inquiet pour ce jeune homme finalement ?"
+ST2110:739,MOMO,"Professor, you seem rather down. Are you worried about Assistant Scott?","Professeur, vous semblez soucieux. Etes-vous inquiet pour l'Assistant Scott ?"
+ST2110:897,Jr.,"What's wrong, old man? You're awfully quiet.","Qu'est-ce qui ne va pas, le vieux ? Vous ne dites rien."
+ST2110:938,Jr.,"You're still worried about that guy, aren't you?","Vous vous inquiétez toujours pour ce gars, pas vrai ?"
+ST2110:883,Professor,Wha! What are you talking about?! I've already forgotten about that ungrateful assistant!!,Quo ! De quoi parles-tu ?! J'ai déjà oublié cet ingrat d'assistant !!
+ST2110:684,Professor,"More importantly, hurry up and hand over the last robot part! Let's complete that invincible robot that I've dreamed of!!","Il y a plus important, dépêche-toi de récupérer la dernière partie du robot ! Achevons ce robot invincible dont j'ai tant rêvé !!"
+ST2110:585,Shion,Hmm. Are you sure everything's okay?,Hum. Vous êtes sûr que tout va bien ?
+ST2110:584,chaos,Hmm. Are you sure everything is all right?,Hum. Vous êtes sûr que vous allez bien ?
+ST2110:668,KOS-MOS,"Just to confirm your answer, are you sure you do not want to commence a search for the assistant?","Dans le but de confirmer votre réponse, êtes-vous sûr de ne pas vouloir débuter les recherches de votre assistant ?"
+ST2110:470,Ziggy,Are you sure you don't want to search for that young man?,Etes-vous sûr de ne pas vouloir aller chercher ce jeune homme ?
+ST2110:744,MOMO,Professor...are you really sure you don't want to look for Assistant Scott?,Professeur... êtes-vous certain de ne pas vouloir aller chercher l'Assistant Scott ?
+ST2110:921,Jr.,"You don't have to act so tough, you know.","Vous n'avez pas à être si dur, vous savez."
+ST2110:517,Jr.,"Come on, old man, you really okay with leaving that guy alone?","Allez, le vieux, vous voulez vraiment laisser ce gars tout seul ?"
+ST2110:644,Professor,It doesn't matter! Come!! Let's start working!!,Ca n'a pas d'importance ! Viens !! Mettons-nous au travail !!
+ST2110:736,Shion,Professor!! We've brought back Assistant Scott!!,Professeur !! Nous vous avons ramené l'Assistant Scott !!
+ST2110:918,Shion,"You can make your dream come true with him here, right?","Vous pouvez réaliser votre rêve avec lui, n'est-ce pas ?"
+ST2110:740,chaos,Professor. We found Assistant Scott!!,Professeur. Nous avons trouvé l'Assistant Scott !!
+ST2110:678,chaos,Let's hurry up and make your dream come true!!,Dépêchons-nous et faisons de votre rêve une réalité !!
+ST2110:868,KOS-MOS,We have found and restrained the target.,Nous avons trouvé et retenu la cible.
+ST2110:861,Ziggy,We brought back the person you've been waiting for!,Nous vous avons ramené la personne que vous attendiez !
+ST2110:731,MOMO,Professor! We brought back Assistant Scott.,Professeur ! Nous vous avons ramené l'Assistant Scott.
+ST2110:694,MOMO,"Now you can make your dream come true, right?","Maintenant vous pouvez réaliser votre rêve, pas vrai ?"
+ST2110:719,Jr.,Old man! We brought your assistant guy!!,Le vieux ! On a ramené votre assistant !!
+ST2110:677,Jr.,Let's hurry up and make the giant robot!,Dépêchez-vous de fabriquer le robot géant !
+ST2110:743,Assistant Scott,"Professor...
+","Professeur...
+"
+ST2110:562,Professor,Hah! What a meddlesome thing to do!!,Ha ! Voilà qui est indiscret !!
+ST2110:899,Shion,What? I don't think it's fair of you to say that!,Quoi ? Je n'ai pas juste que vous disiez ça !
+ST2110:413,chaos,...And I was hoping you would be happy. That's too bad.,... moi qui espérais que vous seriez content. C'est dommage.
+ST2110:648,KOS-MOS,It seems that it would be better to release him.,Il semblerait qu'il soit préférable de le relâcher.
+ST2110:809,Ziggy,That's putting it strongly.,Vous y allez un peu fort.
+ST2110:636,Ziggy,"If you want, we could just take him back with us to the Foundation.","Si c'est ça, nous pouvons le ramener avec nous sur la Fondation."
+ST2110:760,MOMO,Saying it like that...,Dis comme ça...
+ST2110:960,MOMO,makes me a little sad.,ça me rend un peu triste.
+ST2110:575,Jr.,Hey! That's going a bit too far!,Hé ! Vous allez un peu trop loin !
+ST2110:882,Professor,"Well, whatever! Come, Assistant Scott. Get to your station quickly!","Bon, peu importe ! Viens, Assistant Scott. Va vite à ton poste !"
+ST2110:867,Professor,"We have a big, once-in-a-lifetime job to do!!",Nous avons un gros travail à faire qui... n'arrive qu'une fois dans la vie !!
+ST2110:855,Shion,W-wait a minute. That isn't fair to Assistant Scott.,A-attendez une minute. Ce n'est pas juste pour l'Assistant Scott.
+ST2110:516,chaos,Come on!! That isn't fair to Assistant Scott.,Allez !! Ce n'est pas juste pour l'Assistant Scott.
+ST2110:637,KOS-MOS,"In this instance, I do not sense any need for Assistant Scott to cooperate with the professor.","En l'occurrence, je ne ressens pas le besoin de l'Assistant Scott de coopérer avec le professeur."
+ST2110:463,Ziggy,An utterly rude old man. You're still making demands to Assistant Scott?,Un vieil homme fort grossier. Et vous voulez encore que l'Assistant Scott vous aide ?
+ST2110:810,MOMO,That's terrible. I thought the professor was a nicer person!,C'est terrible. Je pensais que le professeur était une gentille personne !
+ST2110:525,Jr.,"Don't get egotistical, old man!","Ne soyez pas égoïste, le vieux !"
+ST2110:911,Assistant Scott,"Yes, sir! Roger that, Professor!!","Oui, monsieur ! Bien reçu, Professeur !!"
+ST2110:467,Professor,And you...,Et tu...
+ST2110:417,Professor,...I'm glad you're back.,... Je suis content que tu sois revenu.
+ST2110:407,Professor,(You've matured into a man in the short time that I hadn't seen you.),(Tu es devenu un homme pendant le peu de temps que tu es parti.)
+ST2110:399,Professor,(This Academy should be safe in Assistant Scott's hands.),(L'Académie sera en de bonnes mains avec l'Assistant Scott.)
+ST2110:717,Assistant Scott,"Okay, Professor!! Set transformation!","Ok, Professeur !! Transformation !"
+ST2110:397,Assistant Scott,"(Professor, you're definitely the greatest.)","(Professeur, vous êtes vraiment le meilleur.)"
+ST2110:406,Assistant Scott,(You really shine when you're making robots!),(Vous êtes vraiment brillant pour créer des robots !)
+ST2110:478,Professor,"Behold!! Love, courage, justice, victory, friendship, effort...","Contemplez !! L'amour, le courage, la justice, la victoire, l'amitié, l'effort..."
+ST2110:826,Professor,"The symbol of all such things, united and invincible, absolutely just, the ""Erde Kaiser""!!","Le symbole de toutes ces choses, unifié et invincible, ""Erde Kaiser"" !!"
+ST2110:830,Professor,Then here we go!! Begin transformation!!,C'est parti !! Début de la transformation !!
+ST2110:846,Professor,Those are the robot parts that you brought!!,Voici les composants du robot que vous m'avez apportées !!
+ST2110:716,Assistant Scott,Okay!! Set transformation!!,Ok !! Transformation !!
+ST2110:596,Professor,"How's that?! The super weapon ""Throni Blade"" is complete!!","Et voilà ?! La super arme ""Throni Blade"" est terminée !!"
+ST2110:875,Professor,We'll set this up as an Ether for Shion! Summon it during a battle and you'll blast away the enemies!!,Il sera utilisable comme un Ether par Shion ! Invoquez-le pendant un combat et vous anéantirez vos ennemis !!
+ST2110:594,Professor,"How's that?! The ""Dominion Tank"" is complete!!","Et voilà ?! Le ""Dominion Tank"" est terminé !!"
+ST2110:595,Professor,"How's that?! The super weapon ""Seraphim Bird"" is complete!!","Et voilà ?! La super arme ""Seraphim Bird"" est terminée !!"
+ST2110:876,Professor,We'll set this up as an ether technique for Shion! Summon it during a battle and you'll blast away the enemies!!,Il sera utilisable comme une technique ether par Shion ! Invoquez-le pendant un combat et vous anéantirez vos ennemis !!
+ST2110:593,Professor,"How's that?! An essential section for the giant robot, the ""Kelbim Dragon"" is complete!!","Et voilà ?! Une partie essentielle du robot géant, le ""Kelbim Dragon"" est terminé !!"
+ST2110:667,Professor,"Just remember, the ""Kelbim Dragon"" is a joint part of the giant robot, so unfortunately, you won't be able to summon it during battles!","N'oublie pas, le ""Kelbim Dragon"" est une pièce de jonction du robot géant, donc malheureusement, tu ne pourras pas l'invoquer pendant les combats !"
+ST2110:969,ST2110.<init>,"♪When a flame rises on the battlefield, those with evil hearts are certain to vanish instantly...","♪Lorsqu'une flamme s'élève sur le champ de bataille, ceux qui ont un cœur noir sont certains de disparaître instantanément..."
+ST2110:825,ST2110.<init>,"The steel gale that tears through space-time, the ""Throni Blade""!!","La tempête d'acier qui parcourt à toute vitesse l'espace-temps, le ""Throni Blade"" !!"
+ST2110:761,ST2110.<init>,"See other developed mechs?
+","Voir les autres robots ?
+"
+ST2110:967,ST2110.<init>,♪The dual colored spirits dwelling in the steel body. Justice and courage cuts down the enemy!!,♪Un double esprit coloré demeurant dans un corps d'acier. La justice et le courage abattent les ennemis !!
+ST2110:817,ST2110.<init>,"The golden lightning that shakes the earth, the ""Dominion Tank""!!","La foudre dorée qui secourt la terre, le ""Dominion Tank"" !!"
+ST2110:966,ST2110.<init>,"♪Hope and peace, sworn for eternity. If any dare to defile them, it will appear at the speed of light to eradicate the evil!!","♪L'espoir et la paix, juré pour l'éternité. Si quelqu'un ose les souiller, il apparaitra à la vitesse de la lumière pour éradiquer le mal !!"
+ST2110:814,ST2110.<init>,"The billowing sonic wing, the ""Seraphim Bird"" is here!!","L'aile sonique qui tourbillonne, le ""Seraphim Bird"" est là !!"
+ST2110:968,ST2110.<init>,"♪There's no time for tears! We wish for children's smiles. Take back, take back, take back our mother Earth!!","♪Ce n'est pas le moment de pleurer ! Nous souhaitons que les enfants sourissent. Reprenez, reprenez, reprenez notre Terre natale !!"
+ST2110:818,ST2110.<init>,"The guardian of the ages, the ""Kelbim Dragon""!!","Le gardien des âges, le ""Kelbim Dragon"" !!"
+ST2110:965,ST2110.<init>,♪Hit them with our fiery fighting spirit!! Battle with the power of friendship!! Strength is your partner!! Strive for the future with your wonderful heart!!,♪Frappez-les avec notre ardent esprit combatif !! Battez-vous avec la puissance de l'amitié !! La force est avec vous !! Luttez pour l'avenir avec votre cœur merveilleux !!
+ST2110:641,ST2110.<init>,"Invincible, indestructible, ""Erde Kaiser""!!","Invincible, indestructible, ""Erde Kaiser"" !!"
+ST2110:448,ST2110.<init>,A timeworn console. It is a rather old model and does not seem to have been used for a long time.,Une vieille console usée par le temps. C'est un modèle assez ancien qui n'a pas été utilisé depuis longtemps.
+ST2110:424,speaker's name,/[label(Assistant Scott's Voice)],/[label(Voix de l'Assistant Scott)]
+ST2110:623,Assistant Scott's Voice,I'll have it serviced by the next time you visit!,Je le ferai réviser avant votre prochaine visite !
+ST2110:432,speaker's name,/[label(Professor's Voice)],/[label(Voix du Professeur)]
+ST2110:758,Professor's Voice,Roger!!,Bien reçu !!
+ST2110:570,Professor's Voice,Here goes the Rising Sun!!,Et voici le Soleil Levant !!
+ST2110:447,Professor,A man's dream is a giant robot!!,Le rêve de tout homme est d'avoir un robot géant !!
+ST2110:934,Professor,You understand?! Some robot parts are useless if they are by themselves!!,Vous avez compris ?! Certaines parties ne servent à rien toutes seules !!
+ST2110:634,Professor,"If you find robot parts somewhere, it'd be helpful if you come back here each time!","Si vous trouvez une partie du robot, revenez ici pour me la donner !"
+ST2110:662,Professor,It's just that I don't feel like working when I'm in a dirty place.,C'est simplement que je n'ai pas envie de travailler quand je me trouve dans un endroit encombré.
+ST2110:498,Professor,Can't you clean it up a bit more?,Pourriez-vous faire encore un peu le ménage ?
+ST2110:727,Professor,Phew!! I'm starting to feel like working now!!,Pfiou !! Je commence presque à avoir envie de travailler !!
+ST2110:511,Professor,"Close! Sooo close! If this place was just a bit cleaner, it would set my creativity on fire!!","Presque ! Ca y est presssssque ! Si c'était juste un peu moins encombré, ma créativité serait à son paroxysme !!"
+ST2110:558,Professor,Good job you guys! Now I can concentrate on my research!!,Bien joué les gars ! Maintenant je peux me concentrer sur mes recherches !!
+ST2110:496,Professor,"By the way, you guys sure have a lot of free time.","A propos, vous avez apparemment beaucoup de temps à perdre."
+ST2110:549,Professor,"Finally, the first step towards our dream! I'm going to do it! I'm going to do it!","Enfin, la première étape de notre rêve ! Je vais y arriver ! Je vais y arriver !"
+ST2110:577,Professor,Hey!! Where are you going?! You're not done cleaning yet!,Hé !! Où allez-vous ?! Vous n'avez pas fini le ménage !
+ST2110:893,Professor,What now?! Don't you want the special reward?!,Ben alors ? Ma récompense spéciale ne vous intéresse pas ?!
+ST2110:589,Professor,Hmm...where could the rest of the robot parts be?,Hum... où peuvent-être les autres parties du robot ?
+ST2110:903,Professor,"When I think of getting them all together, it makes my heart sing!!","Quand je pense au moment où je pourrais toutes les assembler, ça me fait chaud au cœur !!"
+ST2110:860,Professor,We are making steady progress towards our ambition! Oh! Am I a greedy old geezer??,Nos progrès sont réguliers dans l'accomplissement de notre tâche ! Oh ! Suis-je un vieux crouton avide ??
+ST2110:902,Assistant Scott,"When I have the time, I plan on repairing the other robots that the professor has been working on.","Quand j'aurais le temps, j'ai l'intention de réparer les autres robots sur lesquels travaille le professeur."
+ST2110:824,Assistant Scott,"The professor is a wonderful scientist, but he is a bit too fond of the bottle. But everyone has shortcomings, right?","Le professeur est un scientifique merveilleux, mais il aime un peu trop la bouteille. Tout le monde a ses défauts, hein ?"
+ST2110:598,Professor,I can do anything by myself! I've always been able to before. I don't need Assistant Scott!!,Je n'ai besoin de personne ! Ca a toujours été le cas. Je n'ai pas besoin de l'Assistant Scott !!
+ST2110:720,Professor,Only a few robot parts remaining...,Il ne reste plus que quelques parties du robot...
+ST2110:624,Professor,"I'll manage, even without Assistant Scott!!","J'y arriverai, même sans l'Assistant Scott !!"
+ST2110:554,Professor,Friendship and justice. I knew that one could never ever be apart from the other.,L'amitié et la justice. Je savais que l'un n'allait pas sans l'autre.
+ST2110:609,Professor,I said some mean things to Assistant Scott. I wonder what he's doing now?,J'ai dit des méchancetés à l'Assistant Scott. Que peut-il bien faire maintenant ?
+ST2110:815,Professor,"The factory is cluttered again, you say? Ever since Assistant Scott left, I haven't felt like cleaning.","L'usine est de nouveau encombrée, tu dis ? Depuis que l'Assistant Scott est parti, je n'ai pas eu envie de ranger."
+ST2110:856,Professor,Wait a minute!!,Attend une minute !!
+ST2110:880,Professor,"Well, well, now that the six kinds of robot parts are finally all here, I'll set about completing the giant robot!!","Bien, bien, maintenant que les six composants du robot sont finalement rassemblés, je vais pouvoir procéder au montage du robot géant !!"
+ST2110:630,Professor,"If Assistant Scott hadn't defied me, he would have been present at this historic moment.","Si l'Assistant Scott ne m'avait pas défié, il aurait pu être présent pour ce moment historique."
+ST2110:703,Professor,Oh well!! I'll just forget about him and get started!!,Oh bon !! Je n'ai qu'à l'oublier et me mettre au boulot !!
+ST2110:695,Professor,"Now, just you watch! Set transformation!","Maintenant, regarde bien ! Transformation !"
+ST2110:884,Professor,Wha?,Quo ?
+ST2110:900,Professor,What? What? What?,Quoi ? Quoi ? Quoi ?
+ST2110:415,Professor,...I knew it. I knew that this would happen.,... Je le savais. Je savais que ça arriverait.
+ST2110:823,Professor,The most important thing in creating a giant robot is the power of friendship!!,La chose la plus importante dans la création d'un robot géant est la puissance de l'amitié !!
+ST2110:451,Professor,"After fighting so much with Assistant Scott, I'm unworthy of creating a giant robot.","Après m'être tellement disputé avec l'Assistant Scott, je ne mérite pas de créer un robot géant."
+ST2110:675,Professor,"Let's go, Assistant Scott! Begin transformation!!","Allez, Assistant Scott ! Début de la transformation !!"
+ST2110:887,Professor,What do you think?! The incarnation of my dream!!,Qu'en penses-tu ?! De l'incarnation de mon rêve !!
+ST2110:811,Professor,The Erde Kaiser will never lose!!,L'Erde Kaiser ne perdra jamais !!
+ST2110:565,Professor,"Heh heh heh, my ambitions know no end!!","Hé hé hé, mes ambitions n'ont pas de limite !!"
+ST2110:625,Professor,I'm going to start developing the next giant robot right away!!,Je vais tout de suite commencer à développer le prochain robot géant !!
+ST2110:446,Assistant Scott,"A lot happened between the professor and me, but in the end, he is a great scientist!!","Beaucoup de choses se sont passées entre le professeur et moi, mais en fin de compte, c'est un grand scientifique !!"
+ST2110:621,Assistant Scott,I'll continue to work for him!!,Je vais continuer à travailler pour lui !!
+ST2110:631,Assistant Scott,"If I could say just one thing, I'd want him to cut back a little on his drinking though.","Si je pouvais ne dire qu'une chose, je voudrais qu'il réduise un peu sa consommation de boissons."
+ST2110:710,Assistant Scott,"Oh, that's right!! I forgot to tell you about the central console! I fixed it, so you can use it to look at the completed robots!!","Oh, c'est vrai !! J'ai oublié de vous parler de la console centrale ! Je l'ai réparé, alors vous pouvez l'utiliser pour voir le robot !!"
+ST2110:916,Assistant Scott,You can also view the lyrics to the songs that the professor stayed up all night composing.,Vous pouvez aussi lire les paroles des chansons que le professeur a composées en une nuit blanche.
+ST2110:709,Assistant Scott,"Oh, that's right!! I forgot to tell you about the [Professor's Ultimate Collection]!! I will have them properly serviced by the time you come again!!","Oh, c'est vrai !! J'ai oublié de vous parler de la [Collection Ultime du Professeur] !! Je les entretiendrai correctement jusqu'à votre retour !!"
+ST2110:465,Assistant Scott,And one more thing! I made it so you can use the central console to look at the robot parts that have been made so far!!,Et encore une chose ! Je l'ai fait pour que vous puissiez utiliser la console centrale pour regarder les composants du robot !!
+ST2110:885,ST2110.<init>,"Wha?! What? Oh, it's you guys. Last time was...well, you know. You saw me at a bad time!","Quo ?! Quoi ? Oh, c'est vous. La dernière fois... Eh bien, vous savez. Vous m'avez vu dans un mauvais moment !"
+ST2110:663,ST2110.<init>,"It's not really to pay you back, but I heard that this factory is helping you out with whatever you need, so I decided I'd help too. That's why I'm here!!","Ce n'est pas pour vous rendre la pareille, mais j'ai entendu dire que cette usine vous aider, alors j'ai décidé de venir donner un coup de main. C'est pour ça que je suis là !!"
+ST2110:605,King,"I heard that this place is messing around with interesting machines, so I dropped by...","J'ai entendu dire que cet endroit était plein de machines intéressantes, alors je suis venu voir..."
+ST2110:655,King,It sure surprised me!!,J'ai été surpris !!
+ST2110:635,King,"If you have the skills to maintain these machines, you could build whatever kind of machine you wanted!!","Si vous avez les compétences pour préserver ces machines, vous pouvez construire tout ce que vous voulez !!"
+ST2110:573,King,Hey! I'm going to stay here for a while and steal the geezer's tuning techniques!!,Hé ! Je vais rester ici un moment pour m'emparer des techniques de réglage du vieux fou !!
+ST2110:821,Callahan,"The junior gang members asked me if I wanted to work security on the Durandal, but...I feel that it suits me better to stay here and tinker with machines.","Les membres du gang de Junior m'ont demandé si je voulais faire partie de la sécurité du Durandal, mais... Je sens que ça me va mieux de rester ici et de bidouiller des machines."
+ST2110:468,Callahan,Are the Jr. gang members doing okay?,Est-ce les membres du gang de Jr. vont bien ?
+ST2110:643,Callahan,It brings back memories of when I'd blast down the highways of the Foundation on my machine...,Ca me rappelle la fois où j'ai détruit l'autoroute de la Fondation avec ma machine...
+ST2110:608,ST2110.<init>,I overheard Assistant Scott's devotion to the giant robot.,J'ai compris la dévotion de l'Assistant Scott pour le robot géant.
+ST2110:464,ST2110.<init>,And it made me want to help out Assistant Scott.,Et ça m'a donné envie de l'aider.
+ST2110:908,ST2110.KickEvent,"Yes
+No","Oui
+Non"

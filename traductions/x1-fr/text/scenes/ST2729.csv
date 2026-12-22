@@ -1,0 +1,8 @@
+id,context,original,text
+ST2720:80,ST2720.<init>,Operate the elevator?,Utiliser l'ascenseur ?
+ST2720:79,ST2720.<init>,No response. It seems to be linked to something.,Rien ne s'affiche. Ca a l'air d'être connecté à quelque chose.
+ST2720:78,ST2720.<init>,No response.,Rien ne se passe.
+ST2720:77,ST2720.<init>,It is too steep to climb.,C'est trop abrupt pour grimper par là.
+ST2720:81,ST2720.yesno,"Yes
+No","Oui
+Non"

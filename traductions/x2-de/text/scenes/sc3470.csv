@@ -1,0 +1,7 @@
+id,context,original,text
+sc3470:4,talk.msgDtl,"To proceed further, you must activate the elevator. The activation switch is...","Um weiter vorzurücken, muss der Fahrstuhl aktiviert werden. Der Aktivierungsschalter ist ... "
+sc3470:5,talk.smsg,Maybe that?,Vielleicht das?
+sc3470:6,talk.msgDtl,Use the elevator?,Den Fahrstuhl benutzen?
+sc3470:7,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc3470:8,talk.msgDtl,Push the button?,Den Knopf drücken?
+sc3470:9,talk.smsg,There's a hole. Do you want to jump in?,Da ist ein Loch. Möchtest du hineinspringen?

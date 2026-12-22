@@ -1,0 +1,20 @@
+id,context,original,text
+8357:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8357:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8357:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8357:113,Shion,[Shion]A door?<f>,[Shion]Une porte ?<f>
+8357:115,Ziggy,"[Ziggy]There's one over here, too.<f>",[Ziggy]Il y en a une autre ici.<f>
+8357:117,Jr.,"[Jr.]So, we have to pick one, huh?\nI don't like this.<f>","[Jr.]Alors on doit en choisir une,\nhein ? Je n'aime pas ça.<f>"
+8357:119,Shion,"[Shion]Wait, don't touch it.<f>","[Shion]Attends, n'y touche pas.<f>"
+8357:121,Shion,"[Shion]KOS-MOS, wait!<f>","[Shion]KOS-MOS, attends !<f>"
+8357:123,MOMO,[MOMO]Shion!<f>,[MOMO]Shion !<f>
+8357:125,Jr.,[Jr.]Dammit! It won't open!<f>,[Jr.]Merde ! Elle ne veut pas\ns'ouvrir !<f>
+8357:127,Ziggy,[Ziggy]No good. It won't budge.<f>,[Ziggy]Inutile. Ca ne bougera pas.<f>
+8357:129,MOMO,"[MOMO]Jr., this door, too!<f>","[MOMO]Jr., cette porte s'ouvre aussi !<f>"
+8357:131,Jr.,[Jr.]We're going in!<f>,[Jr.]On y va !<f>
+8357:133,Ziggy,"[Ziggy]Jr., are you sure?<f>","[Ziggy]Jr., tu es sûr de toi ?<f>"
+8357:135,Jr.,[Jr.]There's no time to think about it.\nWe'll meet up with the others\ninside.<f>,[Jr.]On n'a pas le temps d'y réfléchir.\nOn va retrouver les autres à\nl'intérieur.<f>
+8357:137,Jr.,[Jr.]Hurry up or you're gonna get left\nbehind!<f>,[Jr.]Dépêchez-vous ou vous allez\nrester là !<f>
+8357:139,Ziggy,[Ziggy]We don't even know if we'll be\nable to meet up with them!<f>,[Ziggy]On ne sait même pas si on pourra\nles retrouver !<f>
+8357:141,Ziggy,"[Ziggy]I guess we don't have much choice.\nLet's go, MOMO.<f>","[Ziggy]J'imagine que nous n'avons pas\nd'autre choix. Allons-y, MOMO.<f>"
+8357:143,MOMO,[MOMO]Okay!<f>,[MOMO]Ok !<f>

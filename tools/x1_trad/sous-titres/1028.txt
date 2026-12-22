@@ -1,0 +1,25 @@
+# 1028 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+463 507 Le secteur Delta s'est tu !
+507 594 Fonctionnalité de contrôle du tir\descendue à 20 % !
+600 672 Contrôle du tir,\mais que se passe-t-il ?
+679 724 Eliminez le vaisseau mère !
+726 808 Impossible !\On est trop près pour utiliser les canons !
+809 870 Il y a une brèche dans la salle du réacteur !
+870 954 Fermeture centrale d'urgence !\On passe aux réserves !
+954 1039 Les pertes A.G.W.S. dépassent les 70% !
+1661 1699 On a perdu l'Ogetsu !
+1699 1742 L'équipe de Beason est détruite !
+1742 1777 Et nos renforts ?
+1788 1812 Je fais ce que je peux !
+1812 1921 Ici le croiseur Woglinde,\de la 117e division marine !
+1921 2152 Les Gnosis nous attaquent !\Coordonnées KX417, Y009, Z735 !
+2152 2212 Demandons renforts\immédiats !
+2212 2235 Je répète !
+2245 2298 Capitaine, ça doit être...
+2311 2421 C'est certains.\Ils en veulent à cette... chose !
+2633 2745 Disque logique désactivé !\Feu dans la section F !
+2753 2823 Merde...\Où est notre premier officier ?
+2836 2887 Où est passé Cherenkov ?
+3384 3471 Surcharge LPS !\Je n'arrive pas à le localiser !
+4022 4116 Brèche dans le périmètre de défense !\Ils se dirigent droit vers le vaisseau !
+4129 4156 Capitaine !!

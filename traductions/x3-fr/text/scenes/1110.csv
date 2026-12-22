@@ -1,0 +1,19 @@
+id,context,original,text
+1110:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1110:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1110:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1110:130,Shion,[Shion]Huh? When did that...,[Shion]Hein ? Quand est-ce que...
+1110:132,Ziggy,[Ziggy]Hmm? What is that?,[Ziggy]Hmm ? Qu'est-ce que c'est ?
+1110:133,MOMO,"[MOMO]Oh, there's a door there.","[MOMO]Oh, il y a une porte là-bas."
+1110:134,chaos,[chaos]Hmm? There's a door there.,[chaos]Hmm? Il y a une porte là-bas.
+1110:135,Jr.,[Jr.]What is that?,[Jr.]C'est quoi ?
+1110:136,Jin,[Jin]What is that over there?,[Jin]Qui a-t-il là-bas ?
+1110:145,Coconut Monkey,[Coconut Monkey]<l1>It seems you are <knot ready> yet.<w45>,[Coconut Monkey]<l1>Vous n'êtes pas encore <kprêt>.<w45>
+1110:146,"extalk.KeyWait, keyword of a <k...> tag",not ready,prêt
+1110:147,Coconut Monkey,[Coconut Monkey]<l2>Yes? Would you like to\nchallenge again?<f>,[Coconut Monkey]<l2>Oui ? Voulez-vous\nréessayer ?<f>
+1110:148,Coconut Monkey,[Coconut Monkey]<l1>Then let's begin!<w45>,[Coconut Monkey]<l1>Alors c'est parti !<w45>
+1110:149,Coconut Monkey,[Coconut Monkey]<l2>All right.<w15> I will be\nwaiting for you here.<w45>,[Coconut Monkey]<l2>D'accord.<w15> Je vous\nattendrai ici.<w45>
+1110:150,Coconut Monkey,[Coconut Monkey]<l2>Oh? Is the beautiful woman with\nthe blue pendant <knot with you>?<w45>,[Coconut Monkey]<l2>Oh ? La superbe femme avec le\npendentif bleu n'est <kpas avec vous>?<w45>
+1110:151,"extalk.KeyWait, keyword of a <k...> tag",not with you,pas avec vous
+1110:152,Coconut Monkey,[Coconut Monkey]<l2>I am only waiting for the lady\nwith the blue pendant.,[Coconut Monkey]<l2>Je n'attends que la dame\nau pendentif bleu.
+1110:153,Coconut Monkey,[Coconut Monkey]<l3>Then I have nothing to talk to you.\nPlease come back when she is with\nyou.<w45>,[Coconut Monkey]<l2>Alors je n'ai rien à vous dire.\nRevenez quand elle sera avec vous.<w45>

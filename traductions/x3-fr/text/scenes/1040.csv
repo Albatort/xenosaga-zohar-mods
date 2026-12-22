@@ -1,0 +1,9 @@
+id,context,original,text
+1040:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1040:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1040:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1040:112,"talk.Msg, talk window",Move?<f>,Se téléporter ?<f>
+1040:128,Shion,[Shion]There's a guard system.,[Shion]Un robot de surveillance.
+1040:129,Shion,"[Shion]Well, no time for being a coward.<f>","[Shion]Bon, ce n'est pas le moment de faire sa poule\nmouillée.<f>"
+1040:130,Shion,[Shion]I better get in contact and destroy\nit before it notices me!,[Shion]Je ferais mieux d'entrer en contact avec lui et\nde le détruire avant qu'il ne me remarque !
+1040:131,Shion,[Shion]So this is Sector 2. They've got\nguard systems set up from here on.,"[Shion]Voici le Secteur 2.  A partir de maintenant,\nil y a un système de surveillance."

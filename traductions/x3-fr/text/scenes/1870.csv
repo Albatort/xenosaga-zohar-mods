@@ -1,0 +1,14 @@
+id,context,original,text
+1870:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1870:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1870:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1870:127,"talk.Msg, talk window",Move?<f>,Utiliser l'ascenseur ?<f>
+1870:128,Gnosis Storage Section Station,[Gnosis Storage Section Station]Board the transporter?<f>,[Station de la Section de Stockage des Gnosis]Monter dans la navette ?<f>
+1870:129,"talk.Msg, talk window",Call the elevator?<f>,Appeler l'ascenseur ?<f>
+1870:130,"talk.Msg, talk window",The elevator door is locked.,La porte de l'ascenseur est verrouillée.
+1870:133,Shion,[Shion]Looks like we'll just have to\nkeep going forward.,[Shion]On n'a plus qu'à continuer à avancer.
+1870:134,Ziggy,[Ziggy]It would seem we have no\nchoice but to keep going forward.,"[Ziggy]Nous n'avons pas le choix, il faut continuer\nà avancer."
+1870:135,MOMO,[MOMO]Oh.<w15> It looks like all we\ncan do is go forward.,[MOMO]Oh.<w15> On dirait bien que nous ne pouvons\nqu'avancer.
+1870:136,chaos,[chaos]It looks like we'll have to keep going.,[chaos]Il faut continuer à avancer.
+1870:137,Jr.,[Jr.]What the...?<w15> I guess we'll\njust have to go forward!,[Jr.]Mais... ?<w15>\nJe suppose qu'il faut qu'on continue à avancer !
+1870:138,Jin,[Jin]We'll have to keep going forward.,[Jin]Nous devons continuer à avancer.

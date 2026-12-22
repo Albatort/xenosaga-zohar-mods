@@ -1,0 +1,15 @@
+id,context,original,text
+8315:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8315:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8315:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8315:116,Shion,[Shion]Is that you calling me again?\nWho are you?<f>,[Shion]C'est encore vous ?\nQui êtes-vous ?<f>
+8315:118,"talk.EvtMsg, event message",[]What do you seek?<f>,[]Que cherches-tu ?<f>
+8315:120,Shion,[Shion]I don't seek anything.<f>,[Shion]Je ne cherche rien.<f>
+8315:122,"talk.EvtMsg, event message",[]I want to know.<f>,[]Je veux savoir.<f>
+8315:124,"talk.EvtMsg, event message",[]To know you. To know your world.<f>,[]Te connaître.\nConnaître ton monde.<f>
+8315:126,Shion,[Shion]You want to know me?<f>,[Shion]Vous voulez me connaître ?<f>
+8315:128,Shion,"[Shion]I want to know you, as well.\nTell me, who are you?<f>","[Shion]J'aimerais vous connaître aussi.\nDites-moi, qui êtes-vous ?<f>"
+8315:130,"talk.EvtMsg, event message",[]I am the will of the universe.<f>,[]Je suis la volonté de l'univers.<f>
+8315:132,"talk.EvtMsg, event message",[]You identify me as U-DO.<f>,[]Vous m'identifiez comme étant\nU-DO.<f>
+8315:134,Shion,[Shion]You're U-DO?<f>,[Shion]Vous êtes U-DO ?<f>
+8315:136,U-DO,[U-DO]What do you desire from the world?<f>,[U-DO]Qu'attends-tu de l'univers ?<f>

@@ -1,0 +1,7 @@
+id = "x1-fr"
+name = "Xenosaga Episode I - Français"
+version = "0.3"
+game = "x1"
+caption_background = true
+author = "Traduction : Noug (patch v1.30), programmation : Bahabulle et RyleFury ; adaptation pour Zohar"
+description = "Textes français d'après le patch de Noug, complétés par nos traductions (combat, menus, mini-jeux, terminal), images du combat redessinées, sous-titres des vidéos et tutoriels de combat de Noug. Pour la version NTSC-U (SLUS-20469)."

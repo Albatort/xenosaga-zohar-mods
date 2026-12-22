@@ -1,0 +1,5 @@
+id,context,original,text
+3410:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+3410:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+3410:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+3410:133,Central Elevator 1,[Central Elevator 1]Move?<f>,[Ascenseur Central 1]Utiliser l'ascenseur ?<f>

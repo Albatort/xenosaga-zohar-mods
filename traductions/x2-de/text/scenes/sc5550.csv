@@ -1,0 +1,6 @@
+id,context,original,text
+sc5550:0,talk.msgDtl,Board the E.S.?,E.S. betreten?
+sc5550:1,talk.menuAddItem,Yes\nNo,Ja\nNein
+sc5550:2,talk.msgDtl,Exit the E.S.?,E.S. verlassen?
+sc5550:5,talk.smsg,Forbidden Device initialization complete. Dive out and return to the Ormus Stronghold?,Initialisierung des verbotenen Gerätes abgeschlossen. Auftauchen und zur Ormus-Festung zurückkehren?
+sc5550:6,talk.smsg,Canceling dive-out.,Auftauchen abgebrochen.

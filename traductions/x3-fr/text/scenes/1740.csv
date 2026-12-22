@@ -1,0 +1,26 @@
+id,context,original,text
+1740:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+1740:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+1740:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+1740:112,Maillot,[Maillot]<l3>Welcome to the Research Ward.<w15>\nBoard the elevator here to reach\n<kVector's laboratory>.<w45>,[Maillot]<l4>Bienvenue dans l'aile de\nrecherche.<w15> Veuillez monter\ndans l'ascenseur pour rejoindre\nle <klaboratoire de Vector>.<w45>
+1740:113,"extalk.KeyWait, keyword of a <k...> tag",Vector's laboratory,laboratoire de Vector
+1740:114,Maillot,"[Maillot]<l4>They seem somewhat frantic. Maybe\nit's because of the mock battle today.<w15>\nMind you, that section's always\ndisorganized and frantic.<w45>","[Maillot]<l4>Ils ont l'air plutôt paniqué.\nC'est sans doute à cause du test\nd'aujourd'hui.<w15> Remarquez,\nils sont toujours paniqués.<w45>"
+1740:115,Maillot,"[Maillot]<l3>Hello again!<w15> The <kelevator>\nthere is a comfortable ride,\nisn't it?<w45>","[Maillot]<l2>Rebonjour !<w15> <kL'ascenseur>est\nplutôt confortable, non ?<w45>"
+1740:116,"extalk.KeyWait, keyword of a <k...> tag",elevator,L'ascenseur
+1740:117,Maillot,[Maillot]<l4>Sometimes it takes forever to\ncome up.<w15> But the only thing\nthere is the Vector lab. Isn't that\nstrange?<w45>,"[Maillot]<l4>Il met parfois beaucoup de temps\nà remonter.<w15> Pourtant il n'y a que\nle labo de Vector en bas. C'est\nétrange, vous ne trouvez pas ?<w45>"
+1740:118,Murtaugh,"[Murtaugh]<l3>Before I was assigned to security here,\nI was assigned to security in the\n<kSpecial Weapons Development Sector>.<w45>","[Murtaugh]<l2>Avant d'être assigné ici, j'étais à la sécurité du\n<kSecteur de Développement des Armes Spéciales>.<w45>"
+1740:119,"extalk.KeyWait, keyword of a <k...> tag",Special Weapons Development Sector,Secteur de Développement des Armes Spéciales
+1740:120,Murtaugh,"[Murtaugh]<l4>It's not a place you can go normally,\nbut I heard there's another Omega\nthere that was developed separately\nfrom the current Omega.<w45>",[Murtaugh]<l4>Ce n'est pas un endroit où tout\nle monde peut aller. Il parait\nqu'un Omega différent de celui que\nnous connaissons y est développé.<w45>
+1740:121,Murtaugh,[Murtaugh]<l3>Are you wondering about the\n<kguards> up above?<15> They have\ntheir own jobs to do.<w45>,[Murtaugh]<l3>Vous vous demandez ce que font\nles <kgardes> là-haut ?<w15> Ils ont\nune mission particulière.<w45>
+1740:122,"extalk.KeyWait, keyword of a <k...> tag",guards,gardes
+1740:123,Murtaugh,"[Murtaugh]<l3>They're checking the materials\nbeing brought into Section 9.<15>\nThat area is sensitive, too.<w45>",[Murtaugh]<l3>Ils vérifient les fournitures\nqui transitent vers la Section 9.\n<w15>C'est aussi une zone sensible.<w45>
+1740:124,Ted,"[Ted]<l2>Huh? Is that you,\n<kChief Uzuki>?<w45>","[Ted]<l2>Euh ? C'est bien vous,\n<kChef Uzuki>?<w45>"
+1740:125,"extalk.KeyWait, keyword of a <k...> tag",Chief Uzuki,Chef Uzuki
+1740:126,Ted,[Ted]<l3>Everyone's down below!<w15>\nThey're a bit depressed about the\nresults of today's mock battle.<w45>,[Ted]<l3>Tout le monde est en bas !<w15>\nIls sont un peu déprimés après\nle résultat du test d'aujourd'hui.<w45>
+1740:127,Ted,"[Ted]<l3>Oh, Chief Uzuki.<w15>\nHave you seen <kTogashi>\nalready?<w54>","[Ted]<l2>Oh, Chef Uzuki.\n<w15>Avez-vous croisé <kTogashi>?<w54>"
+1740:129,Ted,"[Ted]<l4>You know what happened in the\nmock battle.<w15> He won't show it openly, \nbut he's pretty down about it.<w15>\nHow about saying hi to him?<w45>","[Ted]<l4>Vous êtes au courant pour le test ?\n<w15>Il ne va pas le montrer, mais il est\ntrès affecté.<w15> Pourquoi ne pas aller\nlui rendre visite ?<w45>"
+1740:130,Curia,[Curia]<l2>Hmm. I've seen your <kface>\nsomewhere before.<w45>,[Curia]<l2>Hum. J'ai déjà vu votre\n<kvisage> quelque part.<w45>
+1740:131,"extalk.KeyWait, keyword of a <k...> tag",face,visage
+1740:132,Curia,[Curia]<l3>I know! You're the person in the\nphoto on Chief Allen's desk!<w15>\nSo you're the former chief?<w45>,[Curia]<l4>Je sais ! Vous êtes la personne\nqui est en photo sur le bureau\ndu Chef Allen !<w15> Alors vous êtes\nl'ancien chef ?<w45>
+1740:133,Curia,"[Curia]<l3>Hello, Chief Uzuki!<w15>\nUm,<w15> have you seen\n<kMiyuki>?<w45>","[Curia]<l2>Bonjour, Chef Uzuki !<w15>\nHum,<w15> avez-vous vu <kMiyuki>?<w45>"
+1740:135,Curia,[Curia]<l3>She's always running off somewhere!<w15>\nI dunno where she goes or what she's\ndoing there.<w45>,[Curia]<l3>Elle en profite toujours pour filer\non ne sait où !<w15> Je ne sais ni où\nelle va ni ce qu'elle fait.<w45>

@@ -1,0 +1,37 @@
+id,context,original,text
+ST1862$Mapunits:12,ST1862$Mapunits.Evt,Hangar,Hangar
+ST1862:102,ST1862.<init>,Please enter your destination.,Veuillez entrer votre destination.
+ST1862:80,ST1862.<init>,Cancelled destination input.,Annulation de la destination.
+ST1862:89,ST1862.<init>,"Hello, Sir! No one has entered the armory under my watch!","Salut, Chef ! Personne n'est entré dans l'armurie pendant mon tour de garde !"
+ST1862:120,ST1862.<init>,"What is it?
+","Que voulez-vous ?
+"
+ST1862:115,ST1862.<init>,This is the armory. This place does not concern guests.,C'est l'armurerie. Cet endroit ne regarde pas les invités.
+ST1862:92,ST1862.<init>,It's locked.,C'est fermé.
+ST1862:117,ST1862.<init>,Used /[color(0x329bbe)]Armory Key/[color(0x808080)].,Vous avez utilisé la /[color(0x329bbe)]Clé de l'Arsenal/[color(0x808080)].
+ST1862:94,ST1862.<init>,"Man, why do they keep getting into shootouts over and over again?",Pourquoi ils se retrouvent encore et toujours dans des fusillades ?
+ST1862:119,ST1862.<init>,We can't keep up with the maintenance.,Nous ne pouvons pas assurer la maintenance.
+ST1862:93,ST1862.<init>,Little Master! We finally got your A.G.W.S. repaired!,Petit Maître ! Votre A.G.W.S. est enfin réparé !
+ST1862:116,ST1862.<init>,"Try not to wreck it again so quickly, okay?","Essayez de ne pas l'endommager aussi rapidement cette fois, ok ?"
+ST1862:113,ST1862.<init>,There are no A.G.W.S. for you to pilot here.,Il n'y aucun A.G.W.S. de disponible pour vous ici.
+ST1862:76,ST1862.<init>,All available A.G.W.S. have been dispatched.,Tous les A.G.W.S. disponibles ont été déployés.
+ST1862:111,ST1862.<init>,The only ones left are the ones that Little Master wrecked.,Les seuls qui restent sont ceux que Petit Maître a cassés.
+ST1862:97,ST1862.<init>,"Oh, Little Master, your A.G.W.S. isn't here anymore.","Oh, Petit Maître, votre A.G.W.S. n'est plus là."
+ST1862:95,ST1862.<init>,Maybe it's been placed in your A.G.W.S. capsule.,Peut-être qu'il a été placé dans votre capsule A.G.W.S..
+ST1862:82,ST1862.<init>,"Damn, they go out the minute they come back. At this rate, we'll never be able to fix them.","Merde, à peine rentrés qu'ils sont déjà repartis. A ce rythme, nous ne pourrons jamais les réparer."
+ST1862:110,ST1862.<init>,The battle outside is growing fiercer. Please be very careful.,La bataille devient de plus en plus féroce là-dehors. Faites bien attention à vous.
+ST1862:112,ST1862.<init>,"The truth is, I couldn't care less if an A.G.W.S. or two got totaled. If Little Master comes back safely from battle, and the cost for that is an A.G.W.S. that we
+maintained, then it's a small price to pay!","La vérité c'est que cela m'est complètement égal si un A.G.W.S. ou deux étaient totalement détruits. Si Petit Maître revient en vie de la bataille, et que le prix aura été d'entretenir un A.G.W.S.,
+c'est peu cher payé !"
+ST1862:72,ST1862.<init>,'Hangar Station','Station du Hangar'
+ST1862:101,ST1862.KickEvent,"Park
+Isolation Area
+Dock
+Residential Area
+Bridge
+Cancel","Parc
+Zone de Confinement
+Quai
+Zone Résidentielle
+Pont
+Annuler"

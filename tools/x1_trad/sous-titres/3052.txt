@@ -1,0 +1,93 @@
+# 3052 : sous-titres de Noug (vidéo du patch), lus par OCR ; début fin texte, en images
+287 304 Quoi ?!
+305 358 Attendez !\Quelque chose cloche...
+369 391 Ce sont...
+405 531 ... Les Gnosis ! Le reste des\Gnosis... Ils sont... ?!
+1276 1404 J'avais envie de m'amuser encore\un peu, alors me revoilà.
+1427 1473 Albedo...
+1509 1571 Je jure que je vais... !
+1572 1637 Allons allons, calme-toi.
+1641 1767 Attends un peu de voir l'intégralité\de ma performance, avant de t'énerver...
+2113 2166 Q... Qulest-ce qui se passe ?!
+2662 2689 Qu'est-ce que c'est que ça ?
+3037 3085 Impossible... !
+3334 3374 C'est impossible.
+3409 3482 C'était\censé être détruit...
+3548 3613 Proto... Merkabah...
+3627 3665 Proto Merkabah ?
+3701 3771 L'endroit où... je suis née...
+4014 4119 L'enfoiré !\Invoquer de petits joujoux inutiles...
+4128 4215 Tu as oublié ta mission,\on dirait...
+4267 4340 Peu importe.\Reviens, Virgil.
+4370 4482 C'est quoi ton problème ?\Tu n'as pas d'ordres à me donner.
+4483 4569 Et arrête de parler dans ma tête\comme ça !
+4570 4615 Je n'ai pas encore l'habitude !
+4640 4699 J'ai bien peur qu'il\va falloir que tu t'y habitues.
+4749 4778 C'est...
+4976 5116 Alors c'est de ça qu'il s'agit...\Tu es un petit malin, toi...
+5131 5308 Très bien, alors... Mais la prochaine fois,\je ferai les choses... à ma façon.
+5339 5384 ... C'est ce qui est prévu.
+5570 5646 Tu as dit que... c'est\là que tu es née ?
+5756 5891 Papa a rassemblé les données dont\il avait besoin pour me créer sur Miltia,
+5892 5963 puis il les a envoyées\sur Proto Merkabah.
+5974 6089 Tu veux dire que cette chose a été\conçue dans le seul but de te créer, toi ?
+6135 6201 Ce n'était pas pour ça, à l'origine.
+6235 6347 Son but était de découvrir\la véritable forme de l'univers...
+6348 6435 ... la forme que nous étions nous-mêmes\censés avoir.
+6460 6501 Et après il s'en est emparé et...
+6526 6682 Exactement. Songez un instant à\tous ces phénomènes provoqués par
+6683 6841 ce fou furieux. Si jamais cette chose, la\Chanson, et le Zohar étaient connectés...
+6857 7027 C'est exactement pour ça que\nous l'avons jeté dans les Abysses\après avoir récupéré la Série 100 !
+7044 7106 Comment se fait-il qu'il soit de retour ?
+7197 7321 Je ne sais pas.\Mais l'Original est toujours sur Miltia.
+7367 7425 Avec seulement Proto Merkabah,\il ne peut pas...
+8606 8653 La flotte de la Fédération...
+8707 8742 Tout simplement...
+8826 8950 Alors Rubedo...\Que penses-tu de mon nouveau jouet ?
+8986 9136 Et je n'ai utilisé que les quelques fragments\d'énergie qui restaient dans cette chose !
+9137 9244 Ce n'est qu'une infime partie de ce\qu'elle est capable de faire.
+9245 9313 La cerise sur le gâteau, si tu préfères.
+9594 9629 Cette lumière...
+9694 9748 C'est la même que quand KOS-MOS a...
+10167 10329 A l'origine, cette chose,\la Chanson de Nephilim, et le Zohar
+10330 10490 constituaient un tout. Les Gnosis\qui recherchent le Zohar répondent
+10491 10609 aux faibles ondes qui émanent\de la Miltia confinée.
+10617 10758 Cette chose se sert des Gnosis pour\récupérer les ondes du Zohar,
+10759 10851 et emmagasine l'énergie dont\elle a besoin pour fonctionner.
+10877 10930 Comment est-ce que\tu sais tout ça ?!
+10968 11113 C'est grâce à ma pêche. Quand\je me suis connecté à sa conscience,
+11114 11187 j'ai appris à utiliser cette chose.
+11217 11274 Je lui en suis très reconnaissant.
+11449 11561 Voyons-voir... combien de\temps ça va prendre à charger ?
+11565 11649 Cinq minutes ? Ou peut-être dix ?
+11718 11843 Vous avez l'air bien pâles...\Peur, vous avez ?
+11870 12055 Je devrais peut-être vous\transformer en colonnes de sel...\Ce n'est pas une mauvaise idée.
+12192 12253 Le rouge deviendra blanc...
+12531 12587 Ne te moque pas de nous, enfoiré !
+12745 12835 Hum... alors, que faire...
+13140 13291 Très bien. Je sais !\Ma prochaine cible sera...
+13348 13406 L'arme change de cible !
+13442 13533 Elle cible\à présent la capitale de la Seconde Miltia !
+13541 13569 Quoi... ?!
+13585 13644 Exactement.
+13645 13733 Ces Séries 100\sont loin d'être bêtes !
+13757 13849 Je ne te laisserai pas faire ça !\Ecoute-moi bien, Albedo !
+13850 13965 Reste là où tu es\Il est temps qu'on règle ça, tous les deux !
+14076 14154 Arrête un peu,\ça ne te ressemble pas du tout.
+14176 14263 Comme si tu te\préoccupais des autres...
+14277 14302 Quoooi ?!
+14313 14430 Très bien...\Arrête-moi si tu peux...
+14562 14596 Je t'attends !
+14849 14880 Et merde...
+14973 15081 La cible est une installation\d'expérimentation géante\abandonnée il y a très longtemps
+15082 15222 avant d'avoir été achevée. Il y a un\réseau de tunnels un peu partout,
+15223 15324 et le cœur du réacteur se situe à\l'endroit où ils se rejoignent tous.
+15355 15432 Tout ce que nous avons à faire,\c'est de détruire ce réacteur, c'est ça ?
+15470 15576 Tout à fait. Ça arrêtera\complètement Proto Merkabah.
+15601 15731 Les données envoyées plus tôt\comprennent une carte de l'itinéraire\le plus direct pour atteindre le cœur.
+15765 15851 Vous êtes notre seul espoir.
+15866 15968 Je vous demande de la part du\gouvernement de la Fédération,
+15969 16032 et en tant que membre de la race humaine,
+16062 16138 de détruire cette\machine abominable.
+16175 16222 Une bonne fois pour toute...
+16229 16254 Maman...

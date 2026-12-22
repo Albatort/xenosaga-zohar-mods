@@ -1,0 +1,23 @@
+id,description,name
+0,Ressuscite avec 50% des PV.,S{e9}curit{e9}
+1,Ressuscite avec tous ses PV.,Meilleur alli{e9}
+2,Rend 10% des PV maximum {e0} chaque tour.,R{e9}cup. PV
+3,Rend 3% des PE maximum {e0} chaque tour.,R{e9}cup. PE
+4,Rend 10% de la LR maximum {e0} chaque tour.,R{e9}cup. rupture
+5,R{e9}duit le temps d'attente.,C{e9}l{e9}rit{e9}
+6,Augmente de 50% l'attaque et l'attaque {e9}ther de tous les alli{e9}s.,Offensive
+7,Augmente de 50% la d{e9}fense et la d{e9}fense {e9}ther de tous les alli{e9}s.,D{e9}fensive
+8,Augmente de 50% la pr{e9}cision de tous les alli{e9}s.,{c9}quilibre +
+9,Jauge de turbo 3 fois plus rapide.,Turbo +
+10,Jauge de rupture 2 fois plus rapide.,Rupture +
+11,Toutes les attaques sont critiques.,Critique absolu
+12,Annule les d{e9}g{e2}ts physiques.,Annule physique
+13,Annule les d{e9}g{e2}ts de rupture.,Annule rupture
+14,Attaque et attaque {e9}ther x3.,Attaque +
+15,D{e9}fense et d{e9}fense {e9}ther x3.,D{e9}fense +
+16,Esquive {e0} 100%.,Esquive absolue
+17,Garde {e0} 100%.,Garde absolue
+18,Riposte {e0} 100%.,R{e9}plique absolue
+19,Contre-attaque {e0} 100%.,Contre absolu
+20,FOR +5,Ω Poing
+21,EATQ +5,Ω {c2}me

@@ -1,0 +1,34 @@
+id,context,original,text
+8635:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8635:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8635:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8635:113,Suou,[Suou]Winnicot!<f>,[Suou]Winnicot !<f>
+8635:115,young Kevin,[young Kevin]Supervisor Uzuki? What do you want?<f>,[jeune Kevin]Superviseur Uzuki ?\nQue voulez-vous ?<f>
+8635:117,young Kevin,"[young Kevin]If you need to talk, couldn't it wait\nuntil later?<f>","[jeune Kevin]Si c'est pour discuter,\npourrions-nous attendre\nplus tard ?<f>"
+8635:119,Suou,[Suou]What's the meaning of using the\n27-Series Asura?! Those are\nsolely for experimental use!<f>,[Suou]Pourquoi utiliser les Asura\nSéries-27 ? Elles sont destinées\nuniquement à des fins\nexpérimentales !<f>
+8635:121,Suou,"[Suou]They're still unstable. If they go\nout of control, we won't be able\nto reign them in.<f>","[Suou]Elles sont instables. Si elles\ndeviennent incontrôlables, nous\nserons incapables de les contenir.<f>"
+8635:123,young Kevin,[young Kevin]And?<f>,[jeune Kevin]Et alors ?<f>
+8635:125,young Kevin,[young Kevin]Their combat abilities will be as\nexpected. That's all that's needed.<f>,[jeune Kevin]Leurs capacités de combat seront\nconformes aux attentes. C'est\ntout ce qu'il nous faut.<f>
+8635:127,Suou,[Suou]That's absurd! They can't\ndistinguish between an enemy\nand an ally!<f>,[Suou]C'est absurde ! Elles ne peuvent\ndistinguer un ennemi d'un allié !<f>
+8635:129,Suou,[Suou]Are you planning to use a\nweapon that can only cause\nindiscriminate destruction?!<f>,[Suou]Tu comptes utiliser une arme qui\ndétruit sans discrimination ?<f>
+8635:131,young Kevin,"[young Kevin]When the Song of Nephilim becomes\noperational,<f>","[jeune Kevin]Lorsque la Chanson de Nephilim\nsera opérationnelle,<f>"
+8635:133,young Kevin,[young Kevin]everything will be resolved by the\nawakening of the Zohar.<f>,[jeune Kevin]tout sera résolu par l'éveil\ndu Zohar.<f>
+8635:135,Suou,[Suou]You're going to use the Song of\nNephilim that was born from the\nLemegeton translation?!<f>,[Suou]Tu vas utiliser la Chanson de\nNephilim qui est née de la\ntraduction du Lemegeton ?<f>
+8635:137,Suou,[Suou]You must reconsider! There's\nstill time to stop both the\n27-Series and the Song!<f>,[Suou]Ne fais pas ça ! Il nous reste du\ntemps pour arrêter les Séries-27\net la Chanson !<f>
+8635:139,young Kevin,[young Kevin]There's no other way to activate the\nZohar. The descent troops have\nalready reached the city.<f>,[jeune Kevin]Nous n'avons pas d'autre choix pour\nactiver le Zohar. Les envahisseurs\nont déjà atteint la ville.<f>
+8635:141,young Kevin,"[young Kevin]If we don't use that system now, all\nof our efforts will have been for\nnothing.<f>","[jeune Kevin]Si nous n'utilisons pas ce système\nmaintenant, tous nos efforts\nn'auront servi à rien.<f>"
+8635:143,young Kevin,[young Kevin]Isn't this why you betrayed the\nFederation?<f>,[jeune Kevin]N'est-ce pas pour cela que vous\navez trahi la Fédération ?<f>
+8635:145,Suou,"[Suou]No, I--<f>","[Suou]Non, je...<f>"
+8635:147,young Kevin,[young Kevin]No? You sacrificed your own wife in\norder to save your daughter. Why\nhesitate now?<f>,[jeune Kevin]Non ? Vous avez sacrifié votre\npropre femme pour sauver votre\nfille. Pourquoi hésiter\nmaintenant ?<f>
+8635:149,Suou,[Suou]You couldn't possibly\nunderstand!<f>,[Suou]Tu ne pourrais pas comprendre !<f>
+8635:151,Suou,[Suou]I-I had no choice.<f>,[Suou]Je... Je n'avais pas le choix.<f>
+8635:153,young Kevin,"[young Kevin]That's right. For the realization of our\nideals, there is no other choice.<f>","[jeune Kevin]Tout à fait. Pour la réalisation\nde nos idéaux, nous n'avons pas\nle choix.<f>"
+8635:155,young Kevin,[young Kevin]Miltia's sacrifice cannot be avoided.<f>,[jeune Kevin]Le sacrifice de Miltia ne peut\nêtre évité.<f>
+8635:159,U-TIC Soldier,"[U-TIC Soldier]Supervisor! Oh, and you're here,\ntoo, Mr. Winnicot.<f>","[Soldat de l'U-TIC]Superviseur ! Oh, vous êtes là\naussi, M. Winnicot.<f>"
+8635:161,Suou,[Suou]What is it?<f>,[Suou]C'est pour quoi ?<f>
+8635:163,U-TIC Soldier,[U-TIC Soldier]Commander Margulis requests\nyour presence for the\ninterrogation of the intruder.<f>,[Soldat de l'U-TIC]Le Commandant Margulis requiert\nvotre présence pour\nl'interrogatoire de l'intruse.<f>
+8635:165,young Kevin,"[young Kevin]At an interrogation? Me, as well?<f>",[jeune Kevin]Pour un interrogatoire ?\nMoi aussi ?<f>
+8635:167,U-TIC Soldier,"[U-TIC Soldier]Yes. I wasn't informed of the\ndetails, so please ask the\nCommander directly.<f>","[Soldat de l'U-TIC]Oui. Je ne suis pas au courant\ndes détails, alors veuillez\nvous référer au Commandant.<f>"
+8635:169,Suou,[Suou]What's this about?<f>,[Suou]Qu'est-ce qu'il peut bien\nnous vouloir ?<f>
+8635:171,young Kevin,[young Kevin]I've heard that she's a member of the\ngroup that stole the Vessels of Anima.<f>,[jeune Kevin]Il paraît qu'elle fait partie\nd'un groupe qui a volé les\nRéceptacles d'Anima.<f>
+8635:173,young Kevin,[young Kevin]It must mean she's more than just a\npetty thief.<f>,[jeune Kevin]Elle doit être plus qu'une\nsimple voleuse.<f>

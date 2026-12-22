@@ -1,0 +1,40 @@
+id,context,original,text
+8680:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8680:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8680:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8680:114,Suou,[Suou]Are you all right?<f>,[Suou]Vous allez bien ?<f>
+8680:116,Shion,[Shion]It's you.<f>,[Shion]C'est vous.<f>
+8680:118,Shion,"[Shion]No matter what you do to me, I won't\ntell you anything.<f>","[Shion]Quoi que vous me fassiez, je ne\ndirai rien.<f>"
+8680:120,Suou,"[Suou]I know. Please, settle down.<f>","[Suou]Je sais. S'il vous plaît,\ncalmez-vous.<f>"
+8680:122,Shion,[Shion]Huh?<f>,[Shion]Hein ?<f>
+8680:124,Suou,[Suou]The Federation descent\noperation has begun. You will be\nkilled.<f>,[Suou]L'opération d'invasion de la\nFédération a commencé. Vous allez\nvous faire tuer.<f>
+8680:126,Suou,[Suou]Now's your only chance to\nescape.<f>,[Suou]Il faut vous enfuir tout de\nsuite.<f>
+8680:128,Shion,[Shion]You're gonna let me go?<f>,[Shion]Vous me laissez partir ?<f>
+8680:130,Suou,[Suou]Yes.<f>,[Suou]Oui.<f>
+8680:132,Suou,"[Suou]I know you don't have a high\nopinion of me,<f>","[Suou]Je sais que vous ne m'estimez\npas beaucoup,<f>"
+8680:134,Suou,[Suou]but I'm not doing these things\nbecause I want to.<f>,[Suou]mais je suis forcé de faire\ntout ça.<f>
+8680:136,Shion,[Shion]I can't believe the words of someone\nwho would sacrifice his own wife.<f>,[Shion]Je ne peux croire les paroles de\nquelqu'un qui est prêt à sacrifier\nsa femme.<f>
+8680:138,Suou,"[Suou]I don't know who you heard that\nfrom, but that information isn't\nentirely accurate.<f>","[Suou]Je ne sais pas qui vous a raconté\nça, mais ce n'est pas tout à fait\nexacte.<f>"
+8680:140,Suou,"[Suou]It is true that I'm sacrificing\nmy wife and my family, but I\nwant you to believe me.<f>","[Suou]Il est vrai que je sacrifie ma\nfemme et ma famille, mais je veux\nque vous me fassiez confiance.<f>"
+8680:142,Suou,"[Suou]I just wanted to protect my\nfamily,<f>","[Suou]Je ne cherche qu'à protéger\nma famille,<f>"
+8680:144,Suou,[Suou]even if it meant making the\nworld my enemy.<f>,[Suou]même si je dois me mettre le\nmonde à dos.<f>
+8680:146,Shion,[Shion]Why are you doing this?<f>,[Shion]Pourquoi faites-vous ça ?<f>
+8680:148,Shion,"[Shion]You'll be treated as a traitor by not\nonly the Federation, but by U-TIC\nas well.<f>","[Shion]Vous serez considéré comme un\ntraître par la Fédération, et\naussi par l'U-TIC.<f>"
+8680:150,Shion,[Shion]They may kill you.<f>,[Shion]Ils pourraient vous tuer.<f>
+8680:152,Suou,[Suou]That's my own fault. It's better\nthan having an innocent killed.<f>,[Suou]C'est moi le responsable. Il vaut\nmieux ça plutôt qu'un innocent\nse fasse tuer.<f>
+8680:154,Suou,[Suou]But enough about that. I have a\nfavor to ask you.<f>,[Suou]Mais assez parlé de ça.\nJ'ai une faveur à vous demander.<f>
+8680:156,Shion,[Shion]What is it?<f>,[Shion]Qu'y a-t-il ?<f>
+8680:158,Suou,[Suou]Do you remember my daughter?<f>,[Suou]Vous souvenez vous de ma fille ?<f>
+8680:160,Shion,[Shion]Shion?<f>,[Shion]Shion ?<f>
+8680:162,Suou,[Suou]Yes. She's in a church in the\nsuburbs.<f>,[Suou]Oui. Elle se trouve dans une\néglise en périphérie de la ville.<f>
+8680:164,Suou,[Suou]Please save my daughter.<f>,[Suou]Allez la sauver.<f>
+8680:166,Shion,[Shion]Why don't you do that yourself?<f>,[Shion]Pourquoi ne le faites pas\nvous-même ?<f>
+8680:168,Suou,"[Suou]If I could, I would.<f>","[Suou]Si je pouvais, je le ferais.<f>"
+8680:170,Suou,"[Suou]You saw, didn't you? My wife\ncan't move from the hospital\nwing upstairs.<f>","[Suou]Vous comprenez, n'est-ce pas ?\nMa femme ne peut partir de l'aile\nhospitalière.<f>"
+8680:172,Suou,[Suou]I have to protect her!<f>,[Suou]Je dois la protéger !<f>
+8680:174,Shion,[Shion]Ah!<f>,[Shion]Ah !<f>
+8680:176,Suou,"[Suou]It may sound strange, but I feel\nlike you can save Shion.<f>","[Suou]Ca peut paraître bizarre, mais\nje sens que vous pouvez sauver\nShion.<f>"
+8680:178,Suou,[Suou]Perhaps it's because you \nresemble my wife.<f>,[Suou]C'est peut-être parce que vous\nressemblez à ma femme.<f>
+8680:180,Shion,[Shion]All right. I'll save your daughter.<f>,[Shion]Très bien. J'irai secourir\nvotre fille.<f>
+8680:182,Suou,[Suou]I'm sorry to trouble you.<f>,[Suou]Je suis désolé de vous déranger.<f>
+8680:184,Suou,[Suou]Hold still for a moment.\nI'll set you free.<f>,[Suou]Ne bougez pas.\nJe vais vous libérer.<f>

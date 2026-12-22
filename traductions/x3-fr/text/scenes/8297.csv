@@ -1,0 +1,22 @@
+id,context,original,text
+8297:1,"talk.Msg, talk window",Board the E.S.?<f>,Monter dans l'E.S. ?<f>
+8297:2,"talk.Sel, choices",Yes\nNo,Oui\nNon
+8297:3,"talk.Msg, talk window",Disembark the E.S.?<f>,Descendre de l'E.S. ?<f>
+8297:113,Miyuki,"[Miyuki]Good work, guys.<f>","[Miyuki]Beau boulot, les gars.<f>"
+8297:115,Miyuki,[Miyuki]All that's left is to take this\nelevator to the research wing.<f>,[Miyuki]Il ne nous reste plus qu'à prendre\ncet ascenseur jusqu'à l'aile de\nrecherche.<f>
+8297:117,Miyuki,[Miyuki]We can relax now.<f>,[Miyuki]On peut se détendre maintenant.<f>
+8297:119,Jr.,"[Jr.]Well, that was pretty easy.<f>","[Jr.]Eh bien, c'était plutôt facile.<f>"
+8297:121,Miyuki,[Miyuki]I told you I had everything all set!<f>,[Miyuki]Je t'avais bien dit que j'avais\ntout prévu !<f>
+8297:123,Miyuki,"[Miyuki]I'm pretty good, huh?<f>","[Miyuki]Pas mal, hein ?<f>"
+8297:125,Shion,"[Shion]Yes, yes, we see how useful you are.\nNow, let's go.<f>","[Shion]Oui, oui, nous voyons ô combien\ntu es utile. Maintenant, vas-y.<f>"
+8297:127,Miyuki,[Miyuki]Here we go! Huh? That's weird.<f>,[Miyuki]C'est parti ! Hein ?\nC'est bizarre.<f>
+8297:129,Shion,[Shion]What's wrong? There's not much time.\nHurry up.<f>,[Shion]Qu'est-ce qui ne va pas ?\nOn n'a pas de temps à perdre.\nDépêche-toi.<f>
+8297:131,Miyuki,"[Miyuki]Um, well...<f>",[Miyuki]Heu... bon...<f>
+8297:133,Miyuki,[Miyuki]the elevator isn't responding.<f>,[Miyuki]L'ascenseur ne répond pas.<f>
+8297:135,Shion,"[Shion]Miyuki. You screwed up again, didn't\nyou?<f>","[Shion]Miyuki. Tu t'es encore planté,\nc'est ça ?<f>"
+8297:137,Miyuki,"[Miyuki]What? No, wait, it's okay!<f>","[Miyuki]Quoi ? Non, attends,\nça va aller !<f>"
+8297:139,Miyuki,"[Miyuki]I thought this might happen, so\nI prepared another route!<f>","[Miyuki]Je savais que ça pourrait arriver,\nalors j'ai prévu un autre accès !<f>"
+8297:141,Miyuki,"[Miyuki]So, it's not a problem!<f>",[Miyuki]Il n'y a pas de problème !<f>
+8297:143,Shion,[Shion]Are you sure about this?<f>,[Shion]Tu en es sûre ?<f>
+8297:145,Miyuki,"[Miyuki]Oh, Shion! Everything's fine!\nC'mon, let's go!<f>","[Miyuki]Oh, Shion ! Tout va bien !\nAllez, on y va !<f>"
+8297:147,Shion,[Shion]Ahww!<f>,[Shion]Ahww !<f>

@@ -1,0 +1,13 @@
+id,context,original,text
+ST0591:125,ST0591.<init>,"You seem quite worn out. Don't push yourself too hard, it's bad for your health. How about getting some good rest?","Vous semblez éreintée. Ne vous fatiguez pas trop, c'est mauvais pour votre santé. Pourquoi ne pas vous reposer ?"
+ST0591:123,ST0591.<init>,"Yes, I think that will be for the best. Pushing yourself will not result in anything good. Well then, good night...","Oui, je pense que c'est préférable. Etre fatiguée ne vous apportera rien de bon. Eh bien, bonne nuit..."
+ST0591:90,ST0591.<init>,"I see, that's too bad. Please don't push yourself too hard.","Je vois, c'est dommage. Veuillez vous ménager s'il vous plaît."
+ST0591:84,ST0591.<init>,HP & EP restored!!,HP & EP récupérés !!
+ST0591:93,ST0591.<init>,"If this shows up, it's a mistake!","Si ceci s'affiche, c'est une erreur !"
+ST0591:62,ST0591.<init>,"'Ship Map
+","'Plan du Vaisseau
+"
+ST0591:80,ST0591.<init>,Current Location: Cabin 1',Position actuelle : Cabine 1'
+ST0591:103,ST0591.Talk_npc15_1,"Rest
+Don't rest","Se reposer
+Ne pas se reposer"
