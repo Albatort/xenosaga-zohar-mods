@@ -37,7 +37,7 @@ def liste():
             if faux[0].islower() and faux[0].upper() + faux[1:] != juste[0].upper() + juste[1:]:
                 paires.append((faux[0].upper() + faux[1:], juste[0].upper() + juste[1:]))
             for f, j in paires:
-                regles[jeu].append((re.compile(f"(?:(?<![{LETTRE}])|(?<=\\\\n)){re.escape(f)}(?![{LETTRE}])"), j, f))
+                regles[jeu].append((re.compile(f"(?:(?<![{LETTRE}])|(?<=\\\\n)|(?<=<k)){re.escape(f)}(?![{LETTRE}])"), j, f))
     return regles
 
 

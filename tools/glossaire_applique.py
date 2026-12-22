@@ -147,7 +147,7 @@ def remplacements(jeu, lignes, francais):
             paires.setdefault(a, f)
     for a, f in TERMES.get(jeu, []):
         paires.setdefault(a, f)
-    return [(re.compile(f"(?:(?<![{LETTRE}])|(?<=\\\\n)){re.escape(a)}(?![{LETTRE}])"), f, a)
+    return [(re.compile(f"(?:(?<![{LETTRE}])|(?<=\\\\n)|(?<=<k)){re.escape(a)}(?![{LETTRE}])"), f, a)
             for a, f in sorted(paires.items(), key=lambda p: -len(p[0]))]
 
 

@@ -158,6 +158,8 @@ def main():
         if release:
             if release["draft"] is False and not publie:
                 champs["draft"] = False  # ne jamais repasser une Release publique en brouillon
+            if release["draft"]:
+                champs["target_commitish"] = commit  # un brouillon suit le dernier commit poussé
             release = gh.appel("PATCH", f"/releases/{release['id']}", champs)
             etat = "mise à jour"
         else:

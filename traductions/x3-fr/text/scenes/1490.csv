@@ -109,7 +109,7 @@ id,context,original,text
 1490:245,Professor,[Professor]<l2>Augh!<w15> Argh!<w15>\nI've been such a fool!<w45>,[Professeur]<l2>Augh !<w15> Argh !<w15>\nJe suis un idiot !<w45>
 1490:246,Professor,"[Professor]<l4>I've lost!<w15> He defeated me\ncompletely!<w15> It's embarrassing\nto admit, but as a scientist and as\na man, I lost to him!<w45>","[Professeur]<l4>J'ai perdu !<w15> Il m'a écrasé !<w15>\nC'est difficile à admettre, mais\nen tant que scientifique et en\ntant qu'homme, j'ai perdu !<w45>"
 1490:247,Professor,[Professor]<l3>Dark Professor!<w15> Hear my\nwords!<w15> I acknowledge you\nas my eternal rival and friend!<w45>,[Professeur]<l3>Professeur maléfique !<w15> Entendez mes\nparoles !<w15> Je vous reconnais comme\nmon éternel rival et ami !<w45>
-1490:248,Professor,"[Professor]<l3>So, Erde Kaiser Sigma\nwas that strong.<w15> Ah,\n<kDark Professor>!<w45>","[Professeur]<l3>Alors, Erde Kaiser Sigma\nétait si puissant.<w15> Ah,\n<kDark Professeur>!<w45>"
+1490:248,Professor,"[Professor]<l3>So, Erde Kaiser Sigma\nwas that strong.<w15> Ah,\n<kDark Professor>!<w45>","[Professeur]<l3>Alors, Erde Kaiser Sigma\nétait si puissant.<w15> Ah,\n<kProfesseur maléfique>!<w45>"
 1490:249,"extalk.KeyWait, keyword of a <k...> tag",Dark Professor,Professeur maléfique
 1490:250,Professor,[Professor]<l4>He may have gone to the trouble\nof sending that postcard to leave\nbehind a physical symbol of his\nexistence.<w45>,[Professeur]<l4>Il a dû se donner la peine\nd'envoyer cette carte postale\npour laisser derrière lui un\nsymbole physique de son existence.<w45>
 1490:253,Professor's Console,[Professor's Console]Confirm Erde Kaiser information?,[Moniteur du Professeur]Consulter les informations concernant Erde Kaiser ?
