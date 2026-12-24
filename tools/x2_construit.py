@@ -14,6 +14,7 @@ import unicodedata
 from pathlib import Path
 
 import x2_bandes
+import x2_largeur
 
 ROOT = Path(__file__).resolve().parent.parent
 LETTERS = "ÀÂÇÈÉÊËÎÏÔÙÛÜÖßàâçèëîïôùûüöÿñÑ«»°·¡¿£§²"
@@ -23,6 +24,65 @@ CELLS = ROOT / "vendor/project-zohar/games/x2/convert/x2_text_cells.inc"
 # dessinés avec les bandes de capitales, via un tableau que x2_bandes ne voit pas
 STRIPS = {"battle_result_title", "map_list_title_text", "extra_title_text", "save_slot_no_data_text",
           "save_slot_time_label_text", "save_slot_level_label_text", "ysegf_no_data_shadow_text"}
+
+
+# Fenêtres d'aide des combats (bibliothèques battles/*.csv dont l'anglais coupe ses lignes avec \n) :
+# le jeu ne replie pas ces textes, coupés par les traducteurs européens pour une fenêtre plus large.
+# Largeur visible mesurée en jeu : 443 (x2_largeur), autant que la plus longue ligne anglaise.
+AIDE_LARGEUR = 443
+AIDE_LIGNES = 6
+COULEUR = re.compile(r"^((?:\$[a-zA-Z]+[0-9A-Fa-f,]*;)*)(.*)$", re.S)
+
+
+def paragraphes(text):
+    """Les paragraphes d'un texte d'aide : (gardé tel quel, ses lignes)."""
+    out, cur = [], None
+    for i, l in enumerate(text.split("\\n")):
+        nue = COULEUR.match(l)[2]
+        fixe = "  " in nue.strip()
+        if cur is None or l.startswith(("$", "&", "*")) or fixe:
+            cur = (fixe, [])
+            out.append(cur)
+        cur[1].append(l)
+        # fin de ligne sans espace après une ponctuation : vraie fin de paragraphe
+        if fixe or not l.endswith(" ") and l.rstrip("●").endswith((".", ":", "!", "?", "】", ">")):
+            cur = None
+    return out
+
+
+def replie(text):
+    """Replie les paragraphes dont une ligne dépasse AIDE_LARGEUR, laisse les autres."""
+    lignes = []
+    for fixe, p in paragraphes(text):
+        if fixe or max(x2_largeur.largeur(l.rstrip(" ")) for l in p) <= AIDE_LARGEUR:
+            lignes += p
+            continue
+        ligne, mots = "", []
+        for mot in " ".join(l.strip(" ") for l in p).split(" "):
+            # « 50 % », « suivants : » : la ponctuation isolée reste avec le mot d'avant
+            if mots and re.fullmatch(r"[%:;!?»●.]+", mot):
+                mots[-1] += " " + mot
+            else:
+                mots.append(mot)
+        for mot in mots:
+            essai = f"{ligne} {mot}" if ligne else mot
+            if ligne and x2_largeur.largeur(essai) > AIDE_LARGEUR:
+                lignes.append(ligne)
+                ligne = mot
+            else:
+                ligne = essai
+        lignes.append(ligne)
+    return "\\n".join(lignes)
+
+
+def aide(path, row, lang):
+    if path.parent.name != "battles" or row.get("context") != "library entry" or "\\n" not in row["original"]:
+        return
+    row["text"] = replie(row["text"])
+    lignes = row["text"].split("\\n")
+    trop = [l for l in lignes if x2_largeur.largeur(l.rstrip(" ")) > AIDE_LARGEUR]
+    if trop or len(lignes) > AIDE_LIGNES:
+        print(f"x2-{lang} {row['id']} : {len(lignes)} lignes, trop large : {trop}")
 
 
 def encode(text):
@@ -52,6 +112,8 @@ def main(lang):
             r = csv.DictReader(f)
             fields, rows = r.fieldnames, list(r)
         for row in rows:
+            if row.get("text"):
+                aide(path, row, lang)
             for c in ("text", "name", "description"):
                 if row.get(c):
                     if path.name == "menus.csv" and row["id"] in strips:

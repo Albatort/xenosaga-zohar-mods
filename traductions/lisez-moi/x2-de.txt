@@ -1,4 +1,4 @@
-Xenosaga Episode II - Deutsch (Version 0.2)
+Xenosaga Episode II - Deutsch (Version 0.3)
 Mod für Project Zohar: https://github.com/OpokXeno/project-zohar
 
 Xenosaga Episode II auf Deutsch. Der Mod ist für die amerikanische
@@ -12,7 +12,9 @@ Texte und Bilder stammen aus der offiziellen europäischen Version
 
 Neu in diesem Mod: Umlaute in der Schrift und die Übersetzung von etwa
 150 Menütexten, die auf der europäischen Disc fehlen (Kampfbilanz,
-Menüs, Titelbildschirm), erstellt mit Hilfe einer KI.
+Menüs, Titelbildschirm), erstellt mit Hilfe einer KI. Die Hilfetexte
+der ersten Kämpfe sind neu umbrochen, damit sie in die schmaleren
+Fenster der amerikanischen Version passen.
 
 
 INSTALLATION

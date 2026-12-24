@@ -158,7 +158,7 @@ def main(lang):
         write(out / "tables" / name, ["id", *columns], rows)
         count += len(rows)
     (out / "mod.toml").write_text(
-        f'id = "x2-{lang}"\nname = "Xenosaga Episode II - {LANGS[lang][0]}"\nversion = "0.2"\ngame = "x2"\n'
+        f'id = "x2-{lang}"\nname = "Xenosaga Episode II - {LANGS[lang][0]}"\nversion = "0.3"\ngame = "x2"\n'
         f'author = "{AUTEUR[lang]}"\n'
         f'description = "{LANGS[lang][1]} text from the European release, for the NTSC-U discs. '
         'Enable only one language mod at a time."\n', encoding="utf-8")

@@ -28,7 +28,12 @@
   "MainMenu:210": "Contrôle des données de fin terminé.",
   "MainMenu:211": "$rx129;Bonus débloqué !",
   "MainMenu:215": "$rx152;EPISODE I",
-  "MainMenu:216": "Xenocomi (indisponible aux États-Unis)"
+  "MainMenu:216": "Xenocomi (indisponible aux États-Unis)",
+  "Tutorial:0": "Didacticiel : les compétences",
+  "E2_KML03:31": "$col808080;Les événements ont les effets suivants :\\n&09 Probabilité de critique augmente de 50%\\n&10 Recharge plus rapide de la jauge de Turbo\\n&11 Pts de comp. acquis sur les ennemis augmentent●",
+  "E2_KML03:32": "$col808080;Il y a 3 événements aléatoires et 1 non-événement :\\n&12 Dégâts et soins Ether augmentés de 50%\\n&13 La cible touchée par une attaque perd son tour\\n&15 Jauge de turbo de la cible augmente si attaqué●",
+  "E2_KML04:17": "$col808080;Zones et touches d'attaque correspondantes :\\nZone A (au-dessus de 3m): &03\\nZone B (1-3m): &01 et &03\\nZone C (en dessous de 1m): &02 et &03\\n*Certains personnages n'atteignent pas la zone A.●",
+  "E2_KML03:19": "Rayon dévastateur                                                100\\nTempête de glace                                                 200●"
  },
  "de": {
   "sc8017:19": "Mann, ich gebe auf!",
@@ -55,6 +60,11 @@
   "MainMenu:209": "$rx87;$ry30;Keine Abschlussdaten gefunden.",
   "MainMenu:210": "Prüfung der Abschlussdaten abgeschlossen.",
   "MainMenu:211": "$rx112;Inhalt freigeschaltet!",
-  "MainMenu:216": "Xenocomi (in den USA nicht erhältlich)"
+  "MainMenu:216": "Xenocomi (in den USA nicht erhältlich)",
+  "E2_KML03:7": "$col7AF9FB;<Cursor>\\n$col808080;Mit den Richtungstasten wählst du das Ziel. Der Feind kann dir Vorder- oder Rückseite zuwenden. Greifst du ihn von hinten an, triffst du zu 100 % und die Chance auf kritische Treffer steigt um 50 %.●",
+  "E2_KML03:31": "$col808080;Die Ereignisplätze haben die folgenden Effekte:\\n&09 Chance auf kritischen Treffer steigt um 50 %.\\n&10 Die Turboanzeige steigt schneller.\\n&11 Steigert von Feinden errungen. Fähigkeits-Pkte.●",
+  "E2_KML03:32": "$col808080;Es gibt 3 zufällige Ereignisse und 1 Nicht-Ereignis:\\n&12 Steigert Ätherschaden & Heilung um 50 %.\\n&13 Ziel verliert Runde, wenn es Schaden nimmt.\\n&15 Turboanzeige des Ziels steigt bei Angriff.●",
+  "E2_KML04:12": "$col808080;Die Information neben dem Angriffssymbol steht \\nfür die Angriffseigenschaften.\\nAngriffsart: &16 (Physisch), &17 (Äther)\\nZielklassifizierung: &18 (Nah), &19 (Fern)●",
+  "E2_KML04:17": "$col808080;So entsprechen sich Zonen und Angriffstasten:\\nA-Zone (über 3 m): &03\\nB-Zone (1 - 3 m): &01 und &03\\nC-Zone (unter 1 m): &02 und &03\\n*Manche Charaktere erreichen die A-Zone nicht.●"
  }
 }
